@@ -1,0 +1,45 @@
+rules_version = '2';
+// Paste this in Firebase, Firestore Database, Rules. Put the owner's Google email in place of OWNER_EMAIL, only there, never in this file.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function owner() {
+      return request.auth != null && request.auth.token.email == 'OWNER_EMAIL' && request.auth.token.email_verified == true;
+    }
+    function mine(uid) { return request.auth != null && request.auth.uid == uid; }
+    function letIn() {
+      return request.auth != null && get(/databases/$(db)/documents/students/$(request.auth.uid)).data.status == 'ok';
+    }
+
+    // A student can only ask to be let in. Only the owner can change the answer.
+    match /students/{uid} {
+      allow read, delete: if owner() || mine(uid);
+      allow create: if mine(uid)
+        && request.resource.data.keys().hasOnly(['name', 'email', 'status', 'asked'])
+        && request.resource.data.status == 'wait'
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.name is string && request.resource.data.name.size() <= 100
+        && request.resource.data.asked == request.time;
+      allow update: if owner();
+    }
+
+    // The keys that open locked content
+    match /packs/{id} {
+      allow read: if owner() || letIn();
+      allow write: if owner();
+    }
+
+    // Finished tests. They can be added and deleted, never changed.
+    match /scores/{id} {
+      allow read, delete: if owner() || mine(resource.data.uid);
+      allow create: if letIn()
+        && request.resource.data.uid == request.auth.uid
+        && id.matches(request.auth.uid + '_[0-9]{13}')
+        && request.resource.data.keys().hasOnly(['uid', 'test', 'title', 'score', 'max', 'right', 'wrong', 'skip', 'time', 'at', 'when'])
+        && request.resource.data.test is string && request.resource.data.test.size() <= 100
+        && request.resource.data.title is string && request.resource.data.title.size() <= 200
+        && request.resource.data.score is number && request.resource.data.max is number
+        && request.resource.data.score <= request.resource.data.max
+        && request.resource.data.when == request.time;
+    }
+  }
+}

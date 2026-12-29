@@ -47,5 +47,11 @@ export async function ownerIn(l) {
   if (!hasKey(l)) return false;
   try { const t = b64(l.test); await crypto.subtle.decrypt({ name: 'AES-GCM', iv: t.slice(0, 12) }, await aes(b64(saved()[l.id])), t.slice(12)); return true; } catch { closeLock(l); return false; }
 }
+// For the Google login: the key comes from the owner's project instead of a password, and is kept only if it opens the content
+export const rawKey = l => saved()[l.id] || '';
+export async function putKey(l, key) {
+  try { await read(await aes(b64(key)), l.index); } catch { return false; }
+  return keep({ ...saved(), [l.id]: key });
+}
 export function closeLock(l) { const o = saved(); delete o[l.id]; keep(o); }
 export const shut = c => (c.locks || []).filter(l => !l.open);

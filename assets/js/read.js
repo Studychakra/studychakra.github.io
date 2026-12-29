@@ -18,7 +18,7 @@ async function start() {
   main.innerHTML = `<div class="bar"><div class="wrap"><a class="icon-btn" href="library.html" aria-label="Back to study material">${icon('prev')}</a><div class="t"><b>${esc(m.title)}</b><small>${esc(whereName(c, m))}${m.sample ? ' (sample)' : ''}</small></div>${markBtn('m', m.id, m.title)}${m.lock ? '' : `<a class="icon-btn" href="${esc(m.file)}" download="${esc(fileName(m))}" aria-label="Download" title="Download">${icon('down')}</a>`}</div></div>
 <div class="reader"><div class="pages" id="pages"><p class="msg" id="msg" role="status">Opening the PDF…</p></div></div>
 <div class="ctl"><div class="wrap"><button class="icon-btn" id="zo" aria-label="Smaller">${icon('minus')}</button><button class="icon-btn" id="zi" aria-label="Larger">${icon('plus')}</button><span class="grow" id="pg" style="text-align:center;font-weight:600" role="status"></span><button class="btn line sm" id="sh">${icon('share')}Share</button></div></div>`;
-  $('#sh').onclick = () => share(m.title, m.lock ? `“${m.title}” (needs the ${m.lock} password):` : `Read “${m.title}” free:`);
+  $('#sh').onclick = () => share(m.title, m.lock ? `“${m.title}” (for students let in to ${m.lock}):` : `Read “${m.title}” free:`);
   const box = $('#pages');
   let bytes; if (m.lock) try { bytes = await readBytes(m); } catch { return failed(box); }
   try {

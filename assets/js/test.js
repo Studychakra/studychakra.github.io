@@ -1,5 +1,6 @@
 // The test player: mock tests, daily quiz, wrong answers, spaced revision, mixed quiz and owner preview
 import { countScore } from './count.js';
+import { saveScore } from './account.js';
 import { $, $$, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast, lockGate } from './core.js';
 
 const main = $('#main'), mode = params.get('mode') || 'test', id = params.get('id') || '';
@@ -167,7 +168,7 @@ function submit(msg) {
   const r = score(run), real = run.kind !== 'preview', before = store.streak();
   if (real) {
     if (run.clock !== 'none') run.qs.forEach((q, i) => { if (run.ans[i] != null) store.recordAnswer({ key: q.key, correct: run.ans[i] === q.a, where: `${q.sec}|${q.grp}|${q.topic}` }); });
-    if (r.right + r.wrong) countScore(run, r);
+    if (r.right + r.wrong) { countScore(run, r); saveScore(c, run, r); }
     if (r.right + r.wrong) store.addAttempt({ id: run.id, kind: run.kind, title: run.title, date: store.today(), ts: Date.now(), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: r.time });
     if (run.kind === 'daily') store.state().daily[run.day || store.today()] = { right: r.right, total: run.qs.length };
     store.setRun(null); store.save();
