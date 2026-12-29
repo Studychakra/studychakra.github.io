@@ -1,0 +1,173 @@
+{
+ "id": "sample-som-stress-strain-1",
+ "questions": [
+  {
+   "id": "4s3smo",
+   "q": "A steel rod of 20 mm diameter carries an axial tensile load of 31.4 kN. The tensile stress in the rod is nearly",
+   "o": [
+    "25 MPa",
+    "50 MPa",
+    "100 MPa",
+    "200 MPa"
+   ],
+   "a": 2,
+   "x": "$\\sigma = \\frac{P}{A} = \\frac{4P}{\\pi d^2} = \\frac{4 \\times 31400}{\\pi \\times 20^2} = 100$ MPa"
+  },
+  {
+   "id": "lkyx4b",
+   "q": "Hooke’s law holds good up to the",
+   "o": [
+    "limit of proportionality",
+    "yield point",
+    "ultimate point",
+    "breaking point"
+   ],
+   "a": 0,
+   "x": "Hooke’s law says that stress is proportional to strain. This straight-line relation ends at the limit of proportionality."
+  },
+  {
+   "id": "1a6ufw6",
+   "q": "A uniform bar of length $L$ and cross-sectional area $A$ carries an axial load $P$. If $E$ is Young’s modulus, its elongation is",
+   "o": [
+    "$\\frac{PA}{LE}$",
+    "$\\frac{PL}{AE}$",
+    "$\\frac{AE}{PL}$",
+    "$\\frac{PL}{2AE}$"
+   ],
+   "a": 1,
+   "x": "Stress is $\\sigma = \\frac{P}{A}$ and strain is $\\varepsilon = \\frac{\\sigma}{E}$. Elongation is $\\delta = \\varepsilon L = \\frac{PL}{AE}$."
+  },
+  {
+   "id": "9pnk57",
+   "q": "A bar 2 m long with a cross-section of 200 mm$^2$ carries an axial pull of 40 kN. If $E = 200$ GPa, its elongation is",
+   "o": [
+    "0.5 mm",
+    "1 mm",
+    "2 mm",
+    "4 mm"
+   ],
+   "a": 2,
+   "x": "$\\delta = \\frac{PL}{AE} = \\frac{40000 \\times 2000}{200 \\times 200000} = 2$ mm"
+  },
+  {
+   "id": "uk4qhe",
+   "q": "Poisson’s ratio is the ratio of",
+   "o": [
+    "longitudinal strain to lateral strain",
+    "lateral strain to longitudinal strain",
+    "shear stress to shear strain",
+    "volumetric strain to longitudinal strain"
+   ],
+   "a": 1,
+   "x": "Poisson’s ratio is the size of the lateral strain divided by the size of the longitudinal strain, within the elastic limit: $\\nu = \\frac{\\varepsilon_{lat}}{\\varepsilon_{long}}$."
+  },
+  {
+   "id": "pl9rn3",
+   "q": "A uniform bar of length $L$ and specific weight $\\gamma$ hangs vertically from its top end. Its elongation due to its own weight is",
+   "o": [
+    "$\\frac{\\gamma L^2}{2E}$",
+    "$\\frac{\\gamma L^2}{E}$",
+    "$\\frac{\\gamma L}{2E}$",
+    "$\\frac{\\gamma L^2}{8E}$"
+   ],
+   "a": 0,
+   "x": "At distance $x$ from the free end, the stress is $\\gamma x$. So $\\delta = \\int_0^L \\frac{\\gamma x}{E} dx = \\frac{\\gamma L^2}{2E}$. This is half the elongation when the same weight acts as a load at the free end."
+  },
+  {
+   "id": "1jjyaiw",
+   "q": "The relation between Young’s modulus $E$, modulus of rigidity $G$ and Poisson’s ratio $\\nu$ is",
+   "o": [
+    "$E = G(1 + 2\\nu)$",
+    "$E = 2G(1 - \\nu)$",
+    "$E = 3G(1 - 2\\nu)$",
+    "$E = 2G(1 + \\nu)$"
+   ],
+   "a": 3,
+   "x": "$E = 2G(1 + \\nu)$. The matching relation for bulk modulus is $E = 3K(1 - 2\\nu)$."
+  },
+  {
+   "id": "10apdfs",
+   "q": "For a material with $E = 200$ GPa and $\\nu = 0.25$, the modulus of rigidity is",
+   "o": [
+    "80 GPa",
+    "100 GPa",
+    "133 GPa",
+    "160 GPa"
+   ],
+   "a": 0,
+   "x": "$G = \\frac{E}{2(1 + \\nu)} = \\frac{200}{2 \\times 1.25} = 80$ GPa"
+  },
+  {
+   "id": "1zt7gp",
+   "q": "A steel bar is held between two rigid supports and heated by 50 °C. If $\\alpha = 12 \\times 10^{-6}$ per °C and $E = 200$ GPa, the stress in the bar is",
+   "o": [
+    "60 MPa, compressive",
+    "120 MPa, tensile",
+    "120 MPa, compressive",
+    "240 MPa, compressive"
+   ],
+   "a": 2,
+   "x": "$\\sigma = \\alpha \\Delta T E = 12 \\times 10^{-6} \\times 50 \\times 200000 = 120$ MPa. The bar tries to expand and the supports stop it, so the stress is compressive."
+  },
+  {
+   "id": "9ryke5",
+   "q": "Strain energy stored per unit volume in a bar under uniaxial stress $\\sigma$, within the elastic limit, is",
+   "o": [
+    "$\\frac{\\sigma^2}{E}$",
+    "$\\frac{\\sigma^2}{2E}$",
+    "$\\frac{\\sigma}{2E}$",
+    "$\\frac{\\sigma E}{2}$"
+   ],
+   "a": 1,
+   "x": "It is the area under the straight part of the stress–strain curve: $u = \\frac{1}{2} \\sigma \\varepsilon = \\frac{\\sigma^2}{2E}$."
+  },
+  {
+   "id": "do7qwn",
+   "q": "A load is applied suddenly, without impact, to a bar. The maximum stress produced, compared with the same load applied gradually, is",
+   "o": [
+    "equal",
+    "one and a half times",
+    "twice",
+    "four times"
+   ],
+   "a": 2,
+   "x": "For a gradual load, work done is $\\frac{1}{2} P \\delta$. For a sudden load it is $P \\delta$. Equating to strain energy gives $\\sigma = \\frac{2P}{A}$, which is twice the gradual value."
+  },
+  {
+   "id": "1d7xdu6",
+   "q": "The total area under the stress–strain curve up to fracture represents",
+   "o": [
+    "resilience",
+    "hardness",
+    "stiffness",
+    "toughness"
+   ],
+   "a": 3,
+   "x": "Toughness is the energy absorbed per unit volume up to fracture. The area only up to the elastic limit gives the modulus of resilience."
+  },
+  {
+   "id": "h93csm",
+   "q": "A circular bar tapers uniformly from diameter $d_1$ to $d_2$ over a length $L$. Its elongation under an axial load $P$ is",
+   "o": [
+    "$\\frac{2PL}{\\pi E d_1 d_2}$",
+    "$\\frac{4PL}{\\pi E d_1 d_2}$",
+    "$\\frac{4PL}{\\pi E (d_1 + d_2)^2}$",
+    "$\\frac{4PL}{\\pi E (d_1^2 + d_2^2)}$"
+   ],
+   "a": 1,
+   "x": "$\\delta = \\frac{4PL}{\\pi E d_1 d_2}$. Check: when $d_1 = d_2 = d$, it becomes $\\frac{4PL}{\\pi d^2 E} = \\frac{PL}{AE}$."
+  },
+  {
+   "id": "1rj3ztt",
+   "q": "If the engineering strain is $e$, the true strain up to the start of necking is",
+   "o": [
+    "$1 + e$",
+    "$e(1 + e)$",
+    "$\\ln(1 + e)$",
+    "$e^2$"
+   ],
+   "a": 2,
+   "x": "$\\varepsilon_t = \\int \\frac{dL}{L} = \\ln \\frac{L}{L_0} = \\ln(1 + e)$"
+  }
+ ]
+}

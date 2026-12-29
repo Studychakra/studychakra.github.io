@@ -1,0 +1,330 @@
+{
+ "id": "sample-odisha-full-1",
+ "questions": [
+  {
+   "id": "10ph85d",
+   "q": "15% of 240 is",
+   "o": [
+    "24",
+    "36",
+    "40",
+    "48"
+   ],
+   "a": 1,
+   "x": "$\\frac{15}{100} \\times 240 = 36$",
+   "t": "Mathematics"
+  },
+  {
+   "id": "19hi5pb",
+   "q": "A train 150 m long passes a pole in 10 seconds. Its speed is",
+   "o": [
+    "54 km/h",
+    "15 km/h",
+    "45 km/h",
+    "60 km/h"
+   ],
+   "a": 0,
+   "x": "Speed $= \\frac{150}{10} = 15$ m/s $= 15 \\times \\frac{18}{5} = 54$ km/h",
+   "t": "Mathematics"
+  },
+  {
+   "id": "1cx7ywf",
+   "q": "The average of the first 10 natural numbers is",
+   "o": [
+    "5",
+    "6",
+    "5.5",
+    "10"
+   ],
+   "a": 2,
+   "x": "Average $= \\frac{n + 1}{2} = \\frac{11}{2} = 5.5$",
+   "t": "Mathematics"
+  },
+  {
+   "id": "3tnxt7",
+   "q": "The simple interest on ₹5,000 at 8% per year for 3 years is",
+   "o": [
+    "₹400",
+    "₹800",
+    "₹1,600",
+    "₹1,200"
+   ],
+   "a": 3,
+   "x": "$SI = \\frac{PRT}{100} = \\frac{5000 \\times 8 \\times 3}{100} = 1200$",
+   "t": "Mathematics"
+  },
+  {
+   "id": "r86cub",
+   "q": "A can finish a work in 12 days and B in 24 days. Working together they finish it in",
+   "o": [
+    "18 days",
+    "8 days",
+    "6 days",
+    "36 days"
+   ],
+   "a": 1,
+   "x": "One day’s work $= \\frac{1}{12} + \\frac{1}{24} = \\frac{3}{24} = \\frac{1}{8}$, so they need 8 days.",
+   "t": "Mathematics"
+  },
+  {
+   "id": "120rd76",
+   "q": "Find the next number: 2, 6, 12, 20, 30, ?",
+   "o": [
+    "36",
+    "40",
+    "42",
+    "48"
+   ],
+   "a": 2,
+   "x": "The differences are 4, 6, 8, 10, so the next difference is 12. Also, each term is n(n + 1): 6 × 7 = 42.",
+   "t": "Reasoning"
+  },
+  {
+   "id": "1wqj3lk",
+   "q": "In a code, CAT is written as DBU. How is DOG written?",
+   "o": [
+    "EPH",
+    "CNF",
+    "EPG",
+    "FQI"
+   ],
+   "a": 0,
+   "x": "Each letter moves one step forward: D to E, O to P, G to H.",
+   "t": "Reasoning"
+  },
+  {
+   "id": "t77a8a",
+   "q": "Find the odd one out: 27, 64, 125, 144",
+   "o": [
+    "27",
+    "64",
+    "125",
+    "144"
+   ],
+   "a": 3,
+   "x": "27, 64 and 125 are cubes of 3, 4 and 5. 144 is the square of 12 and is not a cube.",
+   "t": "Reasoning"
+  },
+  {
+   "id": "1bdhkt8",
+   "q": "Mina walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. Where is she from her starting point?",
+   "o": [
+    "3 km west",
+    "3 km east",
+    "8 km north",
+    "5 km south"
+   ],
+   "a": 1,
+   "x": "North 5 km and south 5 km cancel. The right turn from north is east, so she is 3 km east.",
+   "t": "Reasoning"
+  },
+  {
+   "id": "1s7c1os",
+   "q": "In a row, Ravi is 7th from the left and 12th from the right. How many people are in the row?",
+   "o": [
+    "17",
+    "19",
+    "18",
+    "20"
+   ],
+   "a": 2,
+   "x": "7 + 12 − 1 = 18, because Ravi is counted from both ends.",
+   "t": "Reasoning"
+  },
+  {
+   "id": "4kawel",
+   "q": "Choose the word closest in meaning to “abundant”.",
+   "o": [
+    "plentiful",
+    "rare",
+    "empty",
+    "costly"
+   ],
+   "a": 0,
+   "x": "“Abundant” means present in large quantity, so “plentiful” is the synonym.",
+   "t": "English"
+  },
+  {
+   "id": "16oskeo",
+   "q": "Choose the correct sentence.",
+   "o": [
+    "Neither of the boys have come.",
+    "Neither of the boy has come.",
+    "Neither of the boys are come.",
+    "Neither of the boys has come."
+   ],
+   "a": 3,
+   "x": "“Neither of” takes a plural noun, and in standard exam grammar it takes a singular verb.",
+   "t": "English"
+  },
+  {
+   "id": "fqrsi2",
+   "q": "Choose the opposite of “expand”.",
+   "o": [
+    "extend",
+    "contract",
+    "stretch",
+    "enlarge"
+   ],
+   "a": 1,
+   "x": "To expand is to become larger. To contract is to become smaller.",
+   "t": "English"
+  },
+  {
+   "id": "62ftmu",
+   "q": "Fill in the blank: She is good ___ mathematics.",
+   "o": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "a": 2,
+   "x": "The usual phrase for skill in a subject is “good at”.",
+   "t": "English"
+  },
+  {
+   "id": "vyj3ev",
+   "q": "CPU stands for",
+   "o": [
+    "Central Processing Unit",
+    "Computer Personal Unit",
+    "Central Program Utility",
+    "Control Processing Unit"
+   ],
+   "a": 0,
+   "x": "The CPU carries out the instructions of a program.",
+   "t": "Computer awareness"
+  },
+  {
+   "id": "1npy2dg",
+   "q": "In most Windows programs, the shortcut Ctrl + Z is used to",
+   "o": [
+    "save",
+    "paste",
+    "print",
+    "undo"
+   ],
+   "a": 3,
+   "x": "Ctrl + Z undoes the last action. Ctrl + S saves, Ctrl + V pastes and Ctrl + P prints.",
+   "t": "Computer awareness"
+  },
+  {
+   "id": "18emlhi",
+   "q": "One byte is equal to",
+   "o": [
+    "4 bits",
+    "8 bits",
+    "16 bits",
+    "1024 bits"
+   ],
+   "a": 1,
+   "x": "A group of 8 bits is one byte. A group of 4 bits is called a nibble.",
+   "t": "Computer awareness"
+  },
+  {
+   "id": "17tv3xr",
+   "q": "Fundamental Duties are listed in which Article of the Constitution of India?",
+   "o": [
+    "Article 21",
+    "Article 32",
+    "Article 51A",
+    "Article 370"
+   ],
+   "a": 2,
+   "x": "Article 51A is in Part IVA. It was added by the 42nd Amendment in 1976.",
+   "t": "General studies"
+  },
+  {
+   "id": "102zl2k",
+   "q": "Constitutional status was given to Panchayati Raj institutions by the",
+   "o": [
+    "73rd Amendment",
+    "42nd Amendment",
+    "61st Amendment",
+    "86th Amendment"
+   ],
+   "a": 0,
+   "x": "The 73rd Amendment Act, 1992 added Part IX on panchayats. The 74th Amendment deals with municipalities.",
+   "t": "General studies"
+  },
+  {
+   "id": "7bwayd",
+   "q": "Scurvy is caused by lack of",
+   "o": [
+    "vitamin A",
+    "vitamin B₁",
+    "vitamin D",
+    "vitamin C"
+   ],
+   "a": 3,
+   "x": "Lack of vitamin A causes night blindness, of vitamin B₁ causes beriberi and of vitamin D causes rickets.",
+   "t": "General studies"
+  },
+  {
+   "id": "1ow77cf",
+   "q": "Utkala Dibasa is celebrated on",
+   "o": [
+    "26 January",
+    "1 April",
+    "15 August",
+    "1 November"
+   ],
+   "a": 1,
+   "x": "Odisha became a separate province on 1 April 1936.",
+   "t": "Odisha GK"
+  },
+  {
+   "id": "15zpzt5",
+   "q": "Chandipur, known for its missile test range, is in which district?",
+   "o": [
+    "Ganjam",
+    "Puri",
+    "Balasore",
+    "Koraput"
+   ],
+   "a": 2,
+   "x": "Chandipur is on the coast of Balasore (Baleswar) district.",
+   "t": "Odisha GK"
+  },
+  {
+   "id": "7fqxwt",
+   "q": "The classical dance form that began in Odisha is",
+   "o": [
+    "Odissi",
+    "Kathak",
+    "Kuchipudi",
+    "Manipuri"
+   ],
+   "a": 0,
+   "x": "Odissi is one of the recognised classical dance forms of India. Kuchipudi comes from Andhra Pradesh.",
+   "t": "Odisha GK"
+  },
+  {
+   "id": "a8c4r4",
+   "q": "“ଦିନ” ର ବିପରୀତ ଶବ୍ଦ କଣ?",
+   "o": [
+    "ସକାଳ",
+    "ସନ୍ଧ୍ୟା",
+    "ସମୟ",
+    "ରାତି"
+   ],
+   "a": 3,
+   "x": "“ଦିନ” means day and its opposite is “ରାତି”, night.",
+   "t": "Odia language"
+  },
+  {
+   "id": "dboeuy",
+   "q": "“ଜଳ” ର ସମାନ ଅର୍ଥ ଥିବା ଶବ୍ଦ କେଉଁଟି?",
+   "o": [
+    "ନିଆଁ",
+    "ପାଣି",
+    "ପବନ",
+    "ମାଟି"
+   ],
+   "a": 1,
+   "x": "“ଜଳ” and “ପାଣି” both mean water. The others mean fire, wind and soil.",
+   "t": "Odia language"
+  }
+ ]
+}

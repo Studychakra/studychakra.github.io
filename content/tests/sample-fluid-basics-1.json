@@ -1,0 +1,173 @@
+{
+ "id": "sample-fluid-basics-1",
+ "questions": [
+  {
+   "id": "120k67",
+   "q": "The SI unit of kinematic viscosity is",
+   "o": [
+    "N·s/m$^2$",
+    "m$^2$/s",
+    "kg/(m·s)",
+    "m/s$^2$"
+   ],
+   "a": 1,
+   "x": "$\\nu = \\frac{\\mu}{\\rho}$, and its unit works out to m$^2$/s. The unit N·s/m$^2$ belongs to dynamic viscosity."
+  },
+  {
+   "id": "clyqha",
+   "q": "For laminar flow in a circular pipe, the Darcy friction factor is",
+   "o": [
+    "$\\frac{16}{Re}$",
+    "$\\frac{24}{Re}$",
+    "$\\frac{64}{Re}$",
+    "$\\frac{0.316}{Re^{1/4}}$"
+   ],
+   "a": 2,
+   "x": "The Darcy friction factor is $f = \\frac{64}{Re}$. The Fanning factor is one-fourth of this, $\\frac{16}{Re}$, so always check which one the question asks for."
+  },
+  {
+   "id": "1190gmi",
+   "q": "For flow of a fluid with mean velocity $V$ in a pipe of diameter $D$, the Reynolds number is",
+   "o": [
+    "$\\frac{\\rho V D}{\\mu}$",
+    "$\\frac{\\mu V D}{\\rho}$",
+    "$\\frac{V}{\\sqrt{gD}}$",
+    "$\\frac{\\rho V^2 D}{\\sigma}$"
+   ],
+   "a": 0,
+   "x": "Reynolds number is the ratio of inertia force to viscous force. $\\frac{V}{\\sqrt{gD}}$ is the Froude number and $\\frac{\\rho V^2 D}{\\sigma}$ is the Weber number."
+  },
+  {
+   "id": "1gdk89f",
+   "q": "With Darcy friction factor $f$, the head lost to friction in a pipe is",
+   "o": [
+    "$\\frac{fLV^2}{gD}$",
+    "$\\frac{fLV}{2gD}$",
+    "$\\frac{fDV^2}{2gL}$",
+    "$\\frac{fLV^2}{2gD}$"
+   ],
+   "a": 3,
+   "x": "This is the Darcy–Weisbach equation, $h_f = \\frac{fLV^2}{2gD}$."
+  },
+  {
+   "id": "11wnyki",
+   "q": "In fully developed laminar flow through a circular pipe, the maximum velocity is how many times the mean velocity?",
+   "o": [
+    "1.2",
+    "1.5",
+    "2",
+    "2.5"
+   ],
+   "a": 2,
+   "x": "The velocity profile is a paraboloid, for which $u_{max} = 2\\bar{V}$. The value 1.5 is for laminar flow between parallel plates."
+  },
+  {
+   "id": "1sagca1",
+   "q": "Gauge pressure at a depth of 10 m in still water is ($\\rho = 1000$ kg/m$^3$, $g = 9.81$ m/s$^2$)",
+   "o": [
+    "9.81 kPa",
+    "98.1 kPa",
+    "101.3 kPa",
+    "199.4 kPa"
+   ],
+   "a": 1,
+   "x": "$p = \\rho g h = 1000 \\times 9.81 \\times 10 = 98100$ Pa $= 98.1$ kPa"
+  },
+  {
+   "id": "1e1x3l",
+   "q": "Bernoulli’s equation is a statement of the conservation of",
+   "o": [
+    "mass",
+    "linear momentum",
+    "angular momentum",
+    "energy"
+   ],
+   "a": 3,
+   "x": "For steady, incompressible, frictionless flow along a streamline, $\\frac{p}{\\rho g} + \\frac{V^2}{2g} + z$ is constant. Each term is energy per unit weight."
+  },
+  {
+   "id": "c1367m",
+   "q": "Water flows at 2 m/s in a pipe of 200 mm diameter that narrows to 100 mm. The velocity in the narrow part is",
+   "o": [
+    "8 m/s",
+    "4 m/s",
+    "2 m/s",
+    "16 m/s"
+   ],
+   "a": 0,
+   "x": "$A_1 V_1 = A_2 V_2$, so $V_2 = V_1 \\left(\\frac{d_1}{d_2}\\right)^2 = 2 \\times 2^2 = 8$ m/s"
+  },
+  {
+   "id": "ajsya6",
+   "q": "A floating body is in stable equilibrium when its metacentre is",
+   "o": [
+    "below the centre of gravity",
+    "at the centre of buoyancy",
+    "above the centre of gravity",
+    "at the centre of gravity"
+   ],
+   "a": 2,
+   "x": "When M is above G, the metacentric height is positive and a tilt produces a restoring couple."
+  },
+  {
+   "id": "1nrdmi",
+   "q": "The capillary rise of a liquid with surface tension $\\sigma$ and contact angle $\\theta$ in a glass tube of diameter $d$ is",
+   "o": [
+    "$\\frac{2\\sigma \\cos\\theta}{\\rho g d}$",
+    "$\\frac{4\\sigma \\cos\\theta}{\\rho g d}$",
+    "$\\frac{4\\sigma}{\\rho g d \\cos\\theta}$",
+    "$\\frac{8\\sigma \\cos\\theta}{\\rho g d}$"
+   ],
+   "a": 1,
+   "x": "Upward surface-tension force equals the weight of the raised liquid: $\\sigma \\pi d \\cos\\theta = \\rho g h \\frac{\\pi d^2}{4}$. With radius $r$ in place of $d$, the same result is $\\frac{2\\sigma \\cos\\theta}{\\rho g r}$."
+  },
+  {
+   "id": "khl2tx",
+   "q": "A Pitot tube in a water stream shows a dynamic head of 5 m of water. Taking its coefficient as 1 and $g = 9.81$ m/s$^2$, the velocity is nearly",
+   "o": [
+    "4.95 m/s",
+    "7.0 m/s",
+    "14.0 m/s",
+    "9.9 m/s"
+   ],
+   "a": 3,
+   "x": "$V = \\sqrt{2gh} = \\sqrt{2 \\times 9.81 \\times 5} = 9.9$ m/s"
+  },
+  {
+   "id": "1436u3k",
+   "q": "For a vertical plane surface fully under a liquid, the centre of pressure lies",
+   "o": [
+    "above the centroid",
+    "below the centroid",
+    "at the centroid",
+    "at the free surface"
+   ],
+   "a": 1,
+   "x": "$h^{*} = \\bar{h} + \\frac{I_G}{A\\bar{h}}$. The second term is positive, so the centre of pressure is always below the centroid."
+  },
+  {
+   "id": "2i74od",
+   "q": "Newton’s law of viscosity is written as",
+   "o": [
+    "$\\tau = \\mu \\frac{dy}{du}$",
+    "$\\tau = \\nu \\frac{du}{dy}$",
+    "$\\tau = \\mu \\frac{du}{dy}$",
+    "$\\tau = \\frac{1}{\\mu} \\frac{du}{dy}$"
+   ],
+   "a": 2,
+   "x": "Shear stress is proportional to the velocity gradient. The constant is the dynamic viscosity $\\mu$."
+  },
+  {
+   "id": "1h76auc",
+   "q": "Pipes of lengths $L_1, L_2$ and diameters $D_1, D_2$ are joined in series. For the same friction factor, an equivalent pipe of length $L$ and diameter $D$ satisfies",
+   "o": [
+    "$\\frac{L}{D^5} = \\frac{L_1}{D_1^5} + \\frac{L_2}{D_2^5}$",
+    "$\\frac{L}{D^2} = \\frac{L_1}{D_1^2} + \\frac{L_2}{D_2^2}$",
+    "$\\frac{L}{D} = \\frac{L_1}{D_1} + \\frac{L_2}{D_2}$",
+    "$LD^5 = L_1 D_1^5 + L_2 D_2^5$"
+   ],
+   "a": 0,
+   "x": "This is Dupuit’s equation. Discharge is the same in each pipe and $h_f = \\frac{8fLQ^2}{\\pi^2 g D^5}$, so the losses add up as $\\frac{L}{D^5}$."
+  }
+ ]
+}

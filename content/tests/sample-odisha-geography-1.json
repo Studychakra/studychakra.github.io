@@ -1,0 +1,161 @@
+{
+ "id": "sample-odisha-geography-1",
+ "questions": [
+  {
+   "id": "16wiefj",
+   "q": "The highest mountain peak of Odisha is",
+   "o": [
+    "Mahendragiri",
+    "Deomali",
+    "Malyagiri",
+    "Meghasani"
+   ],
+   "a": 1,
+   "x": "Deomali, in Koraput district, is about 1,672 m high. It is part of the Eastern Ghats.",
+   "t": "Odisha geography"
+  },
+  {
+   "id": "drv22k",
+   "q": "The Hirakud Dam is built across the river",
+   "o": [
+    "Brahmani",
+    "Baitarani",
+    "Mahanadi",
+    "Subarnarekha"
+   ],
+   "a": 2,
+   "x": "The dam stands on the Mahanadi, near Sambalpur. It is known for its very long earthen section.",
+   "t": "Odisha geography"
+  },
+  {
+   "id": "1c0n1xp",
+   "q": "The Mahanadi rises in which present-day state?",
+   "o": [
+    "Chhattisgarh",
+    "Odisha",
+    "Jharkhand",
+    "Madhya Pradesh"
+   ],
+   "a": 0,
+   "x": "It rises near Sihawa in Dhamtari district of Chhattisgarh. It then flows through Odisha to the Bay of Bengal.",
+   "t": "Odisha geography"
+  },
+  {
+   "id": "1yeif7s",
+   "q": "Chilika lagoon spreads over which three districts of Odisha?",
+   "o": [
+    "Puri, Cuttack and Ganjam",
+    "Khordha, Cuttack and Kendrapara",
+    "Ganjam, Gajapati and Puri",
+    "Puri, Khordha and Ganjam"
+   ],
+   "a": 3,
+   "x": "Chilika is a brackish water lagoon. It was named a Ramsar site on 1 October 1981.",
+   "t": "Environment"
+  },
+  {
+   "id": "vxaz02",
+   "q": "Gahirmatha, known for mass nesting of olive ridley turtles, is in which district?",
+   "o": [
+    "Ganjam",
+    "Kendrapara",
+    "Puri",
+    "Balasore"
+   ],
+   "a": 1,
+   "x": "Gahirmatha beach lies beside the Bhitarkanika mangroves in Kendrapara district.",
+   "t": "Environment"
+  },
+  {
+   "id": "q3lbg5",
+   "q": "Bhitarkanika National Park is best known for mangroves and which animal?",
+   "o": [
+    "One-horned rhinoceros",
+    "Asiatic lion",
+    "Saltwater crocodile",
+    "Snow leopard"
+   ],
+   "a": 2,
+   "x": "Bhitarkanika, in Kendrapara district, protects mangrove forest and saltwater (estuarine) crocodiles.",
+   "t": "Environment"
+  },
+  {
+   "id": "1acrriv",
+   "q": "Similipal Tiger Reserve is in which district?",
+   "o": [
+    "Mayurbhanj",
+    "Keonjhar",
+    "Sundargarh",
+    "Angul"
+   ],
+   "a": 0,
+   "x": "Similipal is in Mayurbhanj district in the north of the state. It came under Project Tiger in 1973.",
+   "t": "Environment"
+  },
+  {
+   "id": "18duuvh",
+   "q": "Barehipani waterfall is inside which protected area?",
+   "o": [
+    "Bhitarkanika",
+    "Satkosia",
+    "Nandankanan",
+    "Similipal"
+   ],
+   "a": 3,
+   "x": "Barehipani is one of the tallest waterfalls in India and lies inside Similipal in Mayurbhanj district.",
+   "t": "Odisha geography"
+  },
+  {
+   "id": "8ijiii",
+   "q": "Paradip Port is in which district?",
+   "o": [
+    "Kendrapara",
+    "Jagatsinghpur",
+    "Bhadrak",
+    "Puri"
+   ],
+   "a": 1,
+   "x": "Paradip is a major port on the east coast, in Jagatsinghpur district.",
+   "t": "Odisha geography"
+  },
+  {
+   "id": "1kc2ypw",
+   "q": "Rourkela Steel Plant was set up with technical help from",
+   "o": [
+    "the Soviet Union",
+    "the United Kingdom",
+    "West Germany",
+    "Japan"
+   ],
+   "a": 2,
+   "x": "Rourkela, in Sundargarh district, was built with West German help. Bhilai was built with Soviet help and Durgapur with British help.",
+   "t": "Odisha economy"
+  },
+  {
+   "id": "34ytwk",
+   "q": "The state bird of Odisha is the",
+   "o": [
+    "Indian roller",
+    "peacock",
+    "hill myna",
+    "house sparrow"
+   ],
+   "a": 0,
+   "x": "The Indian roller is the state bird. The state animal is the sambar.",
+   "t": "State symbols"
+  },
+  {
+   "id": "z5apfb",
+   "q": "Nandankanan Zoological Park is near",
+   "o": [
+    "Cuttack",
+    "Rourkela",
+    "Berhampur",
+    "Bhubaneswar"
+   ],
+   "a": 3,
+   "x": "Nandankanan was set up in 1960 near Bhubaneswar and is known for its white tigers.",
+   "t": "Odisha geography"
+  }
+ ]
+}

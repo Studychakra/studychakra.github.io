@@ -1,0 +1,161 @@
+{
+ "id": "sample-odisha-history-1",
+ "questions": [
+  {
+   "id": "19hk4b3",
+   "q": "Odisha became a separate province on",
+   "o": [
+    "15 August 1947",
+    "1 April 1936",
+    "26 January 1950",
+    "1 November 1956"
+   ],
+   "a": 1,
+   "x": "The day is celebrated as Utkala Dibasa, or Odisha Day, every 1 April.",
+   "t": "Modern history"
+  },
+  {
+   "id": "4uqbx5",
+   "q": "The Kalinga War, about 261 BCE, was fought by which Mauryan ruler?",
+   "o": [
+    "Chandragupta Maurya",
+    "Bindusara",
+    "Ashoka",
+    "Brihadratha"
+   ],
+   "a": 2,
+   "x": "The suffering in this war is linked with Ashoka’s turn towards Buddhism and dhamma.",
+   "t": "Ancient history"
+  },
+  {
+   "id": "3kprg0",
+   "q": "The Hathigumpha inscription at Udayagiri is about which king?",
+   "o": [
+    "Kharavela",
+    "Ashoka",
+    "Kapilendra Deva",
+    "Narasimha Deva I"
+   ],
+   "a": 0,
+   "x": "It records the reign of Kharavela of Kalinga. The Udayagiri caves are near Bhubaneswar.",
+   "t": "Ancient history"
+  },
+  {
+   "id": "qihkvt",
+   "q": "The Konark Sun Temple was built in the 13th century by",
+   "o": [
+    "Anantavarman Chodaganga Deva",
+    "Kapilendra Deva",
+    "Prataparudra Deva",
+    "Narasimha Deva I"
+   ],
+   "a": 3,
+   "x": "Narasimha Deva I of the Eastern Ganga dynasty built it about 1250 CE. It became a UNESCO World Heritage Site in 1984.",
+   "t": "Temples"
+  },
+  {
+   "id": "ex12ox",
+   "q": "Construction of the present Jagannath Temple at Puri was started in the 12th century by",
+   "o": [
+    "Kharavela",
+    "Anantavarman Chodaganga Deva",
+    "Mukunda Deva",
+    "Purushottama Deva"
+   ],
+   "a": 1,
+   "x": "Anantavarman Chodaganga Deva was a ruler of the Eastern Ganga dynasty.",
+   "t": "Temples"
+  },
+  {
+   "id": "xcsp7n",
+   "q": "The Paika Rebellion of 1817 was led by",
+   "o": [
+    "Surendra Sai",
+    "Chakhi Khuntia",
+    "Buxi Jagabandhu",
+    "Laxman Naik"
+   ],
+   "a": 2,
+   "x": "Buxi Jagabandhu had been the commander of the forces of the Raja of Khurda.",
+   "t": "Modern history"
+  },
+  {
+   "id": "1wyd2s0",
+   "q": "The Utkal Sammilani, first held in 1903, was founded by",
+   "o": [
+    "Madhusudan Das",
+    "Gopabandhu Das",
+    "Fakir Mohan Senapati",
+    "Harekrushna Mahatab"
+   ],
+   "a": 0,
+   "x": "Madhusudan Das worked for the union of Odia-speaking areas under one administration.",
+   "t": "Modern history"
+  },
+  {
+   "id": "fvcyna",
+   "q": "The novel “Chha Mana Atha Guntha” was written by",
+   "o": [
+    "Gopinath Mohanty",
+    "Radhanath Ray",
+    "Gangadhar Meher",
+    "Fakir Mohan Senapati"
+   ],
+   "a": 3,
+   "x": "The title means “Six Acres and a Third”. The novel deals with land and power in village life under colonial rule.",
+   "t": "Literature"
+  },
+  {
+   "id": "r71d32",
+   "q": "“Bande Utkala Janani”, the state song of Odisha, was written by",
+   "o": [
+    "Madhusudan Rao",
+    "Laxmikanta Mohapatra",
+    "Gopabandhu Das",
+    "Sachidananda Routray"
+   ],
+   "a": 1,
+   "x": "Kantakabi Laxmikanta Mohapatra wrote it in 1912. The state cabinet gave it the status of state anthem in June 2020.",
+   "t": "Literature"
+  },
+  {
+   "id": "1d6f37l",
+   "q": "Who was the first writer in Odia to receive the Jnanpith Award?",
+   "o": [
+    "Sitakant Mahapatra",
+    "Pratibha Ray",
+    "Gopinath Mohanty",
+    "Sachidananda Routray"
+   ],
+   "a": 2,
+   "x": "Gopinath Mohanty received it for the novel “Mati Matala”.",
+   "t": "Literature"
+  },
+  {
+   "id": "1qcn31a",
+   "q": "Silver filigree work, called Tarakasi, is mainly linked with",
+   "o": [
+    "Cuttack",
+    "Sambalpur",
+    "Puri",
+    "Berhampur"
+   ],
+   "a": 0,
+   "x": "Cuttack is known for Tarakasi, in which fine silver wire is shaped into jewellery and decorative pieces.",
+   "t": "Art and craft"
+  },
+  {
+   "id": "1c6wvrg",
+   "q": "Who is known by the title “Utkalmani”?",
+   "o": [
+    "Madhusudan Das",
+    "Biju Patnaik",
+    "Krushna Chandra Gajapati",
+    "Gopabandhu Das"
+   ],
+   "a": 3,
+   "x": "Utkalmani means “jewel of Utkal”. Gopabandhu Das was a social reformer, writer and journalist.",
+   "t": "Modern history"
+  }
+ ]
+}

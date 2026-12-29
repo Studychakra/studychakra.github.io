@@ -1,0 +1,173 @@
+{
+ "id": "sample-thermo-laws-cycles-1",
+ "questions": [
+  {
+   "id": "ha163i",
+   "q": "The zeroth law of thermodynamics is the basis of",
+   "o": [
+    "measurement of temperature",
+    "measurement of work",
+    "the idea of entropy",
+    "the idea of internal energy"
+   ],
+   "a": 0,
+   "x": "If two bodies are each in thermal equilibrium with a third body, they are in thermal equilibrium with each other. This allows a thermometer to compare temperatures."
+  },
+  {
+   "id": "1dlbw6i",
+   "q": "A Carnot engine works between 627 °C and 27 °C. Its efficiency is nearly",
+   "o": [
+    "33.3%",
+    "50%",
+    "66.7%",
+    "95.7%"
+   ],
+   "a": 2,
+   "x": "Use kelvin: $\\eta = 1 - \\frac{T_2}{T_1} = 1 - \\frac{300}{900} = 0.667$. The option 95.7% comes from wrongly using °C."
+  },
+  {
+   "id": "1ge72af",
+   "q": "For a closed system going through a cycle, the first law of thermodynamics gives",
+   "o": [
+    "$\\oint \\delta Q = 0$",
+    "$\\oint \\delta Q = \\oint \\delta W$",
+    "$\\oint \\delta W = 0$",
+    "$\\oint \\frac{\\delta Q}{T} = 0$"
+   ],
+   "a": 1,
+   "x": "Internal energy returns to its starting value after a cycle, so net heat supplied equals net work done."
+  },
+  {
+   "id": "hmwth0",
+   "q": "The air-standard efficiency of an Otto cycle with compression ratio $r$ is",
+   "o": [
+    "$1 - \\frac{1}{r^{\\gamma - 1}}$",
+    "$1 - r^{\\gamma - 1}$",
+    "$1 - \\frac{1}{r^\\gamma}$",
+    "$\\frac{1}{r^{\\gamma - 1}}$"
+   ],
+   "a": 0,
+   "x": "$\\eta = 1 - \\frac{T_4 - T_1}{T_3 - T_2}$, and both compression and expansion give the temperature ratio $r^{\\gamma - 1}$. So $\\eta = 1 - \\frac{1}{r^{\\gamma - 1}}$."
+  },
+  {
+   "id": "mrt8kw",
+   "q": "An Otto cycle has a compression ratio of 8. With $\\gamma = 1.4$, its air-standard efficiency is nearly",
+   "o": [
+    "43.5%",
+    "47.5%",
+    "56.5%",
+    "64.8%"
+   ],
+   "a": 2,
+   "x": "$8^{0.4} = 2.297$, so $\\eta = 1 - \\frac{1}{2.297} = 0.565$, or 56.5%."
+  },
+  {
+   "id": "7s7ig",
+   "q": "A reversed Carnot refrigerator works between $-13$ °C and 27 °C. Its COP is",
+   "o": [
+    "0.87",
+    "1.15",
+    "6.5",
+    "7.5"
+   ],
+   "a": 2,
+   "x": "$COP_R = \\frac{T_L}{T_H - T_L} = \\frac{260}{300 - 260} = 6.5$. The value 7.5 is for the same machine used as a heat pump."
+  },
+  {
+   "id": "v7ku2i",
+   "q": "The entropy of an isolated system during a real, irreversible process",
+   "o": [
+    "decreases",
+    "stays the same",
+    "first falls and then rises",
+    "increases"
+   ],
+   "a": 3,
+   "x": "For an isolated system $\\Delta S \\ge 0$. The equal sign holds only for a reversible process."
+  },
+  {
+   "id": "hqm8ps",
+   "q": "For an ideal gas with gas constant $R$ and $\\gamma = \\frac{c_p}{c_v}$, the specific heat $c_p$ is",
+   "o": [
+    "$\\frac{R}{\\gamma - 1}$",
+    "$\\frac{\\gamma R}{\\gamma - 1}$",
+    "$\\frac{\\gamma - 1}{\\gamma R}$",
+    "$\\gamma R$"
+   ],
+   "a": 1,
+   "x": "$c_p - c_v = R$ and $c_p = \\gamma c_v$. So $c_v = \\frac{R}{\\gamma - 1}$ and $c_p = \\frac{\\gamma R}{\\gamma - 1}$."
+  },
+  {
+   "id": "fgqp6a",
+   "q": "Work done by an ideal gas in a reversible isothermal expansion from $V_1$ to $V_2$ is",
+   "o": [
+    "$p_1 V_1 \\ln \\frac{V_2}{V_1}$",
+    "$p_1 (V_2 - V_1)$",
+    "$\\frac{p_1 V_1 - p_2 V_2}{\\gamma - 1}$",
+    "zero"
+   ],
+   "a": 0,
+   "x": "$W = \\int_{V_1}^{V_2} p \\, dV$ with $p = \\frac{p_1 V_1}{V}$, which gives $W = p_1 V_1 \\ln \\frac{V_2}{V_1}$."
+  },
+  {
+   "id": "1l8rwlr",
+   "q": "During an ideal throttling process, the property that has the same value before and after is",
+   "o": [
+    "pressure",
+    "entropy",
+    "enthalpy",
+    "specific volume"
+   ],
+   "a": 2,
+   "x": "Throttling has no work, negligible heat transfer and negligible change in kinetic energy. The steady-flow energy equation then gives $h_1 = h_2$."
+  },
+  {
+   "id": "2o4dp3",
+   "q": "At the critical point of water, the latent heat of vaporisation is",
+   "o": [
+    "maximum",
+    "2257 kJ/kg",
+    "334 kJ/kg",
+    "zero"
+   ],
+   "a": 3,
+   "x": "At the critical point, the saturated liquid and saturated vapour states become the same, so no latent heat is needed."
+  },
+  {
+   "id": "2x18kv",
+   "q": "For the same compression ratio and the same heat added, the correct order of air-standard efficiency is",
+   "o": [
+    "Diesel > Dual > Otto",
+    "Otto > Dual > Diesel",
+    "Dual > Otto > Diesel",
+    "Otto > Diesel > Dual"
+   ],
+   "a": 1,
+   "x": "With equal compression ratio and equal heat added, the Otto cycle rejects the least heat and the Diesel cycle the most. The dual cycle lies between them."
+  },
+  {
+   "id": "14yfjeu",
+   "q": "A closed system receives 500 kJ of heat and does 200 kJ of work. Its internal energy",
+   "o": [
+    "increases by 300 kJ",
+    "decreases by 300 kJ",
+    "increases by 700 kJ",
+    "stays the same"
+   ],
+   "a": 0,
+   "x": "$\\Delta U = Q - W = 500 - 200 = 300$ kJ, an increase."
+  },
+  {
+   "id": "eyri5v",
+   "q": "The Clausius inequality for any cycle is",
+   "o": [
+    "$\\oint \\frac{\\delta Q}{T} \\ge 0$",
+    "$\\oint \\frac{\\delta W}{T} \\le 0$",
+    "$\\oint \\delta Q \\le 0$",
+    "$\\oint \\frac{\\delta Q}{T} \\le 0$"
+   ],
+   "a": 3,
+   "x": "It is equal to zero for a reversible cycle and less than zero for an irreversible one. A value above zero is impossible."
+  }
+ ]
+}

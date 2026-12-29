@@ -1,0 +1,395 @@
+{
+ "id": "sample-mech-full-1",
+ "questions": [
+  {
+   "id": "18n1t1i",
+   "q": "For a planar mechanism with $n$ links, $j$ lower pairs and $h$ higher pairs, Kutzbach’s equation for mobility is",
+   "o": [
+    "$3(n - 1) - 2j - h$",
+    "$3n - 2j - h$",
+    "$6(n - 1) - 5j - h$",
+    "$3(n - 1) - j - 2h$"
+   ],
+   "a": 0,
+   "x": "Each moving link has 3 degrees of freedom in a plane. A lower pair removes 2 and a higher pair removes 1.",
+   "t": "Theory of Machines"
+  },
+  {
+   "id": "5gjocv",
+   "q": "In a four-bar chain, $s$ and $l$ are the shortest and longest links, and $p$ and $q$ are the other two. Grashof’s condition for at least one link to make a full revolution is",
+   "o": [
+    "$s + p \\ge l + q$",
+    "$s + l \\ge p + q$",
+    "$s + l \\le p + q$",
+    "$l \\le s + p + q$"
+   ],
+   "a": 2,
+   "x": "Grashof’s law: $s + l \\le p + q$. The last option is only the condition for the four links to form a closed chain.",
+   "t": "Theory of Machines"
+  },
+  {
+   "id": "1xbll31",
+   "q": "The height of a simple Watt governor running at 60 rpm is nearly ($g = 9.81$ m/s$^2$)",
+   "o": [
+    "0.10 m",
+    "0.25 m",
+    "0.50 m",
+    "0.90 m"
+   ],
+   "a": 1,
+   "x": "$h = \\frac{g}{\\omega^2}$ with $\\omega = \\frac{2\\pi \\times 60}{60} = 6.283$ rad/s. So $h = \\frac{9.81}{39.48} = 0.248$ m.",
+   "t": "Theory of Machines"
+  },
+  {
+   "id": "1kcl0gp",
+   "q": "The natural frequency, in Hz, of a mass $m$ on a spring of stiffness $k$ is",
+   "o": [
+    "$2\\pi \\sqrt{\\frac{m}{k}}$",
+    "$\\sqrt{\\frac{k}{m}}$",
+    "$\\frac{1}{2\\pi} \\sqrt{\\frac{m}{k}}$",
+    "$\\frac{1}{2\\pi} \\sqrt{\\frac{k}{m}}$"
+   ],
+   "a": 3,
+   "x": "$\\omega_n = \\sqrt{\\frac{k}{m}}$ rad/s and $f_n = \\frac{\\omega_n}{2\\pi}$.",
+   "t": "Theory of Machines"
+  },
+  {
+   "id": "1dbd0ab",
+   "q": "The torque that a solid shaft of diameter $d$ can carry at a maximum shear stress $\\tau$ is",
+   "o": [
+    "$\\frac{\\pi}{32} \\tau d^3$",
+    "$\\frac{\\pi}{16} \\tau d^3$",
+    "$\\frac{\\pi}{64} \\tau d^4$",
+    "$\\frac{\\pi}{16} \\tau d^4$"
+   ],
+   "a": 1,
+   "x": "$T = \\tau \\frac{J}{r}$ with $J = \\frac{\\pi d^4}{32}$ and $r = \\frac{d}{2}$, giving $T = \\frac{\\pi}{16} \\tau d^3$.",
+   "t": "Machine Design"
+  },
+  {
+   "id": "e9ko8x",
+   "q": "The load on a ball bearing is doubled at the same speed. Its life becomes",
+   "o": [
+    "one-half",
+    "one-fourth",
+    "one-eighth",
+    "one-sixteenth"
+   ],
+   "a": 2,
+   "x": "For ball bearings $L_{10} = \\left(\\frac{C}{P}\\right)^3$. Doubling $P$ makes the life $\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$.",
+   "t": "Machine Design"
+  },
+  {
+   "id": "dwmcke",
+   "q": "The theory of failure generally preferred for brittle materials is the",
+   "o": [
+    "maximum principal stress theory",
+    "maximum shear stress theory",
+    "distortion energy theory",
+    "maximum strain energy theory"
+   ],
+   "a": 0,
+   "x": "Brittle materials usually fail by direct tension, so Rankine’s maximum principal stress theory suits them. Distortion energy theory suits ductile materials.",
+   "t": "Machine Design"
+  },
+  {
+   "id": "12gb9e9",
+   "q": "Fourier’s law of heat conduction in one dimension is",
+   "o": [
+    "$q = h(T_s - T_\\infty)$",
+    "$q = \\sigma T^4$",
+    "$q = k \\frac{dx}{dT}$",
+    "$q = -k \\frac{dT}{dx}$"
+   ],
+   "a": 3,
+   "x": "The minus sign shows that heat flows towards falling temperature. The first option is Newton’s law of cooling and the second is the Stefan–Boltzmann law.",
+   "t": "Heat Transfer"
+  },
+  {
+   "id": "omi3ad",
+   "q": "A pipe is covered with insulation of $k = 0.1$ W/(m·K). If the outside heat transfer coefficient is 10 W/(m$^2$·K), the critical radius of insulation is",
+   "o": [
+    "1 mm",
+    "10 mm",
+    "20 mm",
+    "100 mm"
+   ],
+   "a": 1,
+   "x": "For a cylinder $r_c = \\frac{k}{h} = \\frac{0.1}{10} = 0.01$ m $= 10$ mm. For a sphere it would be $\\frac{2k}{h}$.",
+   "t": "Heat Transfer"
+  },
+  {
+   "id": "rpw7z9",
+   "q": "The absolute temperature of a black body is doubled. Its total emissive power becomes",
+   "o": [
+    "2 times",
+    "4 times",
+    "8 times",
+    "16 times"
+   ],
+   "a": 3,
+   "x": "$E_b = \\sigma T^4$, so it becomes $2^4 = 16$ times.",
+   "t": "Heat Transfer"
+  },
+  {
+   "id": "16x6skx",
+   "q": "One tonne of refrigeration is nearly equal to",
+   "o": [
+    "3.5 kW",
+    "1 kW",
+    "4.2 kW",
+    "7.5 kW"
+   ],
+   "a": 0,
+   "x": "One tonne of refrigeration is about 3.517 kW, or about 211 kJ/min.",
+   "t": "Refrigeration and Air Conditioning"
+  },
+  {
+   "id": "ws026l",
+   "q": "In a simple vapour compression cycle, expansion through the capillary tube or expansion valve is taken as",
+   "o": [
+    "isentropic",
+    "isothermal",
+    "isenthalpic",
+    "isochoric"
+   ],
+   "a": 2,
+   "x": "It is a throttling process, so the enthalpy before and after is the same.",
+   "t": "Refrigeration and Air Conditioning"
+  },
+  {
+   "id": "1pjgjh5",
+   "q": "For saturated air, the dry bulb, wet bulb and dew point temperatures are",
+   "o": [
+    "all different",
+    "all equal",
+    "equal only for DBT and WBT",
+    "equal only for WBT and DPT"
+   ],
+   "a": 1,
+   "x": "At 100% relative humidity no more water can evaporate, so DBT = WBT = DPT.",
+   "t": "Refrigeration and Air Conditioning"
+  },
+  {
+   "id": "2k1qj9",
+   "q": "A four-stroke engine completes one working cycle in",
+   "o": [
+    "half a revolution of the crank",
+    "one revolution of the crank",
+    "two revolutions of the crank",
+    "four revolutions of the crank"
+   ],
+   "a": 2,
+   "x": "Four strokes of half a revolution each make two revolutions, or 720° of crank rotation.",
+   "t": "IC Engines"
+  },
+  {
+   "id": "1i3cyn2",
+   "q": "An engine has an indicated power of 50 kW and a brake power of 40 kW. Its mechanical efficiency is",
+   "o": [
+    "80%",
+    "20%",
+    "90%",
+    "125%"
+   ],
+   "a": 0,
+   "x": "$\\eta_m = \\frac{BP}{IP} = \\frac{40}{50} = 0.8$. The remaining 10 kW is friction power.",
+   "t": "IC Engines"
+  },
+  {
+   "id": "sp158j",
+   "q": "Cetane number is used to rate the",
+   "o": [
+    "knock resistance of petrol",
+    "calorific value of a fuel",
+    "viscosity of a lubricating oil",
+    "ignition quality of diesel fuel"
+   ],
+   "a": 3,
+   "x": "A higher cetane number means a shorter ignition delay. Knock resistance of petrol is rated by octane number.",
+   "t": "IC Engines"
+  },
+  {
+   "id": "87745n",
+   "q": "A Pelton wheel is suitable for",
+   "o": [
+    "low head and high discharge",
+    "high head and low discharge",
+    "low head and low discharge",
+    "medium head and medium discharge"
+   ],
+   "a": 1,
+   "x": "The Pelton wheel is a tangential-flow impulse turbine used at high heads. Kaplan turbines suit low head with high discharge.",
+   "t": "Hydraulic Machines"
+  },
+  {
+   "id": "xyjuwf",
+   "q": "The specific speed of a hydraulic turbine is",
+   "o": [
+    "$\\frac{N\\sqrt{P}}{H^{5/4}}$",
+    "$\\frac{N\\sqrt{Q}}{H^{3/4}}$",
+    "$\\frac{N\\sqrt{P}}{H^{3/4}}$",
+    "$\\frac{NP}{H^{5/4}}$"
+   ],
+   "a": 0,
+   "x": "For turbines $N_s = \\frac{N\\sqrt{P}}{H^{5/4}}$. For pumps it is $\\frac{N\\sqrt{Q}}{H^{3/4}}$.",
+   "t": "Hydraulic Machines"
+  },
+  {
+   "id": "1g3o3ko",
+   "q": "To avoid cavitation in a centrifugal pump, the available NPSH should be",
+   "o": [
+    "zero",
+    "less than the required NPSH",
+    "equal to the delivery head",
+    "greater than the required NPSH"
+   ],
+   "a": 3,
+   "x": "If the available NPSH falls below what the pump needs, liquid flashes into vapour at the impeller eye and the bubbles collapse, damaging the impeller.",
+   "t": "Hydraulic Machines"
+  },
+  {
+   "id": "snvcju",
+   "q": "Taylor’s tool life equation is",
+   "o": [
+    "$VT^n = C$",
+    "$V^n T^n = C$",
+    "$\\frac{V}{T^n} = C$",
+    "$V + nT = C$"
+   ],
+   "a": 0,
+   "x": "$V$ is cutting speed, $T$ is tool life and $n$ depends mainly on the tool material. A small rise in speed cuts tool life sharply.",
+   "t": "Manufacturing"
+  },
+  {
+   "id": "5vy4",
+   "q": "By Chvorinov’s rule, the solidification time of a casting is proportional to",
+   "o": [
+    "$\\frac{V}{A}$",
+    "$\\left(\\frac{A}{V}\\right)^2$",
+    "$\\left(\\frac{V}{A}\\right)^2$",
+    "$\\sqrt{\\frac{V}{A}}$"
+   ],
+   "a": 2,
+   "x": "$t = B\\left(\\frac{V}{A}\\right)^2$. A riser must solidify after the casting, so it needs a larger volume-to-area ratio.",
+   "t": "Manufacturing"
+  },
+  {
+   "id": "koua6m",
+   "q": "The welding process that uses a non-consumable tungsten electrode with an inert gas shield is",
+   "o": [
+    "MIG welding",
+    "TIG welding",
+    "submerged arc welding",
+    "electroslag welding"
+   ],
+   "a": 1,
+   "x": "TIG stands for tungsten inert gas. In MIG welding the electrode wire itself melts and becomes filler metal.",
+   "t": "Manufacturing"
+  },
+  {
+   "id": "bw2gkn",
+   "q": "The carbon content of eutectoid steel is nearly",
+   "o": [
+    "0.02%",
+    "2.1%",
+    "4.3%",
+    "0.8%"
+   ],
+   "a": 3,
+   "x": "The eutectoid point is near 0.8% carbon at about 727 °C. Near 4.3% carbon is the eutectic point of cast iron.",
+   "t": "Engineering Materials"
+  },
+  {
+   "id": "1qb5151",
+   "q": "Slow cooling of eutectoid steel from the austenite region produces",
+   "o": [
+    "martensite",
+    "pearlite",
+    "bainite only",
+    "ledeburite"
+   ],
+   "a": 1,
+   "x": "Austenite changes at the eutectoid temperature into pearlite, which has alternate layers of ferrite and cementite. Martensite needs rapid quenching.",
+   "t": "Engineering Materials"
+  },
+  {
+   "id": "1efcq5d",
+   "q": "On a vernier caliper, one main scale division is 1 mm and 50 vernier divisions equal 49 main scale divisions. The least count is",
+   "o": [
+    "0.02 mm",
+    "0.01 mm",
+    "0.05 mm",
+    "0.1 mm"
+   ],
+   "a": 0,
+   "x": "Least count = 1 MSD − 1 VSD $= 1 - \\frac{49}{50} = 0.02$ mm",
+   "t": "Metrology"
+  },
+  {
+   "id": "wxystm",
+   "q": "In the hole basis system of fits, the lower deviation of the hole is",
+   "o": [
+    "positive",
+    "negative",
+    "zero",
+    "equal to the shaft tolerance"
+   ],
+   "a": 2,
+   "x": "The basic hole has fundamental deviation H, so its minimum size equals the basic size.",
+   "t": "Metrology"
+  },
+  {
+   "id": "ybns80",
+   "q": "Annual demand is 1000 units, ordering cost is ₹100 per order and holding cost is ₹5 per unit per year. The economic order quantity is",
+   "o": [
+    "100 units",
+    "141 units",
+    "400 units",
+    "200 units"
+   ],
+   "a": 3,
+   "x": "$EOQ = \\sqrt{\\frac{2DC_o}{C_h}} = \\sqrt{\\frac{2 \\times 1000 \\times 100}{5}} = 200$ units",
+   "t": "Industrial Engineering"
+  },
+  {
+   "id": "3nsfzq",
+   "q": "In PERT, an activity has optimistic, most likely and pessimistic times of 4, 6 and 14 days. Its expected time is",
+   "o": [
+    "6 days",
+    "7 days",
+    "8 days",
+    "9 days"
+   ],
+   "a": 1,
+   "x": "$t_e = \\frac{t_o + 4t_m + t_p}{6} = \\frac{4 + 24 + 14}{6} = 7$ days",
+   "t": "Industrial Engineering"
+  },
+  {
+   "id": "12rcwkp",
+   "q": "Two equal forces $P$ act at a point with an angle of 120° between them. Their resultant is",
+   "o": [
+    "$2P$",
+    "$\\sqrt{2}P$",
+    "$P$",
+    "zero"
+   ],
+   "a": 2,
+   "x": "$R = \\sqrt{P^2 + P^2 + 2P^2 \\cos 120°} = \\sqrt{P^2} = P$",
+   "t": "Engineering Mechanics"
+  },
+  {
+   "id": "tabrvp",
+   "q": "Neglecting air resistance, the horizontal range of a projectile on level ground is maximum when the angle of projection is",
+   "o": [
+    "45°",
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "a": 0,
+   "x": "Range $= \\frac{u^2 \\sin 2\\theta}{g}$. It is maximum when $\\sin 2\\theta = 1$, that is $\\theta = 45°$.",
+   "t": "Engineering Mechanics"
+  }
+ ]
+}
