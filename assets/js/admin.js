@@ -329,7 +329,12 @@ async function publish(msg, btn) {
     live = '<p class="own-msg ok" role="status">Published. GitHub is updating the website, which usually takes 1 to 3 minutes.</p>'; draw(); watch(done.version);
   } catch (z) { msg.innerHTML = `<p class="own-msg" role="alert">${esc(z.message)} Your changes are still waiting here and the website was not changed.</p>`; btn.disabled = false; $$('[data-undo]').forEach(b => b.disabled = false); }
 }
-async function watch(v) { for (let i = 0; i < 60; i++) { await new Promise(r => setTimeout(r, i < 3 ? 3000 : 10000)); try { const c = await (await fetch('content/catalog.json?t=' + Date.now(), { cache: 'no-store' })).json(); if (c.version === v) { live = '<p class="own-msg ok" role="status">Your changes are live. Visitors may need to reload the page once.</p>'; toast('Your changes are live.'); if (tab === 'publish' && !Object.keys(ops).length) draw(); return; } } catch { /* try again */ } } }
+// The top bar was drawn with the old name and notice, so it is redrawn here once the change is live.
+function reframe({ name, notice, noticeUrl }) {
+  if (name) { $$('.brand span,[data-site]').forEach(b => b.textContent = name); document.title = `Owner desk | ${name}`; }
+  $('.notice')?.remove(); if (notice) $('.top')?.insertAdjacentHTML('afterend', `<div class="notice"><div class="wrap">${/^https:/.test(noticeUrl || '') ? `<a href="${esc(noticeUrl)}">${esc(notice)}</a>` : esc(notice)}</div></div>`);
+}
+async function watch(v) { for (let i = 0; i < 60; i++) { await new Promise(r => setTimeout(r, i < 3 ? 3000 : 10000)); try { const c = await (await fetch('content/catalog.json?t=' + Date.now(), { cache: 'no-store' })).json(); if (c.version === v) { reframe(c.site); live = '<p class="own-msg ok" role="status">Your changes are live. Visitors may need to reload the page once.</p>'; toast('Your changes are live.'); if (tab === 'publish' && !Object.keys(ops).length) draw(); return; } } catch { /* try again */ } } }
 
 (async () => {
   try { [base, forms] = await Promise.all(['content/catalog.json', 'content/formulas.json'].map(u => fetch(u, { cache: 'no-cache' }).then(r => r.json()))); } catch { main.innerHTML = '<div class="empty"><b>The website’s content list could not be loaded</b>Check your internet connection and reload the page.</div>'; return; }
