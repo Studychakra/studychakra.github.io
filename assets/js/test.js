@@ -1,0 +1,196 @@
+// The test player: mock tests, daily quiz, wrong answers, spaced revision, mixed quiz and owner preview
+import { $, $$, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast } from './core.js';
+
+const main = $('#main'), mode = params.get('mode') || 'test', id = params.get('id') || '';
+const SECS = [20, 30, 45, 60], L = 'ABCDEF';
+let c, set, run, tick;
+
+const empty = (b, p, href, label) => { main.innerHTML = `<div class="wrap" style="padding-top:26px"><div class="empty"><b>${b}</b>${p}<br><a class="btn" href="${href}">${label}</a></div></div>`; };
+
+// ---------- find the questions ----------
+async function prepare() {
+  const day = store.today();
+  if (mode === 'preview') {
+    const d = JSON.parse(localStorage.getItem('sc.preview') || 'null'); if (!d) return empty('Nothing to preview', 'Open the preview again from the Owner desk.', 'admin.html', 'Go to the Owner desk');
+    return { kind: 'preview', title: d.title, desc: d.desc, marks: d.marks, neg: d.neg, negText: d.negText, secs: d.secs, origin: d.origin, note: d.originNote, qs: d.questions.map(q => toQ(d, q)) };
+  }
+  if (mode === 'daily') {
+    const track = c.sec[params.get('track')] ? params.get('track') : 'mix', done = store.state().daily[day];
+    if (done) return empty('Today’s quiz is done', `You got ${done.right} of ${done.total} right. A new set opens after midnight.`, 'practice.html', 'Keep practising');
+    return { kind: 'daily', title: `Daily quiz, ${fmtDate(day)}`, desc: `10 questions, ${track === 'mix' ? 'from every section' : c.sec[track].name}. The same set for everyone today.`, marks: 1, neg: 0, qs: await dailyQuestions(c, track), day };
+  }
+  if (mode === 'wrong' || mode === 'revise' || mode === 'saved') {
+    const keys = mode === 'wrong' ? store.wrongKeys() : mode === 'revise' ? store.dueKeys() : Object.keys(store.state().marks.q);
+    const { list, gone } = await questionsByKeys(c, keys.slice(0, 200));
+    if (gone.length) { if (mode === 'saved') { gone.forEach(k => delete store.state().marks.q[k]); store.save(); } else store.dropCards(gone); }
+    if (!list.length) return mode === 'wrong' ? empty('No wrong answers waiting', 'When you get a question wrong in any test, it is kept here so you can try it again.', 'tests.html', 'Take a test')
+      : mode === 'revise' ? empty('Nothing is due today', 'Questions you miss or save come back after 1, 3, 7, 15 and 30 days.', 'practice.html', 'Go to practice') : empty('No saved questions', 'Tap the bookmark beside a question in any review to save it.', 'tests.html', 'Take a test');
+    const n = Math.min(list.length, 20);
+    return { kind: mode, title: { wrong: 'Retry wrong answers', revise: 'Revision for today', saved: 'Saved questions' }[mode], desc: list.length > n ? `${n} of ${list.length} questions. Come back for the rest.` : { wrong: 'A question leaves this list once you get it right.', revise: 'Get one right and it returns after a longer gap. Get it wrong and it returns tomorrow.', saved: 'Questions you bookmarked.' }[mode], marks: 1, neg: 0, qs: shuffle(list).slice(0, n), learn: true };
+  }
+  if (mode === 'mix') {
+    const want = (params.get('from') || '').split(',').filter(Boolean), n = Math.min(100, Math.max(5, +params.get('n') || 10)), topic = params.get('topic');
+    let pool = c.tests.filter(t => !want.length || want.includes(`${t.section}/${t.group}`) || want.includes(t.section));
+    pool = shuffle(pool); let use = []; for (const t of pool) { use.push(t); if (!topic && use.length >= 12) break; }
+    const sets = (await Promise.all(use.map(t => loadTest(c, t.id).catch(() => null)))).filter(Boolean);
+    let qs = shuffle(sets.flatMap(t => t.questions.map(q => toQ(t, q)))); if (topic) qs = qs.filter(q => q.topic === topic);
+    if (!qs.length) return empty('No questions found', 'Choose another subject or topic.', 'practice.html', 'Choose again');
+    return { kind: 'mix', title: topic || 'Mixed quiz', desc: qs.length < n ? `Only ${plural(qs.length, 'question')} available for this choice.` : 'Questions picked at random from the subjects you chose.', marks: 1, neg: params.get('neg') === '1' ? .25 : 0, qs: qs.slice(0, n) };
+  }
+  const t = c.tests.find(x => x.id === id); if (!t) return empty('This test is not here any more', 'It may have been replaced or removed.', 'tests.html', 'See all tests');
+  const d = await loadTest(c, id);
+  return { kind: 'test', id, t, title: t.title, desc: t.desc, where: whereName(c, t), marks: t.marks || 1, neg: t.neg || 0, negText: t.negText, secs: t.secs, origin: t.origin, note: t.originNote, badges: badges(t), qs: d.questions.map(q => toQ(t, q)) };
+}
+
+// ---------- start page ----------
+function setup() {
+  const p = store.state().prefs, secs = SECS.includes(set.secs) ? set.secs : p.secs, n = set.qs.length, clock = set.learn ? 'none' : p.clock;
+  const tries = set.id ? store.state().attempts.filter(a => a.id === set.id) : [], old = store.getRun(), same = old && old.href === location.pathname.split('/').pop() + location.search;
+  const radio = (name, v, text, on) => `<label><input type="radio" name="${name}" value="${v}" ${on ? 'checked' : ''}><span>${text}</span></label>`;
+  main.innerHTML = `<div class="wrap setup" style="padding-top:26px"><div><h1 style="font-size:calc(clamp(27px,6vw,38px)*var(--step))">${esc(set.title)}</h1>${set.where ? `<p class="mute" style="margin:8px 0 0">${esc(set.where)}</p>` : ''}${set.badges ? `<p style="margin:10px 0 0">${set.badges}</p>` : ''}${set.desc ? `<p style="margin:10px 0 0;max-width:62ch">${esc(set.desc)}</p>` : ''}</div>
+${same ? `<div class="panel"><h3>You have an unfinished attempt</h3><p style="margin:6px 0 14px">${plural(old.ans.filter(a => a != null).length, 'question')} answered.</p><div class="row"><button class="btn" id="resume">Continue it</button></div></div>` : ''}
+<dl class="facts"><div><dt>Questions</dt><dd>${n}</dd></div><div><dt>Right answer</dt><dd>+${num(set.marks)}</dd></div><div><dt>Wrong answer</dt><dd>${set.neg ? esc(negLabel(set)) : '0'}</dd></div><div><dt>Total marks</dt><dd>${num(n * set.marks)}</dd></div></dl>
+<fieldset class="seg"><legend>How should the clock work?</legend>${radio('clock', 'each', 'For each question', clock === 'each')}${radio('clock', 'total', 'For the whole test', clock === 'total')}${radio('clock', 'none', 'No clock, show answers as I go', clock === 'none')}</fieldset>
+<fieldset class="seg" id="secs"><legend>Seconds for each question</legend>${SECS.map(s => radio('secs', s, s, s === secs)).join('')}</fieldset>
+<p class="hint" id="explain" style="margin:-12px 0 0" role="status"></p>
+<label class="check"><input type="checkbox" id="mixup"><span>Mix the order of the questions</span></label>
+${set.origin && mode !== 'daily' ? `<p class="origin"><b>Source.</b> ${esc(ORIGIN[set.origin] || '')}${set.note ? `: ${esc(set.note)}` : '.'}</p>` : ''}
+<div class="row"><button class="btn" id="go" style="min-width:180px">${same ? 'Start again' : 'Start'}</button><a class="btn line" href="${set.id ? 'tests.html' : 'practice.html'}">Back</a></div>
+${tries.length ? `<div><h3 style="margin-bottom:6px">Your earlier attempts</h3>${tries.slice(-5).reverse().map(a => `<p style="margin:0 0 4px">${fmtDate(a.date)}: <b>${num(a.score)}</b> of ${num(a.max)}, ${a.right} right, ${a.wrong} wrong</p>`).join('')}</div>` : ''}</div>`;
+  const val = k => $(`[name=${k}]:checked`).value;
+  const upd = () => {
+    const k = val('clock'), s = +val('secs'); $('#secs').hidden = k === 'none';
+    $('#explain').textContent = k === 'each' ? `Each question gets ${s} seconds, then the test moves on. You can go back to a question while it has time left. Longest possible time: ${mins(s * n)}.` : k === 'total' ? `You get ${mins(s * n)} for all ${n} questions and can move freely between them, as in a computer-based exam.` : 'You see the answer and explanation straight after each question.';
+  };
+  $$('[name=clock],[name=secs]').forEach(r => r.onchange = upd); upd();
+  $('#go').onclick = () => {
+    p.clock = set.learn ? p.clock : val('clock'); p.secs = +val('secs'); store.save();
+    begin({ clock: val('clock'), secs: +val('secs'), qs: $('#mixup').checked ? shuffle(set.qs) : set.qs });
+  };
+  $('#resume')?.addEventListener('click', () => { run = old; run.at = Date.now(); play(); });
+}
+
+// ---------- playing ----------
+function begin({ clock, secs, qs }) {
+  const n = qs.length;
+  run = { v: 1, kind: set.kind, id: set.id || '', title: set.title, href: location.pathname.split('/').pop() + location.search, day: set.day, marks: set.marks, neg: set.neg, negText: set.negText, clock, secs, qs, i: 0, ans: Array(n).fill(null), seen: Array(n).fill(false), flag: Array(n).fill(false), shown: Array(n).fill(false), left: Array(n).fill(secs), used: Array(n).fill(0), total: secs * n, at: Date.now(), start: Date.now() };
+  keep(); play();
+}
+const isOut = i => run.clock === 'each' && run.left[i] <= 0;
+const keep = () => { if (run && run.kind !== 'preview') store.setRun(run); };
+
+// Adds the real time that passed since the last check, so a slow or sleeping phone cannot cheat the clock
+function spend() {
+  const now = Date.now(), d = Math.max(0, (now - run.at) / 1000); run.at = now;
+  if (run.shown[run.i]) return;
+  const used = run.clock === 'each' ? Math.min(d, run.left[run.i]) : d;
+  run.used[run.i] += used; if (run.clock === 'each') run.left[run.i] -= used; if (run.clock === 'total') run.total = Math.max(0, run.total - d);
+}
+function play() {
+  document.body.classList.add('play'); scrollTo(0, 0);
+  main.innerHTML = `<div class="bar"><div class="wrap"><button class="icon-btn" id="quit" aria-label="Leave the test">${icon('x')}</button><div class="t"><b>${esc(run.title)}</b><small id="pos"></small></div><div class="clock" id="clock" role="timer" hidden></div><button class="btn sm" id="fin">Finish</button></div><div class="strip"><i id="prog"></i></div></div>
+<div class="wrap stage"><section id="q" aria-live="off"></section><aside class="side-pal"><div id="pal1"></div></aside></div>
+<div class="ctl"><div class="wrap"><button class="btn line sm" id="prev" aria-label="Previous question">${icon('prev')}</button><button class="btn line sm" id="flag" aria-pressed="false">${icon('flag')}<span>Mark</span></button><button class="btn line sm pal-btn" id="all">${icon('grid')}<span class="sr">All questions</span></button><span class="grow"></span><button class="btn sm" id="next" style="min-width:112px">Next</button></div></div><div class="sr" id="say" role="status"></div>`;
+  $('#prev').onclick = () => go(nextOpen(-1)); $('#next').onclick = () => run.i === run.qs.length - 1 ? finish() : go(nextOpen(1));
+  $('#flag').onclick = () => { run.flag[run.i] = !run.flag[run.i]; keep(); paint(); };
+  $('#all').onclick = () => { const d = dialog(`<h2>All questions</h2><div class="p"></div>`, { cls: 'sheet' }); $('.p', d).innerHTML = palette(); $('.p', d).onclick = e => { const b = e.target.closest('[data-go]'); if (b) { d.close(); go(+b.dataset.go); } }; };
+  $('#pal1').onclick = e => { const b = e.target.closest('[data-go]'); if (b) go(+b.dataset.go); };
+  $('#fin').onclick = finish;
+  $('#quit').onclick = async () => { if (run.kind === 'preview') { close(); return; } if (await ask('Leave this test?', 'Your answers are kept on this device, so you can continue later.', 'Leave', { no: 'Stay' })) { spend(); keep(); location.href = set?.id || run.id ? 'tests.html' : 'practice.html'; } };
+  if (isOut(run.i)) { const j = run.left.findIndex(x => x > 0); if (j >= 0) run.i = j; }
+  run.at = Date.now(); clearInterval(tick); tick = setInterval(beat, 200); paint(); beat();
+}
+const nextOpen = step => { let j = run.i + step; while (run.clock === 'each' && j >= 0 && j < run.qs.length && isOut(j)) j += step; return Math.max(0, Math.min(run.qs.length - 1, j)); };
+function go(j) { if (j < 0 || j >= run.qs.length) return; if (j !== run.i && isOut(j)) { toast('The time for this question is over.'); return; } spend(); run.i = j; keep(); paint(); scrollTo(0, 0); $('#q h2')?.focus({ preventScroll: true }); }
+let lastSay = -1;
+function beat() {
+  spend();
+  if (run.clock === 'none') return;
+  const each = run.clock === 'each', t = each ? run.left[run.i] : run.total, full = each ? run.secs : run.secs * run.qs.length, s = Math.ceil(t), el = $('#clock');
+  el.hidden = false; el.style.setProperty('--p', Math.max(0, t / full)); el.classList.toggle('low', each ? s <= 5 : s <= 60); el.classList.toggle('long', s > 99); el.textContent = s > 99 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : s;
+  if (s === 5 && lastSay !== run.i && each) { lastSay = run.i; $('#say').textContent = '5 seconds left'; }
+  if (t > 0) return;
+  if (!each) return submit('Time is up. Your test has been submitted.');
+  if (run.seenOut?.[run.i]) return; (run.seenOut ||= {})[run.i] = 1;
+  if (run.left.every(x => x <= 0)) return submit('Time is up for every question. Your test has been submitted.');
+  const j = run.left.findIndex((x, k) => k > run.i && x > 0), rest = run.left.findIndex(x => x > 0);
+  if (j >= 0) go(j); else if (run.ans[rest] == null) go(rest); else { paint(); finish(); }
+}
+function palette() {
+  const r = (i) => run.shown[i] ? (run.ans[i] === run.qs[i].a ? 'r' : 'w') : run.ans[i] != null ? 'ans' : isOut(i) ? 'out' : run.seen[i] ? 'seen' : '';
+  const name = { r: 'right', w: 'wrong', ans: 'answered', out: 'time over', seen: 'not answered', '': 'not opened' };
+  return `<div class="pal">${run.qs.map((_, i) => `<button type="button" data-go="${i}" class="${r(i)} ${i === run.i ? 'cur' : ''} ${run.flag[i] ? 'flag' : ''}" aria-label="Question ${i + 1}, ${name[r(i)]}${run.flag[i] ? ', marked' : ''}">${i + 1}</button>`).join('')}</div>
+<p class="key">${run.clock === 'none' ? '<span><i style="background:var(--good)"></i>Right</span><span><i style="background:var(--bad)"></i>Wrong</span>' : '<span><i style="background:var(--blue)"></i>Answered</span>'}<span><i style="background:var(--haldi-s)"></i>Not answered</span><span><i></i>Not opened</span><span><i style="background:var(--red);border-radius:50%"></i>Marked</span>${run.clock === 'each' ? '<span><i style="border-style:dashed;background:var(--sunk)"></i>Time over</span>' : ''}</p>`;
+}
+function paint() {
+  const i = run.i, q = run.qs[i], n = run.qs.length, shown = run.shown[i], out = isOut(i); run.seen[i] = true;
+  $('#pos').innerHTML = `Question ${i + 1} of ${n}<span>, ${run.ans.filter(a => a != null).length} answered</span>`; $('#prog').style.width = `${(i + 1) / n * 100}%`;
+  $('#q').innerHTML = `<h2 class="qno" tabindex="-1" style="font-size:1em;font-weight:500;font-stretch:100%;outline:0"><b>Question ${i + 1}</b>${q.topic && run.kind !== 'test' ? `<span>${esc(q.topic)}</span>` : ''}${out && !shown ? '<span class="badge bad">Time over</span>' : ''}</h2>
+<div class="qtext" id="qt">${rich(q.q)}</div>${q.img ? `<img class="qimg" src="${esc(q.img)}" alt="Figure for question ${i + 1}">` : ''}
+<div class="opts" role="radiogroup" aria-labelledby="qt">${q.o.map((o, j) => `<button type="button" role="radio" class="opt ${shown ? j === q.a ? 'right' : j === run.ans[i] ? 'wrong' : '' : ''}" aria-checked="${run.ans[i] === j}" data-o="${j}" ${shown || out ? 'disabled' : ''}><span class="k">${L[j]}</span><span>${rich(o)}</span><em>${shown ? j === q.a ? 'Correct answer' : j === run.ans[i] ? 'Your answer' : '' : ''}</em></button>`).join('')}</div>
+${shown ? `<div class="why ${run.ans[i] === q.a ? '' : 'miss'}" role="status"><b>${run.ans[i] === q.a ? 'Right.' : `The answer is ${L[q.a]}.`}</b>${rich(q.x)}</div>` : run.ans[i] != null && !out ? '<button class="linkish" id="clr" style="margin-top:12px">Clear my answer</button>' : ''}`;
+  $('#q .opts').onclick = e => { const b = e.target.closest('.opt'); if (b && !b.disabled) pick(+b.dataset.o); };
+  $('#clr')?.addEventListener('click', () => { run.ans[i] = null; keep(); paint(); });
+  $('#prev').disabled = i === 0; $('#next').textContent = i === n - 1 ? 'Finish' : 'Next'; $('#flag').setAttribute('aria-pressed', run.flag[i]); $('#flag').hidden = run.clock === 'none';
+  $('#pal1').innerHTML = palette(); $('#clock').hidden = run.clock === 'none';
+}
+function pick(j) {
+  if (run.shown[run.i] || isOut(run.i)) return;
+  spend(); run.ans[run.i] = j;
+  if (run.clock === 'none') { run.shown[run.i] = true; const q = run.qs[run.i]; if (run.kind !== 'preview') { store.recordAnswer({ key: q.key, correct: j === q.a, where: `${q.sec}|${q.grp}|${q.topic}` }); store.save(); } }
+  keep(); paint(); $(`[data-o="${j}"]`)?.focus({ preventScroll: true });
+}
+addEventListener('keydown', e => {
+  if (!document.body.classList.contains('play') || !run || run.done || $('dialog[open]') || e.ctrlKey || e.metaKey || e.altKey) return;
+  const k = e.key.toLowerCase(), n = run.qs[run.i].o.length, j = /^[1-6]$/.test(k) ? k - 1 : /^[a-f]$/.test(k) ? L.toLowerCase().indexOf(k) : -1;
+  if (j >= 0 && j < n) pick(j); else if (k === 'arrowright') { if (run.i < run.qs.length - 1) go(nextOpen(1)); } else if (k === 'arrowleft') { if (run.i > 0) go(nextOpen(-1)); } else if (k === 'm' && run.clock !== 'none') $('#flag').click();
+});
+addEventListener('pagehide', () => { if (run && !run.done && document.body.classList.contains('play')) { spend(); keep(); } });
+addEventListener('beforeunload', e => { if (run && !run.done && run.clock !== 'none' && document.body.classList.contains('play') && run.ans.some(a => a != null) && run.kind === 'preview') e.preventDefault(); });
+
+async function finish() {
+  if ($('dialog[open]')) return;
+  const left = run.ans.filter(a => a == null).length, fl = run.flag.filter(Boolean).length;
+  if (run.clock === 'none' && !left) return submit();
+  if (await ask('Finish the test?', `${left ? `${plural(left, 'question')} not answered. ` : 'Every question is answered. '}${fl ? `${plural(fl, 'question')} marked to check again. ` : ''}You will see your score and the explanations.`, 'Finish and see score', { no: 'Go back' }) && !run.done) submit();
+}
+
+// ---------- scoring ----------
+export function score(r) {
+  let right = 0, wrong = 0; r.qs.forEach((q, i) => { if (r.ans[i] == null) return; r.ans[i] === q.a ? right++ : wrong++; });
+  const s = right * r.marks - wrong * r.neg;
+  return { right, wrong, skip: r.qs.length - right - wrong, score: Math.round(s * 100) / 100, max: Math.round(r.qs.length * r.marks * 100) / 100, lost: Math.round(wrong * r.neg * 100) / 100, time: Math.round(r.used.reduce((a, b) => a + b, 0)) };
+}
+function submit(msg) {
+  if (run.done) return; run.done = true; clearInterval(tick); $$('dialog[open]').forEach(d => d.close());
+  const r = score(run), real = run.kind !== 'preview', before = store.streak();
+  if (real) {
+    if (run.clock !== 'none') run.qs.forEach((q, i) => { if (run.ans[i] != null) store.recordAnswer({ key: q.key, correct: run.ans[i] === q.a, where: `${q.sec}|${q.grp}|${q.topic}` }); });
+    if (r.right + r.wrong) store.addAttempt({ id: run.id, kind: run.kind, title: run.title, date: store.today(), ts: Date.now(), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: r.time });
+    if (run.kind === 'daily') store.state().daily[run.day || store.today()] = { right: r.right, total: run.qs.length };
+    store.setRun(null); store.save();
+  }
+  result(r, msg, before);
+}
+function result(r, msg, before) {
+  document.body.classList.remove('play'); scrollTo(0, 0);
+  const acc = r.right + r.wrong ? Math.round(r.right / (r.right + r.wrong) * 100) : 0, n = run.qs.length, now = store.streak(), tp = {};
+  run.qs.forEach((q, i) => { const t = tp[q.topic || 'General'] ||= { n: 0, r: 0, w: 0, u: 0 }; t.n++; t.u += run.used[i]; if (run.ans[i] != null) run.ans[i] === q.a ? t.r++ : t.w++; });
+  const prev = run.id ? store.state().attempts.filter(a => a.id === run.id).slice(-2) : [], diff = prev.length === 2 ? Math.round((prev[1].score - prev[0].score) * 100) / 100 : null;
+  const line = !before.doneToday && now.doneToday ? `Today counts. Your streak is ${plural(now.now, 'day')}.` : !now.doneToday && run.kind !== 'preview' ? `${plural(store.COUNT_FOR_STREAK - now.today, 'more question')} today to keep your streak.` : '';
+  const slow = run.clock !== 'none' ? run.used.map((u, i) => [u, i]).sort((a, b) => b[0] - a[0]).slice(0, 1)[0] : null;
+  main.innerHTML = `<div class="wrap" style="padding-top:26px"><h1 style="font-size:calc(clamp(26px,6vw,36px)*var(--step));margin-bottom:16px">${esc(run.title)}: result</h1>${msg ? `<p><b>${esc(msg)}</b></p>` : ''}
+<section class="result"><div><div class="score">${num(r.score)}<small>of ${num(r.max)}</small></div><p>${r.lost ? `${num(r.right * run.marks)} earned, ${num(r.lost)} lost to negative marking` : `${acc}% of your answers were right`}</p></div>
+<div><div class="mix" role="img" aria-label="${r.right} right, ${r.wrong} wrong, ${r.skip} not answered"><i class="c" style="width:${r.right / n * 100}%"></i><i class="w" style="width:${r.wrong / n * 100}%"></i></div><div class="mixkey"><span><i style="background:#39b98a"></i>${r.right} right</span><span><i style="background:#ff7a68"></i>${r.wrong} wrong</span><span><i style="background:#8c8ab8"></i>${r.skip} not answered</span></div>
+<p style="margin-top:12px">Accuracy ${acc}%. Time ${mins(r.time)}${slow && slow[0] > 1 ? `, longest on question ${slow[1] + 1} (${mins(Math.round(slow[0]))})` : ''}.${diff != null ? ` ${diff > 0 ? `${num(diff)} more than` : diff < 0 ? `${num(-diff)} less than` : 'Same as'} your last attempt.` : ''} ${line}</p></div></section>
+<div class="row" style="margin:20px 0 34px">${r.wrong && run.kind !== 'preview' ? `<button class="btn" id="again">Retry the ${plural(r.wrong, 'wrong answer')} now</button>` : ''}${run.kind === 'preview' ? '<button class="btn" id="cl">Close preview</button>' : run.kind === 'test' ? '<button class="btn line" id="re">Take it again</button>' : '<a class="btn line" href="practice.html">More practice</a>'}${run.kind === 'preview' ? '' : `<button class="btn line" id="sh">${icon('share')}Share</button>`}</div>
+${Object.keys(tp).length > 1 ? `<section style="margin-bottom:34px;max-width:720px"><h2 style="margin-bottom:14px">By topic</h2><ul class="bars">${Object.entries(tp).sort((a, b) => a[1].r / a[1].n - b[1].r / b[1].n).map(([k, t]) => `<li><div class="lbl"><span>${esc(k)}</span><span>${t.r} of ${t.n} right</span></div><div class="trk"><i style="width:${t.r / t.n * 100}%"></i></div></li>`).join('')}</ul></section>` : ''}
+<div class="row between"><h2>Answers and explanations</h2><fieldset class="seg"><legend class="sr">Show</legend>${[['', 'All'], ['wrong', `Wrong ${r.wrong}`], ['skip', `Not answered ${r.skip}`], ['right', `Right ${r.right}`]].map(([v, t]) => `<label><input type="radio" name="f" value="${v}" ${v === '' ? 'checked' : ''}><span>${t}</span></label>`).join('')}</fieldset></div>
+<div id="rev">${run.qs.map((q, i) => reviewCard(c, q, i, run.ans[i], run.clock !== 'none' && run.used[i] >= 1 ? `<span>${mins(Math.round(run.used[i]))}</span>` : '')).join('')}</div><p class="empty" id="none" hidden>No questions in this group.</p></div>`;
+  $$('[name=f]').forEach(x => x.onchange = () => { let k = 0; $$('.rev').forEach(a => { a.hidden = x.value && a.dataset.res !== x.value; k += !a.hidden; }); $('#none').hidden = !!k; });
+  $('#re')?.addEventListener('click', () => { setup(); scrollTo(0, 0); }); $('#cl')?.addEventListener('click', () => close());
+  $('#sh')?.addEventListener('click', () => share(run.title, `I scored ${num(r.score)} of ${num(r.max)} in “${run.title}”. Try it free:`, run.kind === 'test' ? location.href : new URL('index.html', location.href).href));
+  $('#again')?.addEventListener('click', () => { const qs = run.qs.filter((q, i) => run.ans[i] != null && run.ans[i] !== q.a), t = run.title; set = { ...set, id: '', kind: 'wrong', title: `Wrong answers: ${t.replace(/^Wrong answers: /, '')}`, neg: 0, marks: 1 }; begin({ clock: 'none', secs: 45, qs }); run.href = 'test.html?mode=wrong'; keep(); });
+}
+
+catalog().then(async x => { c = x; set = await prepare(); if (set) { document.title = `${set.title} | ${c.site.name}`; setup(); } }).catch(e => { console.warn(e); main.innerHTML = '<div class="wrap" id="er" style="padding-top:26px"></div>'; failed($('#er')); });

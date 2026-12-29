@@ -1,0 +1,28 @@
+import { $, $$, params, esc, rich, plain, icon, markBtn, shuffle, plural, store, failed, url } from './core.js';
+
+const app = $('#app');
+fetch('content/formulas.json', { cache: 'no-cache' }).then(r => r.json()).then(({ items }) => {
+  const groups = [...new Set(items.map(f => f.g))];
+  let q = params.get('q') || '', g = params.get('g') || '', cards = params.has('cards');
+  const pick = () => { const w = q.toLowerCase().split(/\s+/).filter(Boolean); return items.filter(f => (!g || f.g === g) && w.every(x => `${f.t} ${f.g} ${plain(f.n)}`.toLowerCase().includes(x))); };
+  const shell = () => {
+    app.innerHTML = `<div class="filters"><div class="row"><fieldset class="seg"><legend class="sr">View</legend><label><input type="radio" name="v" value="" ${cards ? '' : 'checked'}><span>List</span></label><label><input type="radio" name="v" value="1" ${cards ? 'checked' : ''}><span>Flash cards</span></label></fieldset></div>
+<div class="two" style="grid-template-columns:1fr 1fr">${cards ? '' : `<div class="search">${icon('search')}<input type="search" id="q" value="${esc(q)}" placeholder="Search formulas" aria-label="Search formulas"></div>`}<select id="g" aria-label="Subject"><option value="">Every subject</option>${groups.map(x => `<option ${x === g ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></div></div><div id="out"></div>`;
+    $$('[name=v]').forEach(r => r.onchange = () => { cards = !!r.value; shell(); });
+    $('#g').onchange = e => { g = e.target.value; body(); }; $('#q')?.addEventListener('input', e => { q = e.target.value; body(); }); body();
+  };
+  const body = () => { history.replaceState(null, '', url('formulas.html', { g, cards: cards ? 1 : '' })); cards ? deck() : list(); };
+  const list = () => { const r = pick(); $('#out').innerHTML = `<p class="mute" role="status">${plural(r.length, 'formula')}</p><div class="formulas">${r.map(f => `<article class="fcard"><h3>${esc(f.t)}</h3>${markBtn('f', f.id, f.t)}<div class="fbig">${rich(`$${f.f}$`)}</div><p>${rich(f.n)}</p></article>`).join('')}</div>${r.length ? '' : '<div class="empty"><b>No formula matches</b>Try another word or subject.</div>'}`; };
+  const deck = () => {
+    q = ''; let d = shuffle(pick()), i = 0, open = false, known = 0, again = [];
+    const show = () => {
+      const f = d[i];
+      if (!f) { $('#out').innerHTML = `<div class="flip" style="cursor:default"><h3>${known} of ${d.length} recalled</h3><div class="row" style="justify-content:center">${again.length ? '<button class="btn" id="ag">Go through the ones you missed</button>' : ''}<button class="btn line" id="nw">Shuffle all again</button></div></div>`; $('#ag')?.addEventListener('click', () => { d = shuffle(again); i = known = 0; again = []; open = false; show(); }); $('#nw').onclick = deck; return; }
+      $('#out').innerHTML = `<p class="mute">Card ${i + 1} of ${d.length}</p><button class="flip" id="fl"><span class="mute">${esc(f.g)}</span><h3>${esc(f.t)}</h3>${open ? `<span class="fbig" style="max-width:100%">${rich(`$${f.f}$`)}</span><span>${rich(f.n)}</span>` : '<span class="mute">Say or write the formula, then tap to check</span>'}</button><div class="row" style="margin-top:14px">${open ? '<button class="btn" id="y">I knew it</button><button class="btn line" id="n">Not yet</button>' : '<button class="btn" id="s">Show the formula</button>'}</div>`;
+      const flip = () => { open = true; show(); }; $('#fl').onclick = open ? null : flip; $('#s')?.addEventListener('click', flip);
+      $('#y')?.addEventListener('click', () => { known++; i++; open = false; show(); }); $('#n')?.addEventListener('click', () => { again.push(f); i++; open = false; show(); });
+    };
+    show();
+  };
+  shell();
+}).catch(() => failed(app));
