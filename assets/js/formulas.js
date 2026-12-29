@@ -1,7 +1,9 @@
-import { $, $$, params, esc, rich, plain, icon, markBtn, shuffle, plural, store, failed, url } from './core.js';
+import { $, $$, params, esc, rich, plain, icon, markBtn, shuffle, plural, store, failed, url, catalog, lockBox } from './core.js';
 
 const app = $('#app');
-fetch('content/formulas.json', { cache: 'no-cache' }).then(r => r.json()).then(({ items }) => {
+Promise.all([fetch('content/formulas.json', { cache: 'no-cache' }).then(r => r.json()), catalog()]).then(([{ items }, c]) => {
+  const el = document.createElement('div'); app.before(el); lockBox(c, el);
+  if (c.formulas.length) { const all = [...items, ...c.formulas]; items = [...new Set(all.map(f => f.g))].flatMap(g => all.filter(f => f.g === g)); }   // keeps each subject together
   const groups = [...new Set(items.map(f => f.g))];
   let q = params.get('q') || '', g = params.get('g') || '', cards = params.has('cards');
   const pick = () => { const w = q.toLowerCase().split(/\s+/).filter(Boolean); return items.filter(f => (!g || f.g === g) && w.every(x => `${f.t} ${f.g} ${plain(f.n)}`.toLowerCase().includes(x))); };

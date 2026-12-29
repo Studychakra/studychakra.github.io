@@ -4,7 +4,7 @@ const app = $('#app');
 (async () => {
   const c = await catalog(), m = store.state().marks, by = o => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k]) => k);
   const T = by(m.t).map(i => c.tests.find(t => t.id === i)).filter(Boolean), M = by(m.m).map(i => c.materials.find(t => t.id === i)).filter(Boolean), keys = by(m.q);
-  const F = by(m.f).length ? (await fetch('content/formulas.json').then(r => r.json()).catch(() => ({ items: [] }))).items.filter(f => m.f[f.id]) : [];
+  const F = by(m.f).length ? [...(await fetch('content/formulas.json').then(r => r.json()).catch(() => ({ items: [] }))).items, ...c.formulas].filter(f => m.f[f.id]) : [];
   const { list } = await questionsByKeys(c, keys.slice(0, 100));
   const last = Object.entries(store.state().pdf).sort((a, b) => b[1].at - a[1].at).map(([i, p]) => [c.materials.find(x => x.id === i), p]).filter(([x, p]) => x && p.page < p.of).slice(0, 3);
   app.innerHTML = (last.length ? `<h2>Continue reading</h2><div class="todo" style="margin-bottom:34px">${last.map(([x, p]) => `<a href="read.html?id=${encodeURIComponent(x.id)}"><span class="num">${p.page}</span><span><b>${esc(x.title)}</b><small>Page ${p.page} of ${p.of}</small></span></a>`).join('')}</div>` : '') +

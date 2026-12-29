@@ -184,6 +184,12 @@ dialog { border: 0; border-radius: 20px; background: var(--card); color: var(--i
 /* Formula page */
 .formulas { display: grid; gap: 14px } .formulas .fcard { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-content: start } .formulas .fbig { grid-column: 1 / -1; font-size: calc(22px * var(--step)) } .formulas p { grid-column: 1 / -1; margin: 0; color: var(--ink2) }
 .flip { min-height: 290px; display: grid; place-items: center; text-align: center; align-content: center; gap: 14px; width: 100%; border: 2px solid var(--line); border-radius: 20px; background: var(--card); padding: 26px 18px; cursor: pointer } .flip h3 { font-size: calc(25px * var(--step)) }
+/* Long formulas and rules in words move to a new line between their parts */
+.fbig .m-txt { white-space: pre-wrap } .fbig .m-frac .m-txt { white-space: pre } .fbig .m-quad { display: inline; white-space: normal; word-spacing: .9em }
+/* Content behind a password */
+.lockbox { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; border: 2px solid var(--line2); border-radius: var(--r); background: var(--card); padding: 14px 18px; margin: 0 0 22px } #locks .lockbox { margin: 18px 0 0 }
+.lockbox > svg.i { width: 28px; height: 28px; flex: none; color: var(--blue) } .lockbox > div { flex: 1 1 200px } .lockbox b { display: block; line-height: 1.3 } .lockbox span { color: var(--ink2); font-size: calc(15.5px * var(--step)) }
+.badge svg.i { width: 1em; height: 1em; vertical-align: -.1em; margin-right: 4px } .lock-msg { background: var(--bad-s); color: var(--bad); border-radius: 10px; padding: 10px 14px; font-weight: 600 }
 
 .prose { max-width: 68ch } .prose h2 { margin: 34px 0 10px } .prose h3 { margin: 24px 0 6px } .prose li { margin-bottom: 7px } .prose pre, pre.fmt { background: var(--sunk); border-radius: 12px; padding: 14px 16px; overflow-x: auto; font: 15px/1.6 ui-monospace, Consolas, monospace; white-space: pre }
 .load { padding: 40px 0; color: var(--ink2) }

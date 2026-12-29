@@ -1,5 +1,6 @@
 import { esc, rich, plain } from './math.js';
 import * as store from './store.js';
+import { addLocked, readJSON, openLock, closeLock, shut } from './lock.js';
 export { esc, rich, plain, store };
 
 export const $ = (s, r = document) => r.querySelector(s);
@@ -22,7 +23,7 @@ export const icon = (n, c = '') => `<svg class="i ${c}" viewBox="0 0 24 24" aria
 // ---------- content ----------
 let cat;
 export function catalog() {
-  return cat ||= fetch('content/catalog.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(prep);
+  return cat ||= fetch('content/catalog.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(prep).then(addLocked);
 }
 export function prep(c) {
   c.materials ||= []; c.tests ||= []; c.sections ||= []; c.site ||= {};
@@ -33,7 +34,7 @@ const cache = {};
 export function loadTest(c, id) {
   const t = c.tests.find(x => x.id === id);
   if (!t) return Promise.reject(new Error('missing'));
-  return cache[id] ||= fetch(t.file + (t.rev ? `?v=${t.rev}` : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => ({ ...t, questions: d.questions }));
+  return cache[id] ||= (t.lockKey ? readJSON(t) : fetch(t.file + (t.rev ? `?v=${t.rev}` : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })).then(d => ({ ...t, questions: d.questions }));
 }
 // Question key = "test id:question id". It stays the same when the owner corrects a question.
 export function toQ(test, q) { return { key: `${test.id}:${q.id}`, q: q.q, o: q.o, a: q.a, x: q.x || '', img: q.img || '', topic: q.t || test.topic || '', sec: test.section, grp: test.group, from: test.title, sample: test.sample, origin: test.origin }; }
@@ -43,7 +44,7 @@ export async function questionsByKeys(c, keys) {
   const out = [], gone = [];
   for (const k of keys) {
     const i = k.indexOf(':'), t = loaded[k.slice(0, i)], q = t?.questions.find(x => x.id === k.slice(i + 1));
-    if (q) out.push(toQ(t, q)); else if (!need.includes(k.slice(0, i)) || t) gone.push(k);
+    if (q) out.push(toQ(t, q)); else if (need.includes(k.slice(0, i)) ? t : !shut(c).length) gone.push(k);   // a locked test is not gone, so its questions are kept
   }
   return { list: out, gone };
 }
@@ -55,7 +56,7 @@ export function rng(seed) { let h = 2166136261; for (const ch of seed) { h ^= ch
 export function shuffle(a, r = Math.random) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 export async function dailyQuestions(c, track, day = store.today(), n = 10) {
   const r = rng(day + '|' + track);
-  const pool = shuffle(c.tests.filter(t => t.daily !== false && t.count && (track === 'mix' || t.section === track)), r);
+  const pool = shuffle(c.tests.filter(t => t.daily !== false && !t.lock && t.count && (track === 'mix' || t.section === track)), r);
   let pick = [];
   if (track === 'mix') { const seen = new Set(); for (const t of pool) if (!seen.has(t.section)) { seen.add(t.section); pick.push(t); } }
   for (const t of pool) if (!pick.includes(t) && pick.length < 4) pick.push(t);
@@ -78,7 +79,7 @@ export const ORIGIN = { original: 'Original practice questions, not from an offi
 export const ORIGIN_SHORT = { memory: 'Memory based', official: 'Previous year' };
 
 export function badges(x) {
-  return [isNew(x) && '<span class="badge new">New</span>', x.sample && '<span class="badge sample">Sample</span>', ORIGIN_SHORT[x.origin] && `<span class="badge">${ORIGIN_SHORT[x.origin]}</span>`].filter(Boolean).join('');
+  return [x.lock && `<span class="badge">${icon('lock')}${esc(x.lock)}</span>`, isNew(x) && '<span class="badge new">New</span>', x.sample && '<span class="badge sample">Sample</span>', ORIGIN_SHORT[x.origin] && `<span class="badge">${ORIGIN_SHORT[x.origin]}</span>`].filter(Boolean).join('');
 }
 export function markBtn(kind, id, label) {
   const on = store.isMarked(kind, id);
@@ -88,7 +89,7 @@ export function materialItem(c, m) {
   const tone = c.sec[m.section]?.tone || 'blue', ext = m.url && !m.file, open = ext ? m.url : url('read.html', { id: m.id });
   return `<li class="item" data-tone="${tone}"><span class="spine">${icon('pdf')}</span>
 <div><h3><a href="${esc(open)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(m.title)}</a></h3></div>
-<div class="acts">${m.file ? `<a class="icon-btn" href="${esc(m.file)}" download="${esc(fileName(m))}" aria-label="Download ${esc(m.title)}" title="Download">${icon('down')}</a>` : ''}${markBtn('m', m.id, m.title)}</div>
+<div class="acts">${m.file && !m.lock ? `<a class="icon-btn" href="${esc(m.file)}" download="${esc(fileName(m))}" aria-label="Download ${esc(m.title)}" title="Download">${icon('down')}</a>` : ''}${markBtn('m', m.id, m.title)}</div>
 <div class="meta"><span>${esc(m.kind || 'Notes')}</span><span>${esc(whereName(c, m))}</span>${m.pages ? `<span>${plural(m.pages, 'page')}</span>` : ''}${m.size ? `<span>${fmtSize(m.size)}</span>` : ''}${m.lang && m.lang !== 'English' ? `<span>${esc(m.lang)}</span>` : ''}<span>${ext ? 'Opens another website' : `Added ${fmtDate(m.added)}`}</span><span class="badges">${badges(m)}</span></div></li>`;
 }
 export const fileName = m => m.title.replace(/[^\w\u0B00-\u0B7F ()-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
@@ -121,6 +122,34 @@ export const ask = (title, body, yes, { no = 'Cancel', danger } = {}) => new Pro
   const d = dialog(`<h2>${esc(title)}</h2><p>${body}</p><div class="row"><button class="btn ${danger ? 'red' : ''}" data-yes>${esc(yes)}</button><button class="btn line" data-close>${esc(no)}</button></div>`, { onclose: v => ok(v === 'y') });
   $('[data-yes]', d).onclick = () => d.close('y');
 });
+
+// ---------- content behind a password ----------
+export function lockBox(c, el, { opened = false } = {}) {
+  const list = (c.locks || []).filter(l => opened || !l.open); if (!el || !list.length) return;
+  el.innerHTML = list.map((l, i) => `<div class="lockbox">${icon('lock')}<div><b>${esc(l.name)}</b><span>${l.open ? 'Open on this device.' : l.offline ? 'Could not be loaded. Check your internet connection and reload the page.' : 'Tests, formulas and notes behind a password.'}</span></div>${l.offline ? '' : `<button class="btn sm ${l.open ? 'line' : ''}" data-lock="${i}">${l.open ? 'Lock again' : 'Enter password'}</button>`}</div>`).join('');
+  $$('[data-lock]', el).forEach(b => b.onclick = async () => {
+    const l = list[b.dataset.lock];
+    if (!l.open) return unlock(l);
+    if (await ask(`Lock ${l.name} on this device?`, 'You will need the password to open it again. Your scores and saved items stay here.', 'Lock it')) { closeLock(l); location.reload(); }
+  });
+}
+export function unlock(l) {
+  const d = dialog(`<h2>Open ${esc(l.name)}</h2><form><label class="field"><span>Password</span><input type="password" name="p" required autocomplete="off" autocapitalize="none" spellcheck="false"></label><label class="check"><input type="checkbox" name="show"><span>Show the password</span></label><p class="lock-msg" role="alert" hidden></p><div class="row"><button class="btn">Open</button><button type="button" class="btn line" data-close>Cancel</button></div><small class="hint">It stays open on this device until you lock it again.</small></form>`);
+  const f = $('form', d), b = $('.btn', f), msg = $('.lock-msg', f), p = f.elements.p; p.focus();
+  f.elements.show.onchange = e => { p.type = e.target.checked ? 'text' : 'password'; };
+  f.onsubmit = async e => {
+    e.preventDefault(); b.disabled = true; b.textContent = 'Checking…'; msg.hidden = true;
+    let say = 'That password is not right. Check it and try again.';
+    try { if (await openLock(l, p.value)) return location.reload(); } catch (z) { say = z.name === 'Error' ? z.message : 'This browser cannot open locked content. Update it, or use another browser.'; }
+    msg.textContent = say; msg.hidden = false; b.disabled = false; b.textContent = 'Open'; p.focus(); p.select();
+  };
+}
+// A link to a locked test or PDF shows the lock, not "not here any more"
+export function lockGate(c, el) {
+  if (!shut(c).length) return false;
+  el.innerHTML = '<div class="wrap" style="padding-top:26px"><div class="empty"><b>This may be locked content</b>Enter the password to open it. If it still does not open, it may have been removed.</div><div data-locks style="margin-top:16px"></div></div>';
+  lockBox(c, $('[data-locks]', el)); return true;
+}
 
 export async function share(title, text, link = location.href) {
   if (navigator.share) { try { await navigator.share({ title, text, url: link }); } catch { /* closed by the visitor */ } return; }
@@ -168,7 +197,7 @@ export function searchBox() {
     const words = inp.value.toLowerCase().split(/\s+/).filter(Boolean);
     if (!words.length) { res.innerHTML = '<p class="mute">Type a subject, topic, exam or title.</p>'; return; }
     try {
-      const c = await catalog(), f = (await F).items, hit = s => words.every(w => s.toLowerCase().includes(w));
+      const c = await catalog(), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
       const T = c.tests.filter(t => hit(hay(c, t))), M = c.materials.filter(m => hit(hay(c, m))), Q = f.filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8);
       res.innerHTML = (T.length + M.length + Q.length ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +

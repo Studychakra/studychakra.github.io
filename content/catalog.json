@@ -1,5 +1,5 @@
 {
- "version": "my8t1a20",
+ "version": "my8zs5xj",
  "updated": "2026-12-29",
  "site": {
   "name": "Study Chakra",
@@ -475,6 +475,17 @@
    "type": "full",
    "seq": 8,
    "desc": "Mathematics, reasoning, English, computer, general studies, Odisha GK and basic Odia. This does not follow the pattern of any one exam."
+  }
+ ],
+ "locks": [
+  {
+   "id": "mech-study",
+   "name": "Mech Study",
+   "index": "content/locked/mech-study/a324ca9ba3a57a5f.enc",
+   "salt": "mcjyrpNjvZETOmc4mxEJBw==",
+   "rounds": 600000,
+   "iv": "576DSPrK0LOZBczp",
+   "key": "wSzdKaUvcmLhP3TN5Zw3R384oI+Q0xVA9TtJxhJ/ci6gnR+yPqawwhxZaw8TRp95"
   }
  ]
 }

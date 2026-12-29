@@ -1,4 +1,4 @@
-import { $, catalog, params, url, icon, esc, plural, failed, materialItem, testItem } from './core.js';
+import { $, catalog, params, url, icon, esc, plural, failed, materialItem, testItem, lockBox } from './core.js';
 import { wheel, gear } from './wheel.js';
 
 const main = $('#main');
@@ -28,5 +28,6 @@ ${no.length ? `<p class="mute">Topics to come: ${no.map(x => esc(x.t)).join(', '
   main.before(top); main.style.paddingTop = '0'; main.dataset.tone = s.tone;
   main.innerHTML = `${[...groups].sort((a, b) => !!b.any - !!a.any).map(row).join('')}
 ${newest.length ? `<section class="sect"><h2>Newly added here</h2><ul class="items cols">${newest.map(([k, x]) => k === 't' ? testItem(c, x) : materialItem(c, x)).join('')}</ul></section>` : ''}`;
+  const lk = document.createElement('div'); main.prepend(lk); lockBox(c, lk);
   if (open) $('#g-' + CSS.escape(open))?.scrollIntoView();
 }).catch(() => failed(main));

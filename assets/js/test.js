@@ -1,5 +1,5 @@
 // The test player: mock tests, daily quiz, wrong answers, spaced revision, mixed quiz and owner preview
-import { $, $$, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast } from './core.js';
+import { $, $$, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast, lockGate } from './core.js';
 
 const main = $('#main'), mode = params.get('mode') || 'test', id = params.get('id') || '';
 const SECS = [20, 30, 45, 60], L = 'ABCDEF';
@@ -37,7 +37,7 @@ async function prepare() {
     if (!qs.length) return empty('No questions found', 'Choose another subject or topic.', 'practice.html', 'Choose again');
     return { kind: 'mix', title: topic || 'Mixed quiz', desc: qs.length < n ? `Only ${plural(qs.length, 'question')} available for this choice.` : 'Questions picked at random from the subjects you chose.', marks: 1, neg: params.get('neg') === '1' ? .25 : 0, qs: qs.slice(0, n) };
   }
-  const t = c.tests.find(x => x.id === id); if (!t) return empty('This test is not here any more', 'It may have been replaced or removed.', 'tests.html', 'See all tests');
+  const t = c.tests.find(x => x.id === id); if (!t && lockGate(c, main)) return; if (!t) return empty('This test is not here any more', 'It may have been replaced or removed.', 'tests.html', 'See all tests');
   const d = await loadTest(c, id);
   return { kind: 'test', id, t, title: t.title, desc: t.desc, where: whereName(c, t), marks: t.marks || 1, neg: t.neg || 0, negText: t.negText, secs: t.secs, origin: t.origin, note: t.originNote, badges: badges(t), qs: d.questions.map(q => toQ(t, q)) };
 }

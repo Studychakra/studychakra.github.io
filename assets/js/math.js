@@ -177,7 +177,7 @@ class Parser {
       return { h: `<span class="m-txt">${c.endsWith('bf') ? `<b>${esc(r)}</b>` : esc(r)}</span>`, s: r };
     }
     if (ACC[c]) { const r = this.arg(); return { h: `<span class="${ACC[c]}">${r.h}</span>`, s: r.s + ACC_TXT[c] }; }
-    if (c === 'quad' || c === 'qquad') return { h: '<span class="m-quad"></span>', s: ' ' };
+    if (c === 'quad' || c === 'qquad') return { h: '<span class="m-quad"> </span>', s: ' ' };
     if (c === 'left') {
       this.skipSp();
       const o = this.k[this.i++]?.v ?? '';

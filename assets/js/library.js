@@ -1,5 +1,5 @@
 // Study material and Mock tests share this page: search, filters and sorting
-import { $, $$, catalog, params, url, icon, esc, plural, materialItem, testItem, hay, isNew, failed, store } from './core.js';
+import { $, $$, catalog, params, url, icon, esc, plural, materialItem, testItem, hay, isNew, failed, store, lockBox } from './core.js';
 
 const TESTS = document.body.dataset.page === 'tests', app = $('#app');
 const F = { q: params.get('q') || '', s: params.get('s') || '', g: params.get('g') || '', t: params.get('t') || '', k: params.get('k') || '', sort: params.get('sort') || 'new', fresh: params.get('fresh') || '' };
@@ -46,4 +46,4 @@ function draw(c) {
   list();
 }
 const nameOf = (c, sg) => { const [s, g] = sg.split('/'); return c.sec[s]?.groups.find(x => x.id === g)?.name || g; };
-catalog().then(draw).catch(() => failed(app));
+catalog().then(c => { draw(c); const el = document.createElement('div'); app.before(el); lockBox(c, el); }).catch(() => failed(app));
