@@ -1,6 +1,6 @@
 import { esc, rich, plain } from './math.js';
 import * as store from './store.js';
-import { addLocked, readJSON, openLock, closeLock, shut } from './lock.js';
+import { addLocked, readJSON, openLock, closeLock, shut, hasKey } from './lock.js';
 import { startCount, count } from './count.js';
 export { esc, rich, plain, store };
 
@@ -221,6 +221,7 @@ function frame() {
     if (c.site.name) { $$('.brand span,[data-site]').forEach(b => b.textContent = c.site.name); if (!document.title.includes(c.site.name)) document.title = document.title.replace(/Study Chakra/g, c.site.name); }
     if (c.site.notice && !document.body.classList.contains('play')) { const n = document.createElement('div'); n.className = 'notice'; n.innerHTML = `<div class="wrap">${/^https:/.test(c.site.noticeUrl || '') ? `<a href="${esc(c.site.noticeUrl)}">${esc(c.site.notice)}</a>` : esc(c.site.notice)}</div>`; $('.top')?.after(n); }
     startCount(c);
+    if (!c.owner || hasKey(c.owner)) $('.foot ul')?.insertAdjacentHTML('beforeend', '<li><a href="admin.html" rel="nofollow">Owner desk</a></li>');   // only on the owner's devices
   }).catch(() => { });
   const secure = location.protocol === 'https:' || params.has('sw');
   if ('serviceWorker' in navigator && secure && document.body.dataset.page !== 'admin') navigator.serviceWorker.register('sw.js').catch(() => { });

@@ -1,8 +1,10 @@
-// Owner desk. Anyone can open this page, but only someone with the owner's GitHub key can publish from it.
+// Owner desk. It opens with the owner's password. The code of this page is public like the rest of the website, so the password
+// only closes the door: what really protects the website is the GitHub key, and what protects the visitor numbers is the GoatCounter key.
 import { $, $$, esc, rich, plain, icon, plural, fmtDate, fmtSize, num, ask, dialog, toast, store, prep, groupName } from './core.js';
 import { GitHub, lock, unlock, kv } from './github.js';
 import { formulaProblems } from './math.js';
 import { visitorsPane } from './visitors.js';
+import { ownerIn, openLock, closeLock } from './lock.js';
 import { L, hash, parseFile, parsePasted, checkQuestion, makeXlsx, toRows, HEAD, EXAMPLES, HELP } from './import.js';
 
 if (top !== self) { document.body.textContent = ''; throw new Error('framed'); }
@@ -35,15 +37,26 @@ async function keepOps() { try { await kv.set('ops', ops); } catch { toast('This
 // ---------- frame ----------
 function draw() {
   const n = Object.keys(ops).length;
-  main.innerHTML = `<div class="page-head"><h1>Owner desk</h1><p>${gh ? `Connected to <b>${esc(gh.owner)}/${esc(gh.repo)}</b>. Changes wait here until you press Publish.` : 'You can try everything here. Nothing changes on the website until the owner connects with a private key and publishes.'}</p></div>
-${gh ? '' : `<div class="own-lock">${icon('lock')}<div><b>${saved ? 'Locked' : 'Not connected'}</b><p>${saved ? 'Type your desk password to unlock the key saved on this device.' : 'If you are a visitor, there is nothing you need here. If you are the owner, connect your key first.'}</p></div><a class="btn sm" href="#publish">${saved ? 'Unlock' : 'Connect'}</a></div>`}
+  main.innerHTML = `<div class="page-head"><div class="row between"><h1>Owner desk</h1>${base.owner ? '<button class="btn line sm" id="out">Log out</button>' : ''}</div><p>${gh ? `Connected to <b>${esc(gh.owner)}/${esc(gh.repo)}</b>. Changes wait here until you press Publish.` : 'You can try everything here. Nothing changes on the website until you connect your GitHub key and publish.'}</p></div>
+${gh || tab === 'visitors' ? '' : `<div class="own-lock">${icon('lock')}<div><b>${saved ? 'GitHub key locked' : 'GitHub key not connected'}</b><p>${saved ? 'Type your desk password to unlock the key saved on this device.' : 'You need it only to add or change content from this page.'}</p></div><a class="btn sm" href="#publish">${saved ? 'Unlock' : 'Connect'}</a></div>`}
 <nav class="own-tabs" aria-label="Owner desk">${TABS.map(([k, t]) => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ''}>${t}${k === 'publish' && n ? `<span class="dot">${n}</span>` : ''}</a>`).join('')}</nav><section id="pane"></section>
 ${n ? `<div class="own-bar"><div class="wrap"><b>${plural(n, 'change')} waiting</b><span class="grow"></span><a class="btn gold sm" href="#publish">Review and publish</a></div></div>` : ''}`;
+  $('#out')?.addEventListener('click', async () => { if (await ask('Log out on this device?', 'You will need the owner password to open this page again. Waiting changes and saved keys stay on this device.', 'Log out')) { leaving = null; closeLock(base.owner); location.reload(); } });
   $('.own-tabs').scrollLeft = $('.own-tabs [aria-current]')?.offsetLeft - innerWidth / 3;
   ({ visitors: el => visitorsPane(el, { cat, live: base.site?.counter || '', put, draw, say }), tests: testsPane, pdfs: pdfsPane, sections: sectionsPane, formulas: formulasPane, site: sitePane, publish: publishPane }[tab] || testsPane)($('#pane'));
 }
+function login(o) {
+  main.innerHTML = `<div class="page-head"><h1>Owner login</h1><p>Only the owner of this website can open this page.</p></div><form class="panel own-form"><label class="field"><span>Owner password</span><input type="password" name="p" required autocomplete="current-password" autocapitalize="none" spellcheck="false"></label><label class="check"><input type="checkbox" name="show"><span>Show the password</span></label><div id="lerr" style="margin-top:12px"></div><button class="btn">Log in</button><small class="hint">You stay logged in on this device until you log out.</small></form>`;
+  const f = $('form', main), b = $('.btn', f), p = f.elements.p; f.elements.show.onchange = e => { p.type = e.target.checked ? 'text' : 'password'; };
+  f.onsubmit = async e => {
+    e.preventDefault(); b.disabled = true; b.textContent = 'Checking…'; $('#lerr').innerHTML = ''; let m = 'That password is not right. Check it and try again.';
+    try { if (await openLock(o, p.value)) return location.reload(); } catch (z) { m = z.name === 'Error' ? z.message : 'This browser cannot check the password. Update it, or use another browser.'; }
+    say($('#lerr'), m); b.disabled = false; b.textContent = 'Log in'; p.focus(); p.select();
+  };
+}
+let inside = false;   // true once the owner is logged in
 let leaving = null;   // set while an editor has unsaved typing
-addEventListener('hashchange', async () => { if (leaving && !await ask('Leave without keeping your changes?', 'What you typed in this form will be lost.', 'Leave', { no: 'Stay', danger: true })) { history.replaceState(null, '', '#' + tab); return; } leaving = null; tab = location.hash.slice(1) || 'tests'; draw(); scrollTo(0, 0); });
+addEventListener('hashchange', async () => { if (!inside) return; if (leaving && !await ask('Leave without keeping your changes?', 'What you typed in this form will be lost.', 'Leave', { no: 'Stay', danger: true })) { history.replaceState(null, '', '#' + tab); return; } leaving = null; tab = location.hash.slice(1) || 'tests'; draw(); scrollTo(0, 0); });
 addEventListener('beforeunload', e => { if (leaving) e.preventDefault(); });
 
 // ---------- shared form pieces ----------
@@ -283,7 +296,7 @@ ${gh ? `<div class="panel" style="margin-top:34px"><h3>Connected</h3><p style="m
     : saved ? `<form class="panel own-form" id="un" style="margin-top:34px"><h3>Unlock the desk</h3><p class="mute">Key for ${esc(saved.where.owner)}/${esc(saved.where.repo)} is saved on this device.</p><label class="field"><span>Desk password</span><input type="password" name="pass" required autocomplete="current-password"></label><div id="cerr"></div><div class="row"><button class="btn">Unlock</button><button type="button" class="linkish" id="fg">Forget this key</button></div></form>`
       : `<form class="panel own-form" id="con" style="margin-top:34px"><h3>Connect your key</h3><p>You do this once on each device. The key comes from your own GitHub account and lets this page save files to one repository only.</p><div class="grid3"><label class="field"><span>GitHub username</span><input name="owner" required autocapitalize="none" spellcheck="false" value="${esc(g.owner)}"></label><label class="field"><span>Repository name</span><input name="repo" required autocapitalize="none" spellcheck="false" value="${esc(g.repo)}"></label></div>
 <p><a class="btn line sm" id="mk" target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new">Make a key on GitHub</a></p><p class="mute small">On that page choose <b>Only select repositories</b> and pick this one. Under Permissions, <b>Contents</b> must say <b>Read and write</b>. Then press Generate token and copy it.</p><label class="field"><span>Key</span><input type="password" name="token" required autocomplete="off" placeholder="github_pat_…"></label><label class="field"><span>Choose a desk password for this device</span><input type="password" name="pass" minlength="8" autocomplete="new-password"><small>At least 8 characters. The key is stored scrambled with it. Leave empty on a shared computer, and the key is forgotten when you close the page.</small></label><div id="cerr"></div><button class="btn">Connect</button></form>`}
-<div class="prose" style="margin-top:34px"><h3>How this stays private without a login</h3><p>Your website is a set of files on GitHub. This page only sends changes to GitHub, and GitHub refuses them unless the key is right. A visitor who opens this page can press buttons, but nothing they do can reach your website.</p><ul><li>Never send the key to anyone or paste it into another website.</li><li>If a phone is lost or the key leaks, delete it on GitHub under Settings, Developer settings, Fine-grained tokens. It stops working at once.</li><li>Turn on two-step sign-in for your GitHub account, because that account controls the website.</li></ul></div>`;
+<div class="prose" style="margin-top:34px"><h3>How this stays private</h3><p>The owner password keeps visitors out of this page. Your website is a set of files on GitHub, and GitHub refuses every change unless the key is right. So even someone who gets past the password cannot change your website.</p><ul><li>Never share the owner password. It is not the password for locked content.</li><li>Never send the key to anyone or paste it into another website.</li><li>If a phone is lost or the key leaks, delete it on GitHub under Settings, Developer settings, Fine-grained tokens. It stops working at once.</li><li>Turn on two-step sign-in for your GitHub account, because that account controls the website.</li></ul></div>`;
   $$('[data-undo]', p).forEach(b => b.onclick = async () => { delete ops[b.dataset.undo]; await keepOps(); refresh(); draw(); });
   $('#pub')?.addEventListener('click', () => publish($('#pmsg'), $('#pub')));
   $('#lk')?.addEventListener('click', () => { gh = null; draw(); });
@@ -340,5 +353,6 @@ async function watch(v) { for (let i = 0; i < 60; i++) { await new Promise(r => 
 (async () => {
   try { [base, forms] = await Promise.all(['content/catalog.json', 'content/formulas.json'].map(u => fetch(u, { cache: 'no-cache' }).then(r => r.json()))); } catch { main.innerHTML = '<div class="empty"><b>The website’s content list could not be loaded</b>Check your internet connection and reload the page.</div>'; return; }
   try { ops = await kv.get('ops') || {}; saved = await kv.get('auth') || null; } catch { /* private mode: works without saving */ }
-  refresh(); draw();
+  if (base.owner && !await ownerIn(base.owner)) return login(base.owner);
+  inside = true; refresh(); draw();
 })();

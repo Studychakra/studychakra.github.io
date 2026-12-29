@@ -1,5 +1,5 @@
 {
- "version": "my9175n2",
+ "version": "my91ttle",
  "updated": "2026-12-29",
  "site": {
   "name": "Study Chakra",
@@ -488,5 +488,13 @@
    "iv": "576DSPrK0LOZBczp",
    "key": "wSzdKaUvcmLhP3TN5Zw3R384oI+Q0xVA9TtJxhJ/ci6gnR+yPqawwhxZaw8TRp95"
   }
- ]
+ ],
+ "owner": {
+  "id": "owner-desk",
+  "salt": "JXIRam6t5BoS8hFtmW1urQ==",
+  "rounds": 600000,
+  "iv": "JQfeqoXsBmifZJRY",
+  "key": "A9/FN94A7hwwGYdG9z8E20I2oHndaZ2gpHwWiVFLsIr5a2BoKvnsB+eBRPiGaEG9",
+  "test": "yINi2yR/sCOq6eBD6zSMxcAQiYutmWrkKSewakZ77iUz"
+ }
 }

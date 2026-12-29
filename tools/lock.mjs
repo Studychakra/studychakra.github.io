@@ -1,16 +1,24 @@
 // Makes and opens the password-protected content packs. Runs on a computer with Node 20 or newer, not on the website.
 //   node tools/lock.mjs pack <folder> <id> "<name>"    encrypts <folder> into content/locked and lists it in content/catalog.json
+//   node tools/lock.mjs owner                          sets or changes the password of the Owner desk
 //   node tools/lock.mjs unpack <id> <folder>           decrypts a pack into <folder>, for example to edit it or change its password
 // The password is read from the LOCK_PASSWORD variable. Keep <folder> outside the website folder: everything inside it becomes public.
 // <folder> holds index.json { groups, tests, materials, formulas } and the files that its tests and materials name in "file".
 import fs from 'node:fs'; import path from 'node:path'; import { webcrypto as c, randomBytes as rnd } from 'node:crypto'; import { fileURLToPath } from 'node:url';
 import { tidyPassword } from '../assets/js/lock.js';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), at = f => path.join(root, f), [cmd, a, b, name] = process.argv.slice(2);
-const pw = process.env.LOCK_PASSWORD || ''; if (!pw || !['pack', 'unpack'].includes(cmd) || !b) { console.error('Set LOCK_PASSWORD, then: pack <folder> <id> "<name>"  or  unpack <id> <folder>'); process.exit(1); }
+const pw = process.env.LOCK_PASSWORD || ''; if (!pw || !(cmd === 'owner' || ['pack', 'unpack'].includes(cmd) && b)) { console.error('Set LOCK_PASSWORD, then: pack <folder> <id> "<name>"  or  unpack <id> <folder>  or  owner'); process.exit(1); }
 const catalog = JSON.parse(fs.readFileSync(at('content/catalog.json'))), id = cmd === 'pack' ? b : a, old = (catalog.locks || []).find(l => l.id === id), ROUNDS = 600000;
 const wrapKey = async (salt, rounds) => c.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: rounds }, await c.subtle.importKey('raw', new TextEncoder().encode(tidyPassword(pw)), 'PBKDF2', false, ['deriveKey']), { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
 
-if (cmd === 'unpack') {
+const save = () => { catalog.version = Date.now().toString(36); fs.writeFileSync(at('content/catalog.json'), JSON.stringify(catalog, null, 1)); };
+
+if (cmd === 'owner') {
+  const raw = rnd(32), salt = rnd(16), iv = rnd(12), v = rnd(12), s = x => Buffer.from(x).toString('base64');
+  const test = Buffer.concat([v, Buffer.from(await c.subtle.encrypt({ name: 'AES-GCM', iv: v }, await c.subtle.importKey('raw', raw, 'AES-GCM', false, ['encrypt']), new TextEncoder().encode('owner')))]);
+  catalog.owner = { id: 'owner-desk', salt: s(salt), rounds: ROUNDS, iv: s(iv), key: s(await c.subtle.encrypt({ name: 'AES-GCM', iv }, await wrapKey(salt, ROUNDS), raw)), test: s(test) };
+  save(); console.log('The Owner desk now opens with this password. Publish content/catalog.json.');
+} else if (cmd === 'unpack') {
   const u = s => Buffer.from(s, 'base64'), raw = await c.subtle.decrypt({ name: 'AES-GCM', iv: u(old.iv) }, await wrapKey(u(old.salt), old.rounds), u(old.key)).catch(() => { console.error('Wrong password'); process.exit(1); });
   const k = await c.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']), open = async f => { const x = fs.readFileSync(at(f)); return Buffer.from(await c.subtle.decrypt({ name: 'AES-GCM', iv: x.subarray(0, 12) }, k, x.subarray(12))); };
   const index = JSON.parse(await open(old.index));
@@ -25,8 +33,7 @@ if (cmd === 'unpack') {
   const index = JSON.parse(fs.readFileSync(path.join(a, 'index.json')));
   for (const [list, ext] of [[index.tests, ''], [index.materials, '.pdf']]) for (const x of list) x.file = await seal(fs.readFileSync(path.join(a, x.file)), ext);
   const lock = { id, name: name || old?.name || id, index: await seal(Buffer.from(JSON.stringify(index))), salt: salt.toString('base64'), rounds: ROUNDS, iv: iv.toString('base64'), key: Buffer.from(await c.subtle.encrypt({ name: 'AES-GCM', iv }, await wrapKey(salt, ROUNDS), raw)).toString('base64') };
-  catalog.locks = [...(catalog.locks || []).filter(l => l.id !== id), lock]; catalog.version = Date.now().toString(36); catalog.updated = new Date().toISOString().slice(0, 10);
-  fs.writeFileSync(at('content/catalog.json'), JSON.stringify(catalog, null, 1));
+  catalog.locks = [...(catalog.locks || []).filter(l => l.id !== id), lock]; catalog.updated = new Date().toISOString().slice(0, 10); save();
   for (const f of before) fs.unlinkSync(at(`${dir}/${f}`));   // the encrypted files of the version this one replaces
   console.log(`Locked ${index.tests.length} tests, ${index.materials.length} PDFs and ${(index.formulas || []).length} formulas: ${(size / 1048576).toFixed(1)} MB`);
 }

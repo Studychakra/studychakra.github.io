@@ -41,5 +41,11 @@ export async function openLock(l, password) {
   if (!keep({ ...saved(), [l.id]: to64(raw) })) throw new Error('This browser is not letting the website save anything, so the content cannot stay open. Leave private browsing and try again.');
   return true;
 }
+// The Owner desk has a password of its own ("owner" in the catalog). A key kept from an older password no longer fits, so it is dropped.
+export const hasKey = l => !!saved()[l.id];
+export async function ownerIn(l) {
+  if (!hasKey(l)) return false;
+  try { const t = b64(l.test); await crypto.subtle.decrypt({ name: 'AES-GCM', iv: t.slice(0, 12) }, await aes(b64(saved()[l.id])), t.slice(12)); return true; } catch { closeLock(l); return false; }
+}
 export function closeLock(l) { const o = saved(); delete o[l.id]; keep(o); }
 export const shut = c => (c.locks || []).filter(l => !l.open);
