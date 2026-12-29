@@ -1,0 +1,479 @@
+{
+ "version": "1",
+ "updated": "2026-12-29",
+ "site": {
+  "name": "Study Chakra",
+  "notice": "Sample website: the notes and tests here are samples for you to try.",
+  "noticeUrl": "",
+  "contact": "",
+  "about": ""
+ },
+ "sections": [
+  {
+   "id": "mechanical",
+   "name": "Mechanical Engineering",
+   "short": "Mechanical",
+   "tone": "blue",
+   "groupWord": "subject",
+   "topicWord": "Topic",
+   "blurb": "Notes and tests by subject and topic, for JE, AE, PSU and diploma or degree exams.",
+   "groups": [
+    {
+     "id": "mixed",
+     "name": "Mixed subjects",
+     "topics": [
+      "Full mocks",
+      "Previous-year papers",
+      "Formula sheets"
+     ]
+    },
+    {
+     "id": "som",
+     "name": "Strength of Materials",
+     "topics": [
+      "Simple stress and strain",
+      "Principal stresses",
+      "Shear force and bending moment",
+      "Bending and shear stress",
+      "Torsion",
+      "Deflection of beams",
+      "Springs",
+      "Columns",
+      "Thin and thick cylinders",
+      "Formula sheets"
+     ]
+    },
+    {
+     "id": "thermo",
+     "name": "Thermodynamics",
+     "topics": [
+      "Basic concepts",
+      "Laws and cycles",
+      "Entropy",
+      "Properties of steam",
+      "Gas power cycles",
+      "Formula sheets"
+     ]
+    },
+    {
+     "id": "fluid",
+     "name": "Fluid Mechanics",
+     "topics": [
+      "Fluid flow basics",
+      "Fluid statics",
+      "Buoyancy",
+      "Bernoulli and flow measurement",
+      "Flow through pipes",
+      "Boundary layer"
+     ]
+    },
+    {
+     "id": "tom",
+     "name": "Theory of Machines",
+     "topics": [
+      "Mechanisms",
+      "Gears and gear trains",
+      "Cams",
+      "Governors",
+      "Flywheel",
+      "Balancing",
+      "Vibrations"
+     ]
+    },
+    {
+     "id": "design",
+     "name": "Machine Design",
+     "topics": [
+      "Theories of failure",
+      "Joints",
+      "Shafts, keys and couplings",
+      "Bearings",
+      "Clutches and brakes",
+      "Fatigue"
+     ]
+    },
+    {
+     "id": "heat",
+     "name": "Heat Transfer",
+     "topics": [
+      "Conduction",
+      "Fins",
+      "Convection",
+      "Radiation",
+      "Heat exchangers"
+     ]
+    },
+    {
+     "id": "rac",
+     "name": "Refrigeration and Air Conditioning",
+     "topics": [
+      "Vapour compression",
+      "Vapour absorption",
+      "Refrigerants",
+      "Psychrometry"
+     ]
+    },
+    {
+     "id": "ice",
+     "name": "IC Engines",
+     "topics": [
+      "Engine basics",
+      "Combustion and knocking",
+      "Performance"
+     ]
+    },
+    {
+     "id": "hydraulic",
+     "name": "Hydraulic Machines",
+     "topics": [
+      "Turbines",
+      "Centrifugal pumps",
+      "Reciprocating pumps"
+     ]
+    },
+    {
+     "id": "power",
+     "name": "Power Plant Engineering",
+     "topics": [
+      "Boilers",
+      "Steam turbines and nozzles",
+      "Gas turbines",
+      "Compressors"
+     ]
+    },
+    {
+     "id": "manufacturing",
+     "name": "Manufacturing",
+     "topics": [
+      "Casting",
+      "Welding",
+      "Metal forming",
+      "Machining",
+      "Unconventional machining"
+     ]
+    },
+    {
+     "id": "materials",
+     "name": "Engineering Materials",
+     "topics": [
+      "Crystal structure",
+      "Iron–carbon diagram",
+      "Heat treatment",
+      "Testing of materials"
+     ]
+    },
+    {
+     "id": "metrology",
+     "name": "Metrology",
+     "topics": [
+      "Limits, fits and tolerances",
+      "Measuring instruments",
+      "Surface finish"
+     ]
+    },
+    {
+     "id": "industrial",
+     "name": "Industrial Engineering",
+     "topics": [
+      "Inventory",
+      "PERT and CPM",
+      "Work study",
+      "Linear programming"
+     ]
+    },
+    {
+     "id": "mechanics",
+     "name": "Engineering Mechanics",
+     "topics": [
+      "Statics",
+      "Friction",
+      "Kinematics",
+      "Kinetics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "odisha",
+   "name": "Odisha exams",
+   "short": "Odisha",
+   "tone": "red",
+   "groupWord": "exam",
+   "topicWord": "Subject",
+   "blurb": "GK, general studies, Odia, English, maths and reasoning, arranged by exam and subject.",
+   "groups": [
+    {
+     "id": "common",
+     "name": "All Odisha exams",
+     "topics": [
+      "Odisha GK",
+      "Full mocks",
+      "Current affairs",
+      "General studies",
+      "Odia language",
+      "English",
+      "Mathematics",
+      "Reasoning",
+      "Computer awareness"
+     ]
+    },
+    {
+     "id": "osssc",
+     "name": "OSSSC exams",
+     "topics": [
+      "Full mocks",
+      "Previous-year papers",
+      "Syllabus",
+      "General studies",
+      "Odia language",
+      "English",
+      "Mathematics",
+      "Reasoning",
+      "Computer awareness"
+     ]
+    },
+    {
+     "id": "ossc",
+     "name": "OSSC exams",
+     "topics": [
+      "Full mocks",
+      "Previous-year papers",
+      "Syllabus",
+      "General studies",
+      "Odia language",
+      "English",
+      "Mathematics",
+      "Reasoning",
+      "Computer awareness"
+     ]
+    },
+    {
+     "id": "opsc",
+     "name": "OPSC exams",
+     "topics": [
+      "Full mocks",
+      "Previous-year papers",
+      "Syllabus",
+      "General studies",
+      "Mechanical Engineering paper"
+     ]
+    },
+    {
+     "id": "police",
+     "name": "Odisha Police exams",
+     "topics": [
+      "Full mocks",
+      "Previous-year papers",
+      "Syllabus",
+      "General studies",
+      "Mathematics",
+      "Reasoning"
+     ]
+    },
+    {
+     "id": "teaching",
+     "name": "OTET and teaching exams",
+     "topics": [
+      "Full mocks",
+      "Previous-year papers",
+      "Syllabus",
+      "Child development and pedagogy",
+      "Odia language",
+      "English",
+      "Mathematics"
+     ]
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "id": "sample-som-formula-sheet",
+   "title": "Strength of Materials formula sheet",
+   "file": "content/pdf/sample-som-formula-sheet.pdf",
+   "size": 90538,
+   "pages": 2,
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "lang": "English",
+   "section": "mechanical",
+   "group": "som",
+   "topic": "Formula sheets",
+   "kind": "Formula sheet",
+   "desc": "Stress, strain, bending, torsion, columns and cylinders",
+   "seq": 9
+  },
+  {
+   "id": "sample-thermo-revision",
+   "title": "Thermodynamics quick revision",
+   "file": "content/pdf/sample-thermo-revision.pdf",
+   "size": 87709,
+   "pages": 2,
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "lang": "English",
+   "section": "mechanical",
+   "group": "thermo",
+   "topic": "Laws and cycles",
+   "kind": "Notes",
+   "desc": "Laws, processes, cycles and common mistakes",
+   "seq": 6
+  },
+  {
+   "id": "sample-odisha-quick-facts",
+   "title": "Odisha quick facts for revision",
+   "file": "content/pdf/sample-odisha-quick-facts.pdf",
+   "size": 61511,
+   "pages": 1,
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "lang": "English",
+   "section": "odisha",
+   "group": "common",
+   "topic": "Odisha GK",
+   "kind": "Notes",
+   "desc": "Geography, history, literature and symbols",
+   "seq": 10
+  }
+ ],
+ "tests": [
+  {
+   "count": 14,
+   "marks": 1,
+   "neg": 0.25,
+   "secs": 45,
+   "file": "content/tests/sample-som-stress-strain-1.json",
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "daily": true,
+   "lang": "English",
+   "id": "sample-som-stress-strain-1",
+   "title": "Simple stress and strain: practice set 1",
+   "section": "mechanical",
+   "group": "som",
+   "topic": "Simple stress and strain",
+   "type": "chapter",
+   "seq": 1
+  },
+  {
+   "count": 14,
+   "marks": 1,
+   "neg": 0.25,
+   "secs": 45,
+   "file": "content/tests/sample-thermo-laws-cycles-1.json",
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "daily": true,
+   "lang": "English",
+   "id": "sample-thermo-laws-cycles-1",
+   "title": "Laws of thermodynamics and cycles: practice set 1",
+   "section": "mechanical",
+   "group": "thermo",
+   "topic": "Laws and cycles",
+   "type": "chapter",
+   "seq": 2
+  },
+  {
+   "count": 14,
+   "marks": 1,
+   "neg": 0.25,
+   "secs": 45,
+   "file": "content/tests/sample-fluid-basics-1.json",
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "daily": true,
+   "lang": "English",
+   "id": "sample-fluid-basics-1",
+   "title": "Fluid mechanics basics: practice set 1",
+   "section": "mechanical",
+   "group": "fluid",
+   "topic": "Fluid flow basics",
+   "type": "chapter",
+   "seq": 3
+  },
+  {
+   "count": 30,
+   "marks": 1,
+   "neg": 0.3333333333333333,
+   "secs": 60,
+   "file": "content/tests/sample-mech-full-1.json",
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "daily": true,
+   "lang": "English",
+   "id": "sample-mech-full-1",
+   "title": "Mechanical mixed mock 1",
+   "section": "mechanical",
+   "group": "mixed",
+   "topic": "Full mocks",
+   "type": "full",
+   "negText": "1/3",
+   "seq": 7
+  },
+  {
+   "count": 12,
+   "marks": 1,
+   "neg": 0.25,
+   "secs": 30,
+   "file": "content/tests/sample-odisha-geography-1.json",
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "daily": true,
+   "lang": "English",
+   "id": "sample-odisha-geography-1",
+   "title": "Odisha geography and environment: practice set 1",
+   "section": "odisha",
+   "group": "common",
+   "topic": "Odisha GK",
+   "type": "chapter",
+   "seq": 4
+  },
+  {
+   "count": 12,
+   "marks": 1,
+   "neg": 0.25,
+   "secs": 30,
+   "file": "content/tests/sample-odisha-history-1.json",
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "daily": true,
+   "lang": "English",
+   "id": "sample-odisha-history-1",
+   "title": "Odisha history and culture: practice set 1",
+   "section": "odisha",
+   "group": "common",
+   "topic": "Odisha GK",
+   "type": "chapter",
+   "seq": 5
+  },
+  {
+   "count": 25,
+   "marks": 1,
+   "neg": 0.25,
+   "secs": 45,
+   "file": "content/tests/sample-odisha-full-1.json",
+   "added": "2026-12-29",
+   "origin": "original",
+   "sample": true,
+   "daily": true,
+   "lang": "English and Odia",
+   "id": "sample-odisha-full-1",
+   "title": "Odisha exams mixed mock 1",
+   "section": "odisha",
+   "group": "common",
+   "topic": "Full mocks",
+   "type": "full",
+   "seq": 8,
+   "desc": "Mathematics, reasoning, English, computer, general studies, Odisha GK and basic Odia. This does not follow the pattern of any one exam."
+  }
+ ]
+}
