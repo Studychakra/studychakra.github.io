@@ -1,6 +1,7 @@
 import { esc, rich, plain } from './math.js';
 import * as store from './store.js';
 import { addLocked, readJSON, openLock, closeLock, shut } from './lock.js';
+import { startCount, count } from './count.js';
 export { esc, rich, plain, store };
 
 export const $ = (s, r = document) => r.querySelector(s);
@@ -140,7 +141,7 @@ export function unlock(l) {
   f.onsubmit = async e => {
     e.preventDefault(); b.disabled = true; b.textContent = 'Checking…'; msg.hidden = true;
     let say = 'That password is not right. Check it and try again.';
-    try { if (await openLock(l, p.value)) return location.reload(); } catch (z) { say = z.name === 'Error' ? z.message : 'This browser cannot open locked content. Update it, or use another browser.'; }
+    try { if (await openLock(l, p.value)) { count(`unlock/${l.id}`, l.name); return location.reload(); } } catch (z) { say = z.name === 'Error' ? z.message : 'This browser cannot open locked content. Update it, or use another browser.'; }
     msg.textContent = say; msg.hidden = false; b.disabled = false; b.textContent = 'Open'; p.focus(); p.select();
   };
 }
@@ -219,6 +220,7 @@ function frame() {
   catalog().then(c => {
     if (c.site.name) { $$('.brand span,[data-site]').forEach(b => b.textContent = c.site.name); if (!document.title.includes(c.site.name)) document.title = document.title.replace(/Study Chakra/g, c.site.name); }
     if (c.site.notice && !document.body.classList.contains('play')) { const n = document.createElement('div'); n.className = 'notice'; n.innerHTML = `<div class="wrap">${/^https:/.test(c.site.noticeUrl || '') ? `<a href="${esc(c.site.noticeUrl)}">${esc(c.site.notice)}</a>` : esc(c.site.notice)}</div>`; $('.top')?.after(n); }
+    startCount(c);
   }).catch(() => { });
   const secure = location.protocol === 'https:' || params.has('sw');
   if ('serviceWorker' in navigator && secure && document.body.dataset.page !== 'admin') navigator.serviceWorker.register('sw.js').catch(() => { });

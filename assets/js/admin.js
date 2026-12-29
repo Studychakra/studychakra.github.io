@@ -2,11 +2,12 @@
 import { $, $$, esc, rich, plain, icon, plural, fmtDate, fmtSize, num, ask, dialog, toast, store, prep, groupName } from './core.js';
 import { GitHub, lock, unlock, kv } from './github.js';
 import { formulaProblems } from './math.js';
+import { visitorsPane } from './visitors.js';
 import { L, hash, parseFile, parsePasted, checkQuestion, makeXlsx, toRows, HEAD, EXAMPLES, HELP } from './import.js';
 
 if (top !== self) { document.body.textContent = ''; throw new Error('framed'); }
 const main = $('#main'), MAX = 25 * 1048576, LIMIT = 1024 * 1048576;
-const TABS = [['tests', 'Mock tests'], ['pdfs', 'Study PDFs'], ['sections', 'Subjects and exams'], ['formulas', 'Formulas'], ['site', 'Website details'], ['publish', 'Key and publishing']];
+const TABS = [['visitors', 'Visitors'], ['tests', 'Mock tests'], ['pdfs', 'Study PDFs'], ['sections', 'Subjects and exams'], ['formulas', 'Formulas'], ['site', 'Website details'], ['publish', 'Key and publishing']];
 const KINDS = ['Notes', 'Formula sheet', 'Practice paper', 'Previous-year paper', 'Syllabus', 'Book', 'Current affairs'];
 const ORIGINS = [['original', 'Original, made by me or for this website'], ['memory', 'Memory based, from what candidates remembered'], ['official', 'Real questions from an official paper']];
 let base, forms, ops = {}, gh = null, saved = null, live = '', used = 0, cat, F, tab = location.hash.slice(1) || 'tests';
@@ -39,7 +40,7 @@ ${gh ? '' : `<div class="own-lock">${icon('lock')}<div><b>${saved ? 'Locked' : '
 <nav class="own-tabs" aria-label="Owner desk">${TABS.map(([k, t]) => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ''}>${t}${k === 'publish' && n ? `<span class="dot">${n}</span>` : ''}</a>`).join('')}</nav><section id="pane"></section>
 ${n ? `<div class="own-bar"><div class="wrap"><b>${plural(n, 'change')} waiting</b><span class="grow"></span><a class="btn gold sm" href="#publish">Review and publish</a></div></div>` : ''}`;
   $('.own-tabs').scrollLeft = $('.own-tabs [aria-current]')?.offsetLeft - innerWidth / 3;
-  ({ tests: testsPane, pdfs: pdfsPane, sections: sectionsPane, formulas: formulasPane, site: sitePane, publish: publishPane }[tab] || testsPane)($('#pane'));
+  ({ visitors: el => visitorsPane(el, { cat, live: base.site?.counter || '', put, draw, say }), tests: testsPane, pdfs: pdfsPane, sections: sectionsPane, formulas: formulasPane, site: sitePane, publish: publishPane }[tab] || testsPane)($('#pane'));
 }
 let leaving = null;   // set while an editor has unsaved typing
 addEventListener('hashchange', async () => { if (leaving && !await ask('Leave without keeping your changes?', 'What you typed in this form will be lost.', 'Leave', { no: 'Stay', danger: true })) { history.replaceState(null, '', '#' + tab); return; } leaving = null; tab = location.hash.slice(1) || 'tests'; draw(); scrollTo(0, 0); });

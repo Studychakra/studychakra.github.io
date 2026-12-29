@@ -2,7 +2,7 @@
 // The newest version always wins when there is a connection. PDFs are not kept, to save space on phones.
 const CACHE = 'study-1';
 const SHELL = ['index.html', 'section.html', 'library.html', 'tests.html', 'test.html', 'practice.html', 'progress.html', 'saved.html', 'formulas.html', 'about.html', '404.html', 'assets/css/site.css', 'manifest.webmanifest', 'assets/icons/icon.svg', 'content/catalog.json', 'content/formulas.json',
-  ...['core', 'store', 'lock', 'math', 'wheel', 'theme', 'home', 'section', 'library', 'test', 'practice', 'progress', 'saved', 'formulas', 'about'].map(n => `assets/js/${n}.js`)];
+  ...['core', 'store', 'lock', 'count', 'math', 'wheel', 'theme', 'home', 'section', 'library', 'test', 'practice', 'progress', 'saved', 'formulas', 'about'].map(n => `assets/js/${n}.js`)];
 const root = new URL('./', self.location).href;
 const keyOf = a => { const u = new URL(a, root); u.search = u.hash = ''; if (u.href === root) u.pathname += 'index.html'; return u.href; };
 
