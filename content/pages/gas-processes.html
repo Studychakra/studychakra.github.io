@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gas processes: heat, work and internal energy | Study Chakra</title>
+<meta name="description" content="Move the piston and see heat, work and internal energy in constant pressure, volume, temperature, adiabatic and polytropic processes.">
+<link rel="icon" href="../../assets/icons/icon.svg" type="image/svg+xml">
+<script>(function(){var t=null;try{t=localStorage.getItem('sc.theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1f;--muted:#5f5f66;--line:#e3e3e0;--good:#1a7a43;--bad:#c0392b;
+--iso-p:#237a34;--iso-t:#1767b0;--poly:#9a31b4;--adia:#b34400;--iso-v:#c42525;--q:#945800;--w:#0a6b7b;--u:#6238d8}
+:root[data-theme="dark"]{--bg:#141416;--card:#1e1e22;--ink:#ececef;--muted:#a3a3ad;--line:#33333a;--good:#3ccf7a;--bad:#ff6b5b;
+--iso-p:#51cf66;--iso-t:#4dabf7;--poly:#da77f2;--adia:#ff922b;--iso-v:#ff6b6b;--q:#fcc419;--w:#3bc9db;--u:#9775fa;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:14px 12px 40px}
+h1{font-size:21px;margin:4px 0 2px}h2{font-size:16px;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 12px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+canvas{width:100%;height:330px;display:block}
+button{font:inherit;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 8px;cursor:pointer}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}button.on .note{color:inherit}
+.procs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:8px}
+.procs button{font-size:12.5px;padding:4px 2px;line-height:1.15;border-width:2px}
+.row{display:flex;gap:6px;flex-wrap:wrap}.row button{flex:1 1 auto}
+.ctl{margin:10px 0}.ctl label{display:flex;justify-content:space-between;font-size:14px}
+.ctl b{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px}
+.stage{font-weight:600;text-align:center;margin:6px 0 2px;min-height:22px}
+.live{display:flex;justify-content:space-around;font-variant-numeric:tabular-nums;font-size:14px;color:var(--muted)}
+.live b{color:var(--ink)}
+.bars{margin-top:10px}
+.bar{display:grid;grid-template-columns:34px 1fr 78px;align-items:center;gap:6px;margin:5px 0;font-size:14px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:16px;background:var(--bg);border-radius:6px}
+.track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--muted)}
+.fill{position:absolute;top:0;height:100%;border-radius:6px}
+.bar span:last-child{text-align:right}
+.eq{text-align:center;font-size:13px;color:var(--muted);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:6px 3px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+tr.act{background:var(--bg);font-weight:600}
+.note{color:var(--muted);font-size:13px;font-weight:400}
+.warn{color:var(--bad);font-size:13px;min-height:18px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}
+.ok{color:var(--good);font-weight:600}.no{color:var(--bad);font-weight:600}
+.ch{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.ch:last-child{border-bottom:0}.tick{width:22px;flex:none;font-size:18px;line-height:1.2}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:var(--bg);border-radius:8px;padding:8px;overflow-x:auto;white-space:pre;margin:0}
+.exp{font-size:14px;margin:4px 0 0}.qa{margin-bottom:14px}
+details{border-top:1px solid var(--line);padding:6px 0}summary{cursor:pointer;min-height:36px;display:flex;align-items:center;font-weight:600}
+</style></head>
+<body><main>
+<a href="../../section.html?s=mechanical" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600">Back to Study Chakra</a>
+<h1>How a Gas Behaves in Every Process</h1>
+<p class="sub">Goal: every process is <b>PVⁿ = C</b>. The value of n decides how energy splits between heat, work and internal energy: <b>Q = ΔU + W</b>.</p>
+
+<div class="card">
+<h2>1 · Predict first</h2>
+<p style="margin:0 0 4px">Air at 100 kPa, 300 K expands to <b>2× its volume</b>. Which process gives the <b>most work</b>?</p>
+<div id="predict">
+<button class="opt" data-a="isobaric">Constant pressure (isobaric)</button>
+<button class="opt" data-a="isothermal">Constant temperature (isothermal)</button>
+<button class="opt" data-a="adiabatic">No heat transfer (adiabatic)</button>
+</div>
+<p id="predictOut" class="exp"></p>
+</div>
+
+<div class="card">
+<div class="procs" id="procs"></div>
+<div class="row" style="margin-bottom:8px"><button id="dExp" class="on">Expansion</button><button id="dCmp">Compression</button></div>
+<canvas id="cv"></canvas>
+<div class="stage" id="stage"></div>
+<div class="live" id="live"></div>
+<div class="bars">
+<div class="bar"><b style="color:var(--q)">Q</b><div class="track"><div class="fill" id="bQ" style="background:var(--q)"></div></div><span id="nQ"></span></div>
+<div class="bar"><b style="color:var(--u)">ΔU</b><div class="track"><div class="fill" id="bU" style="background:var(--u)"></div></div><span id="nU"></span></div>
+<div class="bar"><b style="color:var(--w)">W</b><div class="track"><div class="fill" id="bW" style="background:var(--w)"></div></div><span id="nW"></span></div>
+<div class="eq" id="eq"></div>
+</div>
+<div class="row" style="margin-top:10px"><button id="play">▶ Play</button><button id="end">Jump to end ⏭</button><button id="reset">Reset</button><button id="spd">Speed 1×</button></div>
+</div>
+
+<div class="card">
+<h2>2 · Controls</h2>
+<div class="ctl"><label><span id="kLab">Volume ratio</span><b id="vk"></b></label><input type="range" id="k" min="1.2" max="5" step="0.05" value="2"></div>
+<div class="ctl" id="nBox"><label><span style="color:var(--poly)">Polytropic index n</span><b id="vn"></b></label><input type="range" id="n" min="1.05" max="1.6" step="0.01" value="1.25"></div>
+<div class="ctl"><label><span>γ = c<sub>p</sub>/c<sub>v</sub> (1.40 air, 1.67 helium/argon)</span><b id="vg"></b></label><input type="range" id="g" min="1.3" max="1.67" step="0.01" value="1.4"></div>
+<div class="warn" id="warn"></div>
+<p class="note" style="margin:0">1 kg of ideal gas, R = 0.287 kJ/kg·K, starting at P₁ = 100 kPa and T₁ = 300 K. Quasi-static (reversible) processes. Sign convention: W is positive when the gas does work and Q is positive when heat goes in.</p>
+</div>
+
+<div class="card">
+<h2>3 · All processes at a glance <span class="note">(active row highlighted)</span></h2>
+<table><thead><tr><th>Process</th><th>n</th><th>Law</th><th>Work W</th><th>Heat Q</th></tr></thead><tbody id="sum"></tbody></table>
+</div>
+
+<div class="card">
+<h2>4 · Formula card <span class="note">(worked from your sliders)</span></h2>
+<pre class="f" id="work"></pre>
+</div>
+
+<div class="card">
+<h2>5 · Challenges</h2>
+<div id="chs"></div>
+</div>
+
+<div class="card">
+<h2>6 · What if…</h2>
+<details><summary>Which n gives Q = 0, and which gives ΔU = 0?</summary><p class="exp">Q = W(γ − n)/(γ − 1), so Q = 0 when n = γ (adiabatic). ΔU depends only on T, so ΔU = 0 when T is constant, i.e. n = 1 (isothermal). Check with the bars.</p></details>
+<details><summary>Why is the adiabatic curve steeper than the isothermal one?</summary><p class="exp">Slope dP/dV = −nP/V. Isothermal has slope −P/V and adiabatic has −γP/V, which is γ times steeper. In adiabatic expansion the gas pays for the work from its own internal energy, so T falls and P drops faster.</p></details>
+</div>
+
+<div class="card">
+<h2>7 · Common mistake</h2>
+<p style="margin:0">"Adding heat always raises the temperature." <b>Wrong.</b> In polytropic expansion with 1 &lt; n &lt; γ, heat goes in (Q &gt; 0) but the gas does even more work, so ΔU &lt; 0 and T falls. Another mix-up: <b>adiabatic ≠ isothermal</b>. Adiabatic means Q = 0, and the temperature does change.</p>
+</div>
+
+<div class="card">
+<h2>8 · Quick recall quiz</h2>
+<div id="quiz"></div>
+</div>
+</main>
+<script>
+// MODEL-START
+const R = 0.287, T1 = 300, P1 = 100, v1 = R * T1 / P1; // kJ/kg·K, K, kPa, m³/kg
+const PROCS = [
+  { id: "isobaric", name: "Isobaric", short: "Const P", col: "--iso-p" },
+  { id: "isothermal", name: "Isothermal", short: "Const T", col: "--iso-t" },
+  { id: "poly", name: "Polytropic", short: "PVⁿ=C", col: "--poly" },
+  { id: "adiabatic", name: "Adiabatic", short: "Q = 0", col: "--adia" },
+  { id: "isochoric", name: "Isochoric", short: "Const V", col: "--iso-v" }
+];
+function model(p, dir, k, nPoly, g) {
+  const cv = R / (g - 1), cp = g * cv;
+  const n = { isobaric: 0, isothermal: 1, poly: nPoly, adiabatic: g, isochoric: Infinity }[p];
+  const r = dir > 0 ? k : 1 / k; // volume ratio (pressure ratio for isochoric)
+  function at(f) {
+    let v, P;
+    if (n === Infinity) { v = v1; P = P1 * (1 + (r - 1) * f); }
+    else { v = v1 * (1 + (r - 1) * f); P = P1 * Math.pow(v1 / v, n); }
+    const T = P * v / R, dU = cv * (T - T1);
+    let W;
+    if (n === Infinity) W = 0;
+    else if (Math.abs(n - 1) < 1e-9) W = R * T1 * Math.log(v / v1);
+    else W = (P1 * v1 - P * v) / (n - 1);
+    return { v, P, T, W, dU, Q: dU + W, dH: cp * (T - T1), ds: cv * Math.log(T / T1) + R * Math.log(v / v1) };
+  }
+  return { n, r, cv, cp, at, end: at(1) };
+}
+// MODEL-END
+// Checks (node test): k=2, γ=1.4 → W_isobaric=86.1, W_isothermal=59.7, W_adiabatic=52.1 kJ/kg; Q_adiabatic=0
+
+const $ = id => document.getElementById(id);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fx = (x, d) => (Math.abs(x) < 0.05 && d <= 1 ? 0 : x).toFixed(d);
+const S = { p: "isothermal", dir: 1, k: 2, n: 1.25, g: 1.4, f: 0, running: false, speed: 1, hold: 0 };
+let M = model(S.p, S.dir, S.k, S.n, S.g);
+
+// ---------- particles ----------
+const NP = 36, parts = [];
+for (let i = 0; i < NP; i++) { const a = Math.random() * 6.283; parts.push({ x: Math.random(), y: Math.random(), vx: Math.cos(a), vy: Math.sin(a) }); }
+
+// ---------- canvas ----------
+const cv = $("cv"), ctx = cv.getContext("2d"); let W = 0; const H = 330;
+function resize() { const d = window.devicePixelRatio || 1; W = cv.clientWidth; cv.width = Math.round(W * d); cv.height = Math.round(H * d); ctx.setTransform(d, 0, 0, d, 0, 0); }
+window.addEventListener("resize", resize);
+function tCol(T) { const t = Math.max(0, Math.min(1, (T - 150) / 600)); return `hsl(${220 - 210 * t},80%,${52 + 6 * t}%)`; }
+function arrow(x1, y1, x2, y2, col, w) {
+  ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = w || 2.5;
+  ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+  const a = Math.atan2(y2 - y1, x2 - x1); ctx.beginPath();
+  ctx.moveTo(x2, y2); ctx.lineTo(x2 - 8 * Math.cos(a - 0.5), y2 - 8 * Math.sin(a - 0.5)); ctx.lineTo(x2 - 8 * Math.cos(a + 0.5), y2 - 8 * Math.sin(a + 0.5)); ctx.fill();
+}
+
+function draw(dt) {
+  const ink = css("--ink"), muted = css("--muted"), line = css("--line");
+  const st = M.at(S.f), ahead = M.at(Math.min(1, S.f + 0.02)), behind = M.at(Math.max(0, S.f - 0.02));
+  const dQ = ahead.Q - behind.Q, dV = ahead.v - behind.v;
+  ctx.clearRect(0, 0, W, H);
+  // ---- cylinder ----
+  const pw = Math.min(130, W * 0.32), cx = 22, cw = pw - 44, top = 30, Hm = 205;
+  const vRef = v1 * Math.max(1, S.dir > 0 && S.p !== "isochoric" ? S.k : 1);
+  const gh = Math.max(14, Hm * st.v / vRef);
+  ctx.fillStyle = tCol(st.T); ctx.globalAlpha = 0.25; ctx.fillRect(cx, top, cw, gh); ctx.globalAlpha = 1;
+  // molecules
+  const sp = 0.9 * Math.sqrt(st.T / 300);
+  ctx.fillStyle = tCol(st.T);
+  for (const q of parts) {
+    q.x += q.vx * sp * dt; q.y += q.vy * sp * dt * (Hm / gh) * 0.6;
+    if (q.x < 0) { q.x = -q.x; q.vx *= -1; } if (q.x > 1) { q.x = 2 - q.x; q.vx *= -1; }
+    if (q.y < 0) { q.y = -q.y; q.vy *= -1; } if (q.y > 1) { q.y = 2 - q.y; q.vy *= -1; }
+    q.x = Math.min(1, Math.max(0, q.x)); q.y = Math.min(1, Math.max(0, q.y));
+    ctx.beginPath(); ctx.arc(cx + 4 + q.x * (cw - 8), top + 4 + q.y * (gh - 8), 2.6, 0, 6.283); ctx.fill();
+  }
+  // walls
+  ctx.strokeStyle = ink; ctx.lineWidth = 2;
+  if (S.p === "adiabatic") { ctx.setLineDash([3, 3]); ctx.lineWidth = 5; ctx.strokeStyle = muted; }
+  ctx.beginPath(); ctx.moveTo(cx, top + Hm + 30); ctx.lineTo(cx, top); ctx.lineTo(cx + cw, top); ctx.lineTo(cx + cw, top + Hm + 30); ctx.stroke();
+  ctx.setLineDash([]);
+  // piston + rod
+  ctx.fillStyle = ink; ctx.fillRect(cx + 2, top + gh, cw - 4, 18);
+  ctx.strokeStyle = ink; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(cx + cw / 2, top + gh + 18); ctx.lineTo(cx + cw / 2, H - 4); ctx.stroke();
+  if (S.p === "isochoric") { ctx.fillStyle = css("--iso-v"); ctx.font = "bold 11px system-ui"; ctx.textAlign = "center"; ctx.fillText("🔒 locked", cx + cw / 2, top + gh + 34); }
+  // heat arrows
+  const moving = S.running && S.f < 1;
+  if (S.p === "adiabatic") { ctx.fillStyle = muted; ctx.font = "11px system-ui"; ctx.textAlign = "center"; ctx.fillText("insulated", cx + cw / 2, top + Hm + 46 > H - 8 ? H - 8 : top + Hm + 46); }
+  else if (Math.abs(dQ) > 1e-6) {
+    const qc = css("--q"), y0 = top + Math.min(gh, 120) / 2, inn = dQ > 0, off = moving ? (performance.now() / 200 % 1) * 4 : 0;
+    for (const sgn of [-1, 1]) {
+      const xw = sgn < 0 ? cx : cx + cw, xo = xw + sgn * 18;
+      for (const dy of [-12, 12]) inn ? arrow(xo + sgn * off, y0 + dy, xw + sgn * 3, y0 + dy, qc) : arrow(xw + sgn * 3, y0 + dy, xo + sgn * off, y0 + dy, qc);
+    }
+    ctx.fillStyle = qc; ctx.font = "bold 11px system-ui"; ctx.textAlign = "center"; ctx.fillText(inn ? "Q in" : "Q out", cx + cw / 2, top - 8);
+  }
+  // work arrow
+  if (Math.abs(dV) > 1e-9) {
+    const wc = css("--w"), xr = cx + cw / 2 + 12, yb = top + gh + 30;
+    dV > 0 ? arrow(xr, yb, xr, yb + 26, wc) : arrow(xr, yb + 26, xr, yb, wc);
+    ctx.fillStyle = wc; ctx.font = "bold 11px system-ui"; ctx.textAlign = "left"; ctx.fillText(dV > 0 ? "W out" : "W in", xr + 4, yb + 40);
+  }
+  ctx.fillStyle = ink; ctx.font = "12px system-ui"; ctx.textAlign = "center"; ctx.fillText(Math.round(st.T) + " K", cx + cw / 2, top + 16);
+  // ---- P-V graph ----
+  const gx = pw + 34, gy = 10, gw = W - gx - 10, gH = H - 44;
+  const all = PROCS.map(p => ({ p, m: model(p.id, S.dir, S.k, S.n, S.g) }));
+  let Pmax = 0, Vmax = v1;
+  for (const a of all) for (let f = 0; f <= 1; f += 0.05) { const q = a.m.at(f); Pmax = Math.max(Pmax, q.P); Vmax = Math.max(Vmax, q.v); }
+  Pmax *= 1.08; Vmax *= 1.1;
+  const X = v => gx + v / Vmax * gw, Y = P => gy + gH - P / Pmax * gH;
+  ctx.strokeStyle = line; ctx.lineWidth = 1; ctx.fillStyle = muted; ctx.font = "11px system-ui"; ctx.textAlign = "right";
+  const sP = nice(Pmax / 4);
+  for (let p = 0; p <= Pmax; p += sP) { const y = Y(p); ctx.beginPath(); ctx.moveTo(gx, y); ctx.lineTo(gx + gw, y); ctx.stroke(); ctx.fillText(Math.round(p), gx - 4, y + 4); }
+  ctx.textAlign = "center"; const sV = nice(Vmax / 4);
+  for (let v = 0; v <= Vmax; v += sV) ctx.fillText(+v.toFixed(2), X(v), gy + gH + 14);
+  ctx.fillText("v (m³/kg)", gx + gw / 2, H - 4);
+  ctx.save(); ctx.translate(pw + 8, gy + gH / 2); ctx.rotate(-Math.PI / 2); ctx.fillText("P (kPa)", 0, 0); ctx.restore();
+  ctx.strokeStyle = ink; ctx.beginPath(); ctx.moveTo(gx, gy); ctx.lineTo(gx, gy + gH); ctx.lineTo(gx + gw, gy + gH); ctx.stroke();
+  // work area under active curve
+  if (S.p !== "isochoric") {
+    ctx.fillStyle = css("--w"); ctx.globalAlpha = 0.15; ctx.beginPath(); ctx.moveTo(X(v1), Y(0));
+    for (let f = 0; f <= S.f + 1e-9; f += 0.01) { const q = M.at(Math.min(f, S.f)); ctx.lineTo(X(q.v), Y(q.P)); }
+    ctx.lineTo(X(st.v), Y(st.P)); ctx.lineTo(X(st.v), Y(0)); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+  }
+  for (const a of all) {
+    const on = a.p.id === S.p; ctx.strokeStyle = css(a.p.col); ctx.lineWidth = on ? 3.2 : 1.6; ctx.globalAlpha = on ? 1 : 0.5;
+    ctx.beginPath(); for (let f = 0; f <= 1.0001; f += 0.01) { const q = a.m.at(Math.min(f, 1)); f === 0 ? ctx.moveTo(X(q.v), Y(q.P)) : ctx.lineTo(X(q.v), Y(q.P)); } ctx.stroke();
+    const e = a.m.end; ctx.fillStyle = css(a.p.col); ctx.font = (on ? "bold " : "") + "10.5px system-ui"; ctx.textAlign = "left";
+    ctx.fillText(a.p.id === "poly" ? "n=" + S.n.toFixed(2) : a.p.short, Math.min(X(e.v) + 4, gx + gw - 40), Y(e.P) + (a.p.id === "isochoric" ? -4 : 4));
+    ctx.globalAlpha = 1;
+  }
+  ctx.fillStyle = ink; ctx.beginPath(); ctx.arc(X(v1), Y(P1), 4, 0, 6.283); ctx.fill(); ctx.textAlign = "right"; ctx.fillText("1", X(v1) - 6, Y(P1) - 6);
+  ctx.fillStyle = css(PROCS.find(p => p.id === S.p).col); ctx.beginPath(); ctx.arc(X(st.v), Y(st.P), 7, 0, 6.283); ctx.fill();
+  ctx.strokeStyle = css("--card"); ctx.lineWidth = 2; ctx.stroke();
+  // live readouts & bars
+  $("live").innerHTML = `<span>P <b>${fx(st.P, 0)}</b> kPa</span><span>v <b>${st.v.toFixed(3)}</b> m³/kg</span><span>T <b>${fx(st.T, 0)}</b> K</span>`;
+  const e = M.end, sc = Math.max(Math.abs(e.Q), Math.abs(e.W), Math.abs(e.dU), 1);
+  for (const [id, val] of [["Q", st.Q], ["U", st.dU], ["W", st.W]]) {
+    const w = Math.abs(val) / sc * 50, b = $("b" + id);
+    b.style.width = w + "%"; b.style.left = (val >= 0 ? 50 : 50 - w) + "%";
+    $("n" + id).textContent = (val >= 0 ? "+" : "") + fx(val, 1) + " kJ";
+  }
+  $("eq").textContent = `Q = ΔU + W  →  ${fx(st.Q, 1)} = ${fx(st.dU, 1)} + ${fx(st.W, 1)}`;
+}
+function nice(x) { const e = Math.pow(10, Math.floor(Math.log10(x))), m = x / e; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * e; }
+
+const DESC = {
+  isobaric: d => d > 0 ? "Constant P: heat in, gas expands and gets hotter" : "Constant P: heat out, gas shrinks and cools",
+  isothermal: d => d > 0 ? "Constant T: every kJ of heat in leaves as work (ΔU = 0)" : "Constant T: all work done on the gas leaves as heat",
+  poly: d => d > 0 ? "Polytropic: part of the work comes from heat, part from internal energy" : "Polytropic: work in, some leaves as heat, the rest heats the gas",
+  adiabatic: d => d > 0 ? "Adiabatic: no heat, so the gas pays for the work from U and cools" : "Adiabatic: no heat, so all the work in raises U and T",
+  isochoric: d => d > 0 ? "Constant V: no work, all heat goes into U (P and T rise)" : "Constant V: no work, heat out lowers U (P and T fall)"
+};
+
+let last = null;
+function loop(t) {
+  const dt = last === null ? 0 : Math.min((t - last) / 1000, 0.1); last = t;
+  if (S.running) {
+    if (S.f < 1) S.f = Math.min(1, S.f + dt * S.speed / 3);
+    else { S.hold += dt; if (S.hold > 1.3) { S.f = 0; S.hold = 0; } }
+  }
+  draw(dt); requestAnimationFrame(loop);
+}
+
+// ---------- UI ----------
+$("procs").innerHTML = PROCS.map(p => `<button data-id="${p.id}" style="border-color:var(${p.col})">${p.name}<br><span class="note">${p.short}</span></button>`).join("");
+$("procs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.p = b.dataset.id; S.f = 0; S.hold = 0; update(); setPlay(true); });
+function setPlay(r) { S.running = r; $("play").textContent = r ? "⏸ Pause" : "▶ Play"; }
+$("play").onclick = () => { if (!S.running && S.f >= 1) S.f = 0; setPlay(!S.running); };
+$("end").onclick = () => { setPlay(false); S.f = 1; };
+$("reset").onclick = () => { setPlay(false); S.f = 0; S.hold = 0; };
+const SPEEDS = [0.25, 0.5, 1, 2, 4];
+$("spd").onclick = () => { S.speed = SPEEDS[(SPEEDS.indexOf(S.speed) + 1) % SPEEDS.length]; $("spd").textContent = "Speed " + S.speed + "×"; };
+$("dExp").onclick = () => { S.dir = 1; S.f = 0; update(); };
+$("dCmp").onclick = () => { S.dir = -1; S.f = 0; update(); };
+$("k").oninput = e => { S.k = +e.target.value; update(); };
+$("n").oninput = e => { S.n = +e.target.value; update(); };
+$("g").oninput = e => { S.g = +e.target.value; if (S.n > S.g) S.n = S.g; update(); };
+
+function update() {
+  M = model(S.p, S.dir, S.k, S.n, S.g);
+  document.querySelectorAll("#procs button").forEach(b => b.classList.toggle("on", b.dataset.id === S.p));
+  const iv = S.p === "isochoric";
+  $("dExp").textContent = iv ? "Heating" : "Expansion"; $("dCmp").textContent = iv ? "Cooling" : "Compression";
+  $("dExp").classList.toggle("on", S.dir > 0); $("dCmp").classList.toggle("on", S.dir < 0);
+  $("kLab").textContent = iv ? (S.dir > 0 ? "Pressure ratio P₂/P₁" : "Pressure ratio P₁/P₂") : (S.dir > 0 ? "Volume ratio V₂/V₁" : "Compression ratio V₁/V₂");
+  $("vk").textContent = S.k.toFixed(2); $("vn").textContent = S.n.toFixed(2); $("vg").textContent = S.g.toFixed(2);
+  $("n").max = S.g; $("n").value = S.n; $("nBox").style.opacity = S.p === "poly" ? 1 : 0.5;
+  $("stage").textContent = DESC[S.p](S.dir);
+  const e = M.end;
+  $("warn").textContent = e.T > 1500 ? "T above 1500 K: real gases stop behaving with constant cp and cv here." : "";
+  const rows = [["isobaric", "0", "V/T = C", "P(V₂ − V₁)", "m·cp·ΔT"], ["isothermal", "1", "PV = C", "P₁V₁ ln(V₂/V₁)", "Q = W"],
+    ["poly", "n", "PVⁿ = C", "(P₁V₁ − P₂V₂)/(n − 1)", "W(γ − n)/(γ − 1)"], ["adiabatic", "γ", "PVᵞ = C", "(P₁V₁ − P₂V₂)/(γ − 1)", "0"],
+    ["isochoric", "∞", "P/T = C", "0", "m·cv·ΔT"]];
+  $("sum").innerHTML = rows.map(r => `<tr class="${r[0] === S.p ? "act" : ""}"><td style="color:var(${PROCS.find(p => p.id === r[0]).col})">${PROCS.find(p => p.id === r[0]).name}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join("");
+  const g = S.g, cvv = M.cv, cpp = M.cp, P2 = e.P, v2 = e.v, T2 = e.T;
+  let w = `State 1: P₁ = 100 kPa, T₁ = 300 K, v₁ = RT₁/P₁ = ${v1.toFixed(3)} m³/kg
+cv = R/(γ−1) = ${cvv.toFixed(4)},  cp = γ·cv = ${cpp.toFixed(4)} kJ/kg·K\n\n`;
+  if (S.p === "isobaric") w += `v₂ = ${v2.toFixed(3)} m³/kg,  T₂ = T₁·(v₂/v₁) = ${fx(T2, 1)} K
+W = P(v₂ − v₁) = 100 × ${(v2 - v1).toFixed(3)} = ${fx(e.W, 1)} kJ/kg
+Q = cp·ΔT = ${cpp.toFixed(4)} × ${fx(T2 - 300, 1)} = ${fx(e.Q, 1)} kJ/kg`;
+  else if (S.p === "isothermal") w += `v₂ = ${v2.toFixed(3)} m³/kg,  P₂ = P₁·v₁/v₂ = ${fx(P2, 1)} kPa
+W = RT ln(v₂/v₁) = 0.287 × 300 × ln(${(v2 / v1).toFixed(3)}) = ${fx(e.W, 1)} kJ/kg
+ΔU = 0  →  Q = W = ${fx(e.Q, 1)} kJ/kg`;
+  else if (S.p === "isochoric") w += `P₂ = ${fx(P2, 1)} kPa,  T₂ = T₁·(P₂/P₁) = ${fx(T2, 1)} K
+W = 0 (no volume change)
+Q = ΔU = cv·ΔT = ${cvv.toFixed(4)} × ${fx(T2 - 300, 1)} = ${fx(e.Q, 1)} kJ/kg`;
+  else { const n = M.n, nn = S.p === "adiabatic" ? "γ" : "n";
+    w += `${nn} = ${n.toFixed(2)},  v₂ = ${v2.toFixed(3)} m³/kg
+P₂ = P₁(v₁/v₂)^${nn} = ${fx(P2, 1)} kPa
+T₂ = T₁(v₁/v₂)^(${nn}−1) = ${fx(T2, 1)} K
+W = (P₁v₁ − P₂v₂)/(${nn} − 1) = R(T₁ − T₂)/(${nn} − 1)
+  = 0.287 × ${fx(300 - T2, 1)} / ${(n - 1).toFixed(2)} = ${fx(e.W, 1)} kJ/kg
+ΔU = cv·ΔT = ${fx(e.dU, 1)} kJ/kg
+Q = ΔU + W = ${fx(e.Q, 1)} kJ/kg` + (S.p === "poly" ? `   [check: W(γ−n)/(γ−1) = ${fx(e.W * (g - n) / (g - 1), 1)}]` : "  (adiabatic ✓)"); }
+  w += `\nΔs = cv ln(T₂/T₁) + R ln(v₂/v₁) = ${e.ds.toFixed(4)} kJ/kg·K`;
+  $("work").textContent = w;
+  checkCh();
+}
+
+// ---------- challenges ----------
+const CH = [
+  { t: "Make the gas <b>expand AND get hotter</b>. Which process can do it?", ok: () => S.dir > 0 && S.p !== "isochoric" && M.end.T > T1 + 1, d: () => `Yes: ${PROCS.find(p => p.id === S.p).name} expansion, T₂ = ${fx(M.end.T, 0)} K. Only n < 1 can do this.` },
+  { t: "Make the gas <b>take in heat but cool down</b> while expanding.", ok: () => S.dir > 0 && M.end.Q > 0.5 && M.end.T < T1 - 1, d: () => `Q = +${fx(M.end.Q, 1)} kJ but T falls to ${fx(M.end.T, 0)} K, because W > Q. This needs 1 < n < γ.` },
+  { t: "Exam style: raise air (γ = 1.40) above <b>500 K by compression with no heat transfer</b>. What compression ratio was needed?", ok: () => S.p === "adiabatic" && S.dir < 0 && Math.abs(S.g - 1.4) < 0.005 && M.end.T > 500, d: () => `r = ${S.k.toFixed(2)} → T₂ = ${fx(M.end.T, 0)} K. Minimum is (500/300)^(1/0.4) = 3.59.` },
+  { t: "Make <b>W = 0 but ΔU = 200 kJ/kg</b> (±10) with γ = 1.40.", ok: () => S.p === "isochoric" && Math.abs(M.end.dU - 200) < 10 && Math.abs(S.g - 1.4) < 0.005, d: () => `Isochoric heating with P₂/P₁ = ${S.k.toFixed(2)}: all heat goes into U (exact 1.93).` }
+];
+function checkCh() { $("chs").innerHTML = CH.map(c => { const o = c.ok(); return `<div class="ch"><span class="tick">${o ? "✅" : "⬜"}</span><div>${c.t}${o ? `<div class="ok" style="font-weight:500">${c.d()}</div>` : ""}</div></div>`; }).join(""); }
+
+// ---------- predict ----------
+document.querySelectorAll("#predict .opt").forEach(b => b.onclick = () => {
+  const ok = b.dataset.a === "isobaric";
+  $("predictOut").innerHTML = (ok ? '<span class="ok">Correct.</span> ' : '<span class="no">Not quite.</span> ') +
+    "Work is the area under the P-V curve. Isobaric keeps P at 100 kPa the whole way, which gives the biggest area (86.1 kJ). Isothermal gives 59.7 kJ and adiabatic gives 52.1 kJ, because the steeper curve leaves less area. Tap each process and watch the shaded area.";
+  S.k = 2; S.dir = 1; S.g = 1.4; S.p = "isobaric"; S.f = 0; update(); setPlay(true);
+});
+
+// ---------- quiz ----------
+const QZ = [
+  { q: "Isothermal expansion of an ideal gas: ΔU = ?", o: ["Equal to Q", "Zero", "Equal to −W"], a: 1, e: "U depends only on T. If T is constant, ΔU = 0, so Q = W." },
+  { q: "For a constant-volume process, the polytropic index n is…", o: ["0", "1", "γ", "∞"], a: 3, e: "PVⁿ = C → P^(1/n)V = C. As n → ∞, V = constant." },
+  { q: "Polytropic expansion with 1 < n < γ. The gas…", o: ["Rejects heat, T rises", "Absorbs heat, T falls", "Absorbs heat, T rises"], a: 1, e: "Q = W(γ−n)/(γ−1) > 0, and with n > 1 the temperature still falls." },
+  { q: "1 kg air at 100 kPa expands at constant pressure from 0.861 to 1.722 m³. W = ?", o: ["59.7 kJ", "86.1 kJ", "172.2 kJ", "0"], a: 1, e: "W = PΔV = 100 × 0.861 = 86.1 kJ." },
+  { q: "On a P-V diagram through the same point, which curve is steeper?", o: ["Isothermal", "Adiabatic", "Same slope"], a: 1, e: "Adiabatic slope = −γP/V and isothermal slope = −P/V. Adiabatic is γ times steeper." }
+];
+$("quiz").innerHTML = QZ.map((z, i) => `<div class="qa"><b>Q${i + 1}. ${z.q}</b>${z.o.map((t, j) => `<button class="opt" data-q="${i}" data-j="${j}">${t}</button>`).join("")}<p class="exp" id="qe${i}"></p></div>`).join("");
+$("quiz").addEventListener("click", e => { const b = e.target.closest("button[data-q]"); if (!b) return; const z = QZ[+b.dataset.q], ok = +b.dataset.j === z.a;
+  $("qe" + b.dataset.q).innerHTML = (ok ? '<span class="ok">Correct.</span> ' : `<span class="no">Answer: ${z.o[z.a]}.</span> `) + z.e; });
+
+resize(); update(); requestAnimationFrame(loop);
+</script>
+</body></html>

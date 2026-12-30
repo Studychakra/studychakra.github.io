@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Column buckling lab | Study Chakra</title>
+<meta name="description" content="Push four columns with different end conditions and see which one buckles first. English and Hindi.">
+<link rel="icon" href="../../assets/icons/icon.svg" type="image/svg+xml">
+<script>(function(){var t=null;try{t=localStorage.getItem('sc.theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<style>
+/* Layout: one column like a workshop test sheet — live 4-column rig on top, controls and readouts under it, learning cards below */
+:root{
+  --bg:#eef0f2; --paper:#ffffff; --ink:#1b2430; --muted:#5b6673; --line:#d3d8de;
+  --accent:#d98a00; --steel:#2f4a63; --ghost:#8a96a3;
+  --ok:#1f7a4d; --ok-bg:#e3f4ea; --bad:#b4332b; --bad-bg:#fbe6e4;
+  --display:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari","Nirmala UI",sans-serif;
+  --hi:"Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif;
+  --mono:ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12171d; --paper:#1a2129; --ink:#e6eaee; --muted:#9aa5b1; --line:#2c3642;
+  --accent:#f0a826; --steel:#8fb3d4; --ghost:#6c7885;
+  --ok:#5fcf93; --ok-bg:#16301f; --bad:#f08a80; --bad-bg:#3a1c1a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12171d; --paper:#1a2129; --ink:#e6eaee; --muted:#9aa5b1; --line:#2c3642;
+  --accent:#f0a826; --steel:#8fb3d4; --ghost:#6c7885;
+  --ok:#5fcf93; --ok-bg:#16301f; --bad:#f08a80; --bad-bg:#3a1c1a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+header{padding-block:28px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,6vw,38px);line-height:1.1;margin:6px 0 8px;text-wrap:balance}
+h2{font-family:var(--display);font-size:20px;font-weight:700;margin:0 0 8px}
+p{margin:0}
+.hi{font-family:var(--hi);color:var(--muted)}
+.lead{max-width:62ch}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.rig{padding:8px}
+canvas{display:block;width:100%;height:440px;touch-action:none}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px var(--body);min-height:44px;padding:8px 16px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.primary{background:var(--accent);border-color:var(--accent);color:#1a1206}
+.ctl{display:flex;flex-direction:column;gap:2px}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-weight:600;flex-wrap:wrap}
+.ctl output{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--ink)}
+input[type=range]{width:100%;height:32px;accent-color:var(--accent)}
+.chk{display:flex;gap:8px;align-items:center;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--accent)}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.pill{display:inline-block;font-family:var(--mono);font-size:12px;padding:2px 8px;border-radius:99px;background:var(--ok-bg);color:var(--ok)}
+.pill.b{background:var(--bad-bg);color:var(--bad)}
+.formula{font-family:var(--mono);font-size:14px;background:var(--bg);border-radius:8px;padding:10px 12px;overflow-x:auto;white-space:nowrap}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:520px){.opts{grid-template-columns:1fr}}
+.opts button{text-align:left;font-weight:500}
+.opts button.right{border-color:var(--ok);background:var(--ok-bg)}
+.opts button.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.fb{font-size:14px;padding:8px 12px;border-left:3px solid var(--ok);background:var(--ok-bg);border-radius:0 6px 6px 0}
+.fb.miss{border-color:var(--bad);background:var(--bad-bg)}
+ul.ch{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+ul.ch li{display:flex;gap:10px;align-items:flex-start}
+.tick{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:transparent;margin-top:1px}
+li.done .tick{border-color:var(--ok);background:var(--ok);color:var(--paper)}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:6px}
+.note{font-size:13px;color:var(--muted)}
+</style></head><body>
+
+<div class="wrap">
+  <header>
+    <a href="../../section.html?s=mechanical" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600">Back to Study Chakra</a>
+    <h1>Column Buckling Lab</h1>
+    <p class="lead">Four identical steel rods, pushed with the same force. Only the way their ends are held is different. Press <b>Push</b> and watch which one gives up first.</p>
+    <p class="lead hi">चार एक जैसी स्टील की छड़ें, एक जैसा बल। फ़र्क सिर्फ इतना है कि उनके सिरे कैसे पकड़े हैं। <b>Push</b> दबाइए और देखिए कौन पहले मुड़ती है।</p>
+  </header>
+
+  <section class="card">
+    <h2>First, guess <span class="hi" style="font-size:17px">पहले अंदाज़ा लगाइए</span></h2>
+    <p>We push all four with the same force and keep increasing it. Which one buckles first?</p>
+    <p class="hi">चारों पर एक जैसा बल लगाकर धीरे-धीरे बढ़ाते हैं। सबसे पहले कौन buckle होगी?</p>
+    <div class="opts" id="predict"></div>
+    <div id="predictFb" hidden></div>
+  </section>
+
+  <section class="card rig">
+    <canvas id="sim" aria-label="Four columns with different end conditions under the same axial load"></canvas>
+  </section>
+
+  <section class="card">
+    <div class="btns">
+      <button class="primary" id="play" type="button">▶ Push</button>
+      <button id="reset" type="button">↺ Reset</button>
+      <button id="speed" type="button">Speed 1×</button>
+    </div>
+    <div class="ctl">
+      <label for="load">Load P (same on all four) <output id="loadOut">0.0 kN</output></label>
+      <input type="range" id="load" min="0" max="1000" step="1" value="0">
+    </div>
+    <div class="ctl">
+      <label for="len">Actual length L <output id="lenOut">2.00 m</output></label>
+      <input type="range" id="len" min="500" max="4000" step="10" value="2000">
+    </div>
+    <label class="chk" for="showLe"><input type="checkbox" id="showLe" checked> Show effective length Lₑ (orange bracket) <span class="hi">प्रभावी लंबाई दिखाएँ</span></label>
+    <p class="note">Rod: solid steel, d = 20 mm, E = 200 GPa, I = πd⁴/64 = 7854 mm⁴. Ideal straight column, elastic, Euler theory. Before buckling, the sideways bow is exaggerated so you can see it growing.</p>
+    <p class="note">Euler’s formula is only for long, thin columns. In the 100 kN challenge below the rod gets so short (about 0.79 m) that the stress would be about 318 MPa. Mild steel yields near 250 MPa, so a real rod would yield before it buckles.</p>
+  </section>
+
+  <section class="card">
+    <h2>Live numbers <span class="hi" style="font-size:17px">लाइव मान</span></h2>
+    <div class="tbl"><table>
+      <thead><tr><th>End condition</th><th>Lₑ</th><th>Pₑ (buckling load)</th><th>Status</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <div class="formula" id="formula"></div>
+    <p class="note">Pₑ ∝ 1/Lₑ². Halve Lₑ and the column carries 4 times more load. <span class="hi">Lₑ आधी करो, column 4 गुना भार सहेगा।</span></p>
+  </section>
+
+  <section class="card">
+    <h2>Why the grip matters <span class="hi" style="font-size:17px">पकड़ क्यों ज़रूरी है</span></h2>
+    <p>The orange bracket is the part of the rod that is really free to bow like a hinged column. A tight (fixed) grip stops the ends from turning, so less of the rod can bend. The dots mark where the bend changes direction.</p>
+    <p class="hi">नारंगी ब्रैकेट छड़ का वह हिस्सा है जो सच में मुड़ने के लिए आज़ाद है। Fixed पकड़ सिरों को घूमने नहीं देती, इसलिए कम हिस्सा मुड़ता है। बिंदु वहाँ हैं जहाँ मोड़ की दिशा बदलती है।</p>
+    <p>Fixed–Free is the odd one: its dashed mirror image below the ground shows it behaves like half of a hinged column that is <b>2L</b> long. That is why it is the weakest.</p>
+    <p class="hi">Fixed–Free अलग है: ज़मीन के नीचे की डैश वाली परछाईं दिखाती है कि यह <b>2L</b> लंबे hinged column का आधा हिस्सा जैसा है। इसलिए यह सबसे कमज़ोर है।</p>
+  </section>
+
+  <section class="card">
+    <h2>Challenges <span class="hi" style="font-size:17px">चुनौतियाँ</span></h2>
+    <ul class="ch">
+      <li id="c1"><span class="tick">✓</span><div><p>Set L so the <b>Hinged–Hinged</b> rod buckles at about 1 kN (0.95–1.05 kN).</p><p class="hi">L ऐसी रखिए कि Hinged–Hinged छड़ लगभग 1 kN पर buckle हो।</p></div></li>
+      <li id="c2"><span class="tick">✓</span><div><p>Make the <b>Fixed–Fixed</b> rod need 100 kN or more to buckle.</p><p class="hi">Fixed–Fixed छड़ को buckle होने के लिए 100 kN या अधिक चाहिए हो।</p></div></li>
+      <li id="c3"><span class="tick">✓</span><div><p>Stop the load when <b>exactly two</b> rods have buckled. Which two?</p><p class="hi">भार वहीं रोकिए जब ठीक दो छड़ें buckle हुई हों। कौन-सी दो?</p></div></li>
+    </ul>
+    <p class="note">What if: at L = 4 m, which end condition matches the hinged rod at 2 m? Why does a tall flagpole need a deep foundation? <span class="hi">सोचिए: L = 4 m पर कौन-सी स्थिति 2 m वाले hinged rod के बराबर है?</span></p>
+    <p class="note">Common mistake: thinking a fixed–free column has Lₑ = L/2 because one end is fixed. It is 2L, the longest of all. <span class="hi">आम गलती: fixed–free का Lₑ = L/2 मानना। यह 2L है, सबसे लंबा।</span></p>
+  </section>
+
+  <section class="card">
+    <h2>Quick recall <span class="hi" style="font-size:17px">झटपट दोहराव</span></h2>
+    <div id="quiz"></div>
+  </section>
+</div>
+
+<script>
+// Model: Euler Pe = π²EI/Le². Check: d=20 mm → I=7854 mm⁴; L=2000 mm hinged → Pe = 9.8696·200000·7854/2000² ≈ 3875 N (3.88 kN).
+const E=200000, I=Math.PI*Math.pow(20,4)/64; // N/mm², mm⁴
+const kL=4.4934; // fixed–pinned: tan(kL)=kL
+function fpRaw(t){return Math.sin(kL*t)-kL*Math.cos(kL*t)-kL*t+kL}
+let fpMax=0;for(let i=0;i<=400;i++)fpMax=Math.max(fpMax,fpRaw(i/400));
+const CASES=[
+ {id:'fr',name:'Fixed–Free',hi:'एक fixed, एक free',k:2,  kTxt:'2L',   bot:'fixed',top:'free',  shape:t=>1-Math.cos(Math.PI*t/2), seg:[-1,1], inf:[]},
+ {id:'pp',name:'Hinged–Hinged',hi:'दोनों hinged',k:1,   kTxt:'L',    bot:'pin',  top:'pin',   shape:t=>Math.sin(Math.PI*t),     seg:[0,1],  inf:[]},
+ {id:'fp',name:'Fixed–Hinged',hi:'एक fixed, एक hinged',k:1/Math.SQRT2,kTxt:'L/√2',bot:'fixed',top:'pin',shape:t=>fpRaw(t)/fpMax, seg:[0.30,1], inf:[0.30]},
+ {id:'ff',name:'Fixed–Fixed',hi:'दोनों fixed',k:0.5,   kTxt:'L/2',  bot:'fixed',top:'fixed', shape:t=>(1-Math.cos(2*Math.PI*t))/2, seg:[0.25,0.75], inf:[0.25,0.75]}
+];
+const st={L:2000,P:0,running:false,speed:1,defl:[0,0,0,0],c:[false,false,false]};
+function Pe(c){const Le=c.k*st.L;return Math.PI*Math.PI*E*I/(Le*Le)}
+function Pmax(){return 4.6*Pe(CASES[1])}
+
+const cv=document.getElementById('sim'),ctx=cv.getContext('2d');
+let W=0,H=400;
+function size(){const dpr=window.devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+window.addEventListener('resize',size);
+function css(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function mix(a,b,t){const pa=hex(a),pb=hex(b);if(!pa||!pb)return a;return`rgb(${pa.map((v,i)=>Math.round(v+(pb[i]-v)*t)).join(',')})`}
+function hex(h){const m=/^#([0-9a-f]{6})$/i.exec(h);if(!m)return null;const n=parseInt(m[1],16);return[n>>16&255,n>>8&255,n&255]}
+
+function hatch(x,y,w,h,col){ctx.fillStyle=col;ctx.globalAlpha=.18;ctx.fillRect(x,y,w,h);ctx.globalAlpha=1;ctx.strokeStyle=col;ctx.lineWidth=1;ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();for(let i=-h;i<w;i+=7){ctx.beginPath();ctx.moveTo(x+i,y+h);ctx.lineTo(x+i+h,y);ctx.stroke()}ctx.restore();ctx.strokeRect(x,y,w,h)}
+function pin(x,y,up,col){ctx.strokeStyle=col;ctx.fillStyle=css('--paper');ctx.lineWidth=1.5;const d=up?-1:1;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-10,y+d*14);ctx.lineTo(x+10,y+d*14);ctx.closePath();ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(x-16,y+d*14);ctx.lineTo(x+16,y+d*14);ctx.stroke();ctx.beginPath();ctx.arc(x,y,4,0,7);ctx.fill();ctx.stroke()}
+
+function draw(){
+  const ink=css('--ink'),muted=css('--muted'),steel=css('--steel'),acc=css('--accent'),bad=css('--bad'),ghost=css('--ghost'),ok=css('--ok');
+  ctx.clearRect(0,0,W,H);
+  const slot=W/4,top=56,col=Math.min(150,H*0.36),base=top+col,maxD=Math.min(slot*0.28,30);
+  const showLe=document.getElementById('showLe').checked;
+  ctx.font='600 12px system-ui,sans-serif';ctx.textAlign='center';
+  // ground line
+  CASES.forEach((c,i)=>{
+    const cx=slot*i+slot*0.55,r=st.P/Pe(c),buck=r>=1,d=st.defl[i];
+    const colr=buck?bad:mix(steel,acc,Math.min(1,r));
+    // load arrow
+    ctx.strokeStyle=ink;ctx.fillStyle=ink;ctx.lineWidth=2;const tipX=cx+(c.top==='free'?d*c.shape(1):0);
+    const aLen=10+Math.min(26,22*st.P/Pmax()*4);
+    ctx.beginPath();ctx.moveTo(tipX,top-8-aLen);ctx.lineTo(tipX,top-10);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(tipX,top-4);ctx.lineTo(tipX-5,top-12);ctx.lineTo(tipX+5,top-12);ctx.closePath();ctx.fill();
+    // supports
+    if(c.bot==='fixed')hatch(cx-22,base,44,12,muted);else pin(cx,base,false,muted);
+    if(c.top==='fixed')hatch(cx-22,top-12,44,12,muted);else if(c.top==='pin')pin(cx,top,true,muted);
+    // ghost (fixed–free mirror below ground)
+    if(showLe&&c.id==='fr'){ctx.setLineDash([5,5]);ctx.strokeStyle=ghost;ctx.lineWidth=3;ctx.beginPath();
+      for(let j=0;j<=40;j++){const t=j/40;const x=cx+d*c.shape(t),y=base+t*col;j?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.stroke();ctx.setLineDash([]);
+      ctx.fillStyle=ghost;ctx.font='500 11px system-ui,sans-serif';ctx.fillText('mirror',cx+d+2,base+col+16);ctx.font='600 12px system-ui,sans-serif'}
+    // column
+    ctx.strokeStyle=colr;ctx.lineWidth=6;ctx.lineCap='round';ctx.beginPath();
+    for(let j=0;j<=60;j++){const t=j/60;const x=cx+d*c.shape(t),y=base-t*col;j?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.stroke();
+    // inflection dots
+    if(showLe)c.inf.forEach(t=>{ctx.fillStyle=css('--paper');ctx.strokeStyle=acc;ctx.lineWidth=2;ctx.beginPath();ctx.arc(cx+d*c.shape(t),base-t*col,4.5,0,7);ctx.fill();ctx.stroke()});
+    // Le bracket
+    if(showLe){const bx=cx-26,y1=base-c.seg[1]*col,y2=base-c.seg[0]*col;ctx.strokeStyle=acc;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(bx+5,y1);ctx.lineTo(bx,y1);ctx.lineTo(bx,y2);ctx.lineTo(bx+5,y2);ctx.stroke();
+      ctx.save();ctx.translate(bx-7,(y1+y2)/2);ctx.rotate(-Math.PI/2);ctx.fillStyle=acc;ctx.font='600 12px ui-monospace,monospace';ctx.fillText('Lₑ='+c.kTxt,0,0);ctx.restore()}
+    // labels
+    ctx.fillStyle=ink;ctx.font='700 14px system-ui,sans-serif';
+    const ly=c.id==='fr'&&showLe?base+col+24:base+34;
+    const parts=c.name.split('–');ctx.fillText(parts[0]+'–',cx,ly);ctx.fillText(parts[1],cx,ly+15);
+    ctx.font='500 12px ui-monospace,monospace';ctx.fillStyle=buck?bad:ok;ctx.fillText(buck?'BUCKLED':(r*100).toFixed(0)+'%',cx,ly+32);
+  });
+  // ground
+  ctx.strokeStyle=muted;ctx.lineWidth=1;ctx.setLineDash([2,4]);ctx.beginPath();ctx.moveTo(0,base+12.5);ctx.lineTo(W,base+12.5);ctx.stroke();ctx.setLineDash([]);
+  ctx.textAlign='left';ctx.fillStyle=muted;ctx.font='500 12px ui-monospace,monospace';ctx.fillText('P = '+(st.P/1000).toFixed(2)+' kN on each',6,16);
+}
+
+// time loop
+let last=null;
+function step(dt){
+  if(st.running){st.P=Math.min(Pmax(),st.P+dt*st.speed*Pmax()/9);if(st.P>=Pmax())setRun(false);syncLoad()}
+  const slot=(W||360)/4,maxD=Math.min(slot*0.28,30);
+  CASES.forEach((c,i)=>{const r=st.P/Pe(c);let tgt=r<1?Math.min(maxD*0.5,1.5/(1-r)):maxD*(0.8+0.2*Math.min(1,(r-1)*3));
+    st.defl[i]+=(tgt-st.defl[i])*Math.min(1,dt*8)});
+}
+function loop(t){if(last!==null)step(Math.min((t-last)/1000,0.1));last=t;draw();requestAnimationFrame(loop)}
+
+// UI
+const loadEl=document.getElementById('load'),lenEl=document.getElementById('len');
+function syncLoad(){loadEl.value=Math.round(st.P/Pmax()*1000);update()}
+function setRun(v){st.running=v;document.getElementById('play').textContent=v?'❚❚ Pause':'▶ Push'}
+document.getElementById('play').onclick=()=>{if(st.P>=Pmax())st.P=0;setRun(!st.running)};
+document.getElementById('reset').onclick=()=>{setRun(false);st.P=0;st.defl=[0,0,0,0];syncLoad()};
+const speeds=[0.5,1,2];let si=1;document.getElementById('speed').onclick=e=>{si=(si+1)%3;st.speed=speeds[si];e.target.textContent='Speed '+speeds[si]+'×'};
+loadEl.oninput=()=>{setRun(false);st.P=loadEl.value/1000*Pmax();update()};
+lenEl.oninput=()=>{const frac=st.P/Pmax();st.L=+lenEl.value;st.P=frac*Pmax();update()};
+document.getElementById('showLe').onchange=()=>{};
+
+function kN(n){return(n/1000).toFixed(n<10000?2:1)+' kN'}
+function update(){
+  document.getElementById('loadOut').textContent=kN(st.P);
+  document.getElementById('lenOut').textContent=(st.L/1000).toFixed(2)+' m';
+  let nb=0;
+  document.getElementById('rows').innerHTML=CASES.map(c=>{const p=Pe(c),b=st.P>=p;if(b)nb++;
+    return`<tr><td><b>${c.name}</b><br><span class="hi" style="font-size:12px">${c.hi}</span></td><td>${c.kTxt} = ${(c.k*st.L/1000).toFixed(2)} m</td><td>${kN(p)}</td><td><span class="pill${b?' b':''}">${b?'Buckled':'Safe'}</span></td></tr>`}).join('');
+  const pp=Pe(CASES[1]);
+  document.getElementById('formula').textContent=`Hinged: Pₑ = π²EI/Lₑ² = 9.87 × 200000 × 7854 / ${st.L}² = ${(pp).toFixed(0)} N`;
+  // challenges
+  if(pp>=950&&pp<=1050)st.c[0]=true;
+  if(Pe(CASES[3])>=100000)st.c[1]=true;
+  if(nb===2&&!st.running)st.c[2]=true;
+  st.c.forEach((d,i)=>document.getElementById('c'+(i+1)).classList.toggle('done',d));
+  if(nb>=1&&!predicted)revealPredict(-1);
+}
+
+// prediction
+const PO=['Fixed–Free','Hinged–Hinged','Fixed–Hinged','Fixed–Fixed'];let predicted=false,pick=-1;
+const pEl=document.getElementById('predict');
+PO.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.id='pr'+i;b.textContent=t;b.onclick=()=>{pick=i;revealPredict(i)};pEl.appendChild(b)});
+function revealPredict(i){predicted=true;const bs=pEl.querySelectorAll('button');bs.forEach(b=>b.disabled=true);bs[0].classList.add('right');if(i>0)bs[i].classList.add('wrong');
+  const fb=document.getElementById('predictFb');fb.hidden=false;fb.className='fb'+(i===0||i<0?'':' miss');
+  fb.innerHTML=(i===0?'<b>Correct!</b> ':i<0?'<b>Answer:</b> ':'<b>Not quite.</b> ')+'Fixed–Free goes first. Its free top can swing sideways, so Lₑ = 2L and Pₑ is only ¼ of the hinged rod. Press Push to see it.<span class="hi" style="display:block">Fixed–Free सबसे पहले। ऊपर का free सिरा बगल में झूल सकता है, इसलिए Lₑ = 2L और Pₑ hinged का सिर्फ ¼ है।</span>'}
+
+// recall quiz
+const Q=[
+ {q:'Effective length of a column with both ends fixed:',qh:'दोनों सिरे fixed वाले column की प्रभावी लंबाई:',o:['L','2L','L/2','L/√2'],a:2,e:'Fixed ends stop rotation, so only the middle half bends: Lₑ = L/2.'},
+ {q:'If Lₑ is doubled, Euler’s buckling load becomes:',qh:'Lₑ दोगुनी करने पर Euler buckling भार हो जाता है:',o:['Double','Half','One-fourth','Four times'],a:2,e:'Pₑ ∝ 1/Lₑ², so (1/2)² = 1/4.'},
+ {q:'Which column is strongest against buckling (same L, E, I)?',qh:'कौन-सा column buckling के खिलाफ सबसे मज़बूत है (L, E, I समान)?',o:['Fixed–Free','Hinged–Hinged','Fixed–Hinged','Fixed–Fixed'],a:3,e:'Shortest Lₑ (L/2) gives the highest Pₑ: 4 × hinged.'}
+];
+const qz=document.getElementById('quiz');
+Q.forEach((q,n)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<p><b>Q${n+1}.</b> ${q.q}</p><p class="hi">${q.qh}</p><div class="opts"></div>`;
+  const o=d.querySelector('.opts');q.o.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.id=`rq${n}o${i}`;b.textContent=t;
+    b.onclick=()=>{o.querySelectorAll('button').forEach(x=>x.disabled=true);o.children[q.a].classList.add('right');if(i!==q.a)b.classList.add('wrong');
+      const f=document.createElement('div');f.className='fb'+(i===q.a?'':' miss');f.innerHTML=`<b>${i===q.a?'Correct!':'Answer: '+q.o[q.a]}</b> ${q.e}`;d.appendChild(f)};o.appendChild(b)});
+  qz.appendChild(d)});
+
+size();update();requestAnimationFrame(loop);
+</script>
+
+</body></html>
