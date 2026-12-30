@@ -1,6 +1,6 @@
 // PDF reader. Phones often cannot show a PDF inside a page, so pages are drawn with PDF.js,
-// which is loaded only here. If it cannot load, the visitor still gets open and download links.
-import { $, $$, catalog, params, esc, icon, store, markBtn, fileName, whereName, failed, share, lockGate } from './core.js';
+// which is loaded only here. PDFs are for reading here: the owner chose to offer no download button.
+import { $, $$, catalog, params, esc, icon, store, markBtn, whereName, failed, share, lockGate } from './core.js';
 import { readBytes } from './lock.js';
 
 const VER = '4.10.38', CDN = `https://cdn.jsdelivr.net/npm/pdfjs-dist@${VER}/legacy/build/`;
@@ -15,7 +15,7 @@ async function start() {
   document.body.classList.add('play');
   const last = store.state().pdf[m.id];
   main.style.padding = '0';
-  main.innerHTML = `<div class="bar"><div class="wrap"><a class="icon-btn" href="library.html" aria-label="Back to study material">${icon('prev')}</a><div class="t"><b>${esc(m.title)}</b><small>${esc(whereName(c, m))}${m.sample ? ' (sample)' : ''}</small></div>${markBtn('m', m.id, m.title)}${m.lock ? '' : `<a class="icon-btn" href="${esc(m.file)}" download="${esc(fileName(m))}" aria-label="Download" title="Download">${icon('down')}</a>`}</div></div>
+  main.innerHTML = `<div class="bar"><div class="wrap"><a class="icon-btn" href="library.html" aria-label="Back to study material">${icon('prev')}</a><div class="t"><b>${esc(m.title)}</b><small>${esc(whereName(c, m))}${m.sample ? ' (sample)' : ''}</small></div>${markBtn('m', m.id, m.title)}</div></div>
 <div class="reader"><div class="pages" id="pages"><p class="msg" id="msg" role="status">Opening the PDF…</p></div></div>
 <div class="ctl"><div class="wrap"><button class="icon-btn" id="zo" aria-label="Smaller">${icon('minus')}</button><button class="icon-btn" id="zi" aria-label="Larger">${icon('plus')}</button><span class="grow" id="pg" style="text-align:center;font-weight:600" role="status"></span><button class="btn line sm" id="sh">${icon('share')}Share</button></div></div>`;
   $('#sh').onclick = () => share(m.title, m.lock ? `“${m.title}” (needs the ${m.lock} password):` : `Read “${m.title}” free:`);
@@ -54,8 +54,8 @@ async function start() {
     let rw = innerWidth; addEventListener('resize', () => { if (Math.abs(innerWidth - rw) > 8) { rw = innerWidth; setZoom(zoom); } });
     store.state().pdf[m.id] = { page: cur, of: doc.numPages, at: Date.now() }; store.save();
   } catch (e) {
-    console.warn(e); const at = bytes ? URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })) : m.file;
-    box.innerHTML = `<p class="msg"><b>The PDF could not be shown here.</b><br>You can still <a href="${esc(at)}" target="_blank">open it in your browser</a>${m.lock ? '' : ` or <a href="${esc(m.file)}" download="${esc(fileName(m))}">download it</a>`}.</p>`;
+    console.warn(e);
+    box.innerHTML = `<p class="msg"><b>The PDF could not be shown here.</b><br>Check your internet connection and try again.<br><button class="btn" id="re">Try again</button></p>`; $('#re').onclick = () => location.reload();
   }
 }
 start();

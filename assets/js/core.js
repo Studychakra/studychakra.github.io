@@ -87,10 +87,10 @@ export function markBtn(kind, id, label) {
   return `<button type="button" class="icon-btn" data-mark="${kind}" data-id="${esc(id)}" aria-pressed="${on}" aria-label="Save ${esc(label)}" title="Save">${icon('mark')}</button>`;
 }
 export function materialItem(c, m) {
-  const tone = c.sec[m.section]?.tone || 'blue', ext = m.url && !m.file, open = ext ? m.url : url('read.html', { id: m.id });
+  const tone = c.sec[m.section]?.tone || 'blue', ext = !m.file && /^https?:/i.test(m.url || ''), open = m.url && !m.file ? m.url : url('read.html', { id: m.id });
   return `<li class="item" data-tone="${tone}"><span class="spine">${icon('pdf')}</span>
 <div><h3><a href="${esc(open)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(m.title)}</a></h3></div>
-<div class="acts">${m.file && !m.lock ? `<a class="icon-btn" href="${esc(m.file)}" download="${esc(fileName(m))}" aria-label="Download ${esc(m.title)}" title="Download">${icon('down')}</a>` : ''}${markBtn('m', m.id, m.title)}</div>
+<div class="acts">${markBtn('m', m.id, m.title)}</div>
 <div class="meta"><span>${esc(m.kind || 'Notes')}</span><span>${esc(whereName(c, m))}</span>${m.pages ? `<span>${plural(m.pages, 'page')}</span>` : ''}${m.size ? `<span>${fmtSize(m.size)}</span>` : ''}${m.lang && m.lang !== 'English' ? `<span>${esc(m.lang)}</span>` : ''}<span>${ext ? 'Opens another website' : `Added ${fmtDate(m.added)}`}</span><span class="badges">${badges(m)}</span></div></li>`;
 }
 export const fileName = m => m.title.replace(/[^\w\u0B00-\u0B7F ()-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';

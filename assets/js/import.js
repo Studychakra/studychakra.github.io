@@ -207,7 +207,7 @@ export function parsePasted(text) {
 export function checkQuestion(q, list = []) {
   const bad = [...(q.issues || [])], warn = [], o = q.o.map(x => x.trim());
   if (!q.q.trim()) bad.push('the question is empty'); if (o.length < 2) bad.push('there are fewer than 2 options'); if (o.some(x => !x)) bad.push(`option ${o.map((x, i) => x ? '' : L[i]).filter(Boolean).join(', ')} is empty`);
-  if (new Set(o.filter(Boolean).map(x => x.toLowerCase())).size < o.filter(Boolean).length) bad.push('two options are the same');
+  if (new Set(o.filter(Boolean)).size < o.filter(Boolean).length) bad.push('two options are the same');
   if (!(q.a >= 0 && q.a < o.length) && !(q.issues || []).some(x => x.startsWith('answer'))) bad.push('no right answer is marked');
   for (const [n, t] of [['question', q.q], ['explanation', q.x || ''], ...o.map((x, i) => ['option ' + L[i], x])]) formulaProblems(t).forEach(p => bad.push(`${n} ${p}`));
   if (list.some(p => p !== q && p.q.trim() && p.q.trim().toLowerCase() === q.q.trim().toLowerCase() && (p.img || '') === (q.img || ''))) warn.push('the same question appears twice');
