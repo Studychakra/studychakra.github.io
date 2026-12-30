@@ -202,7 +202,8 @@ export function searchBox() {
     try {
       const c = await catalog(), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
       const T = c.tests.filter(t => hit(hay(c, t))), M = c.materials.filter(m => hit(hay(c, m))), Q = f.filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8);
-      res.innerHTML = (T.length + M.length + Q.length ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
+      const typing = hit('typing test type speed words a minute OSSC JEA Junior Executive Assistant SSC CHSL CGL RRB NTPC typist lessons keyboard');
+      res.innerHTML = (typing ? '<p style="margin-top:14px"><a href="typing/"><b>Typing test</b></a><br><span class="mute">OSSC JEA, SSC, RRB and Odisha court typing tests, with lessons</span></p>' : '') + (T.length + M.length + Q.length || typing ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +
         (Q.length ? `<h3 style="margin:18px 0 8px">Formulas</h3>${Q.map(x => `<p>${esc(x.t)}: ${rich('$' + x.f + '$')}</p>`).join('')}` : '');
     } catch { res.innerHTML = '<p>The list could not be loaded. Check your connection and try again.</p>'; }

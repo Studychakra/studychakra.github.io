@@ -332,7 +332,7 @@ async function publish(msg, btn) {
         c.site.built = stamp;
       }
       write.set('content/catalog.json', new Blob([JSON.stringify(c, null, 1)])); if (todo.formulas) write.set('content/formulas.json', new Blob([JSON.stringify(todo.formulas.value, null, 1)]));
-      write.set('sitemap.xml', new Blob([`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'section.html', 'library.html', 'tests.html', 'formulas.html', 'about.html', ...c.sections.map(s => `section.html?s=${s.id}`), ...c.tests.map(t => `test.html?id=${t.id}`), ...c.materials.filter(m => m.file).map(m => `read.html?id=${m.id}`)].map(u => `<url><loc>${X(home + u)}</loc></url>`).join('\n')}\n</urlset>\n`]));
+      write.set('sitemap.xml', new Blob([`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'section.html', 'library.html', 'tests.html', 'formulas.html', 'about.html', 'typing/', ...c.sections.map(s => `section.html?s=${s.id}`), ...c.tests.map(t => `test.html?id=${t.id}`), ...c.materials.filter(m => m.file).map(m => `read.html?id=${m.id}`)].map(u => `<url><loc>${X(home + u)}</loc></url>`).join('\n')}\n</urlset>\n`]));
       let i = 0; const entries = []; for (const [path, blob] of write) { step(`Uploading ${++i} of ${write.size}: ${path.split('/').pop()} (${fmtSize(blob.size)})`); const key = path + blob.size; if (!shas.has(key) || /\.(json|xml|html|webmanifest)$/.test(path)) shas.set(key, await gh.blob(blob)); entries.push({ path, sha: shas.get(key) }); }
       for (const path of kill) if (have.has(path) && !write.has(path)) entries.push({ path, sha: null });
       step('Saving…');
