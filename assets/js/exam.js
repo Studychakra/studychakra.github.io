@@ -56,7 +56,7 @@ function rules(clock) {
 export function before(t, o) {
   T = t; const s = t.set, n = s.qs.length, by = sections(s.qs, s.full), names = by ? uniq(by) : [s.part], wrong = s.neg ? esc(negLabel(s)) : '0', timed = o.clock !== 'none';
   const rows = names.map(x => [esc(x), by ? by.filter(y => y === x).length : n]), row = ([x, k], total) => `<tr><td>${x}</td><td>${k}</td><td>${num(k * s.marks)}</td><td>${total ? '' : `+${num(s.marks)}`}</td><td>${total ? '' : wrong}</td></tr>`;
-  const time = o.clock === 'each' ? `Time: ${o.secs} seconds for each question.` : o.clock === 'total' ? `Time: ${mins(o.secs * n)} for the whole test.` : 'No clock. The answer is shown after each question.';
+  const time = o.clock === 'each' ? `Time: ${o.secs} seconds for each question.` : o.clock === 'total' ? `Time: ${mins(o.all || o.secs * n)} for the whole test.` : 'No clock. The answer is shown after each question.';
   function general() {
     frame(`${bar(s.title)}<div class="ex-page"><h2>General instructions</h2>${rules(o.clock)}<div class="act"><button type="button" id="back">Previous</button><button type="button" class="go" id="nextp">Next</button></div></div>`, T.setup);
     $('#back').onclick = T.setup; $('#nextp').onclick = paper; $('#nextp').focus({ preventScroll: true });
@@ -158,7 +158,7 @@ let said = -1;
 function beat() {
   const el = $('#ex-clock'); if (!el || run.done) return; T.spend(); if (practice()) return;
   const each = run.clock === 'each', t = each ? run.left[run.i] : run.total;
-  el.textContent = `${each ? 'This question' : 'Time Left'} : ${clockText(t)}`; el.classList.toggle('low', each ? t <= 5 : t < (run.secs * run.qs.length > 1200 ? 300 : 60));
+  el.textContent = `${each ? 'This question' : 'Time Left'} : ${clockText(t)}`; el.classList.toggle('low', each ? t <= 5 : t < ((run.all || run.secs * run.qs.length) > 1200 ? 300 : 60));
   if (each && t > 0 && t <= 5 && said !== run.i) { said = run.i; $('#ex-say').textContent = '5 seconds left'; }
   if (t > 0) return; if (!each) return T.submit('Time is up. Your test has been submitted.');
   if (run.seenOut?.[run.i]) return; (run.seenOut ||= {})[run.i] = 1; commit(); T.keep();

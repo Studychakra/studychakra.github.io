@@ -78,7 +78,7 @@ export const plural = (n, w, ws = w + 's') => `${n} ${n === 1 ? w : ws}`;
 export const isNew = x => x.added && store.addDays(x.added, 14) >= store.today();
 export const negLabel = t => t.neg ? `−${t.negText || num(t.neg)}` : 'None';
 export const mins = s => s < 60 ? `${s} s` : s % 60 ? `${Math.floor(s / 60)} min ${s % 60} s` : `${s / 60} min`;
-export const ORIGIN = { original: 'Original practice questions, not from an official paper', memory: 'Written from candidates’ memory of the exam, not official', official: 'From an official previous-year paper' };
+export const ORIGIN = { original: 'Original practice questions, not from an official paper', memory: 'Written from candidates’ memory of the exam, not official', official: 'From an official previous-year paper', mixed: 'Practice mock, not an official paper' };
 export const ORIGIN_SHORT = { memory: 'Memory based', official: 'Previous year' };
 
 export function badges(x) {

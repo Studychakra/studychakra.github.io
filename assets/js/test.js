@@ -56,13 +56,13 @@ async function prepare() {
   }
   const t = c.tests.find(x => x.id === id); if (!t && lockGate(c, main)) return; if (!t) return empty('This test is not here any more', 'It may have been replaced or removed.', 'tests.html', 'See all tests');
   const d = await loadTest(c, id);
-  return { kind: 'test', id, t, full: t.type === 'full', part: t.topic || whereName(c, t) || 'Questions', title: t.title, desc: t.desc, where: whereName(c, t), marks: t.marks || 1, neg: t.neg || 0, negText: t.negText, secs: t.secs, origin: t.origin, note: t.originNote, badges: badges(t), qs: d.questions.map(q => toQ(t, q)) };
+  return { kind: 'test', id, t, full: t.type === 'full', part: t.topic || whereName(c, t) || 'Questions', title: t.title, desc: t.desc, where: whereName(c, t), marks: t.marks || 1, neg: t.neg || 0, negText: t.negText, secs: t.secs, mins: t.mins, origin: t.origin, note: t.originNote, badges: badges(t), qs: d.questions.map(q => toQ(t, q)) };
 }
 
 // ---------- start page ----------
 function setup() {
   document.body.classList.remove('play'); document.documentElement.classList.remove('hall'); scrollTo(0, 0);
-  const p = store.state().prefs, secs = SECS.includes(set.secs) ? set.secs : p.secs, n = set.qs.length, clock = set.learn ? 'none' : p.clock;
+  const p = store.state().prefs, secs = SECS.includes(set.secs) ? set.secs : p.secs, n = set.qs.length, clock = set.learn ? 'none' : set.mins ? 'total' : p.clock;   // mins: the real time of the paper, kept in catalog.json
   const tries = set.id ? store.state().attempts.filter(a => a.id === set.id) : [], old = store.getRun(), same = old && old.href === location.pathname.split('/').pop() + location.search;
   const radio = (name, v, text, on) => `<label><input type="radio" name="${name}" value="${v}" ${on ? 'checked' : ''}><span>${text}</span></label>`;
   main.innerHTML = `<div class="wrap setup" style="padding-top:26px"><div><h1 style="font-size:calc(clamp(27px,6vw,38px)*var(--step))">${esc(set.title)}</h1>${set.where ? `<p class="mute" style="margin:8px 0 0">${esc(set.where)}</p>` : ''}${set.badges ? `<p style="margin:10px 0 0">${set.badges}</p>` : ''}${set.desc ? `<p style="margin:10px 0 0;max-width:62ch">${esc(set.desc)}</p>` : ''}</div>
@@ -79,24 +79,24 @@ ${set.origin && mode !== 'daily' ? `<p class="origin"><b>Source.</b> ${esc(ORIGI
 ${tries.length ? `<div><h3 style="margin-bottom:6px">Your earlier attempts</h3>${tries.slice(-5).reverse().map(a => `<p style="margin:0 0 4px">${fmtDate(a.date)}: <b>${num(a.score)}</b> of ${num(a.max)}, ${a.right} right, ${a.wrong} wrong</p>`).join('')}</div>` : ''}</div>`;
   const val = k => $(`[name=${k}]:checked`).value;
   const upd = () => {
-    const k = val('clock'), s = +val('secs'); $('#secs').hidden = k === 'none';
-    $('#explain').textContent = k === 'each' ? `Each question gets ${s} seconds, then the test moves on. You can go back to a question while it has time left. Longest possible time: ${mins(s * n)}.` : k === 'total' ? `You get ${mins(s * n)} for all ${n} questions and can move freely between them, as in a computer-based exam.` : 'You see the answer and explanation straight after each question.';
+    const k = val('clock'), s = +val('secs'), real = k === 'total' && set.mins; $('#secs').hidden = k === 'none' || !!real;
+    $('#explain').textContent = k === 'each' ? `Each question gets ${s} seconds, then the test moves on. You can go back to a question while it has time left. Longest possible time: ${mins(s * n)}.` : k === 'total' ? `You get ${mins(real ? real * 60 : s * n)} for all ${n} questions${real ? ', the time of the real paper,' : ''} and can move freely between them, as in a computer-based exam.` : 'You see the answer and explanation straight after each question.';
   };
   $$('[name=clock],[name=secs]').forEach(r => r.onchange = upd); upd();
   const look = () => { $('#look').textContent = val('screen') === 'exam' ? 'Looks and works like a computer-based exam: Save & Next, Mark for Review, section tabs and the coloured question list. You can change the screen during the test.' : 'The simple screen of this website. An option counts as soon as you tap it.'; };
   $$('[name=screen]').forEach(r => r.onchange = () => { screen(val('screen')); look(); if (examOn()) exam().catch(noExam); }); look();
   $('#go').onclick = () => {
-    p.clock = set.learn ? p.clock : val('clock'); p.secs = +val('secs'); store.save();
-    const o = { clock: val('clock'), secs: +val('secs'), qs: $('#mixup').checked ? shuffle(set.qs) : set.qs };
+    p.clock = set.learn || set.mins ? p.clock : val('clock'); p.secs = +val('secs'); store.save();
+    const o = { clock: val('clock'), secs: +val('secs'), all: val('clock') === 'total' && set.mins ? set.mins * 60 : 0, qs: $('#mixup').checked ? shuffle(set.qs) : set.qs };
     if (examOn()) exam().then(x => x.before(shared, o)).catch(e => { noExam(e); begin(o); }); else begin(o);
   };
   $('#resume')?.addEventListener('click', () => { run = old; run.at = Date.now(); play(); });
 }
 
 // ---------- playing ----------
-function begin({ clock, secs, qs }, init) {
+function begin({ clock, secs, qs, all }, init) {
   const n = qs.length;
-  run = { v: 1, kind: set.kind, full: set.full, part: set.part, id: set.id || '', title: set.title, href: location.pathname.split('/').pop() + location.search, day: set.day, marks: set.marks, neg: set.neg, negText: set.negText, clock, secs, qs, i: 0, ans: Array(n).fill(null), seen: Array(n).fill(false), flag: Array(n).fill(false), shown: Array(n).fill(false), left: Array(n).fill(secs), used: Array(n).fill(0), total: secs * n, at: Date.now(), start: Date.now() };
+  run = { v: 1, kind: set.kind, full: set.full, part: set.part, id: set.id || '', title: set.title, href: location.pathname.split('/').pop() + location.search, day: set.day, marks: set.marks, neg: set.neg, negText: set.negText, clock, secs, qs, i: 0, ans: Array(n).fill(null), seen: Array(n).fill(false), flag: Array(n).fill(false), shown: Array(n).fill(false), left: Array(n).fill(secs), used: Array(n).fill(0), all: all || secs * n, total: all || secs * n, at: Date.now(), start: Date.now() };
   init?.(run); keep(); play();
 }
 const isOut = i => run.clock === 'each' && run.left[i] <= 0;
@@ -130,7 +130,7 @@ let lastSay = -1;
 function beat() {
   spend();
   if (run.clock === 'none') return;
-  const each = run.clock === 'each', t = each ? run.left[run.i] : run.total, full = each ? run.secs : run.secs * run.qs.length, s = Math.ceil(t), el = $('#clock');
+  const each = run.clock === 'each', t = each ? run.left[run.i] : run.total, full = each ? run.secs : run.all || run.secs * run.qs.length, s = Math.ceil(t), el = $('#clock');
   el.hidden = false; el.style.setProperty('--p', Math.max(0, t / full)); el.classList.toggle('low', each ? s <= 5 : s <= 60); el.classList.toggle('long', s > 99); el.textContent = s > 99 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : s;
   if (s === 5 && lastSay !== run.i && each) { lastSay = run.i; $('#say').textContent = '5 seconds left'; }
   if (t > 0) return;

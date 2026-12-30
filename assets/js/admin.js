@@ -11,7 +11,7 @@ if (top !== self) { document.body.textContent = ''; throw new Error('framed'); }
 const main = $('#main'), MAX = 25 * 1048576, LIMIT = 1024 * 1048576;
 const TABS = [['visitors', 'Visitors'], ['tests', 'Mock tests'], ['pdfs', 'Study PDFs'], ['sections', 'Subjects and exams'], ['formulas', 'Formulas'], ['site', 'Website details'], ['publish', 'Key and publishing']];
 const KINDS = ['Notes', 'Formula sheet', 'Practice paper', 'Previous-year paper', 'Syllabus', 'Book', 'Current affairs'];
-const ORIGINS = [['original', 'Original, made by me or for this website'], ['memory', 'Memory based, from what candidates remembered'], ['official', 'Real questions from an official paper']];
+const ORIGINS = [['original', 'Original, made by me or for this website'], ['memory', 'Memory based, from what candidates remembered'], ['official', 'Real questions from an official paper'], ['mixed', 'Practice mock made from questions of other tests']];
 let base, forms, ops = {}, gh = null, saved = null, live = '', used = 0, cat, F, tab = location.hash.slice(1) || 'tests';
 
 const slug = s => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48);
@@ -75,7 +75,7 @@ async function readPlace(f) {
 }
 const originFields = x => `<fieldset class="field" style="border:0;padding:0;margin:0 0 6px"><b>Where does this come from?</b>${ORIGINS.map(([v, t]) => `<label class="check" style="margin-top:9px"><input type="radio" name="origin" value="${v}" ${(x.origin || '') === v ? 'checked' : ''} required><span>${t}</span></label>`).join('')}</fieldset><label class="field" data-note><span>Name of the paper</span><input name="originNote" maxlength="160" value="${esc(x.originNote || '')}" placeholder="Exam, post, date and shift"><small>Visitors see this. Never mark a question as official unless you have the real paper in front of you.</small></label>`;
 const rightsBox = `<label class="check own-rights"><input type="checkbox" name="rights" required><span><b>I made this myself, or I have permission to share it publicly.</b><br>Scanned books, coaching notes and paid PDFs usually belong to someone else, even when they are easy to find.</span></label>`;
-function wireOrigin(f) { const u = () => { const v = f.elements.origin.value; $('[data-note]', f).hidden = v !== 'official' && v !== 'memory'; f.elements.originNote.required = v === 'official'; }; $$('[name=origin]', f).forEach(r => r.onchange = u); u(); }
+function wireOrigin(f) { const u = () => { const v = f.elements.origin.value; $('[data-note]', f).hidden = !v || v === 'original'; f.elements.originNote.required = v === 'official'; }; $$('[name=origin]', f).forEach(r => r.onchange = u); u(); }
 const say = (box, m, ok) => { box.innerHTML = m ? `<p class="own-msg ${ok ? 'ok' : ''}" role="alert">${esc(m)}</p>` : ''; if (m && !ok) box.scrollIntoView({ block: 'nearest' }); };
 const rowHtml = (x, meta, isNew) => `<li class="own-row"><div><b>${esc(x.title)}</b>${isNew ? '<span class="badge new" style="margin-left:8px">Waiting</span>' : ''}${x.sample ? '<span class="badge sample" style="margin-left:8px">Sample</span>' : ''}<small>${meta}</small></div><div class="row" data-id="${esc(x.id)}">`;
 const finder = (list, ph) => list.length > 6 ? `<div class="search" style="margin-bottom:8px">${icon('search')}<input type="search" data-find placeholder="${ph}" aria-label="${ph}"></div>` : '';
