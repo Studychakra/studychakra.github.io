@@ -205,7 +205,7 @@ export function math(tex, block = false) {
 }
 
 // ![width](picture) puts a small picture inside a line, for papers that print a formula as a picture
-const PIC = /!\[(\d{1,3})\]\((data:image\/(?:png|webp);base64,[A-Za-z0-9+/=]+|content\/img\/[\w./-]+)\)/g;
+const PIC = /!\[(\d{1,3})\]\((data:image\/(?:png|webp|svg\+xml);base64,[A-Za-z0-9+/=]+|content\/img\/[\w./-]+)\)/g;
 // Text with $formula$, $$centred formula$$, **bold**, [u]underlined[/u] and line breaks. Everything else is escaped.
 export function rich(text) {
   const parts = String(text ?? '').replace(/\r\n?/g, '\n').replace(/\\\$/g, '\uE000').split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);

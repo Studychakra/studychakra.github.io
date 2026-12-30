@@ -235,7 +235,7 @@ export const EXAMPLES = [
 ];
 export function toRows(qs) {
   const n = Math.max(4, ...qs.map(q => q.o.length)), cols = [...L.slice(0, n)];
-  return [[HEAD[0], ...cols.map(c => 'Option ' + c), ...HEAD.slice(5)], ...qs.map(q => [q.q, ...cols.map((_, i) => q.o[i] || ''), L[q.a] || '', q.x || '', q.t || '', (q.img || '').split('/').pop()])];
+  return [[HEAD[0], ...cols.map(c => 'Option ' + c), ...HEAD.slice(5)], ...qs.map(q => [q.q, ...cols.map((_, i) => q.o[i] || ''), L[q.a] || '', q.x || '', q.t || '', /^data:/.test(q.img) ? q.img : (q.img || '').split('/').pop()])];
 }
 export function makeXlsx(rows, help = []) {
   const X = s => String(s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'), col = i => String.fromCharCode(65 + i);

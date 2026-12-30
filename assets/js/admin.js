@@ -193,7 +193,7 @@ function testForm(p, t, old = []) {
       if (!src.length) throw new Error('Choose the question file together with its pictures. To add one picture, open the question and use “Add picture”.');
       const { list: got, notes } = await parseFile(src[0]);
       const had = Object.fromEntries(qs.filter(q => q.img).map(q => [q.img.split('/').pop().toLowerCase(), q.img]));   // pictures this test already has
-      for (const q of got) if (q.img && !/^(content|new)\//.test(q.img)) { const n = q.img.toLowerCase(), g = pf.find(a => a.name.toLowerCase() === n); if (g) q.img = await addPic(g); else if (had[n]) q.img = had[n]; else { q.issues.push(`picture “${q.img}” was not chosen. Add it with “Add picture”`); q.img = ''; } }
+      for (const q of got) if (q.img && !/^((content|new)\/|data:image\/)/.test(q.img)) { const n = q.img.toLowerCase(), g = pf.find(a => a.name.toLowerCase() === n); if (g) q.img = await addPic(g); else if (had[n]) q.img = had[n]; else { q.issues.push(`picture “${q.img}” was not chosen. Add it with “Add picture”`); q.img = ''; } }
       if (notes.length) say(qm, notes.join(' ')); await merge(got);
     } catch (z) { say(qm, z.message); }
   };
