@@ -1,4 +1,4 @@
-import { $, catalog, params, url, icon, esc, plural, failed, materialItem, testItem, lockBox } from './core.js';
+import { $, inGroup, catalog, params, url, icon, esc, plural, failed, materialItem, testItem, lockBox } from './core.js';
 import { wheel, gear } from './wheel.js';
 
 const main = $('#main');
@@ -13,10 +13,10 @@ catalog().then(c => {
   }
   document.title = document.title.replace('Subjects and exams', s.name);
   const open = params.get('g');
-  const groups = s.groups.map(g => ({ g, n: counts(c, i => i.section === s.id && i.group === g.id) })).map(x => ({ ...x, any: x.n.t + x.n.m }));
+  const groups = s.groups.map(g => ({ g, n: counts(c, i => inGroup(i, s.id, g.id)) })).map(x => ({ ...x, any: x.n.t + x.n.m }));
   const row = ({ g, n, any }, i) => {
-    const extra = [...new Set([...c.tests, ...c.materials].filter(x => x.section === s.id && x.group === g.id).map(x => x.topic))].filter(t => t && !g.topics.includes(t));
-    const tops = [...g.topics, ...extra].map(t => ({ t, n: counts(c, x => x.section === s.id && x.group === g.id && x.topic === t) }));
+    const extra = [...new Set([...c.tests, ...c.materials].filter(x => inGroup(x, s.id, g.id)).map(x => x.topic))].filter(t => t && !g.topics.includes(t));
+    const tops = [...g.topics, ...extra].map(t => ({ t, n: counts(c, x => inGroup(x, s.id, g.id) && x.topic === t) }));
     const has = tops.filter(t => t.n.t + t.n.m), no = tops.filter(t => !(t.n.t + t.n.m));
     return `<details class="group" id="g-${esc(g.id)}" ${open === g.id || (!open && any && i < 3) ? 'open' : ''}><summary><span><h3>${esc(g.name)}</h3><small>${any ? text(n) : 'Being added'}</small></span>${icon('chev', 'chev')}</summary>
 ${has.length ? `<ul class="topics">${has.map(({ t, n }) => `<li><span>${esc(t)}</span><span class="row" style="gap:2px 16px">${n.t ? `<a href="${url('tests.html', { s: s.id, g: g.id, t })}">${plural(n.t, 'test')}</a>` : ''}${n.m ? `<a href="${url('library.html', { s: s.id, g: g.id, t })}">${plural(n.m, 'PDF')}</a>` : ''}</span></li>`).join('')}</ul>` : ''}

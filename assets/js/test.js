@@ -1,7 +1,7 @@
 // The test player: mock tests, daily quiz, wrong answers, spaced revision, mixed quiz and owner preview.
 // The standard screen is in this file. The "Real Exam Interface", which a visitor can choose instead, is in exam.js.
 import { countScore } from './count.js';
-import { $, $$, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast, lockGate } from './core.js';
+import { $, $$, inGroup, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast, lockGate } from './core.js';
 
 const main = $('#main'), mode = params.get('mode') || 'test', id = params.get('id') || '';
 const SECS = [20, 30, 45, 60], L = 'ABCDEF';
@@ -45,10 +45,12 @@ async function prepare() {
   }
   if (mode === 'mix') {
     const want = (params.get('from') || '').split(',').filter(Boolean), n = Math.min(100, Math.max(5, +params.get('n') || 10)), topic = params.get('topic');
-    let pool = c.tests.filter(t => !want.length || want.includes(`${t.section}/${t.group}`) || want.includes(t.section));
-    pool = shuffle(pool); let use = []; for (const t of pool) { use.push(t); if (!topic && use.length >= 12) break; }
-    const sets = (await Promise.all(use.map(t => loadTest(c, t.id).catch(() => null)))).filter(Boolean);
-    let qs = shuffle(sets.flatMap(t => t.questions.map(q => toQ(t, q)))); if (topic) qs = qs.filter(q => q.topic === topic);
+    let pool = c.tests.filter(t => !want.length || want.includes(t.section) || want.some(w => w.includes('/') && inGroup(t, ...w.split('/'))));
+    // a chosen topic is looked for in the likely tests first, 12 files at a time, until there are enough questions
+    const near = t => !!topic && (t.topic === topic || t.title.toLowerCase().includes(topic.toLowerCase()));
+    pool = shuffle(pool).sort((a, b) => near(b) - near(a)); let qs = [];
+    for (let i = 0; i < pool.length && (!i || qs.length < n); i += 12) { const sets = (await Promise.all(pool.slice(i, i + 12).map(t => loadTest(c, t.id).catch(() => null)))).filter(Boolean); qs.push(...sets.flatMap(t => t.questions.map(q => toQ(t, q))).filter(q => !topic || q.topic === topic)); }
+    qs = shuffle(qs);
     if (!qs.length) return empty('No questions found', 'Choose another subject or topic.', 'practice.html', 'Choose again');
     return { kind: 'mix', part: 'Mixed quiz', title: topic || 'Mixed quiz', desc: qs.length < n ? `Only ${plural(qs.length, 'question')} available for this choice.` : 'Questions picked at random from the subjects you chose.', marks: 1, neg: params.get('neg') === '1' ? .25 : 0, qs: qs.slice(0, n) };
   }

@@ -49,6 +49,8 @@ export async function questionsByKeys(c, keys) {
   }
   return { list: out, gone };
 }
+// A test may be listed under more exams than its own: also: ['osssc', 'ossc']
+export const inGroup = (x, s, g) => x.section === s && (x.group === g || !!x.also?.includes(g));
 export const groupName = (c, s, g) => c.sec[s]?.groups.find(x => x.id === g)?.name || '';
 export const whereName = (c, x) => [groupName(c, x.section, x.group) || c.sec[x.section]?.name, x.topic].filter(Boolean).join(', ');
 
