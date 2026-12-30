@@ -1,0 +1,20 @@
+{
+  "id": "/typing/",
+  "name": "Typing Test: OSSC JEA, SSC and RRB",
+  "short_name": "Typing Test",
+  "description": "Typing tests with the real time, passage length and marking of government exams.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2136bd",
+  "theme_color": "#2136bd",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "OSSC JEA test", "url": "./#/test/ossc-jea" },
+    { "name": "Lessons", "url": "./#/learn" }
+  ]
+}
