@@ -19,7 +19,7 @@ catalog().then(c => {
     const tops = [...g.topics, ...extra].map(t => ({ t, n: counts(c, x => inGroup(x, s.id, g.id) && x.topic === t) }));
     const has = tops.filter(t => t.n.t + t.n.m), no = tops.filter(t => !(t.n.t + t.n.m));
     return `<details class="group" id="g-${esc(g.id)}" ${open === g.id || (!open && any && i < 3) ? 'open' : ''}><summary><span><h3>${esc(g.name)}</h3><small>${any ? text(n) : 'Being added'}</small></span>${icon('chev', 'chev')}</summary>
-${has.length ? `<ul class="topics">${has.map(({ t, n }) => `<li><span>${esc(t)}</span><span class="row" style="gap:2px 16px">${n.t ? `<a href="${url('tests.html', { s: s.id, g: g.id, t })}">${plural(n.t, 'test')}</a>` : ''}${n.m ? `<a href="${url('library.html', { s: s.id, g: g.id, t })}">${plural(n.m, 'PDF')}</a>` : ''}</span></li>`).join('')}</ul>` : ''}
+${has.length || g.links ? `<ul class="topics">${has.map(({ t, n }) => `<li><span>${esc(t)}</span><span class="row" style="gap:2px 16px">${n.t ? `<a href="${url('tests.html', { s: s.id, g: g.id, t })}">${plural(n.t, 'test')}</a>` : ''}${n.m ? `<a href="${url('library.html', { s: s.id, g: g.id, t })}">${plural(n.m, 'PDF')}</a>` : ''}</span></li>`).join('')}${(g.links || []).map(l => `<li><span>${esc(l.t)}</span><a href="${esc(l.url)}">${esc(l.b || 'Open')}</a></li>`).join('')}</ul>` : ''}
 ${no.length ? `<p class="mute">Topics to come: ${no.map(x => esc(x.t)).join(', ')}.</p>` : ''}</details>`;
   };
   const newest = [...c.tests.map(x => ['t', x]), ...c.materials.map(x => ['m', x])].filter(([, x]) => x.section === s.id).sort((a, b) => (b[1].added || '').localeCompare(a[1].added || '') || (b[1].seq || 0) - (a[1].seq || 0)).slice(0, 4);
