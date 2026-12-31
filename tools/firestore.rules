@@ -6,20 +6,27 @@ service cloud.firestore {
       return request.auth != null && request.auth.token.email == 'OWNER_EMAIL' && request.auth.token.email_verified == true;
     }
     function mine(uid) { return request.auth != null && request.auth.uid == uid; }
+    function known() { return request.auth != null && exists(/databases/$(db)/documents/students/$(request.auth.uid)); }
     function letIn() {
       return request.auth != null && get(/databases/$(db)/documents/students/$(request.auth.uid)).data.status == 'ok';
     }
 
-    // A student can only ask to be let in. Only the owner can change the answer.
+    // Tells the website which version of these rules is in use
+    match /rules/{v} { allow get: if v == '2'; }
+
+    // "new" has only logged in, "wait" has also asked for the locked content. Only the owner can change the answer.
     match /students/{uid} {
       allow read, delete: if owner() || mine(uid);
       allow create: if mine(uid)
         && request.resource.data.keys().hasOnly(['name', 'email', 'status', 'asked'])
-        && request.resource.data.status == 'wait'
+        && request.resource.data.status in ['new', 'wait']
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.name is string && request.resource.data.name.size() <= 100
         && request.resource.data.asked == request.time;
-      allow update: if owner();
+      allow update: if owner() || mine(uid)
+        && resource.data.status == 'new' && request.resource.data.status == 'wait'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'asked'])
+        && request.resource.data.asked == request.time;
     }
 
     // The keys that open locked content
@@ -31,7 +38,7 @@ service cloud.firestore {
     // Finished tests. They can be added and deleted, never changed.
     match /scores/{id} {
       allow read, delete: if owner() || mine(resource.data.uid);
-      allow create: if letIn()
+      allow create: if known()
         && request.resource.data.uid == request.auth.uid
         && id.matches(request.auth.uid + '_[0-9]{13}')
         && request.resource.data.keys().hasOnly(['uid', 'test', 'title', 'score', 'max', 'right', 'wrong', 'skip', 'time', 'at', 'when'])

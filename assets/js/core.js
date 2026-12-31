@@ -2,7 +2,7 @@ import { esc, rich, plain } from './math.js';
 import * as store from './store.js';
 import { addLocked, readJSON, openLock, closeLock, shut, hasKey } from './lock.js';
 import { startCount, count } from './count.js';
-import { hasLogin, me, firebase, googleLogin, enter, check, logout, deleteMine, keepUp, sayLogin, inApp } from './account.js';
+import { hasLogin, mustLogin, me, firebase, googleLogin, enter, askOwner, check, logout, deleteMine, keepUp, sayLogin, inApp } from './account.js';
 export { esc, rich, plain, store };
 
 export const $ = (s, r = document) => r.querySelector(s);
@@ -113,11 +113,12 @@ document.addEventListener('click', e => {
 let tt;
 export function toast(msg) { let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = msg; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 2800); }
 
-export function dialog(html, { cls = '', onclose } = {}) {
+export function dialog(html, { cls = '', onclose, stay } = {}) {
   const d = document.createElement('dialog'); d.className = cls;
-  d.innerHTML = `<button type="button" class="icon-btn x" data-close aria-label="Close">${icon('x')}</button>${html}`;
+  d.innerHTML = `${stay ? '' : `<button type="button" class="icon-btn x" data-close aria-label="Close">${icon('x')}</button>`}${html}`;
   const h = $('h2', d); if (h) { h.tabIndex = -1; h.autofocus = true; }
   document.body.append(d); d.showModal();
+  if (stay) { d.addEventListener('cancel', e => e.preventDefault()); d.addEventListener('close', () => { document.body.append(d); d.showModal(); }); return d; }
   d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
   d.addEventListener('close', () => { const v = d.returnValue; d.remove(); onclose?.(v); });
   return d;
@@ -132,33 +133,35 @@ export function lockBox(c, el, { opened = false } = {}) {
   const list = (c.locks || []).filter(l => opened || !l.open); if (!el || !list.length) return;
   const login = hasLogin(c), m = login ? me() : null, first = m?.name.split(' ')[0];
   const say = l => l.open ? (m?.locks.includes(l.id) ? `Open on this device for ${esc(first)}.` : 'Open on this device.') : l.offline ? 'Could not be loaded. Check your internet connection and reload the page.'
-    : m?.st === 'wait' ? `${esc(first)}, you have asked to be let in. It opens here once the owner says yes.` : m?.st === 'no' ? 'The owner has not let this Google account in.' : m ? 'The owner has let you in, but it is not ready to open yet. Check again later.'
+    : m?.st === 'wait' ? `${esc(first)}, you have asked to be let in. It opens here once the owner says yes.` : m?.st === 'no' ? 'The owner has not let this Google account in.' : m?.st === 'new' ? 'Tests, formulas and notes for students. Ask the owner to let you in.' : m ? 'The owner has let you in, but it is not ready to open yet. Check again later.'
       : login ? 'Tests, formulas and notes for students. Log in with Google and ask the owner to let you in.' : 'Tests, formulas and notes behind a password.';
   const b = (act, text, cls = '') => `<button class="${cls === 'linkish' ? cls : `btn sm ${cls}`}" data-act="${act}">${text}</button>`;
-  const btn = l => l.offline ? '' : l.open ? (m?.locks.includes(l.id) ? '' : b('close', 'Lock again', 'line')) : m ? (m.st === 'no' ? '' : b('check', 'Check again')) : login ? b('login', 'Login with Google') + b('open', 'I have a password', 'linkish') : b('open', 'Enter password');
+  const btn = l => l.offline ? '' : l.open ? (m?.locks.includes(l.id) ? '' : b('close', 'Lock again', 'line')) : m?.st === 'new' ? b('ask', 'Ask to be let in') + b('open', 'I have a password', 'linkish') : m ? (m.st === 'no' ? '' : b('check', 'Check again')) : login ? b('login', 'Login with Google') + b('open', 'I have a password', 'linkish') : b('open', 'Enter password');
   el.innerHTML = list.map((l, i) => `<div class="lockbox" data-i="${i}">${icon('lock')}<div><b>${esc(l.name)}</b><span>${say(l)}</span></div><div class="row">${btn(l)}${m ? b('me', 'My account', 'line') : ''}</div></div>`).join('');
   $$('[data-act]', el).forEach(x => x.onclick = async () => {
     const l = list[x.closest('[data-i]').dataset.i], act = x.dataset.act;
     if (act === 'open') return unlock(l);
     if (act === 'login') return loginBox(c, l);
     if (act === 'me') return accountBox(c);
+    if (act === 'ask') { x.disabled = true; try { await askOwner(c); return location.reload(); } catch (e) { toast(sayLogin(e)); } x.disabled = false; return; }
     if (act === 'check') { x.disabled = true; try { if ((await check(c)).changed) return location.reload(); toast('No answer yet.'); } catch (e) { toast(sayLogin(e)); } x.disabled = false; return; }
     if (await ask(`Lock ${l.name} on this device?`, 'You will need the password to open it again. Your scores and saved items stay here.', 'Lock it')) { closeLock(l); location.reload(); }
   });
 }
 // The login code is fetched while the notice is being read, because browsers open the Google window only right after a tap
+// Without "l" it is the login for the website itself, and it stays until the visitor has logged in
 function loginBox(c, l) {
-  const d = dialog(`<h2>Open ${esc(l.name)}</h2><p>Log in with your Google account. The owner of this website then decides whether to let you in.</p>${inApp() ? '<p class="lock-msg">Google does not allow login inside this app. Open this website in Chrome or Safari.</p>' : ''}<div class="prose"><p style="margin-bottom:6px"><b>What the owner will see</b></p><ul style="margin-top:0"><li>Your name and email address</li><li>Each mock test you finish while logged in, with its date, score and time</li></ul><p>This is kept in the owner’s Google Firebase project and is not shown to other students. You can delete it at any time from “My account”.</p></div><form><label class="check"><input type="checkbox" name="ok" required><span>I am 18 or older and I agree to this.</span></label><p class="lock-msg" role="alert" hidden></p><div class="row" style="margin-top:14px"><button class="btn" disabled>Loading…</button><button type="button" class="btn line" data-close>Cancel</button></div></form>`);
+  const d = dialog(`<h2>${l ? `Open ${esc(l.name)}` : `Log in to ${esc(c.site.name || 'this website')}`}</h2><p>${l ? 'Log in with your Google account. The owner of this website then decides whether to let you in.' : `Use your Google account${c.site.login === 'all' ? '' : ' to take mock tests'}. It is free, and there is no new password to remember.`}</p>${inApp() ? '<p class="lock-msg">Google does not allow login inside this app. Open this website in Chrome or Safari.</p>' : ''}<div class="prose"><p style="margin-bottom:6px"><b>What the owner will see</b></p><ul style="margin-top:0"><li>Your name and email address</li><li>Each mock test you finish while logged in, with its date, score and time</li></ul><p>This is kept in the owner’s Google Firebase project and is not shown to other students. You can delete it at any time from “My account”.</p></div><form><label class="check"><input type="checkbox" name="ok" required><span>I am 18 or older and I agree to this.</span></label><p class="lock-msg" role="alert" hidden></p><div class="row" style="margin-top:14px"><button class="btn" disabled>Loading…</button>${l ? '<button type="button" class="btn line" data-close>Cancel</button>' : `<a class="btn line" href="${c.site.login === 'all' ? 'about.html' : 'tests.html'}">${c.site.login === 'all' ? 'About and privacy' : 'Back to the tests'}</a>`}</div></form>`, { stay: !l });
   const f = $('form', d), b = $('.btn', f), msg = $('.lock-msg', f), say = t => { msg.textContent = t; msg.hidden = !t; }, ready = () => { b.disabled = false; b.textContent = 'Continue with Google'; };
   const get = () => firebase(c).then(ready, e => { say(sayLogin(e)); b.disabled = false; b.textContent = 'Try again'; }); get();
   f.onsubmit = async e => {
     e.preventDefault(); say(''); b.disabled = true; if (b.textContent === 'Try again') return get();
     b.textContent = 'Waiting for Google…';
-    try { await enter(c, await googleLogin(c)); location.reload(); } catch (z) { console.warn(z); say(sayLogin(z)); ready(); }
+    try { await enter(c, await googleLogin(c), !!l); location.reload(); } catch (z) { console.warn(z); say(sayLogin(z)); ready(); }
   };
 }
 function accountBox(c) {
-  const m = me(), d = dialog(`<h2>My account</h2><p><b>${esc(m.name)}</b><br>${esc(m.email)}</p><p class="mute">${{ ok: 'The owner has let you in.', wait: 'You are waiting for the owner to let you in.', no: 'The owner has not let this account in.' }[m.st]}</p><div class="row"><button class="btn" data-out>Log out</button><button class="btn red line" data-del>Delete my data</button></div><small class="hint">Logging out closes the locked content on this device. Your own record in “My progress” stays.</small>`);
+  const m = me(), d = dialog(`<h2>My account</h2><p><b>${esc(m.name)}</b><br>${esc(m.email)}</p><p class="mute">${{ new: 'You are logged in. The mock tests you finish are also shown to the owner.', ok: `The owner has let you in to ${esc(c.locks?.[0]?.name || 'the locked content')}.`, wait: 'You are waiting for the owner to let you in.', no: 'The owner has not let this account in to the locked content.' }[m.st]}</p><div class="row"><button class="btn" data-out>Log out</button><button class="btn red line" data-del>Delete my data</button></div><small class="hint">Logging out closes the locked content on this device. Your own record in “My progress” stays.</small>`);
   const go = async (x, fn) => { x.disabled = true; x.textContent = 'Please wait…'; try { await fn(c); location.reload(); } catch (e) { d.close(); toast(sayLogin(e)); } };
   $('[data-out]', d).onclick = e => go(e.target, logout);
   $('[data-del]', d).onclick = async e => { const x = e.target; if (await ask('Delete your data?', 'Your name, email and the scores the owner can see will be deleted, and you will be logged out. To open the content again you will have to ask again.', 'Delete', { danger: true })) go(x, deleteMine); };
@@ -250,7 +253,9 @@ function frame() {
   catalog().then(c => {
     if (c.site.name) { $$('.brand span,[data-site]').forEach(b => b.textContent = c.site.name); if (!document.title.includes(c.site.name)) document.title = document.title.replace(/Study Chakra/g, c.site.name); }
     if (c.site.notice && !document.body.classList.contains('play')) { const n = document.createElement('div'); n.className = 'notice'; n.innerHTML = `<div class="wrap">${/^https:/.test(c.site.noticeUrl || '') ? `<a href="${esc(c.site.noticeUrl)}">${esc(c.site.notice)}</a>` : esc(c.site.notice)}</div>`; $('.top')?.after(n); }
-    startCount(c);
+    startCount(c); const page = document.body.dataset.page;
+    if (mustLogin(c, page, params.get('mode') === 'preview')) loginBox(c);
+    if (hasLogin(c) && me() && page !== 'admin') { $('.foot ul')?.insertAdjacentHTML('beforeend', '<li><button class="linkish" id="my-acc" style="color:inherit;font:inherit">My account</button></li>'); $('#my-acc')?.addEventListener('click', () => accountBox(c)); }
     if (document.body.dataset.page !== 'admin') keepUp(c).then(changed => { if (changed && !document.body.classList.contains('play')) location.reload(); });
     if (!c.owner || hasKey(c.owner)) $('.foot ul')?.insertAdjacentHTML('beforeend', '<li><a href="admin.html" rel="nofollow">Owner desk</a></li>');   // only on the owner's devices
   }).catch(() => { });
