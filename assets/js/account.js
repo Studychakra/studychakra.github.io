@@ -15,12 +15,13 @@ export function mustLogin(c, page, preview) {
   return c.site.login === 'all' ? !['about', 'admin', '404'].includes(page) : c.site.login === 'tests' && page === 'test';
 }
 
-let fb;
-export function firebase(c) {
-  return fb ||= import('../vendor/firebase.js').then(m => { const { apiKey, authDomain, projectId, appId } = c.site.firebase, app = m.initializeApp({ apiKey, authDomain, projectId, appId }); return { m, auth: m.getAuth(app), db: m.getFirestore(app) }; }).catch(e => { fb = null; throw e; });
+// "owner" is the login of the Owner desk. It is kept apart from the login of the website, so that one never ends the other.
+const fb = {};
+export function firebase(c, who = '') {
+  return fb[who] ||= import('../vendor/firebase.js').then(m => { const { apiKey, authDomain, projectId, appId } = c.site.firebase, set = { apiKey, authDomain, projectId, appId }, app = who ? m.initializeApp(set, who) : m.initializeApp(set); return { m, auth: m.getAuth(app), db: m.getFirestore(app) }; }).catch(e => { delete fb[who]; throw e; });
 }
-export async function googleLogin(c) {
-  const { m, auth } = await firebase(c), g = new m.GoogleAuthProvider(); g.setCustomParameters({ prompt: 'select_account' });
+export async function googleLogin(c, who) {
+  const { m, auth } = await firebase(c, who), g = new m.GoogleAuthProvider(); g.setCustomParameters({ prompt: 'select_account' });
   return (await m.signInWithPopup(auth, g)).user;
 }
 // Google refuses to log people in inside the small browsers of some apps
@@ -69,18 +70,23 @@ export async function deleteMine(c) {
 }
 
 // ---------- scores ----------
+// Gives a promise that says whether the score has reached the owner, or nothing if this score is not sent at all
 export function saveScore(c, run, r) {
   if (!hasLogin(c) || !me() || run.kind !== 'test') return;
   put(QUEUE, [...get(QUEUE, []), { test: run.id, title: String(run.title).slice(0, 200), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: Math.round(r.time), at: Date.now() }].slice(-100));
-  flush(c).catch(() => { });   // sent again on the next page if there is no internet now
+  return flush(c).then(() => !get(QUEUE, []).length, e => { console.warn(e); return false; });   // sent again on the next page if it did not work now
 }
 let sending;
 export function flush(c) {
   return sending ||= (async () => {
     if (!get(QUEUE, []).length) return; const user = await session(c); if (!user || user.uid !== me()?.uid) return; const { m, db } = await firebase(c);
-    for (let x; (x = get(QUEUE, [])[0]);) {
-      try { await m.setDoc(m.doc(db, 'scores', `${user.uid}_${x.at}`), { ...x, uid: user.uid, when: m.serverTimestamp() }); } catch (e) { if (!/permission-denied|invalid-argument/.test(e.code)) throw e; }   // already saved, or the owner deleted this person
-      put(QUEUE, get(QUEUE, []).filter(y => y.at !== x.at));
+    for (const { tries = 0, ...x } of get(QUEUE, [])) {
+      const ref = m.doc(db, 'scores', `${user.uid}_${x.at}`); let done = true;
+      try { await m.setDoc(ref, { ...x, uid: user.uid, when: m.serverTimestamp() }); } catch (e) {
+        if (!/permission-denied|invalid-argument/.test(e.code)) throw e;
+        done = tries >= 5 || await m.getDoc(ref).then(d => d.exists(), () => false); console.warn('score refused', e);   // it may be there already; otherwise it is tried a few more times
+      }
+      put(QUEUE, done ? get(QUEUE, []).filter(y => y.at !== x.at) : get(QUEUE, []).map(y => y.at === x.at ? { ...y, tries: tries + 1 } : y));
     }
   })().finally(() => { sending = null; });
 }

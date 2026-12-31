@@ -189,15 +189,16 @@ export function score(r) {
 }
 function submit(msg) {
   if (run.done) return; run.done = true; clearInterval(tick); $$('dialog[open]').forEach(d => d.close());
-  const r = score(run), real = run.kind !== 'preview', before = store.streak();
+  const r = score(run), real = run.kind !== 'preview', before = store.streak(); let sent;
   if (real) {
     if (run.clock !== 'none') run.qs.forEach((q, i) => { if (run.ans[i] != null) store.recordAnswer({ key: q.key, correct: run.ans[i] === q.a, where: `${q.sec}|${q.grp}|${q.topic}` }); });
-    if (r.right + r.wrong) { countScore(run, r); saveScore(c, run, r); }
+    if (r.right + r.wrong) { countScore(run, r); sent = saveScore(c, run, r); }
     if (r.right + r.wrong) store.addAttempt({ id: run.id, kind: run.kind, title: run.title, date: store.today(), ts: Date.now(), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: r.time });
     if (run.kind === 'daily') store.state().daily[run.day || store.today()] = { right: r.right, total: run.qs.length };
     store.setRun(null); store.save();
   }
   result(r, msg, before);
+  if (sent) { const p = document.createElement('p'); p.className = 'mute small'; p.id = 'sent'; p.setAttribute('role', 'status'); p.textContent = 'Saving your score with your name…'; $('.result').after(p); sent.then(ok => { p.textContent = ok ? 'Your score is saved with your name.' : 'Your score is kept on this device. It is sent with your name the next time you open this website with internet.'; }); }
 }
 function result(r, msg, before) {
   document.body.classList.remove('play'); document.documentElement.classList.remove('hall'); if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); scrollTo(0, 0);

@@ -1,7 +1,7 @@
 // Owner desk, "Students" tab: who logged in, who asks for the locked content, and the mock tests each of them finished.
 // The owner logs in here with the Google account named in the rules of the Firebase project. For any other account the project refuses.
 import { $, $$, esc, plural, num, mins, ask, toast, catalog } from './core.js';
-import { firebase, googleLogin, hasLogin, sayLogin, inApp } from './account.js';
+import { firebase, flush, googleLogin, hasLogin, sayLogin, inApp } from './account.js';
 import { rawKey } from './lock.js';
 
 const day = t => t ? new Date(t).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
@@ -11,11 +11,11 @@ const table = (head, rows) => `<div style="overflow-x:auto"><table class="nums">
 export async function studentsPane(p, { cat, say }) {
   if (!hasLogin(cat)) { p.innerHTML = '<h2>Students</h2><p class="mute">Google login is not set up yet. Once it is, everyone who logs in appears here, with the mock tests they finish.</p>'; return; }
   p.innerHTML = '<h2>Students</h2><p class="load" role="status">Loading…</p>';
-  let f, user; try { f = await firebase(cat); await f.auth.authStateReady(); user = f.auth.currentUser; } catch (e) { p.innerHTML = `<h2>Students</h2><p class="own-msg" role="alert">${esc(sayLogin(e))}</p>`; return; }
+  let f, user; try { await flush(cat).catch(() => { }); f = await firebase(cat, 'owner'); await f.auth.authStateReady(); user = f.auth.currentUser; } catch (e) { p.innerHTML = `<h2>Students</h2><p class="own-msg" role="alert">${esc(sayLogin(e))}</p>`; return; }
   if (!p.isConnected) return;
   const signIn = msg => {
     p.innerHTML = `<h2>Students</h2><p>Log in with your own Google account, the one you made the Firebase project with. Only that account can see students and scores.</p>${inApp() ? '<p class="own-msg">Google does not allow login inside this app. Open this page in Chrome or Safari.</p>' : ''}<div id="serr"></div><button class="btn" id="gin">Login with Google</button>`; if (msg) say($('#serr'), msg);
-    $('#gin').onclick = async () => { try { await googleLogin(cat); studentsPane(p, { cat, say }); } catch (e) { say($('#serr'), sayLogin(e)); } };
+    $('#gin').onclick = async () => { try { await googleLogin(cat, 'owner'); studentsPane(p, { cat, say }); } catch (e) { say($('#serr'), sayLogin(e)); } };
   };
   if (!user) return signIn();
   const { m, db } = f; let studs, scores, packs, c;
