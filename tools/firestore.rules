@@ -12,7 +12,7 @@ service cloud.firestore {
     }
 
     // Tells the website which version of these rules is in use
-    match /rules/{v} { allow get: if v == '2'; }
+    match /rules/{v} { allow get: if v in ['2', '3']; }
 
     // "new" has only logged in, "wait" has also asked for the locked content. Only the owner can change the answer.
     match /students/{uid} {
@@ -41,7 +41,9 @@ service cloud.firestore {
       allow create: if known()
         && request.resource.data.uid == request.auth.uid
         && id.matches(request.auth.uid + '_[0-9]{13}')
-        && request.resource.data.keys().hasOnly(['uid', 'test', 'title', 'score', 'max', 'right', 'wrong', 'skip', 'time', 'at', 'when'])
+        && request.resource.data.keys().hasOnly(['uid', 'test', 'title', 'score', 'max', 'right', 'wrong', 'skip', 'time', 'at', 'when', 'topics', 'missed'])
+        && request.resource.data.get('topics', []) is list && request.resource.data.get('topics', []).size() <= 100
+        && request.resource.data.get('missed', []) is list && request.resource.data.get('missed', []).size() <= 300
         && request.resource.data.test is string && request.resource.data.test.size() <= 100
         && request.resource.data.title is string && request.resource.data.title.size() <= 200
         && request.resource.data.score is number && request.resource.data.max is number

@@ -5,12 +5,14 @@ import { GitHub, lock, unlock, kv } from './github.js';
 import { formulaProblems } from './math.js';
 import { visitorsPane } from './visitors.js';
 import { studentsPane } from './students.js';
+import { analysisPane } from './analysis.js';
+import { forget } from './records.js';
 import { ownerIn, openLock, closeLock } from './lock.js';
 import { L, hash, parseFile, parsePasted, checkQuestion, makeXlsx, toRows, HEAD, EXAMPLES, HELP } from './import.js';
 
 if (top !== self) { document.body.textContent = ''; throw new Error('framed'); }
 const main = $('#main'), MAX = 25 * 1048576, LIMIT = 1024 * 1048576;
-const TABS = [['visitors', 'Visitors'], ['students', 'Students'], ['tests', 'Mock tests'], ['pdfs', 'Study PDFs'], ['sections', 'Subjects and exams'], ['formulas', 'Formulas'], ['site', 'Website details'], ['publish', 'Key and publishing']];
+const TABS = [['visitors', 'Visitors'], ['students', 'Students'], ['analysis', 'Analysis'], ['tests', 'Mock tests'], ['pdfs', 'Study PDFs'], ['sections', 'Subjects and exams'], ['formulas', 'Formulas'], ['site', 'Website details'], ['publish', 'Key and publishing']];
 const KINDS = ['Notes', 'Formula sheet', 'Practice paper', 'Previous-year paper', 'Syllabus', 'Book', 'Current affairs'];
 const ORIGINS = [['original', 'Original, made by me or for this website'], ['memory', 'Memory based, from what candidates remembered'], ['official', 'Real questions from an official paper'], ['mixed', 'Practice mock made from questions of other tests']];
 let base, forms, ops = {}, gh = null, saved = null, live = '', used = 0, cat, F, tab = location.hash.slice(1) || 'tests';
@@ -39,12 +41,12 @@ async function keepOps() { try { await kv.set('ops', ops); } catch { toast('This
 function draw() {
   const n = Object.keys(ops).length;
   main.innerHTML = `<div class="page-head"><div class="row between"><h1>Owner desk</h1>${base.owner ? '<button class="btn line sm" id="out">Log out</button>' : ''}</div><p>${gh ? `Connected to <b>${esc(gh.owner)}/${esc(gh.repo)}</b>. Changes wait here until you press Publish.` : 'You can try everything here. Nothing changes on the website until you connect your GitHub key and publish.'}</p></div>
-${gh || tab === 'visitors' || tab === 'students' ? '' : `<div class="own-lock">${icon('lock')}<div><b>${saved ? 'GitHub key locked' : 'GitHub key not connected'}</b><p>${saved ? 'Type your desk password to unlock the key saved on this device.' : 'You need it only to add or change content from this page.'}</p></div><a class="btn sm" href="#publish">${saved ? 'Unlock' : 'Connect'}</a></div>`}
+${gh || ['visitors', 'students', 'analysis'].includes(tab) ? '' : `<div class="own-lock">${icon('lock')}<div><b>${saved ? 'GitHub key locked' : 'GitHub key not connected'}</b><p>${saved ? 'Type your desk password to unlock the key saved on this device.' : 'You need it only to add or change content from this page.'}</p></div><a class="btn sm" href="#publish">${saved ? 'Unlock' : 'Connect'}</a></div>`}
 <nav class="own-tabs" aria-label="Owner desk">${TABS.map(([k, t]) => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ''}>${t}${k === 'publish' && n ? `<span class="dot">${n}</span>` : ''}</a>`).join('')}</nav><section id="pane"></section>
 ${n ? `<div class="own-bar"><div class="wrap"><b>${plural(n, 'change')} waiting</b><span class="grow"></span><a class="btn gold sm" href="#publish">Review and publish</a></div></div>` : ''}`;
-  $('#out')?.addEventListener('click', async () => { if (await ask('Log out on this device?', 'You will need the owner password to open this page again. Waiting changes and saved keys stay on this device.', 'Log out')) { leaving = null; closeLock(base.owner); location.reload(); } });
+  $('#out')?.addEventListener('click', async () => { if (await ask('Log out on this device?', 'You will need the owner password to open this page again. Waiting changes and saved keys stay on this device.', 'Log out')) { leaving = null; closeLock(base.owner); await forget(); location.reload(); } });
   $('.own-tabs').scrollLeft = $('.own-tabs [aria-current]')?.offsetLeft - innerWidth / 3;
-  ({ visitors: el => visitorsPane(el, { cat, live: base.site?.counter || '', put, draw, say }), students: el => studentsPane(el, { cat, say }), tests: testsPane, pdfs: pdfsPane, sections: sectionsPane, formulas: formulasPane, site: sitePane, publish: publishPane }[tab] || testsPane)($('#pane'));
+  ({ visitors: el => visitorsPane(el, { cat, live: base.site?.counter || '', put, draw, say }), students: el => studentsPane(el, { cat, say }), analysis: el => analysisPane(el, { cat, say }), tests: testsPane, pdfs: pdfsPane, sections: sectionsPane, formulas: formulasPane, site: sitePane, publish: publishPane }[tab] || testsPane)($('#pane'));
 }
 function login(o) {
   main.innerHTML = `<div class="page-head"><h1>Owner login</h1><p>Only the owner of this website can open this page.</p></div><form class="panel own-form"><label class="field"><span>Owner password</span><input type="password" name="p" required autocomplete="current-password" autocapitalize="none" spellcheck="false"></label><label class="check"><input type="checkbox" name="show"><span>Show the password</span></label><div id="lerr" style="margin-top:12px"></div><button class="btn">Log in</button><small class="hint">You stay logged in on this device until you log out.</small></form>`;

@@ -73,7 +73,13 @@ export async function deleteMine(c) {
 // Gives a promise that says whether the score has reached the owner, or nothing if this score is not sent at all
 export function saveScore(c, run, r) {
   if (!hasLogin(c) || !me() || run.kind !== 'test') return;
-  put(QUEUE, [...get(QUEUE, []), { test: run.id, title: String(run.title).slice(0, 200), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: Math.round(r.time), at: Date.now() }].slice(-100));
+  // Where the mistakes were: right, wrong and left out for each topic, and the numbers of the wrong questions
+  const topics = new Map(), missed = [];
+  run.qs.forEach((q, i) => {
+    const t = String(q.topic || 'General').slice(0, 120), a = run.ans[i]; if (!topics.has(t)) topics.set(t, { t, r: 0, w: 0, s: 0 });
+    topics.get(t)[a == null ? 's' : a === q.a ? 'r' : 'w']++; if (a != null && a !== q.a) missed.push(q.key.slice(q.key.indexOf(':') + 1));
+  });
+  put(QUEUE, [...get(QUEUE, []), { topics: [...topics.values()].slice(0, 100), missed: missed.slice(0, 300), test: run.id, title: String(run.title).slice(0, 200), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: Math.round(r.time), at: Date.now() }].slice(-100));
   return flush(c).then(() => !get(QUEUE, []).length, e => { console.warn(e); return false; });   // sent again on the next page if it did not work now
 }
 let sending;
@@ -82,7 +88,9 @@ export function flush(c) {
     if (!get(QUEUE, []).length) return; const user = await session(c); if (!user || user.uid !== me()?.uid) return; const { m, db } = await firebase(c);
     for (const { tries = 0, ...x } of get(QUEUE, [])) {
       const ref = m.doc(db, 'scores', `${user.uid}_${x.at}`); let done = true;
-      try { await m.setDoc(ref, { ...x, uid: user.uid, when: m.serverTimestamp() }); } catch (e) {
+      const send = y => m.setDoc(ref, { ...y, uid: user.uid, when: m.serverTimestamp() });
+      // Older rules in Firebase do not know the topics and the wrong questions. The score matters most, so it then goes without them.
+      try { await send(x).catch(e => { if (!x.topics || !/permission-denied/.test(e.code)) throw e; const { topics, missed, ...y } = x; return send(y); }); } catch (e) {
         if (!/permission-denied|invalid-argument/.test(e.code)) throw e;
         done = tries >= 5 || await m.getDoc(ref).then(d => d.exists(), () => false); console.warn('score refused', e);   // it may be there already; otherwise it is tried a few more times
       }
