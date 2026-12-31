@@ -1,6 +1,6 @@
 // Owner desk: every student and every finished mock test, for the "Students" and "Analysis" tabs.
 // Scores already read stay in this browser until the owner logs out, so each one is read from Firebase only once.
-import { $, esc } from './core.js';
+import { $, esc, mins } from './core.js';
 import { kv } from './github.js';
 import { firebase, flush, googleLogin, hasLogin, sayLogin, inApp } from './account.js';
 
@@ -8,8 +8,17 @@ export const day = t => t ? new Date(t).toLocaleDateString('en-IN', { day: 'nume
 export const clock = t => t ? new Date(t).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true }) : '';
 export const stamp = t => t ? `${day(t)}, ${clock(t)}` : '';
 export const cell = t => t ? `<span style="white-space:nowrap">${day(t)}</span><br><span style="white-space:nowrap">${clock(t)}</span>` : '';
+export const took = s => `<span style="white-space:nowrap">${mins(s)}</span>`;
 export const table = (head, rows) => `<div style="overflow-x:auto"><table class="nums"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(v => `<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 export const pct = x => x.max > 0 ? Math.round(Math.min(1, Math.max(0, x.score / x.max)) * 100) : 0;   // below zero counts as 0
+// Colours: one for each student, and four steps for scores. The number always stands beside the colour.
+// Red and green are kept for wrong and right, so no student gets them.
+const TONES = ['blue', 'plum', 'teal', 'haldi'];
+export const toneOf = id => TONES[[...String(id)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % TONES.length];
+export const face = s => { const w = (s?.name || '?').trim().split(/\s+/).map(x => [...x][0] || ''), t = (w[0] + (w.length > 1 ? w.at(-1) : '')).toUpperCase(); return `<span class="face" data-tone="${toneOf(s?.id || '')}" aria-hidden="true">${esc(t)}</span>`; };
+export const BANDS = [['low', 'Below 40%'], ['mid', '40 to 59%'], ['fair', '60 to 79%'], ['top', '80% or more']], band = pc => pc < 40 ? 'low' : pc < 60 ? 'mid' : pc < 80 ? 'fair' : 'top', bandTone = pc => ({ low: 'red', mid: 'haldi', fair: 'blue', top: 'leaf' })[band(pc)];
+export const chip = (pc, text = `${pc}%`) => `<span class="chip" data-b="${band(pc)}">${text}</span>`;
+export const tiles = l => `<dl class="facts tiles">${l.map(([t, v, tone]) => `<div data-tone="${tone}"><dt>${t}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
 export const avg = l => l.length ? Math.round(l.reduce((a, x) => a + pct(x), 0) / l.length) : 0;
 
 const ms = t => t?.toMillis ? t.toMillis() : 0, PAGE = 1000, text = (v, n) => typeof v === 'string' ? v.slice(0, n) : '', list = v => Array.isArray(v) ? v : [];
