@@ -4,7 +4,7 @@ import { PASSAGES, passage } from './passages.js';
 import { LESSONS, lessonText, weakText } from './lessons.js';
 import { keyboard, baseKey } from './keyboard.js';
 import { live } from './live.js';
-import { hands, auto } from './hands.js';
+import { hands, auto, desk } from './hands.js';
 import { watch, leave as leaveWatch, sample } from './watch.js';
 import { room, clock } from './run.js';
 import { paceChart, speedChart, tips } from './charts.js';
@@ -73,13 +73,14 @@ addEventListener('keydown', e => {
 const seg = (name, legend, opts, cur) => `<fieldset class="seg"><legend>${legend}</legend>${opts.map(([v, n]) => `<label><input type="radio" name="${name}" value="${v}" ${String(v) === String(cur) ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>`;
 function setup(id, q) {
   const e = examOf(id); if (!e) return missing();
-  P.lastExam = id; let pick = passage(q.get('p')) || nextPassage(e);
+  P.lastExam = id; if (!P.screens && e.word) P.layout = 'side'; let pick = passage(q.get('p')) || nextPassage(e);
   const kinds = [...new Set(PASSAGES.map(p => p.kind))], done = new Set(S.tests.filter(t => t.exam === id).map(t => t.passage));
   app.innerHTML = `<div class="wrap"><div class="page-head"><h1>${esc(e.name)}</h1><p>${esc(e.line)}.</p></div><div class="two-col"><form class="setup" id="f">
 ${e.own ? `${seg('mins', 'Time', [1, 2, 3, 5, 10, 15].map(m => [m, `${m} min`]), P.mins)}<label class="field"><span>Target speed, in words a minute</span><input type="number" name="wpm" min="5" max="150" required value="${P.wpm}" inputmode="numeric"></label>` : ''}
 <label class="field"><span>Passage</span><select name="p">${kinds.map(k => `<optgroup label="${esc(k)}">${PASSAGES.filter(p => p.kind === k).map(p => `<option value="${p.id}" ${p.id === pick.id ? 'selected' : ''}>${esc(p.title)}${done.has(p.id) ? ' (typed before)' : ''}</option>`).join('')}</optgroup>`).join('')}${e.own ? `<option value="mine">My own passage</option>` : ''}</select></label>
 ${e.own ? `<label class="field" id="mine" hidden><span>Paste your passage</span><textarea name="mine" rows="6" placeholder="At least 20 words"></textarea></label>` : ''}
 ${e.cats ? seg('cat', 'Your category', e.cats.map(c => [c.id, esc(c.name)]), P.cat[id] || e.cats[0].id) : ''}
+${seg('screen', 'Typing screen', [['word', 'Like MS Word'], ['plain', 'Plain box']], P.screens?.[id] || (e.word ? 'word' : 'plain'))}
 ${seg('layout', 'Where the passage is', [['top', 'Above'], ['side', 'Beside'], ['paper', 'On paper']], P.layout)}
 <div id="paper" hidden><p class="small">Print the passage and keep it beside the keyboard, as in many exam centres. It will not be shown on the screen.</p>${APP ? '' : '<button type="button" class="btn line sm" id="print">Print the passage</button>'}</div>
 ${seg('size', 'Text size', [['s', 'Small'], ['m', 'Medium'], ['l', 'Large']], P.size)}
@@ -89,7 +90,7 @@ ${seg('size', 'Text size', [['s', 'Small'], ['m', 'Medium'], ['l', 'Large']], P.
 <aside class="rules"><h2>How it is marked</h2><ul>${e.rules.map(r => `<li>${esc(r)}</li>`).join('')}</ul>${e.ours ? `<p class="note">${esc(e.ours)}</p>` : ''}${e.src ? `<p class="small mute">Source: ${out(e.url, esc(e.src))}</p>` : ''}</aside></div></div><div id="printed" aria-hidden="true"></div>`;
   const f = $('#f'), v = n => f.elements[n].value;
   const keep = () => {
-    P.layout = v('layout'); P.size = v('size'); P.mark = f.elements.mark.checked; P.back = f.elements.back.checked; if (e.cats) P.cat[id] = v('cat');
+    (P.screens ||= {})[id] = v('screen'); P.layout = v('layout'); P.size = v('size'); P.mark = f.elements.mark.checked; P.back = f.elements.back.checked; if (e.cats) P.cat[id] = v('cat');
     if (e.own) { P.mins = +v('mins'); P.wpm = Math.min(150, Math.max(5, +v('wpm') || 40)); $('#mine').hidden = v('p') !== 'mine'; }
     $('#paper').hidden = P.layout !== 'paper'; store.save();
   };
@@ -109,7 +110,7 @@ function run() {
   if (!job) { location.replace('#/'); return; }
   const j = job; document.body.classList.add('running');
   now = room(app, {
-    exam: j.e, text: j.text, title: j.title, prefs: { ...P }, need: j.e.own ? Math.min(j.e.mins * j.e.wpm, 9999) : split(j.text).length, ask,
+    exam: j.e, text: j.text, title: j.title, prefs: { ...P, screen: P.screens?.[j.e.id] || (j.e.word ? 'word' : 'plain') }, need: j.e.own ? Math.min(j.e.mins * j.e.wpm, 9999) : split(j.text).length, ask,
     end({ typed, secs, pace }) {
       $$('dialog').forEach(d => d.close(''));
       now = null; job = null;
@@ -177,7 +178,7 @@ function learn() {
 <ol class="lessons">${LESSONS.map(l => { const d = S.lessons[l.id]; return `<li${d?.acc >= 95 ? ' class="done"' : ''}><a href="#/lesson/${l.id}"><span class="ln">${l.id}</span><span><b>${esc(l.name)}</b><small>${d ? `Best: ${d.wpm} words a minute, ${d.acc}% correct` : esc(l.tip)}</small></span></a></li>`; }).join('')}</ol></div>`;
 }
 function practice({ title, intro, text, back, onDone, less }) {
-  app.innerHTML = `<div class="wrap lesson"><div class="page-head"><h1>${esc(title)}</h1><p>${esc(intro)}</p></div><div class="sheet" id="lt"></div><p class="hintline" id="hl" aria-live="off"></p><div class="row hand-c"><button class="btn line sm" id="demo-go">Show me first</button><label class="check" style="margin:0"><input type="checkbox" id="hon" ${P.hands === false ? '' : 'checked'}><span>Show the hands</span></label></div>${keyboard()}<div id="res" role="status"></div></div>`;
+  app.innerHTML = `<div class="wrap lesson"><div class="page-head"><h1>${esc(title)}</h1><p>${esc(intro)}</p></div>${desk(esc(title), '<div id="lt"></div><div id="res" role="status"></div>', keyboard(), `<p class="hintline" id="hl" aria-live="off"></p><div class="row hand-c"><label class="check"><input type="checkbox" id="hon" ${P.hands === false ? '' : 'checked'}><span>Hands</span></label><button class="btn sm" id="demo-go">Show me first</button></div>`)}</div>`;
   const kb = $('.kb'), hand = hands(kb), hint = $('#hl'), b = $('#demo-go'); hand.show(P.hands !== false); let halt = null, l;
   const quit = () => { if (!halt) return; halt(); halt = null; b.textContent = 'Show me first'; l.point(); };
   $('#hon').onchange = e => { P.hands = e.target.checked; store.save(); hand.show(P.hands); l.input.focus({ preventScroll: true }); };
@@ -189,7 +190,7 @@ function practice({ title, intro, text, back, onDone, less }) {
     l = live($('#lt'), words, { kb, hand, hint, start: quit, done(r) { store.addKeys(r.keys); $('#res').innerHTML = `<div class="done-box"><p><b>${r.wpm} words a minute, ${r.acc}% correct</b></p>${onDone(r)}<div class="row"><button class="btn line" id="re">Do it again</button>${back}</div></div>`; store.save(); $('#re').onclick = go; ($('#res a.btn') || $('#re')).focus(); } });
     l.input.focus({ preventScroll: true });
   };
-  go();
+  go(); kb.closest('.rig')?.scrollIntoView({ block: 'nearest' });
 }
 function lesson(id) {
   const l = LESSONS.find(x => x.id === +id); if (!l) return missing();

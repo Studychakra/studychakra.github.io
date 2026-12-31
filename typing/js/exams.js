@@ -1,7 +1,7 @@
 // The rules of each exam, and where they come from. "ours" says plainly what the notice leaves open and how we handle it.
 export const EXAMS = [
   {
-    id: 'ossc-jea', name: 'OSSC Junior Executive Assistant', short: 'OSSC JEA', tone: 'red', rule: 'ossc',
+    id: 'ossc-jea', name: 'OSSC Junior Executive Assistant', short: 'OSSC JEA', tone: 'red', rule: 'ossc', word: true,
     mins: 10, words: 400, wpm: 40, per: 8, max: 50, min: 20,
     line: 'Type all 400 words, then score at least 20 of 50 marks',
     rules: ['The test lasts 10 minutes and the passage has 400 words, which is 40 words a minute.', 'If you do not type all 400 words, you are disqualified.', 'You get 1 mark for every 8 words typed correctly, up to 50 marks.', 'You need at least 20 marks, which is 160 correct words.', 'The marks count for the merit list, together with the 70 marks of the computer application test.'],

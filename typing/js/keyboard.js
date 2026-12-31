@@ -1,5 +1,5 @@
 // The keyboard drawn on the page. Each finger has its own colour, and the hint names the finger in words as well.
-const ROWS = [
+export const ROWS = [
   [['`', '~'], ['1', '!'], ['2', '@'], ['3', '#'], ['4', '$'], ['5', '%'], ['6', '^'], ['7', '&'], ['8', '*'], ['9', '('], ['0', ')'], ['-', '_'], ['=', '+'], ['Backspace', '', 2]],
   [['Tab', '', 1.5], ...'qwertyuiop'.split('').map(c => [c, c.toUpperCase()]), ['[', '{'], [']', '}'], ['\\', '|', 1.5]],
   [['Caps', '', 1.8], ...'asdfghjkl'.split('').map(c => [c, c.toUpperCase()]), [';', ':'], ["'", '"'], ['Enter', '', 2.2]],
@@ -11,7 +11,7 @@ const put = (hand, finger, keys) => { for (const k of keys) FINGER[k] = [hand, f
 put('Left', 'little', '`1qaz'); put('Left', 'ring', '2wsx'); put('Left', 'middle', '3edc'); put('Left', 'first', '45rtfgvb');
 put('Right', 'first', '67yuhjnm'); put('Right', 'middle', '8ik,'); put('Right', 'ring', '9ol.'); put('Right', 'little', "0-=p[]\\;'/");
 const KEY = {}; for (const r of ROWS) for (const [a, b] of r) { KEY[a] = a; if (b) KEY[b] = a; } KEY['\n'] = 'Enter';
-const NAME = { ShiftL: 'Shift', ShiftR: 'Shift', Backspace: 'Back', ' ': '' };
+export const NAME = { ShiftL: 'Shift', ShiftR: 'Shift', Backspace: 'Back', ' ': '' };
 const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 
 export const shifted = c => KEY[c] != null && KEY[c] !== c && c !== '\n';

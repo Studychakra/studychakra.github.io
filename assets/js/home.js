@@ -1,4 +1,4 @@
-import { $, $$, catalog, store, url, icon, esc, rich, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, markBtn, num, lockBox } from './core.js';
+import { $, $$, catalog, store, url, icon, esc, rich, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, markBtn, num, lockBox, typingCard } from './core.js';
 import { wheel, gear } from './wheel.js';
 
 const s = store.state(), t = store.today();
@@ -74,7 +74,7 @@ async function spin(c) {
   tr.classList.remove('fast'); busy = false;
 }
 
-paintWheel(); paintExam(); paintFormula();
+$('#typing-card').innerHTML = typingCard(); paintWheel(); paintExam(); paintFormula();
 catalog().then(c => {
   paintToday(c); paintDoors(c); paintNew(c); lockBox(c, $('#locks'), { opened: true });
   $('#spin').onclick = () => spin(c);

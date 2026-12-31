@@ -1,6 +1,6 @@
 // The moving picture of two hands on the keyboard. It is drawn here and not a video file, so it needs no data and works offline.
 import { keyboard, pointAt, baseKey, reach } from './keyboard.js';
-import { hands, auto } from './hands.js';
+import { hands, auto, desk } from './hands.js';
 
 const SCENES = [
   { name: 'Find F and J', say: 'Feel for the small raised marks on F and J. Put your first fingers there without looking down.', text: 'fjfj' },
@@ -20,8 +20,7 @@ export function leave() { stop?.(); stop = null; }
 export function watch(app, prefs, save) {
   let at = 0, on = !matchMedia('(prefers-reduced-motion: reduce)').matches, halt = null, timer = 0;
   app.innerHTML = `<div class="wrap lesson"><div class="page-head"><h1>How your fingers should move</h1><p>Watch the hands, then do the same on your own keyboard.</p></div>
-<div class="show"><p class="show-n" id="sn"></p><p class="show-s" id="ss" aria-live="polite"></p><p class="show-t" id="st" aria-hidden="true"></p><p class="hintline" id="sh"></p>${keyboard({ label: 'Keyboard with two hands. The finger that types moves to its key.' })}
-<div class="row show-c"><button class="btn line sm" id="sp">Previous</button><button class="btn" id="sx"></button><button class="btn line sm" id="sf">Next</button><label class="check" style="margin:0"><input type="checkbox" id="sl" ${prefs.slow ? 'checked' : ''}><span>Slow motion</span></label></div></div>
+<div class="show">${desk('How your fingers should move', '<p class="show-n" id="sn"></p><p class="show-s" id="ss" aria-live="polite"></p><p class="show-t" id="st" aria-hidden="true"></p>', keyboard({ label: 'Keyboard with two hands. The finger that types moves to its key.' }), `<p class="hintline" id="sh"></p><div class="row show-c"><label class="check"><input type="checkbox" id="sl" ${prefs.slow ? 'checked' : ''}><span>Slow</span></label><button class="btn line sm" id="sp" aria-label="Previous step">Back</button><button class="btn sm" id="sx"></button><button class="btn line sm" id="sf">Next</button></div>`)}</div>
 <section class="sect"><h2>The steps</h2><ol class="show-l">${SCENES.map((s, i) => `<li><button class="linkish" data-s="${i}">${esc(s.name)}</button></li>`).join('')}</ol></section>
 <section class="sect"><h2>Sit like this</h2><ul class="sit"><li>Back straight, both feet on the floor.</li><li>Elbows close to your body and level with the keyboard.</li><li>Wrists straight. Do not press them on the table while you type.</li><li>Fingers curved, as if you were holding a ball.</li><li>Eyes on the screen or the paper, never on the keys.</li></ul><p style="margin-top:22px"><a class="btn" href="#/lesson/1">Start lesson 1</a></p></section></div>`;
   const $ = s => app.querySelector(s), kb = $('.kb'), hand = hands(kb), text = $('#st');
@@ -44,7 +43,7 @@ export function watch(app, prefs, save) {
   $('#sp').onclick = () => scene(at - 1); $('#sf').onclick = () => scene(at + 1);
   $('#sl').onchange = e => { prefs.slow = e.target.checked; save(); if (on) { clear(); play(); } };
   app.querySelectorAll('[data-s]').forEach(b => { b.onclick = () => { on = true; scene(+b.dataset.s); $('.show').scrollIntoView({ block: 'start' }); }; });
-  leave(); stop = clear; scene(0);
+  leave(); stop = clear; scene(0); kb.closest('.rig')?.scrollIntoView({ block: 'nearest' });
 }
 
 // What a lesson shows before the student types: each new key from the home row and back

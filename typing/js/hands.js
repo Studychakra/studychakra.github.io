@@ -1,12 +1,24 @@
-// Two hands drawn over the keyboard. The finger that types the next letter moves to its key, the others rest on the home row.
+// The hands on the keyboard. hands() gives the desk in 3D. A device that cannot draw it gets flat hands over the flat keyboard.
+// Flat hands: The finger that types the next letter moves to its key, the others rest on the home row.
 // All sizes are in hundredths of the keyboard's width, so the hands fit any screen.
 import { reach, pointAt, press, finger } from './keyboard.js';
+import { scene } from './scene.js';
 
 const HOME = { Left: { little: 'a', ring: 's', middle: 'd', first: 'f' }, Right: { little: ';', ring: 'l', middle: 'k', first: 'j' } };
 const LONG = { little: 15, ring: 14.2, middle: 13.8, first: 14.2 }, WIDE = { little: 4.3, ring: 4.9, middle: 5, first: 5, thumb: 5.6 }, FINGERS = ['little', 'ring', 'middle', 'first', 'thumb'];
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches, n = v => v.toFixed(2);
 
 export function hands(kb) {
+  const rig = kb.closest('.rig'), at = { shown: true, tau: 45, want: null }; let H = null;
+  const plain = () => { if (!kb.isConnected) return; H?.quit?.(); H?.canvas?.remove(); rig?.classList.remove('real'); H = flat(kb); H.pace(at.tau); H.show(at.shown); at.want?.(); };
+  if (rig) { H = scene(kb, { top: .175, onSlow: plain }); if (H) { rig.classList.add('real'); kb.after(H.canvas); H.frame(); } }
+  if (!H) H = flat(kb);
+  return { get real() { return !!H.canvas; }, get now() { return H; }, point(c) { at.want = () => H.point(c); at.want(); }, fingers(l) { at.want = () => H.fingers(l); at.want(); }, tap: c => H.tap(c), pace(ms) { at.tau = ms; H.pace(ms); }, show(v) { at.shown = v; H.show(v); } };
+}
+// The computer on the desk: a screen with a window, and the keyboard in front of it
+export const desk = (title, inside, keys, foot = '') => `<div class="rig"><div class="mon"><div class="win"><div class="win-t"><i></i><b>${title}</b><span aria-hidden="true"><i></i><i></i><i></i></span></div><div class="win-b">${inside}</div><div class="win-s">${foot}</div></div></div>${keys}</div>`;
+
+function flat(kb) {
   const box = document.createElement('div'); box.className = 'kbh'; kb.replaceWith(box); box.append(kb);
   const id = 'hf' + Math.random().toString(36).slice(2, 7), svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svg.setAttribute('class', 'hands'); svg.setAttribute('aria-hidden', 'true');
   svg.innerHTML = `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="${id}m" maskUnits="userSpaceOnUse" x="-20" y="0" width="140" height="80"><rect x="-20" y="0" width="140" height="80" fill="url(#${id})"/></mask></defs><g mask="url(#${id}m)">${['Left', 'Right'].map(h => `<g data-hand="${h}"><g class="h-body">${['edge', 'skin'].map(k => `<g class="h-${k}"><path data-p="palm"/>${FINGERS.map(f => `<path data-p="${f}"/>`).join('')}</g>`).join('')}<path class="h-line"/></g>${FINGERS.map(f => `<ellipse class="h-nail" data-f="${f}"/>`).join('')}</g>`).join('')}</g>`;

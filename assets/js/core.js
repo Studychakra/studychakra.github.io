@@ -19,6 +19,7 @@ const I = {
   flag: '<path d="M5.500 21.500V3.500M5.500 4.500h12l-2.500 4 2.500 4h-12"/>', fx: '<path d="M14.500 4.500c-3-1-4 .5-4.500 3L7.500 19c-.4 2-1.500 2.500-3 2M6.500 10.500h7M14 13l5.500 7M19.500 13L14 20"/>', link: '<path d="M13 4.500h6.500V11M19 5l-9 9M10.500 6H5v13.500h13.500V14"/>', plus: '<path d="M12 4.500v15M4.500 12h15"/>', minus: '<path d="M4.500 12h15"/>',
   edit: '<path d="M4 20l1-4.500L16.500 4l3.500 3.500L8.500 19zM14 6.500l3.500 3.500"/>', bin: '<path d="M4 6.500h16M9 6V3.500h6V6M6.500 6.500l1 14h9l1-14M10 10.500v6M14 10.500v6"/>', up: '<path d="M12 20.500V8M7 12.500l5-5 5 5M4 3.500h16"/>', prev: '<path d="M15 5l-7 7 7 7"/>', next: '<path d="M9 5l7 7-7 7"/>', gear: '<circle cx="12" cy="12" r="3.200"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3M5.300 5.300l2.100 2.100M16.600 16.600l2.100 2.100M18.700 5.300l-2.100 2.100M7.400 16.600l-2.100 2.100"/>', wa: '<path d="M4 20.500l1.300-4.200a8.300 8.300 0 1 1 3 2.900zM9 8.500c0 4 2.500 6.500 6.500 6.500"/>'
 };
+I.keys = '<rect x="2.500" y="6" width="19" height="12.500" rx="2.500"/><path d="M6.500 10h.01M10.200 10h.01M13.800 10h.01M17.500 10h.01M8.500 14.500h7"/>';
 I.lock = '<rect x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3M12 14.500v2.500"/>';
 export const icon = (n, c = '') => `<svg class="i ${c}" viewBox="0 0 24 24" aria-hidden="true">${I[n] || ''}</svg>`;
 
@@ -96,6 +97,11 @@ export function materialItem(c, m) {
 <div class="acts">${markBtn('m', m.id, m.title)}</div>
 <div class="meta"><span>${esc(m.kind || 'Notes')}</span><span>${esc(whereName(c, m))}</span>${m.pages ? `<span>${plural(m.pages, 'page')}</span>` : ''}${m.size ? `<span>${fmtSize(m.size)}</span>` : ''}${m.lang && m.lang !== 'English' ? `<span>${esc(m.lang)}</span>` : ''}<span>${ext ? 'Opens another website' : `Added ${fmtDate(m.added)}`}</span><span class="badges">${badges(m)}</span></div></li>`;
 }
+// The typing test has its own pages under typing/. These entries let people find it here as well.
+const TYPING = [['OSSC JEA typing test', '400 words in 10 minutes, with marks', 'ossc-jea', 'odisha junior executive assistant'], ['SSC CHSL typing test', '35 words a minute', 'ssc-chsl', 'ldc jsa'], ['SSC CGL typing test', 'About 2,000 key presses in 15 minutes', 'ssc-cgl', 'dest data entry speed'], ['RRB NTPC typing test', '30 words a minute', 'rrb-ntpc', 'railway'], ['Odisha district courts typing test', '400 words in 10 minutes', 'odisha-courts', 'junior typist high court']];
+const TYPED = 'type typist speed wpm words a minute keyboard finger mock टाइपिंग टाइप टेस्ट ଟାଇପିଂ ଟାଇପ ଟେଷ୍ଟ';
+export const typingFor = words => { const l = words.length ? TYPING.filter(x => words.every(w => `${x[0]} ${x[1]} ${x[3]} ${TYPED}`.toLowerCase().includes(w))) : []; return l.length ? `<ul class="items cols">${l.map(([n, d, id]) => `<li class="item" data-tone="teal"><span class="spine q">${icon('keys')}</span><div><h3><a href="typing/#/test/${id}">${n}</a></h3></div><div class="acts"></div><div class="meta"><span>${d}</span><span class="badges"><span class="badge new">Typing</span></span></div></li>`).join('')}</ul>` : ''; };
+export const typingCard = () => `<section class="typ" aria-labelledby="typ-h"><div class="typ-k" aria-hidden="true">${['T', 'Y', 'P', 'E'].map(k => `<i>${k}</i>`).join('')}<i class="sp"></i></div><div><h2 id="typ-h">Typing test</h2><p>400 words in 10 minutes, on a screen like the real exam and marked like it. For OSSC JEA, SSC CHSL, SSC CGL, RRB NTPC and Odisha courts.</p><div class="row"><a class="btn" href="typing/#/test/ossc-jea">Take the typing test</a><a class="btn line" href="typing/#/learn">Learn to type</a></div></div></section>`;
 export const fileName = m => m.title.replace(/[^\w\u0B00-\u0B7F ()-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
 export function testItem(c, t) {
   const tone = c.sec[t.section]?.tone || 'blue', last = store.state().attempts.filter(a => a.id === t.id).pop();
@@ -232,8 +238,8 @@ export function searchBox() {
     try {
       const c = await catalog(), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
       const T = c.tests.filter(t => hit(hay(c, t))), M = c.materials.filter(m => hit(hay(c, m))), Q = f.filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8);
-      const typing = hit('typing test type speed words a minute OSSC JEA Junior Executive Assistant SSC CHSL CGL RRB NTPC typist lessons keyboard');
-      res.innerHTML = (typing ? '<p style="margin-top:14px"><a href="typing/"><b>Typing test</b></a><br><span class="mute">OSSC JEA, SSC, RRB and Odisha court typing tests, with lessons</span></p>' : '') + (T.length + M.length + Q.length || typing ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
+      const typing = typingFor(words);
+      res.innerHTML = (typing ? `<h3 style="margin-top:14px">Typing test</h3>${typing}` : '') + (T.length + M.length + Q.length || typing ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +
         (Q.length ? `<h3 style="margin:18px 0 8px">Formulas</h3>${Q.map(x => `<p>${esc(x.t)}: ${rich('$' + x.f + '$')}</p>`).join('')}` : '');
     } catch { res.innerHTML = '<p>The list could not be loaded. Check your connection and try again.</p>'; }
