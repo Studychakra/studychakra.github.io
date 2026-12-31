@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Otto and Diesel cycles compared | Study Chakra</title>
+<meta name="description" content="Compare the Otto and Diesel cycles with sliders for compression ratio, cut-off ratio and gamma.">
+<link rel="icon" href="../../assets/icons/icon.svg" type="image/svg+xml">
+<script>(function(){var t=null;try{t=localStorage.getItem('sc.theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1f;--muted:#5f5f66;--line:#e3e3e0;--otto:#b04508;--diesel:#1b61b8;--good:#1a7a43;--bad:#c0392b}
+:root[data-theme="dark"]{--bg:#141416;--card:#1e1e22;--ink:#ececef;--muted:#a3a3ad;--line:#33333a;--otto:#ff8a4c;--diesel:#5aa2ff;--good:#3ccf7a;--bad:#ff6b5b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:14px 12px 40px}
+h1{font-size:21px;margin:4px 0 2px}
+h2{font-size:16px;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 12px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+canvas{width:100%;height:320px;display:block;touch-action:manipulation}
+.seg{display:flex;gap:6px;margin-bottom:8px}
+.seg button{flex:1}
+button{font:inherit;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 10px;cursor:pointer}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.6}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.row button{flex:1 1 auto}
+.ctl{margin:10px 0}
+.ctl label{display:flex;justify-content:space-between;font-size:14px}
+.ctl b{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px}
+input[type=range]:disabled{opacity:.45}
+.stage{font-weight:600;text-align:center;margin-top:4px;min-height:22px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+.o{color:var(--otto)}.d{color:var(--diesel)}
+.warn{color:var(--bad);font-size:13px;min-height:18px}
+.note{color:var(--muted);font-size:13px;font-weight:400}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}
+.ok{color:var(--good);font-weight:600}.no{color:var(--bad);font-weight:600}
+.ch{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.ch:last-child{border-bottom:0}
+.tick{width:22px;flex:none;font-size:18px;line-height:1.2}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:var(--bg);border-radius:8px;padding:8px;overflow-x:auto;white-space:pre;margin:0}
+.chk{display:flex;align-items:center;gap:8px;min-height:40px}
+.chk input{width:22px;height:22px}
+.qa{margin-bottom:14px}
+.exp{font-size:14px;margin:4px 0 0}
+</style></head>
+<body><main>
+<a href="../../section.html?s=mechanical" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600">Back to Study Chakra</a>
+<h1>Otto vs Diesel Cycle</h1>
+<p class="sub">Goal: see why Otto wins at the <i>same</i> compression ratio, but Diesel wins in real engines.</p>
+
+<div class="card">
+<h2>1 · Predict first</h2>
+<p style="margin:0 0 4px">Same compression ratio, same heat added. Which cycle is more efficient?</p>
+<div id="predict">
+<button class="opt" data-a="otto">Otto (petrol)</button>
+<button class="opt" data-a="diesel">Diesel</button>
+<button class="opt" data-a="equal">Both equal</button>
+</div>
+<p id="predictOut" class="exp"></p>
+</div>
+
+<div class="card">
+<div class="seg"><button id="tO" class="on">Animate Otto</button><button id="tD">Animate Diesel</button></div>
+<canvas id="cv"></canvas>
+<div class="stage" id="stage"></div>
+<div class="row" style="margin-top:8px">
+<button id="play">▶ Play</button><button id="stepB">Next stage ⏭</button><button id="reset">Reset</button><button id="spd">Speed 1×</button>
+</div>
+</div>
+
+<div class="card">
+<h2>2 · Controls</h2>
+<label class="chk"><input type="checkbox" id="lock" checked> Same compression ratio for both</label>
+<div class="ctl"><label><span class="o">Otto compression ratio r</span><b id="vrO"></b></label><input type="range" id="rO" min="4" max="24" step="0.1" value="10"></div>
+<div class="ctl"><label><span class="d">Diesel compression ratio r</span><b id="vrD"></b></label><input type="range" id="rD" min="4" max="24" step="0.1" value="10"></div>
+<div class="ctl"><label><span class="d">Diesel cut-off ratio r<sub>c</sub></span><b id="vrc"></b></label><input type="range" id="rc" min="1.01" max="4" step="0.01" value="2"></div>
+<div class="ctl"><label><span>γ = c<sub>p</sub>/c<sub>v</sub></span><b id="vg"></b></label><input type="range" id="g" min="1.25" max="1.67" step="0.01" value="1.4"></div>
+<div class="warn" id="warn"></div>
+<div class="row">
+<button data-p="exam">Exam classic r=8</button><button data-p="real">Real engines</button><button data-p="same">Same r=16</button>
+</div>
+</div>
+
+<div class="card">
+<h2>3 · Live results <span class="note">(per kg air, T₁ = 300 K, P₁ = 100 kPa)</span></h2>
+<table><thead><tr><th></th><th class="o">Otto</th><th class="d">Diesel</th></tr></thead><tbody id="tb"></tbody></table>
+<p class="note">Both cycles get the same heat input q<sub>in</sub> (the Diesel's). Air-standard ideal cycles: no friction, constant specific heats, R = 0.287 kJ/kg·K.</p>
+</div>
+
+<div class="card">
+<h2>4 · Formula card <span class="note">(worked from your sliders)</span></h2>
+<pre class="f" id="work"></pre>
+</div>
+
+<div class="card">
+<h2>5 · Challenges</h2>
+<div id="chs"></div>
+</div>
+
+<div class="card">
+<h2>6 · Common mistake</h2>
+<p style="margin:0">"Diesel engines are more efficient, so the Diesel cycle has higher η at the same r." <b>Wrong.</b> At equal r the Diesel factor (r<sub>c</sub><sup>γ</sup> − 1)/(γ(r<sub>c</sub> − 1)) is always greater than 1, so η<sub>Diesel</sub> &lt; η<sub>Otto</sub>. Real diesels win because they run at r ≈ 15–22 without knock, while petrol engines stay around 8–12. Try the <b>Real engines</b> preset.</p>
+</div>
+
+<div class="card">
+<h2>7 · Quick recall quiz</h2>
+<div id="quiz"></div>
+</div>
+</main>
+<script>
+// MODEL-START
+function cycles(rO, rD, rc, g) {
+  const R = 0.287, T1 = 300, P1 = 100, cv = R / (g - 1), cp = g * cv, v1 = R * T1 / P1;
+  const d = { r: rD, rc: rc };
+  d.v1 = v1; d.v2 = v1 / rD; d.P2 = P1 * Math.pow(rD, g); d.T2 = T1 * Math.pow(rD, g - 1);
+  d.v3 = rc * d.v2; d.P3 = d.P2; d.T3 = d.T2 * rc;
+  d.v4 = v1; d.P4 = P1 * Math.pow(rc, g); d.T4 = T1 * Math.pow(rc, g);
+  d.qin = cp * (d.T3 - d.T2); d.qout = cv * (d.T4 - T1); d.w = d.qin - d.qout;
+  d.eta = 1 - Math.pow(rD, 1 - g) * (Math.pow(rc, g) - 1) / (g * (rc - 1));
+  const o = { r: rO };
+  o.v1 = v1; o.v2 = v1 / rO; o.P2 = P1 * Math.pow(rO, g); o.T2 = T1 * Math.pow(rO, g - 1);
+  o.v3 = o.v2; o.T3 = o.T2 + d.qin / cv; o.P3 = o.P2 * o.T3 / o.T2;
+  o.v4 = v1; o.T4 = o.T3 / Math.pow(rO, g - 1); o.P4 = o.P3 / Math.pow(rO, g);
+  o.qin = d.qin; o.qout = cv * (o.T4 - T1); o.w = o.qin - o.qout;
+  o.eta = 1 - Math.pow(rO, 1 - g);
+  for (const c of [o, d]) { c.P1 = P1; c.T1 = T1; c.g = g; c.mep = c.w / (c.v1 - c.v2); }
+  return { o, d };
+}
+// Point on the cycle; s in [0,4): 0 compression, 1 heat in, 2 expansion, 3 heat out
+function pt(c, otto, s) {
+  const k = Math.floor(s) % 4, f = s - Math.floor(s), g = c.g; let v, P;
+  if (k === 0) { v = c.v1 + (c.v2 - c.v1) * f; P = c.P1 * Math.pow(c.v1 / v, g); }
+  else if (k === 1) { if (otto) { v = c.v2; P = c.P2 + (c.P3 - c.P2) * f; } else { v = c.v2 + (c.v3 - c.v2) * f; P = c.P2; } }
+  else if (k === 2) { v = c.v3 + (c.v1 - c.v3) * f; P = c.P3 * Math.pow(c.v3 / v, g); }
+  else { v = c.v1; P = c.P4 + (c.P1 - c.P4) * f; }
+  return { v, P, T: P * v / 0.287, k };
+}
+// MODEL-END
+// Sanity check (see node test): r=8,γ=1.4 → η_Otto=56.5%; r=18,rc=2 → η_Diesel=63.2%
+
+const $ = id => document.getElementById(id);
+const S = { rO: 10, rD: 10, rc: 2, g: 1.4, lock: true, otto: true, s: 0, running: false, speed: 1 };
+let C = cycles(S.rO, S.rD, S.rc, S.g);
+const DUR = [1.2, 0.6, 1.2, 0.6];
+const STAGES = {
+  o: ["1→2 Isentropic compression", "2→3 Heat added at constant volume (spark)", "3→4 Isentropic expansion (power stroke)", "4→1 Heat rejected at constant volume"],
+  d: ["1→2 Isentropic compression", "2→3 Heat added at constant pressure (fuel injection)", "3→4 Isentropic expansion (power stroke)", "4→1 Heat rejected at constant volume"]
+};
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fx = (x, n) => x.toFixed(n);
+
+// ---------- canvas ----------
+const cv = $("cv"), ctx = cv.getContext("2d"); let W = 0, H = 320;
+function resize() {
+  const dpr = window.devicePixelRatio || 1; W = cv.clientWidth;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+window.addEventListener("resize", resize);
+
+function tempColor(T) {
+  const Tmax = Math.max(C.o.T3, C.d.T3);
+  const t = Math.max(0, Math.min(1, (T - 300) / (Tmax - 300)));
+  return `hsl(${220 - 205 * t},85%,${50 + 8 * t}%)`;
+}
+
+function draw() {
+  const ink = css("--ink"), muted = css("--muted"), line = css("--line");
+  const cO = css("--otto"), cD = css("--diesel");
+  ctx.clearRect(0, 0, W, H);
+  const act = S.otto ? C.o : C.d, p = pt(act, S.otto, S.s);
+  // piston
+  const pw = Math.min(110, W * 0.27), cx = 12, cw = pw - 24, top = 34, Hm = 200;
+  const gh = Math.max(3, Hm * p.v / act.v1);
+  ctx.fillStyle = tempColor(p.T); ctx.fillRect(cx, top, cw, gh);
+  ctx.fillStyle = muted; ctx.fillRect(cx - 4, top - 8, cw + 8, 8);
+  ctx.strokeStyle = ink; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(cx, top); ctx.lineTo(cx, top + Hm + 26); ctx.moveTo(cx + cw, top); ctx.lineTo(cx + cw, top + Hm + 26); ctx.stroke();
+  ctx.fillStyle = ink; ctx.fillRect(cx + 2, top + gh, cw - 4, 22);
+  ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(cx + cw / 2, top + gh + 22); ctx.lineTo(cx + cw / 2, H - 6); ctx.stroke();
+  if (p.k === 1) {
+    const mx = cx + cw / 2;
+    if (S.otto) {
+      ctx.fillStyle = "#ffd400"; ctx.beginPath();
+      for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5, r = i % 2 ? 4 : 10; ctx.lineTo(mx + r * Math.cos(a), top + 8 + r * Math.sin(a)); }
+      ctx.fill();
+    } else {
+      ctx.strokeStyle = "#ffd400"; ctx.lineWidth = 2;
+      for (let i = -2; i <= 2; i++) { ctx.beginPath(); ctx.moveTo(mx, top); ctx.lineTo(mx + i * 7, top + Math.min(gh, 22)); ctx.stroke(); }
+    }
+  }
+  ctx.fillStyle = ink; ctx.font = "12px system-ui"; ctx.textAlign = "center";
+  ctx.fillText(Math.round(p.T) + " K", cx + cw / 2, 18);
+  // graph
+  const gx = pw + 34, gy = 12, gw = W - gx - 10, gH = H - 46;
+  const Pmax = Math.max(C.o.P3, C.d.P3) * 1.06, Vmax = act.v1 * 1.08;
+  const X = v => gx + v / Vmax * gw, Y = P => gy + gH - P / Pmax * gH;
+  ctx.strokeStyle = line; ctx.lineWidth = 1; ctx.fillStyle = muted; ctx.textAlign = "right"; ctx.font = "11px system-ui";
+  const stepP = niceStep(Pmax / 1000 / 4);
+  for (let m = 0; m * 1000 <= Pmax; m += stepP) {
+    const y = Y(m * 1000); ctx.beginPath(); ctx.moveTo(gx, y); ctx.lineTo(gx + gw, y); ctx.stroke();
+    ctx.fillText(+m.toFixed(2) + "", gx - 4, y + 4);
+  }
+  ctx.textAlign = "center";
+  for (const v of [0, 0.2, 0.4, 0.6, 0.8]) { if (v > Vmax) break; ctx.fillText(v.toFixed(1), X(v), gy + gH + 14); }
+  ctx.fillText("v (m³/kg)", gx + gw / 2, H - 4);
+  ctx.save(); ctx.translate(pw + 8, gy + gH / 2); ctx.rotate(-Math.PI / 2); ctx.fillText("P (MPa)", 0, 0); ctx.restore();
+  ctx.strokeStyle = ink; ctx.beginPath(); ctx.moveTo(gx, gy); ctx.lineTo(gx, gy + gH); ctx.lineTo(gx + gw, gy + gH); ctx.stroke();
+  for (const [c, otto, col] of [[C.o, true, cO], [C.d, false, cD]]) {
+    const on = otto === S.otto;
+    ctx.globalAlpha = on ? 1 : 0.45; ctx.strokeStyle = col; ctx.lineWidth = on ? 3 : 1.5;
+    ctx.setLineDash(on ? [] : [5, 4]); ctx.beginPath();
+    for (let s = 0; s <= 4.0001; s += 0.01) { const q = pt(c, otto, Math.min(s, 3.9999)); s === 0 ? ctx.moveTo(X(q.v), Y(q.P)) : ctx.lineTo(X(q.v), Y(q.P)); }
+    ctx.closePath(); ctx.stroke(); ctx.setLineDash([]); ctx.globalAlpha = 1;
+    if (on) {
+      ctx.fillStyle = col; ctx.font = "bold 12px system-ui";
+      const L = [[c.v1, c.P1, 8, -6], [c.v2, c.P2, -10, 4], [c.v3, c.P3, 8, -2], [c.v4, c.P4, 8, -4]];
+      L.forEach((a, i) => ctx.fillText(String(i + 1), X(a[0]) + a[2], Y(a[1]) + a[3]));
+    }
+  }
+  ctx.fillStyle = S.otto ? cO : cD; ctx.beginPath(); ctx.arc(X(p.v), Y(p.P), 7, 0, 7); ctx.fill();
+  ctx.strokeStyle = css("--card"); ctx.lineWidth = 2; ctx.stroke();
+  $("stage").textContent = STAGES[S.otto ? "o" : "d"][p.k];
+}
+function niceStep(x) { const e = Math.pow(10, Math.floor(Math.log10(x))), m = x / e; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * e; }
+
+let last = null;
+function loop(t) {
+  if (last !== null && S.running) {
+    const dt = Math.min((t - last) / 1000, 0.1) * S.speed;
+    S.s += dt / DUR[Math.floor(S.s) % 4];
+    if (S.s >= 4) S.s -= 4;
+  }
+  last = t; draw(); requestAnimationFrame(loop);
+}
+
+// ---------- controls ----------
+function setPlay(r) { S.running = r; $("play").textContent = r ? "⏸ Pause" : "▶ Play"; }
+$("play").onclick = () => setPlay(!S.running);
+$("stepB").onclick = () => { setPlay(false); S.s = (Math.floor(S.s) + 1) % 4; };
+$("reset").onclick = () => { setPlay(false); S.s = 0; };
+const SPEEDS = [0.5, 1, 2, 4];
+$("spd").onclick = () => { S.speed = SPEEDS[(SPEEDS.indexOf(S.speed) + 1) % 4]; $("spd").textContent = "Speed " + S.speed + "×"; };
+$("tO").onclick = () => { S.otto = true; $("tO").classList.add("on"); $("tD").classList.remove("on"); };
+$("tD").onclick = () => { S.otto = false; $("tD").classList.add("on"); $("tO").classList.remove("on"); };
+$("rO").oninput = e => { S.rO = +e.target.value; if (S.lock) S.rD = S.rO; update(); };
+$("rD").oninput = e => { S.rD = +e.target.value; if (S.lock) S.rO = S.rD; update(); };
+$("rc").oninput = e => { S.rc = +e.target.value; update(); };
+$("g").oninput = e => { S.g = +e.target.value; update(); };
+$("lock").onchange = e => { S.lock = e.target.checked; if (S.lock) S.rD = S.rO; update(); };
+const PRESETS = { exam: { lock: true, rO: 8, rD: 8, rc: 2, g: 1.4 }, real: { lock: false, rO: 9.5, rD: 18, rc: 2, g: 1.4 }, same: { lock: true, rO: 16, rD: 16, rc: 2.5, g: 1.4 } };
+document.querySelectorAll("[data-p]").forEach(b => b.onclick = () => { Object.assign(S, PRESETS[b.dataset.p]); update(); });
+
+function update() {
+  C = cycles(S.rO, S.rD, S.rc, S.g);
+  $("rO").value = S.rO; $("rD").value = S.rD; $("rc").value = S.rc; $("g").value = S.g; $("lock").checked = S.lock;
+  $("vrO").textContent = fx(S.rO, 1); $("vrD").textContent = fx(S.rD, 1); $("vrc").textContent = fx(S.rc, 2); $("vg").textContent = fx(S.g, 2);
+  const o = C.o, d = C.d;
+  const rows = [["Efficiency η", fx(o.eta * 100, 1) + " %", fx(d.eta * 100, 1) + " %"],
+    ["Net work w (kJ/kg)", fx(o.w, 0), fx(d.w, 0)], ["Heat in q<sub>in</sub> (kJ/kg)", fx(o.qin, 0), fx(d.qin, 0)],
+    ["Heat out q<sub>out</sub> (kJ/kg)", fx(o.qout, 0), fx(d.qout, 0)], ["T₂ after compression (K)", fx(o.T2, 0), fx(d.T2, 0)],
+    ["Peak temp T₃ (K)", fx(o.T3, 0), fx(d.T3, 0)], ["Peak pressure (MPa)", fx(o.P3 / 1000, 2), fx(d.P3 / 1000, 2)],
+    ["Mean effective pressure (kPa)", fx(o.mep, 0), fx(d.mep, 0)]];
+  $("tb").innerHTML = rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+  const w = [];
+  if (S.rO > 12) w.push("Real petrol engines knock above r ≈ 12.");
+  if (S.rD < 14) w.push(`Real diesels need r ≈ 14+ to self-ignite (here T₂ = ${fx(d.T2, 0)} K).`);
+  $("warn").textContent = w.join(" ");
+  const a = Math.pow(S.rO, S.g - 1), b = Math.pow(S.rD, S.g - 1), rg = Math.pow(S.rc, S.g), F = (rg - 1) / (S.g * (S.rc - 1));
+  $("work").textContent =
+`Otto  (r = ${fx(S.rO, 1)}, γ = ${fx(S.g, 2)})
+η = 1 − 1/r^(γ−1)
+  = 1 − 1/${fx(S.rO, 1)}^${fx(S.g - 1, 2)} = 1 − 1/${fx(a, 3)}
+  = ${fx(o.eta * 100, 1)} %
+T₂ = T₁·r^(γ−1) = 300 × ${fx(a, 3)} = ${fx(o.T2, 0)} K
+
+Diesel  (r = ${fx(S.rD, 1)}, rc = ${fx(S.rc, 2)}, γ = ${fx(S.g, 2)})
+η = 1 − [1/r^(γ−1)]·(rc^γ − 1)/(γ(rc − 1))
+  = 1 − (1/${fx(b, 3)}) × (${fx(rg, 3)} − 1)/(${fx(S.g, 2)} × ${fx(S.rc - 1, 2)})
+  = 1 − ${fx(1 / b, 4)} × ${fx(F, 4)}
+  = ${fx(d.eta * 100, 1)} %
+q_in = cp(T₃ − T₂) = ${fx(S.g * 0.287 / (S.g - 1), 4)} × (${fx(d.T3, 0)} − ${fx(d.T2, 0)}) = ${fx(d.qin, 0)} kJ/kg
+w = η × q_in = ${fx(d.w, 0)} kJ/kg`;
+  checkChallenges();
+}
+
+// ---------- challenges ----------
+const CH = [
+  { t: "Make Otto η = 50.0 % (±0.3 %) with γ = 1.40. Note the r you needed.", ok: () => Math.abs(C.o.eta - 0.5) < 0.003 && Math.abs(S.g - 1.4) < 0.005, done: () => `Done: r = ${fx(S.rO, 1)} (exact: 2^(1/0.4) = 5.66).` },
+  { t: "With the same r for both, make Diesel η come within 0.5 % of Otto. Which slider did it?", ok: () => S.lock && Math.abs(C.o.eta - C.d.eta) < 0.005, done: () => "Done: as rc → 1 the Diesel factor → 1, so Diesel → Otto." },
+  { t: "Untick 'same r'. Set Otto r ≤ 10 and Diesel r ≥ 18 with rc ≥ 2. Who wins now?", ok: () => !S.lock && S.rO <= 10 && S.rD >= 18 && S.rc >= 2, done: () => `Diesel ${fx(C.d.eta * 100, 1)} % vs Otto ${fx(C.o.eta * 100, 1)} %: the higher r beats the cut-off penalty.` },
+  { t: "Set Otto r = 8 and raise γ to 1.67 (a monatomic gas like argon). What is η now?", ok: () => Math.abs(S.rO - 8) < 0.05 && S.g >= 1.665, done: () => `η = ${fx(C.o.eta * 100, 1)} %: higher γ means a steeper isentrope and more work.` }
+];
+function checkChallenges() {
+  $("chs").innerHTML = CH.map(c => { const ok = c.ok(); return `<div class="ch"><span class="tick">${ok ? "✅" : "⬜"}</span><div>${c.t}${ok ? `<div class="ok" style="font-weight:500">${c.done()}</div>` : ""}</div></div>`; }).join("");
+}
+
+// ---------- predict ----------
+document.querySelectorAll("#predict .opt").forEach(b => b.onclick = () => {
+  const right = b.dataset.a === "otto";
+  $("predictOut").innerHTML = (right ? '<span class="ok">Correct.</span> ' : '<span class="no">Not quite.</span> ') +
+    "At the same r and the same heat input, <b>Otto</b> is more efficient: it adds all its heat at the smallest volume, so that heat is expanded through the full ratio r. Diesel adds heat while the piston is already moving. Press Play and compare η in the table.";
+  setPlay(true);
+});
+
+// ---------- quiz ----------
+const QZ = [
+  { q: "Same r: as the Diesel cut-off ratio rc increases, efficiency…", o: ["Increases", "Decreases", "Stays the same"], a: 1, e: "Larger rc makes (rc^γ−1)/(γ(rc−1)) bigger, so η falls. Check with the rc slider." },
+  { q: "Otto cycle, r = 8, γ = 1.4. η ≈ ?", o: ["47.5 %", "56.5 %", "62.0 %", "75.0 %"], a: 1, e: "1 − 1/8^0.4 = 1 − 1/2.297 = 0.565." },
+  { q: "Same peak pressure and peak temperature: which cycle is more efficient?", o: ["Otto", "Diesel", "Equal"], a: 1, e: "With the same limits, Diesel can use a much higher r, so it rejects less heat. Standard AE/JE fact." },
+  { q: "In the air-standard Diesel cycle, heat is added at constant…", o: ["Volume", "Pressure", "Temperature"], a: 1, e: "Process 2→3 is constant pressure (fuel injected while the piston moves down)." }
+];
+$("quiz").innerHTML = QZ.map((z, i) => `<div class="qa"><b>Q${i + 1}. ${z.q}</b>${z.o.map((t, j) => `<button class="opt" data-q="${i}" data-j="${j}">${t}</button>`).join("")}<p class="exp" id="qe${i}"></p></div>`).join("");
+$("quiz").addEventListener("click", e => {
+  const b = e.target.closest("button[data-q]"); if (!b) return;
+  const z = QZ[+b.dataset.q], ok = +b.dataset.j === z.a;
+  $("qe" + b.dataset.q).innerHTML = (ok ? '<span class="ok">Correct.</span> ' : `<span class="no">Answer: ${z.o[z.a]}.</span> `) + z.e;
+});
+
+resize(); update(); requestAnimationFrame(loop);
+</script>
+</body></html>

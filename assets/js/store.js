@@ -101,5 +101,5 @@ export function importAll(text) {
   memory = { ...blank(), ...j.data };
   return save();
 }
-export function resetAll() { memory = blank(); setRun(null); save(); }
+export function resetAll() { memory = blank(); setRun(null); try { localStorage.removeItem('sc.exam'); } catch { /* blocked */ } save(); }
 export const storageBlocked = () => { try { localStorage.setItem('sc.t', '1'); localStorage.removeItem('sc.t'); return blocked; } catch { return true; } };

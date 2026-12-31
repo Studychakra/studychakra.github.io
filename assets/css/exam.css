@@ -1,0 +1,94 @@
+/* The "Real Exam Interface": a test screen laid out and coloured like a computer-based exam. Always light, like the machine in the exam hall.
+   Used only by test.html, when the visitor chooses it. The result page after a test goes back to the colours of the website. */
+.hall .skip { display: none } .hall body { padding: 0; overflow: hidden; background: #fff } .hall main { padding: 0; min-height: 0 }
+html.hall { font-size: clamp(14px, calc(.35vw + .85vh), 24px) }
+.ex, .ex-dlg {
+  --ink: #1b1b1b; --ink2: #555; --paper: #fff; --card: #fff; --sunk: #eee; --line: #cfcfcf; --line2: #999; --blue: #137fb5; --blue-dark: #0f6794; --blue-s: #e4f5fc;
+  --good: #2c7a12; --good-s: #e6f5dc; --bad: #b32d06; --bad-s: #fdeae3; --focus: #d98f00; --step: 1;
+  color-scheme: light; color: var(--ink); font-family: Arial, "Segoe UI", "Nirmala UI", "Anek Odia", "Noto Sans Oriya", sans-serif; line-height: 1.4;
+}
+.ex { position: fixed; inset: 0; height: 100dvh; z-index: 30; display: flex; flex-direction: column; background: #fff; font-size: 1rem }
+.ex :is(h1, h2, h3), .ex-dlg h2 { letter-spacing: 0; font-stretch: 100%; line-height: 1.3 }
+.ex button, .ex-dlg .act button { font: inherit; color: inherit; cursor: pointer; background: #fff; border: 1px solid #b8b8b8; border-radius: .2rem; padding: .6rem 1.3rem } .ex button:disabled { opacity: .5; cursor: default }
+.ex button:hover:not(:disabled) { background: #eaf4f9 } .ex button.go, .ex-dlg button.go { background: var(--blue); border-color: var(--blue-dark); color: #fff } .ex button.go:hover:not(:disabled), .ex-dlg button.go:hover { background: var(--blue-dark) }
+.ic { flex: none; display: inline-block; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: #2a7fc4; color: #fff; font: italic 700 .85rem/1.25rem Georgia, serif; text-align: center }
+
+/* black bar */
+.ex-top { flex: none; display: flex; align-items: center; gap: .1rem .8rem; background: #363636; color: #fff; padding: .15rem .6rem; min-height: 2.2rem }
+.ex-top h1 { flex: 1; font-size: .95rem; font-weight: 400; color: #f7f75e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.ex .ex-top button { background: none; border: 0; color: #fff; padding: .2rem .4rem; font-weight: 700; font-size: .92rem; display: flex; align-items: center; justify-content: center; gap: .4rem; min-height: 32px } .ex .ex-top button:hover:not(:disabled) { background: #555 } .ex-top :focus-visible { outline-color: #ffc629 }
+.ex-top output { min-width: 3em; text-align: center; font-size: .92rem } .ex-size { display: flex; align-items: center }
+
+/* the two halves */
+.ex-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) clamp(13rem, 18%, 19rem); grid-template-rows: minmax(0, 1fr) } .ex-body.wide { grid-template-columns: minmax(0, 1fr) } .ex-body.wide #side { display: none }
+.ex-left { position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0 }
+.ex-tabs { flex: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: .5rem .45rem } .ex-tabs.many { flex-wrap: nowrap; overflow-x: auto } #papers { background: #eee }
+.tab { flex: none; display: flex; align-items: center; position: relative; background: #fff; border: 1px solid #bbb; border-radius: .15rem; max-width: 100% }
+.ex .tab > button { border: 0; background: none; padding: .4rem .6rem; font-size: .92rem } .ex .tab > button.ic { background: #2a7fc4; color: #fff; padding: 0; margin-right: .4rem; font-size: .85rem; min-height: 0 } .ex .tab > button.ic:hover { background: #1f6fae }
+.tab.on { background: var(--blue); border-color: var(--blue-dark); color: #fff } .ex .tab.on > button:first-child { font-weight: 700; color: #fff } .ex .tab.on > button:first-child:hover { background: none }
+#papers .tab.on::after { content: ""; position: absolute; top: 100%; left: 50%; margin-left: -.4rem; border: .4rem solid transparent; border-top-color: var(--blue-dark) }
+.ex-row { flex: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .4rem .7rem; border-bottom: 1px solid var(--line); font-size: .92rem; font-weight: 700 }
+#ex-clock { font-size: 1rem; font-variant-numeric: tabular-nums; white-space: nowrap } #ex-clock.low { color: #c22000 } #ex-clock .yes { color: var(--good) } #ex-clock .no { color: var(--bad); margin-left: .8em }
+#sections { border-bottom: 1px solid var(--line) }
+#ex-no { flex: none; font: 700 1.12rem "Arial Black", Arial, sans-serif; margin: 0; padding: .3rem .5rem; border-bottom: 1px solid var(--line); outline: 0 } #ex-no :is(.of, .brief) { display: none } #ex-no .of { font: 400 1em Arial, sans-serif }
+#paper { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: .9rem 1rem 1.5rem; font-size: calc(1.12rem * var(--z, 1)) }
+.ex-foot { flex: none; display: flex; flex-wrap: wrap; gap: .6rem 1.1rem; padding: .55rem .6rem; border-top: 1px solid var(--line) } .ex-foot .gap { flex: 1 }
+.ex button#fold { position: absolute; right: 0; top: 50%; width: 1.1rem; height: 3.3rem; padding: 0; background: #000; color: #fff; border: 0; border-radius: .2rem 0 0 .2rem } .ex button#fold:hover { background: #333 }
+#open, #side-top, #shade { display: none }
+
+/* one question */
+.ex .stem { margin: 0 0 1em; overflow-wrap: anywhere } .ex .qimg { max-height: none; width: auto; max-width: min(100%, 38em); border: 0; border-radius: 0; margin: 0 0 1em } .ex .chname { color: var(--ink2); font-size: .82em; margin: 0 0 .7em }
+.ex .choice { display: flex; align-items: center; gap: .7em; width: 100%; text-align: left; padding: .42em .6em; margin: 0 0 .1em; cursor: pointer; border: 1px solid transparent; border-radius: .2em; background: none; font-size: 1em; overflow-wrap: anywhere } .ex .choice:hover:not(:disabled) { border-color: #b9dcec; background: none }
+.ex .choice input { flex: none; width: 1.05em; height: 1.05em; margin: 0; accent-color: var(--blue) } .ex .choice b { flex: none; font-weight: 400 } .ex .choice > span { flex: 0 1 auto } .ex .choice em { font-style: normal; font-weight: 700; margin-left: 1em }
+.ex button.choice:disabled { opacity: 1 } .ex .choice.right { background: var(--good-s); color: #245f10 } .ex .choice.wrong { background: var(--bad-s); color: var(--bad) }
+.ex .verdict { font-weight: 700; margin: 1em 0 0 } .ex .verdict.yes { color: #245f10 } .ex .verdict.no { color: var(--bad) } .ex .why { border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; max-width: 62em; margin: .9em 0 0; padding: .7em 0 0 }
+.sure { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 1.1em 0 0; font-size: .95rem } .ex .sure button { padding: .4rem .9rem } .ex .sure button[aria-pressed=true] { background: var(--blue); color: #fff }
+
+/* the list of questions */
+#side { display: flex; flex-direction: column; min-height: 0; border-left: 1px solid var(--line); background: #e4f5fc } .who { flex: none; display: flex; gap: .7rem; padding: .25rem; background: #f7fbff; border-bottom: 1px solid var(--line) } .who svg { width: 5.4rem; height: 6rem; border: 1px solid #ccc; background: #fff; flex: none } .who b { font-size: 1.05rem; overflow-wrap: anywhere; padding-top: .2rem }
+#states { flex: none; display: grid; grid-template-columns: 1fr 1fr; gap: .45rem .4rem; background: #fff; padding: .5rem .6rem; font-size: .82rem; line-height: 1.2 } #states div, .legend li { display: flex; align-items: center; gap: .5rem } #states div:nth-child(5) { grid-column: 1 / -1 } #states p { grid-column: 1 / -1; margin: 0; color: var(--ink2) }
+#where { flex: none; margin: 0; background: var(--blue); color: #fff; font: 700 1.05rem "Arial Black", Arial, sans-serif; padding: .3rem .8rem } #side h3 { flex: none; font-size: .85rem; margin: 0; padding: .45rem .6rem }
+#nums { flex: 1; min-height: 0; overflow: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(2.9rem, 1fr)); align-content: start; gap: .45rem .2rem; padding: .3rem .5rem .8rem } .ex #nums button { border: 0; background: none; padding: 0; justify-self: center; border-radius: .2rem } #nums button[aria-current=true] { outline: 2px solid #111; outline-offset: 1px }
+#send { flex: none; padding: .55rem; text-align: center; border-top: 1px solid #b9dcec } #swap2 { display: none }
+/* the five states of a question */
+.sh { display: inline-flex; align-items: center; justify-content: center; position: relative; flex: none; width: 2.6rem; height: 2.4rem; font-size: 1rem; color: #fff } #states .sh, .legend .sh { width: 1.8rem; height: 1.65rem; font-size: .8rem }
+.sh.x { color: #222; background: linear-gradient(#f4f4f4, #cfcfcf); border: 1px solid #a6a6a6; border-radius: .2rem } .sh.n { background: linear-gradient(#e04a14, #b32d06); clip-path: polygon(0 0, 100% 0, 100% 62%, 74% 100%, 26% 100%, 0 62%) } .sh.a { background: linear-gradient(#458c1a, #2c7a12); clip-path: polygon(26% 0, 74% 0, 100% 38%, 100% 100%, 0 100%, 0 38%) }
+.sh.m, .sh.am { background: linear-gradient(#7d5cae, #553285); border-radius: 50% } .sh.am::after { content: ""; position: absolute; right: -.05rem; bottom: 0; width: .8rem; height: .8rem; border-radius: 50%; background: #58b51f; border: 1px solid #fff } .sh.out { opacity: .5 }
+.ex-strip { flex: none; background: #4f6d81; color: #fff; text-align: center; font-size: .78rem; padding: .12rem }
+
+/* instructions and the page before the test */
+.ex-page { flex: 1; min-height: 0; overflow: auto; padding: 1.2rem 1.8rem 2rem; font-size: calc(1rem * var(--z, 1)) } .ex-page h2 { font-size: 1.45em; margin: 0 0 .5em } .ex-page h3 { font-size: 1.1em; margin: 1.5em 0 .5em } .ex-page p { margin: 0 0 .7em; max-width: 60em } .ex-page .soft { color: var(--ink2) }
+.ex ol, .ex-dlg ol { margin: 0; padding-left: 1.6em; max-width: 60em } .ex ol li, .ex-dlg ol li { margin: .35em 0 } ul.legend { list-style: none; padding: 0; margin: .6em 0 .8em } ul.legend li { margin: .35em 0 }
+.ex table, .ex-dlg table { border-collapse: collapse; width: 100%; max-width: 62em; background: #fff; margin: 0 0 1em } .ex :is(th, td), .ex-dlg :is(th, td) { border: 1px solid #aaa; padding: .35em .6em; text-align: center; font-variant-numeric: tabular-nums } .ex th, .ex-dlg th { background: #e9f1f5 } .ex :is(th, td):first-child, .ex-dlg :is(th, td):first-child { text-align: left }
+.act { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin: 1.3em 0 0 } .act.kept { background: #fff3d6; border: 1px solid #e3c98a; padding: .6rem .8rem; margin: 0 0 1.1em; max-width: 62em }
+.ex fieldset { border: 0; padding: 0; margin: 0 0 1em; display: flex; flex-wrap: wrap; gap: .5rem } .ex legend { font-weight: 700; padding: 0; margin: 0 0 .4em } .ex fieldset label { display: inline-flex; align-items: center; gap: .5em; min-height: 40px; padding: .3rem .9rem .3rem .7rem; border: 1px solid #b8b8b8; border-radius: .2rem; cursor: pointer } .ex fieldset label:has(:checked) { border-color: var(--blue); background: var(--blue-s) }
+.ex :is(fieldset, .tick) input { width: 1.1em; height: 1.1em; flex: none; margin: 0; accent-color: var(--blue) } .ex .tick { display: flex; gap: .6em; align-items: center; min-height: 36px; max-width: 60em; cursor: pointer }
+.ex .name { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; margin: .8em 0 } .ex .name input { border: 1px solid #999; border-radius: .2rem; padding: .45rem .6rem; width: 18em; max-width: 100%; min-height: 40px; font-size: max(16px, 1em) } .ex .name small { color: var(--ink2); font-size: .9em }
+.ex .badge { font-size: .85em; line-height: 1.7; padding: 0 .6em; border-radius: .2rem; background: #eee } .ex .badge.new { background: #ffc629 }
+.ex .origin { border-left: 3px solid var(--blue); padding: .1em .8em; color: var(--ink2) }
+
+.ex-dlg { border: 1px solid #888; border-radius: .2rem; padding: 0; width: min(46rem, 100% - 24px); font-size: 1rem } .ex-dlg h2 { margin: 0; background: var(--blue); color: #fff; font-size: 1.05rem; padding: .6rem 52px .6rem 1rem } .ex-dlg .x { top: 0; right: 2px; width: 44px; height: 44px; color: #fff } .ex-dlg .x:hover { background: none; color: #fff }
+.ex-dlg h2:focus-visible { outline: 0 } .ex-dlg .tw { margin: 0; border: 0; border-radius: 0 } .ex-in { padding: 1rem 1rem .2rem } .ex-dlg .act { justify-content: center; margin: 0; padding: .4rem 1rem 1.1rem } .ex-dlg .act button { min-height: 40px }
+
+/* Phone and small tablet: one column, the list of questions slides in from the right */
+@media (max-width: 860px) {
+  html.hall { font-size: 16px } #full, #papers, .ex-row.type, .ex-row > .lab, .who, .ex button#fold, .ex-strip, .ex-top output, #help .long, #sections.one, #sections .ic, #side h3 { display: none }
+  .ex-top { gap: 0; padding: 2px 4px } .ex-top h1 { font-size: 15px; font-weight: 700; padding: 0 4px } .ex .ex-top button { min-width: 42px; min-height: 44px }
+  .ex-body, .ex-body.wide { grid-template-columns: minmax(0, 1fr) } .ex-left { display: grid; grid-template: "sec sec sec" auto "num time list" auto "paper paper paper" minmax(0, 1fr) "foot foot foot" auto / minmax(0, 1fr) auto auto } .ex-row { display: contents }
+  #sections { grid-area: sec; flex-wrap: nowrap; overflow-x: auto; gap: 4px; padding: 5px 8px; background: #e9eff2; border-bottom: 1px solid #b8c4ca } .ex #sections .tab > button { min-height: 38px; padding: 4px 12px; font-size: 14px; white-space: nowrap }
+  #ex-no { grid-area: num; border: 0; font: 700 15.5px Arial, sans-serif; align-self: center; padding: 0 0 0 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis } #ex-no .of { display: inline } #ex-clock { grid-area: time; align-self: center; font-size: 14.5px; font-weight: 700; padding: 0 8px }
+  .ex button#open { display: grid; place-items: center; grid-area: list; background: var(--blue); border-color: var(--blue-dark); color: #fff; width: 48px; height: 44px; padding: 0; margin: 4px 8px 4px 0; border-radius: 4px; font-size: 20px }
+  #paper { grid-area: paper; border-top: 1px solid #b8c4ca; padding: 14px 14px 24px; font-size: calc(16.5px * var(--z, 1)); line-height: 1.5 }
+  .ex .choice { min-height: 48px; padding: .5em .8em; border: 1.5px solid #c9d3d8; border-radius: 8px; margin: 0 0 8px; background: #fff } .ex .choice b { font-weight: 700 } .ex .choice > span { flex: 1 } .ex .choice em { font-size: .82em; margin-left: auto; text-align: right } .ex .choice.on { border-color: #1177c4; background: #eaf5fd } .ex .choice.right { border-color: var(--good); background: #e7f4e2 } .ex .choice.wrong { border-color: #b3261e; background: #fbe9e7 }
+  .ex-foot { grid-area: foot; flex-wrap: nowrap; gap: 8px; background: #f3f6f7; border-top: 1px solid #b8c4ca; padding: 8px 8px calc(8px + env(safe-area-inset-bottom)) } .ex-foot .gap { display: none } .ex .ex-foot button { flex: 1 1 0; font-size: 15px; line-height: 1.15; padding: 6px 8px; min-height: 48px; border-radius: 4px } .ex .ex-foot .go { font-weight: 700 }
+  #side { position: fixed; inset: 0 0 0 auto; width: min(330px, 88vw); z-index: 3; transform: translateX(100%); visibility: hidden; transition: transform .18s, visibility .18s; padding-bottom: env(safe-area-inset-bottom) } .show #side { transform: none; visibility: visible } .show #shade { display: block; position: fixed; inset: 0; z-index: 2; background: rgb(0 0 0 / .5) }
+  #side-top { display: flex; align-items: center; justify-content: space-between; background: #363636; color: #fff; padding: 2px 4px 2px 12px; font-weight: 700 } .ex #side-top button { background: none; border: 0; color: #fff; font-size: 24px; padding: 0; width: 44px; height: 44px }
+  #states { gap: 8px; padding: 12px; font-size: 13px } #nums { grid-template-columns: repeat(auto-fill, minmax(50px, 1fr)); gap: 6px; padding: 12px } .ex #nums button { min-height: 46px } .ex #send button { width: 100%; min-height: 48px } .ex #send #swap2 { display: block; margin-top: 8px; min-height: 42px; padding: 4px } #swap1 { display: none !important }
+  .ex-page { padding: 1rem 1rem 2rem } .ex .act button { min-height: 46px } .ex-page > .tw { margin: 0; border: 0; border-radius: 0 } .ex-page :is(th, td) { padding: .4em .3em; font-size: 13.5px } .sure > span { flex-basis: 100% }
+}
+@media (max-width: 400px) { #ex-no .long { display: none } #ex-no .brief { display: inline } }
+@media (prefers-reduced-motion: reduce) { #side { transition: none } }
+
+/* The result page keeps the colours of the website */
+.tb.slim { min-width: 0 } .tb.slim :is(th, td) { padding: 9px 8px; vertical-align: middle } .tb.slim :is(th, td):not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; width: 1% } .tb.slim th { line-height: 1.25 } .tb.slim small { display: block; font-weight: 400; color: var(--ink2); font-size: .92em } .tb .first > * { background: var(--haldi-s) }
+.tb.slim thead th { hyphens: auto } @media (max-width: 420px) { .tb.slim { font-size: .86rem } .tb.slim :is(th, td) { padding: 8px 5px } }

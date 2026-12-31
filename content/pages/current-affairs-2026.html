@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Current affairs 2026: year revision | Study Chakra</title>
+<meta name="description" content="Current affairs from November 2025 to December 2026 in 10 chapters, with an Odisha chapter and 80 practice questions.">
+<link rel="icon" href="../../assets/icons/icon.svg" type="image/svg+xml">
+<style>
+/* Layout idea: a colour-coded revision book. Each chapter owns one hue; every section pairs a drawn "memory picture" with tight fact rows and tap-to-check questions. Single light theme by choice (print-like study book). */
+:root{
+  color-scheme:light;
+  --ink:#1b1f4b; --paper:#f6f7fd; --card:#ffffff; --muted:#5b6090; --line:#dfe2f3;
+  --saffron:#ff8a1f; --teal:#0aa39a; --pink:#e6397f; --leaf:#2f9e44; --sun:#ffc93c; --royal:#3b49df; --violet:#7a3ff2; --red:#e03131;
+  --display:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+/* cover */
+.cover{background:linear-gradient(135deg,#232a8f 0%,#3b49df 45%,#7a3ff2 100%);color:#fff;padding:28px 0 22px;position:relative;overflow:hidden}
+.cover .tag{display:inline-block;background:var(--sun);color:#3a2a00;font-weight:700;border-radius:999px;padding:2px 12px;font-size:14px}
+.cover h1{font-size:clamp(34px,9vw,60px);margin:10px 0 4px}
+.cover h1 span{color:var(--sun)}
+.cover p{margin:4px 0;max-width:60ch;color:#e6e8ff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips b{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 12px;font-size:14px;font-weight:500}
+.tri{position:absolute;right:-56px;top:-56px;width:130px;height:130px;border-radius:50%;background:conic-gradient(var(--saffron) 0 33%,#fff 0 66%,var(--leaf) 0)}
+.tri::after{content:"";position:absolute;inset:20px;border-radius:50%;background:#3b49df}
+/* toc */
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0}
+.toc a{text-decoration:none;background:var(--card);border-radius:14px;padding:10px 12px;border-left:8px solid var(--c);box-shadow:0 2px 0 var(--line);display:flex;flex-direction:column;gap:2px}
+.toc a small{color:color-mix(in srgb,var(--c) 58%,#000);font-weight:700;font-family:var(--display)}
+.toc a b{font-family:var(--display);font-size:17px;line-height:1.15}
+.toc a:focus-visible,.q button:focus-visible,.tools button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.note{background:#fff7dd;border:2px dashed var(--sun);border-radius:14px;padding:10px 14px;font-size:15px;margin:14px 0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.tools button{font:700 15px var(--body);border:0;border-radius:999px;padding:8px 16px;background:var(--ink);color:#fff;cursor:pointer}
+/* timeline */
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.mo{background:var(--card);border-radius:14px;padding:10px 12px;border-top:6px solid var(--c)}
+.mo h4{color:color-mix(in srgb,var(--c) 58%,#000);font-size:18px}
+.mo ul{margin:4px 0 0;padding-left:18px;font-size:15px}
+/* chapter */
+.ch{margin:34px 0 0}
+.ban{background:color-mix(in srgb,var(--c) 58%,#000);color:#fff;border-radius:20px;padding:16px 18px;display:flex;gap:14px;align-items:center}
+.ban svg{flex:none;width:64px;height:64px}
+.ban small{font-family:var(--display);opacity:.9;letter-spacing:.06em}
+.ban h2{font-size:clamp(24px,6vw,34px)}
+.sec{background:var(--card);border-radius:18px;padding:14px;margin-top:14px;border:1px solid var(--line)}
+.sec h3{font-size:21px;display:flex;align-items:center;gap:8px}
+.sec h3::before{content:attr(data-n);background:color-mix(in srgb,var(--c) 58%,#000);color:#fff;border-radius:8px;font-size:14px;padding:2px 8px}
+.pic{margin:10px 0;border-radius:14px;background:color-mix(in srgb,var(--c) 10%,#fff);padding:12px;overflow-x:auto}
+.rows{display:grid;gap:0;margin:6px 0 0}
+.r{display:grid;grid-template-columns:minmax(110px,38%) 1fr;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.r:last-child{border-bottom:0}
+.r b{color:var(--muted);font-weight:500}
+.r span{font-weight:700}
+.r span i{font-style:normal;font-weight:400;color:var(--muted)}
+.trick{margin-top:10px;background:#fff7dd;border-left:6px solid var(--sun);border-radius:10px;padding:8px 12px;font-size:15px}
+.trick::before{content:"Memory trick  ";font-family:var(--display);font-weight:700;color:#b06a00}
+/* visuals */
+.bars{display:grid;gap:6px;min-width:260px}
+.bar{display:grid;grid-template-columns:92px 1fr;gap:8px;align-items:center;font-size:14px}
+.bar div{height:22px;border-radius:6px;background:color-mix(in srgb,var(--b) 58%,#000);min-width:26px;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;font-variant-numeric:tabular-nums}
+.cap{font-size:13px;color:var(--muted);margin-top:6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.tile{background:#fff;border-radius:12px;padding:8px 10px;border-bottom:5px solid var(--b,var(--c))}
+.tile big{display:block;font-family:var(--display);font-size:24px;line-height:1.1;color:color-mix(in srgb,var(--b,var(--c)) 58%,#000)}
+.tile small{font-size:13px;color:var(--muted)}
+.score{display:flex;align-items:center;justify-content:center;gap:8px;font-family:var(--display)}
+.score .t{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:15px}
+.score .n{font-size:38px;line-height:1}
+.score .vs{background:var(--ink);color:#fff;border-radius:8px;padding:3px 8px;font-size:12px;text-align:center;max-width:84px;line-height:1.2}.score .t{flex:1;min-width:0;text-align:center}
+.flag{width:54px;height:36px;border-radius:5px;box-shadow:0 0 0 1px rgba(0,0,0,.15);display:block}
+.pod{display:flex;align-items:flex-end;justify-content:center;gap:6px;min-width:260px}
+.pod div{width:23%;border-radius:8px 8px 0 0;color:#fff;text-align:center;font-weight:700;font-size:13px;padding:6px 2px;background:var(--b)}
+.pod div big{display:block;font-family:var(--display);font-size:20px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th{background:color-mix(in srgb,var(--c) 58%,#000);color:#fff;text-align:left;padding:6px 8px;font-family:var(--display)}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--c) 6%,#fff)}
+.tw{overflow-x:auto;margin-top:8px}
+/* quiz */
+.quiz{margin-top:14px;border:2px solid var(--c);border-radius:18px;padding:12px;background:#fff}
+.quiz h3{color:color-mix(in srgb,var(--c) 58%,#000);font-size:20px}
+.quiz p.s{margin:2px 0 8px;font-size:14px;color:var(--muted)}
+.q{padding:8px 0;border-top:1px dashed var(--line)}
+.q p{margin:0 0 6px;font-weight:700}
+.q p em{font-style:normal;font-weight:500;font-size:12px;background:color-mix(in srgb,var(--c) 14%,#fff);color:color-mix(in srgb,var(--c) 58%,#000);border-radius:6px;padding:1px 6px;margin-left:6px;white-space:nowrap}
+.q .o{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.q button{font:500 15px var(--body);text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:7px 10px;cursor:pointer;color:var(--ink)}
+.q button.ok{background:#d9f7e0;border-color:var(--leaf);font-weight:700}
+.q button.no{background:#ffe1e1;border-color:var(--red)}
+@media(max-width:480px){.q .o{grid-template-columns:1fr}.r{grid-template-columns:1fr;gap:0}.r b{font-size:14px}}
+footer{margin:34px 0 0;padding:18px 0 40px;background:var(--ink);color:#d8dbff;font-size:14px}
+footer h4{color:#fff;font-size:18px;margin-bottom:6px}
+footer ul{margin:0;padding-left:18px}
+@media print{.tools,.toc{display:none}.sec,.quiz,.mo{break-inside:avoid}body{font-size:13px}.q button.ans{background:#d9f7e0;border-color:var(--leaf);font-weight:700}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div class="tri" aria-hidden="true"></div>
+  <div class="wrap">
+    <a href="../../section.html?s=odisha" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600">Back to Study Chakra</a>
+    <h1>Current affairs 2026: year revision</h1>
+    <p>November 2025 to December 2026 in 10 chapters, with memory tricks and practice questions for SSC, Railways (RRB), OSSC, OSSSC and OPSC.</p>
+    <div class="chips"><b>10 chapters</b><b>80 MCQs</b><b>Odisha special</b><b>Updated 30 Dec 2026</b></div>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="toc" id="toc" aria-label="Chapters"></nav>
+  <div class="tools"><button id="showAll" type="button">Show all answers</button><button id="hideAll" type="button">Hide answers</button></div>
+  <div class="note"><b>How to use:</b> read the facts, then tap an option in the questions to check yourself. These are practice questions. They are not from previous papers.<br><b>Dates:</b> the main facts are up to 10 November 2026. Posts, RBI rates, ranks and awards that changed later were updated on 30 December 2026. Before your exam, check a post or a rate on the official website.</div>
+  <section id="year"><h2 style="font-size:28px;margin:18px 0 10px">The year in one look</h2><div class="months" id="months"></div></section>
+  <div id="book"></div>
+</main>
+<footer><div class="wrap">
+  <h4>Main sources used for checking</h4>
+  <ul>
+    <li>Press Information Bureau, News On AIR (Akashvani), PMIndia, RBI press releases, Nobel Prize, FIFA, Olympics.com, WIPO, PRS India</li>
+    <li>News reports: Reuters/AP syndication, The Week, Outlook, Business Standard, Scroll, Drishti IAS and Vajiram current-affairs notes, GKToday Odisha</li>
+  </ul>
+  <p>Pictures in this book are original drawings and charts made from the facts. All text is freshly written.</p>
+</div></footer>
+<script>
+const F={ // flags as tiny SVGs
+IN:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="12" fill="#ff8a1f"/><rect y="12" width="54" height="12" fill="#fff"/><rect y="24" width="54" height="12" fill="#2f9e44"/><circle cx="27" cy="18" r="4.5" fill="none" stroke="#1b2a8f" stroke-width="1.4"/></svg>`,
+ES:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="36" fill="#c8102e"/><rect y="9" width="54" height="18" fill="#ffc400"/></svg>`,
+AR:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="36" fill="#74acdf"/><rect y="12" width="54" height="12" fill="#fff"/><circle cx="27" cy="18" r="3.5" fill="#f6b40e"/></svg>`,
+NZ:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="36" fill="#012169"/><g fill="#c8102e" stroke="#fff" stroke-width=".8"><circle cx="38" cy="10" r="2"/><circle cx="44" cy="17" r="2"/><circle cx="34" cy="20" r="2"/><circle cx="39" cy="28" r="2"/></g><rect width="22" height="14" fill="#fff"/><path d="M0 7h22M11 0v14" stroke="#c8102e" stroke-width="3"/></svg>`,
+CN:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="36" fill="#de2910"/><circle cx="11" cy="10" r="5" fill="#ffde00"/></svg>`,
+JP:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="36" fill="#fff"/><circle cx="27" cy="18" r="9" fill="#bc002d"/></svg>`,
+KR:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="36" fill="#fff"/><path d="M18 18a9 9 0 0 1 18 0z" fill="#cd2e3a"/><path d="M18 18a9 9 0 0 0 18 0z" fill="#0047a0"/></svg>`,
+AU:`<svg class="flag" viewBox="0 0 54 36"><rect width="54" height="36" fill="#012169"/><g fill="#fff"><circle cx="13" cy="26" r="3"/><circle cx="40" cy="8" r="1.8"/><circle cx="46" cy="16" r="1.8"/><circle cx="36" cy="18" r="1.8"/><circle cx="41" cy="28" r="1.8"/></g></svg>`};
+const I={ // chapter icons
+dome:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M8 52h48M12 52V34h40v18M16 34a16 16 0 0 1 32 0M32 18v-8M32 10l8 3-8 3M22 40v8M32 40v8M42 40v8"/></svg>`,
+vote:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="30" width="44" height="24" rx="4"/><path d="M22 30l8-18 14 6-6 12M24 42h16"/></svg>`,
+rupee:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M23 20h18M23 28h18M27 20c12 0 12 16-2 16h-2l14 12"/></svg>`,
+globe:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3"><circle cx="32" cy="32" r="24"/><path d="M8 32h48M32 8c-12 12-12 36 0 48M32 8c12 12 12 36 0 48"/></svg>`,
+medal:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M20 6l12 20L44 6"/><circle cx="32" cy="42" r="16"/><path d="M32 33l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1z"/></svg>`,
+cup:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8h24v14a12 12 0 0 1-24 0zM20 12H10c0 10 4 14 10 14M44 12h10c0 10-4 14-10 14M32 34v12M22 54h20M26 46h12"/></svg>`,
+rocket:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6c10 8 12 24 8 38H24C20 30 22 14 32 6zM24 36l-8 10 8-2M40 36l8 10-8-2M28 50l4 8 4-8"/><circle cx="32" cy="24" r="4"/></svg>`,
+leaf:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 54C10 26 26 10 56 8c-2 30-18 46-46 46zM10 54c10-16 22-26 36-34"/></svg>`,
+wheel:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="6"/><path d="M32 8v48M8 32h48M15 15l34 34M49 15L15 49"/></svg>`,
+cal:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><rect x="8" y="12" width="48" height="44" rx="6"/><path d="M8 24h48M20 6v12M44 6v12M20 36h6M32 36h6M44 36h2M20 46h6M32 46h6"/></svg>`};
+const bars=(a,max)=>`<div class="bars">${a.map(([l,v,c])=>`<div class="bar"><span>${l}</span><div style="--b:${c};width:${Math.max(8,v/max*100)}%">${v}</div></div>`).join('')}</div>`;
+const tiles=a=>`<div class="tiles">${a.map(([n,l,c])=>`<div class="tile" style="--b:${c||''}"><big>${n}</big><small>${l}</small></div>`).join('')}</div>`;
+const table=(h,rows)=>`<div class="tw"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const cap=t=>`<div class="cap">${t}</div>`;
+const S='#ff8a1f',T='#0aa39a',P='#e6397f',L='#2f9e44',Y='#d99a00',R='#3b49df',V='#7a3ff2',D='#e03131',G='#8a8fb5';
+
+const MONTHS=[
+['Nov 2025',R,['India win first Women\'s ODI World Cup (2 Nov)','Justice Surya Kant is 53rd CJI (24 Nov)','G20 in Johannesburg, first in Africa','Four Labour Codes come into force (21 Nov)']],
+['Dec 2025',T,['Putin in Delhi for 23rd India-Russia summit','Deepavali enters UNESCO heritage list','VB-G RAM G Act replaces MGNREGA','Repo rate cut to 5.25%']],
+['Jan 2026',P,['PSLV-C62 mission fails (12 Jan)','EU leaders are Republic Day chief guests','India-EU free trade deal concluded (27 Jan)','131 Padma awards announced']],
+['Feb 2026',S,['Union Budget on Sunday, 1 Feb','India win 6th U-19 World Cup','AI Impact Summit, New Delhi','Odisha Budget of Rs 3.10 lakh crore (20 Feb)']],
+['Mar 2026',V,['India defend T20 World Cup (8 Mar)','98th Oscars: One Battle After Another','World Happiness Report: India 116th']],
+['Apr 2026',L,['Samrat Choudhary is Bihar CM (15 Apr)','Polling in Assam, Keralam, TN, WB, Puducherry','Census 2027 house-listing begins']],
+['May 2026',D,['Assembly results on 4 May','RCB win IPL again (31 May)','New CDS and Navy Chief take charge (31 May)']],
+['Jun 2026',R,['D.K. Shivakumar is Karnataka CM (3 Jun)','G7 summit at Evian, France','Gen Dhiraj Seth is 31st Army Chief (30 Jun)']],
+['Jul 2026',T,['Spain win FIFA World Cup (19 Jul)','Sinner and Noskova win Wimbledon','Commonwealth Games open in Glasgow (23 Jul)','Sarnath is India\'s 45th World Heritage Site (25 Jul)']],
+['Aug 2026',P,['India finish 4th at CWG with 39 medals','RBI holds repo at 5.25%','Kerala becomes Keralam (25 Aug)']],
+['Sep 2026',S,['18th BRICS Summit, New Delhi (12-13 Sep)','Anant Nag gets Dadasaheb Phalke Award','Asian Games open in Aichi-Nagoya']],
+['Oct-Nov 2026',V,['Nobel Prizes 2026 announced','RBI raises repo to 5.50% (7 Oct)','India 4th at Asian Games and Asian Para Games','Braj Mohan Ram is Governor of Odisha (18 Oct)','ACM Ashutosh Dixit is 29th Air Chief (31 Oct)','COP31 in Antalya ends without a cover decision']],
+['Dec 2026',R,['Human Development Report: India 127th (1 Dec)','RBI raises repo to 6.00% (4 Dec)','G20 summit at Miami, USA (14-15 Dec)','Catherine Pollard named acting UN chief from 1 January']]];
+
+const repo=()=>{const P=[['2024',6.5],['Feb 25',6.25],['Apr 25',6],['Jun 25',5.5],['Dec 25',5.25],['Oct 26',5.5],['Dec 26',6]],x=i=>18+i*46,y=v=>30+(6.5-v)*56;return `<svg viewBox="0 0 350 140" role="img" aria-label="Repo rate from 6.50% in 2024 to 5.25% in December 2025 and 6.00% in December 2026" style="width:100%;max-width:560px;display:block"><path d="M${P.map((p,i)=>(i?'H'+x(i)+'V':x(0)+' ')+y(p[1])).join('')}H345" fill="none" stroke="#2f9e44" stroke-width="3.5"/>${P.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p[1])}" r="4.5" fill="${i>5?'#e03131':'#2f9e44'}"/><text x="${x(i)+(i?4:-2)}" y="${y(p[1])-8}" font-size="11.5" font-weight="700" fill="#1b1f4b">${p[1].toFixed(2)}</text><text x="${x(i)}" y="132" font-size="10.5" text-anchor="${i?'middle':'start'}" fill="#5b6090">${p[0]}</text>`).join('')}</svg>`+cap('Repo rate in per cent at each change. Red: 6.00% after the rise of 50 basis points on 4 December 2026.')};
+const BOOK=[
+{id:'whos-who',c:R,ic:I.dome,t:"Who's Who",secs:[
+ {t:'India: top constitutional posts',pic:tiles([['15th','President Droupadi Murmu',R],['15th','Vice President C.P. Radhakrishnan',T],['53rd','CJI Justice Surya Kant',P],['26th','CEC Gyanesh Kumar',S]])+cap('Number tiles: learn the ordinal with the name. Exams love "who is the ___th".'),
+  rows:[['Prime Minister','Narendra Modi'],['Lok Sabha Speaker','Om Birla'],['Chief Justice of India','Justice Surya Kant <i>(took oath 24 Nov 2025)</i>'],['Comptroller and Auditor General','K. Sanjay Murthy'],['Attorney General','R. Venkataramani'],['RBI Governor','Sanjay Malhotra <i>(26th)</i>'],['SEBI Chairman','Tuhin Kanta Pandey'],['ISRO Chairman','Dr V. Narayanan'],['UPSC Chairman','Ajay Kumar'],['Lokpal Chairperson','Justice A.M. Khanwilkar'],['NHRC Chairperson','Justice V. Ramasubramanian'],['16th Finance Commission','Arvind Panagariya'],['8th Central Pay Commission','Justice Ranjana Prakash Desai']]},
+ {t:'All four defence chiefs changed in 2026',pic:table(['Post','New chief','Took charge','Replaced'],[['Chief of Defence Staff','Gen N.S. Raja Subramani','31 May 2026','Gen Anil Chauhan'],['Navy (CNS)','Adm Krishna Swaminathan','31 May 2026','Adm Dinesh K. Tripathi'],['Army (COAS)','Gen Dhiraj Seth <i>(31st)</i>','30 Jun 2026','Gen Upendra Dwivedi'],['Air Force (CAS)','ACM Ashutosh Dixit <i>(29th)</i>','31 Oct 2026','ACM A.P. Singh']]),
+  rows:[['Fact for one-liners','Gen Seth is the first Armoured Corps officer to head the Army since 1997'],['CDS also heads','Department of Military Affairs (as Secretary)']],trick:'Order of change in 2026 = <b>C-N-A-A</b>: CDS and Navy (May), Army (June), Air (October). "<b>S</b>ubramani, <b>S</b>waminathan, <b>S</b>eth" are the three S; only the Air Chief is D for Dixit.'},
+ {t:'New Chief Ministers of 2026',pic:table(['State / UT','Chief Minister','Remember'],[['Bihar','Samrat Choudhary','15 Apr 2026; first BJP CM of Bihar; Nitish Kumar moved to Rajya Sabha'],['West Bengal','Suvendu Adhikari','First BJP government in the state'],['Tamil Nadu','C. Joseph Vijay','Actor Vijay; party TVK'],['Keralam','V.D. Satheesan','Sworn in 18 May 2026; Congress-led UDF'],['Assam','Himanta Biswa Sarma','BJP retained power'],['Karnataka','D.K. Shivakumar','3 Jun 2026; replaced Siddaramaiah'],['Puducherry','N. Rangasamy','AINRC-led NDA retained power'],['Odisha','Mohan Charan Majhi','In office since June 2024']]),rows:[]},
+ {t:'World leaders and world bodies',pic:'',rows:[['UN Secretary-General','Antonio Guterres <i>(till 31 Dec 2026)</i>; Catherine Pollard of Guyana is acting chief from 1 Jan to 28 Feb 2027'],['World Bank President','Ajay Banga'],['IMF Managing Director','Kristalina Georgieva'],['WTO Director-General','Ngozi Okonjo-Iweala'],['WHO Director-General','Tedros Adhanom Ghebreyesus'],['UNESCO Director-General','Khaled El-Enany <i>(Egypt)</i>'],['IOC President','Kirsty Coventry <i>(first woman, first African)</i>'],['ICC Chairman','Jay Shah <i>(re-elected for a second term, Nov 2026)</i>'],['Japan PM','Sanae Takaichi <i>(first woman PM of Japan)</i>'],['Bangladesh PM','Tarique Rahman <i>(after Feb 2026 election)</i>'],['Nepal PM','Balendra (Balen) Shah <i>(after Mar 2026 election)</i>'],['New York City Mayor','Zohran Mamdani']]}],
+ mcq:[['Who took charge as the 31st Chief of the Army Staff on 30 June 2026?',['Gen Upendra Dwivedi','Gen Dhiraj Seth','Gen Anil Chauhan','Gen N.S. Raja Subramani'],1,'SSC pattern'],
+ ['Justice Surya Kant is which Chief Justice of India in order?',['51st','52nd','53rd','54th'],2,'RRB pattern'],
+ ['Who became the first BJP Chief Minister of Bihar in April 2026?',['Vijay Kumar Sinha','Samrat Choudhary','Nityanand Rai','Vijay Kumar Choudhary'],1,'SSC pattern'],
+ ['Air Chief Marshal Ashutosh Dixit succeeded whom as Chief of the Air Staff?',['V.R. Chaudhari','A.P. Singh','R.K.S. Bhadauria','Tejinder Singh'],1,'RRB pattern'],
+ ['Who is the Chairperson of the 8th Central Pay Commission?',['Justice Ranjana Prakash Desai','Arvind Panagariya','Justice A.M. Khanwilkar','Ajay Kumar'],0,'OSSC pattern'],
+ ['Who was sworn in as Chief Minister of Keralam on 18 May 2026?',['Pinarayi Vijayan','Ramesh Chennithala','V.D. Satheesan','K.C. Venugopal'],2,'SSC pattern'],
+ ['Kirsty Coventry, the first woman to head the IOC, belongs to which country?',['South Africa','Zimbabwe','Kenya','Australia'],1,'OPSC pattern'],
+ ['The Chief of Defence Staff also functions as Secretary of which department?',['Department of Defence Production','Department of Military Affairs','Department of Defence R&D','Department of Ex-Servicemen Welfare'],1,'OPSC pattern']]},
+
+{id:'polity',c:P,ic:I.vote,t:'Polity and Governance',secs:[
+ {t:'Assembly elections 2026 (results 4 May)',pic:bars([['WB: BJP',207,S],['WB: TMC',80,L],['TN: TVK',108,D],['TN: DMK',59,'#222'],['TN: AIADMK',47,L],['Keralam: UDF',102,R],['Keralam: LDF',35,D],['Assam: BJP',82,S],['Puducherry: NDA',18,S]],207)+cap('Seats won. House strength: West Bengal 294, Tamil Nadu 234, Keralam 140, Assam 126, Puducherry 30.'),
+  rows:[['West Bengal','BJP ends 15 years of TMC rule; Mamata Banerjee lost her own seat'],['Tamil Nadu','TVK single largest (majority mark 118); CM M.K. Stalin lost his seat'],['Keralam','UDF returns after 10 years: Congress 63, IUML 22; BJP 3'],['Assam','Third straight NDA term'],['Puducherry','AINRC 12 + BJP 4 inside NDA tally of 18'],['Left parties','No Left government in any state after Keralam result']],trick:'"<b>B-T-U</b> changed, <b>A-P</b> stayed": Bengal, Tamil Nadu and UDF-Keralam changed hands; Assam and Puducherry repeated.'},
+ {t:'Bihar: election (Nov 2025) and change of guard (Apr 2026)',pic:tiles([['202 / 243','NDA seats in Bihar 2025',S],['10th','time Nitish Kumar took oath (Nov 2025)',T],['15 Apr 2026','Samrat Choudhary sworn in',P]]),rows:[['Deputy CMs under Samrat Choudhary','Vijay Kumar Choudhary and Bijendra Prasad Yadav <i>(both JD(U))</i>'],['Bihar Governor who gave the oath','Lt Gen Syed Ata Hasnain (retd)']]},
+ {t:'New laws and big decisions',pic:table(['Law / decision','Key point to remember'],[['VB-G RAM G Act, 2025','Replaces MGNREGA (2005); guaranteed rural work raised from 100 to 125 days'],['Four Labour Codes','In force from 21 Nov 2025; merged 29 central labour laws'],['SHANTI Act, 2025','Opens nuclear power sector to private participation'],['Sabka Bima Sabki Raksha Act, 2025','FDI in insurance raised to 100%'],['Income-tax Act, 2025','In force from 1 Apr 2026; replaces the 1961 Act'],['16th Finance Commission','States keep 41% share of central taxes for 2026-31']]),
+  rows:[['VB-G RAM G full form','Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin)'],['SHANTI full form','Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India'],['New name of the PMO complex','Seva Teerth'],['Raj Bhavans are now called','Lok Bhavan'],['Kerala is officially called','Keralam <i>(since 25 Aug 2026)</i>']]},
+ {t:'Census 2027',pic:tiles([['16th','Census of India; 8th after Independence',P],['1 Mar 2027','reference date in most of India',R],['Digital','first fully digital Census',T],['Caste','enumeration included',S]]),rows:[['Phase 1','House-listing and housing census, April to September 2026 <i>(done, except in Manipur)</i>'],['Phase 2','Population enumeration, 25 January to 28 February 2027'],['Earlier in some states','Goa, Punjab, Uttar Pradesh and most of Uttarakhand: 1 Dec 2026 to 4 Jan 2027, reference date 5 January 2027'],['Snow-bound areas','Reference date 1 October 2026']]}],
+ mcq:[['Which party emerged as the single largest in the Tamil Nadu Assembly election of 2026?',['DMK','AIADMK','TVK','BJP'],2,'SSC pattern'],
+ ['The VB-G RAM G Act, 2025 guarantees how many days of rural wage employment in a year?',['100','120','125','150'],2,'RRB pattern'],
+ ['The four Labour Codes came into force on which date?',['1 April 2025','21 November 2025','26 January 2026','1 April 2026'],1,'SSC pattern'],
+ ['The Income-tax Act, 2025 replaced the Income-tax Act of which year?',['1922','1947','1961','1991'],2,'RRB pattern'],
+ ['What is the reference date for Census 2027 in most of India?',['1 October 2026','1 January 2027','1 March 2027','1 April 2027'],2,'OPSC pattern'],
+ ['How many seats did the Congress-led UDF win in the 140-member Keralam Assembly in 2026?',['71','89','102','110'],2,'OSSC pattern'],
+ ['The SHANTI Act, 2025 is related to which sector?',['Insurance','Nuclear energy','Labour welfare','Rural employment'],1,'OPSC pattern'],
+ ['The 16th Finance Commission recommended what share of the divisible pool of central taxes for states?',['32%','41%','42%','50%'],1,'OSSC pattern']]},
+
+{id:'economy',c:L,ic:I.rupee,t:'Economy and Budget',secs:[
+ {t:'Union Budget 2026-27',pic:tiles([['Rs 53.47 lakh cr','total expenditure',L],['Rs 12.2 lakh cr','capital expenditure',R],['4.3%','fiscal deficit (of GDP)',P],['55.6%','debt-to-GDP',S],['9th','straight Budget by Nirmala Sitharaman',V]])+cap('Presented on Sunday, 1 February 2026. First Budget prepared in Kartavya Bhawan.'),
+  rows:[['Guiding idea','Three Kartavyas (duties): growth, building people\'s capacity, access for all'],['Fiscal deficit 2025-26 (RE)','4.4% of GDP'],['Income tax slabs','No change'],['Biopharma SHAKTI','Rs 10,000 crore over five years'],['Semiconductors','India Semiconductor Mission 2.0'],['Rare-earth corridors','Odisha, Kerala, Andhra Pradesh, Tamil Nadu'],['New freight corridor','Dankuni (WB) to Surat (Gujarat)'],['Waterways','20 new National Waterways in five years'],['City Economic Regions','7 in first phase, including Bhubaneswar-Puri-Cuttack'],['STT on futures','Raised from 0.02% to 0.05%']],trick:'Budget numbers in one line: "<b>53-12-4.3</b>": 53 lakh crore size, 12 lakh crore capex, 4.3% deficit.'},
+ {t:'RBI policy rates (as on 30 Dec 2026)',pic:repo(),
+  rows:[['Repo rate','6.00% <i>(from 4 Dec 2026)</i>'],['Standing Deposit Facility','5.75%'],['MSF and Bank Rate','6.25%'],['CRR','3.00%'],['Policy stance','Calibrated tightening <i>(changed from neutral on 7 Oct 2026)</i>'],['MPC meeting number','64th <i>(2-4 Dec 2026)</i>'],['Earlier in the year','5.25% from Dec 2025, then 5.50% from 7 Oct 2026']]},
+ {t:'Economic Survey and trade deals',pic:'',rows:[['Economic Survey 2025-26','Tabled 29 Jan 2026; prepared by CEA V. Anantha Nageswaran'],['GDP growth 2025-26','7.4% <i>(first advance estimate)</i>'],['Survey\'s outlook for 2026-27','6.8% to 7.2%'],['India-EU FTA','Negotiations concluded on 27 Jan 2026'],['India-US trade understanding','Feb 2026; US tariff on Indian goods lowered to 18%'],['India-Oman CEPA','Signed in Dec 2025'],['India-New Zealand FTA','Concluded in Dec 2025'],['India\'s rank by GDP size','IMF (Oct 2026): India is expected to pass Japan and become 4th in 2027']]}],
+ mcq:[['What is the fiscal deficit target for 2026-27 in the Union Budget?',['4.0% of GDP','4.3% of GDP','4.4% of GDP','4.9% of GDP'],1,'SSC pattern'],
+ ['The Union Budget 2026-27 was which consecutive Budget presented by Nirmala Sitharaman?',['7th','8th','9th','10th'],2,'RRB pattern'],
+ ['What is the repo rate after the RBI policy of 4 December 2026?',['5.25%','5.50%','5.75%','6.00%'],3,'SSC pattern'],
+ ['Capital expenditure in the Union Budget 2026-27 is about',['Rs 10 lakh crore','Rs 11.1 lakh crore','Rs 12.2 lakh crore','Rs 15 lakh crore'],2,'OSSC pattern'],
+ ['The Biopharma SHAKTI programme announced in Budget 2026-27 has an outlay of',['Rs 1,000 crore','Rs 5,000 crore','Rs 10,000 crore','Rs 20,000 crore'],2,'OPSC pattern'],
+ ['Which of these states is NOT part of the rare-earth corridors proposed in Budget 2026-27?',['Odisha','Kerala','Gujarat','Tamil Nadu'],2,'OPSC pattern'],
+ ['In October 2026 the RBI changed its policy stance to',['Accommodative','Neutral','Calibrated tightening','Withdrawal of accommodation'],2,'RRB pattern'],
+ ['Who is the Chief Economic Adviser who prepared the Economic Survey 2025-26?',['Arvind Subramanian','K.V. Subramanian','V. Anantha Nageswaran','Sanjeev Sanyal'],2,'SSC pattern']]},
+
+{id:'world',c:T,ic:I.globe,t:'World and Summits',secs:[
+ {t:'Summit table: place first, then number',pic:table(['Summit','Host / venue','When','Next'],[['18th BRICS','New Delhi (Bharat Mandapam), India','12-13 Sep 2026','China, 2027'],['20th G20','Johannesburg, South Africa','22-23 Nov 2025','USA, 2026'],['52nd G7','Evian-les-Bains, France','15-17 Jun 2026','USA, 2027'],['COP30','Belem, Brazil','10-21 Nov 2025','COP31'],['21st G20','Miami (Doral), USA','14-15 Dec 2026','UK, 2027'],['COP31','Antalya, Turkiye','Nov 2026','COP32 Addis Ababa, Ethiopia, 2027'],['NATO','Ankara, Turkiye','7-8 Jul 2026','Albania, 2027'],['SCO','Bishkek, Kyrgyzstan','2026','-'],['AI Impact Summit','New Delhi, India','16-20 Feb 2026','-']]),
+  rows:[['BRICS 2026 theme','Building for Resilience, Innovation, Cooperation and Sustainability'],['BRICS 2026 outcome','New Delhi Declaration'],['BRICS full members','11: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, UAE, Indonesia, Saudi Arabia'],['G20 2025 theme','Solidarity, Equality, Sustainability <i>(first G20 on African soil)</i>'],['AI Impact Summit pillars','People, Planet, Progress'],['G20 2026 outcome','Doral Declaration <i>(Brazil did not endorse it)</i>'],['COP31 arrangement','Turkiye hosted; Australia led the negotiations'],['COP31 outcome','Ended on 22 Nov 2026 without a cover decision']],trick:'The BRICS theme spells its own name: <b>R-I-C-S</b> = Resilience, Innovation, Cooperation, Sustainability.'},
+ {t:'India and the world',pic:'',rows:[['Republic Day 2026 chief guests','Antonio Costa (European Council) and Ursula von der Leyen (European Commission)'],['Republic Day 2026 theme','150 years of Vande Mataram'],['23rd India-Russia Annual Summit','President Putin in New Delhi, 4-5 Dec 2025'],['Operation Sagar Bandhu','India\'s relief to Sri Lanka after Cyclone Ditwah'],['PM Modi, Dec 2025 tour','Jordan, Ethiopia, Oman'],['India chaired in 2026','BRICS'],['Deepavali','Added to UNESCO Intangible Cultural Heritage list, Dec 2025']]},
+ {t:'World events to remember',pic:'',rows:[['ASEAN 11th member','Timor-Leste <i>(Oct 2025)</i>'],['Operation Absolute Resolve','US operation that captured Venezuela\'s Nicolas Maduro, Jan 2026'],['First woman PM of Japan','Sanae Takaichi'],['Bangladesh election, Feb 2026','BNP won; Tarique Rahman became PM'],['Miss Universe 2025','Fatima Bosch <i>(Mexico)</i>'],['UNESCO Creative City of Gastronomy','Lucknow']]}],
+ mcq:[['Where was the 18th BRICS Summit held in September 2026?',['Kazan','Rio de Janeiro','New Delhi','Johannesburg'],2,'SSC pattern'],
+ ['Which country hosted the first G20 Summit on African soil in November 2025?',['Egypt','Nigeria','South Africa','Kenya'],2,'RRB pattern'],
+ ['COP30 on climate change was held in which city?',['Baku','Belem','Dubai','Antalya'],1,'SSC pattern'],
+ ['Who were the chief guests at India\'s Republic Day 2026?',['Leaders of ASEAN','Leaders of the European Union','President of Indonesia','President of France'],1,'RRB pattern'],
+ ['Which country became the 11th member of ASEAN?',['Papua New Guinea','Timor-Leste','Bangladesh','Fiji'],1,'OSSC pattern'],
+ ['"Operation Sagar Bandhu" was India\'s relief mission to which country?',['Maldives','Myanmar','Sri Lanka','Bangladesh'],2,'OPSC pattern'],
+ ['Which Indian festival was inscribed on UNESCO\'s Intangible Cultural Heritage list in December 2025?',['Holi','Deepavali','Chhath','Onam'],1,'OPSC pattern'],
+ ['Which country will chair BRICS in 2027?',['Russia','Brazil','China','South Africa'],2,'OSSC pattern']]},
+
+{id:'awards',c:V,ic:I.medal,t:'Awards and Honours',secs:[
+ {t:'Nobel Prizes 2026',pic:table(['Field','Winner(s)','For'],[['Medicine','Karl Deisseroth, Peter Hegemann, Georg Nagel','Optogenetics: switching nerve cells on and off with light'],['Physics','Francis Halzen','IceCube neutrino observatory work'],['Chemistry','Henri B. Kagan, Kenso Soai','Asymmetric organic synthesis'],['Literature','Anne Carson <i>(Canada)</i>','Inventive work in dialogue with the classics'],['Peace','Navi Pillay <i>(South Africa)</i>','Peace and international law'],['Economics','Robert E. Hall, Michael Woodford <i>(USA)</i>','Small-scale foundations of policies that keep the economy steady']]),
+  rows:[['Nobel Peace 2025 (last year)','Maria Corina Machado <i>(Venezuela)</i>'],['Nobel Literature 2025','Laszlo Krasznahorkai <i>(Hungary)</i>']],trick:'2026 in one breath: "<b>Light</b> (optogenetics), <b>Ice</b> (IceCube), <b>Mirror</b> (asymmetric molecules), <b>Poet</b> Carson, <b>Judge</b> Pillay".'},
+ {t:'Padma Awards 2026',pic:tiles([['131','total awards',V],['5','Padma Vibhushan',P],['13','Padma Bhushan',S],['113','Padma Shri',T],['19','women',L],['16','posthumous',G]]),
+  rows:[['Padma Vibhushan','Dharmendra <i>(posthumous)</i>, V.S. Achuthanandan <i>(posthumous)</i>, Justice K.T. Thomas, N. Rajam, P. Narayanan'],['Padma Bhushan (some names)','Mammootty, Alka Yagnik, Uday Kotak, Vijay Amritraj, Shibu Soren <i>(posthumous)</i>, Piyush Pandey <i>(posthumous)</i>'],['Padma Shri (some names)','Rohit Sharma, Harmanpreet Kaur'],['Padma Shri from Odisha (4)','Charan Hembram, Mahendra Kumar Mishra, Sarat Kumar Patra, Simanchal Patro']]},
+ {t:'Films and books',pic:tiles([['Anant Nag','Dadasaheb Phalke Award for 2024',V],['Article 370','Best Feature Film, 72nd National Film Awards',P],['One Battle After Another','Best Picture, 98th Oscars (6 wins)',S]]),
+  rows:[['Phalke ceremony','22 Sep 2026, Ekta Nagar (Kevadia), Gujarat'],['Phalke: previous winner','Mohanlal <i>(for 2023)</i>'],['Oscar: Best Director','Paul Thomas Anderson'],['Oscar: Best Actor','Michael B. Jordan <i>(Sinners)</i>'],['Oscar: Best Actress','Jessie Buckley <i>(Hamnet)</i>'],['Oscar: Animated Feature','KPop Demon Hunters'],['Oscars host and date','Conan O\'Brien; 15 Mar 2026'],['Booker Prize 2026','M. John Harrison for <i>The End of Everything</i>'],['International Booker 2026','Yang Shuang-zi for <i>Taiwan Travelogue</i>, translated by Lin King'],['Booker Prize 2025','David Szalay for <i>Flesh</i>'],['International Booker 2025','Banu Mushtaq for <i>Heart Lamp</i>'],['60th Jnanpith Award','R. Vairamuthu <i>(Tamil)</i>'],['59th Jnanpith Award','Vinod Kumar Shukla <i>(Hindi)</i>']]}],
+ mcq:[['Who won the Nobel Peace Prize 2026?',['Maria Corina Machado','Navi Pillay','Narges Mohammadi','Antonio Guterres'],1,'SSC pattern'],
+ ['Anne Carson, winner of the Nobel Prize in Literature 2026, is from',['USA','United Kingdom','Canada','Ireland'],2,'RRB pattern'],
+ ['How many Padma awards were announced in 2026?',['113','131','139','141'],1,'SSC pattern'],
+ ['The Dadasaheb Phalke Award for 2024 was conferred on',['Mohanlal','Mithun Chakraborty','Anant Nag','Mammootty'],2,'RRB pattern'],
+ ['Which film won Best Picture at the 98th Academy Awards?',['Sinners','Hamnet','One Battle After Another','Frankenstein'],2,'SSC pattern'],
+ ['The Nobel Prize in Medicine 2026 was given for discoveries leading to',['mRNA vaccines','Optogenetics','CRISPR','microRNA'],1,'OPSC pattern'],
+ ['How many persons from Odisha received the Padma Shri in 2026?',['Two','Three','Four','Six'],2,'OSSC pattern'],
+ ['Which film won Best Feature Film at the 72nd National Film Awards?',['12th Fail','Article 370','Kantara','Rocketry'],1,'OSSC pattern']]},
+
+{id:'sports',c:S,ic:I.cup,t:'Sports',secs:[
+ {t:'ICC Men\'s T20 World Cup 2026',pic:`<div class="score"><div class="t">${F.IN}India<span class="n">255/5</span></div><span class="vs">beat by 96 runs</span><div class="t">${F.NZ}New Zealand<span class="n">159</span></div></div>`+cap('Final, 8 March 2026, Narendra Modi Stadium, Ahmedabad. Hosts: India and Sri Lanka.'),
+  rows:[['India\'s titles','3 <i>(2007, 2024, 2026)</i>; first team to defend the title and first to win at home'],['Captain','Suryakumar Yadav'],['Player of the Tournament','Sanju Samson <i>(321 runs)</i>'],['Player of the Final','Jasprit Bumrah <i>(4/15)</i>'],['Most runs','Sahibzada Farhan <i>(Pakistan)</i>']]},
+ {t:'FIFA World Cup 2026',pic:`<div class="score"><div class="t">${F.ES}Spain<span class="n">1</span></div><span class="vs">after extra time</span><div class="t">${F.AR}Argentina<span class="n">0</span></div></div>`+cap('Final, 19 July 2026, MetLife Stadium, New Jersey. Hosts: USA, Canada, Mexico. First World Cup with 48 teams.'),
+  rows:[['Winning goal','Ferran Torres <i>(106th minute)</i>; Spain\'s 2nd title'],['Golden Ball','Rodri <i>(Spain)</i>'],['Golden Boot','Kylian Mbappe <i>(France, 10 goals)</i>; first to win it twice'],['Golden Glove','Unai Simon <i>(Spain)</i>'],['Young Player','Pau Cubarsi <i>(Spain)</i>'],['Third place','England beat France 6-4'],['Mascots','Maple (Canada), Zayu (Mexico), Clutch (USA)']],trick:'Three Spaniards took Ball, Glove and Young Player. Only the <b>Boot went to France</b>.'},
+ {t:'India at the three multi-sport Games of 2026',pic:bars([['CWG gold',13,S],['CWG total',39,G],['Asiad gold',21,S],['Asiad total',85,G],['Para gold',30,S],['Para total',114,G]],114)+cap('India finished 4th in all three. Orange = gold medals, grey = total medals.'),
+  rows:[['Commonwealth Games','Glasgow, 23 Jul to 2 Aug; India 13 gold, 17 silver, 9 bronze; Australia topped; mascot Finnie'],['India\'s first CWG gold','Mirabai Chanu <i>(weightlifting 48 kg)</i>'],['20th Asian Games','Aichi-Nagoya, Japan, 19 Sep to 4 Oct; India 21-27-37; China topped with 169 gold'],['Asian Games order','China, Japan, South Korea, India'],['Asiad highlights','Double gold in hockey, cricket and kabaddi; men\'s cricket final won against Pakistan'],['5th Asian Para Games','Aichi-Nagoya, 18-24 Oct; India 30-35-49, best ever'],['Asian Games motto / mascot','Imagine One Asia / Honohon'],['Next Asian Games','Doha 2030, Riyadh 2034'],['CWG 2030','Ahmedabad, India <i>(centenary edition)</i>']],trick:'India = <b>4th, 4th, 4th</b>. Totals climb: 39, 85, 114.'},
+ {t:'Cricket leagues and other World Cups',pic:'',rows:[['IPL 2026','RCB beat Gujarat Titans by 5 wickets; second title in a row; final in Ahmedabad'],['IPL Orange Cap and MVP','Vaibhav Sooryavanshi <i>(RR, 776 runs, aged 15)</i>'],['IPL Purple Cap','Kagiso Rabada <i>(GT, 29 wickets)</i>'],['Player of the IPL final','Virat Kohli <i>(75 not out)</i>'],['WPL 2026','RCB beat Delhi Capitals'],['Women\'s ODI World Cup 2025','India beat South Africa by 52 runs <i>(first title)</i>; Player of the Tournament Deepti Sharma'],['U-19 Men\'s World Cup 2026','India beat England by 100 runs <i>(6th title)</i>'],['Ranji Trophy 2025-26','Jammu and Kashmir <i>(maiden title)</i>']]},
+ {t:'Tennis Grand Slams 2026',pic:table(['Slam','Men','Women'],[['Australian Open','Carlos Alcaraz','Elena Rybakina'],['French Open','Alexander Zverev','Mirra Andreeva'],['Wimbledon','Jannik Sinner','Linda Noskova'],['US Open','Alexander Zverev','Elena Rybakina']]),rows:[['Remember','Zverev and Rybakina won two Slams each in 2026'],['Winter Olympics 2026','Milan-Cortina, Italy; mascots Tina and Milo'],['FIDE World Cup 2025 (Goa)','Javokhir Sindarov <i>(Uzbekistan)</i>']]}],
+ mcq:[['Which country won the FIFA World Cup 2026?',['Argentina','France','Spain','England'],2,'SSC pattern'],
+ ['Who won the Golden Boot at the FIFA World Cup 2026?',['Lionel Messi','Kylian Mbappe','Harry Kane','Erling Haaland'],1,'RRB pattern'],
+ ['India beat which team in the final of the ICC Men\'s T20 World Cup 2026?',['South Africa','England','New Zealand','Australia'],2,'SSC pattern'],
+ ['Who was the Player of the Tournament in the T20 World Cup 2026?',['Jasprit Bumrah','Sanju Samson','Abhishek Sharma','Suryakumar Yadav'],1,'RRB pattern'],
+ ['How many medals did India win at the Asian Games 2026?',['70','85','106','114'],1,'SSC pattern'],
+ ['The Commonwealth Games 2026 were held in',['Birmingham','Victoria','Glasgow','Ahmedabad'],2,'RRB pattern'],
+ ['Who won the Orange Cap in IPL 2026?',['Virat Kohli','Shubman Gill','Sai Sudharsan','Vaibhav Sooryavanshi'],3,'OSSC pattern'],
+ ['Which city will host the Commonwealth Games in 2030?',['Bhubaneswar','Ahmedabad','New Delhi','Hyderabad'],1,'OPSC pattern']]},
+
+{id:'science',c:D,ic:I.rocket,t:'Science, Space and Defence',secs:[
+ {t:'ISRO and space',pic:table(['Mission','Rocket','Date','Remember'],[['CMS-03','LVM3-M5','2 Nov 2025','Heaviest communication satellite launched from India; for the Navy'],['BlueBird Block-2','LVM3-M6','24 Dec 2025','Commercial launch for a US company; heaviest payload by LVM3'],['EOS-N1 (Anvesha)','PSLV-C62','12 Jan 2026','Failed; third-stage anomaly'],['NISAR','GSLV-F16','30 Jul 2025','NASA-ISRO radar satellite <i>(background fact)</i>']]),
+  rows:[['Gaganyaan crewed flight target','2027'],['Robot for uncrewed Gaganyaan','Vyommitra'],['Chandrayaan-4','Moon sample return'],['Bharatiya Antariksh Station','Target 2035'],['Indian on the Moon','Target 2040'],['Vikram-1 rocket','Skyroot Aerospace <i>(private, Hyderabad)</i>'],['First Indian on the ISS','Shubhanshu Shukla <i>(Axiom-4, June 2025)</i>'],['Artemis II (NASA)','Crewed flight around the Moon, April 2026; Christina Koch became first woman to travel around the Moon']],trick:'Space targets go <b>27-35-40</b>: crew in 2027, station in 2035, Moon in 2040.'},
+ {t:'Operations in news',pic:table(['Operation','What it was'],[['Sindoor','India\'s strikes on terror bases after the Pahalgam attack <i>(7 May 2025)</i>'],['Sagar Bandhu','India\'s cyclone relief to Sri Lanka <i>(Cyclone Ditwah)</i>'],['Sindhu','Evacuation of Indians from Iran and Israel <i>(June 2025)</i>'],['Absolute Resolve','US capture of Venezuela\'s Maduro <i>(Jan 2026)</i>'],['Midnight Hammer','US strikes on Iran\'s nuclear sites <i>(June 2025)</i>']]),rows:[]},
+ {t:'Joint exercises (asked every year)',pic:table(['Exercise','India with','Service'],[['Yudh Abhyas','USA','Army'],['Malabar','USA, Japan, Australia','Navy'],['Varuna','France','Navy'],['Garuda','France','Air Force'],['Indra','Russia','Tri-service'],['SIMBEX','Singapore','Navy'],['Surya Kiran','Nepal','Army'],['Mitra Shakti','Sri Lanka','Army'],['Dharma Guardian','Japan','Army'],['AUSTRAHIND','Australia','Army'],['Nomadic Elephant','Mongolia','Army'],['Ajeya Warrior','United Kingdom','Army'],['Sampriti','Bangladesh','Army']]),rows:[],trick:'France has three: <b>V</b>aruna on water, <b>G</b>aruda in the air, <b>S</b>hakti on land.'}],
+ mcq:[['Which ISRO mission failed on 12 January 2026?',['PSLV-C61','PSLV-C62','GSLV-F16','LVM3-M6'],1,'SSC pattern'],
+ ['"Vyommitra" is associated with which mission?',['Chandrayaan-4','Aditya-L1','Gaganyaan','NISAR'],2,'RRB pattern'],
+ ['Exercise "Garuda" is held between the air forces of India and',['USA','Russia','France','Japan'],2,'SSC pattern'],
+ ['India plans to set up the Bharatiya Antariksh Station by',['2028','2030','2035','2040'],2,'RRB pattern'],
+ ['Vikram-1 rocket has been built by which private company?',['Agnikul Cosmos','Skyroot Aerospace','Pixxel','Dhruva Space'],1,'OPSC pattern'],
+ ['Exercise "Surya Kiran" is conducted between India and',['Bhutan','Nepal','Sri Lanka','Myanmar'],1,'OSSC pattern'],
+ ['Who was the first Indian to visit the International Space Station?',['Rakesh Sharma','Prasanth Nair','Shubhanshu Shukla','Angad Pratap'],2,'SSC pattern'],
+ ['"Operation Sindoor" was launched in response to the terror attack at',['Pulwama','Uri','Pahalgam','Pathankot'],2,'OSSC pattern']]},
+
+{id:'environment',c:'#12805c',ic:I.leaf,t:'Environment, Reports and Indices',secs:[
+ {t:'India\'s rank in major indices',pic:bars([['Innovation',38,L],['Corruption',91,Y],['Hunger',100,S],['Happiness',116,S],['Peace',127,D],['HDI',127,D],['Gender Gap',131,D],['Press',157,D],['EPI',176,'#7a0f0f']],180)+cap('A longer bar means a lower (worse) rank. Green is India\'s best performance.'),
+  rows:[['Global Innovation Index 2026','38th of 139; WIPO; topper Switzerland'],['Corruption Perceptions Index 2025','91st of 182; Transparency International; topper Denmark'],['Global Hunger Index 2026','100th of 122; score 24.1 <i>("serious")</i>'],['World Happiness Report 2026','116th of 147; topper Finland <i>(9th time in a row)</i>'],['Global Peace Index 2026','127th of 163; Institute for Economics and Peace'],['Human Development Report 2026','127th of 193; UNDP; value 0.700 <i>(first time in the "high" group)</i>'],['Global Gender Gap 2026','131st of 145; World Economic Forum; topper Iceland'],['World Press Freedom Index 2026','157th of 180; Reporters Without Borders'],['Environmental Performance Index 2026','176th of 177; Yale and Columbia Universities']],trick:'Publisher pairs: <b>W</b>IPO-Innovation, <b>T</b>ransparency-Corruption, <b>U</b>NDP-HDI, <b>W</b>EF-Gender, <b>R</b>SF-Press, <b>Y</b>ale-EPI.'},
+ {t:'Climate and conservation',pic:tiles([['103','Ramsar sites in India (Oct 2026)','#12805c'],['58','tiger reserves',S],['45','UNESCO World Heritage Sites',R],['11','classical languages',V]]),
+  rows:[['Ramsar sites added in early 2026','Patna Bird Sanctuary (Etah, UP) and Chhari-Dhand (Kutch, Gujarat)'],['Latest Ramsar sites','Sukhna Wetland (Chandigarh) and Sauj Jheel (Uttar Pradesh), 15 Oct 2026'],['58th tiger reserve','Madhav, Madhya Pradesh'],['45th World Heritage Site','Sarnath, Uttar Pradesh <i>(25 Jul 2026)</i>'],['44th World Heritage Site','Maratha Military Landscapes <i>(2025)</i>'],['COP30','Belem, Brazil <i>(gateway to the Amazon)</i>'],['Similipal','Notified as a national park in 2025; largest in Odisha'],['International Year 2026','Woman Farmer; Rangelands and Pastoralists; Volunteers for Sustainable Development']]}],
+ mcq:[['What is India\'s rank in the Global Innovation Index 2026?',['38th','40th','48th','81st'],0,'SSC pattern'],
+ ['The Global Innovation Index is published by',['World Bank','WIPO','UNDP','World Economic Forum'],1,'RRB pattern'],
+ ['Which country topped the World Happiness Report 2026?',['Denmark','Iceland','Finland','Norway'],2,'SSC pattern'],
+ ['The World Press Freedom Index is released by',['Amnesty International','Reporters Without Borders','UNESCO','Freedom House'],1,'RRB pattern'],
+ ['The Human Development Report is published by',['UNDP','UNEP','IMF','WHO'],0,'OSSC pattern'],
+ ['Chhari-Dhand, recently added to the Ramsar list, is located in',['Rajasthan','Gujarat','Odisha','Uttar Pradesh'],1,'OPSC pattern'],
+ ['The United Nations has declared 2026 as the International Year of the',['Millets','Woman Farmer','Glaciers','Cooperatives'],1,'OPSC pattern'],
+ ['How many classical languages does India have at present?',['6','9','11','13'],2,'OSSC pattern']]},
+
+{id:'odisha',c:'#b3541e',ic:I.wheel,t:'Odisha Special',secs:[
+ {t:'Odisha at a glance',pic:tiles([['Mohan Charan Majhi','Chief Minister','#b3541e'],['Braj Mohan Ram','Governor (28th, from 18 Oct 2026)',T],['K.V. Singh Deo, Pravati Parida','Deputy Chief Ministers',P],['Anu Garg','Chief Secretary',R]]),rows:[['Statehood day','1 April 1936 <i>(Utkal Divas)</i>'],['Districts','30'],['Classical status','Odia language (2014); Odissi dance'],['State animal / bird','Sambar / Indian roller'],['Largest lake','Chilika <i>(Asia\'s largest brackish-water lagoon; one of the first two Indian Ramsar sites, 1981)</i>'],['Ramsar sites in Odisha (6)','Chilika, Bhitarkanika, Satkosia Gorge, Tampara, Hirakud, Ansupa'],['Tiger reserves','Similipal, Satkosia']]},
+ {t:'Odisha Budget 2026-27',pic:tiles([['Rs 3.10 lakh cr','budget size','#b3541e'],['Rs 11.07 lakh cr','projected GSDP (12% growth)',L],['Rs 72,100 cr','capital outlay',R],['3.5%','fiscal deficit of GSDP',P],['3%','revenue surplus of GSDP',T]])+cap('Presented on 20 February 2026 by CM Mohan Charan Majhi, who also holds Finance.'),
+  rows:[['Subhadra Yojana','Rs 10,145 crore'],['Samrudha Krushaka Yojana','Rs 6,088 crore'],['Gopabandhu Jana Arogya Yojana','Rs 6,309 crore'],['Madhubabu Pension','Rs 5,837 crore'],['Viksit Gaon Viksit Odisha','Rs 2,000 crore'],['Antyodaya Gruha Yojana','Rs 2,000 crore'],['Largest sector','Education, sports, arts and culture: Rs 38,397 crore']],trick:'"<b>3-10, 11-07</b>": budget 3.10 lakh crore, GSDP 11.07 lakh crore.'},
+ {t:'Odisha in the news',pic:'',rows:[['Padma Shri 2026 (4)','Charan Hembram, Mahendra Kumar Mishra, Sarat Kumar Patra, Simanchal Patro'],['Global Energy Leaders Summit','Puri, 5-7 Dec 2025'],['Union Budget and Odisha','Rare-earth corridor; Bhubaneswar-Puri-Cuttack City Economic Region; Rs 10,928 crore for railways'],['Gyanodaya - Shiksha Ru Samruddhi','Education scheme; Rs 5,467.55 crore over five years (Cabinet, 1 Jul 2026)'],['Aluminium project MoU','With Adani Enterprises and UAE\'s IHC; about Rs 1.10 lakh crore'],['World Skill Centre campuses','Ganjam and Sambalpur'],['State Data Centre 2.0','Rs 197.44 crore'],['CM Kisan, 5th instalment','Over Rs 833 crore to about 41 lakh farmers (Sep 2026)'],['IGNOU regional centre','Rairangpur, Mayurbhanj; opened by President Murmu'],['Coastal highway','Rameswar-Konark-Paradip, 160 km'],['Fiscal Health Index 2025 (NITI Aayog)','Odisha ranked 1st'],['Men\'s Hockey India League 2026','Kalinga Lancers']]},
+ {t:'Odisha GI tags and static favourites',pic:'',rows:[['Odisha Rasagola','GI tag in 2019'],['Kandhamal Haladi','Turmeric'],['Similipal Kai Chutney','Red ant chutney, Mayurbhanj'],['Koraput Kala Jeera','Rice'],['Kapdaganda shawl','Dongria Kondh community'],['Lanjia Saura painting','Tribal wall art'],['Sun Temple, Konark','Built by Narasimhadeva I; UNESCO site (1984)'],['Hirakud Dam','On the Mahanadi; one of the world\'s longest earthen dams']]}],
+ mcq:[['What is the size of the Odisha Budget 2026-27?',['Rs 2.65 lakh crore','Rs 2.90 lakh crore','Rs 3.10 lakh crore','Rs 3.50 lakh crore'],2,'OSSC pattern'],
+ ['Who presented the Odisha Budget 2026-27?',['K.V. Singh Deo','Mohan Charan Majhi','Pravati Parida','Suresh Pujari'],1,'OSSC pattern'],
+ ['How much was allocated to Subhadra Yojana in the Odisha Budget 2026-27?',['Rs 5,000 crore','Rs 8,000 crore','Rs 10,145 crore','Rs 12,500 crore'],2,'OPSC pattern'],
+ ['The Global Energy Leaders Summit 2025 was held in which city of Odisha?',['Bhubaneswar','Cuttack','Puri','Rourkela'],2,'OSSC pattern'],
+ ['Which tri-city area of Odisha was named a City Economic Region in the Union Budget 2026-27?',['Rourkela-Sambalpur-Jharsuguda','Bhubaneswar-Puri-Cuttack','Berhampur-Gopalpur-Chhatrapur','Balasore-Bhadrak-Baripada'],1,'OPSC pattern'],
+ ['The "Gyanodaya - Shiksha Ru Samruddhi" scheme of Odisha relates to',['Health','Education','Irrigation','Housing'],1,'OSSC pattern'],
+ ['Which of these is NOT a Ramsar site in Odisha?',['Ansupa Lake','Tampara Lake','Hirakud Reservoir','Kolleru Lake'],3,'OPSC pattern'],
+ ['Who is the Governor of Odisha?',['Raghubar Das','Hari Babu Kambhampati','Braj Mohan Ram','Syed Ata Hasnain'],2,'OSSC pattern']]},
+
+{id:'revision',c:'#5b6090',ic:I.cal,t:'People, Days and Quick Revision',secs:[
+ {t:'In memoriam',pic:table(['Person','Known as','Died'],[['James Watson','Co-discoverer of DNA structure; Nobel 1962','Nov 2025'],['Kamini Kaushal','Veteran actress','Nov 2025'],['Dharmendra','Actor; Padma Vibhushan 2026 (posthumous)','Nov 2025'],['Shivraj Patil','Former Union Home Minister','Dec 2025'],['Ram V. Sutar','Sculptor of the Statue of Unity','Dec 2025'],['Vinod Kumar Shukla','Hindi writer; Jnanpith laureate','Dec 2025'],['Khaleda Zia','First woman PM of Bangladesh','Dec 2025'],['Madhav Gadgil','Ecologist; Western Ghats panel','Jan 2026'],['Mark Tully','Journalist, BBC','Jan 2026'],['Ajit Pawar','Deputy CM of Maharashtra','Jan 2026']]),rows:[]},
+ {t:'Important days (dates never change)',pic:table(['Date','Day'],[['12 Jan','National Youth Day'],['25 Jan','National Voters\' Day'],['28 Feb','National Science Day'],['8 Mar','International Women\'s Day'],['22 Mar','World Water Day'],['1 Apr','Utkal Divas (Odisha Day)'],['7 Apr','World Health Day'],['22 Apr','Earth Day'],['5 Jun','World Environment Day'],['21 Jun','International Day of Yoga'],['29 Jul','International Tiger Day'],['29 Aug','National Sports Day'],['5 Sep','Teachers\' Day'],['2 Oct','International Day of Non-Violence'],['31 Oct','Rashtriya Ekta Diwas'],['26 Nov','Constitution Day'],['10 Dec','Human Rights Day'],['23 Dec','Kisan Diwas']]),rows:[]},
+ {t:'New abbreviations',pic:'',rows:[['VB-G RAM G','Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin)'],['SHANTI','Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India'],['SIR','Special Intensive Revision <i>(of electoral rolls)</i>'],['TVK','Tamilaga Vettri Kazhagam'],['UDF','United Democratic Front'],['ISM','India Semiconductor Mission'],['CEPA','Comprehensive Economic Partnership Agreement'],['SDF / MSF','Standing Deposit Facility / Marginal Standing Facility'],['NISAR','NASA-ISRO Synthetic Aperture Radar'],['GSDP','Gross State Domestic Product']]},
+ {t:'Last-minute one-liners',pic:'',rows:[['53rd CJI','Justice Surya Kant'],['31st Army Chief','Gen Dhiraj Seth'],['29th Air Chief','ACM Ashutosh Dixit'],['CDS','Gen N.S. Raja Subramani'],['Navy Chief','Adm Krishna Swaminathan'],['Budget size','Rs 53.47 lakh crore'],['Fiscal deficit','4.3%'],['Repo rate','6.00%'],['Odisha Governor','Braj Mohan Ram'],['BRICS 2026','New Delhi'],['G20 2025 / 2026','Johannesburg / Miami'],['COP30 / COP31','Belem / Antalya'],['FIFA 2026','Spain'],['T20 WC 2026','India'],['IPL 2026','RCB'],['Asian Games 2026','India 4th, 85 medals'],['CWG 2026','India 4th, 39 medals'],['Nobel Peace 2026','Navi Pillay'],['Nobel Literature 2026','Anne Carson'],['Phalke Award','Anant Nag'],['Oscars Best Picture','One Battle After Another'],['Padma awards','131'],['GII rank','38th'],['Happiness rank','116th'],['Odisha Budget','Rs 3.10 lakh crore'],['CWG 2030','Ahmedabad']]}],
+ mcq:[['Ram V. Sutar, who died in December 2025, was the sculptor of',['Statue of Equality','Statue of Unity','Statue of Oneness','Statue of Belief'],1,'SSC pattern'],
+ ['National Voters\' Day is observed on',['24 January','25 January','26 November','2 October'],1,'RRB pattern'],
+ ['Utkal Divas is celebrated on',['1 April','15 August','1 November','26 January'],0,'OSSC pattern'],
+ ['In election news, SIR stands for',['Special Intensive Revision','State Identity Register','Systematic Internal Review','Special Investigation Report'],0,'SSC pattern'],
+ ['Constitution Day is observed on',['26 January','15 August','26 November','10 December'],2,'RRB pattern'],
+ ['Madhav Gadgil was a noted',['Economist','Ecologist','Sculptor','Journalist'],1,'OPSC pattern'],
+ ['International Tiger Day is observed on',['22 April','5 June','29 July','16 September'],2,'OSSC pattern'],
+ ['James Watson, who died in November 2025, shared a Nobel Prize for work on',['Penicillin','DNA structure','Insulin','X-rays'],1,'OPSC pattern']]}
+];
+
+const toc=document.getElementById('toc'),book=document.getElementById('book');
+document.getElementById('months').innerHTML=MONTHS.map(([m,c,l])=>`<div class="mo" style="--c:${c}"><h4>${m}</h4><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+BOOK.forEach((ch,i)=>{
+  const n=i+1;
+  toc.insertAdjacentHTML('beforeend',`<a href="#${ch.id}" style="--c:${ch.c}"><small>Chapter ${n}</small><b>${ch.t}</b></a>`);
+  const secs=ch.secs.map((s,j)=>`<div class="sec"><h3 data-n="${n}.${j+1}">${s.t}</h3>${s.pic?`<div class="pic">${s.pic}</div>`:''}${s.rows.length?`<div class="rows">${s.rows.map(([k,v])=>`<div class="r"><b>${k}</b><span>${v}</span></div>`).join('')}</div>`:''}${s.trick?`<div class="trick">${s.trick}</div>`:''}</div>`).join('');
+  const quiz=`<div class="quiz"><h3>Check yourself: Chapter ${n}</h3><p class="s">Practice questions. Tap an option.</p>${ch.mcq.map(([q,o,a,tag],k)=>`<div class="q"><p>${k+1}. ${q}</p><div class="o">${o.map((x,m)=>`<button type="button" data-a="${m===a?1:0}" class="${m===a?'ans':''}">${'ABCD'[m]}. ${x}</button>`).join('')}</div></div>`).join('')}</div>`;
+  book.insertAdjacentHTML('beforeend',`<section class="ch" id="${ch.id}" style="--c:${ch.c}"><div class="ban">${ch.ic}<div><small>CHAPTER ${n}</small><h2>${ch.t}</h2></div></div>${secs}${quiz}</section>`);
+});
+book.addEventListener('click',e=>{const b=e.target.closest('.q button');if(!b)return;const box=b.parentElement;box.querySelectorAll('button').forEach(x=>x.classList.remove('ok','no'));if(b.dataset.a==='1')b.classList.add('ok');else{b.classList.add('no');box.querySelector('[data-a="1"]').classList.add('ok');}});
+document.getElementById('showAll').onclick=()=>document.querySelectorAll('.q [data-a="1"]').forEach(b=>b.classList.add('ok'));
+document.getElementById('hideAll').onclick=()=>document.querySelectorAll('.q button').forEach(b=>b.classList.remove('ok','no'));
+</script>
+</body>
+</html>

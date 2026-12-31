@@ -1,8 +1,8 @@
 // Keeps pages and tests that were opened before working without internet.
 // The newest version always wins when there is a connection. PDFs are not kept, to save space on phones.
 const CACHE = 'study-1';
-const SHELL = ['index.html', 'section.html', 'library.html', 'tests.html', 'test.html', 'practice.html', 'progress.html', 'saved.html', 'formulas.html', 'about.html', '404.html', 'assets/css/site.css', 'manifest.webmanifest', 'assets/icons/icon.svg', 'content/catalog.json', 'content/formulas.json',
-  ...['core', 'store', 'lock', 'count', 'account', 'math', 'wheel', 'theme', 'home', 'section', 'library', 'test', 'practice', 'progress', 'saved', 'formulas', 'about'].map(n => `assets/js/${n}.js`)];
+const SHELL = ['index.html', 'section.html', 'library.html', 'tests.html', 'test.html', 'practice.html', 'progress.html', 'saved.html', 'formulas.html', 'about.html', '404.html', 'assets/css/site.css', 'assets/css/exam.css', 'manifest.webmanifest', 'assets/icons/icon.svg', 'content/catalog.json', 'content/formulas.json',
+  ...['core', 'store', 'lock', 'count', 'account', 'math', 'wheel', 'theme', 'home', 'section', 'library', 'test', 'exam', 'practice', 'progress', 'saved', 'formulas', 'about'].map(n => `assets/js/${n}.js`)];
 const root = new URL('./', self.location).href;
 const keyOf = a => { const u = new URL(a, root); u.search = u.hash = ''; if (u.href === root) u.pathname += 'index.html'; return u.href; };
 
@@ -10,7 +10,7 @@ self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.o
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('study-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
-  if (r.method !== 'GET' || !u.href.startsWith(root) || /\.pdf(\.enc)?$|admin/.test(u.pathname) || r.headers.has('range') || u.searchParams.has('t')) return;
+  if (r.method !== 'GET' || !u.href.startsWith(root) || /\.(pdf(\.enc)?|apk)$|admin/.test(u.pathname) || r.headers.has('range') || u.searchParams.has('t')) return;
   e.respondWith((async () => {
     const c = await caches.open(CACHE), key = keyOf(u);
     const net = fetch(r).then(x => { if (x.ok && x.type === 'basic') c.put(key, x.clone()); return x; });

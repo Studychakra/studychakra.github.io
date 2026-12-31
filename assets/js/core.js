@@ -50,6 +50,8 @@ export async function questionsByKeys(c, keys) {
   }
   return { list: out, gone };
 }
+// A test may be listed under more exams than its own: also: ['osssc', 'ossc']
+export const inGroup = (x, s, g) => x.section === s && (x.group === g || !!x.also?.includes(g));
 export const groupName = (c, s, g) => c.sec[s]?.groups.find(x => x.id === g)?.name || '';
 export const whereName = (c, x) => [groupName(c, x.section, x.group) || c.sec[x.section]?.name, x.topic].filter(Boolean).join(', ');
 
@@ -77,7 +79,7 @@ export const plural = (n, w, ws = w + 's') => `${n} ${n === 1 ? w : ws}`;
 export const isNew = x => x.added && store.addDays(x.added, 14) >= store.today();
 export const negLabel = t => t.neg ? `−${t.negText || num(t.neg)}` : 'None';
 export const mins = s => s < 60 ? `${s} s` : s % 60 ? `${Math.floor(s / 60)} min ${s % 60} s` : `${s / 60} min`;
-export const ORIGIN = { original: 'Original practice questions, not from an official paper', memory: 'Written from candidates’ memory of the exam, not official', official: 'From an official previous-year paper' };
+export const ORIGIN = { original: 'Original practice questions, not from an official paper', memory: 'Written from candidates’ memory of the exam, not official', official: 'From an official previous-year paper', mixed: 'Practice mock, not an official paper' };
 export const ORIGIN_SHORT = { memory: 'Memory based', official: 'Previous year' };
 
 export function badges(x) {
@@ -88,10 +90,10 @@ export function markBtn(kind, id, label) {
   return `<button type="button" class="icon-btn" data-mark="${kind}" data-id="${esc(id)}" aria-pressed="${on}" aria-label="Save ${esc(label)}" title="Save">${icon('mark')}</button>`;
 }
 export function materialItem(c, m) {
-  const tone = c.sec[m.section]?.tone || 'blue', ext = m.url && !m.file, open = ext ? m.url : url('read.html', { id: m.id });
+  const tone = c.sec[m.section]?.tone || 'blue', ext = !m.file && /^https?:/i.test(m.url || ''), open = m.url && !m.file ? m.url : url('read.html', { id: m.id });
   return `<li class="item" data-tone="${tone}"><span class="spine">${icon('pdf')}</span>
 <div><h3><a href="${esc(open)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(m.title)}</a></h3></div>
-<div class="acts">${m.file && !m.lock ? `<a class="icon-btn" href="${esc(m.file)}" download="${esc(fileName(m))}" aria-label="Download ${esc(m.title)}" title="Download">${icon('down')}</a>` : ''}${markBtn('m', m.id, m.title)}</div>
+<div class="acts">${markBtn('m', m.id, m.title)}</div>
 <div class="meta"><span>${esc(m.kind || 'Notes')}</span><span>${esc(whereName(c, m))}</span>${m.pages ? `<span>${plural(m.pages, 'page')}</span>` : ''}${m.size ? `<span>${fmtSize(m.size)}</span>` : ''}${m.lang && m.lang !== 'English' ? `<span>${esc(m.lang)}</span>` : ''}<span>${ext ? 'Opens another website' : `Added ${fmtDate(m.added)}`}</span><span class="badges">${badges(m)}</span></div></li>`;
 }
 export const fileName = m => m.title.replace(/[^\w\u0B00-\u0B7F ()-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
@@ -227,7 +229,8 @@ export function searchBox() {
     try {
       const c = await catalog(), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
       const T = c.tests.filter(t => hit(hay(c, t))), M = c.materials.filter(m => hit(hay(c, m))), Q = f.filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8);
-      res.innerHTML = (T.length + M.length + Q.length ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
+      const typing = hit('typing test type speed words a minute OSSC JEA Junior Executive Assistant SSC CHSL CGL RRB NTPC typist lessons keyboard');
+      res.innerHTML = (typing ? '<p style="margin-top:14px"><a href="typing/"><b>Typing test</b></a><br><span class="mute">OSSC JEA, SSC, RRB and Odisha court typing tests, with lessons</span></p>' : '') + (T.length + M.length + Q.length || typing ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +
         (Q.length ? `<h3 style="margin:18px 0 8px">Formulas</h3>${Q.map(x => `<p>${esc(x.t)}: ${rich('$' + x.f + '$')}</p>`).join('')}` : '');
     } catch { res.innerHTML = '<p>The list could not be loaded. Check your connection and try again.</p>'; }

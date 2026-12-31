@@ -1,11 +1,11 @@
-import { $, $$, catalog, store, url, icon, esc, plural, fmtDate, failed } from './core.js';
+import { $, $$, inGroup, catalog, store, url, icon, esc, plural, fmtDate, failed } from './core.js';
 
 const app = $('#app');
 catalog().then(c => {
   const s = store.state(), t = store.today(), d = s.daily[t], due = store.dueKeys().length, wrong = store.wrongKeys().length, nx = store.nextDue(), run = store.getRun(), saved = Object.keys(s.marks.q).length;
   const track = c.sec[s.prefs.track] ? s.prefs.track : 'mix';
   const row = (tone, n, href, b, small) => href ? `<a href="${href}" data-tone="${tone}"><span class="num">${n}</span><span><b>${b}</b><small>${small}</small></span></a>` : `<div class="line" data-tone="${tone}"><span class="num">${n}</span><span><b>${b}</b><small>${small}</small></span></div>`;
-  const pool = c.sections.map(x => ({ x, g: x.groups.map(g => ({ g, n: c.tests.filter(q => q.section === x.id && q.group === g.id).reduce((a, q) => a + q.count, 0) })).filter(o => o.n) })).filter(o => o.g.length);
+  const pool = c.sections.map(x => ({ x, g: x.groups.map(g => ({ g, n: c.tests.filter(q => inGroup(q, x.id, g.id)).reduce((a, q) => a + q.count, 0) })).filter(o => o.n) })).filter(o => o.g.length);
   const weak = Object.entries(s.stats).map(([k, v]) => ({ k: k.split('|'), ...v })).filter(v => v.q >= 5 && v.c / v.q < .6 && v.k[2]).sort((a, b) => a.c / a.q - b.c / b.q).slice(0, 3);
   app.innerHTML = `<div class="duo" style="align-items:start"><section><div class="todo">
 ${run && run.kind !== 'preview' ? row('red', icon('test'), esc(run.href), 'Continue your test', esc(run.title)) : ''}

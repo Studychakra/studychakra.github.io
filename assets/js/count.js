@@ -21,6 +21,7 @@ export const count = (name, title = '') => send({ p: name, t: title, e: 'true' }
 // A page is counted once a day on each device, so reloading does not raise the number
 function where(c) {
   const q = new URLSearchParams(location.search), f = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index', id = q.get('id');
+  if (/\/typing\/(index\.html)?$/.test(location.pathname)) return ['/typing', 'Typing test'];
   if (f === 'admin') return null;
   if (f === 'read') { const m = c.materials.find(x => x.id === id); return m ? [`/read/${m.id}`, m.title] : null; }
   if (f === 'test') { const mode = q.get('mode') || 'test', t = c.tests.find(x => x.id === id); return mode !== 'test' ? null : t ? [`/test/${t.id}`, t.title] : null; }

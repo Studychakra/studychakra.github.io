@@ -204,26 +204,28 @@ export function math(tex, block = false) {
   return `<span class="math${block ? ' math-block' : ''}" role="math" aria-label="${esc(s.replace(/\s+/g, ' ').trim())}"><span aria-hidden="true" class="m-row">${h}</span></span>`;
 }
 
-// Text with $formula$, $$centred formula$$, **bold** and line breaks. Everything else is escaped.
+// ![width](picture) puts a small picture inside a line, for papers that print a formula as a picture
+const PIC = /!\[(\d{1,3})\]\((data:image\/(?:png|webp|svg\+xml);base64,[A-Za-z0-9+/=]+|content\/img\/[\w./-]+)\)/g;
+// Text with $formula$, $$centred formula$$, **bold**, [u]underlined[/u] and line breaks. Everything else is escaped.
 export function rich(text) {
-  const parts = String(text ?? '').replace(/\r\n?/g, '\n').split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);
+  const parts = String(text ?? '').replace(/\r\n?/g, '\n').replace(/\\\$/g, '\uE000').split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);
   return parts.map((p, i) => {
     if (i % 2) return p.startsWith('$$') ? math(p.slice(2, -2), true) : math(p.slice(1, -1));
-    return esc(p).replace(/\\\$/g, '$').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
-  }).join('');
+    return esc(p).replace(PIC, (_, w, src) => `<img class="inl" src="${src}" width="${w}" alt="Part of the question, shown as a picture">`).replace(/\[u\]([\s\S]+?)\[\/u\]/g, '<u>$1</u>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+  }).join('').replace(/\uE000/g, '$');
 }
 
 // Plain text version, for search, sharing and lists
 export function plain(text) {
-  return String(text ?? '').replace(/\$\$?([^$]+?)\$\$?/g, (_, t) => {
+  return String(text ?? '').replace(PIC, ' (picture) ').replace(/\[\/?u\]/g, '').replace(/\\\$/g, '\uE000').replace(/\$\$?([^$]+?)\$\$?/g, (_, t) => {
     const m = /aria-label="([^"]*)"/.exec(math(t));
     return m ? m[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'") : t;
-  }).replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
+  }).replace(/\*\*/g, '').replace(/\uE000/g, '$').replace(/\s+/g, ' ').trim();
 }
 
 // Problems an owner should fix before publishing (unknown commands, odd number of $ signs)
 export function formulaProblems(text) {
-  const t = String(text ?? '').replace(/\\\$/g, '');
+  const t = String(text ?? '').replace(PIC, '').replace(/\\\$/g, '');
   const out = [];
   if ((t.match(/\$/g) || []).length % 2) out.push('has a $ sign without its partner');
   else for (const m of t.replace(/\$\$/g, '$').split('$').filter((_, i) => i % 2)) {

@@ -1,5 +1,5 @@
 // Study material and Mock tests share this page: search, filters and sorting
-import { $, $$, catalog, params, url, icon, esc, plural, materialItem, testItem, hay, isNew, failed, store, lockBox } from './core.js';
+import { inGroup, $, $$, catalog, params, url, icon, esc, plural, materialItem, testItem, hay, isNew, failed, store, lockBox } from './core.js';
 
 const TESTS = document.body.dataset.page === 'tests', app = $('#app');
 const F = { q: params.get('q') || '', s: params.get('s') || '', g: params.get('g') || '', t: params.get('t') || '', k: params.get('k') || '', sort: params.get('sort') || 'new', fresh: params.get('fresh') || '' };
@@ -16,11 +16,11 @@ function draw(c) {
   let limit = 24;
   const selects = () => {
     const inS = all.filter(i => !F.s || i.section === F.s), secs = F.s ? [c.sec[F.s]].filter(Boolean) : used;
-    const groups = secs.flatMap(x => x.groups.filter(g => inS.some(i => i.section === x.id && i.group === g.id)).map(g => [x.id + '/' + g.id, g.name]));
+    const groups = secs.flatMap(x => x.groups.filter(g => inS.some(i => inGroup(i, x.id, g.id))).map(g => [x.id + '/' + g.id, g.name]));
     if (F.g && !F.g.includes('/')) F.g = (F.s || secs.find(x => x.groups.some(g => g.id === F.g))?.id) + '/' + F.g;
     if (!groups.some(g => g[0] === F.g)) { if (F.g) groups.push([F.g, nameOf(c, F.g)]); }
     $('#g').innerHTML = opt('', F.s ? `Every ${c.sec[F.s]?.groupWord || 'subject'}` : 'Every subject and exam', F.g) + groups.map(g => opt(g[0], g[1], F.g)).join('');
-    const topics = [...new Set(inS.filter(i => !F.g || i.section + '/' + i.group === F.g).map(i => i.topic).filter(Boolean))].sort();
+    const topics = [...new Set(inS.filter(i => !F.g || inGroup(i, ...F.g.split('/'))).map(i => i.topic).filter(Boolean))].sort();
     if (F.t && !topics.includes(F.t)) topics.push(F.t);
     $('#t').innerHTML = opt('', 'Every topic', F.t) + topics.map(t => opt(t, t, F.t)).join('');
     $('#k').innerHTML = TESTS ? opt('', 'Chapter and full', F.k) + opt('chapter', 'Chapter tests', F.k) + opt('full', 'Full mocks', F.k)
@@ -28,7 +28,7 @@ function draw(c) {
   };
   const list = () => {
     const words = F.q.toLowerCase().split(/\s+/).filter(Boolean), tried = new Set(store.state().attempts.map(a => a.id));
-    let r = all.filter(i => (!F.s || i.section === F.s) && (!F.g || i.section + '/' + i.group === F.g) && (!F.t || i.topic === F.t) && (!F.k || (TESTS ? i.type === F.k : (i.kind || 'Notes') === F.k)) && (!F.fresh || isNew(i)) && words.every(w => hay(c, i).toLowerCase().includes(w)));
+    let r = all.filter(i => (!F.s || i.section === F.s) && (!F.g || inGroup(i, ...F.g.split('/'))) && (!F.t || i.topic === F.t) && (!F.k || (TESTS ? i.type === F.k : (i.kind || 'Notes') === F.k)) && (!F.fresh || isNew(i)) && words.every(w => hay(c, i).toLowerCase().includes(w)));
     r.sort(F.sort === 'az' ? (a, b) => a.title.localeCompare(b.title, 'en', { numeric: true }) : (a, b) => (F.sort === 'todo' ? tried.has(a.id) - tried.has(b.id) : 0) || (b.added || '').localeCompare(a.added || '') || (b.seq || 0) - (a.seq || 0));
     $('#n').textContent = plural(r.length, TESTS ? 'test' : 'item');
     $('#list').innerHTML = r.slice(0, limit).map(i => TESTS ? testItem(c, i) : materialItem(c, i)).join('');

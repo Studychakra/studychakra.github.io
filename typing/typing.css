@@ -1,0 +1,72 @@
+/* Typing test. Colours, type and controls come from the main site.css; this file adds the keyboard, the exam room and the result. */
+@font-face { font-family: "Anek Odia"; src: url(fonts/anek-odia-latin.woff2) format("woff2"); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap }
+:root { --f-little: #cf2e1e; --f-ring: #0b7650; --f-middle: #2338c4; --f-first: #b07a00; --cap: #fff; --cap-edge: #b9bbdb }
+[data-theme=dark] { --f-little: #ff8f7f; --f-ring: #5fd3a5; --f-middle: #97a7ff; --f-first: #ffc629; --cap: #2a2760; --cap-edge: #56529a }
+.tabs { grid-template-columns: repeat(4, 1fr) }
+main:focus { outline: 0 }
+[data-page=home] main { padding-top: 0 }
+.sect > h2 { margin-bottom: 14px } .sect .duo h2, .duo.sect h2 { margin-bottom: 10px }
+
+/* Keyboard. The coloured foot of each key tells which finger presses it. */
+.kb { container-type: inline-size; display: grid; gap: .9cqw; max-width: 760px; user-select: none; -webkit-user-select: none }
+.kb { --u: 1.55cqw } .kr { display: flex; gap: .7cqw; height: 6.3cqw } .kr:last-child { justify-content: center } .kr:last-child .kk { flex: 0 0 42% !important }
+.kk { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--cap); color: var(--ink); border-radius: 1.1cqw; box-shadow: inset 0 -.75cqw 0 var(--fc, var(--cap-edge)), 0 0 0 1px var(--line2); font-weight: 650; font-size: 2.35cqw; line-height: 1; padding-bottom: .5cqw; overflow: hidden; transition: transform .06s }
+.kk small { font-size: 1.6cqw; font-weight: 500; opacity: .75; margin-bottom: .25cqw } .kk.wide { font-size: 1.75cqw; font-weight: 550 }
+.fing .kk[data-f=little] { --fc: var(--f-little) } .fing .kk[data-f=ring] { --fc: var(--f-ring) } .fing .kk[data-f=middle] { --fc: var(--f-middle) } .fing .kk[data-f=first] { --fc: var(--f-first) }
+.kk.bump::after { content: ""; position: absolute; bottom: 1.35cqw; width: 1.5cqw; height: .3cqw; border-radius: 1cqw; background: currentColor }
+.kk.next { background: var(--haldi); color: #1a1744 } .kk.hit { transform: translateY(.45cqw); background: #39b98a; color: #1a1744 } .kk.miss { transform: translateY(.45cqw); background: #ff7a68; color: #1a1744 }
+.kk[data-h="1"], .heatkey [data-h="1"] { background: #cbd2fa; color: #1a1744 } .kk[data-h="2"], .heatkey [data-h="2"] { background: #8c9bee; color: #1a1744 } .kk[data-h="3"], .heatkey [data-h="3"] { background: #4f63dc; color: #fff } .kk[data-h="4"], .heatkey [data-h="4"] { background: #2338c4; color: #fff }
+[data-theme=dark] :is(.kk, .heatkey i)[data-h="1"] { background: #333c86; color: #fff } [data-theme=dark] :is(.kk, .heatkey i)[data-h="2"] { background: #4c5bc4; color: #fff } [data-theme=dark] :is(.kk, .heatkey i)[data-h="3"] { background: #7788ee; color: #12102e } [data-theme=dark] :is(.kk, .heatkey i)[data-h="4"] { background: #b3beff; color: #12102e }
+.heatkey { margin: 14px 0 18px }
+
+/* The line that is marked while you type */
+.lt { position: relative; cursor: text } .lt-text { margin: 0; font-size: calc(clamp(20px, 2.3vw, 25px) * var(--step)); line-height: 1.6; font-weight: 500; text-wrap: wrap; font-variant-ligatures: none }
+.lt-text i { font-style: normal; color: var(--ink2); border-radius: 3px; white-space: pre-wrap } .lt-text span { display: inline-block; white-space: nowrap }
+.lt-text .g { color: var(--ink) } .lt-text .b { background: var(--bad-s); color: var(--bad); text-decoration: underline 2px; text-underline-offset: 4px }
+.lt.on .lt-text .c { background: var(--haldi); color: #1a1744 } .lt-text .c { box-shadow: inset 0 -3px 0 var(--haldi) }
+.lt .lt-in { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; padding: 0; border: 0; opacity: 0; resize: none; cursor: text; font-size: 16px }
+.hintline { min-height: 1.6em; margin: 12px 0; color: var(--ink2); font-weight: 600 }
+
+/* Front page */
+.hero .wrap { padding-top: 30px; padding-bottom: 34px; gap: 30px } .hero-text .row { margin-bottom: 0 }
+.try { background: var(--paper); color: var(--ink); border-radius: 18px; padding: 20px 18px 18px; --focus: var(--ink) } [data-theme=dark] .try { background: #15123a }
+.hero .try p { max-width: none; margin: 0; font-size: calc(17px * var(--step)) } .hero .try .try-h { font-weight: 700; font-size: calc(19px * var(--step)); margin-bottom: 8px } .hero .try .lt-text { font-size: calc(clamp(19px, 5.2vw, 25px) * var(--step)); line-height: 1.55 } .hero .try .hintline { margin: 10px 0 14px; font-size: calc(16px * var(--step)) }
+.exams { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink) }
+.exams li { position: relative; display: grid; gap: 10px 28px; padding: 18px 0 18px 20px; border-bottom: 2px solid var(--line) } .exams li::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 6px; border-radius: 3px; background: var(--solid) }
+.exams h3 a { color: var(--ink); text-decoration: none } .exams h3 a::after { content: ""; position: absolute; inset: 0 } .exams li:hover h3 a { text-decoration: underline; text-decoration-thickness: 2px } .exams p { margin: 4px 0 0; color: var(--ink2) }
+.exams dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 16px; margin: 0 } .exams dt { color: var(--ink2); font-size: calc(14.5px * var(--step)) } .exams dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums } .exams .ex-l { font-size: calc(15.5px * var(--step)); font-weight: 600; margin: 0 }
+.getapp { display: grid; gap: 28px } .getapp h3 { margin-bottom: 6px } .getapp .small { margin: 10px 0 0; color: var(--ink2) }
+
+/* Setting up */
+.two-col { display: grid; gap: 34px } .setup .field, .setup .check:last-child { margin-bottom: 0 } .setup input[type=number] { max-width: 160px } #paper p { margin-bottom: 10px }
+.rules h2 { font-size: calc(22px * var(--step)); margin-bottom: 10px } .rules ul { margin: 0 0 16px; padding-left: 20px } .rules li { margin-bottom: 8px } .note { background: var(--sunk); border-radius: 12px; padding: 12px 16px; color: var(--ink) }
+#printed { display: none }
+
+/* The exam room */
+.sheet { background: var(--card); border: 2px solid var(--line); border-radius: 12px; padding: 20px 22px }
+.running .top, .running .tabs, .running .foot, .running .ikat { display: none } .running { padding: 0; overflow: hidden } .running main { padding: 0; min-height: 0 }
+.room { display: grid; grid-template-rows: auto 1fr; height: 100dvh; padding-bottom: env(safe-area-inset-bottom) } .room .bar { position: static } .room .bar .wrap { width: min(1320px, 100% - 28px) } .wc { text-align: right; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums } .wc b { font-size: 21px } .wc small { display: block; color: var(--ink2) } .room .clock { width: 60px; height: 60px; font-size: 17px }
+.desk { display: grid; gap: 12px; width: min(1320px, 100% - 28px); margin: 12px auto; min-height: 0; grid-template-rows: minmax(0, 1fr) minmax(0, 1.1fr) } .room[data-layout=paper] .desk { grid-template-rows: 1fr }
+.desk .sheet { --fs: 20px; position: relative; font: 400 var(--fs)/1.65 var(--serif); overflow-y: auto; margin: 0; min-height: 0; max-width: none } .room[data-fs=s] .sheet { --fs: 17px } .room[data-fs=l] .sheet { --fs: 24px }
+.src p { margin: 0 0 .8em; text-wrap: wrap } .src p:last-child { margin: 0 } .src .cur { background: var(--haldi); color: #1a1744; border-radius: 6px; padding: 2px 4px; margin: 0 -4px } .desk textarea.dst { width: 100%; height: 100%; resize: none; border-color: var(--line2); padding: 20px 22px; font-size: var(--fs) } .dst:focus-visible { outline: 0; border-color: var(--blue) }
+
+/* Result */
+.result { margin-bottom: 18px } .result .score small { display: block; margin: 4px 0 0; font-size: 18px; font-weight: 600 } .result p { font-size: calc(18px * var(--step)); max-width: 58ch }
+.result[data-pass=true] { background: #0b7650; color: #fff } .acts { margin-bottom: 22px }
+.caps { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px } .cap { display: grid; place-items: center; min-width: 44px; height: 46px; padding: 0 10px 3px; border-radius: 9px; background: var(--cap); box-shadow: inset 0 -4px 0 var(--cap-edge), 0 0 0 1px var(--line2); font-weight: 700; font-size: 20px }
+.marked { font: 400 calc(18px * var(--step))/1.95 var(--serif); overflow-wrap: anywhere } .marked del, .key del { color: var(--bad); text-decoration-thickness: 2px } .marked u, .key u { text-decoration: underline wavy var(--f-first) 1.5px; text-underline-offset: 4px } .marked ins, .key ins { text-decoration: none; background: var(--good-s); color: var(--good); border-radius: 5px; padding: 1px 6px } .rest { color: var(--ink2); opacity: .75 } .sect .key { margin: 0 0 12px; font-size: calc(16px * var(--step)) }
+.chart { position: relative; margin: 14px 0 0; max-width: 760px } .chart svg { display: block; width: 100%; height: auto; overflow: visible } .chart text { font: 500 14px var(--sans); fill: var(--ink2) } .chart .grid { stroke: var(--line); stroke-width: 1 } .chart .base { stroke: var(--line2); stroke-width: 1 } .chart .goal-line { stroke: var(--ink2); stroke-width: 1.5; stroke-dasharray: 6 4 } .chart .goal-text { font-weight: 650; paint-order: stroke; stroke: var(--paper); stroke-width: 5px }
+.chart .bar-m { fill: var(--blue) } .chart .hot { fill: transparent } .chart .line-m { fill: none; stroke: var(--blue); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round } .chart .dot-m { fill: var(--blue); stroke: var(--paper); stroke-width: 2; opacity: 0 } .chart .dot-m.show, .chart .mk:hover .dot-m, .chart .mk:focus .dot-m { opacity: 1 } .chart .mk { outline: 0 } .chart .mk:hover .bar-m, .chart .mk:focus-visible .bar-m { fill: var(--ink) } .chart .end-text { font-weight: 700; font-size: 16px; fill: var(--ink) }
+.chart .tip { position: absolute; background: var(--ink); color: var(--paper); border-radius: 8px; padding: 6px 11px 4px; font-size: 15px; font-weight: 600; pointer-events: none; white-space: nowrap }
+
+/* Lessons */
+.lessons { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 0 32px } .lessons a { display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: center; padding: 13px 0; border-bottom: 2px solid var(--line); color: var(--ink); text-decoration: none } .lessons a:hover b { text-decoration: underline } .lessons small { display: block; color: var(--ink2); font-size: calc(15.5px * var(--step)); line-height: 1.4 }
+.ln { display: grid; place-items: center; height: 46px; border-radius: 9px; background: var(--cap); box-shadow: inset 0 -4px 0 var(--cap-edge), 0 0 0 1px var(--line2); font-weight: 750; font-size: 19px; padding-bottom: 4px } .lessons .done .ln { background: var(--good-s); color: var(--good); box-shadow: inset 0 -4px 0 var(--good), 0 0 0 1px var(--good) }
+.lesson { max-width: 820px } .lesson .page-head { margin-bottom: 16px } .lesson .kb { max-width: none } .done-box { margin-top: 20px; font-size: calc(18px * var(--step)) }
+
+@media (min-width: 700px) { .exams li { grid-template-columns: minmax(0, 1.25fr) minmax(300px, 1fr); align-items: center } .exams .ex-l { grid-column: 1 / -1 } .getapp { grid-template-columns: 1fr 1fr; gap: 48px } .lessons { grid-template-columns: 1fr 1fr } .try { padding: 24px 26px } }
+@media (min-width: 960px) { .hero .wrap { padding: 48px 0; min-height: 0; grid-template-columns: 1fr 1.12fr; gap: 48px } .hero-text { padding: 0 } .two-col { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 64px } .room[data-layout=side] .desk { grid-template: 1fr / 1fr 1fr } .desk .sheet, .desk textarea.dst { padding: 26px 32px } }
+@media (max-width: 959px) { .seg label:has([value=side]) { display: none } }
+@media (max-width: 480px) { .room .bar .t small { display: none } .room .bar .t b { white-space: normal; font-size: 15px } .room .clock { width: 50px; height: 50px; font-size: 15px } .desk { gap: 8px; margin: 8px auto; width: calc(100% - 16px) } .desk .sheet, .desk textarea.dst { padding: 12px 14px; --fs: 18px } .room[data-fs=s] .sheet { --fs: 16px } .room[data-fs=l] .sheet { --fs: 21px } .kr { height: 8.6cqw; gap: .55cqw } .kk { font-size: 3cqw } .kk small { font-size: 2cqw } .kk.wide { font-size: 2.1cqw } }
+@media (max-height: 520px) { .room .bar .wrap { min-height: 52px } .room .clock { width: 44px; height: 44px; font-size: 14px } }
+@media print { body > :not(#app), #app > .wrap { display: none !important } #printed { display: block; color: #000; background: #fff; font: 12pt/1.6 var(--serif) } #printed h1 { font: 700 16pt var(--serif); margin-bottom: 12pt } #printed p { margin: 0 0 10pt } }
