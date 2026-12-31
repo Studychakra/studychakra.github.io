@@ -66,7 +66,8 @@ function results() {
 const flat = () => F.q || F.k || F.fresh || F.all;
 function draw() {
   flat() ? results() : inFolder();
-  $('.page-head p').hidden = !!(flat() || F.s); $('#lock').hidden = !!(flat() || F.g || (F.s && F.s !== 'mechanical'));   // inside a folder only the folder matters
+  $('.page-head p').hidden = !!(flat() || F.s); $('#lock').hidden = !!(flat() || F.g);   // inside a folder only the folder matters
+  $$('.lockbox', $('#lock')).forEach(x => x.hidden = !!F.s && x.dataset.s !== F.s);
 }
 const keep = () => history.replaceState(null, '', href(F));
 function open(to) { history.pushState(null, '', to); F = read(); limit = 24; before = null; $('#q').value = F.q; $('#view').innerHTML = ''; draw(); const y = app.getBoundingClientRect().top + scrollY - 90; if (scrollY > y) scrollTo(0, y); $('#view h2')?.focus({ preventScroll: true }); }

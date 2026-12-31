@@ -135,15 +135,19 @@ export const ask = (title, body, yes, { no = 'Cancel', danger } = {}) => new Pro
 });
 
 // ---------- content behind a password ----------
-export function lockBox(c, el, { opened = false } = {}) {
-  const list = (c.locks || []).filter(l => opened || !l.open); if (!el || !list.length) return;
+export const lockNames = c => (c.locks || []).map(l => l.name).join(' and ') || 'the locked content';
+// "s" shows only the packs of one section. A pack without a section belongs to Mechanical
+export const lockSection = l => l.section || 'mechanical';
+export function lockBox(c, el, { opened = false, s = '' } = {}) {
+  const list = (c.locks || []).filter(l => (opened || !l.open) && (!s || lockSection(l) === s)); if (!el || !list.length) return;
   const login = hasLogin(c), m = login ? me() : null, first = m?.name.split(' ')[0];
+  const about = l => esc(l.about || 'Tests, formulas and notes for students.');
   const say = l => l.open ? (m?.locks.includes(l.id) ? `Open on this device for ${esc(first)}.` : 'Open on this device.') : l.offline ? 'Could not be loaded. Check your internet connection and reload the page.'
-    : m?.st === 'wait' ? `${esc(first)}, you have asked to be let in. It opens here once the owner says yes.` : m?.st === 'no' ? 'The owner has not let this Google account in.' : m?.st === 'new' ? 'Tests, formulas and notes for students. Ask the owner to let you in.' : m ? 'The owner has let you in, but it is not ready to open yet. Check again later.'
-      : login ? 'Tests, formulas and notes for students. Log in with Google and ask the owner to let you in.' : 'Tests, formulas and notes behind a password.';
+    : m?.st === 'wait' ? `${esc(first)}, you have asked to be let in. It opens here once the owner says yes.` : m?.st === 'no' ? 'The owner has not let this Google account in.' : m?.st === 'new' ? `${about(l)} Ask the owner to let you in.` : m ? 'The owner has let you in, but it is not ready to open yet. Check again later.'
+      : login ? `${about(l)} Log in with Google and ask the owner to let you in.` : `${about(l)} Behind a password.`;
   const b = (act, text, cls = '') => `<button class="${cls === 'linkish' ? cls : `btn sm ${cls}`}" data-act="${act}">${text}</button>`;
   const btn = l => l.offline ? '' : l.open ? (m?.locks.includes(l.id) ? '' : b('close', 'Lock again', 'line')) : m?.st === 'new' ? b('ask', 'Ask to be let in') + b('open', 'I have a password', 'linkish') : m ? (m.st === 'no' ? '' : b('check', 'Check again')) : login ? b('login', 'Login with Google') + b('open', 'I have a password', 'linkish') : b('open', 'Enter password');
-  el.innerHTML = list.map((l, i) => `<div class="lockbox" data-i="${i}">${icon('lock')}<div><b>${esc(l.name)}</b><span>${say(l)}</span></div><div class="row">${btn(l)}${m ? b('me', 'My account', 'line') : ''}</div></div>`).join('');
+  el.innerHTML = list.map((l, i) => `<div class="lockbox" data-i="${i}" data-s="${esc(lockSection(l))}">${icon('lock')}<div><b>${esc(l.name)}</b><span>${say(l)}</span></div><div class="row">${btn(l)}${m ? b('me', 'My account', 'line') : ''}</div></div>`).join('');
   $$('[data-act]', el).forEach(x => x.onclick = async () => {
     const l = list[x.closest('[data-i]').dataset.i], act = x.dataset.act;
     if (act === 'open') return unlock(l);
@@ -167,7 +171,7 @@ function loginBox(c, l) {
   };
 }
 function accountBox(c) {
-  const m = me(), d = dialog(`<h2>My account</h2><p><b>${esc(m.name)}</b><br>${esc(m.email)}</p><p class="mute">${{ new: 'You are logged in. The mock tests you finish are also shown to the owner.', ok: `The owner has let you in to ${esc(c.locks?.[0]?.name || 'the locked content')}.`, wait: 'You are waiting for the owner to let you in.', no: 'The owner has not let this account in to the locked content.' }[m.st]}</p><div class="row"><button class="btn" data-out>Log out</button><button class="btn red line" data-del>Delete my data</button></div><small class="hint">Logging out closes the locked content on this device. Your own record in “My progress” stays.</small>`);
+  const m = me(), d = dialog(`<h2>My account</h2><p><b>${esc(m.name)}</b><br>${esc(m.email)}</p><p class="mute">${{ new: 'You are logged in. The mock tests you finish are also shown to the owner.', ok: `The owner has let you in to ${esc(lockNames(c))}.`, wait: 'You are waiting for the owner to let you in.', no: 'The owner has not let this account in to the locked content.' }[m.st]}</p><div class="row"><button class="btn" data-out>Log out</button><button class="btn red line" data-del>Delete my data</button></div><small class="hint">Logging out closes the locked content on this device. Your own record in “My progress” stays.</small>`);
   const go = async (x, fn) => { x.disabled = true; x.textContent = 'Please wait…'; try { await fn(c); location.reload(); } catch (e) { d.close(); toast(sayLogin(e)); } };
   $('[data-out]', d).onclick = e => go(e.target, logout);
   $('[data-del]', d).onclick = async e => { const x = e.target; if (await ask('Delete your data?', 'Your name, email and the scores the owner can see will be deleted, and you will be logged out. To open the content again you will have to ask again.', 'Delete', { danger: true })) go(x, deleteMine); };

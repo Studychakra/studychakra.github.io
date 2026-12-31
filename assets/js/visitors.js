@@ -72,7 +72,7 @@ const list = (rows, draw, none) => !rows.length ? `<p class="mute">${none}</p>` 
 
 function numbers(r, cat) {
   const s = tally(r.hits, cat), visits = s.fresh + s.back;
-  return `<dl class="facts"><div><dt>Visits</dt><dd>${visits}</dd></div><div><dt>New visitors</dt><dd>${s.fresh}</dd></div><div><dt>Tests finished</dt><dd>${s.done}</dd></div><div><dt>Average score</dt><dd>${avg(s) || 'None yet'}</dd></div><div><dt>PDFs opened</dt><dd>${s.read}</dd></div>${cat.locks?.length ? `<div><dt>${esc(cat.locks[0].name)} opened by password</dt><dd>${s.unlock}</dd></div>` : ''}</dl>
+  return `<dl class="facts"><div><dt>Visits</dt><dd>${visits}</dd></div><div><dt>New visitors</dt><dd>${s.fresh}</dd></div><div><dt>Tests finished</dt><dd>${s.done}</dd></div><div><dt>Average score</dt><dd>${avg(s) || 'None yet'}</dd></div><div><dt>PDFs opened</dt><dd>${s.read}</dd></div>${cat.locks?.length ? `<div><dt>Locked content opened by password</dt><dd>${s.unlock}</dd></div>` : ''}</dl>
 <p class="mute small" style="margin-top:10px">A visit is one device on one day. A new visitor is a device seen for the first time. Opening a page counts once a day on each device, and every finished test counts. New numbers can take a minute to arrive.${r.more ? ' There is more than this page can load, so choose fewer days for exact numbers.' : ''}</p>
 ${r.n > 1 ? `<section class="sect"><h3 style="margin-bottom:12px">Visits each day</h3>${chart(s.day, r.n)}</section>` : ''}
 <section class="sect"><h3>Mock tests and scores</h3>${list(s.tests, testRow, 'No test was opened in this time.')}</section>

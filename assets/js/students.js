@@ -1,6 +1,6 @@
 // Owner desk, "Students" tab: who logged in, who asks for the locked content, and the mock tests each of them finished.
 // The owner logs in here with the Google account named in the rules of the Firebase project. For any other account the project refuses.
-import { $, $$, esc, icon, plural, num, ask, toast, catalog } from './core.js';
+import { $, $$, esc, icon, plural, num, ask, toast, catalog, lockNames } from './core.js';
 import { sayLogin } from './account.js';
 import { rawKey } from './lock.js';
 import { withRecords, privacy, stamp, cell, table, pct, avg, face, chip, tiles, day, took, bandTone } from './records.js';
@@ -9,7 +9,7 @@ import { analyse, story, rw } from './analysis.js';
 const FIRST = 50;
 export const studentsPane = (p, o) => withRecords(p, 'Students', o, async (d, f) => {
   const c = await catalog(), { m, db } = f; if (!p.isConnected) return;
-  const locks = (c.locks || []).filter(l => !d.packs[l.id] || l.open && d.packs[l.id] !== rawKey(l)), lock = esc(c.locks?.[0]?.name || 'the locked content');
+  const locks = (c.locks || []).filter(l => !d.packs[l.id] || l.open && d.packs[l.id] !== rawKey(l)), lock = esc(lockNames(c));
   const last = s => d.of(s.id).at(-1)?.at || s.asked, wait = d.people.filter(s => s.status === 'wait').sort((x, y) => y.asked - x.asked), rest = d.people.filter(s => s.status !== 'wait').sort((x, y) => last(y) - last(x)), newest = [...d.scores].reverse();
   const who = s => `${face(s)}<b>${esc(s.name)}</b><small>${esc(s.email)}</small>`, b = (id, act, text, cls = 'line') => `<button class="btn ${cls} sm" data-do="${act}" data-id="${esc(id)}">${text}</button>`;
   const tests = s => {
