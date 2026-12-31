@@ -1,8 +1,8 @@
 // Keeps the whole typing test on the device, so the installed app opens without internet.
 // The newest version wins when there is a connection.
-const CACHE = 'typing-1';
+const CACHE = 'typing-2';
 const SHELL = ['./', 'typing.css', 'manifest.webmanifest', 'fonts/anek-odia-latin.woff2', 'icons/icon.svg', 'icons/icon-192.png', '../assets/css/site.css',
-  ...['app', 'theme', 'engine', 'exams', 'passages', 'lessons', 'keyboard', 'live', 'run', 'charts', 'store'].map(n => `js/${n}.js`)];
+  ...['app', 'theme', 'engine', 'exams', 'passages', 'lessons', 'keyboard', 'hands', 'watch', 'live', 'run', 'charts', 'store'].map(n => `js/${n}.js`)];
 const root = new URL('./', self.location).href, keep = new Set(SHELL.map(p => new URL(p, root).href));
 const keyOf = a => { const u = new URL(a, root); u.search = u.hash = ''; u.pathname = u.pathname.replace(/\/index\.html$/, '/'); return u.href; };
 

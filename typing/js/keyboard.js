@@ -27,6 +27,13 @@ export function keyboard({ colours = true, heat = null, label = 'Keyboard' } = {
     return `<span class="kk${w > 1 ? ' wide' : ''}${HOME.includes(a) ? ' home' : ''}${a === 'f' || a === 'j' ? ' bump' : ''}" data-k="${esc(a)}"${f ? ` data-f="${f[1]}"` : ''}${h ? ` data-h="${h.level}" title="${esc(h.title)}"` : ''} style="flex:${w}">${two ? `<small>${esc(b)}</small>` : ''}${esc(NAME[a] ?? (a.length === 1 ? a.toUpperCase() : a))}</span>`;
   }).join('')}</div>`).join('')}</div>`;
 }
+// Which fingers type a character: [hand, finger, key], first the finger on the key and then the one on Shift
+export function reach(c) {
+  if (c === ' ') return [['Right', 'thumb', ' ']];
+  if (c === '\n') return [['Right', 'little', 'Enter']];
+  const f = FINGER[KEY[c]]; if (!f) return [];
+  return [[...f, KEY[c]], ...(shifted(c) ? [f[0] === 'Left' ? ['Right', 'little', 'ShiftR'] : ['Left', 'little', 'ShiftL']] : [])];
+}
 const find = (kb, k) => [...kb.querySelectorAll('.kk')].find(x => x.dataset.k === k);
 export function pointAt(kb, c) {
   kb.querySelectorAll('.next').forEach(x => x.classList.remove('next'));

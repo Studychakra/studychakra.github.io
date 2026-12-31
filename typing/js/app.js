@@ -4,6 +4,8 @@ import { PASSAGES, passage } from './passages.js';
 import { LESSONS, lessonText, weakText } from './lessons.js';
 import { keyboard, baseKey } from './keyboard.js';
 import { live } from './live.js';
+import { hands, auto } from './hands.js';
+import { watch, leave as leaveWatch, sample } from './watch.js';
 import { room, clock } from './run.js';
 import { paceChart, speedChart, tips } from './charts.js';
 import * as store from './store.js';
@@ -46,7 +48,7 @@ function home() {
     const mine = S.tests.filter(t => t.exam === e.id), last = mine.at(-1);
     return `<li data-tone="${e.tone}"><div class="ex-n"><h3><a href="#/test/${e.id}">${esc(e.name)}</a></h3><p>${esc(e.line)}</p></div><dl><div><dt>Time</dt><dd>${e.own ? '1 to 15 min' : `${e.mins} min`}</dd></div><div><dt>Passage</dt><dd>${e.own ? 'You choose' : e.keys ? `${e.keys.toLocaleString('en-IN')} keys` : `${e.words} words`}</dd></div><div><dt>Speed</dt><dd>${e.own ? 'You choose' : `${e.wpm} wpm`}</dd></div></dl>${last ? `<p class="ex-l">Last: ${esc(last.head)}</p>` : ''}</li>`;
   }).join('')}</ul></section>
-<section class="sect duo"><div><h2>New to typing?</h2><p class="mute">Fifteen short lessons take you from the F and J keys to full office sentences without looking down.</p><a class="btn line" href="#/learn">${Object.keys(S.lessons).length ? 'Continue the lessons' : 'Start lesson 1'}</a></div>
+<section class="sect duo"><div><h2>New to typing?</h2><p class="mute">Fifteen short lessons take you from the F and J keys to full office sentences without looking down.</p><a class="btn line" href="#/learn">${Object.keys(S.lessons).length ? 'Continue the lessons' : 'Start lesson 1'}</a> <a class="btn line" href="#/watch">Watch the fingers</a></div>
 <div><h2>Practise like the exam</h2><p class="mute">The real test is on a computer keyboard in MS Word. Build your speed on a computer. A phone is fine for reading the rules, or for typing with a keyboard connected to it.</p></div></section>
 ${APP ? '' : `<section class="sect" id="get"><h2>Get the app</h2><p class="mute">It works without internet, and your results stay on your device.</p><div class="getapp"><div><h3>Windows, Mac or Chromebook</h3><p>Best for real practice. It opens in its own window like any other program.</p><button class="btn" id="install" hidden>Install on this computer</button><p class="small" id="howto">Open this page in Chrome or Edge, then choose the install icon at the right end of the address bar.</p></div>
 <div><h3>Android phone or tablet</h3><p>For phones and tablets with Android 7 or newer.</p><a class="btn line" href="app/study-chakra-typing.apk" download>Download the Android app</a><p class="small">Open the downloaded file. Android will ask you to allow installing from your browser, because the app is not on the Play Store.</p></div></div></section>`}</div>`;
@@ -171,14 +173,20 @@ ${t.pace?.length > 1 ? `<section><h2>Words in each minute</h2>${paceChart(t.pace
 // ---------- lessons and drills ----------
 function learn() {
   const next = LESSONS.find(l => !(S.lessons[l.id]?.acc >= 95));
-  app.innerHTML = `<div class="wrap"><div class="page-head"><h1>Learn to type without looking</h1><p>Do the lessons in order. Move on when you reach 95% correct, and do not worry about speed until lesson 13.</p></div>${next ? `<p><a class="btn" href="#/lesson/${next.id}">${next.id === 1 ? 'Start lesson 1' : `Go to lesson ${next.id}`}</a></p>` : ''}
+  app.innerHTML = `<div class="wrap"><div class="page-head"><h1>Learn to type without looking</h1><p>Do the lessons in order. Move on when you reach 95% correct, and do not worry about speed until lesson 13.</p></div><p class="row">${next ? `<a class="btn" href="#/lesson/${next.id}">${next.id === 1 ? 'Start lesson 1' : `Go to lesson ${next.id}`}</a>` : ''}<a class="btn line" href="#/watch">Watch how the fingers move</a></p>
 <ol class="lessons">${LESSONS.map(l => { const d = S.lessons[l.id]; return `<li${d?.acc >= 95 ? ' class="done"' : ''}><a href="#/lesson/${l.id}"><span class="ln">${l.id}</span><span><b>${esc(l.name)}</b><small>${d ? `Best: ${d.wpm} words a minute, ${d.acc}% correct` : esc(l.tip)}</small></span></a></li>`; }).join('')}</ol></div>`;
 }
-function practice({ title, intro, text, back, onDone }) {
-  app.innerHTML = `<div class="wrap lesson"><div class="page-head"><h1>${esc(title)}</h1><p>${esc(intro)}</p></div><div class="sheet" id="lt"></div><p class="hintline" id="hl" aria-live="off"></p>${keyboard()}<div id="res" role="status"></div></div>`;
+function practice({ title, intro, text, back, onDone, less }) {
+  app.innerHTML = `<div class="wrap lesson"><div class="page-head"><h1>${esc(title)}</h1><p>${esc(intro)}</p></div><div class="sheet" id="lt"></div><p class="hintline" id="hl" aria-live="off"></p><div class="row hand-c"><button class="btn line sm" id="demo-go">Show me first</button><label class="check" style="margin:0"><input type="checkbox" id="hon" ${P.hands === false ? '' : 'checked'}><span>Show the hands</span></label></div>${keyboard()}<div id="res" role="status"></div></div>`;
+  const kb = $('.kb'), hand = hands(kb), hint = $('#hl'), b = $('#demo-go'); hand.show(P.hands !== false); let halt = null, l;
+  const quit = () => { if (!halt) return; halt(); halt = null; b.textContent = 'Show me first'; l.point(); };
+  $('#hon').onchange = e => { P.hands = e.target.checked; store.save(); hand.show(P.hands); l.input.focus({ preventScroll: true }); };
+  // The hands type the new keys once. The first key the student presses ends it.
+  b.onclick = () => { if (halt) { quit(); return l.input.focus({ preventScroll: true }); } b.textContent = 'Stop'; halt = auto(sample(less, words), { kb, hand, hint, every: 700, done() { halt = null; b.textContent = 'Show me first'; l.point(); } }); l.input.focus({ preventScroll: true }); };
+  let words = '';
   const go = () => {
-    $('#res').innerHTML = '';
-    const l = live($('#lt'), text(), { kb: $('.kb'), hint: $('#hl'), done(r) { store.addKeys(r.keys); $('#res').innerHTML = `<div class="done-box"><p><b>${r.wpm} words a minute, ${r.acc}% correct</b></p>${onDone(r)}<div class="row"><button class="btn line" id="re">Do it again</button>${back}</div></div>`; store.save(); $('#re').onclick = go; ($('#res a.btn') || $('#re')).focus(); } });
+    halt?.(); halt = null; b.textContent = 'Show me first'; $('#res').innerHTML = ''; words = text();
+    l = live($('#lt'), words, { kb, hand, hint, start: quit, done(r) { store.addKeys(r.keys); $('#res').innerHTML = `<div class="done-box"><p><b>${r.wpm} words a minute, ${r.acc}% correct</b></p>${onDone(r)}<div class="row"><button class="btn line" id="re">Do it again</button>${back}</div></div>`; store.save(); $('#re').onclick = go; ($('#res a.btn') || $('#re')).focus(); } });
     l.input.focus({ preventScroll: true });
   };
   go();
@@ -187,7 +195,7 @@ function lesson(id) {
   const l = LESSONS.find(x => x.id === +id); if (!l) return missing();
   const nx = LESSONS.find(x => x.id === l.id + 1);
   practice({
-    title: `Lesson ${l.id}: ${l.name}`, intro: l.tip, text: () => lessonText(l), back: '<a href="#/learn">All lessons</a>',
+    title: `Lesson ${l.id}: ${l.name}`, intro: l.tip, text: () => lessonText(l), back: '<a href="#/learn">All lessons</a>', less: l,
     onDone(r) { const o = S.lessons[l.id]; if (!o || (r.acc >= 95) > (o.acc >= 95) || (r.acc >= 95) === (o.acc >= 95) && r.wpm > o.wpm) S.lessons[l.id] = { wpm: r.wpm, acc: r.acc }; return r.acc >= 95 ? `<p>Good. ${nx ? `You are ready for the next lesson.` : 'You have finished the lessons. Take a full test now.'}</p><p>${nx ? `<a class="btn" href="#/lesson/${nx.id}">Lesson ${nx.id}: ${esc(nx.name)}</a>` : '<a class="btn" href="#/">Choose a test</a>'}</p>` : '<p>Slow down a little and aim for 95% before you move on.</p>'; }
   });
 }
@@ -228,7 +236,7 @@ function rules() {
 function missing() { app.innerHTML = `<div class="wrap"><div class="empty"><b>This page is not here</b>The link may be old, or the result may have been deleted.<br><a class="btn" href="#/">Go to the typing tests</a></div></div>`; }
 
 // ---------- pages ----------
-const TITLES = { '': 'Typing test for OSSC JEA, SSC and RRB', test: 'Set up your test', run: 'Test', result: 'Result', learn: 'Learn to type', lesson: 'Lesson', drill: 'Drill', progress: 'My progress', rules: 'Typing test rules' };
+const TITLES = { '': 'Typing test for OSSC JEA, SSC and RRB', test: 'Set up your test', run: 'Test', result: 'Result', learn: 'Learn to type', watch: 'How your fingers should move', lesson: 'Lesson', drill: 'Drill', progress: 'My progress', rules: 'Typing test rules' };
 let here = '', asking = false;
 async function route() {
   if (now?.busy && location.hash !== '#/run') {
@@ -240,12 +248,12 @@ async function route() {
     now.stop(); now = null; job = null; location.hash = to || '#/'; return;
   }
   if (location.hash === here && here === '#/run') return;
-  here = location.hash; now?.stop(); now = null; demo = null; document.body.classList.remove('running');
+  here = location.hash; now?.stop(); now = null; demo = null; leaveWatch(); document.body.classList.remove('running');
   const [path, query] = location.hash.replace(/^#\/?/, '').split('?'), [page = '', id] = path.split('/'), q = new URLSearchParams(query);
   document.body.dataset.page = page || 'home'; document.title = `${TITLES[page] || TITLES['']} | Study Chakra`;
-  const tab = { '': '', test: '', result: '', lesson: 'learn', drill: 'learn' }[page] ?? page;
+  const tab = { '': '', test: '', result: '', lesson: 'learn', watch: 'learn', drill: 'learn' }[page] ?? page;
   $$('[data-tab]').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  ({ '': home, test: () => setup(id, q), run, result: () => result(id), learn, lesson: () => lesson(id), drill: () => drill(q), progress, rules }[page] || missing)();
+  ({ '': home, test: () => setup(id, q), run, result: () => result(id), learn, watch: () => watch(app, P, store.save), lesson: () => lesson(id), drill: () => drill(q), progress, rules }[page] || missing)();
   if (page !== 'run') scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
