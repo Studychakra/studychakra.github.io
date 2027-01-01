@@ -6,9 +6,9 @@ import { hearOn } from './english-mic.js';
 import { prepare, voice } from './english-voice.js';
 import { check } from './english-check.js';
 import { normal, PASS } from './english-core.js';
-import { partner, spoken, shown, sayAsked, grave } from './english-partner.js';
+import { partner, spoken, shown, sayAsked, grave, nameIn, named } from './english-partner.js';
 import * as A from './english-any.js';
-import { dial, wait } from './english-phone.js';
+import { dial, wait, keyboard } from './english-phone.js';
 import { e, T, mean, mark, ic, star, save, speakOn, frame, go, left, progress, live, confetti, voiceBox } from './english-ui.js';
 
 const BACK = url('english.html', { do: 'talk' }), F = T.free, FOR_STAR = 6, TEN = 10;
@@ -33,7 +33,7 @@ function begin() {
     // x: what "take" made of the learner's words, text: these words. Gives what the partner says.
     answer(x, text) {
       all++; if (x.found) { if (!x.found.length) right++; store.recordAnswer({ correct: !x.found.length }); } if (x.was) keep.push(x);
-      const r = x.asked ? friend.saying([x.asked, '', '']) : friend.answer(x.grave || x.en, text); e.friend = friend.memory(); save(); return r;
+      const r = x.asked ? friend.saying([x.asked, '', '']) : friend.answer(x.grave || x.en, x.found ? text : undefined); e.friend = friend.memory(); save(); return r;
     },
     // The recordings of the topic are fetched as soon as the talk comes to it
     ready() { if (friend.topic !== near) { near = friend.topic; prepare(`free-${near}`); } }
@@ -42,11 +42,11 @@ function begin() {
 const nice = s => { const t = s.trim(); return t && t[0].toUpperCase() + t.slice(1); };
 // What the learner wrote or said, in right English: { en, was: the own words when they differ, found: mistakes of an English sentence, asked: the English of a word that the learner asks for }.
 // null: there is no English now. "at" is the place for messages. Somebody in great need gets the answer at once, in whatever language it was said.
-async function take(text, at) {
+async function take(text, at, friend) {
   const g = grave(text); if (g) return { en: text, was: '', grave: g };
   const w = sayAsked(text); if (w && A.foreign(w)) { const x = await A.english(w, at); return x && { en: `How do you say “${w}” in English?`, was: '', asked: x.en }; }
   if (A.foreign(text)) { const x = await A.english(text, at); return x && { en: x.en, was: text }; }
-  const en = check(text, true).fixed || nice(text); return { en, was: normal(en).join() === normal(text).join() ? '' : text, found: check(text).found };      // small letters and missing full stops are no mistakes in a talk
+  const s = check(text, true).fixed || nice(text), en = named(s, nameIn(s, friend.naming) || friend.facts.name); return { en, was: normal(en).join() === normal(text).join() ? '' : text, found: check(text).found };      // small letters and missing full stops are no mistakes in a talk
 }
 // A line of the partner: [what is shown, its meaning, what is read aloud]
 const line = (x, friend) => { const she = voice().who !== 'm', n = friend.facts.name; return [shown(x[0], n, she), shown(mean(x[1], x[2]), n, she), spoken(x[0])]; };
@@ -78,7 +78,7 @@ function chat(topic) {
   }
   const mine = x => add('me', `<button type="button" data-say="${esc(x.en)}"><span lang="en">${esc(x.en)}</span>${x.was ? `<small>${x.found ? `<s>${esc(x.was)}</s>` : esc(x.was)}</small>` : ''}${canSay ? ic('say') : ''}</button>${x.found?.length ? `<details><summary>${F.fix(x.found.length)}${icon('chev', 'chev')}</summary>${reasons(x.found)}</details>` : ''}`);
   async function send(text) {
-    const my = ++run; hush(); more(); const x = await take(text, note); if (!x || !here.isConnected || my !== run) return;
+    const my = ++run; hush(); more(); const x = await take(text, note, friend); if (!x || !here.isConnected || my !== run) return;
     const b = mine(x), r = t.answer(x, text); down(); if (x.was) { chime(x.found ? 'wrong' : 'right'); await speakOn(b, x.en); if (my !== run || !here.isConnected) return; } tell(r, my);
   }
   $('form', here).onsubmit = ev => { ev.preventDefault(); const s = box.value.trim(); if (s) { box.value = ''; send(s); } };
@@ -87,6 +87,7 @@ function chat(topic) {
   toggle('ideas', () => `<h3>${F.ideasT}</h3>${ideas(friend)}`); toggle('topic', () => chips(friend.topic));
   $('#more').onclick = ev => { const k = ev.target.closest('[data-topic]')?.dataset.topic; if (!k) return; const my = ++run; more(); mine({ en: wish(k), was: '' }); tell(friend.choose(k), my); };
   $('#end').onclick = () => { run++; end(t); };
+  keyboard(here, down);
   tell(friend.start(topic), ++run);
 }
 
@@ -105,7 +106,7 @@ async function call(topic) {
     const h = await l.hear(!!see); see = ''; if (!l.on) return;
     if (h.see) { see = h.see; continue; } if (h.topic) { l.you(`<p class="en-did"><span lang="en">${esc(wish(h.topic))}</span></p>`); r = friend.choose(h.topic); continue; }
     if (!h.heard) { r = friend.nudge(); see = 'ideas'; continue; }
-    l.you('<div id="wait"></div>'); const x = await take(h.heard[0], $('#wait')); if (!l.on) return; if (!x) continue;
+    l.you('<div id="wait"></div>'); const x = await take(h.heard[0], $('#wait'), friend); if (!l.on) return; if (!x) continue;
     l.you(`<p class="en-did">${x.found?.length ? '' : ic('ok')}<span lang="en">${esc(x.en)}</span></p>${x.was ? `<small>${x.found ? `<s>${esc(x.was)}</s>` : esc(x.was)}</small>` : ''}`);
     r = t.answer(x, h.heard[0]); if (x.was) { await l.speak(x.en); if (!l.on) return; } else { chime('right'); await wait(500); }
   }

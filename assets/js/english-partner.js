@@ -18,13 +18,15 @@ function rule(p) {
 export const fits = (pattern, words) => { const r = rule(pattern), t = ` ${words} `; return r.yes.test(t) && !(r.no && r.no.test(t)); };
 
 // ---------- small things that it picks up ----------
-const NONAME = new Set('a an the am is are was i you he she it we they my your not no yes good fine well okay ok happy sad tired from in at on very student teacher farmer engineer doctor boy girl man woman hello hi hey name what why how who where here there ready busy sorry thank thanks and but so just also studying preparing working going coming living learning reading doing single married hungry thirsty sick ill new old'.split(' '));
+const NONAME = new Set('a an the am is are was i you he she it we they my your not no yes good fine well okay ok happy sad tired from in at on very student teacher farmer engineer doctor boy girl man woman hello hi hey name what why how who where here there ready busy sorry thank thanks and but so just also studying preparing working going coming living learning reading doing single married hungry thirsty sick ill new old tomorrow today tonight later now soon again back when if while every on for with of to in his her our their its because only really all known written secret common same different difficult easy long short simple called speaking sir madam'.split(' '));
 const big = w => w[0].toUpperCase() + w.slice(1).toLowerCase();
 // "My name is ravi kumar" or only "Ravi" as an answer to the question for the name
 export function nameIn(text, asked) {
-  const t = String(text).replace(/[^\p{L}\p{M}\s.'’-]/gu, ' ').replace(/\s+/g, ' ').trim(), m = /\b(?:my (?:good |full |nick ?)?name(?: is|'s|’s)?|i am called|(?:people|friends|they|you can|please) call me|call me|myself|this is)\s+(.+)$/i.exec(t) || (asked ? /^(?:i am|i'm|i’m|it is|it's|it’s|im)\s+(.+)$/i.exec(t) || (t.split(' ').length <= 3 ? [t, t] : null) : null); if (!m) return '';
+  const t = String(text).replace(/[^\p{L}\p{M}\s.'’-]/gu, ' ').replace(/\s+/g, ' ').trim(), m = /\bmy (?:good |full |nick ?)?name(?: is|'s|’s)?\s+(.+)$/i.exec(t) || /^(?:hello |hi )?(?:i am called|(?:(?:people|friends|they|everybody|you can|please) )?call me|myself)\s+(.+)$/i.exec(t) || (asked ? /^(?:hello |hi |sir |yes )*(?:i am|i'm|i’m|it is|it's|it’s|im|this is)\s+(.+)$/i.exec(t) || (t.split(' ').length <= 3 ? [t, t] : null) : null); if (!m) return '';
   const w = []; for (const x of m[1].split(' ')) { const k = x.replace(/[.'’-]/g, ''); if (!/^\p{L}[\p{L}\p{M}]*$/u.test(k) || k.length < 2 || NONAME.has(k.toLowerCase()) || w.length === 2) break; w.push(k); } return w.map(big).join(' ');
 }
+// The learner's name begins with a capital letter wherever it stands
+export const named = (text, name) => name.split(' ').filter(Boolean).reduce((t, w) => t.replace(new RegExp(`(^|[^\\p{L}])${w}(?!\\p{L})`, 'giu'), (_, a) => a + w), text);
 const ONES = 'zero one two three four five six seven eight nine ten eleven twelve'.split(' '), HOURS = h => ONES[h % 12 || 12];
 const DAYS = [['Sunday', 'ରବିବାର', 'रविवार'], ['Monday', 'ସୋମବାର', 'सोमवार'], ['Tuesday', 'ମଙ୍ଗଳବାର', 'मंगलवार'], ['Wednesday', 'ବୁଧବାର', 'बुधवार'], ['Thursday', 'ଗୁରୁବାର', 'गुरुवार'], ['Friday', 'ଶୁକ୍ରବାର', 'शुक्रवार'], ['Saturday', 'ଶନିବାର', 'शनिवार']];
 const MONTHS = [['January', 'ଜାନୁଆରୀ', 'जनवरी'], ['February', 'ଫେବୃଆରୀ', 'फ़रवरी'], ['March', 'ମାର୍ଚ୍ଚ', 'मार्च'], ['April', 'ଏପ୍ରିଲ', 'अप्रैल'], ['May', 'ମଇ', 'मई'], ['June', 'ଜୁନ', 'जून'], ['July', 'ଜୁଲାଇ', 'जुलाई'], ['August', 'ଅଗଷ୍ଟ', 'अगस्त'], ['September', 'ସେପ୍ଟେମ୍ବର', 'सितंबर'], ['October', 'ଅକ୍ଟୋବର', 'अक्टूबर'], ['November', 'ନଭେମ୍ବର', 'नवंबर'], ['December', 'ଡିସେମ୍ବର', 'दिसंबर']];
@@ -157,7 +159,7 @@ export function partner(data, { past = {}, rest = Math.random, now = () => new D
 
   const say = (l, x = {}) => { if (!x.again) last = l; return { l, ideas: hint, again: !!x.again, slow: !!x.slow, over }; };
   return {
-    facts, get over() { return over; }, get topic() { return topic?.id || ''; },
+    facts, get over() { return over; }, get naming() { return wait?.key === 'hello 0' || !!wait?.name; }, get topic() { return topic?.id || ''; },
     // What the learner could say now: answers to the question, and what always helps
     ideas: () => wait?.i || [], helps: data.L.idea.map(a => a.l[0]),
     // What is kept on this phone for the next talk
@@ -168,9 +170,9 @@ export function partner(data, { past = {}, rest = Math.random, now = () => new D
     nudge: () => ({ ...say(last), l: [...line('there'), ...(wait ? [wait.q] : [])] }),
     // The learner asked for the English of a word: en is the answer of the translator
     saying(en) { hint = false; return say([...line('insay'), en, ...(wait ? [wait.q] : [])]); },
-    // en: what the learner said, in right English. was: the learner's own words. Gives { l: lines to say, ideas: show what one could say, again: said once more, slow, over }
+    // en: what the learner said, in right English. was: the learner's own English words. Gives { l: lines to say, ideas: show what one could say, again: said once more, slow, over }
     answer(en, was = en) {
-      hint = false; en = String(en).trim(); const naming = wait?.key === 'hello 0' || !!wait?.name, name = nameIn(was, naming) || nameIn(en, naming); if (name) facts.name = name;
+      hint = false; en = String(en).trim(); const naming = this.naming, name = nameIn(was, naming) || nameIn(en, naming); if (name) facts.name = name;
       const word = wordAsked(en); if (word) { const m = mean(word.toLowerCase()); return say([...line(m ? 'mean' : 'nomean'), ...(m ? [[`${big(word)}.`, ...m]] : []), ...(wait ? [wait.q] : [])]); }
       let tail = []; const hi = GREET.exec(en), and = ANDYOU.exec(en); if (and && and.index) { en = en.slice(0, and.index); tail = [`${and[1]}?`]; } if (hi) en = `${hi[1]}. ${en.slice(hi[0].length)}`;
       const list = [...(en.match(/[^.?!]+[.?!]*/g) || []), ...tail].map(x => ({ en: x.trim(), w: normal(x).join(' ') })).filter(x => x.w); if (!list.length) return say(line('lost'));

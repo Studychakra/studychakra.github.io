@@ -1,7 +1,15 @@
 const say = list => { const t = list.map(x => x.raw + x.end).join(' ').replace(/\bi\b(?!')/g, 'I'); return t ? t[0].toUpperCase() + t.slice(1) : ''; };
 
 // Names that always start with a capital letter
-const PROPER = set('ravi sita gita gopal anil rina mina kabita sunita rahul bikash amit hari raju odisha orissa odia puri cuttack bhubaneswar konark rourkela sambalpur berhampur balasore bhadrak jajpur keonjhar jamshedpur kolkata delhi mumbai chennai hyderabad bangalore india indian english hindi mahanadi monday tuesday wednesday thursday friday saturday sunday january february april june july august september october november december i');
+const PROPER = set('ravi sita gita gopal anil rina mina kabita sunita rahul bikash amit hari raju odisha orissa odia puri cuttack bhubaneswar konark rourkela sambalpur berhampur balasore bhadrak jajpur keonjhar jamshedpur kolkata delhi mumbai chennai hyderabad bangalore india indian english hindi mahanadi monday tuesday wednesday thursday friday saturday sunday january february april june july august september october november december i angul balangir bolangir bargarh boudh deogarh dhenkanal gajapati ganjam jagatsinghpur jharsuguda kalahandi kandhamal kendrapara kendujhar khordha khurda koraput malkangiri mayurbhanj nabarangpur nayagarh nuapada rayagada sonepur sundargarh baripada bhawanipatna jeypore brahmapur talcher paradip gopalpur chandipur nandankanan chilika hirakud dhauli ranchi raipur patna lucknow surat ahmedabad pune jaipur agra varanasi goa kerala bihar jharkhand gujarat assam punjab haryana rajasthan telangana karnataka bengal nepal bangladesh pakistan china japan america canada australia london england europe asia africa russia german french chinese sanskrit bengali telugu tamil diwali holi dussehra christmas eid dhoni kohli sachin youtube google facebook whatsapp instagram');
+// Words of capital letters only. And what follows "my name is" is a name, when it is no word that everybody knows.
+const ALLCAPS = set('ssc ossc osssc opsc upsc rrb ntpc iti tv usa uk mla ias ips sbi je ae gk pdf sms atm'), AT_HOME = set('papa mummy mom dad daddy mama'), SMALLWORD = /^(very|so|too|not|now|also|and|but|or|what|my|your|his|her|our|their|in|on|at|of|for|with|here|there|known|unknown|secret|same|like|just|really|always|never|only|quite|more|most|from|after|because|that|this|it|he|she|they|we|you|no|yes)$|(ing|ed|ful|ous|able|ible|ant|ent)$/;
+const everyday = w => !!NOUN[w] || !!VERB[w] || ADJ.has(w) || HELP.has(w) || C.prep.has(w) || DET.has(w) || SMALLWORD.test(w);
+// How a word is written that always has a capital letter, otherwise nothing
+function capital(t, i) {
+  const x = t[i], w = x.w.replace(/'s$/, ''), b = k => t[i - k] && !t[i - k].end ? t[i - k].w : ''; if (/^(youtube|whatsapp)$/.test(w)) return (w[0] === 'y' ? 'YouTube' : 'WhatsApp') + x.raw.slice(w.length); if (ALLCAPS.has(w)) return w.toUpperCase() + x.raw.slice(w.length).toLowerCase(); if (PROPER.has(w) || NAMES.has(w) && !AT_HOME.has(w)) return big(x.raw);
+  return w.length > 2 && /^[a-z]+$/i.test(w) && !everyday(w) && (b(1) === 'is' && (b(2) === 'name' || b(3) === 'of' && b(4) === 'name' || b(4) === 'of' && b(5) === 'name') || b(2) === 'is' && b(3) === 'name' && !everyday(b(1))) ? big(x.raw) : '';
+}
 const ASKS = /^(what|where|why|how|when|who|whose|which) (is|are|was|were|do|does|did|can|will|have|has|should|much|many|old|long|far) |^(do|does|did|is|are|was|were|can|could|will|would|have|has|shall|should|may) (i|you|he|she|it|we|they|my|your|his|her|our|their|the|this|that|there|these|those|any|ravi|sita) /;
 
 // ---------- sentences without a mark between them ----------
@@ -46,7 +54,7 @@ const APOS = { cant: 'can\'t', dont: 'don\'t', didnt: 'didn\'t', doesnt: 'doesn\
 const big = x => x[0].toUpperCase() + x.slice(1);
 
 // Commas and full stops in small talk that everybody leaves out: put in without counting them as mistakes
-const SMALL = [[/^(\s*(?:hello|hi|hey|namaste|good (?:morning|afternoon|evening))(?: (?:sir|madam|friend|dear|there))?) +(?=(?:how|what|where|when|why|who|which|is|are|am|do|does|did|can|could|will|would|may|my|i|i'm|nice|please)\b)/i, '$1, '], [/^(\s*(?:hello|hi|hey) (?!there|sir)[a-z]+) +(?=(?:how|what|where|when|why|who|which) (?:is|are|was|were|do|does|did|can|will|have|has)\b)/i, '$1, '], [/^(\s*(?:yes|no)) +(?=(?:i|i'm|we|he|she|it|they|you|my|sir|madam|there|this|that|thank|thanks|(?:do|does|did|can|could|will|would|are|is|have|has) (?:you|he|she|it|they|we|i|this|that|there))\b)/i, '$1, '],
+const SMALL = [[/^(\s*(?:hello|hi|hey|namaste|good (?:morning|afternoon|evening))(?: (?:sir|madam|friend|dear|there))?) +(?=(?:how|what|where|when|why|who|which|is|are|am|do|does|did|can|could|will|would|may|my|i|i'm|nice|please)\b)/i, '$1, '], [/^(\s*(?:hello|hi|hey) (?!there|sir)[a-z]+) +(?=(?:how|what|where|when|why|who|which) (?:is|are|was|were|do|does|did|can|will|have|has)\b)/i, '$1, '], [/^(\s*yes) +(?!(?:or|and|but|sir|madam|please)\b)(?=[a-z])/i, '$1, '], [/^(\s*(?:yes|no)) +(?=(?:i|i'm|we|he|she|it|they|you|my|sir|madam|there|this|that|thank|thanks|very|not|never|because|(?:do|does|did|can|could|will|would|are|is|have|has) (?:you|he|she|it|they|we|i|this|that|there))\b)/i, '$1, '],
   [/\b(how are you|how do you do) +(?=(?:my|i|i'm|what|where|myself)\b)/i, '$1? '],[/\b(fine|good|well|great|okay|ok) +(thank you|thanks)\b/gi, '$1, $2'], [/\b(thank you|thanks|fine|good|well|okay|great) *,? +((?:and |and what about |what about |how about )(?:you|yours))\s*[.?!]*\s*$/i, '$1. $2?']];
 // { fixed, found: [{ from, to, or, hi }] }. Capital letters and marks are looked at only when the sentence was typed.
 export function check(text, typed = false) {
@@ -57,9 +65,9 @@ export function check(text, typed = false) {
   parted.forEach(z => { const last = tokens[z - 1], own = tokens.slice(Math.max(a, tokens.slice(0, z - 1).findLastIndex(t => /[.?!]/.test(t.end)) + 1), z), want = asking(own) ? '?' : '.'; last.was = last.end; if (z < tokens.length || typed && (!last.end || want === '?' && last.end === '.')) last.end = want; a = z; });
   if (typed) {
     if (starts.length) note('mark', starts.map(i => `${tokens[i - 1].raw} ${tokens[i].raw}`).join(', '), starts.map(i => `${tokens[i - 1].raw}${tokens[i - 1].end} ${big(tokens[i].raw)}`).join(', '));
-    const caps = tokens.filter((t, i) => (i === 0 || /[.?!]/.test(tokens[i - 1].end) && !starts.includes(i) || PROPER.has(t.w.replace(/'s$/, ''))) && /^[a-z]/.test(t.raw)).map(t => t.raw); if (caps.length) note('cap', [...new Set(caps)].join(', '), [...new Set(caps.map(big))].join(', '));
+    const caps = tokens.map((t, i) => [t.raw, capital(tokens, i) || (i === 0 || /[.?!]/.test(tokens[i - 1].end) && !starts.includes(i) ? big(t.raw) : t.raw)]).filter(([x, y]) => x !== y && /^[a-z]/.test(x)); if (caps.length) note('cap', [...new Set(caps.map(x => x[0]))].join(', '), [...new Set(caps.map(x => x[1]))].join(', '));
   }
-  for (const t of tokens) if (PROPER.has(t.w.replace(/'s$/, ''))) t.raw = big(t.raw);
+  tokens.forEach((t, i) => { t.raw = capital(tokens, i) || t.raw; });
   for (let n = 0; n < 16; n++) {
     const h = pairs(tokens) || far(tokens) || orderHit(tokens) || whenHit(tokens) || hit(tokens) || whoHit(tokens); if (!h || found.some(f => f.rule === h.rule && f.to === h.text && f.from === tokens.slice(h.i, h.e).map(o => o.raw).join(' '))) break;
     const old = tokens.slice(h.i, h.e), put = h.text.split(' ').map((w, k) => { const same = old.find(o => o.w === w); return { raw: same ? same.raw : shape(old[k]?.raw || '', w), w: w.toLowerCase(), end: '' }; });

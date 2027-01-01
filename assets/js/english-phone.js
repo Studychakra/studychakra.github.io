@@ -6,6 +6,12 @@ import { ready, cause, help } from './english-mic.js';
 import { speakBox, spokenIn } from './english-any.js';
 import { main, T, ic } from './english-ui.js';
 
+// The open keyboard of a phone leaves little room: then "el" has the class "typing" and hides what is not needed. Chrome moves the page above the keyboard.
+export function keyboard(el, then = () => { }) {
+  const vv = window.visualViewport, meta = document.querySelector('meta[name=viewport]'); if (meta && !/widget/.test(meta.content)) meta.content += ', interactive-widget=resizes-content'; if (!vv) return; let tall = 0, wide = 0;
+  const room = () => { if (!el.isConnected) return vv.removeEventListener('resize', room); if (vv.width !== wide) { wide = vv.width; tall = 0; } tall = Math.max(tall, vv.height); const typing = vv.height < tall - 140; if (typing !== el.classList.contains('typing')) { el.classList.toggle('typing', typing); if (typing) then(); } };
+  room(); vv.addEventListener('resize', room);
+}
 export const wait = ms => new Promise(r => setTimeout(r, ms));
 // Call it in the touch itself, so that the browser may ask for the microphone now. more: the buttons of a talk above the microphone. leave: what follows when the learner hangs up.
 export async function dial({ title, more = '', leave }) {
@@ -16,7 +22,7 @@ export async function dial({ title, more = '', leave }) {
 <div class="en-pad"><form class="en-type" id="type" hidden><input placeholder="${T.type}" aria-label="${T.type}" autocomplete="off" autocapitalize="sentences" spellcheck="false" maxlength="300"><button class="icon-btn" aria-label="${T.send}">${ic('send')}</button></form><p class="en-mt" id="mt" role="status"></p>${speakBox('en')}${more}
 <footer><button type="button" class="en-side" id="pen" aria-expanded="false" aria-controls="type">${ic('pen')}<span>${T.typeIt}</span></button><button type="button" class="en-mic" id="mic">${ic('mic')}<span class="sr">${T.mic}</span></button><button type="button" class="en-side hang" id="hang">${ic('hang')}<span>${T.hang}</span></button></footer></div></section>`;
   const mic = $('#mic'), box = $('#type'), you = h => { $('#you').innerHTML = h; }, set = (k, t = '') => { $('.en-call').dataset.now = k; mic.classList.toggle('on', k === 'you'); $('#mt').textContent = t; };
-  const clock = setInterval(() => { if (!on || !mic.isConnected) return clearInterval(clock); const t = Math.floor((Date.now() - since) / 1000); if (t > 1) $('#time').textContent = `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; }, 500);
+  keyboard($('.en-pad')); const clock = setInterval(() => { if (!on || !mic.isConnected) return clearInterval(clock); const t = Math.floor((Date.now() - since) / 1000); if (t > 1) $('#time').textContent = `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; }, 500);
   const over = fn => { if (!on) return; on = false; clearInterval(clock); hush(); stop(); document.body.classList.remove('calling'); fn(); };
   const pen = open => { box.hidden = !open; $('#pen').setAttribute('aria-expanded', open); };
   const put = r => { if (take) take(r); else { early = r; act?.(); } };
