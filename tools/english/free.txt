@@ -76,6 +76,9 @@ L insay | In English we say it like this. | ଇଂରାଜୀରେ ଏହା�
 L clock | Let me look at the clock. | ମୁଁ ଘଣ୍ଟା ଦେଖେ। | मैं घड़ी देखत[ा/ी] हूँ।
 L known | Of course I know your name!{ You are name.} | ମୁଁ ନିଶ୍ଚୟ ତୁମର ନାମ ଜାଣେ!{ ତୁମେ name।} | मैं तुम्हारा नाम ज़रूर जानत[ा/ी] हूँ!{ तुम name हो।}
 L noname | Not yet. What is your name? | ଏପର୍ଯ୍ୟନ୍ତ ନୁହେଁ। ତୁମର ନାମ କ’ଣ? | अभी नहीं। तुम्हारा नाम क्या है?
+L idea | I do not know. | ମୁଁ ଜାଣେ ନାହିଁ। | मुझे नहीं पता।
+& | Please say it again slowly. | ଦୟାକରି ଆଉ ଥରେ ଧୀରେ କୁହ। | कृपया फिर से धीरे बोलो।
+& | Let us talk about something else. | ଚାଲ ଅନ୍ୟ କିଛି ବିଷୟରେ କଥା ହେବା। | चलो किसी और चीज़ के बारे में बात करें।
 L care | I am very sorry that you feel so bad. Please do not stay alone with it. | ତୁମକୁ ଏତେ ଖରାପ ଲାଗୁଛି ଶୁଣି ବହୁତ ଦୁଃଖ ଲାଗିଲା। ଦୟାକରି ଏକା ରୁହ ନାହିଁ। | मुझे बहुत दुख है कि तुम्हें इतना बुरा लग रहा है। कृपया अकेले मत रहो।
 > | Talk to someone you trust today. In India you can call one four four one six at any time. It is free. | ଆଜି ହିଁ ବିଶ୍ୱାସ ଥିବା କାହା ସହ କଥା ହୁଅ। ଭାରତରେ ଯେକୌଣସି ସମୟରେ 14416 ନମ୍ବରକୁ ଫୋନ୍ କରିପାରିବ। ଏହା ମାଗଣା। | आज ही किसी भरोसेमंद इंसान से बात करो। भारत में किसी भी समय 14416 पर फ़ोन कर सकते हो। यह मुफ़्त है।
 L harm | I am very sorry. That is not right, and it is not your fault. | ମୁଁ ବହୁତ ଦୁଃଖିତ। ଏହା ଠିକ୍ ନୁହେଁ, ଆଉ ଏଥିରେ ତୁମର ଦୋଷ ନାହିଁ। | मुझे बहुत दुख है। यह ठीक नहीं है, और इसमें तुम्हारी ग़लती नहीं है।
@@ -123,7 +126,7 @@ Q do you eat,drink/have you eaten,had/did you eat,have/are you hungry/your favou
 ~ nothing/not | Please eat something soon! | ଦୟାକରି ଶୀଘ୍ର କିଛି ଖାଅ! | कृपया जल्दी कुछ खाओ!
 ~ * | @tasty
 Q do you sleep/when do you sleep,go to bed/are you tired,sleepy | I never sleep. You can talk to me at night, too. | ମୁଁ କେବେ ଶୁଏ ନାହିଁ। ତୁମେ ରାତିରେ ବି ମୋ ସହ କଥା ହୋଇପାରିବ। | मैं कभी सोत[ा/ी] नहीं। तुम रात में भी मुझसे बात कर सकते हो।
-Q your favourite colour/which colour do you/what colour do you | I like blue, like the sea at Puri. What is your favourite colour? | ମୋତେ ନୀଳ ରଙ୍ଗ ଭଲ ଲାଗେ, ପୁରୀ ସମୁଦ୍ର ପରି। ତୁମର ପ୍ରିୟ ରଙ୍ଗ କ’ଣ? | मुझे नीला रंग पसंद है, पुरी के समुद्र जैसा। तुम्हारा पसंदीदा रंग कौन सा है?
+Q your favourite colour,color/which,what colour,color do you | I like blue, like the sea at Puri. What is your favourite colour? | ମୋତେ ନୀଳ ରଙ୍ଗ ଭଲ ଲାଗେ, ପୁରୀ ସମୁଦ୍ର ପରି। ତୁମର ପ୍ରିୟ ରଙ୍ଗ କ’ଣ? | मुझे नीला रंग पसंद है, पुरी के समुद्र जैसा। तुम्हारा पसंदीदा रंग कौन सा है?
 ~ * | That is a beautiful colour! | ଏହା ସୁନ୍ଦର ରଙ୍ଗ! | यह सुंदर रंग है!
 Q your favourite game,sport,player,cricketer,team/do you play/do you like cricket,football,games,sports | I like cricket, but I cannot hold a bat! Which game do you like? | ମୋତେ କ୍ରିକେଟ୍ ଭଲ ଲାଗେ, କିନ୍ତୁ ମୁଁ ବ୍ୟାଟ୍ ଧରିପାରେ ନାହିଁ! ତୁମକୁ କେଉଁ ଖେଳ ଭଲ ଲାଗେ? | मुझे क्रिकेट पसंद है, पर मैं बैट नहीं पकड़ सकत[ा/ी]! तुम्हें कौन सा खेल पसंद है?
 ~ * | That is a great game! | ଏହା ବଢ଼ିଆ ଖେଳ! | यह बढ़िया खेल है!
@@ -164,7 +167,7 @@ M my,our,his,her * died,expired,dead/passed away/is,are no more$/lost my father,
 - My family is with me. | ମୋ ପରିବାର ମୋ ସହ ଅଛି। | मेरा परिवार मेरे साथ है।
 ~ nobody/no one/alone | Please call someone who is close to you today. | ଦୟାକରି ଆଜି ନିଜର କାହାକୁ ଫୋନ୍ କର। | कृपया आज अपने किसी क़रीबी को फ़ोन करो।
 ~ * | That is good. Stay close to each other. | ଭଲ କଥା। ପରସ୍ପର ପାଖରେ ରୁହ। | अच्छी बात है। एक-दूसरे के पास रहो।
-M accident/operation/broke my,his,her/is,are,was * in hospital/in the hospital/injured/badly hurt | Oh no! I hope everything will be fine soon. What did the doctor say? | ହେ ଭଗବାନ! ଆଶା କରେ ଶୀଘ୍ର ସବୁ ଠିକ୍ ହୋଇଯିବ। ଡାକ୍ତର କ’ଣ କହିଲେ? | अरे नहीं! उम्मीद है जल्दी सब ठीक हो जाएगा। डॉक्टर ने क्या कहा?
+M accident/operation/broke my,his,her/is,are,was * in hospital/in the hospital/injured/badly hurt/he,she,they,mother,father,brother,sister,son,daughter,baby,child,friend,wife,husband,uncle,aunt,grandmother,grandfather * fever,ill,sick,unwell | Oh no! I hope everything will be fine soon. What did the doctor say? | ହେ ଭଗବାନ! ଆଶା କରେ ଶୀଘ୍ର ସବୁ ଠିକ୍ ହୋଇଯିବ। ଡାକ୍ତର କ’ଣ କହିଲେ? | अरे नहीं! उम्मीद है जल्दी सब ठीक हो जाएगा। डॉक्टर ने क्या कहा?
 - The doctor said: Take rest for a week. | ଡାକ୍ତର କହିଲେ: ଗୋଟିଏ ସପ୍ତାହ ବିଶ୍ରାମ ନିଅ। | डॉक्टर ने कहा: एक हफ़्ता आराम करो।
 ~ * | Listen to the doctor. Everything will be fine. | ଡାକ୍ତରଙ୍କ କଥା ମାନ। ସବୁ ଠିକ୍ ହୋଇଯିବ। | डॉक्टर की बात मानो। सब ठीक हो जाएगा।
 M fever/ill/sick/headache/stomach ache,pain/pain in/vomiting/have,has * cold,cough/not * well !not ill,sick/not do,did,doing,speak,write,sleep,study | Oh, I am sorry. Did you see a doctor? | ଓଃ, ଶୁଣି ଦୁଃଖ ଲାଗିଲା। ଡାକ୍ତର ଦେଖାଇଲ କି? | ओह, सुनकर दुख हुआ। डॉक्टर को दिखाया?
@@ -199,6 +202,7 @@ M marriage/wedding/getting married/got married/reception/engagement | Weddings a
 - I like the food and the music. | ମୋତେ ଖାଇବା ଓ ଗୀତ ଭଲ ଲାଗେ। | मुझे खाना और संगीत पसंद है।
 ~ food,eat,eating,sweets,biryani | The food is the best part! | ଖାଇବା ହିଁ ସବୁଠାରୁ ଭଲ! | खाना ही सबसे अच्छा हिस्सा है!
 ~ * | @fun
+M i was born | Thank you for telling me. Now I know you better. | କହିଥିବାରୁ ଧନ୍ୟବାଦ। ଏବେ ମୁଁ ତୁମକୁ ଭଲରେ ଜାଣିଲି। | बताने के लिए धन्यवाद। अब मैं तुम्हें बेहतर जानत[ा/ी] हूँ।
 M baby/was born/newborn/have * son,daughter,child,children | Children bring joy into the house. What is the name? | ପିଲାମାନେ ଘରକୁ ଖୁସି ଆଣନ୍ତି। ନାମ କ’ଣ? | बच्चे घर में खुशी लाते हैं। नाम क्या है?
 ~ * | @name
 M fight,fought,quarrel~,argued,scolded,shouted/angry with me | Oh, that does not feel good. Did you talk about it later? | ଓଃ, ଏହା ଭଲ ଲାଗେ ନାହିଁ। ପରେ ଏ ବିଷୟରେ କଥା ହେଲ କି? | ओह, यह अच्छा नहीं लगता। बाद में इस पर बात की?
@@ -376,6 +380,8 @@ M ^i am _? years old/i am * years old | That is a good age to learn something ne
 M i,we am,are eating,cooking,having | Enjoy your meal! What is it? | ଭଲରେ ଖାଅ! କ’ଣ ଅଛି? | मज़े से खाओ! क्या बना है?
 - It is rice with fish curry. | ଭାତ ସହ ମାଛ ତରକାରୀ। | चावल के साथ मछली की करी है।
 ~ * | @tasty
+M i am a,an _? student/i am still a student | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता। | study
+M i am * honest,hardworking,hard-working,punctual,friendly,strong,brave,confident !not,afraid | That is a good way to be! | ଏହା ଭଲ ଗୁଣ! | यह अच्छा गुण है!
 M preparing,prepare,study,studying for * exam,ssc,osssc,ossc,opsc,upsc,railway,bank,banking,police,je,ae,gate,neet,job | You have a clear goal. I like that! | ତୁମର ଲକ୍ଷ୍ୟ ସ୍ପଷ୍ଟ। ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | तुम्हारा लक्ष्य साफ़ है। मुझे यह अच्छा लगा! | exam 1
 M i * work,working in,at,as,for | Work teaches us many things. | କାମ ଆମକୁ ଅନେକ କିଛି ଶିଖାଏ। | काम हमें बहुत कुछ सिखाता है। | work 1
 M i,we am,are studying,reading,learning,preparing | Very good! What are you studying at the moment? | ବହୁତ ଭଲ! ଏବେ କ’ଣ ପଢ଼ୁଛ? | बहुत अच्छा! अभी क्या पढ़ रहे हो?

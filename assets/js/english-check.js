@@ -702,7 +702,7 @@ function orderHit(t) {
   }
   return null;
 }
-const say = list => { const t = list.map(x => x.raw + x.end).join(' '); return t ? t[0].toUpperCase() + t.slice(1).replace(/\bi\b(?!')/g, 'I') : ''; };
+const say = list => { const t = list.map(x => x.raw + x.end).join(' ').replace(/\bi\b(?!')/g, 'I'); return t ? t[0].toUpperCase() + t.slice(1) : ''; };
 
 // Names that always start with a capital letter
 const PROPER = set('ravi sita gita gopal anil rina mina kabita sunita rahul bikash amit hari raju odisha orissa odia puri cuttack bhubaneswar konark rourkela sambalpur berhampur balasore bhadrak jajpur keonjhar jamshedpur kolkata delhi mumbai chennai hyderabad bangalore india indian english hindi mahanadi monday tuesday wednesday thursday friday saturday sunday january february april june july august september october november december i');
@@ -719,10 +719,12 @@ function complete(t, s, v, z) {
   const g = C.have.has(w) || C.mod.has(w) || C.dos.has(w) || C.did.has(w) ? (n === 'not' ? v + 2 : v + 1) : v, y = s[g] || '', V = to(y, '1'); if (g > v && !VERB[y]) return C.have.has(w) && thing(g);
   if (GIVES.has(V)) return thing(g + 1) && (!C.obj.has(s[g + 1]) && s[g + 1] !== 'you' || thing(g + 2)); return thing(g + 1) || (ALONE.has(V) || /^(live|work|study|go|come|sleep|play|walk|run|sit|stand|talk|speak|wait|listen|look|stay|read|write|sing|dance|cook|wake|get|smile|help|pray|swim|travel)$/.test(V)) && (e > g + 1 || z > g + 1);
 }
+// How many words greet or say yes before the sentence: "Hello Ravi, how are you"
+const greeted = t => { const n = /^(hello|hi|hey|namaste|good|ok|okay|thank|thanks|yes|no)$/.test(t[0].w) ? t.slice(0, 4).findIndex(x => x.end === ',') + 1 : 0; return n < t.length ? n : 0; };
 function breaks(t) {
   const s = t.map(x => x.w), out = [];
-  for (const [a, z] of sentences(t)) {
-    const { list, ask } = partsOf(t, s, a, z); let from = a;
+  for (let [a, z] of sentences(t)) {
+    a += greeted(t.slice(a, z)); const { list, ask } = partsOf(t, s, a, z); let from = a;
     for (let i = a + 2; i < z - 1; i++) {
       const b = s[i - 1], w = s[i]; if (t[i - 1].end || i - from < 2 || GOESON.has(b) || C.prep.has(b) || LINKS.test(b) || DET.has(b) && !/^(this|that|all|both|many|some|few|one|two|three|four|five|six|seven|eight|nine|ten)$/.test(b) || HELP.has(b) || TELLS.has(to(b, '1')) && !(kind(b, 'g')) || (C.obj.has(b) || b === 'you') && /^(tell|tells|told|say|said|to|promise|promised|show|showed|remind|reminded|inform|informed|ask|asked|let|make|made|see|saw|hear|heard|watch|watched|help|helps)$/.test(s[i - 2] || '')) continue;
       const part = list.find(c => c.i === i), there = w === 'there' && C.be.has(s[i + 1]); let v = part && part.pro ? part.v : there ? i + 1 : 0, end = part ? part.z : z;
@@ -738,17 +740,22 @@ function breaks(t) {
   return out;
 }
 // Does a sentence ask something? "why you are crying", "who teach you English"
+// "hello how are you", "okay can you come": what stands before a question does not count
+const BEFORE = /^(?:(?:hello|hi|hey|namaste|good morning|good afternoon|good evening|ok|okay|sir|madam|please|thank you|thanks) )+(?=\S+ \S)|^(?:and|but|so|yes|no) (?=(?:what|where|why|how|when|who|which) )/;
 function asking(t) {
-  const s = t.map(x => x.w), line = s.join(' ') + ' '; if (ASKS.test(line) || /^(who|whose|whom) /.test(line)) return true; if (!/^(what|where|why|how|when|which)$/.test(s[0]) || t.slice(0, -1).some(x => x.end)) return false;
+  const n = BEFORE.exec(t.map(x => x.w).join(' ') + ' ')?.[0].split(' ').length - 1 || 0, g = greeted(t); if ((n || g) && Math.max(n, g) < t.length) t = t.slice(Math.max(n, g)); const s = t.map(x => x.w), line = s.join(' ') + ' '; if (ASKS.test(line) || /^(who|whose|whom) /.test(line)) return true; if (!/^(what|where|why|how|when|which)$/.test(s[0]) || t.slice(0, -1).some(x => x.end)) return false;
   const k = s.findIndex((x, i) => i && (C.sub.has(x) || DET.has(x) || NAMES.has(x))); if (k < 1 || k > 3) return false; const { list } = partsOf(t, s, 0, t.length), c = list[0]; if (list.length !== 1 || !c) return false; const rest = s.slice(c.v + 1); return !rest.some((x, i) => i > 0 && (C.be.has(x) || C.mod.has(x)) || kind(x, 's') && !NOUN[x] && !NOUNISH.has(to(x, '1')));
 }
 const APOS = { cant: 'can\'t', dont: 'don\'t', didnt: 'didn\'t', doesnt: 'doesn\'t', isnt: 'isn\'t', arent: 'aren\'t', wasnt: 'wasn\'t', werent: 'weren\'t', havent: 'haven\'t', hasnt: 'hasn\'t', hadnt: 'hadn\'t', couldnt: 'couldn\'t', wouldnt: 'wouldn\'t', shouldnt: 'shouldn\'t', wont: 'won\'t', im: 'I\'m', thats: 'that\'s', whats: 'what\'s', theyre: 'they\'re', youre: 'you\'re' }, APO = new RegExp(`\\b(${Object.keys(APOS).join('|')})\\b(?!')`, 'gi');
 const big = x => x[0].toUpperCase() + x.slice(1);
 
+// Commas and full stops in small talk that everybody leaves out: put in without counting them as mistakes
+const SMALL = [[/^(\s*(?:hello|hi|hey|namaste|good (?:morning|afternoon|evening))(?: (?:sir|madam|friend|dear|there))?) +(?=(?:how|what|where|when|why|who|which|is|are|am|do|does|did|can|could|will|would|may|my|i|i'm|nice|please)\b)/i, '$1, '], [/^(\s*(?:hello|hi|hey) (?!there|sir)[a-z]+) +(?=(?:how|what|where|when|why|who|which) (?:is|are|was|were|do|does|did|can|will|have|has)\b)/i, '$1, '], [/^(\s*(?:yes|no)) +(?=(?:i|i'm|we|he|she|it|they|you|my|sir|madam|there|this|that|thank|thanks|(?:do|does|did|can|could|will|would|are|is|have|has) (?:you|he|she|it|they|we|i|this|that|there))\b)/i, '$1, '],
+  [/\b(how are you|how do you do) +(?=(?:my|i|i'm|what|where|myself)\b)/i, '$1? '],[/\b(fine|good|well|great|okay|ok) +(thank you|thanks)\b/gi, '$1, $2'], [/\b(thank you|thanks|fine|good|well|okay|great) *,? +((?:and |and what about |what about |how about )(?:you|yours))\s*[.?!]*\s*$/i, '$1. $2?']];
 // { fixed, found: [{ from, to, or, hi }] }. Capital letters and marks are looked at only when the sentence was typed.
 export function check(text, typed = false) {
   const found = [], writing = [], note = (rule, from, to) => writing.push({ rule, from, to, or: WHY[rule][0], hi: WHY[rule][1] }), missing = [];
-  text = String(text).replace(APO, m => { const r = APOS[m.toLowerCase()]; missing.push([m, r]); return r; }); let tokens = split(text); if (!tokens.length) return { fixed: '', found };
+  text = String(text).replace(APO, m => { const r = APOS[m.toLowerCase()]; missing.push([m, r]); return r; }); for (const [a, b] of SMALL) text = text.replace(a, b); let tokens = split(text); if (!tokens.length) return { fixed: '', found };
   if (typed && missing.length) note('apos', missing.map(x => x[0]).join(', '), missing.map(x => x[1]).join(', '));
   const starts = breaks(tokens), parted = [...starts, tokens.length]; let a = Math.max(0, tokens.findLastIndex((t, i) => i < (starts[0] ?? tokens.length) - 1 && /[.?!]/.test(t.end)) + 1);
   parted.forEach(z => { const last = tokens[z - 1], own = tokens.slice(Math.max(a, tokens.slice(0, z - 1).findLastIndex(t => /[.?!]/.test(t.end)) + 1), z), want = asking(own) ? '?' : '.'; last.was = last.end; if (z < tokens.length || typed && (!last.end || want === '?' && last.end === '.')) last.end = want; a = z; });

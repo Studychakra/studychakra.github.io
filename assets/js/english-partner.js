@@ -154,11 +154,12 @@ export function partner(data, { past = {}, rest = Math.random, now = () => new D
   const say = (l, x = {}) => { if (!x.again) last = l; return { l, ideas: hint, again: !!x.again, slow: !!x.slow, over }; };
   return {
     facts, get over() { return over; }, get topic() { return topic?.id || ''; },
-    // What the learner could say now
-    ideas: () => wait?.i || [],
+    // What the learner could say now: answers to the question, and what always helps
+    ideas: () => wait?.i || [], helps: data.L.idea.map(a => a.l[0]),
     // What is kept on this phone for the next talk
     memory: () => ({ name: facts.name, n: (past.n || 0) + 1, done: [...new Set([...done, ...(topic && count > 1 ? [topic.id] : [])])].filter(x => x !== 'hello').slice(-15) }),
-    start() { topic = T.get('hello'); used.add('hello'); count = 1; if (!facts.name) return say([...line('hello'), ...put(topic.q[0])]); for (const i of [0, 2, 3]) asked.add(`hello ${i}`); return say([...line('again'), ...put(topic.q[1])]); },
+    // id: the topic that the learner has chosen. Without one the partner begins with the name, or with "How are you?" when it knows the name.
+    start(id) { if (id) return say([...line(facts.name ? 'again' : 'hello'), ...enter(T.get(id))]); topic = T.get('hello'); used.add('hello'); count = 1; if (!facts.name) return say([...line('hello'), ...put(topic.q[0])]); for (const i of [0, 2, 3]) asked.add(`hello ${i}`); return say([...line('again'), ...put(topic.q[1])]); },
     choose(id) { hint = false; const t = T.get(id); if (!left(t).length || used.has(id)) t.q.forEach(q => asked.delete(q.key)); return say([...line('about'), ...enter(t)]); },
     nudge: () => ({ ...say(last), l: [...line('there'), ...(wait ? [wait.q] : [])] }),
     // The learner asked for the English of a word: en is the answer of the translator
