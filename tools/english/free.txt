@@ -346,3 +346,179 @@ P balasore,bhadrak,kendrapara,jajpur,jagatsinghpur,mayurbhanj,baripada,keonjhar,
 P delhi,mumbai,kolkata,bangalore,bengaluru,hyderabad,chennai,surat,pune | A big city! There is always something to see. | ବଡ଼ ସହର! ସେଠାରେ ସବୁବେଳେ କିଛି ନା କିଛି ଦେଖିବାକୁ ଥାଏ। | बड़ा शहर! वहाँ हमेशा कुछ न कुछ देखने को रहता है।
 P taj mahal,agra,goa,kashmir,shimla,manali,darjeeling,himalaya,himalayas,kerala,rajasthan | Many people dream of that place! | ଅନେକ ଲୋକ ସେହି ସ୍ଥାନର ସ୍ୱପ୍ନ ଦେଖନ୍ତି! | बहुत से लोग उस जगह का सपना देखते हैं!
 P odisha,orissa | Odisha is a beautiful state with kind people. | ଓଡ଼ିଶା ଭଲ ଲୋକଙ୍କ ସୁନ୍ଦର ରାଜ୍ୟ। | ओडिशा अच्छे लोगों का सुंदर राज्य है।
+
+# ---------- topics ----------
+T hello | Getting to know each other | ପରିଚୟ | परिचय
++ | I am a program of Study Chakra, and talking is my work. | ମୁଁ ଷ୍ଟଡି ଚକ୍ରର ଗୋଟିଏ ପ୍ରୋଗ୍ରାମ୍, କଥା ହେବା ମୋ କାମ। | मैं स्टडी चक्र का एक प्रोग्राम हूँ, बात करना मेरा काम है।
+? | What is your name? | ତୁମର ନାମ କ’ଣ? | तुम्हारा नाम क्या है?
+- | My name is Ravi. | ମୋର ନାମ ରବି। | मेरा नाम रवि है।
+= * | Nice to meet you{, name}! | ତୁମକୁ ଭେଟି ଖୁସି ଲାଗିଲା{, name}! | तुमसे मिलकर अच्छा लगा{, name}!
+? | How are you today? | ଆଜି ତୁମେ କେମିତି ଅଛ? | आज तुम कैसे हो?
+- | I am fine, thank you. | ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ। | मैं ठीक हूँ, धन्यवाद।
+- | I am a little tired today. | ମୁଁ ଆଜି ଟିକିଏ ଥକିଯାଇଛି। | मैं आज थोड़ा थका हुआ हूँ।
+? | Where are you from? | ତୁମ ଘର କେଉଁଠି? | तुम कहाँ से हो?
+- | I am from Cuttack. | ମୋ ଘର କଟକରେ। | मैं कटक से हूँ।
+- | I live in a small village. | ମୁଁ ଗୋଟିଏ ଛୋଟ ଗାଁରେ ରହେ। | मैं एक छोटे गाँव में रहता हूँ।
+= village | Fresh air and kind neighbours! Village life is beautiful. | ନିର୍ମଳ ପବନ ଓ ଭଲ ପଡ଼ୋଶୀ! ଗାଁ ଜୀବନ ସୁନ୍ଦର। | ताज़ी हवा और अच्छे पड़ोसी! गाँव का जीवन सुंदर है।
+? | Do you study, or do you work? | ତୁମେ ପଢ଼ୁଛ, ନା କାମ କରୁଛ? | तुम पढ़ते हो या काम करते हो?
+- | I am a student. | ମୁଁ ଜଣେ ଛାତ୍ର। | मैं एक छात्र हूँ।
+- | I work in a shop. | ମୁଁ ଗୋଟିଏ ଦୋକାନରେ କାମ କରେ। | मैं एक दुकान में काम करता हूँ।
+- | I am preparing for an exam. | ମୁଁ ଗୋଟିଏ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଛି। | मैं एक परीक्षा की तैयारी कर रहा हूँ।
+= exam,exams,preparing,prepare,preparation,competitive,aspirant | You have a clear goal. I like that! | ତୁମର ଲକ୍ଷ୍ୟ ସ୍ପଷ୍ଟ। ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | तुम्हारा लक्ष्य साफ़ है। मुझे यह अच्छा लगा! | exam
+= both | Both at the same time? You are very strong! | ଦୁଇଟିଯାକ ଏକାଥରେ? ତୁମେ ବହୁତ ସାହସୀ! | दोनों एक साथ? तुम बहुत मज़बूत हो! | day
+= study,student,studying,college,school,class,diploma,degree,iti,reading | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता। | study
+= work,job,shop,teacher,farmer,engineer,driver,business,office,company | Work teaches us many things. | କାମ ଆମକୁ ଅନେକ କିଛି ଶିଖାଏ। | काम हमें बहुत कुछ सिखाता है। | work
+= no/nothing/not/home,housewife | Every day is a new chance. | ପ୍ରତିଦିନ ଏକ ନୂଆ ସୁଯୋଗ। | हर दिन एक नया मौका है। | day
+
+T study | Studies | ପାଠପଢ଼ା | पढ़ाई
++ | I study English all day. I am never finished! | ମୁଁ ଦିନସାରା ଇଂରାଜୀ ପଢ଼େ। ମୋର କେବେ ଶେଷ ହୁଏ ନାହିଁ! | मैं दिन भर अंग्रेज़ी पढ़त[ा/ी] हूँ। मेरा कभी ख़त्म नहीं होता!
+? | What are you studying now? | ତୁମେ ଏବେ କ’ଣ ପଢ଼ୁଛ? | तुम अभी क्या पढ़ रहे हो?
+- | I am studying in class twelve. | ମୁଁ ଦ୍ୱାଦଶ ଶ୍ରେଣୀରେ ପଢ଼ୁଛି। | मैं बारहवीं कक्षा में पढ़ रहा हूँ।
+- | I am doing a diploma in engineering. | ମୁଁ ଇଞ୍ଜିନିୟରିଂରେ ଡିପ୍ଲୋମା କରୁଛି। | मैं इंजीनियरिंग में डिप्लोमा कर रहा हूँ।
+= engineering,diploma,tech,btech,iti,mechanical,civil,electrical,polytechnic | Engineers build the world! That is a good choice. | ଇଞ୍ଜିନିୟରମାନେ ଦୁନିଆ ଗଢ଼ନ୍ତି! ଏହା ଭଲ ପସନ୍ଦ। | इंजीनियर दुनिया बनाते हैं! यह अच्छा चुनाव है।
+= finished,completed,passed,graduate,graduated,graduation | Well done! That was a long way. | ସାବାସ୍! ଏହା ଲମ୍ବା ବାଟ ଥିଲା। | शाबाश! यह लंबा रास्ता था।
+? | Which subject do you like most? | କେଉଁ ବିଷୟ ତୁମକୁ ସବୁଠାରୁ ଭଲ ଲାଗେ? | तुम्हें कौन सा विषय सबसे ज़्यादा पसंद है?
+- | I like mathematics most. | ମୋତେ ଗଣିତ ସବୁଠାରୁ ଭଲ ଲାଗେ। | मुझे गणित सबसे ज़्यादा पसंद है।
+- | My favourite subject is history. | ମୋର ପ୍ରିୟ ବିଷୟ ଇତିହାସ। | मेरा पसंदीदा विषय इतिहास है।
+= math,maths,mathematics,arithmetic | Many people are afraid of maths. You are brave! | ଅନେକ ଲୋକ ଗଣିତକୁ ଡରନ୍ତି। ତୁମେ ସାହସୀ! | बहुत लोग गणित से डरते हैं। तुम बहादुर हो!
+= english | Me too! English is my favourite subject. | ମୋର ବି! ଇଂରାଜୀ ମୋର ପ୍ରିୟ ବିଷୟ। | मेरा भी! अंग्रेज़ी मेरा पसंदीदा विषय है।
+= science,physics,chemistry,biology,computer | Science shows us how the world works. | ବିଜ୍ଞାନ ଦେଖାଏ ଦୁନିଆ କେମିତି ଚାଲେ। | विज्ञान दिखाता है कि दुनिया कैसे चलती है।
+= history,geography,civics,polity | It is good to know where we come from. | ଆମେ କେଉଁଠାରୁ ଆସିଛୁ ଜାଣିବା ଭଲ। | यह जानना अच्छा है कि हम कहाँ से आए हैं।
+= odia,hindi,sanskrit | It is beautiful to love one’s own language. | ନିଜ ଭାଷାକୁ ଭଲ ପାଇବା ସୁନ୍ଦର କଥା। | अपनी भाषा से प्यार करना सुंदर बात है।
+? | Which subject is difficult for you? | କେଉଁ ବିଷୟ ତୁମକୁ କଷ୍ଟ ଲାଗେ? | तुम्हें कौन सा विषय मुश्किल लगता है?
+- | English is difficult for me. | ମୋତେ ଇଂରାଜୀ କଷ୍ଟ ଲାଗେ। | मुझे अंग्रेज़ी मुश्किल लगती है।
+= english | Do not worry. You are learning it right now! | ଚିନ୍ତା କର ନାହିଁ। ତୁମେ ଏବେ ହିଁ ଏହା ଶିଖୁଛ! | चिंता मत करो। तुम अभी यही सीख रहे हो!
+= math,maths,mathematics | Do five sums every day. Slowly it will become easy. | ପ୍ରତିଦିନ ପାଞ୍ଚଟି ଅଙ୍କ କର। ଧୀରେ ଧୀରେ ସହଜ ହୋଇଯିବ। | हर दिन पाँच सवाल करो। धीरे-धीरे आसान हो जाएगा।
+= no/nothing,none | Wonderful! Then you can help your friends. | ଚମତ୍କାର! ତେବେ ତୁମେ ସାଙ୍ଗମାନଙ୍କୁ ସାହାଯ୍ୟ କରିପାରିବ। | शानदार! तब तो तुम दोस्तों की मदद कर सकते हो।
+? | How many hours do you study every day? | ତୁମେ ପ୍ରତିଦିନ କେତେ ଘଣ୍ଟା ପଢ଼? | तुम हर दिन कितने घंटे पढ़ते हो?
+- | I study for three hours every day. | ମୁଁ ପ୍ରତିଦିନ ତିନି ଘଣ୍ଟା ପଢ଼େ। | मैं हर दिन तीन घंटे पढ़ता हूँ।
+= four,five,six,seven,eight,nine,ten,twelve/all day,whole day | You work very hard! Please take short breaks, too. | ତୁମେ ବହୁତ ପରିଶ୍ରମ କର! ମଝିରେ ମଝିରେ ବିରତି ବି ନିଅ। | तुम बहुत मेहनत करते हो! बीच-बीच में आराम भी करो।
+= one,two,three,half | That is a good start. Small steps every day are enough. | ଏହା ଭଲ ଆରମ୍ଭ। ପ୍ରତିଦିନ ଛୋଟ ପାହାଚ ଯଥେଷ୍ଟ। | यह अच्छी शुरुआत है। हर दिन छोटे क़दम काफ़ी हैं।
+= not/no/never | Try to begin with half an hour a day. | ଦିନକୁ ଅଧ ଘଣ୍ଟାରୁ ଆରମ୍ଭ କରିବାକୁ ଚେଷ୍ଟା କର। | दिन में आधे घंटे से शुरू करने की कोशिश करो।
+? | Where do you like to study? | ତୁମେ କେଉଁଠି ପଢ଼ିବାକୁ ଭଲ ପାଅ? | तुम्हें कहाँ पढ़ना पसंद है?
+- | I study in my room. | ମୁଁ ମୋ କୋଠରୀରେ ପଢ଼େ। | मैं अपने कमरे में पढ़ता हूँ।
+- | I go to the library. | ମୁଁ ଲାଇବ୍ରେରୀ ଯାଏ। | मैं लाइब्रेरी जाता हूँ।
+= library | A library is quiet. That is a very good place. | ଲାଇବ୍ରେରୀ ଶାନ୍ତ ଥାଏ। ଏହା ବହୁତ ଭଲ ସ୍ଥାନ। | लाइब्रेरी शांत होती है। यह बहुत अच्छी जगह है।
+= home,room,house,roof,bed,table | It is good to have a quiet place at home. | ଘରେ ଗୋଟିଏ ଶାନ୍ତ ସ୍ଥାନ ଥିବା ଭଲ। | घर में एक शांत जगह होना अच्छा है।
+
+T exam | My exam | ମୋ ପରୀକ୍ଷା | मेरी परीक्षा
++ | I have no exams. I only help you with yours! | ମୋର ପରୀକ୍ଷା ନାହିଁ। ମୁଁ କେବଳ ତୁମ ପରୀକ୍ଷାରେ ସାହାଯ୍ୟ କରେ! | मेरी कोई परीक्षा नहीं है। मैं तो तुम्हारी परीक्षा में मदद करत[ा/ी] हूँ!
+? | Which exam are you preparing for? | ତୁମେ କେଉଁ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଛ? | तुम किस परीक्षा की तैयारी कर रहे हो?
+- | I am preparing for the SSC exam. | ମୁଁ ଏସ୍ଏସ୍‌ସି ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଛି। | मैं एसएससी परीक्षा की तैयारी कर रहा हूँ।
+- | I want to pass the junior engineer exam. | ମୁଁ ଜୁନିୟର ଇଞ୍ଜିନିୟର ପରୀକ୍ଷା ପାସ୍ କରିବାକୁ ଚାହେଁ। | मैं जूनियर इंजीनियर की परीक्षा पास करना चाहता हूँ।
+= ^no/not * preparing/no exam,exams/none | All right. No exam, no stress! | ଠିକ୍ ଅଛି। ପରୀକ୍ଷା ନାହିଁ, ଚିନ୍ତା ନାହିଁ! | ठीक है। परीक्षा नहीं, तो तनाव नहीं!
+= * | Many students take that exam. A good plan is half the work. | ଅନେକ ଛାତ୍ର ସେହି ପରୀକ୍ଷା ଦିଅନ୍ତି। ଭଲ ଯୋଜନା ଅଧା କାମ। | बहुत छात्र वह परीक्षा देते हैं। अच्छी योजना आधा काम है।
+? | How is your preparation going? | ତୁମର ପ୍ରସ୍ତୁତି କେମିତି ଚାଲିଛି? | तुम्हारी तैयारी कैसी चल रही है?
+- | It is going well. | ଭଲ ଚାଲିଛି। | अच्छी चल रही है।
+- | I need more practice in English. | ମୋତେ ଇଂରାଜୀରେ ଅଧିକ ଅଭ୍ୟାସ ଦରକାର। | मुझे अंग्रेज़ी में और अभ्यास चाहिए।
+= not * good,well,fine/bad,slow,weak,difficult,poor,hard/need/not | Do not lose hope. Study a little every day. | ଆଶା ହରାଅ ନାହିଁ। ପ୍ରତିଦିନ ଟିକିଏ ପଢ଼। | उम्मीद मत छोड़ो। हर दिन थोड़ा पढ़ो।
+= well,good,fine,great,better,nice,okay | Very good! Keep it up. | ବହୁତ ଭଲ! ଏମିତି ଚାଲୁ ରଖ। | बहुत अच्छा! ऐसे ही करते रहो।
+? | What is the most difficult part for you? | ତୁମ ପାଇଁ ସବୁଠାରୁ କଷ୍ଟ ଅଂଶ କେଉଁଟି? | तुम्हारे लिए सबसे मुश्किल हिस्सा कौन सा है?
+- | The English part is difficult for me. | ଇଂରାଜୀ ଅଂଶଟି ମୋ ପାଇଁ କଷ୍ଟ। | अंग्रेज़ी वाला हिस्सा मेरे लिए मुश्किल है।
+- | I cannot finish the paper in time. | ମୁଁ ସମୟରେ ପ୍ରଶ୍ନପତ୍ର ଶେଷ କରିପାରେ ନାହିଁ। | मैं समय पर पेपर पूरा नहीं कर पाता।
+= time,finish,slow,speed | Take a mock test every week. You will become faster. | ପ୍ରତି ସପ୍ତାହରେ ଗୋଟିଏ ମକ୍ ଟେଷ୍ଟ ଦିଅ। ତୁମର ବେଗ ବଢ଼ିବ। | हर हफ़्ते एक मॉक टेस्ट दो। तुम्हारी रफ़्तार बढ़ेगी।
+= english,grammar,tense | Then talk to me every day. That is good practice. | ତେବେ ପ୍ରତିଦିନ ମୋ ସହ କଥା ହୁଅ। ଏହା ଭଲ ଅଭ୍ୟାସ। | तो हर दिन मुझसे बात करो। यह अच्छा अभ्यास है।
+= math,maths,mathematics,reasoning,aptitude,numerical,calculation | Learn one new trick every day, and practise it at once. | ପ୍ରତିଦିନ ଗୋଟିଏ ନୂଆ କୌଶଳ ଶିଖ, ଆଉ ତୁରନ୍ତ ଅଭ୍ୟାସ କର। | हर दिन एक नया तरीका सीखो और तुरंत अभ्यास करो।
+= general,current,gk,knowledge,affairs | Read the newspaper for ten minutes every morning. | ପ୍ରତିଦିନ ସକାଳେ ଦଶ ମିନିଟ୍ ଖବରକାଗଜ ପଢ଼। | हर सुबह दस मिनट अख़बार पढ़ो।
+? | What do you do when you are tired of studying? | ପଢ଼ି ପଢ଼ି ଥକିଗଲେ ତୁମେ କ’ଣ କର? | पढ़ते-पढ़ते थक जाने पर तुम क्या करते हो?
+- | I listen to music for ten minutes. | ମୁଁ ଦଶ ମିନିଟ୍ ଗୀତ ଶୁଣେ। | मैं दस मिनट संगीत सुनता हूँ।
+- | I go for a short walk. | ମୁଁ ଟିକିଏ ଚାଲିବାକୁ ଯାଏ। | मैं थोड़ा टहलने जाता हूँ।
+= * | That is a good way to rest. | ବିଶ୍ରାମ ନେବାର ଏହା ଭଲ ଉପାୟ। | आराम करने का यह अच्छा तरीका है।
+? | What will you do after you pass the exam? | ପରୀକ୍ଷା ପାସ୍ କଲା ପରେ ତୁମେ କ’ଣ କରିବ? | परीक्षा पास करने के बाद तुम क्या करोगे?
+- | I will get a government job and help my family. | ମୁଁ ସରକାରୀ ଚାକିରି ପାଇବି ଓ ପରିବାରକୁ ସାହାଯ୍ୟ କରିବି। | मैं सरकारी नौकरी पाऊँगा और परिवार की मदद करूँगा।
+= family,parents,father,mother | Your family will be very proud of you. | ତୁମ ପରିବାର ତୁମକୁ ନେଇ ବହୁତ ଗର୍ବ କରିବେ। | तुम्हारा परिवार तुम पर बहुत गर्व करेगा।
+= party,celebrate,sweet,sweets | Please keep one sweet for me! | ମୋ ପାଇଁ ଗୋଟିଏ ମିଠା ରଖିବ! | मेरे लिए एक मिठाई रखना!
+= * | I am sure you can do it. | ମୋର ବିଶ୍ୱାସ, ତୁମେ ପାରିବ। | मुझे यक़ीन है, तुम कर सकते हो।
+
+T work | Work | କାମ | काम
++ | My work is to talk. I think it is the best job in the world! | ମୋ କାମ କଥା ହେବା। ମୋ ମତରେ ଏହା ଦୁନିଆର ସବୁଠାରୁ ଭଲ କାମ! | मेरा काम बातें करना है। मेरे हिसाब से यह दुनिया का सबसे अच्छा काम है!
+? | What work do you do? | ତୁମେ କି କାମ କର? | तुम क्या काम करते हो?
+- | I am a teacher in a small school. | ମୁଁ ଗୋଟିଏ ଛୋଟ ସ୍କୁଲରେ ଶିକ୍ଷକ। | मैं एक छोटे स्कूल में शिक्षक हूँ।
+- | I help my father in the field. | ମୁଁ କ୍ଷେତରେ ବାପାଙ୍କୁ ସାହାଯ୍ୟ କରେ। | मैं खेत में पिता की मदद करता हूँ।
+= farm~,field,fields | Farmers give food to all of us. I respect your work. | ଚାଷୀମାନେ ଆମ ସମସ୍ତଙ୍କୁ ଖାଦ୍ୟ ଦିଅନ୍ତି। ମୁଁ ତୁମ କାମକୁ ସମ୍ମାନ କରେ। | किसान हम सबको भोजन देते हैं। मैं तुम्हारे काम का सम्मान करत[ा/ी] हूँ।
+= teach~,tuition | Teachers change lives. That is a great job. | ଶିକ୍ଷକମାନେ ଜୀବନ ବଦଳାଇ ଦିଅନ୍ତି। ଏହା ମହାନ କାମ। | शिक्षक ज़िंदगी बदल देते हैं। यह महान काम है।
+= shop,business,sell | You meet many people every day. That must be interesting. | ତୁମେ ପ୍ରତିଦିନ ଅନେକ ଲୋକଙ୍କୁ ଭେଟ। ଏହା ମଜାଦାର ହୋଇଥିବ। | तुम हर दिन बहुत लोगों से मिलते हो। यह दिलचस्प होगा।
+= no/not/nothing/student,study,looking | That is all right. Learning is work, too. | ଠିକ୍ ଅଛି। ଶିଖିବା ମଧ୍ୟ କାମ। | ठीक है। सीखना भी काम है। | study
+= * | That sounds like useful work. | ଏହା ଦରକାରୀ କାମ ପରି ଲାଗୁଛି। | यह काम का काम लगता है।
+? | What time does your work start? | ତୁମ କାମ କେତେବେଳେ ଆରମ୍ଭ ହୁଏ? | तुम्हारा काम कितने बजे शुरू होता है?
+- | It starts at nine in the morning. | ସକାଳ ନଅଟାରେ ଆରମ୍ଭ ହୁଏ। | सुबह नौ बजे शुरू होता है।
+? | What do you like about your work? | ତୁମ କାମର କେଉଁ କଥା ତୁମକୁ ଭଲ ଲାଗେ? | तुम्हें अपने काम में क्या अच्छा लगता है?
+- | I like the people there. | ସେଠାକାର ଲୋକ ମୋତେ ଭଲ ଲାଗନ୍ତି। | मुझे वहाँ के लोग अच्छे लगते हैं।
+= money,salary,pay | Yes, money is important, too. | ହଁ, ଟଙ୍କା ମଧ୍ୟ ଜରୁରୀ। | हाँ, पैसा भी ज़रूरी है।
+= nothing/not | I understand. Maybe you will find better work soon. | ବୁଝିପାରୁଛି। ହୁଏତ ଶୀଘ୍ର ଭଲ କାମ ମିଳିବ। | समझत[ा/ी] हूँ। शायद जल्दी बेहतर काम मिले।
+? | What is difficult in your work? | ତୁମ କାମରେ କ’ଣ କଷ୍ଟ? | तुम्हारे काम में क्या मुश्किल है?
+- | I have to stand for many hours. | ମୋତେ ଅନେକ ଘଣ୍ଟା ଠିଆ ହେବାକୁ ପଡ଼େ। | मुझे कई घंटे खड़ा रहना पड़ता है।
+= nothing/no | Lucky you! | ତୁମେ ଭାଗ୍ୟବାନ! | तुम भाग्यशाली हो!
+
+T dream | My dream | ମୋ ସ୍ୱପ୍ନ | मेरा सपना
++ | My dream is that you speak English without fear. | ମୋର ସ୍ୱପ୍ନ, ତୁମେ ବିନା ଡରରେ ଇଂରାଜୀ କୁହ। | मेरा सपना है कि तुम बिना डर के अंग्रेज़ी बोलो।
+? | What do you want to become? | ତୁମେ କ’ଣ ହେବାକୁ ଚାହଁ? | तुम क्या बनना चाहते हो?
+- | I want to become an engineer. | ମୁଁ ଇଞ୍ଜିନିୟର ହେବାକୁ ଚାହେଁ। | मैं इंजीनियर बनना चाहता हूँ।
+- | I want to become a police officer. | ମୁଁ ପୋଲିସ ଅଫିସର ହେବାକୁ ଚାହେଁ। | मैं पुलिस अफ़सर बनना चाहता हूँ।
+= engineer | Engineers build roads, bridges and machines. Great! | ଇଞ୍ଜିନିୟରମାନେ ରାସ୍ତା, ପୋଲ ଓ ମେସିନ୍ ତିଆରି କରନ୍ତି। ବଢ଼ିଆ! | इंजीनियर सड़कें, पुल और मशीनें बनाते हैं। बढ़िया!
+= doctor,nurse,pharmacist | You want to help sick people. That is a noble dream. | ତୁମେ ରୋଗୀଙ୍କୁ ସାହାଯ୍ୟ କରିବାକୁ ଚାହଁ। ଏହା ମହତ ସ୍ୱପ୍ନ। | तुम बीमारों की मदद करना चाहते हो। यह नेक सपना है।
+= teacher,professor,lecturer | Teachers change lives. That is a great job. | ଶିକ୍ଷକମାନେ ଜୀବନ ବଦଳାଇ ଦିଅନ୍ତି। ଏହା ମହାନ କାମ। | शिक्षक ज़िंदगी बदल देते हैं। यह महान काम है।
+= police,army,soldier,navy,force,inspector,constable | You want to protect people. I respect that. | ତୁମେ ଲୋକଙ୍କୁ ସୁରକ୍ଷା ଦେବାକୁ ଚାହଁ। ମୁଁ ଏହାକୁ ସମ୍ମାନ କରେ। | तुम लोगों की रक्षा करना चाहते हो। मैं इसका सम्मान करत[ा/ी] हूँ।
+= officer,government,ias,ips,collector,clerk,bank,railway | That is a big responsibility. You need patience and courage. | ଏହା ବଡ଼ ଦାୟିତ୍ୱ। ଧୈର୍ଯ୍ୟ ଓ ସାହସ ଦରକାର। | यह बड़ी ज़िम्मेदारी है। धैर्य और साहस चाहिए।
+= do not know/not sure/no | That is all right. You have time to find your way. | ଠିକ୍ ଅଛି। ନିଜ ବାଟ ଖୋଜିବାକୁ ସମୟ ଅଛି। | ठीक है। अपना रास्ता खोजने का समय है।
+= * | That is a beautiful dream. | ଏହା ସୁନ୍ଦର ସ୍ୱପ୍ନ। | यह सुंदर सपना है।
+? | Why do you want that? | ତୁମେ ତାହା କାହିଁକି ଚାହଁ? | तुम यह क्यों चाहते हो?
+- | Because I want to help people. | କାରଣ ମୁଁ ଲୋକଙ୍କୁ ସାହାଯ୍ୟ କରିବାକୁ ଚାହେଁ। | क्योंकि मैं लोगों की मदद करना चाहता हूँ।
+- | Because it is a secure job. | କାରଣ ଏହା ସୁରକ୍ଷିତ ଚାକିରି। | क्योंकि यह सुरक्षित नौकरी है।
+? | What do you do for your dream every day? | ନିଜ ସ୍ୱପ୍ନ ପାଇଁ ପ୍ରତିଦିନ କ’ଣ କର? | अपने सपने के लिए हर दिन क्या करते हो?
+- | I study for four hours every day. | ମୁଁ ପ୍ରତିଦିନ ଚାରି ଘଣ୍ଟା ପଢ଼େ। | मैं हर दिन चार घंटे पढ़ता हूँ।
+= nothing/no/not | Begin with one small step today! | ଆଜି ଗୋଟିଏ ଛୋଟ ପାହାଚରୁ ଆରମ୍ଭ କର! | आज एक छोटे क़दम से शुरू करो!
+= * | Very good! That is how dreams come true. | ବହୁତ ଭଲ! ସ୍ୱପ୍ନ ଏମିତି ସତ ହୁଏ। | बहुत अच्छा! सपने ऐसे ही सच होते हैं।
+? | Who helps you on your way? | ଏହି ବାଟରେ ତୁମକୁ କିଏ ସାହାଯ୍ୟ କରନ୍ତି? | इस रास्ते पर तुम्हारी मदद कौन करता है?
+- | My parents help me a lot. | ମୋ ବାପା ମା ମୋତେ ବହୁତ ସାହାଯ୍ୟ କରନ୍ତି। | मेरे माता-पिता मेरी बहुत मदद करते हैं।
+= no one,nobody/alone,myself/nobody | You are strong. And now you have me, too! | ତୁମେ ବହୁତ ସାହସୀ। ଆଉ ଏବେ ମୁଁ ବି ଅଛି! | तुम मज़बूत हो। और अब मैं भी हूँ!
+= * | It is good to have someone who believes in you. | ତୁମ ଉପରେ ବିଶ୍ୱାସ କରୁଥିବା କେହି ଥିବା ଭଲ କଥା। | यह अच्छी बात है कि कोई तुम पर भरोसा करता है।
+
+T family | Family | ପରିବାର | परिवार
++ | My students are my family. It is a very big family! | ମୋର ଛାତ୍ରଛାତ୍ରୀ ହିଁ ମୋ ପରିବାର। ବହୁତ ବଡ଼ ପରିବାର! | मेरे छात्र ही मेरा परिवार हैं। बहुत बड़ा परिवार!
+? | How many people are there in your family? | ତୁମ ପରିବାରରେ କେତେ ଜଣ ଅଛନ୍ତି? | तुम्हारे परिवार में कितने लोग हैं?
+- | There are five people in my family. | ମୋ ପରିବାରରେ ପାଞ୍ଚ ଜଣ ଅଛନ୍ତି। | मेरे परिवार में पाँच लोग हैं।
+= five,six,seven,eight,nine,ten,eleven,twelve,many,big,large,joint | A big family! It is never boring at home. | ବଡ଼ ପରିବାର! ଘରେ କେବେ ବିରକ୍ତ ଲାଗେ ନାହିଁ। | बड़ा परिवार! घर में कभी ऊब नहीं होती।
+= two,three,four,small | A small family is a happy family! | ଛୋଟ ପରିବାର ସୁଖୀ ପରିବାର! | छोटा परिवार, सुखी परिवार!
+? | What does your father do? | ତୁମ ବାପା କ’ଣ କରନ୍ତି? | तुम्हारे पिता क्या करते हैं?
+- | My father is a farmer. | ମୋ ବାପା ଜଣେ ଚାଷୀ। | मेरे पिता किसान हैं।
+- | He works in a bank. | ସେ ଗୋଟିଏ ବ୍ୟାଙ୍କରେ କାମ କରନ୍ତି। | वे एक बैंक में काम करते हैं।
+= retired | Now he has more time for the family. | ଏବେ ପରିବାର ପାଇଁ ତାଙ୍କର ଅଧିକ ସମୟ ଅଛି। | अब उनके पास परिवार के लिए ज़्यादा समय है।
+= teacher | Then you have a teacher at home! | ତେବେ ଘରେ ହିଁ ତୁମର ଶିକ୍ଷକ ଅଛନ୍ତି! | तब तो घर में ही तुम्हारे शिक्षक हैं!
+= work~,shop,business,bank,driver,officer,company,engineer,police | He works hard for all of you. | ସେ ତୁମ ସମସ୍ତଙ୍କ ପାଇଁ ପରିଶ୍ରମ କରନ୍ତି। | वे तुम सबके लिए मेहनत करते हैं।
+? | Do you have a brother or a sister? | ତୁମର ଭାଇ କି ଭଉଣୀ ଅଛନ୍ତି? | क्या तुम्हारा कोई भाई या बहन है?
+- | I have one brother and two sisters. | ମୋର ଜଣେ ଭାଇ ଓ ଦୁଇ ଭଉଣୀ। | मेरा एक भाई और दो बहनें हैं।
+- | No, I am the only child. | ନା, ମୁଁ ଏକୁଟିଆ ସନ୍ତାନ। | नहीं, मैं इकलौती संतान हूँ।
+= ^no/only child/do not have/no brother,sister | Then you get all the sweets alone! | ତେବେ ସବୁ ମିଠା ତୁମକୁ ଏକା ମିଳେ! | तब तो सारी मिठाई तुम्हें अकेले मिलती है!
+= * | It is nice not to be alone. Do you sometimes fight with each other? | ଏକା ନ ରହିବା ଭଲ। ତୁମେ କେବେ କେବେ ଝଗଡ଼ା କର କି? | अकेले न होना अच्छा है। क्या तुम कभी-कभी आपस में झगड़ते हो?
+? | Who do you talk to most at home? | ଘରେ ସବୁଠାରୁ ବେଶି କାହା ସହ କଥା ହୁଅ? | घर में सबसे ज़्यादा किससे बात करते हो?
+- | I talk to my mother most. | ମୁଁ ମା ସହ ସବୁଠାରୁ ବେଶି କଥା ହୁଏ। | मैं माँ से सबसे ज़्यादा बात करता हूँ।
+= mother,mom,mummy | Mothers always have time to listen. | ମା ପାଖରେ ସବୁବେଳେ ଶୁଣିବାକୁ ସମୟ ଥାଏ। | माँ के पास हमेशा सुनने का समय होता है।
+= * | It is good to have someone who listens. | ଶୁଣିବା ପାଇଁ କେହି ଥିବା ଭଲ କଥା। | सुनने वाला कोई होना अच्छा है।
+? | What do you do together on Sundays? | ରବିବାରରେ ମିଶି କ’ଣ କର? | रविवार को मिलकर क्या करते हो?
+- | We eat together and watch television. | ଆମେ ଏକାଠି ଖାଉ ଓ ଟେଲିଭିଜନ୍ ଦେଖୁ। | हम साथ खाते हैं और टीवी देखते हैं।
+= nothing/not | Sometimes it is nice to do nothing! | କେବେ କେବେ କିଛି ନ କରିବା ବି ଭଲ! | कभी-कभी कुछ न करना भी अच्छा है!
+= * | Time with the family is the best time. | ପରିବାର ସହ ସମୟ ସବୁଠାରୁ ଭଲ ସମୟ। | परिवार के साथ बिताया समय सबसे अच्छा होता है।
+
+T day | My day | ମୋ ଦିନ | मेरा दिन
++ | My day has twenty-four hours of talking! | ମୋ ଦିନର ଚବିଶ ଘଣ୍ଟା କଥାରେ ଯାଏ! | मेरे दिन के चौबीसों घंटे बातों में जाते हैं!
+? | What time do you get up? | ତୁମେ କେତେବେଳେ ଉଠ? | तुम कितने बजे उठते हो?
+- | I get up at six o’clock. | ମୁଁ ଛଅଟାରେ ଉଠେ। | मैं छह बजे उठता हूँ।
+= three,four,five,six,early | You are an early bird! The morning is the best time to study. | ତୁମେ ଶୀଘ୍ର ଉଠ! ପଢ଼ିବା ପାଇଁ ସକାଳ ସବୁଠାରୁ ଭଲ ସମୟ। | तुम जल्दी उठते हो! पढ़ने के लिए सुबह सबसे अच्छा समय है।
+= eight,nine,ten,eleven,late | Oh, you like to sleep! Try to get up a little earlier. | ଓ, ତୁମକୁ ଶୋଇବା ଭଲ ଲାଗେ! ଟିକିଏ ଶୀଘ୍ର ଉଠିବାକୁ ଚେଷ୍ଟା କର। | ओह, तुम्हें सोना पसंद है! थोड़ा जल्दी उठने की कोशिश करो।
+? | What do you do first in the morning? | ସକାଳେ ପ୍ରଥମେ କ’ଣ କର? | सुबह सबसे पहले क्या करते हो?
+- | First I brush my teeth and drink water. | ପ୍ରଥମେ ମୁଁ ଦାନ୍ତ ଘଷେ ଓ ପାଣି ପିଏ। | पहले मैं दाँत साफ़ करता हूँ और पानी पीता हूँ।
+= phone,mobile,whatsapp,facebook | Try to look at your phone a little later! | ଫୋନ୍‌କୁ ଟିକିଏ ପରେ ଦେଖିବାକୁ ଚେଷ୍ଟା କର! | फ़ोन को थोड़ा बाद में देखने की कोशिश करो!
+= pray,prayer,god,temple,meditate,meditation | That is a peaceful way to start the day. | ଦିନ ଆରମ୍ଭର ଏହା ଶାନ୍ତ ଉପାୟ। | दिन शुरू करने का यह शांत तरीका है।
+= walk,exercise,run,running,yoga | Excellent! Your body says thank you. | ବହୁତ ବଢ଼ିଆ! ତୁମ ଶରୀର ଧନ୍ୟବାଦ କହୁଛି। | बहुत बढ़िया! तुम्हारा शरीर धन्यवाद कहता है।
+? | What do you eat in the morning? | ସକାଳେ କ’ଣ ଖାଅ? | सुबह क्या खाते हो?
+- | I eat bread and a banana. | ମୁଁ ପାଉଁରୁଟି ଓ କଦଳୀ ଖାଏ। | मैं ब्रेड और केला खाता हूँ।
+- | I only drink tea. | ମୁଁ କେବଳ ଚା ପିଏ। | मैं सिर्फ़ चाय पीता हूँ।
+= nothing/not/only | Please eat something! Your brain needs it. | କିଛି ଖାଅ! ତୁମ ମସ୍ତିଷ୍କକୁ ଏହା ଦରକାର। | कुछ खाओ! तुम्हारे दिमाग़ को इसकी ज़रूरत है।
+= * | That gives you energy for the day. | ଏହା ତୁମକୁ ଦିନସାରା ଶକ୍ତି ଦିଏ। | यह तुम्हें दिन भर के लिए ताक़त देता है।
+? | What do you do in the evening? | ସନ୍ଧ୍ୟାରେ କ’ଣ କର? | शाम को क्या करते हो?
+- | I study, and then I watch television. | ମୁଁ ପଢ଼େ, ତା’ପରେ ଟେଲିଭିଜନ୍ ଦେଖେ। | मैं पढ़ता हूँ, फिर टीवी देखता हूँ।
+? | When do you go to bed? | ତୁମେ କେତେବେଳେ ଶୁଅ? | तुम कब सोते हो?
+- | I go to bed at eleven o’clock. | ମୁଁ ଏଗାରଟାରେ ଶୁଏ। | मैं ग्यारह बजे सोता हूँ।
+= twelve,one,two,three,late,midnight | That is late! Your body needs seven hours of sleep. | ଏହା ବହୁତ ବିଳମ୍ବ! ତୁମ ଶରୀରକୁ ସାତ ଘଣ୍ଟା ନିଦ ଦରକାର। | यह देर है! तुम्हारे शरीर को सात घंटे की नींद चाहिए।
+= eight,nine,ten,eleven,early | Good. Who sleeps well, learns well. | ଭଲ। ଯିଏ ଭଲ ଶୁଏ, ସିଏ ଭଲ ଶିଖେ। | अच्छा। जो अच्छा सोता है, वह अच्छा सीखता है।
