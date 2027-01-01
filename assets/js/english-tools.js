@@ -69,7 +69,7 @@ export async function check(app) {
   };
   const show = (text, typed) => {
     $('.en-try').hidden = true; const r = K.check(text, typed); if (!r.fixed) return box.focus(); const n = r.found.length, res = $('#res'); chime(n ? 'wrong' : 'right'); store.recordAnswer({ correct: !n }); save();
-    res.innerHTML = `<section class="en-res${n ? '' : ' fine'}"><h2>${n ? T.bad(n) : `${ic('ok')}${T.none}`}</h2>${n ? `<ul class="en-mis">${r.found.map(f => `<li><p class="no">${icon('x')}<span lang="en">${esc(f.from)}</span></p><p class="yes">${ic('ok')}<span lang="en">${esc(f.to)}</span></p><small>${mark(mean(f.or, f.hi))}</small></li>`).join('')}</ul><h3>${T.fixed}</h3>` : ''}<div id="card"></div>${meaning(r.fixed)}<p><a href="${esc(gt('en', lang, r.fixed))}" target="_blank" rel="noopener">${T.gt}</a></p><p class="hint">${T.note}</p></section>`;
+    res.innerHTML = `<section class="en-res${n ? '' : ' fine'}"><h2>${n ? T.fixed : `${ic('ok')}${T.none}`}</h2><div id="card"></div>${n ? `<h3>${T.bad(n)}</h3><ul class="en-mis">${r.found.map(f => `<li><p class="no">${icon('x')}<span lang="en">${esc(f.from)}</span></p><p class="yes">${ic('ok')}<span lang="en">${esc(f.to)}</span></p><small>${mark(mean(f.or, f.hi))}</small></li>`).join('')}</ul>` : ''}${meaning(r.fixed)}<p><a href="${esc(gt('en', lang, r.fixed))}" target="_blank" rel="noopener">${T.gt}</a></p><p class="hint">${T.note}</p></section>`;
     A.card($('#card'), { en: r.fixed, own: true })(); res.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
   // Hindi and Odia, also in English letters, come out in English. An English sentence is checked.
