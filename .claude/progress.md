@@ -47,6 +47,6 @@ Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owne
 - The real questions are private. Only new questions go into this repository.
 - Plan: group `rrb-je-cbt1` in the section `mechanical`; 6 full mocks and 5 sets for each section. Source and generator in `tools/rrb-je/`.
 
-- Done: `tools/rrb-je/kit.py` (helpers), `maths1.py` (number system to interest, 70 writers), `maths2.py` (ratio to algebra, 48 writers); every writer tried with many seeds, samples read.
+- Done: `tools/rrb-je/kit.py` (helpers), `maths1.py`, `maths2.py`, `maths3.py` (all 14 maths chapters, 188 writers); every writer tried with many seeds, samples read.
 
-Next step: `maths3.py` (geometry, mensuration, trigonometry, statistics), `reasoning.py`, then science and general awareness as text, `build.py`, table support in `assets/js/math.js`, check in the browser, merge `origin/main`, go live.
+Next step: `reasoning.py` (same way: writers with a check that only one option is right), then science and general awareness as text, `build.py`, table support in `assets/js/math.js`, check in the browser, merge `origin/main`, go live.
