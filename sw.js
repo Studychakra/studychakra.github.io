@@ -10,7 +10,7 @@ self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.o
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('study-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
-  if (r.method !== 'GET' || !u.href.startsWith(root) || /\.(pdf(\.enc)?|apk)$|admin/.test(u.pathname) || r.headers.has('range') || u.searchParams.has('t')) return;
+  if (r.method !== 'GET' || !u.href.startsWith(root) || /\.(pdf(\.enc)?|apk|gz)$|admin/.test(u.pathname) || r.headers.has('range') || u.searchParams.has('t')) return;
   e.respondWith((async () => {
     const c = await caches.open(CACHE), key = keyOf(u);
     const net = fetch(r).then(x => { if (x.ok && x.type === 'basic') c.put(key, x.clone()); return x; });
