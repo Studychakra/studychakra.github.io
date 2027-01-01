@@ -22,9 +22,9 @@ VOICES = {
 }
 # How a text is spoken: (which sounds: 0 Indian, 1 British, 2 American, speed, what is spoken before, what after). The first way is the usual one, the others are
 # tried when a listener does not understand it. A single word comes out clearest when it stands between two others, which are then cut off.
-IN_A_ROW = ('lˈɪsən. ', '. ɡˈʊd.')
-LONG = {'in': [(0, .92), (0, .84), (1, .9), (1, .82)], 'gb': [(1, .9), (1, .82), (2, .88)], 'us': [(2, .9), (2, .82), (1, .88)]}
-SHORT = {'in': [(1, .8, *IN_A_ROW), (1, .85, 'lˈɪsən. '), (1, .85), (2, .8, *IN_A_ROW), (1, .7, *IN_A_ROW), (2, .85)], 'gb': [(1, .88), (1, .85, 'lˈɪsən. '), (1, .8, *IN_A_ROW), (2, .85), (1, .75)], 'us': [(2, .88), (2, .85, 'lˈɪsən. '), (2, .8, *IN_A_ROW), (1, .85), (2, .75)]}
+IN_A_ROW, AND = ('lˈɪsən. ', '. ɡˈʊd.'), ('', ' ænd ɡˈʊd.')      # with AND the voice does not add a hiss at the end ("footballs")
+LONG = {'in': [(0, .92), (0, .84), (1, .9), (1, .82), (0, .92, *AND), (1, .9, *AND)], 'gb': [(1, .9), (1, .82), (2, .88), (1, .9, *AND), (1, .84, *AND), (2, .88, *AND)], 'us': [(2, .9), (2, .82), (1, .88), (2, .9, *AND), (2, .84, *AND)]}
+SHORT = {'in': [(1, .8, *IN_A_ROW), (1, .85, 'lˈɪsən. '), (1, .85), (2, .8, *IN_A_ROW), (1, .7, *IN_A_ROW), (2, .85)], 'gb': [(1, .88), (1, .85, 'lˈɪsən. '), (1, .8, *IN_A_ROW), (2, .85), (1, .75), (1, .85, *AND), (1, .9, *IN_A_ROW)], 'us': [(2, .88), (2, .85, 'lˈɪsən. '), (2, .8, *IN_A_ROW), (1, .85), (2, .75), (2, .85, *AND)]}
 # { voice: { text: number of the way } } for the texts that need another way than the first
 WAYS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ways.json')))
 spoken_by_man = lambda pack: pack == 'site' or pack.startswith('talk-')
@@ -62,7 +62,10 @@ class Kokoro:
         ids = [self.v[c] for c in before + sounds + after if c in self.v]; a, b = (sum(c in self.v for c in x) for x in (before, before + sounds))
         w, d = self.s.run(None, {'input_ids': np.array([[0, *ids, 0]], dtype=np.int64), 'style': self.style(mix)[min(len(ids), 509)], 'speed': np.array([speed], dtype=np.float32)})
         w, at = w.reshape(-1), np.cumsum(d.reshape(-1)).astype(int) * STEP
-        return w[max(0, at[a] - STEP) if before else 0:at[b] + STEP if after else len(w)]
+        end = len(w)
+        if after:      # the cut is at the quietest place of the pause between the text and what comes after it
+            k, i, j = RATE // 100, at[max(0, b - 1)], min(len(w), at[b] + STEP); end = i + k * int(np.argmin([np.abs(w[x:x + k]).mean() for x in range(i, max(i + k, j - k), k)]))
+        return w[max(0, at[a] - STEP) if before else 0:end]
 
 
 def tidy(a):

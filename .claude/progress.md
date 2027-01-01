@@ -1,10 +1,10 @@
 # Progress
 
-Last update: 1 January 2027, 16:30 (India). The owner went to sleep and said: make everything I told you live (this is the yes for all points below). Work goes on in the cloud without the owner.
+Last update: 1 January 2027, 18:00 (India). The owner went to sleep and said: make everything I told you live (this is the yes for all points below). Work goes on in the cloud without the owner.
 
 ## Order of work now
-A. **Students cannot delete their scores any more** (asked and allowed on 1 January). Website: no "Delete my data" in My account, texts in the login window and on the about page. `tools/firestore.rules` version 4: only the owner deletes. The owner must paste the new rules in Firebase (send the text with the owner's address only in the chat, never in this repository).
-B. **Choose the exam after the login** (asked on 1 January): the student first chooses a field (Odisha exams, engineering exams, others). Then home, tests, subjects, library, practice, menu and search show only what belongs to it. It can be changed at any time, and "everything" stays possible.
+A. Students cannot delete their scores any more: **done and live** (`2f473b7`). The owner must still paste `tools/firestore.rules` version 4 in Firebase (send the text with the owner's address only in the chat, never in this repository). It is published when `documents/rules/4` answers 404 and not 403.
+B. Choose the exam after the login: **done and live** (`e0a6966`). Each section of the catalog without a `page` is one choice (`exam`, `examFor` are its texts). Code: `fields`, `field`, `mine`, `chooseField` in `core.js`. The older browser tests need `prefs.field: 'all'` in the saved state.
 C. English course, points 2 to 4 below.
 
 ## Asked on 1 January 2027: English course (zero to advanced)
@@ -23,12 +23,11 @@ Asked later the same day:
 4. Whatever the learner types (Hindi, Odia, off-topic) comes out in English, and a choice of Indian, British and American English.
 
 ## Next step
-Nothing of points 2 to 4 above is live. `main` is at `4fc8223`.
+Nothing of points 2 to 4 above is live. `main` is at `e0a6966`.
 
 1. **Recorded voices.** Code is done: `assets/js/english-voice.js`, panel `voiceBox` in `english-ui.js`, makers in `tools/voice/` (see the top of each file). Voice model: Kokoro-82M v1.0 (Apache-2.0; weights: npm `kokoro-fp32a`, `-b`, `-c` "shards", voices: `kokoro-js`, sounds: `misaki-js`). `list.json` and `sounds.json` are in `tools/drafts/voice/`. To do:
-   - speak all texts (woman: 3 kinds x 2,161 texts, about 70 minutes with 4 workers; man: only talks and `site`), then `make.py pack`. Packs that are in `assets/voice/` are spoken but not yet checked.
-   - check every sound with Whisper (`tools/drafts/voice/asr.py`, `judge.py`): a text that is misheard gets another way in `tools/voice/ways.json`, then speak and pack again.
-   - style for `.en-vo` in `english.css`, screenshots (light, dark, 320 px, Odia, Hindi), a browser test for the recorded voices. Old tests must use the phone voice (`canPlayType` answers '').
+   - All sounds are spoken and were checked with Whisper (`tools/drafts/voice/checkall.py`). Found: the British woman often adds a hiss at the end ("footballs"). `repair.py` speaks the misheard texts again in other ways (running), its result goes into `tools/voice/ways.json`; then `make.py pack`.
+   - a browser test for the recorded voices. Old tests must use the phone voice (`canPlayType` answers '').
 2. **Everything in English.** `assets/js/english-translate.js` (Mozilla's Hindi-English model on the phone, engine and model in `assets/translate/`, tested in Chromium, works), `english-roman.js` (Hindi in English letters to Hindi letters, works), `english-odia.js` with `content/english/odia.txt` (Odia to Hindi word by word, first version, has a bug with verbs in `sentence()`: words with a verb reading but `k: 'v'` lose `.verb` when looked up by `best`, see the first run of `od.mjs`). Test: `tools/drafts/translate/od.mjs` and `tr.cjs`. To do:
    - repair the Odia bridge and compare with the 585 sentences of `content/english/words.json`; Odia in English letters
    - own small worker that reads the engine as `.wasm.gz`; README with the MPL-2.0 notice in `assets/translate/`
