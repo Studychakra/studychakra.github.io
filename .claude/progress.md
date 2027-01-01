@@ -30,6 +30,9 @@ Nothing is unfinished. Only if the owner asks:
 How to change the open talk: text `tools/english/free.txt`, then `node tools/english.mjs`; engine `assets/js/english-partner.js`, screen `assets/js/english-free.js`, call `assets/js/english-phone.js`. New spoken lines need recordings: `tools/voice/list.mjs`, `sounds.mjs`, `make.py speak`, `make.py pack`.
 The browser tests and test sentences were in `tools/drafts/` of the work branch, see commit `eb96963`.
 
+## Railway calendar 2027 (own thread, branch `claude/project-thread-gji1yo`)
+The owner asked for only a calendar page: `railway-calendar-2027.html`, two catalog entries (`railway-calendar-2027`, `-odisha`), sitemap. The owner said yes: **live** with PR 1. The letter was not yet seen on an official railway site; the page says so.
+
 ## Live already (1 January 2027)
 - English course, Heat Transfer tests (`heat-transfer-practice-1`, `heat-expected-1` to `-4`), new Mech Study password.
 - 840 questions checked, `industrial-practice-1`, five open English tests, new password of the Owner desk.
