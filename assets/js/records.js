@@ -48,7 +48,7 @@ export async function records(cat, f, fresh) {
   let kept; try { kept = await kv.get('records'); } catch { /* private mode */ }
   let have = new Map(kept?.project === project && kept.v === 1 ? kept.rows.map(x => [x.id, x]) : []);
   const add = () => pages(f, 'scores', 'when', have, tidy, [...have.values()].reduce((a, x) => Math.max(a, x.when), 0)); await add();
-  // A different number can mean that a score has just arrived. If it still differs, someone deleted their scores:
+  // A different number can mean that a score has just arrived. If it still differs, scores were deleted on another device:
   // then everything is read again, and the copy here goes too.
   const total = (await m.getCount(m.collection(db, 'scores'))).data().count; if (total > have.size) await add();
   if (total !== have.size) have = await pages(f, 'scores', 'when', new Map(), tidy);

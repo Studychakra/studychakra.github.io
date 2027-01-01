@@ -12,11 +12,12 @@ service cloud.firestore {
     }
 
     // Tells the website which version of these rules is in use
-    match /rules/{v} { allow get: if v in ['2', '3']; }
+    match /rules/{v} { allow get: if v in ['2', '3', '4']; }
 
     // "new" has only logged in, "wait" has also asked for the locked content. Only the owner can change the answer.
     match /students/{uid} {
-      allow read, delete: if owner() || mine(uid);
+      allow read: if owner() || mine(uid);
+      allow delete: if owner();
       allow create: if mine(uid)
         && request.resource.data.keys().hasOnly(['name', 'email', 'status', 'asked'])
         && request.resource.data.status in ['new', 'wait']
@@ -35,9 +36,10 @@ service cloud.firestore {
       allow write: if owner();
     }
 
-    // Finished tests. They can be added and deleted, never changed.
+    // Finished tests. A student can add them and read the own ones. Nobody can change them, and only the owner can delete them.
     match /scores/{id} {
-      allow read, delete: if owner() || mine(resource.data.uid);
+      allow read: if owner() || mine(resource.data.uid);
+      allow delete: if owner();
       allow create: if known()
         && request.resource.data.uid == request.auth.uid
         && id.matches(request.auth.uid + '_[0-9]{13}')
