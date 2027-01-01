@@ -51,4 +51,7 @@ Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owne
 - Small tables in questions: lines `|a|b|` in the text, see `TABLE` in `assets/js/math.js` and `.qtab` in `site.css`.
 - All 330 maths and all 275 reasoning questions were read and solved again, and all written questions were read.
 
-Next step: check in the browser (both test screens, desktop and phone width, a question with a table, the folder `rrb-je-cbt1`), merge `origin/main`, run `build.py` again, push to `main`, look at the live site.
+- Checked in the browser (phone 320 and 390 px, computer): folders, start page, both test screens, tables, score, every question fits the width. All older texts of the website look the same as before.
+- **Live** on `main` since 1 January 2027.
+
+Nothing is unfinished here. To change or add questions: edit the text or the writers in `tools/rrb-je/`, run `python3 tools/rrb-je/build.py`, then `node tools/rrb-je/check.mjs`. Spare questions stand at the end of some chapters in the text files.
