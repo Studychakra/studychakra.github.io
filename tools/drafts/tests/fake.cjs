@@ -2,6 +2,7 @@
 // window.__hear: null (silence) | ['best', 'second'] | { error } | { parts: ['my', 'my name'], then: ['my name is Ravi'] } | function that gives one of these
 // window.__hold = true: listening goes on until stop() or abort(). window.__mic: 'ok' | 'denied' | 'busy' | 'mute' | 'nomic'. window.__perm: 'granted' | 'prompt' | 'denied'
 module.exports = () => {
+  if (!window.__recorded) HTMLMediaElement.prototype.canPlayType = () => '';   // without the recorded voices: everything is read by the phone
   window.__said = []; window.__hear = null; window.__listens = 0; window.__mics = 0; window.__mic = 'ok'; window.__perm = 'granted'; window.__slow = 15; window.__cancels = 0;
   let cur = null;
   Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: { speaking: false, pending: false, getVoices: () => window.__voices || [{ lang: 'en_US', name: 'English United States' }, { lang: 'en-IN', name: 'English India' }], addEventListener() { }, cancel() { window.__cancels++; const u = cur; cur = null; this.speaking = false; u?.onend?.({}); }, speak(u) { window.__said.push(u.text); window.__last = u; cur = u; this.speaking = true; setTimeout(() => { if (cur !== u) return; cur = null; this.speaking = false; u.onend?.({}); }, window.__slow); } } });
