@@ -522,3 +522,160 @@ T day | My day | ମୋ ଦିନ | मेरा दिन
 - | I go to bed at eleven o’clock. | ମୁଁ ଏଗାରଟାରେ ଶୁଏ। | मैं ग्यारह बजे सोता हूँ।
 = twelve,one,two,three,late,midnight | That is late! Your body needs seven hours of sleep. | ଏହା ବହୁତ ବିଳମ୍ବ! ତୁମ ଶରୀରକୁ ସାତ ଘଣ୍ଟା ନିଦ ଦରକାର। | यह देर है! तुम्हारे शरीर को सात घंटे की नींद चाहिए।
 = eight,nine,ten,eleven,early | Good. Who sleeps well, learns well. | ଭଲ। ଯିଏ ଭଲ ଶୁଏ, ସିଏ ଭଲ ଶିଖେ। | अच्छा। जो अच्छा सोता है, वह अच्छा सीखता है।
+
+T yesterday | Yesterday | ଗତକାଲି | कल की बातें
++ | Yesterday I talked with many students. | ଗତକାଲି ମୁଁ ଅନେକ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସହ କଥା ହେଲି। | कल मैंने बहुत से छात्रों से बात की।
+? | What did you do yesterday? | ଗତକାଲି ତୁମେ କ’ଣ କଲ? | कल तुमने क्या किया?
+- | I went to the market with my mother. | ମୁଁ ମା ସହ ବଜାରକୁ ଗଲି। | मैं माँ के साथ बाज़ार गया।
+- | I stayed at home and studied. | ମୁଁ ଘରେ ରହି ପଢ଼ିଲି। | मैं घर पर रहा और पढ़ाई की।
+? | What did you eat last night? | ଗତ ରାତିରେ କ’ଣ ଖାଇଲ? | कल रात क्या खाया?
+- | I ate rice, dal and fish. | ମୁଁ ଭାତ, ଡାଲି ଓ ମାଛ ଖାଇଲି। | मैंने चावल, दाल और मछली खाई।
+= nothing/not | Nothing? Then you must be hungry now! | କିଛି ନୁହେଁ? ତେବେ ଏବେ ଭୋକ ଲାଗୁଥିବ! | कुछ नहीं? तब तो अभी भूख लगी होगी!
+= * | That sounds delicious! | ଶୁଣି ପାଟିରୁ ପାଣି ଆସିଲା! | सुनकर मुँह में पानी आ गया!
+? | Did you meet a friend yesterday? | ଗତକାଲି କୌଣସି ସାଙ୍ଗକୁ ଭେଟିଲ କି? | कल किसी दोस्त से मिले?
+- | Yes, I met my friend Rahul. | ହଁ, ମୁଁ ମୋ ସାଙ୍ଗ ରାହୁଲକୁ ଭେଟିଲି। | हाँ, मैं अपने दोस्त राहुल से मिला।
+- | No, I did not meet anyone. | ନା, ମୁଁ କାହାକୁ ଭେଟିଲି ନାହିଁ। | नहीं, मैं किसी से नहीं मिला।
+= ^no/not/nobody | Maybe you will meet one today. | ହୁଏତ ଆଜି ଭେଟିବ। | शायद आज मिलोगे।
+= * | That is nice. What did you talk about? | ଭଲ କଥା। କ’ଣ କଥା ହେଲ? | अच्छी बात है। क्या बातें कीं?
+? | Was yesterday a good day for you? | ଗତକାଲି ତୁମ ପାଇଁ ଭଲ ଦିନ ଥିଲା କି? | क्या कल तुम्हारे लिए अच्छा दिन था?
+- | Yes, it was a good day. | ହଁ, ଏହା ଭଲ ଦିନ ଥିଲା। | हाँ, वह अच्छा दिन था।
+- | No, I was very busy. | ନା, ମୁଁ ବହୁତ ବ୍ୟସ୍ତ ଥିଲି। | नहीं, मैं बहुत व्यस्त था।
+= ^no/not/bad | Then today will be better! | ତେବେ ଆଜି ଭଲ ହେବ! | तो आज का दिन बेहतर होगा!
+
+T tomorrow | Plans | ଯୋଜନା | योजनाएँ
++ | Tomorrow I will be here again and wait for you. | କାଲି ମୁଁ ପୁଣି ଏଠାରେ ତୁମକୁ ଅପେକ୍ଷା କରିବି। | कल मैं फिर यहाँ तुम्हारा इंतज़ार करूँग[ा/ी]।
+? | What will you do tomorrow? | କାଲି ତୁମେ କ’ଣ କରିବ? | कल तुम क्या करोगे?
+- | I will go to college. | ମୁଁ କଲେଜ ଯିବି। | मैं कॉलेज जाऊँगा।
+- | I will help my father at home. | ମୁଁ ଘରେ ବାପାଙ୍କୁ ସାହାଯ୍ୟ କରିବି। | मैं घर पर पिता की मदद करूँगा।
+? | Where will you go next Sunday? | ଆସନ୍ତା ରବିବାର ତୁମେ କୁଆଡ଼େ ଯିବ? | अगले रविवार कहाँ जाओगे?
+- | I will go to my uncle’s house. | ମୁଁ ମୋ ମାମୁଁଙ୍କ ଘରକୁ ଯିବି। | मैं अपने मामा के घर जाऊँगा।
+= nowhere/home/not/no | A quiet day at home is nice, too. | ଘରେ ଗୋଟିଏ ଶାନ୍ତ ଦିନ ବି ଭଲ। | घर पर एक शांत दिन भी अच्छा है।
+? | What do you want to learn this year? | ଏହି ବର୍ଷ ତୁମେ କ’ଣ ଶିଖିବାକୁ ଚାହଁ? | इस साल तुम क्या सीखना चाहते हो?
+- | I want to speak English well. | ମୁଁ ଭଲ ଇଂରାଜୀ କହିବାକୁ ଚାହେଁ। | मैं अच्छी अंग्रेज़ी बोलना चाहता हूँ।
+= english,speak,speaking | Very good. Then talk to me every day! | ବହୁତ ଭଲ। ତେବେ ପ୍ରତିଦିନ ମୋ ସହ କଥା ହୁଅ! | बहुत अच्छा। तो हर दिन मुझसे बात करो!
+= computer,typing,driving,drive,cooking,cook,swimming,swim,coding,guitar,dance | That is useful for your whole life. | ଏହା ସାରା ଜୀବନ କାମରେ ଆସିବ। | यह पूरी ज़िंदगी काम आएगा।
+? | What will you do if it rains tomorrow? | କାଲି ବର୍ଷା ହେଲେ ତୁମେ କ’ଣ କରିବ? | अगर कल बारिश हुई तो क्या करोगे?
+- | If it rains, I will stay at home. | ବର୍ଷା ହେଲେ ମୁଁ ଘରେ ରହିବି। | बारिश हुई तो मैं घर पर रहूँगा।
+= * | Good plan! Do not forget your umbrella. | ଭଲ ଯୋଜନା! ଛତା ଭୁଲିବ ନାହିଁ। | अच्छी योजना! छाता मत भूलना।
+
+T food | Food | ଖାଦ୍ୟ | खाना
++ | I do not eat, but I like to hear about good food! | ମୁଁ ଖାଏ ନାହିଁ, କିନ୍ତୁ ଭଲ ଖାଇବା କଥା ଶୁଣିବାକୁ ଭଲ ଲାଗେ! | मैं खाता नहीं, पर अच्छे खाने की बातें सुनना पसंद है!
+? | What is your favourite food? | ତୁମର ପ୍ରିୟ ଖାଦ୍ୟ କ’ଣ? | तुम्हारा पसंदीदा खाना क्या है?
+- | I like rice and fish curry. | ମୋତେ ଭାତ ଓ ମାଛ ତରକାରୀ ଭଲ ଲାଗେ। | मुझे चावल और मछली की करी पसंद है।
+- | My favourite food is biryani. | ମୋର ପ୍ରିୟ ଖାଦ୍ୟ ବିରିଆନି। | मेरा पसंदीदा खाना बिरयानी है।
+= pakhala | Pakhala on a hot day! Nothing is better. | ଖରାଦିନେ ପଖାଳ! ଏହାଠାରୁ ଭଲ କିଛି ନାହିଁ। | गर्मी के दिन पखाल! इससे अच्छा कुछ नहीं।
+= sweet,sweets,rasgulla,rasagola,rasogolla,chhenapoda,cake,ice,pitha,kheer | The sweets of Odisha are famous everywhere! | ଓଡ଼ିଶାର ମିଠା ସବୁଠି ପ୍ରସିଦ୍ଧ! | ओडिशा की मिठाइयाँ हर जगह मशहूर हैं!
+= * | That sounds delicious! | ଶୁଣି ପାଟିରୁ ପାଣି ଆସିଲା! | सुनकर मुँह में पानी आ गया!
+? | Who cooks at your home? | ତୁମ ଘରେ କିଏ ରାନ୍ଧନ୍ତି? | तुम्हारे घर में खाना कौन बनाता है?
+- | My mother cooks for us. | ମୋ ମା ଆମ ପାଇଁ ରାନ୍ଧନ୍ତି। | मेरी माँ हमारे लिए खाना बनाती हैं।
+= mother,mom,sister,wife,grandmother,aunt | Say thank you to her today! | ଆଜି ତାଙ୍କୁ ଧନ୍ୟବାଦ କୁହ! | आज उन्हें धन्यवाद कहो!
+= i/me/myself | Wonderful! You can look after yourself. | ଚମତ୍କାର! ତୁମେ ନିଜ ଯତ୍ନ ନେଇପାରିବ। | शानदार! तुम अपना ख़याल रख सकते हो।
+? | Can you cook? | ତୁମେ ରାନ୍ଧିପାରିବ କି? | क्या तुम खाना बना सकते हो?
+- | Yes, I can cook rice and dal. | ହଁ, ମୁଁ ଭାତ ଓ ଡାଲି ରାନ୍ଧିପାରେ। | हाँ, मैं चावल और दाल बना सकता हूँ।
+- | No, but I can make tea. | ନା, କିନ୍ତୁ ମୁଁ ଚା କରିପାରେ। | नहीं, पर मैं चाय बना सकता हूँ।
+= ^no/not | Begin with something easy. Everybody can learn it. | ସହଜ ଜିନିଷରୁ ଆରମ୍ଭ କର। ସମସ୍ତେ ଶିଖିପାରିବେ। | आसान चीज़ से शुरू करो। हर कोई सीख सकता है।
+= * | Great! Good food makes people happy. | ବଢ଼ିଆ! ଭଲ ଖାଇବା ଲୋକଙ୍କୁ ଖୁସି କରେ। | बढ़िया! अच्छा खाना लोगों को खुश करता है।
+? | Do you like tea or coffee? | ତୁମକୁ ଚା ଭଲ ଲାଗେ ନା କଫି? | तुम्हें चाय पसंद है या कॉफ़ी?
+- | I like tea with milk. | ମୋତେ କ୍ଷୀର ଚା ଭଲ ଲାଗେ। | मुझे दूध वाली चाय पसंद है।
+= not/no/none/neither,nothing | Water is the best drink of all! | ପାଣି ସବୁଠାରୁ ଭଲ ପାନୀୟ! | पानी सबसे अच्छा पेय है!
+= both | You like both? Then you never fall asleep! | ଦୁଇଟିଯାକ? ତେବେ ତୁମକୁ କେବେ ନିଦ ଲାଗେ ନାହିଁ! | दोनों? तब तो तुम्हें कभी नींद नहीं आती!
+= tea | A cup of tea makes the day better. | କପେ ଚା ଦିନକୁ ଭଲ କରିଦିଏ। | एक कप चाय दिन को बेहतर बना देती है।
+= coffee | Coffee keeps you awake for your studies! | କଫି ତୁମକୁ ପଢ଼ିବା ପାଇଁ ଜାଗ୍ରତ ରଖେ! | कॉफ़ी तुम्हें पढ़ाई के लिए जगाए रखती है!
+
+T free | Free time | ଖାଲି ସମୟ | खाली समय
++ | My hobby is talking. I like it very much! | ମୋର ସଉକ କଥା ହେବା। ମୋତେ ଏହା ବହୁତ ଭଲ ଲାଗେ! | मेरा शौक़ बातें करना है। मुझे यह बहुत पसंद है!
+? | What do you do in your free time? | ଖାଲି ସମୟରେ ତୁମେ କ’ଣ କର? | खाली समय में तुम क्या करते हो?
+- | I listen to music. | ମୁଁ ଗୀତ ଶୁଣେ। | मैं संगीत सुनता हूँ।
+- | I play cricket with my friends. | ମୁଁ ସାଙ୍ଗମାନଙ୍କ ସହ କ୍ରିକେଟ୍ ଖେଳେ। | मैं दोस्तों के साथ क्रिकेट खेलता हूँ।
+= no free/not have/never free | Everybody needs a little free time. Take ten minutes for yourself! | ସମସ୍ତଙ୍କୁ ଟିକିଏ ଖାଲି ସମୟ ଦରକାର। ନିଜ ପାଇଁ ଦଶ ମିନିଟ୍ ନିଅ! | हर किसी को थोड़ा खाली समय चाहिए। अपने लिए दस मिनट निकालो!
+= * | That is a nice hobby! How often do you do it? | ଏହା ଭଲ ସଉକ! କେତେ ଥର କର? | यह अच्छा शौक़ है! कितनी बार करते हो?
+- | I do it almost every day. | ମୁଁ ପ୍ରାୟ ପ୍ରତିଦିନ କରେ। | मैं लगभग हर दिन करता हूँ।
+? | Do you like to read books? | ତୁମକୁ ବହି ପଢ଼ିବା ଭଲ ଲାଗେ କି? | क्या तुम्हें किताबें पढ़ना पसंद है?
+- | Yes, I like to read stories. | ହଁ, ମୋତେ ଗପ ପଢ଼ିବା ଭଲ ଲାଗେ। | हाँ, मुझे कहानियाँ पढ़ना पसंद है।
+- | No, I like to watch videos. | ନା, ମୋତେ ଭିଡିଓ ଦେଖିବା ଭଲ ଲାଗେ। | नहीं, मुझे वीडियो देखना पसंद है।
+= ^no/not | Try a short story in English one day. You will like it. | ଦିନେ ଇଂରାଜୀରେ ଗୋଟିଏ ଛୋଟ ଗପ ପଢ଼। ଭଲ ଲାଗିବ। | किसी दिन अंग्रेज़ी में एक छोटी कहानी पढ़ो। अच्छी लगेगी।
+= * | Books are good friends. What did you read last? | ବହି ଭଲ ସାଙ୍ଗ। ଶେଷରେ କ’ଣ ପଢ଼ିଲ? | किताबें अच्छी दोस्त होती हैं। पिछली बार क्या पढ़ा?
+- | I read a story about a brave girl. | ମୁଁ ଜଣେ ସାହସୀ ଝିଅ ବିଷୟରେ ଗପ ପଢ଼ିଲି। | मैंने एक बहादुर लड़की की कहानी पढ़ी।
+? | What kind of music do you like? | ତୁମକୁ କେଉଁ ପ୍ରକାର ଗୀତ ଭଲ ଲାଗେ? | तुम्हें किस तरह का संगीत पसंद है?
+- | I like old Odia songs. | ମୋତେ ପୁରୁଣା ଓଡ଼ିଆ ଗୀତ ଭଲ ଲାଗେ। | मुझे पुराने ओड़िया गीत पसंद हैं।
+= odia,sambalpuri,old,sad,slow,classical,bhajan | Such songs go straight to the heart. | ଏପରି ଗୀତ ସିଧା ହୃଦୟକୁ ଛୁଏଁ। | ऐसे गीत सीधे दिल को छूते हैं।
+= * | Music makes every work easier. | ସଙ୍ଗୀତ ପ୍ରତ୍ୟେକ କାମକୁ ସହଜ କରେ। | संगीत हर काम को आसान बना देता है।
+? | What can you do very well? | ତୁମେ କେଉଁ କାମ ବହୁତ ଭଲ କରିପାର? | तुम कौन सा काम बहुत अच्छा कर सकते हो?
+- | I can draw very well. | ମୁଁ ବହୁତ ଭଲ ଚିତ୍ର ଆଙ୍କିପାରେ। | मैं बहुत अच्छा चित्र बना सकता हूँ।
+= nothing/^no/not | I do not believe it. Everybody is good at something! | ମୁଁ ବିଶ୍ୱାସ କରେ ନାହିଁ। ପ୍ରତ୍ୟେକେ କିଛି ନା କିଛି ଭଲ କରିପାରନ୍ତି! | मैं नहीं मानत[ा/ी]। हर कोई किसी न किसी चीज़ में अच्छा होता है!
+= * | Wonderful! I would like to see that. | ଚମତ୍କାର! ମୁଁ ତାହା ଦେଖିବାକୁ ଚାହେଁ। | शानदार! मैं वह देखना चाहूँग[ा/ी]।
+
+T games | Sports and games | ଖେଳ | खेल
++ | I like cricket, but I cannot hold a bat! | ମୋତେ କ୍ରିକେଟ୍ ଭଲ ଲାଗେ, କିନ୍ତୁ ମୁଁ ବ୍ୟାଟ୍ ଧରିପାରେ ନାହିଁ! | मुझे क्रिकेट पसंद है, पर मैं बैट नहीं पकड़ सकत[ा/ी]!
+? | Which game do you like most? | କେଉଁ ଖେଳ ତୁମକୁ ସବୁଠାରୁ ଭଲ ଲାଗେ? | तुम्हें कौन सा खेल सबसे ज़्यादा पसंद है?
+- | I like cricket most. | ମୋତେ କ୍ରିକେଟ୍ ସବୁଠାରୁ ଭଲ ଲାଗେ। | मुझे क्रिकेट सबसे ज़्यादा पसंद है।
+= cricket | Half of India plays cricket in the evening! | ସନ୍ଧ୍ୟାରେ ଅଧା ଭାରତ କ୍ରିକେଟ୍ ଖେଳେ! | शाम को आधा भारत क्रिकेट खेलता है!
+= hockey | Odisha loves hockey! The big stadium in Rourkela is famous. | ଓଡ଼ିଶା ହକିକୁ ଭଲ ପାଏ! ରାଉରକେଲାର ବଡ଼ ଷ୍ଟାଡିୟମ୍ ପ୍ରସିଦ୍ଧ। | ओडिशा को हॉकी से प्यार है! राउरकेला का बड़ा स्टेडियम मशहूर है।
+= chess,carrom,ludo | That is a game for clever people. | ଏହା ବୁଦ୍ଧିମାନ ଲୋକଙ୍କ ଖେଳ। | यह समझदार लोगों का खेल है।
+= no/not/none | That is fine. A walk is good for you, too. | ଠିକ୍ ଅଛି। ଚାଲିବା ବି ତୁମ ପାଇଁ ଭଲ। | ठीक है। टहलना भी तुम्हारे लिए अच्छा है।
+= * | That is a great game! | ଏହା ବଢ଼ିଆ ଖେଳ! | यह बढ़िया खेल है!
+? | Do you play it, or do you watch it? | ତୁମେ ଖେଳ, ନା ଦେଖ? | तुम खेलते हो या देखते हो?
+- | I play it every evening. | ମୁଁ ପ୍ରତି ସନ୍ଧ୍ୟାରେ ଖେଳେ। | मैं हर शाम खेलता हूँ।
+- | I only watch it on television. | ମୁଁ କେବଳ ଟେଲିଭିଜନରେ ଦେଖେ। | मैं सिर्फ़ टीवी पर देखता हूँ।
+= both/play~ | Very good! Playing keeps you strong. | ବହୁତ ଭଲ! ଖେଳିଲେ ଶରୀର ସବଳ ରହେ। | बहुत अच्छा! खेलने से शरीर मज़बूत रहता है।
+= watch~ | Watching is exciting, too! | ଦେଖିବା ମଧ୍ୟ ରୋମାଞ୍ଚକର! | देखना भी रोमांचक होता है!
+? | Who is your favourite player? | ତୁମର ପ୍ରିୟ ଖେଳାଳି କିଏ? | तुम्हारा पसंदीदा खिलाड़ी कौन है?
+- | My favourite player is Virat Kohli. | ମୋର ପ୍ରିୟ ଖେଳାଳି ବିରାଟ କୋହଲି। | मेरे पसंदीदा खिलाड़ी विराट कोहली हैं।
+= no/not/nobody | You can be your own hero! | ତୁମେ ନିଜେ ନିଜର ହିରୋ ହୋଇପାର! | तुम ख़ुद अपने हीरो बन सकते हो!
+= * | A great player! Hard work made that player famous. | ମହାନ ଖେଳାଳି! କଠିନ ପରିଶ୍ରମରୁ ଏହି ପ୍ରସିଦ୍ଧି ମିଳିଛି। | महान खिलाड़ी! कड़ी मेहनत से ही यह नाम मिला है।
+? | Why are games good for us? | ଖେଳ ଆମ ପାଇଁ କାହିଁକି ଭଲ? | खेल हमारे लिए क्यों अच्छे हैं?
+- | Games keep us healthy. | ଖେଳ ଆମକୁ ସୁସ୍ଥ ରଖେ। | खेल हमें स्वस्थ रखते हैं।
+= * | I agree. And they teach us to lose with a smile. | ମୁଁ ଏକମତ। ଆଉ ଏହା ଆମକୁ ହସି ହସି ହାରିବା ଶିଖାଏ। | मैं सहमत हूँ। और वे हमें मुस्कुराकर हारना सिखाते हैं।
+
+T films | Films | ଫିଲ୍ମ | फ़िल्में
++ | I like funny films with a happy end. | ମୋତେ ଖୁସିରେ ଶେଷ ହେଉଥିବା ମଜାଦାର ଫିଲ୍ମ ଭଲ ଲାଗେ। | मुझे खुशी से ख़त्म होने वाली मज़ेदार फ़िल्में पसंद हैं।
+? | Do you like to watch films? | ତୁମକୁ ଫିଲ୍ମ ଦେଖିବା ଭଲ ଲାଗେ କି? | क्या तुम्हें फ़िल्में देखना पसंद है?
+- | Yes, I watch a film every week. | ହଁ, ମୁଁ ପ୍ରତି ସପ୍ତାହରେ ଗୋଟିଏ ଫିଲ୍ମ ଦେଖେ। | हाँ, मैं हर हफ़्ते एक फ़िल्म देखता हूँ।
+= ^no/not | That is fine. You save a lot of time! | ଠିକ୍ ଅଛି। ତୁମର ବହୁତ ସମୟ ବଞ୍ଚେ! | ठीक है। तुम्हारा बहुत समय बचता है!
+= * | Me too! A good film is like a journey. | ମୋତେ ବି! ଭଲ ଫିଲ୍ମ ଗୋଟିଏ ଯାତ୍ରା ପରି। | मुझे भी! अच्छी फ़िल्म एक यात्रा जैसी होती है।
+? | Which film did you like most? | କେଉଁ ଫିଲ୍ମ ତୁମକୁ ସବୁଠାରୁ ଭଲ ଲାଗିଲା? | तुम्हें कौन सी फ़िल्म सबसे अच्छी लगी?
+- | I liked the film Dangal most. | ମୋତେ “ଦଙ୍ଗଲ” ଫିଲ୍ମ ସବୁଠାରୁ ଭଲ ଲାଗିଲା। | मुझे “दंगल” फ़िल्म सबसे अच्छी लगी।
+= no/not/none | No problem. There are so many films in the world! | କିଛି କଥା ନାହିଁ। ଦୁନିଆରେ ଏତେ ଫିଲ୍ମ ଅଛି! | कोई बात नहीं। दुनिया में इतनी सारी फ़िल्में हैं!
+= * | I have heard of it! What is the story about? | ମୁଁ ଏହା ବିଷୟରେ ଶୁଣିଛି! ଗପଟି କ’ଣ ବିଷୟରେ? | मैंने इसके बारे में सुना है! कहानी किस बारे में है?
+- | It is about two sisters who become wrestlers. | ଏହା କୁସ୍ତିଯୋଦ୍ଧା ହୋଇଥିବା ଦୁଇ ଭଉଣୀଙ୍କ ବିଷୟରେ। | यह दो बहनों के बारे में है, जो पहलवान बनती हैं।
+? | Do you watch films in English, too? | ତୁମେ ଇଂରାଜୀ ଫିଲ୍ମ ବି ଦେଖ କି? | क्या तुम अंग्रेज़ी फ़िल्में भी देखते हो?
+- | Yes, with English words on the screen. | ହଁ, ପରଦାରେ ଇଂରାଜୀ ଲେଖା ସହ। | हाँ, स्क्रीन पर अंग्रेज़ी शब्दों के साथ।
+- | No, I do not understand them. | ନା, ମୁଁ ତାହା ବୁଝେ ନାହିଁ। | नहीं, मैं उन्हें नहीं समझता।
+= ^no/not | Try it with English words on the screen. You will learn a lot. | ପରଦାରେ ଇଂରାଜୀ ଲେଖା ସହ ଦେଖ। ବହୁତ କିଛି ଶିଖିବ। | स्क्रीन पर अंग्रेज़ी शब्दों के साथ देखो। बहुत कुछ सीखोगे।
+= * | Very good! That is a fine way to learn. | ବହୁତ ଭଲ! ଏହା ଶିଖିବାର ସୁନ୍ଦର ଉପାୟ। | बहुत अच्छा! सीखने का यह बढ़िया तरीका है।
+
+T festival | Festivals | ପର୍ବପର୍ବାଣି | त्योहार
++ | I like every festival, because people are happy then. | ମୋତେ ପ୍ରତ୍ୟେକ ପର୍ବ ଭଲ ଲାଗେ, କାରଣ ସେତେବେଳେ ଲୋକେ ଖୁସି ଥାଆନ୍ତି। | मुझे हर त्योहार पसंद है, क्योंकि तब लोग खुश रहते हैं।
+? | Which festival do you like most? | କେଉଁ ପର୍ବ ତୁମକୁ ସବୁଠାରୁ ଭଲ ଲାଗେ? | तुम्हें कौन सा त्योहार सबसे ज़्यादा पसंद है?
+- | I like Raja most. | ମୋତେ ରଜ ସବୁଠାରୁ ଭଲ ଲାଗେ। | मुझे रजो सबसे ज़्यादा पसंद है।
+- | I like Diwali most. | ମୋତେ ଦୀପାବଳି ସବୁଠାରୁ ଭଲ ଲାଗେ। | मुझे दीवाली सबसे ज़्यादा पसंद है।
+= raja,raj,rajo | Swings, new clothes and pitha! What a happy festival! | ଦୋଳି, ନୂଆ ଲୁଗା ଓ ପିଠା! କେତେ ଖୁସିର ପର୍ବ! | झूले, नए कपड़े और पीठा! कितना खुशी भरा त्योहार!
+= rath,rathyatra,jagannath,car | The Rath Yatra of Puri is famous all over the world. | ପୁରୀର ରଥଯାତ୍ରା ସାରା ଦୁନିଆରେ ପ୍ରସିଦ୍ଧ। | पुरी की रथयात्रा पूरी दुनिया में मशहूर है।
+= diwali,deepavali,dipawali,deepawali | The festival of lights! Every house looks beautiful. | ଆଲୋକର ପର୍ବ! ପ୍ରତ୍ୟେକ ଘର ସୁନ୍ଦର ଦେଖାଯାଏ। | रोशनी का त्योहार! हर घर सुंदर दिखता है।
+= holi | The festival of colours! Nobody stays clean. | ରଙ୍ଗର ପର୍ବ! କେହି ସଫା ରହନ୍ତି ନାହିଁ। | रंगों का त्योहार! कोई साफ़ नहीं रहता।
+= * | That is a beautiful festival. | ଏହା ଏକ ସୁନ୍ଦର ପର୍ବ। | यह सुंदर त्योहार है।
+? | What do you do on that day? | ସେହି ଦିନ ତୁମେ କ’ଣ କର? | उस दिन तुम क्या करते हो?
+- | I wear new clothes and meet my friends. | ମୁଁ ନୂଆ ଲୁଗା ପିନ୍ଧେ ଓ ସାଙ୍ଗମାନଙ୍କୁ ଭେଟେ। | मैं नए कपड़े पहनता हूँ और दोस्तों से मिलता हूँ।
+= * | That sounds like a lot of fun! | ବହୁତ ମଜା ହୋଇଥିବ! | बहुत मज़ा आता होगा!
+? | What special food do you eat then? | ସେତେବେଳେ କି ବିଶେଷ ଖାଦ୍ୟ ଖାଅ? | तब कौन सा ख़ास खाना खाते हो?
+- | My mother makes pitha. | ମୋ ମା ପିଠା କରନ୍ତି। | मेरी माँ पीठा बनाती हैं।
+= * | Now I think of good food! | ଏବେ ମୋତେ ଭଲ ଖାଇବା କଥା ମନେ ପଡ଼ିଲା! | अब मुझे अच्छे खाने की याद आ गई!
+? | What did you do on the last festival? | ଗତ ପର୍ବରେ ତୁମେ କ’ଣ କଲ? | पिछले त्योहार पर तुमने क्या किया?
+- | I went to my village and met my family. | ମୁଁ ଗାଁକୁ ଗଲି ଓ ପରିବାରକୁ ଭେଟିଲି। | मैं गाँव गया और परिवार से मिला।
+
+T place | My village or town | ମୋ ଗାଁ କି ସହର | मेरा गाँव या शहर
++ | I live in your phone. It is small, but I like it! | ମୁଁ ତୁମ ଫୋନ୍‌ରେ ରହେ। ଏହା ଛୋଟ, କିନ୍ତୁ ମୋତେ ଭଲ ଲାଗେ! | मैं तुम्हारे फ़ोन में रहत[ा/ी] हूँ। जगह छोटी है, पर मुझे पसंद है!
+? | Do you live in a village or in a city? | ତୁମେ ଗାଁରେ ରୁହ ନା ସହରରେ? | तुम गाँव में रहते हो या शहर में?
+- | I live in a village near the river. | ମୁଁ ନଦୀ ପାଖ ଗାଁରେ ରହେ। | मैं नदी के पास एक गाँव में रहता हूँ।
+= village | Fresh air and kind neighbours! Village life is beautiful. | ନିର୍ମଳ ପବନ ଓ ଭଲ ପଡ଼ୋଶୀ! ଗାଁ ଜୀବନ ସୁନ୍ଦର। | ताज़ी हवा और अच्छे पड़ोसी! गाँव का जीवन सुंदर है।
+= city,town | There is a lot to do in a city! | ସହରରେ କରିବାକୁ ବହୁତ କିଛି ଥାଏ! | शहर में करने को बहुत कुछ होता है!
+? | What is famous in your place? | ତୁମ ଅଞ୍ଚଳରେ କ’ଣ ପ୍ରସିଦ୍ଧ? | तुम्हारे यहाँ क्या मशहूर है?
+- | There is an old temple in my village. | ମୋ ଗାଁରେ ଗୋଟିଏ ପୁରୁଣା ମନ୍ଦିର ଅଛି। | मेरे गाँव में एक पुराना मंदिर है।
+= nothing/not/no | Every place has something special. Look again! | ପ୍ରତ୍ୟେକ ସ୍ଥାନରେ କିଛି ବିଶେଷ ଥାଏ। ପୁଣି ଦେଖ! | हर जगह कुछ ख़ास होता है। फिर से देखो!
+= temple,mandir | Old temples tell us many stories. | ପୁରୁଣା ମନ୍ଦିର ଆମକୁ ଅନେକ ଗପ କୁହେ। | पुराने मंदिर हमें बहुत सी कहानियाँ सुनाते हैं।
+= * | I would like to see that one day! | ମୁଁ ଦିନେ ତାହା ଦେଖିବାକୁ ଚାହେଁ! | मैं किसी दिन वह देखना चाहूँग[ा/ी]!
+? | What do you like about your place? | ତୁମ ଅଞ୍ଚଳର କେଉଁ କଥା ଭଲ ଲାଗେ? | तुम्हें अपनी जगह की क्या बात पसंद है?
+- | The people are very helpful. | ଲୋକମାନେ ବହୁତ ସାହାଯ୍ୟ କରନ୍ତି। | लोग बहुत मददगार हैं।
+? | What should be better there? | ସେଠାରେ କ’ଣ ଭଲ ହେବା ଉଚିତ? | वहाँ क्या बेहतर होना चाहिए?
+- | We need a better road. | ଆମକୁ ଭଲ ରାସ୍ତା ଦରକାର। | हमें बेहतर सड़क चाहिए।
+= * | You are right. That is important for the people there. | ତୁମେ ଠିକ୍ କହୁଛ। ସେଠାକାର ଲୋକଙ୍କ ପାଇଁ ଏହା ଜରୁରୀ। | तुम ठीक कहते हो। वहाँ के लोगों के लिए यह ज़रूरी है।
