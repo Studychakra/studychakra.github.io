@@ -3,7 +3,7 @@
 import { which, sentences, prepare, polish } from './english-bridge.js';
 import { isRoman, roman } from './english-roman.js';
 const DIR = 'assets/translate/', STORE = 'models-1', FILES = ['bergamot-translator-worker.wasm.gz', 'hi-en/model.bin.gz', 'hi-en/lex.bin.gz', 'hi-en/vocab.spm.gz'].map(f => DIR + f);
-export const SIZE = 17324093, MB = Math.ceil(SIZE / 1e6);
+export const SIZE = 17324093, MB = Math.round(SIZE / 1e6);
 // The engine needs WebAssembly with its fast instructions: Chrome and Edge since 2021, Safari since 16.4
 const fast = () => { try { return WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 253, 15, 253, 98, 11])); } catch { return false; } };
 export const able = typeof WebAssembly === 'object' && typeof DecompressionStream === 'function' && typeof Worker === 'function' && 'caches' in window && fast();
@@ -15,7 +15,9 @@ const kept = async f => (await caches.open(STORE)).match(f);
 // Is everything on the phone already?
 export async function ready() { try { return able && (await Promise.all(FILES.map(kept))).every(Boolean); } catch { return false; } }
 // Fetches what is missing. "part" gets a number from 0 to 1.
-export async function fetchModel(part = () => { }) {
+let loading; const parts = new Set();
+export const fetchModel = (part = () => { }) => { parts.add(part); return loading ||= load(p => parts.forEach(f => f(p))).finally(() => { loading = null; parts.clear(); }); };
+async function load(part) {
   const c = await caches.open(STORE); let done = 0; const more = n => { done += n; part(Math.min(1, done / SIZE)); };
   for (const f of FILES) {
     const old = await c.match(f); if (old) { more((await old.blob()).size); continue; }

@@ -26,10 +26,10 @@ export async function ready() {
 }
 
 // One touch: listen. A second touch: finished. "note" shows a text under the button. Resolves to what was heard or to nothing.
-export async function hearOn(b, { note, part, label, ...opt } = {}) {
+export async function hearOn(b, { note, part, label, rest = T.mic, ...opt } = {}) {
   if (b.classList.contains('on')) { finish(); return null; }
   const say = (t, on) => { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); if (label) label.textContent = t; }; say(T.hearing, true); note(label ? '' : `<p class="en-note">${T.hearing}</p>`);
-  const r = await listen({ ...opt, part }); if (!b.isConnected) return null; say(T.mic, false); note('');
+  const r = await listen({ ...opt, part }); if (!b.isConnected) return null; say(rest, false); note('');
   if (r.heard) return r.heard; if (r.error === 'stopped') return null;
-  note(`<p class="en-note">${T.looking}</p>`); const k = await cause(r); if (b.isConnected) note(help(k)); return null;
+  note(`<p class="en-note">${T.looking}</p>`); const k = opt.lang === 'or-IN' && !/^(none|no-speech|not-allowed|service-not-allowed)$/.test(r.error) ? 'odia' : await cause(r); if (b.isConnected) note(help(k)); return null;
 }
