@@ -1,6 +1,11 @@
 # Progress
 
-Last update: 1 January 2027, 14:20 (India). The owner said: the usage limit ends now, go on from here after 16:00.
+Last update: 1 January 2027, 16:30 (India). The owner went to sleep and said: make everything I told you live (this is the yes for all points below). Work goes on in the cloud without the owner.
+
+## Order of work now
+A. **Students cannot delete their scores any more** (asked and allowed on 1 January). Website: no "Delete my data" in My account, texts in the login window and on the about page. `tools/firestore.rules` version 4: only the owner deletes. The owner must paste the new rules in Firebase (send the text with the owner's address only in the chat, never in this repository).
+B. **Choose the exam after the login** (asked on 1 January): the student first chooses a field (Odisha exams, engineering exams, others). Then home, tests, subjects, library, practice, menu and search show only what belongs to it. It can be changed at any time, and "everything" stays possible.
+C. English course, points 2 to 4 below.
 
 ## Asked on 1 January 2027: English course (zero to advanced)
 The owner gave the yes for going live for all work on the English course (also the Heat Transfer tests and the new Mech Study password) and said that no further question is needed for this work.
