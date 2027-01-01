@@ -79,6 +79,9 @@ export function prepare(s, odia) {
   if (/(की|तुम्हारी|आपकी|मेरी|उसकी) (बहुत )?याद (आ|सता)/.test(t)) back.push(['remember', 'miss']);
   if (/सूरज .*डूब/.test(t)) back.push([/\b(shine|drown|sink|dip)(s?)\b/g, 'set$2']);
   if (/रथ ?यात्रा/.test(t)) back.push([/\bThe yatra\b/g, 'Rath Yatra'], [/\bthe yatra\b/g, 'Rath Yatra']);
+  // परसों is the day after tomorrow or the day before yesterday, कल is tomorrow or yesterday: the verb tells
+  const over = /(?:था|थी|थे|थीं|\S*(?:या|यी|ये|ई|ए|ुआ|ुई|ुए)|किया|मिला|मिले|मिली|देखा|देखी|खेला|बोला|की)(?: है| हैं| हूँ)?[।?]?$/.test(t); if (has('परसों')) { t = t.replace(word('परसों'), 'कल'); back.push([/\b(?:tomorrow|yesterday)\b/i, w => `${w[0] === w[0].toUpperCase() ? 'The' : 'the'} day ${over ? 'before yesterday' : 'after tomorrow'}`]); }
+  else if (/कल (?:एक |मेरी |मेरा |मेरे |हमारी |हमारा )*(?:परीक्षा|छुट्टी|इंटरव्यू|पेपर|शादी|जन्मदिन|मैच|टेस्ट|क्लास|मीटिंग) है/.test(t)) back.push([/\byesterday\b/, 'tomorrow']);
   // every day, and not just now
   const often = /(?:ता|ती|ते) (?:हूँ|हूं|है|हैं|हो)[।?]?$/.test(t) && !/ रह[ाीे] (?:हूँ|है|हैं|हो)/.test(t) || /नहीं \S+(?:ता|ती|ते)[।?]?$/.test(t); if (often) back.push([/[\s\S]+/, /\?$|क्या |कहाँ|कब |कैसे|क्यों|कितन|कौन/.test(t) ? x => daily(/ने जात/.test(t))(dailyAsk(x)) : daily(/ने जात/.test(t))]);
   if (has('परीक्षा|परीक्षाएँ|परीक्षाओं') && !/टेस्ट/.test(t)) back.push([/\ba test\b/g, 'an exam'], [/\b[Tt]est(s?)\b/g, 'exam$1']);
