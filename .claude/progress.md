@@ -34,3 +34,6 @@ The browser tests and test sentences were in `tools/drafts/` of the work branch,
 - English course, Heat Transfer tests (`heat-transfer-practice-1`, `heat-expected-1` to `-4`), new Mech Study password.
 - 840 questions checked, `industrial-practice-1`, five open English tests, new password of the Owner desk.
 - In the mock tests the topic "Expected questions" of any subject gets a folder of its own at the top (`assets/js/folders.js`): give its tests this topic and add the topic to the group in `content/catalog.json`.
+
+## Automatic tests (separate work, branch `claude/project-thread-2xe8b7`)
+Asked: keep the useful browser tests and run them on each push. Done: `tools/tests/` (run with `node tools/tests/run.mjs`) and `.github/workflows/tests.yml`, pull request opened. Next step: first run on GitHub green, then the owner merges. `tools/drafts/tests/` may be deleted after that.
