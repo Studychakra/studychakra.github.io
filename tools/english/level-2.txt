@@ -1,0 +1,413 @@
+L Making sentences | ବାକ୍ୟ ଗଢ଼ିବା | वाक्य बनाना | ଶବ୍ଦକୁ ଠିକ୍ କ୍ରମରେ ରଖି ନିଜେ ବାକ୍ୟ ଗଢ଼ନ୍ତୁ। | शब्दों को सही क्रम में रखकर खुद वाक्य बनाइए।
+@ word-order | Word order | ଶବ୍ଦର କ୍ରମ: କିଏ, କାମ, କ’ଣ | शब्दों का क्रम: कौन, काम, क्या
+o ଏହା ସବୁଠାରୁ ବଡ଼ ପାର୍ଥକ୍ୟ। ଓଡ଼ିଆରେ କ୍ରିୟା ଶେଷରେ ଆସେ: “ମୁଁ ଭାତ ଖାଏ”। ଇଂରାଜୀରେ କ୍ରିୟା ମଝିରେ ଆସେ: “I eat rice”।
+h यह सबसे बड़ा फ़र्क़ है। हिंदी में क्रिया अंत में आती है: “मैं चावल खाता हूँ”। अंग्रेज़ी में क्रिया बीच में आती है: “I eat rice”।
+o ସୂତ୍ର: କିଏ + କାମ + କ’ଣ + କେଉଁଠି + କେବେ। I + eat + rice + at home + every day.
+h सूत्र: कौन + काम + क्या + कहाँ + कब। I + eat + rice + at home + every day.
+T କିଏ ~ कौन | କାମ ~ काम | କ’ଣ ~ क्या | କେଉଁଠି ~ कहाँ | କେବେ ~ कब
+r I | eat | rice | at home | every day.
+r She | reads | a book | in the library | on Sunday.
+r We | play | cricket | in the field | in the evening.
+e I eat rice. | ମୁଁ ଭାତ ଖାଏ। | मैं चावल खाता हूँ।
+e We speak Odia at home. | ଆମେ ଘରେ ଓଡ଼ିଆ କହୁ। | हम घर पर ओडिया बोलते हैं।
+e They play cricket in the field. | ସେମାନେ ପଡ଼ିଆରେ କ୍ରିକେଟ୍ ଖେଳନ୍ତି। | वे मैदान में क्रिकेट खेलते हैं।
+e My mother makes tea every morning. | ମୋର ମା ପ୍ରତିଦିନ ସକାଳେ ଚା ତିଆରି କରନ୍ତି। | मेरी माँ रोज़ सुबह चाय बनाती हैं।
+e I read a newspaper every day. | ମୁଁ ପ୍ରତିଦିନ ଖବରକାଗଜ ପଢ଼େ। | मैं रोज़ अख़बार पढ़ता हूँ।
+e You know my brother. | ତୁମେ ମୋ ଭାଇକୁ ଜାଣ। | तुम मेरे भाई को जानते हो।
+e My father goes to the market on Sunday. | ମୋର ବାପା ରବିବାର ବଜାରକୁ ଯାଆନ୍ତି। | मेरे पिता रविवार को बाज़ार जाते हैं।
+x I rice eat. | I eat rice. | କାମ (eat) ଆଗ, ଜିନିଷ (rice) ପରେ। | काम (eat) पहले, चीज़ (rice) बाद में।
+x I very like mangoes. | I like mangoes very much. | very much ଶେଷରେ ଆସେ। | very much अंत में आता है।
+x Every day to school I go. | I go to school every day. | ସମୟ ସାଧାରଣତଃ ଶେଷରେ ଆସେ। | समय आम तौर पर अंत में आता है।
+q = ମୁଁ କ୍ଷୀର ପିଏ। | I drink milk. | I milk drink. | Milk I drink am. | I am drink milk. | କିଏ + କାମ + କ’ଣ। | कौन + काम + क्या।
+q Put in order: play / we / football | We play football. | We football play. | Play we football. | Football we play. | We + play + football। | We + play + football।
+q Which sentence is correct? | She reads a book at home. | She a book reads at home. | She at home a book reads. | Reads she a book at home. | କିଏ + କାମ + କ’ଣ + କେଉଁଠି। | कौन + काम + क्या + कहाँ।
+q In “They sell fruit in the market”, which word is the verb (କାମ)? | sell | They | fruit | market | ବିକିବା କାମଟି sell। | बेचने का काम sell है।
+q = ସେମାନେ ଓଡ଼ିଆ କହନ୍ତି। | They speak Odia. | They Odia speak. | They are speak Odia. | Speak they Odia. | They + speak + Odia। | They + speak + Odia।
+@ parts-of-speech | Parts of speech: the 8 kinds of words | ଶବ୍ଦର ଆଠଟି ପ୍ରକାର (Parts of speech) | शब्दों के आठ प्रकार (Parts of speech)
+o ବାକ୍ୟରେ ପ୍ରତ୍ୟେକ ଶବ୍ଦର ଗୋଟିଏ କାମ ଥାଏ। କାମ ଅନୁସାରେ ଶବ୍ଦକୁ ଆଠ ଭାଗରେ ବାଣ୍ଟାଯାଏ।
+h वाक्य में हर शब्द का एक काम होता है। काम के हिसाब से शब्दों के आठ भाग होते हैं।
+o ପ୍ରଥମେ ତିନୋଟି ଚିହ୍ନନ୍ତୁ: ନାମ (noun), କାମ (verb) ଓ ଗୁଣ (adjective)। The tall boy runs: tall = ଗୁଣ, boy = ନାମ, runs = କାମ।
+h पहले तीन पहचानिए: नाम (noun), काम (verb) और गुण (adjective)। The tall boy runs: tall = गुण, boy = नाम, runs = काम।
+T ପ୍ରକାର ~ प्रकार | କାମ ~ काम | Examples
+r Noun (ବିଶେଷ୍ୟ) ~ Noun (संज्ञा) | ଲୋକ, ଜାଗା, ଜିନିଷର ନାମ ~ व्यक्ति, जगह, चीज़ का नाम | Ravi, Cuttack, book
+r Pronoun (ସର୍ବନାମ) ~ Pronoun (सर्वनाम) | ନାମ ବଦଳରେ ଆସେ ~ नाम की जगह आता है | he, she, it, they
+r Verb (କ୍ରିୟା) ~ Verb (क्रिया) | କାମ କିମ୍ବା ଅବସ୍ଥା ~ काम या अवस्था | go, eat, is, have
+r Adjective (ବିଶେଷଣ) ~ Adjective (विशेषण) | ନାମର ଗୁଣ କହେ ~ नाम का गुण बताता है | good, tall, red, five
+r Adverb (କ୍ରିୟା ବିଶେଷଣ) ~ Adverb (क्रिया विशेषण) | କାମ କିପରି, କେବେ, କେଉଁଠି ~ काम कैसे, कब, कहाँ | slowly, now, here, very
+r Preposition | ସ୍ଥାନ ବା ସମ୍ପର୍କ କହେ ~ जगह या संबंध बताता है | in, on, to, from, with
+r Conjunction | ଯୋଡ଼େ ~ जोड़ता है | and, but, because
+r Interjection | ହଠାତ୍ ଭାବ ~ अचानक भाव | Oh!, Wow!, Alas!
+e The tall boy runs fast. | ଡେଙ୍ଗା ପୁଅଟି ଜୋରରେ ଦୌଡ଼େ। | लंबा लड़का तेज़ दौड़ता है।
+e She sings sweetly. | ସେ ମଧୁର ସ୍ୱରରେ ଗାଏ। | वह मीठे स्वर में गाती है।
+e He is a good student. | ସେ ଜଣେ ଭଲ ଛାତ୍ର। | वह एक अच्छा छात्र है।
+e He writes well. | ସେ ଭଲ ଲେଖେ। | वह अच्छा लिखता है।
+e Please walk slowly. | ଦୟାକରି ଧୀରେ ଚାଲନ୍ତୁ। | कृपया धीरे चलिए।
+e The old man is very kind. | ବୃଦ୍ଧ ଲୋକଟି ବହୁତ ଦୟାଳୁ। | बूढ़ा आदमी बहुत दयालु है।
+x He runs fastly. | He runs fast. | fast ର adverb ମଧ୍ୟ fast, fastly ନୁହେଁ। | fast का adverb भी fast है, fastly नहीं।
+x She sings good. | She sings well. | କାମ କିପରି ହୁଏ = adverb (well)। | काम कैसे होता है = adverb (well)।
+q In “The red car stopped suddenly”, which word is an adjective? | red | car | stopped | suddenly | red କାରର ଗୁଣ କହେ। | red कार का गुण बताता है।
+q In “They went home early”, which word is the verb? | went | They | home | early | ଯିବା କାମ = went। | जाने का काम = went।
+q Which word is a noun? | honesty | honest | honestly | be | honesty = ସଚ୍ଚୋଟତା, ଗୋଟିଏ ଗୁଣର ନାମ। | honesty = ईमानदारी, एक गुण का नाम।
+q He speaks English ___. | well | good | goodly | nicely good | speaks (କାମ) କିପରି = well। | speaks (काम) कैसे = well।
+q In “I am tired but happy”, “but” is a | conjunction | noun | verb | preposition | but ଦୁଇଟି କଥାକୁ ଯୋଡ଼େ। | but दो बातों को जोड़ता है।
+@ nouns | Nouns: names of people, places and things | ବିଶେଷ୍ୟ (Noun): ନାମ ଶବ୍ଦ | संज्ञा (Noun): नाम वाले शब्द
+o ଯାହାର ନାମ ଅଛି, ତାହା noun: ଲୋକ, ଜାଗା, ଜିନିଷ, ପଶୁ ଏବଂ ଭାବ (ସୁଖ, ସାହସ)। Noun ପାଞ୍ଚ ପ୍ରକାର।
+h जिसका कोई नाम है वह noun है: व्यक्ति, जगह, चीज़, जानवर और भाव (सुख, साहस)। Noun पाँच प्रकार के हैं।
+o ଲୋକ ବା ଜାଗାର ନିଜ ନାମ (Proper noun) ସବୁବେଳେ ବଡ଼ ଅକ୍ଷରରୁ ଆରମ୍ଭ ହୁଏ: Ravi, Odisha, Monday।
+h व्यक्ति या जगह का अपना नाम (Proper noun) हमेशा बड़े अक्षर से शुरू होता है: Ravi, Odisha, Monday।
+T ପ୍ରକାର ~ प्रकार | ଅର୍ଥ ~ अर्थ | Examples
+r Proper noun | ଜଣକର ବା ଗୋଟିକର ନିଜ ନାମ ~ किसी एक का अपना नाम | Sita, Puri, Mahanadi
+r Common noun | ସାଧାରଣ ନାମ ~ सामान्य नाम | girl, city, river
+r Collective noun | ଦଳର ନାମ ~ समूह का नाम | team, class, army
+r Material noun | ଯେଉଁଥିରୁ ତିଆରି ~ जिससे चीज़ बनती है | gold, wood, rice
+r Abstract noun | ଭାବ ବା ଗୁଣ ~ भाव या गुण | love, honesty, childhood
+T ଦଳ ପାଇଁ ଶବ୍ଦ ~ समूह के शब्द | ପୁରୁଷ ଓ ସ୍ତ୍ରୀ ~ पुल्लिंग और स्त्रीलिंग
+r a bunch of keys | king, queen
+r a team of players | actor, actress
+r a herd of cattle | nephew, niece
+r a flock of birds | husband, wife
+r a bouquet of flowers | bull, cow
+r a swarm of bees | bridegroom, bride
+e Honesty is the best policy. | ସଚ୍ଚୋଟତା ସର୍ବୋତ୍ତମ ନୀତି। | ईमानदारी सबसे अच्छी नीति है।
+e The team is playing well. | ଦଳଟି ଭଲ ଖେଳୁଛି। | टीम अच्छा खेल रही है।
+e Gold is a costly metal. | ସୁନା ଏକ ମୂଲ୍ୟବାନ ଧାତୁ। | सोना एक महँगी धातु है।
+e A bunch of keys is on the table. | ଟେବୁଲ ଉପରେ ପେନ୍ଥାଏ ଚାବି ଅଛି। | मेज़ पर चाबियों का एक गुच्छा है।
+e My niece lives in Sambalpur. | ମୋର ଝିଆରୀ ସମ୍ବଲପୁରରେ ରହେ। | मेरी भतीजी संबलपुर में रहती है।
+e Childhood is a happy time. | ପିଲାଦିନ ଏକ ସୁଖର ସମୟ। | बचपन खुशी का समय है।
+x i live in puri. | I live in Puri. | ଜାଗାର ନାମ ଓ I ବଡ଼ ଅକ୍ଷରରେ। | जगह का नाम और I बड़े अक्षर में।
+x He is a honesty man. | He is an honest man. | ଗୁଣ କହିବାକୁ honest (adjective), honesty ନୁହେଁ। | गुण बताने के लिए honest (adjective), honesty नहीं।
+q Which word is a proper noun? | Cuttack | city | river | gold | Cuttack ଗୋଟିଏ ସହରର ନିଜ ନାମ। | Cuttack एक शहर का अपना नाम है।
+q Which word is an abstract noun? | courage | soldier | iron | army | courage = ସାହସ, ଏକ ଗୁଣ। | courage = साहस, एक गुण।
+q A ___ of bees | swarm | herd | team | bunch | ମହୁମାଛି ଦଳ = swarm। | मधुमक्खियों का झुंड = swarm।
+q The feminine of “nephew” is | niece | aunt | bride | sister | nephew = ପୁତୁରା/ଭଣଜା, niece = ଝିଆରୀ/ଭାଣିଜୀ। | nephew = भतीजा/भांजा, niece = भतीजी/भांजी।
+q The chair is made of ___. (material noun) | wood | carpenter | room | furniture | କାଠ = wood। | लकड़ी = wood।
+@ verbs | 40 daily verbs and their forms | ୪୦ଟି ଦୈନିକ କ୍ରିୟା ଓ ତାହାର ରୂପ | 40 रोज़ की क्रियाएँ और उनके रूप
+o କ୍ରିୟା ବିନା ବାକ୍ୟ ହୁଏ ନାହିଁ। ପ୍ରତ୍ୟେକ କ୍ରିୟାର ତିନୋଟି ମୁଖ୍ୟ ରୂପ ଅଛି: V1 (go), V2 (went), V3 (gone)। ଏହା ସହ -ing ରୂପ: going।
+h क्रिया के बिना वाक्य नहीं बनता। हर क्रिया के तीन मुख्य रूप होते हैं: V1 (go), V2 (went), V3 (gone)। साथ में -ing रूप: going।
+o V2 କେବଳ ଅତୀତ କାଳ ପାଇଁ। V3 have, has, had ସହ ଆସେ। ପ୍ରତିଦିନ ପାଞ୍ଚଟି କ୍ରିୟା ମନେ ରଖନ୍ତୁ, ଆଠ ଦିନରେ ୪୦ଟି ହୋଇଯିବ।
+h V2 केवल बीते समय के लिए है। V3 have, has, had के साथ आता है। रोज़ पाँच क्रियाएँ याद कीजिए, आठ दिन में 40 हो जाएँगी।
+T V1 | ଅର୍ଥ ~ अर्थ | V2 | V3 | -ing
+r go | ଯିବା ~ जाना | went | gone | going
+r come | ଆସିବା ~ आना | came | come | coming
+r eat | ଖାଇବା ~ खाना | ate | eaten | eating
+r drink | ପିଇବା ~ पीना | drank | drunk | drinking
+r read | ପଢ଼ିବା ~ पढ़ना | read | read | reading
+r write | ଲେଖିବା ~ लिखना | wrote | written | writing
+r speak | କହିବା ~ बोलना | spoke | spoken | speaking
+r see | ଦେଖିବା ~ देखना | saw | seen | seeing
+r do | କରିବା ~ करना | did | done | doing
+r make | ତିଆରି କରିବା ~ बनाना | made | made | making
+r give | ଦେବା ~ देना | gave | given | giving
+r take | ନେବା ~ लेना | took | taken | taking
+r buy | କିଣିବା ~ ख़रीदना | bought | bought | buying
+r sell | ବିକିବା ~ बेचना | sold | sold | selling
+r get | ପାଇବା ~ पाना | got | got | getting
+r sit | ବସିବା ~ बैठना | sat | sat | sitting
+r stand | ଛିଡ଼ା ହେବା ~ खड़ा होना | stood | stood | standing
+r run | ଦୌଡ଼ିବା ~ दौड़ना | ran | run | running
+r sleep | ଶୋଇବା ~ सोना | slept | slept | sleeping
+r wake up | ଉଠିବା ~ जागना | woke up | woken up | waking up
+r know | ଜାଣିବା ~ जानना | knew | known | knowing
+r think | ଭାବିବା ~ सोचना | thought | thought | thinking
+r tell | କହିବା (କାହାକୁ) ~ बताना | told | told | telling
+r say | କହିବା ~ कहना | said | said | saying
+r bring | ଆଣିବା ~ लाना | brought | brought | bringing
+r teach | ପଢ଼ାଇବା ~ पढ़ाना | taught | taught | teaching
+r learn | ଶିଖିବା ~ सीखना | learned | learned | learning
+r forget | ଭୁଲିବା ~ भूलना | forgot | forgotten | forgetting
+r find | ଖୋଜି ପାଇବା ~ ढूँढ लेना | found | found | finding
+r lose | ହଜାଇବା ~ खोना | lost | lost | losing
+r begin | ଆରମ୍ଭ କରିବା ~ शुरू करना | began | begun | beginning
+r meet | ସାକ୍ଷାତ କରିବା ~ मिलना | met | met | meeting
+r pay | ଟଙ୍କା ଦେବା ~ पैसे देना | paid | paid | paying
+r wash | ଧୋଇବା ~ धोना | washed | washed | washing
+r cook | ରାନ୍ଧିବା ~ पकाना | cooked | cooked | cooking
+r play | ଖେଳିବା ~ खेलना | played | played | playing
+r work | କାମ କରିବା ~ काम करना | worked | worked | working
+r open | ଖୋଲିବା ~ खोलना | opened | opened | opening
+r close | ବନ୍ଦ କରିବା ~ बंद करना | closed | closed | closing
+r help | ସାହାଯ୍ୟ କରିବା ~ मदद करना | helped | helped | helping
+e I go to school. | ମୁଁ ସ୍କୁଲକୁ ଯାଏ। | मैं स्कूल जाता हूँ।
+e I went to school yesterday. | ମୁଁ କାଲି ସ୍କୁଲକୁ ଯାଇଥିଲି। | मैं कल स्कूल गया था।
+e He wrote a letter. | ସେ ଗୋଟିଏ ଚିଠି ଲେଖିଲା। | उसने एक चिट्ठी लिखी।
+e I have eaten. | ମୁଁ ଖାଇ ସାରିଛି। | मैं खा चुका हूँ।
+e They bought a new car. | ସେମାନେ ଗୋଟିଏ ନୂଆ କାର୍ କିଣିଲେ। | उन्होंने एक नई कार ख़रीदी।
+e She taught me English. | ସେ ମୋତେ ଇଂରାଜୀ ପଢ଼ାଇଲେ। | उन्होंने मुझे अंग्रेज़ी पढ़ाई।
+x He goed home. | He went home. | go ର V2 went। | go का V2 went है।
+x I have went there. | I have gone there. | have ସହ V3 (gone) ଆସେ। | have के साथ V3 (gone) आता है।
+x She buyed a pen. | She bought a pen. | buy ର V2 bought। | buy का V2 bought है।
+q What is the V2 (past form) of “take”? | took | taken | taked | taking | take, took, taken। | take, took, taken।
+q What is the V3 form of “write”? | written | wrote | writed | writing | write, wrote, written। | write, wrote, written।
+q I have ___ the book. | read | readed | reading | reads | read ର V3 ମଧ୍ୟ read (ଉଚ୍ଚାରଣ “ରେଡ୍”)। | read का V3 भी read है (उच्चारण “रेड”)।
+q Which one is NOT correct? | teach, teached, teached | buy, bought, bought | see, saw, seen | come, came, come | teach ର ଠିକ୍ ରୂପ taught, taught। | teach का सही रूप taught, taught है।
+q He ___ his pen yesterday. (ହଜାଇଲା) | lost | lose | loses | losed | lose ର V2 lost। | lose का V2 lost है।
+@ main-helping-verb | Main verb and helping verb | ମୁଖ୍ୟ କ୍ରିୟା ଓ ସାହାଯ୍ୟକାରୀ କ୍ରିୟା | मुख्य क्रिया और सहायक क्रिया
+o ମୁଖ୍ୟ କ୍ରିୟା (main verb) କହେ କେଉଁ କାମ ହେଉଛି: go, eat, write. ସାହାଯ୍ୟକାରୀ କ୍ରିୟା (helping verb) କହେ କେବେ ଓ କିପରି: am, is, are, was, have, do, will, can.
+h मुख्य क्रिया (main verb) बताती है कि कौन सा काम हो रहा है: go, eat, write. सहायक क्रिया (helping verb) बताती है कि कब और कैसे: am, is, are, was, have, do, will, can.
+o “I am writing” ରେ am = ସାହାଯ୍ୟକାରୀ, writing = ମୁଖ୍ୟ। “I am a student” ରେ ଅନ୍ୟ କ୍ରିୟା ନାହିଁ, ତେଣୁ am ନିଜେ ମୁଖ୍ୟ କ୍ରିୟା।
+h “I am writing” में am = सहायक, writing = मुख्य। “I am a student” में दूसरी क्रिया नहीं है, इसलिए am खुद मुख्य क्रिया है।
+T ସାହାଯ୍ୟକାରୀ ~ सहायक | ତା’ପରେ ମୁଖ୍ୟ କ୍ରିୟା ~ उसके बाद मुख्य क्रिया | Example
+r am, is, are, was, were | -ing | She is writing.
+r have, has, had | V3 | She has written.
+r do, does, did | V1 | She does not write.
+r will, can, must, should, may | V1 | She will write.
+e She is writing a letter. | ସେ ଗୋଟିଏ ଚିଠି ଲେଖୁଛି। | वह एक चिट्ठी लिख रही है।
+e She has written a letter. | ସେ ଗୋଟିଏ ଚିଠି ଲେଖିଛି। | उसने एक चिट्ठी लिखी है।
+e She does not write letters. | ସେ ଚିଠି ଲେଖେ ନାହିଁ। | वह चिट्ठी नहीं लिखती।
+e She will write a letter. | ସେ ଗୋଟିଏ ଚିଠି ଲେଖିବ। | वह एक चिट्ठी लिखेगी।
+e I do my work. | ମୁଁ ମୋର କାମ କରେ। | मैं अपना काम करता हूँ।
+e Do you do your work? | ତୁମେ ତୁମର କାମ କର କି? | क्या तुम अपना काम करते हो?
+x She is write a letter. | She is writing a letter. | is ପରେ -ing ରୂପ। | is के बाद -ing रूप।
+x She has wrote a letter. | She has written a letter. | has ପରେ V3। | has के बाद V3।
+x She did wrote a letter. | She wrote a letter. | did ପରେ V1, କିମ୍ବା did ବିନା V2। | did के बाद V1, या did के बिना V2।
+q In “He has finished his work”, which is the helping verb? | has | finished | his | work | has = ସାହାଯ୍ୟକାରୀ, finished = ମୁଖ୍ୟ। | has = सहायक, finished = मुख्य।
+q In “They are singing”, which is the main verb? | singing | are | They | are singing They | କାମ = singing। | काम = singing।
+q After “will”, which form of the verb comes? | V1 (go) | V2 (went) | V3 (gone) | -ing (going) | will + V1। | will + V1।
+q After “has”, which form of the verb comes? | V3 (gone) | V1 (go) | V2 (went) | -ing (going) | has + V3। | has + V3।
+q In “She is a nurse”, the main verb is | is | nurse | She | a | ଅନ୍ୟ କ୍ରିୟା ନାହିଁ, ତେଣୁ is ମୁଖ୍ୟ କ୍ରିୟା। | दूसरी क्रिया नहीं है, इसलिए is मुख्य क्रिया है।
+@ commands | Go, don’t go, please, let’s | ଆଦେଶ, ଅନୁରୋଧ ଓ ପରାମର୍ଶ | आदेश, निवेदन और सुझाव
+o କାହାକୁ କିଛି କରିବାକୁ କହିଲେ ସିଧା କ୍ରିୟାରୁ ଆରମ୍ଭ କରନ୍ତୁ: Sit here. ବାରଣ କରିବା ପାଇଁ Do not (Don’t): Don’t sit here.
+h किसी को कुछ करने के लिए कहना हो तो सीधे क्रिया से शुरू कीजिए: Sit here. मना करने के लिए Do not (Don’t): Don’t sit here.
+o ଭଦ୍ର ଭାବରେ କହିବା ପାଇଁ please ଲଗାନ୍ତୁ। “ଚାଲ, ଆମେ ମିଶି କରିବା” ପାଇଁ Let us (Let’s): Let’s go.
+h नम्रता से कहने के लिए please लगाइए। “चलो, हम मिलकर करें” के लिए Let us (Let’s): Let’s go.
+T English | ବ୍ୟବହାର ~ प्रयोग | Example
+r V1 | କହିବା ~ कहना | Open the door.
+r Don’t + V1 | ବାରଣ କରିବା ~ मना करना | Don’t run.
+r Please + V1 | ଅନୁରୋଧ ~ निवेदन | Please help me.
+r Let’s + V1 | ପରାମର୍ଶ ~ सुझाव | Let’s start.
+e Come here. | ଏଠାକୁ ଆସ। | यहाँ आओ।
+e Please sit down. | ଦୟାକରି ବସନ୍ତୁ। | कृपया बैठिए।
+e Open your book. | ତୁମର ବହି ଖୋଲ। | अपनी किताब खोलो।
+e Don’t make a noise. | ଶବ୍ଦ କର ନାହିଁ। | शोर मत करो।
+e Please give me some water. | ଦୟାକରି ମୋତେ ଟିକିଏ ପାଣି ଦିଅନ୍ତୁ। | कृपया मुझे थोड़ा पानी दीजिए।
+e Don’t be late. | ଡେରି କର ନାହିଁ। | देर मत करो।
+e Let’s go home. | ଚାଲ, ଘରକୁ ଯିବା। | चलो, घर चलें।
+e Be careful. | ସାବଧାନ ରୁହ। | सावधान रहो।
+x Please to sit here. | Please sit here. | please ପରେ ସିଧା V1, to ନୁହେଁ। | please के बाद सीधे V1, to नहीं।
+x Not run here. | Do not run here. | ବାରଣ ପାଇଁ Do not ଦରକାର। | मना करने के लिए Do not चाहिए।
+x Let’s to play. | Let’s play. | Let’s ପରେ V1। | Let’s के बाद V1।
+q ___ touch this wire. It is dangerous. | Don’t | Doesn’t | Not | No | ବାରଣ ପାଇଁ Don’t + V1। | मना करने के लिए Don’t + V1।
+q = ଦୟାକରି ଦ୍ୱାର ବନ୍ଦ କରନ୍ତୁ। | Please close the door. | Please to close the door. | Please closing the door. | The door please closed. | Please + V1। | Please + V1।
+q Let’s ___ tea. | drink | drinking | to drink | drank | Let’s ପରେ V1। | Let’s के बाद V1।
+q ___ quiet in the library. | Be | Are | Is | Do | ଆଦେଶରେ am, is, are ବଦଳରେ Be ହୁଏ। | आदेश में am, is, are की जगह Be आता है।
+@ can-must | Can, must, should, may | ପାରିବା, ନିଶ୍ଚୟ କରିବା, ଉଚିତ | सकना, ज़रूर करना, चाहिए
+o can = ପାରିବା, must = ନିଶ୍ଚୟ କରିବାକୁ ହେବ, should = କରିବା ଉଚିତ, may = ହୁଏତ ହେବ କିମ୍ବା ଅନୁମତି।
+h can = सकना, must = ज़रूर करना है, should = करना चाहिए, may = शायद होगा या अनुमति।
+o ଏହି ଶବ୍ଦଗୁଡ଼ିକ ସହ କ୍ରିୟାର ସାଧା ରୂପ (V1) ଆସେ। He ସହ ମଧ୍ୟ s ଲାଗେ ନାହିଁ: He can swim.
+h इन शब्दों के साथ क्रिया का सादा रूप (V1) आता है। He के साथ भी s नहीं लगता: He can swim.
+T ଶବ୍ଦ ~ शब्द | ଅର୍ଥ ~ अर्थ | ନାହିଁ ~ ना | Example
+r can | ପାରିବା ~ सकना | cannot (can’t) | I can drive.
+r must | ନିଶ୍ଚୟ କରିବାକୁ ହେବ ~ ज़रूर करना है | must not | You must wear a helmet.
+r should | ଉଚିତ ~ चाहिए | should not | You should sleep early.
+r may | ହୁଏତ, ଅନୁମତି ~ शायद, अनुमति | may not | It may rain today.
+r could | ପାରୁଥିଲା, ଭଦ୍ର ଅନୁରୋଧ ~ सकता था, नम्र निवेदन | could not | Could you help me?
+e I can speak English. | ମୁଁ ଇଂରାଜୀ କହିପାରେ। | मैं अंग्रेज़ी बोल सकता हूँ।
+e He cannot swim. | ସେ ପହଁରି ପାରେ ନାହିଁ। | वह तैर नहीं सकता।
+e You must come on time. | ତୁମକୁ ନିଶ୍ଚୟ ଠିକ୍ ସମୟରେ ଆସିବାକୁ ହେବ। | तुम्हें समय पर ज़रूर आना है।
+e We should help the poor. | ଆମେ ଗରିବଙ୍କୁ ସାହାଯ୍ୟ କରିବା ଉଚିତ। | हमें गरीबों की मदद करनी चाहिए।
+e It may rain today. | ଆଜି ହୁଏତ ବର୍ଷା ହେବ। | आज शायद बारिश होगी।
+e May I come in? | ମୁଁ ଭିତରକୁ ଆସିପାରେ କି? | क्या मैं अंदर आ सकता हूँ?
+e Can you help me? | ତୁମେ ମୋତେ ସାହାଯ୍ୟ କରିପାରିବ କି? | क्या तुम मेरी मदद कर सकते हो?
+e You should not eat so much. | ତୁମେ ଏତେ ଖାଇବା ଉଚିତ ନୁହେଁ। | तुम्हें इतना नहीं खाना चाहिए।
+x He can drives a car. | He can drive a car. | can ପରେ V1, ଶେଷରେ s ନାହିଁ। | can के बाद V1, अंत में s नहीं।
+x You should to read. | You should read. | should ପରେ to ଆସେ ନାହିଁ। | should के बाद to नहीं आता।
+x I am can do it. | I can do it. | can ସହ am, is, are ଆସେ ନାହିଁ। | can के साथ am, is, are नहीं आता।
+q She can ___ very well. | sing | sings | singing | to sing | can ପରେ V1। | can के बाद V1।
+q You are sick. You ___ see a doctor. | should | may not | cannot | are | ପରାମର୍ଶ ପାଇଁ should। | सलाह के लिए should।
+q = ମୁଁ ଏହି ବାକ୍ସ ଉଠାଇ ପାରିବି ନାହିଁ। | I cannot lift this box. | I not can lift this box. | I cannot to lift this box. | I am not lift this box. | cannot + V1। | cannot + V1।
+q The sky is dark. It ___ rain. | may | must to | can to | is | ସମ୍ଭାବନା ପାଇଁ may। | संभावना के लिए may।
+q You ___ stop at the red light. It is the law. | must | may | may not | could | ନିୟମ ପାଇଁ must। | नियम के लिए must।
+@ home-market | Words: home and market | ଶବ୍ଦ: ଘର ଓ ବଜାର | शब्द: घर और बाज़ार
+o ଘରେ ଥିବା ପ୍ରତ୍ୟେକ ଜିନିଷର ନାମ ଇଂରାଜୀରେ କୁହନ୍ତୁ। ଛୋଟ କାଗଜରେ ଲେଖି ଜିନିଷ ଉପରେ ଲଗାଇ ପାରନ୍ତି।
+h घर की हर चीज़ का नाम अंग्रेज़ी में बोलिए। छोटी पर्ची पर लिखकर चीज़ पर चिपका भी सकते हैं।
+o ବଜାରରେ କହନ୍ତୁ: How much is this? It is too costly. Please give me one kilo.
+h बाज़ार में बोलिए: How much is this? It is too costly. Please give me one kilo.
+w kitchen | ରୋଷେଇଘର | रसोई
+w bed | ଖଟ | पलंग
+w window | ଝରକା | खिड़की
+w key | ଚାବି | चाबी
+w lock | ତାଲା | ताला
+w mirror | ଦର୍ପଣ | आईना
+w broom | ଝାଡ଼ୁ | झाड़ू
+w bucket | ବାଲ୍‌ଟି | बाल्टी
+w soap | ସାବୁନ୍ | साबुन
+w towel | ତଉଲିଆ | तौलिया
+w plate | ଥାଳି | थाली
+w spoon | ଚାମଚ | चम्मच
+w knife | ଛୁରୀ | चाकू
+w salt | ଲୁଣ | नमक
+w sugar | ଚିନି | चीनी
+w oil | ତେଲ | तेल
+w flour | ଅଟା | आटा
+w vegetables | ପନିପରିବା | सब्ज़ियाँ
+w shopkeeper | ଦୋକାନୀ | दुकानदार
+w customer | ଗ୍ରାହକ | ग्राहक
+w price | ଦାମ | दाम
+w cheap | ଶସ୍ତା | सस्ता
+w costly | ମହଙ୍ଗା | महँगा
+w change | ଖୁଚୁରା ପଇସା | खुले पैसे
+w medicine | ଔଷଧ | दवा
+w clothes | ଲୁଗାପଟା | कपड़े
+w shoes | ଜୋତା | जूते
+w umbrella | ଛତା | छाता
+q We cook food in the ___. | kitchen | bedroom | mirror | bucket | ରୋଷେଇଘର = kitchen। | रसोई = kitchen।
+q The opposite of “cheap” is | costly | change | clean | heavy | ଶସ୍ତା × ମହଙ୍ଗା। | सस्ता × महँगा।
+q A person who sells things in a shop is a | shopkeeper | customer | farmer | driver | ଦୋକାନୀ = shopkeeper। | दुकानदार = shopkeeper।
+q I have lost the ___ of this lock. | key | spoon | soap | oil | ତାଲା ପାଇଁ ଚାବି। | ताले के लिए चाबी।
+q “Do you have change?” means | Do you have small coins or notes? | Do you want to change your dress? | Will you go away? | Are you sick? | change = ଖୁଚୁରା ପଇସା। | change = खुले पैसे।
+@ questions | What, where, when, why, who, how | ପ୍ରଶ୍ନ ଶବ୍ଦ: କ’ଣ, କେଉଁଠି, କାହିଁକି | सवाल के शब्द: क्या, कहाँ, क्यों
+o ପ୍ରଶ୍ନ ଶବ୍ଦ ସବୁବେଳେ ବାକ୍ୟର ଆରମ୍ଭରେ ଆସେ। ତା’ପରେ is, are, do, does, did ପରି ସାହାଯ୍ୟକାରୀ କ୍ରିୟା, ତା’ପରେ କିଏ, ଶେଷରେ କାମ।
+h सवाल का शब्द हमेशा वाक्य के शुरू में आता है। फिर is, are, do, does, did जैसी सहायक क्रिया, फिर कौन, अंत में काम।
+o ସୂତ୍ର: Where + do + you + live? କିଏ କାମ କରିଛି ବୋଲି ପଚାରିଲେ do ଦରକାର ନାହିଁ: Who opened the door?
+h सूत्र: Where + do + you + live? काम किसने किया, यह पूछना हो तो do नहीं चाहिए: Who opened the door?
+T English | ଅର୍ଥ ~ अर्थ | Example
+r What | କ’ଣ ~ क्या | What is your name?
+r Where | କେଉଁଠି ~ कहाँ | Where do you live?
+r When | କେବେ ~ कब | When does the train come?
+r Why | କାହିଁକି ~ क्यों | Why are you sad?
+r Who | କିଏ ~ कौन | Who is that man?
+r Whose | କାହାର ~ किसका | Whose bag is this?
+r Which | କେଉଁଟି ~ कौन सा | Which pen do you want?
+r How | କିପରି ~ कैसे | How are you?
+r How many | କେତୋଟି ~ कितने | How many sisters do you have?
+r How much | କେତେ ~ कितना | How much is this?
+e Where do you live? | ତୁମେ କେଉଁଠି ରୁହ? | तुम कहाँ रहते हो?
+e What are you doing? | ତୁମେ କ’ଣ କରୁଛ? | तुम क्या कर रहे हो?
+e When will you come? | ତୁମେ କେବେ ଆସିବ? | तुम कब आओगे?
+e Why are you late? | ତୁମେ ଡେରି କାହିଁକି କଲ? | तुमने देर क्यों की?
+e Who is your teacher? | ତୁମର ଶିକ୍ଷକ କିଏ? | तुम्हारे शिक्षक कौन हैं?
+e How do you go to college? | ତୁମେ କଲେଜକୁ କିପରି ଯାଅ? | तुम कॉलेज कैसे जाते हो?
+e How much is this shirt? | ଏହି ସାର୍ଟର ଦାମ କେତେ? | इस शर्ट का दाम कितना है?
+e Whose phone is this? | ଏହା କାହାର ଫୋନ୍? | यह किसका फ़ोन है?
+x Where you live? | Where do you live? | ପ୍ରଶ୍ନ ଶବ୍ଦ ପରେ do ଦରକାର। | सवाल के शब्द के बाद do चाहिए।
+x What you are doing? | What are you doing? | are ଆଗ, you ପରେ। | are पहले, you बाद में।
+x Why he did go? | Why did he go? | did ଆଗ, he ପରେ। | did पहले, he बाद में।
+q ___ do you live? In Puri. | Where | When | Who | Why | ଉତ୍ତର ଗୋଟିଏ ଜାଗା, ତେଣୁ Where। | उत्तर एक जगह है, इसलिए Where।
+q ___ are you crying? Because I am hurt. | Why | Where | Who | Which | Because ସହ ଉତ୍ତର, ତେଣୁ Why। | उत्तर Because से है, इसलिए Why।
+q = ତୁମେ କ’ଣ ଖାଉଛ? | What are you eating? | What you are eating? | What do you eating? | You are eating what is? | What + are + you + eating। | What + are + you + eating।
+q How ___ brothers do you have? | many | much | old | long | ଭାଇଙ୍କୁ ଗଣିହୁଏ, ତେଣୁ many। | भाइयों को गिना जा सकता है, इसलिए many।
+q When ___ the shop open? | does | do | is | are | the shop = It, ତେଣୁ does। | the shop = It, इसलिए does।
+@ prepositions | To, from, with, for, by, of | ଛୋଟ ଯୋଡ଼ିବା ଶବ୍ଦ: କୁ, ରୁ, ସହ, ପାଇଁ | छोटे जोड़ने वाले शब्द: को, से, साथ, के लिए
+o ଓଡ଼ିଆରେ “କୁ, ରୁ, ସହ, ପାଇଁ” ଶବ୍ଦର ପରେ ଆସେ: “ସ୍କୁଲକୁ”। ଇଂରାଜୀରେ ଏହା ଆଗରୁ ଆସେ: “to school”। ଏହି କଥାଟି ମନେ ରଖନ୍ତୁ।
+h हिंदी में “को, से, साथ, के लिए” शब्द के बाद आते हैं: “स्कूल को”। अंग्रेज़ी में ये पहले आते हैं: “to school”। यह बात याद रखिए।
+o home, here, there ପୂର୍ବରୁ to ଲାଗେ ନାହିଁ: I go home. Come here.
+h home, here, there से पहले to नहीं लगता: I go home. Come here.
+T English | ଓଡ଼ିଆ ~ हिंदी | Example
+r to | କୁ ~ को, तक | I go to Cuttack.
+r from | ରୁ ~ से | I come from Puri.
+r with | ସହିତ ~ के साथ | I go with my friend.
+r without | ବିନା ~ के बिना | tea without sugar
+r for | ପାଇଁ ~ के लिए | This is for you.
+r by | ଦ୍ୱାରା, ରେ ~ द्वारा, से | I go by bus.
+r of | ର ~ का, की | the name of the village
+r about | ବିଷୟରେ ~ के बारे में | Tell me about your family.
+e I go to college by bus. | ମୁଁ ବସ୍‌ରେ କଲେଜକୁ ଯାଏ। | मैं बस से कॉलेज जाता हूँ।
+e She comes from a small village. | ସେ ଗୋଟିଏ ଛୋଟ ଗାଁରୁ ଆସନ୍ତି। | वह एक छोटे गाँव से आती हैं।
+e Come with me. | ମୋ ସହିତ ଆସ। | मेरे साथ आओ।
+e This gift is for you. | ଏହି ଉପହାର ତୁମ ପାଇଁ। | यह उपहार तुम्हारे लिए है।
+e I drink tea without sugar. | ମୁଁ ବିନା ଚିନିରେ ଚା ପିଏ। | मैं बिना चीनी की चाय पीता हूँ।
+e Tell me about your family. | ତୁମ ପରିବାର ବିଷୟରେ ମୋତେ କୁହ। | मुझे अपने परिवार के बारे में बताओ।
+e Cut it with a knife. | ଏହାକୁ ଛୁରୀରେ କାଟ। | इसे चाकू से काटो।
+x I am going to home. | I am going home. | home ପୂର୍ବରୁ to ଲାଗେ ନାହିଁ। | home से पहले to नहीं लगता।
+x I go college by bus. | I go to college by bus. | “କଲେଜକୁ” ର “କୁ” ପାଇଁ to ଦରକାର। | “कॉलेज को” के लिए to चाहिए।
+x I go by foot. | I go on foot. | ଚାଲି ଚାଲି ଯିବା = on foot। | पैदल जाना = on foot।
+q I am going ___ the market. | to | for | with | of | “ବଜାରକୁ” = to the market। | “बाज़ार को” = to the market।
+q He lives ___ his parents. | with | to | of | by | “ସହିତ” = with। | “के साथ” = with।
+q This medicine is ___ fever. | for | to | from | by | “ଜ୍ୱର ପାଇଁ” = for fever। | “बुखार के लिए” = for fever।
+q = ସେ ଭୁବନେଶ୍ୱରରୁ ଆସୁଛି। | He is coming from Bhubaneswar. | He is coming to Bhubaneswar. | He is coming of Bhubaneswar. | He is Bhubaneswar from coming. | “ରୁ” = from। | “से” = from।
+q We went there ___ train. | by | with | on foot | of | ଯାନ ପାଇଁ by: by train, by bus। | गाड़ी के लिए by: by train, by bus।
+@ want-to | Want to, like to, have to | ଚାହେଁ, ଭଲ ଲାଗେ, କରିବାକୁ ପଡ଼ିବ | चाहता हूँ, पसंद है, करना पड़ेगा
+o ଦୁଇଟି କାମ ଏକା ବାକ୍ୟରେ କହିବା ପାଇଁ ମଝିରେ to ଲଗାନ୍ତୁ: I want to learn English. to ପରେ ସବୁବେଳେ V1 ଆସେ।
+h एक वाक्य में दो काम कहने के लिए बीच में to लगाइए: I want to learn English. to के बाद हमेशा V1 आता है।
+o “କରିବାକୁ ପଡ଼ିବ” ପାଇଁ have to କିମ୍ବା has to। “କାହିଁକି ଗଲ” ର ଉତ୍ତରରେ ମଧ୍ୟ to ଆସେ: I went to buy milk (କ୍ଷୀର କିଣିବାକୁ)।
+h “करना पड़ेगा” के लिए have to या has to। “क्यों गए” के उत्तर में भी to आता है: I went to buy milk (दूध ख़रीदने)।
+T English | ଅର୍ଥ ~ अर्थ | Example
+r want to | କରିବାକୁ ଚାହିଁବା ~ करना चाहना | I want to go.
+r like to | କରିବାକୁ ଭଲ ଲାଗିବା ~ करना पसंद होना | She likes to sing.
+r have to, has to | କରିବାକୁ ପଡ଼ିବା ~ करना पड़ना | He has to work.
+r try to | ଚେଷ୍ଟା କରିବା ~ कोशिश करना | Try to speak.
+r need to | ଦରକାର ~ ज़रूरत होना | I need to sleep.
+e I want to learn English. | ମୁଁ ଇଂରାଜୀ ଶିଖିବାକୁ ଚାହେଁ। | मैं अंग्रेज़ी सीखना चाहता हूँ।
+e She wants to be a doctor. | ସେ ଜଣେ ଡାକ୍ତର ହେବାକୁ ଚାହେଁ। | वह डॉक्टर बनना चाहती है।
+e I have to go now. | ମୋତେ ଏବେ ଯିବାକୁ ପଡ଼ିବ। | मुझे अब जाना पड़ेगा।
+e He has to work on Sunday. | ତାହାକୁ ରବିବାର ମଧ୍ୟ କାମ କରିବାକୁ ପଡ଼େ। | उसे रविवार को भी काम करना पड़ता है।
+e I like to read books. | ମୋତେ ବହି ପଢ଼ିବାକୁ ଭଲ ଲାଗେ। | मुझे किताबें पढ़ना पसंद है।
+e We went to see the temple. | ଆମେ ମନ୍ଦିର ଦେଖିବାକୁ ଯାଇଥିଲୁ। | हम मंदिर देखने गए थे।
+e Try to speak in English. | ଇଂରାଜୀରେ କଥା ହେବାକୁ ଚେଷ୍ଟା କର। | अंग्रेज़ी में बोलने की कोशिश करो।
+x I want learn English. | I want to learn English. | want ପରେ to ଦରକାର। | want के बाद to चाहिए।
+x He wants to goes. | He wants to go. | to ପରେ V1, s ନାହିଁ। | to के बाद V1, s नहीं।
+x I went to market for buy rice. | I went to the market to buy rice. | “କିଣିବାକୁ” = to buy, for buy ନୁହେଁ। | “ख़रीदने” = to buy, for buy नहीं।
+q I want ___ a new phone. | to buy | buy | buying | to bought | want to + V1। | want to + V1।
+q My sister ___ to cook every day. | has | have | is | are | My sister = She, ତେଣୁ has to। | My sister = She, इसलिए has to।
+q = ସେ ପୋଲିସ ହେବାକୁ ଚାହେଁ। | He wants to be a policeman. | He wants be a policeman. | He want to be a policeman. | He is want to be a policeman. | wants to be। | wants to be।
+q I came here ___ you. | to meet | for meet | meet | to met | “ସାକ୍ଷାତ କରିବାକୁ” = to meet। | “मिलने” = to meet।
+@ joining | And, but, because, so, or, if | ଦୁଇଟି ବାକ୍ୟ ଯୋଡ଼ିବା | दो वाक्य जोड़ना
+o ଛୋଟ ଛୋଟ ବାକ୍ୟକୁ ଯୋଡ଼ିଲେ ବଡ଼ ବାକ୍ୟ ହୁଏ। and = ଏବଂ, but = କିନ୍ତୁ, because = କାରଣ, so = ତେଣୁ, or = କିମ୍ବା, if = ଯଦି।
+h छोटे-छोटे वाक्यों को जोड़ने से बड़ा वाक्य बनता है। and = और, but = लेकिन, because = क्योंकि, so = इसलिए, or = या, if = अगर।
+o ଗୋଟିଏ ବାକ୍ୟରେ because ଓ so ଦୁଇଟି ଏକାଠି ଲେଖନ୍ତୁ ନାହିଁ। ସେହିପରି although ସହ but ଲେଖନ୍ତୁ ନାହିଁ।
+h एक वाक्य में because और so दोनों साथ मत लिखिए। इसी तरह although के साथ but मत लिखिए।
+T English | ଅର୍ଥ ~ अर्थ | Example
+r and | ଏବଂ ~ और | I sing and dance.
+r but | କିନ୍ତୁ ~ लेकिन | He is poor but honest.
+r because | କାରଣ ~ क्योंकि | I am late because I missed the bus.
+r so | ତେଣୁ ~ इसलिए | It is hot, so drink water.
+r or | କିମ୍ବା ~ या | Tea or coffee?
+r if | ଯଦି ~ अगर | If it rains, stay at home.
+r when | ଯେତେବେଳେ ~ जब | Call me when you come.
+r although | ଯଦିଓ ~ हालाँकि | Although he is old, he works hard.
+e I am tired but happy. | ମୁଁ ଥକିଯାଇଛି, କିନ୍ତୁ ଖୁସି ଅଛି। | मैं थका हूँ लेकिन खुश हूँ।
+e He did not come because he was sick. | ସେ ଆସିଲା ନାହିଁ କାରଣ ସେ ଅସୁସ୍ଥ ଥିଲା। | वह नहीं आया क्योंकि वह बीमार था।
+e It was raining, so we stayed at home. | ବର୍ଷା ହେଉଥିଲା, ତେଣୁ ଆମେ ଘରେ ରହିଲୁ। | बारिश हो रही थी, इसलिए हम घर पर रहे।
+e Do you want tea or coffee? | ତୁମେ ଚା ନେବ ନା କଫି? | तुम चाय लोगे या कॉफ़ी?
+e If you work hard, you will pass. | ଯଦି ତୁମେ ପରିଶ୍ରମ କରିବ, ତେବେ ପାସ୍ କରିବ। | अगर तुम मेहनत करोगे तो पास हो जाओगे।
+e Call me when you reach home. | ଘରେ ପହଞ୍ଚିଲେ ମୋତେ ଫୋନ୍ କର। | जब घर पहुँचो तो मुझे फ़ोन करना।
+e Ravi and Sita are friends. | ରବି ଏବଂ ସୀତା ସାଙ୍ଗ। | रवि और सीता दोस्त हैं।
+x Because he was ill, so he did not come. | Because he was ill, he did not come. | because ଓ so ଏକାଠି ନୁହେଁ। | because और so साथ में नहीं।
+x Although he is poor but he is honest. | Although he is poor, he is honest. | although ସହ but ଲାଗେ ନାହିଁ। | although के साथ but नहीं लगता।
+x If you will come, I will go. | If you come, I will go. | If ପରେ will ଆସେ ନାହିଁ। | If के बाद will नहीं आता।
+q I was hungry, ___ I ate some bread. | so | because | but | or | ଭୋକ ଥିଲା, “ତେଣୁ” ଖାଇଲି। | भूख थी, “इसलिए” खाया।
+q She is rich ___ she is not happy. | but | so | because | or | ଓଲଟା କଥା ପାଇଁ but। | उल्टी बात के लिए but।
+q I stayed at home ___ I had a fever. | because | so | but | or | କାରଣ କହିବା ପାଇଁ because। | कारण बताने के लिए because।
+q If it ___, we will not go. | rains | will rain | rained will | raining | If ଭାଗରେ will ନାହିଁ, ସାଧା ବର୍ତ୍ତମାନ କାଳ। | If वाले भाग में will नहीं, सादा वर्तमान।
+@ daily-talk | 30 sentences for daily talk | ଦୈନିକ କଥାବାର୍ତ୍ତାର ୩୦ଟି ବାକ୍ୟ | रोज़ की बातचीत के 30 वाक्य
+o ଏହି ବାକ୍ୟଗୁଡ଼ିକ ପ୍ରତିଦିନ କାମରେ ଲାଗେ। “Listen” ଦବାଇ ଶୁଣନ୍ତୁ ଏବଂ ପାଟି ଖୋଲି ତିନି ଥର କୁହନ୍ତୁ।
+h ये वाक्य रोज़ काम आते हैं। “Listen” दबाकर सुनिए और ज़ोर से तीन बार बोलिए।
+o ପ୍ରତିଦିନ ପାଞ୍ଚଟି ବାକ୍ୟ କୌଣସି ସାଙ୍ଗ ସହ କୁହନ୍ତୁ। ଭୁଲ ହେଲେ ଡରନ୍ତୁ ନାହିଁ।
+h रोज़ पाँच वाक्य किसी दोस्त के साथ बोलिए। ग़लती से मत डरिए।
+e Good morning, sir. | ସୁପ୍ରଭାତ, ସାର୍। | सुप्रभात, सर।
+e How are you? | ଆପଣ କେମିତି ଅଛନ୍ତି? | आप कैसे हैं?
+e I am fine, thank you. | ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ। | मैं ठीक हूँ, धन्यवाद।
+e Nice to meet you. | ଆପଣଙ୍କୁ ଭେଟି ଖୁସି ଲାଗିଲା। | आपसे मिलकर अच्छा लगा।
+e I don’t understand. | ମୁଁ ବୁଝିପାରୁନାହିଁ। | मुझे समझ नहीं आ रहा है।
+e Please speak slowly. | ଦୟାକରି ଧୀରେ କୁହନ୍ତୁ। | कृपया धीरे बोलिए।
+e Please say it again. | ଦୟାକରି ଆଉ ଥରେ କୁହନ୍ତୁ। | कृपया फिर से कहिए।
+e What does it mean? | ଏହାର ଅର୍ଥ କ’ଣ? | इसका मतलब क्या है?
+e What time is it? | କେତେଟା ବାଜିଛି? | कितने बजे हैं?
+e It is half past five. | ସାଢ଼େ ପାଞ୍ଚଟା ବାଜିଛି। | साढ़े पाँच बजे हैं।
+e Where is the bus stand? | ବସ୍ ଷ୍ଟାଣ୍ଡ କେଉଁଠି? | बस अड्डा कहाँ है?
+e How much is it? | ଏହାର ଦାମ କେତେ? | इसका दाम कितना है?
+e It is too costly. | ଏହା ବହୁତ ମହଙ୍ଗା। | यह बहुत महँगा है।
+e I am hungry. | ମୋତେ ଭୋକ ଲାଗୁଛି। | मुझे भूख लगी है।
+e I am thirsty. | ମୋତେ ଶୋଷ ଲାଗୁଛି। | मुझे प्यास लगी है।
+e I am not feeling well. | ମୋତେ ଭଲ ଲାଗୁନାହିଁ। | मेरी तबीयत ठीक नहीं है।
+e Please wait a minute. | ଦୟାକରି ଟିକିଏ ଅପେକ୍ଷା କରନ୍ତୁ। | कृपया एक मिनट रुकिए।
+e Can you help me, please? | ଦୟାକରି ମୋତେ ସାହାଯ୍ୟ କରିବେ କି? | क्या आप मेरी मदद करेंगे?
+e I am sorry. | ମୋତେ କ୍ଷମା କରନ୍ତୁ। | मुझे माफ़ कीजिए।
+e It’s all right. | କିଛି କଥା ନାହିଁ। | कोई बात नहीं।
+e You are welcome. | ସ୍ୱାଗତ। | आपका स्वागत है।
+e Where are you going? | ତୁମେ କୁଆଡ଼େ ଯାଉଛ? | तुम कहाँ जा रहे हो?
+e I am going home. | ମୁଁ ଘରକୁ ଯାଉଛି। | मैं घर जा रहा हूँ।
+e Who told you? | ତୁମକୁ କିଏ କହିଲା? | तुम्हें किसने बताया?
+e I don’t know. | ମୁଁ ଜାଣି ନାହିଁ। | मुझे नहीं पता।
+e Please give me your number. | ଦୟାକରି ଆପଣଙ୍କ ନମ୍ବର ଦିଅନ୍ତୁ। | कृपया अपना नंबर दीजिए।
+e I will call you tomorrow. | ମୁଁ ତୁମକୁ କାଲି ଫୋନ୍ କରିବି। | मैं तुम्हें कल फ़ोन करूँगा।
+e Don’t worry. | ଚିନ୍ତା କର ନାହିଁ। | चिंता मत करो।
+e See you tomorrow. | କାଲି ଦେଖା ହେବ। | कल मिलेंगे।
+e Have a good day. | ଆପଣଙ୍କ ଦିନଟି ଶୁଭ ହେଉ। | आपका दिन शुभ हो।
+x Myself Ravi. | I am Ravi. / My name is Ravi. | ନିଜର ପରିଚୟ ଦେବା ପାଇଁ Myself ରୁ ଆରମ୍ଭ କରନ୍ତୁ ନାହିଁ। | अपना परिचय Myself से शुरू मत कीजिए।
+x What is the time now it is? | What time is it? | ପ୍ରଶ୍ନଟି ଛୋଟ ରଖନ୍ତୁ। | सवाल छोटा रखिए।
+q Someone says “Thank you.” What do you say? | You are welcome. | I am sorry. | Good night. | I am fine. | ଧନ୍ୟବାଦର ଉତ୍ତର You are welcome। | धन्यवाद का उत्तर You are welcome।
+q = ମୋତେ ଭୋକ ଲାଗୁଛି। | I am hungry. | I have hungry. | Hungry is me. | My hungry is coming. | ଇଂରାଜୀରେ I am hungry କୁହାଯାଏ। | अंग्रेज़ी में I am hungry कहते हैं।
+q Which is the correct way to tell your name? | My name is Ravi. | Myself Ravi. | Me is Ravi. | I name Ravi. | My name is… କିମ୍ବା I am…। | My name is… या I am…।
+q You want to ask the price. What do you say? | How much is it? | How many is it? | How is it? | What time is it? | ଦାମ ପାଇଁ How much। | दाम के लिए How much।
+q = ଦୟାକରି ଆଉ ଥରେ କୁହନ୍ତୁ। | Please say it again. | Please say it slowly. | Please saying again. | Please don’t say it. | again = ଆଉ ଥରେ। | again = फिर से।
