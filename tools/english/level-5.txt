@@ -354,28 +354,28 @@ q Choose the correct spelling. | privilege | priviledge | privelege | previlege 
 q Which word is spelled wrongly? | grammer | calendar | separate | until | ଠିକ୍ ବନାନ grammar। | सही स्पेलिंग grammar।
 q “swim” + ing = | swimming | swiming | swimmeing | swimeing | m ଦୁଇଥର। | m दो बार।
 q “hope” + ing = | hoping | hopping | hopeing | hoppeing | e ଚାଲିଯାଏ: hoping। hopping = ଡେଇଁବା। | e हट जाता है: hoping। hopping = उछलना।
-t Choose the synonym of “begin”. | commence | finish | leave | delay | begin = ଆରମ୍ଭ କରିବା = commence। | begin = शुरू करना = commence।
-t Choose the synonym of “vacant”. | empty | full | busy | heavy | vacant = ଖାଲି = empty। | vacant = ख़ाली = empty।
-t Choose the synonym of “eager”. | keen | lazy | angry | bored | eager = ଆଗ୍ରହୀ = keen। | eager = उत्सुक = keen।
-t Choose the synonym of “abandon”. | forsake | keep | adopt | support | abandon = ଛାଡ଼ିଦେବା = forsake। | abandon = छोड़ देना = forsake।
-t Choose the synonym of “peril”. | danger | safety | prize | pearl | peril = ବିପଦ = danger। | peril = ख़तरा = danger।
-t Choose the antonym of “permanent”. | temporary | lasting | strong | fixed | ସ୍ଥାୟୀ × ଅସ୍ଥାୟୀ। | स्थायी × अस्थायी।
-t Choose the antonym of “guilty”. | innocent | criminal | ashamed | wrong | ଦୋଷୀ × ନିର୍ଦ୍ଦୋଷ। | दोषी × निर्दोष।
-t Choose the antonym of “arrival”. | departure | entry | journey | welcome | ଆଗମନ × ପ୍ରସ୍ଥାନ। | आगमन × प्रस्थान।
-t Choose the antonym of “optimist”. | pessimist | artist | scientist | tourist | ଆଶାବାଦୀ × ନିରାଶାବାଦୀ। | आशावादी × निराशावादी।
-t Choose the antonym of “transparent”. | opaque | clear | bright | thin | ସ୍ୱଚ୍ଛ × ଅସ୍ୱଚ୍ଛ। | पारदर्शी × अपारदर्शी।
-t Which word means “not legal”? | illegal | unlegal | inlegal | dislegal | l ପୂର୍ବରୁ il- ଲାଗେ। | l से पहले il- लगता है।
-t The noun of “honest” is | honesty | honestly | dishonest | honestness | ଗୁଣର ନାମ = honesty। | गुण का नाम = honesty।
-t Please ___ me your pen. I will return it soon. | lend | borrow | take | owe | ଧାର ଦେବା = lend। | उधार देना = lend।
-t He will not ___ the job. It is too far from home. | accept | except | aspect | excerpt | ଗ୍ରହଣ କରିବା = accept। | स्वीकार करना = accept।
-t The ___ of our college gave a speech. | principal | principle | principles | principled | ଅଧ୍ୟକ୍ଷ = principal। | प्रधानाचार्य = principal।
-t I do not know ___ to go or stay. | whether | weather | wether | either | କି ନାହିଁ = whether। | कि नहीं = whether।
-t Please put your ___ at the bottom of this form. | signature | vacancy | salary | revenue | ଦସ୍ତଖତ = signature। | हस्ताक्षर = signature।
-t A period of ten years is a | decade | century | annual | month | ଦଶନ୍ଧି = decade। | दशक = decade।
-t A person who knows many languages is a | polyglot | bibliophile | pedestrian | atheist | ବହୁଭାଷୀ = polyglot। | बहुभाषी = polyglot।
-t Handwriting that cannot be read is | illegible | illiterate | eligible | inaudible | ଯାହା ପଢ଼ିହୁଏ ନାହିଁ = illegible। | जो पढ़ा न जा सके = illegible।
-t “She finished the work at the eleventh hour.” It means she finished it | at the last moment | at eleven o’clock | very early | in eleven hours | ଶେଷ ମୁହୂର୍ତ୍ତରେ। | आख़िरी समय पर।
-t “The exam was a piece of cake.” It means the exam was | very easy | very sweet | very long | very hard | ବହୁତ ସହଜ। | बहुत आसान।
-t He ___ smoking last year. He does not smoke now. | gave up | gave in | put on | looked after | give up = ଛାଡ଼ିଦେବା। | give up = छोड़ देना।
-t Choose the correct spelling. | necessary | neccessary | necesary | neccesary | ଗୋଟିଏ c, ଦୁଇଟି s। | एक c, दो s।
-t Choose the correct spelling. | committee | comittee | commitee | comitee | ଦୁଇଟି m, ଦୁଇଟି t, ଦୁଇଟି e। | दो m, दो t, दो e।
+t synonyms | Choose the synonym of “begin”. | commence | finish | leave | delay | begin = ଆରମ୍ଭ କରିବା = commence। | begin = शुरू करना = commence।
+t synonyms | Choose the synonym of “vacant”. | empty | full | busy | heavy | vacant = ଖାଲି = empty। | vacant = ख़ाली = empty।
+t synonyms | Choose the synonym of “eager”. | keen | lazy | angry | bored | eager = ଆଗ୍ରହୀ = keen। | eager = उत्सुक = keen।
+t synonyms | Choose the synonym of “abandon”. | forsake | keep | adopt | support | abandon = ଛାଡ଼ିଦେବା = forsake। | abandon = छोड़ देना = forsake।
+t synonyms | Choose the synonym of “peril”. | danger | safety | prize | pearl | peril = ବିପଦ = danger। | peril = ख़तरा = danger।
+t antonyms | Choose the antonym of “permanent”. | temporary | lasting | strong | fixed | ସ୍ଥାୟୀ × ଅସ୍ଥାୟୀ। | स्थायी × अस्थायी।
+t antonyms | Choose the antonym of “guilty”. | innocent | criminal | ashamed | wrong | ଦୋଷୀ × ନିର୍ଦ୍ଦୋଷ। | दोषी × निर्दोष।
+t antonyms | Choose the antonym of “arrival”. | departure | entry | journey | welcome | ଆଗମନ × ପ୍ରସ୍ଥାନ। | आगमन × प्रस्थान।
+t antonyms | Choose the antonym of “optimist”. | pessimist | artist | scientist | tourist | ଆଶାବାଦୀ × ନିରାଶାବାଦୀ। | आशावादी × निराशावादी।
+t antonyms | Choose the antonym of “transparent”. | opaque | clear | bright | thin | ସ୍ୱଚ୍ଛ × ଅସ୍ୱଚ୍ଛ। | पारदर्शी × अपारदर्शी।
+t word-building | Which word means “not legal”? | illegal | unlegal | inlegal | dislegal | l ପୂର୍ବରୁ il- ଲାଗେ। | l से पहले il- लगता है।
+t word-building | The noun of “honest” is | honesty | honestly | dishonest | honestness | ଗୁଣର ନାମ = honesty। | गुण का नाम = honesty।
+t confusing-words | Please ___ me your pen. I will return it soon. | lend | borrow | take | owe | ଧାର ଦେବା = lend। | उधार देना = lend।
+t confusing-words | He will not ___ the job. It is too far from home. | accept | except | aspect | excerpt | ଗ୍ରହଣ କରିବା = accept। | स्वीकार करना = accept।
+t confusing-words | The ___ of our college gave a speech. | principal | principle | principles | principled | ଅଧ୍ୟକ୍ଷ = principal। | प्रधानाचार्य = principal।
+t confusing-words | I do not know ___ to go or stay. | whether | weather | wether | either | କି ନାହିଁ = whether। | कि नहीं = whether।
+t office-words | Please put your ___ at the bottom of this form. | signature | vacancy | salary | revenue | ଦସ୍ତଖତ = signature। | हस्ताक्षर = signature।
+t one-word | A period of ten years is a | decade | century | annual | month | ଦଶନ୍ଧି = decade। | दशक = decade।
+t one-word | A person who knows many languages is a | polyglot | bibliophile | pedestrian | atheist | ବହୁଭାଷୀ = polyglot। | बहुभाषी = polyglot।
+t one-word | Handwriting that cannot be read is | illegible | illiterate | eligible | inaudible | ଯାହା ପଢ଼ିହୁଏ ନାହିଁ = illegible। | जो पढ़ा न जा सके = illegible।
+t idioms | “She finished the work at the eleventh hour.” It means she finished it | at the last moment | at eleven o’clock | very early | in eleven hours | ଶେଷ ମୁହୂର୍ତ୍ତରେ। | आख़िरी समय पर।
+t idioms | “The exam was a piece of cake.” It means the exam was | very easy | very sweet | very long | very hard | ବହୁତ ସହଜ। | बहुत आसान।
+t phrasal-verbs | He ___ smoking last year. He does not smoke now. | gave up | gave in | put on | looked after | give up = ଛାଡ଼ିଦେବା। | give up = छोड़ देना।
+t spelling | Choose the correct spelling. | necessary | neccessary | necesary | neccesary | ଗୋଟିଏ c, ଦୁଇଟି s। | एक c, दो s।
+t spelling | Choose the correct spelling. | committee | comittee | commitee | comitee | ଦୁଇଟି m, ଦୁଇଟି t, ଦୁଇଟି e। | दो m, दो t, दो e।

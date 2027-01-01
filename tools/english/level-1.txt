@@ -337,28 +337,28 @@ q There are many ___ in the basket. | mangoes | mango | mangos’ | mangoies | �
 q How ___ water do you drink? | much | many | few | any | ପାଣି ଗଣାଯାଏ ନାହିଁ, ତେଣୁ much। | पानी गिना नहीं जाता, इसलिए much।
 q Which word is correct for more than one? | babies | babys | babyes | babie’s | y ବଦଳରେ ies। | y की जगह ies।
 q We bought new ___ for the office. | furniture | furnitures | a furniture | furnituries | furniture ରେ s କିମ୍ବା a ଲାଗେ ନାହିଁ। | furniture में s या a नहीं लगता।
-t Which word begins with a vowel sound? | egg | book | chair | tree | egg “ଏ” ଧ୍ୱନିରୁ ଆରମ୍ଭ। | egg “ए” की आवाज़ से शुरू है।
-t In which word is the first letter silent? | knee | pen | cat | bus | knee କୁ “ନୀ” ପଢ଼ାଯାଏ, k ଚୁପ୍। | knee को “नी” पढ़ते हैं, k चुप है।
-t Which day comes after Saturday? | Sunday | Friday | Monday | Thursday | ଶନିବାର ପରେ ରବିବାର। | शनिवार के बाद रविवार।
-t My father’s brother is my | uncle | aunt | grandfather | sister | ବାପାଙ୍କ ଭାଇ = uncle। | पिता के भाई = uncle।
-t Gita is a girl. ___ is ten years old. | She | He | It | They | ଝିଅ ପାଇଁ She। | लड़की के लिए She।
-t The dogs are hungry. ___ want food. | They | It | He | She | ଅନେକ କୁକୁର = They। | कई कुत्ते = They।
-t You ___ very kind. | are | is | am | be | You ସହ are। | You के साथ are।
-t The door ___ open. | is | are | am | be | ଗୋଟିଏ କବାଟ = is। | एक दरवाज़ा = is।
-t Which sentence is correct? | I am hungry. | I is hungry. | I hungry. | I are hungry. | I ସହ am। | I के साथ am।
-t = ସେମାନେ ଛାତ୍ର। ~ वे छात्र हैं। | They are students. | They is students. | They students. | He are students. | They + are। | They + are।
-t He ___ a thief. He is a good man. | is not | are not | am not | not | He + is + not। | He + is + not।
-t ___ they your friends? Yes, they are. | Are | Is | Am | Be | ପ୍ରଶ୍ନରେ Are ପ୍ରଥମେ ଆସେ। | सवाल में Are पहले आता है।
-t Make a question: “She is a doctor.” | Is she a doctor? | She a doctor is? | Are she a doctor? | Does she a doctor? | Is ପ୍ରଥମେ, ତା’ପରେ she। | Is पहले, फिर she।
-t ___ house is mine. (one house, far away) | That | This | These | Those | ଦୂରର ଗୋଟିଏ ଜିନିଷ = That। | दूर की एक चीज़ = That।
-t ___ mangoes here are sweet. | These | This | That | It | ପାଖର ଅନେକ ଜିନିଷ = These। | पास की कई चीज़ें = These।
-t I eat ___ orange every day. | an | a | are | these | orange ସ୍ୱର ଧ୍ୱନିରୁ ଆରମ୍ଭ। | orange स्वर की आवाज़ से शुरू है।
-t Which one is a vegetable? | brinjal | guava | banana | flower | brinjal = ବାଇଗଣ। | brinjal = बैंगन।
-t Ravi and Gopal love ___ school. | their | they | his | her | ଦୁଇ ଜଣଙ୍କର = their। | दो लोगों का = their।
-t The umbrella belongs to Sita. It is ___ umbrella. | Sita’s | Sita | Sitas | she | ସୀତାର = Sita’s। | सीता का = Sita’s।
-t My village ___ a big pond. | has | have | is | are | My village = It, ତେଣୁ has। | My village = It, इसलिए has।
-t I do not ___ a car. | have | has | am | is | do not ପରେ have। | do not के बाद have।
-t There ___ three cows in the field. | are | is | am | has | ତିନୋଟି ଗାଈ = are। | तीन गायें = are।
-t The ball is inside the box. It is ___ the box. | in | on | under | behind | ଭିତରେ = in। | अंदर = in।
-t One child, five ___. | children | childs | childrens | childes | child ର ବହୁବଚନ children। | child का बहुवचन children।
-t Which sentence is correct? | I need some rice. | I need some rices. | I need a rice. | I need many rice. | rice ଗଣାଯାଏ ନାହିଁ। | rice गिना नहीं जाता।
+t letters | Which word begins with a vowel sound? | egg | book | chair | tree | egg “ଏ” ଧ୍ୱନିରୁ ଆରମ୍ଭ। | egg “ए” की आवाज़ से शुरू है।
+t letters | In which word is the first letter silent? | knee | pen | cat | bus | knee କୁ “ନୀ” ପଢ଼ାଯାଏ, k ଚୁପ୍। | knee को “नी” पढ़ते हैं, k चुप है।
+t first-words | Which day comes after Saturday? | Sunday | Friday | Monday | Thursday | ଶନିବାର ପରେ ରବିବାର। | शनिवार के बाद रविवार।
+t first-words | My father’s brother is my | uncle | aunt | grandfather | sister | ବାପାଙ୍କ ଭାଇ = uncle। | पिता के भाई = uncle।
+t people | Gita is a girl. ___ is ten years old. | She | He | It | They | ଝିଅ ପାଇଁ She। | लड़की के लिए She।
+t people | The dogs are hungry. ___ want food. | They | It | He | She | ଅନେକ କୁକୁର = They। | कई कुत्ते = They।
+t am-is-are | You ___ very kind. | are | is | am | be | You ସହ are। | You के साथ are।
+t am-is-are | The door ___ open. | is | are | am | be | ଗୋଟିଏ କବାଟ = is। | एक दरवाज़ा = is।
+t am-is-are | Which sentence is correct? | I am hungry. | I is hungry. | I hungry. | I are hungry. | I ସହ am। | I के साथ am।
+t am-is-are | = ସେମାନେ ଛାତ୍ର। ~ वे छात्र हैं। | They are students. | They is students. | They students. | He are students. | They + are। | They + are।
+t not-question | He ___ a thief. He is a good man. | is not | are not | am not | not | He + is + not। | He + is + not।
+t not-question | ___ they your friends? Yes, they are. | Are | Is | Am | Be | ପ୍ରଶ୍ନରେ Are ପ୍ରଥମେ ଆସେ। | सवाल में Are पहले आता है।
+t not-question | Make a question: “She is a doctor.” | Is she a doctor? | She a doctor is? | Are she a doctor? | Does she a doctor? | Is ପ୍ରଥମେ, ତା’ପରେ she। | Is पहले, फिर she।
+t this-that | ___ house is mine. (one house, far away) | That | This | These | Those | ଦୂରର ଗୋଟିଏ ଜିନିଷ = That। | दूर की एक चीज़ = That।
+t this-that | ___ mangoes here are sweet. | These | This | That | It | ପାଖର ଅନେକ ଜିନିଷ = These। | पास की कई चीज़ें = These।
+t this-that | I eat ___ orange every day. | an | a | are | these | orange ସ୍ୱର ଧ୍ୱନିରୁ ଆରମ୍ଭ। | orange स्वर की आवाज़ से शुरू है।
+t things | Which one is a vegetable? | brinjal | guava | banana | flower | brinjal = ବାଇଗଣ। | brinjal = बैंगन।
+t my-your | Ravi and Gopal love ___ school. | their | they | his | her | ଦୁଇ ଜଣଙ୍କର = their। | दो लोगों का = their।
+t my-your | The umbrella belongs to Sita. It is ___ umbrella. | Sita’s | Sita | Sitas | she | ସୀତାର = Sita’s। | सीता का = Sita’s।
+t have-has | My village ___ a big pond. | has | have | is | are | My village = It, ତେଣୁ has। | My village = It, इसलिए has।
+t have-has | I do not ___ a car. | have | has | am | is | do not ପରେ have। | do not के बाद have।
+t there-is | There ___ three cows in the field. | are | is | am | has | ତିନୋଟି ଗାଈ = are। | तीन गायें = are।
+t there-is | The ball is inside the box. It is ___ the box. | in | on | under | behind | ଭିତରେ = in। | अंदर = in।
+t one-many | One child, five ___. | children | childs | childrens | childes | child ର ବହୁବଚନ children। | child का बहुवचन children।
+t one-many | Which sentence is correct? | I need some rice. | I need some rices. | I need a rice. | I need many rice. | rice ଗଣାଯାଏ ନାହିଁ। | rice गिना नहीं जाता।

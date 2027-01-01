@@ -466,28 +466,28 @@ q = ମୋତେ ଭୋକ ଲାଗୁଛି। ~ मुझे भूख लग
 q Which is the correct way to tell your name? | My name is Ravi. | Myself Ravi. | Me is Ravi. | I name Ravi. | My name is… କିମ୍ବା I am…। | My name is… या I am…।
 q You want to ask the price. What do you say? | How much is it? | How many is it? | How is it? | What time is it? | ଦାମ ପାଇଁ How much। | दाम के लिए How much।
 q = ଦୟାକରି ଆଉ ଥରେ କୁହନ୍ତୁ। ~ कृपया फिर से कहिए। | Please say it again. | Please say it slowly. | Please saying again. | Please don’t say it. | again = ଆଉ ଥରେ। | again = फिर से।
-t Put in order: every day / I / milk / drink | I drink milk every day. | I milk drink every day. | Every day drink I milk. | I every day milk drink. | କିଏ + କାମ + କ’ଣ + କେବେ। | कौन + काम + क्या + कब।
-t = ମୋ ଭଉଣୀ ବହି ପଢ଼େ। ~ मेरी बहन किताब पढ़ती है। | My sister reads a book. | My sister a book reads. | Reads my sister a book. | My sister is read a book. | କିଏ + କାମ + କ’ଣ। | कौन + काम + क्या।
-t Which sentence is correct? | We like sweets very much. | We very like sweets. | We like very much sweets. | Very much sweets we like. | very much ଶେଷରେ ଆସେ। | very much अंत में आता है।
-t In “The little girl is singing”, “little” is | an adjective | a noun | a verb | an adverb | little ଝିଅର ଗୁଣ କହେ। | little लड़की का गुण बताता है।
-t In “He came quickly”, “quickly” is | an adverb | a noun | a pronoun | a preposition | କାମ କିପରି = adverb। | काम कैसे = adverb।
-t Which word is a collective noun? | team | player | ball | goal | ଦଳର ନାମ = team। | समूह का नाम = team।
-t A ___ of birds flew over the field. | flock | herd | team | bouquet | ପକ୍ଷୀ ଦଳ = flock। | पक्षियों का झुंड = flock।
-t What is the V2 (past form) of “bring”? | brought | bringed | brang | broughted | bring, brought, brought। | bring, brought, brought।
-t What is the V3 form of “eat”? | eaten | ate | eated | eating | eat, ate, eaten। | eat, ate, eaten।
-t He ___ all his money last night. (lose) | lost | losed | loses | losing | lose ର V2 lost। | lose का V2 lost।
-t My teacher is kind. She helps ___. | me | I | my | we | ଯାହାକୁ ସାହାଯ୍ୟ କରନ୍ତି = me। | जिसकी मदद करती हैं = me।
-t Sita is ill. Please help ___. | her | she | he | they | ସୀତାକୁ = her। | सीता को = her।
-t Which sentence is correct? | He has bought a car. | He has buy a car. | He has buyed a car. | He has buying a car. | has + V3 (bought)। | has + V3 (bought)।
-t ___ shout in the hospital. | Do not | Not | Does not | No | ବାରଣ = Do not + V1। | मना करना = Do not + V1।
-t My brother can ___ three languages. | speak | speaks | speaking | to speak | can ପରେ V1। | can के बाद V1।
-t You look tired. You ___ rest. | should | cannot | are | has | ପରାମର୍ଶ = should। | सलाह = should।
-t A person who buys things from a shop is a | customer | shopkeeper | farmer | driver | ଗ୍ରାହକ = customer। | ग्राहक = customer।
-t ___ is your birthday? It is on 5 May. | When | Where | Who | Why | ଉତ୍ତର ଗୋଟିଏ ତାରିଖ, ତେଣୁ When। | उत्तर एक तारीख़ है, इसलिए When।
-t Which question is correct? | Where does he work? | Where he works? | Where do he works? | Where he does work? | Where + does + he + V1। | Where + does + he + V1।
-t She went to school ___ her brother. | with | of | by | in | ସହିତ = with। | के साथ = with।
-t I have a gift ___ you. | for | of | by | at | ପାଇଁ = for। | के लिए = for।
-t He ___ to get up early every day. | has | have | having | must | He + has to। | He + has to।
-t I was tired, ___ I went to bed early. | so | because | but | or | ତେଣୁ = so। | इसलिए = so।
-t 8:15 is | quarter past eight | quarter to eight | half past eight | quarter past nine | ଆଠଟା ପନ୍ଦର = quarter past eight। | सवा आठ = quarter past eight।
-t You meet a person for the first time. What do you say? | Nice to meet you. | See you tomorrow. | You are welcome. | I am sorry. | ପ୍ରଥମ ଥର ଭେଟିଲେ Nice to meet you। | पहली बार मिलने पर Nice to meet you।
+t word-order | Put in order: every day / I / milk / drink | I drink milk every day. | I milk drink every day. | Every day drink I milk. | I every day milk drink. | କିଏ + କାମ + କ’ଣ + କେବେ। | कौन + काम + क्या + कब।
+t word-order | = ମୋ ଭଉଣୀ ବହି ପଢ଼େ। ~ मेरी बहन किताब पढ़ती है। | My sister reads a book. | My sister a book reads. | Reads my sister a book. | My sister is read a book. | କିଏ + କାମ + କ’ଣ। | कौन + काम + क्या।
+t word-order | Which sentence is correct? | We like sweets very much. | We very like sweets. | We like very much sweets. | Very much sweets we like. | very much ଶେଷରେ ଆସେ। | very much अंत में आता है।
+t parts-of-speech | In “The little girl is singing”, “little” is | an adjective | a noun | a verb | an adverb | little ଝିଅର ଗୁଣ କହେ। | little लड़की का गुण बताता है।
+t parts-of-speech | In “He came quickly”, “quickly” is | an adverb | a noun | a pronoun | a preposition | କାମ କିପରି = adverb। | काम कैसे = adverb।
+t nouns | Which word is a collective noun? | team | player | ball | goal | ଦଳର ନାମ = team। | समूह का नाम = team।
+t nouns | A ___ of birds flew over the field. | flock | herd | team | bouquet | ପକ୍ଷୀ ଦଳ = flock। | पक्षियों का झुंड = flock।
+t verbs | What is the V2 (past form) of “bring”? | brought | bringed | brang | broughted | bring, brought, brought। | bring, brought, brought।
+t verbs | What is the V3 form of “eat”? | eaten | ate | eated | eating | eat, ate, eaten। | eat, ate, eaten।
+t verbs | He ___ all his money last night. (lose) | lost | losed | loses | losing | lose ର V2 lost। | lose का V2 lost।
+t me-him | My teacher is kind. She helps ___. | me | I | my | we | ଯାହାକୁ ସାହାଯ୍ୟ କରନ୍ତି = me। | जिसकी मदद करती हैं = me।
+t me-him | Sita is ill. Please help ___. | her | she | he | they | ସୀତାକୁ = her। | सीता को = her।
+t main-helping-verb | Which sentence is correct? | He has bought a car. | He has buy a car. | He has buyed a car. | He has buying a car. | has + V3 (bought)। | has + V3 (bought)।
+t commands | ___ shout in the hospital. | Do not | Not | Does not | No | ବାରଣ = Do not + V1। | मना करना = Do not + V1।
+t can-must | My brother can ___ three languages. | speak | speaks | speaking | to speak | can ପରେ V1। | can के बाद V1।
+t can-must | You look tired. You ___ rest. | should | cannot | are | has | ପରାମର୍ଶ = should। | सलाह = should।
+t home-market | A person who buys things from a shop is a | customer | shopkeeper | farmer | driver | ଗ୍ରାହକ = customer। | ग्राहक = customer।
+t questions | ___ is your birthday? It is on 5 May. | When | Where | Who | Why | ଉତ୍ତର ଗୋଟିଏ ତାରିଖ, ତେଣୁ When। | उत्तर एक तारीख़ है, इसलिए When।
+t questions | Which question is correct? | Where does he work? | Where he works? | Where do he works? | Where he does work? | Where + does + he + V1। | Where + does + he + V1।
+t prepositions | She went to school ___ her brother. | with | of | by | in | ସହିତ = with। | के साथ = with।
+t prepositions | I have a gift ___ you. | for | of | by | at | ପାଇଁ = for। | के लिए = for।
+t want-to | He ___ to get up early every day. | has | have | having | must | He + has to। | He + has to।
+t joining | I was tired, ___ I went to bed early. | so | because | but | or | ତେଣୁ = so। | इसलिए = so।
+t time-date | 8:15 is | quarter past eight | quarter to eight | half past eight | quarter past nine | ଆଠଟା ପନ୍ଦର = quarter past eight। | सवा आठ = quarter past eight।
+t daily-talk | You meet a person for the first time. What do you say? | Nice to meet you. | See you tomorrow. | You are welcome. | I am sorry. | ପ୍ରଥମ ଥର ଭେଟିଲେ Nice to meet you। | पहली बार मिलने पर Nice to meet you।

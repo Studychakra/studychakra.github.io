@@ -401,28 +401,28 @@ q We ___ dinner when the guests came. | were having | have | are having | have h
 q The match ___ before we reached the ground. | had started | starts | has started | will start | before ପୂର୍ବର କାମ = had + V3। | before से पहले का काम = had + V3।
 q She ___ the work by next Friday. | will have finished | finished | has finished | finishes | by next Friday = Future perfect। | by next Friday = Future perfect।
 q The boys ___ in the field now. | are playing | play | played | is playing | now + ଅନେକ = are playing। | now + अनेक = are playing।
-t My aunt ___ to the temple every Monday. | goes | go | going | is go | ଅଭ୍ୟାସ + ଜଣେ ଲୋକ = goes। | आदत + एक व्यक्ति = goes।
-t They ___ eat meat. They eat only vegetables. | do not | does not | are not | is not | They ସହ do not। | They के साथ do not।
-t ___ he play football? | Does | Do | Is | Are | he ସହ Does। | he के साथ Does।
-t Be quiet! I ___ to the news. | am listening | listen | listens | was listen | ଏହି ସମୟରେ ଚାଲିଛି = am listening। | इसी समय चल रहा है = am listening।
-t = ପିଲାମାନେ ଖେଳୁଛନ୍ତି। ~ बच्चे खेल रहे हैं। | The children are playing. | The children play. | The children is playing. | The children playing. | “ଖେଳୁଛନ୍ତି” = are playing। | “खेल रहे हैं” = are playing।
-t Which sentence is correct? | I know the answer. | I am knowing the answer. | I knowing the answer. | I knows the answer. | know ସହ -ing ଲାଗେ ନାହିଁ। | know के साथ -ing नहीं लगता।
-t The children ___ hungry after the match. | were | was | is | has | ଅନେକ + ଅତୀତ = were। | अनेक + बीता समय = were।
-t We ___ a good time in Puri last week. | had | have | has | were | ଅତୀତ ସମୟ = had। | बीता समय = had।
-t I ___ my phone in the bus yesterday. | left | leave | have left | am leaving | yesterday = V2 (left)। | yesterday = V2 (left)।
-t He did not ___ the answer. | know | knew | known | knows | did not ପରେ V1। | did not के बाद V1।
-t = ତୁମେ କାଲି କୁଆଡ଼େ ଗଲ? ~ तुम कल कहाँ गए? | Where did you go yesterday? | Where did you went yesterday? | Where you went yesterday? | Where do you go yesterday? | did + you + V1। | did + you + V1।
-t It ___ when we came out of the school. | was raining | is raining | rains | has rained | ଅତୀତରେ ଚାଲିଥିବା କାମ = was raining। | बीते समय में चल रहा काम = was raining।
-t A person who sews clothes is a | tailor | carpenter | lawyer | judge | ଦରଜୀ = tailor। | दर्ज़ी = tailor।
-t I think it ___ tomorrow. | will rain | rained | has rained | was raining | tomorrow = will + V1। | tomorrow = will + V1।
-t She ___ her homework, so she can play now. | has finished | finish | finishing | have finished | କାମ ସରିଛି, ଫଳ ଏବେ ଅଛି = has + V3। | काम हो चुका, असर अभी है = has + V3।
-t We ___ never seen snow. | have | has | are | did | We + have + V3। | We + have + V3।
-t I ___ him at the market two days ago. | met | have met | meet | has met | ago ଥିଲେ V2। | ago हो तो V2।
-t Ravi has lived in Cuttack ___ 2015. | since | for | from | in | ଆରମ୍ଭ ସମୟ = since। | शुरू का समय = since।
-t He ___ for an hour, and the bus has not come yet. | has been waiting | is waiting | waits | wait | ଘଣ୍ଟାଏ ହେଲା ଚାଲିଛି = has been waiting। | एक घंटे से चल रहा है = has been waiting।
-t When we reached the cinema hall, the film ___. | had started | has started | starts | will start | ଆଗର କାମ = had + V3। | पहले का काम = had + V3।
-t At this time tomorrow I ___ in the exam hall. | will be sitting | sat | have sat | am sit | କାଲି ଏହି ସମୟରେ ଚାଲିଥିବ = will be + -ing। | कल इस समय चल रहा होगा = will be + -ing।
-t By next year she ___ the course. | will have completed | completed | has completed | completes | By + ଭବିଷ୍ୟତ = will have + V3। | By + भविष्य = will have + V3।
-t Every Sunday we ___ fish, but last Sunday we ___ chicken. | cook, cooked | cooked, cook | cooks, cooked | cook, cooking | ଅଭ୍ୟାସ = cook, ଗତ ରବିବାର = cooked। | आदत = cook, पिछला रविवार = cooked।
-t Choose the past perfect sentence. | She had gone out. | She has gone out. | She went out. | She was going out. | had + V3 = Past perfect। | had + V3 = Past perfect।
-t Which sentence is correct? | I will call you when I reach home. | I will call you when I will reach home. | I call you when I will reach home. | I will calling you when I reach home. | when ଭାଗରେ will ଆସେ ନାହିଁ। | when वाले भाग में will नहीं आता।
+t simple-present | My aunt ___ to the temple every Monday. | goes | go | going | is go | ଅଭ୍ୟାସ + ଜଣେ ଲୋକ = goes। | आदत + एक व्यक्ति = goes।
+t simple-present | They ___ eat meat. They eat only vegetables. | do not | does not | are not | is not | They ସହ do not। | They के साथ do not।
+t simple-present | ___ he play football? | Does | Do | Is | Are | he ସହ Does। | he के साथ Does।
+t present-continuous | Be quiet! I ___ to the news. | am listening | listen | listens | was listen | ଏହି ସମୟରେ ଚାଲିଛି = am listening। | इसी समय चल रहा है = am listening।
+t present-continuous | = ପିଲାମାନେ ଖେଳୁଛନ୍ତି। ~ बच्चे खेल रहे हैं। | The children are playing. | The children play. | The children is playing. | The children playing. | “ଖେଳୁଛନ୍ତି” = are playing। | “खेल रहे हैं” = are playing।
+t present-continuous | Which sentence is correct? | I know the answer. | I am knowing the answer. | I knowing the answer. | I knows the answer. | know ସହ -ing ଲାଗେ ନାହିଁ। | know के साथ -ing नहीं लगता।
+t was-were | The children ___ hungry after the match. | were | was | is | has | ଅନେକ + ଅତୀତ = were। | अनेक + बीता समय = were।
+t was-were | We ___ a good time in Puri last week. | had | have | has | were | ଅତୀତ ସମୟ = had। | बीता समय = had।
+t simple-past | I ___ my phone in the bus yesterday. | left | leave | have left | am leaving | yesterday = V2 (left)। | yesterday = V2 (left)।
+t simple-past | He did not ___ the answer. | know | knew | known | knows | did not ପରେ V1। | did not के बाद V1।
+t simple-past | = ତୁମେ କାଲି କୁଆଡ଼େ ଗଲ? ~ तुम कल कहाँ गए? | Where did you go yesterday? | Where did you went yesterday? | Where you went yesterday? | Where do you go yesterday? | did + you + V1। | did + you + V1।
+t past-continuous | It ___ when we came out of the school. | was raining | is raining | rains | has rained | ଅତୀତରେ ଚାଲିଥିବା କାମ = was raining। | बीते समय में चल रहा काम = was raining।
+t places-jobs | A person who sews clothes is a | tailor | carpenter | lawyer | judge | ଦରଜୀ = tailor। | दर्ज़ी = tailor।
+t future | I think it ___ tomorrow. | will rain | rained | has rained | was raining | tomorrow = will + V1। | tomorrow = will + V1।
+t present-perfect | She ___ her homework, so she can play now. | has finished | finish | finishing | have finished | କାମ ସରିଛି, ଫଳ ଏବେ ଅଛି = has + V3। | काम हो चुका, असर अभी है = has + V3।
+t present-perfect | We ___ never seen snow. | have | has | are | did | We + have + V3। | We + have + V3।
+t went-or-gone | I ___ him at the market two days ago. | met | have met | meet | has met | ago ଥିଲେ V2। | ago हो तो V2।
+t since-for | Ravi has lived in Cuttack ___ 2015. | since | for | from | in | ଆରମ୍ଭ ସମୟ = since। | शुरू का समय = since।
+t since-for | He ___ for an hour, and the bus has not come yet. | has been waiting | is waiting | waits | wait | ଘଣ୍ଟାଏ ହେଲା ଚାଲିଛି = has been waiting। | एक घंटे से चल रहा है = has been waiting।
+t past-perfect | When we reached the cinema hall, the film ___. | had started | has started | starts | will start | ଆଗର କାମ = had + V3। | पहले का काम = had + V3।
+t other-future | At this time tomorrow I ___ in the exam hall. | will be sitting | sat | have sat | am sit | କାଲି ଏହି ସମୟରେ ଚାଲିଥିବ = will be + -ing। | कल इस समय चल रहा होगा = will be + -ing।
+t other-future | By next year she ___ the course. | will have completed | completed | has completed | completes | By + ଭବିଷ୍ୟତ = will have + V3। | By + भविष्य = will have + V3।
+t my-day | Every Sunday we ___ fish, but last Sunday we ___ chicken. | cook, cooked | cooked, cook | cooks, cooked | cook, cooking | ଅଭ୍ୟାସ = cook, ଗତ ରବିବାର = cooked। | आदत = cook, पिछला रविवार = cooked।
+t tense-map | Choose the past perfect sentence. | She had gone out. | She has gone out. | She went out. | She was going out. | had + V3 = Past perfect। | had + V3 = Past perfect।
+t choose-tense | Which sentence is correct? | I will call you when I reach home. | I will call you when I will reach home. | I call you when I will reach home. | I will calling you when I reach home. | when ଭାଗରେ will ଆସେ ନାହିଁ। | when वाले भाग में will नहीं आता।

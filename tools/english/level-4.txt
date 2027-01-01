@@ -319,28 +319,28 @@ q Ravi has passed, ___? | hasn’t he | doesn’t he | isn’t he | has he | ସ
 q Let’s go out, ___? | shall we | will we | don’t we | let we | Let’s ସହ shall we। | Let’s के साथ shall we।
 q Find the correct sentence. | I don’t know anything. | I don’t know nothing. | I know not nothing. | I not know anything. | ଗୋଟିଏ “ନା” ଯଥେଷ୍ଟ। | एक “ना” काफ़ी है।
 q Find the part with a mistake: (A) He gave me (B) many good (C) advices (D) yesterday. | C | A | B | D | advice ରେ s ଲାଗେ ନାହିଁ: a lot of good advice। | advice में s नहीं लगता: a lot of good advice।
-t Each of the girls ___ a prize. | has won | have won | are winning | were winning | Each = ଏକବଚନ, ତେଣୁ has। | Each = एकवचन, इसलिए has।
-t The price of these books ___ high. | is | are | were | have | କର୍ତ୍ତା price, books ନୁହେଁ। | कर्ता price है, books नहीं।
-t Either Ravi or his brothers ___ coming. | are | is | has | was | ପାଖର ଶବ୍ଦ brothers, ତେଣୁ are। | पास का शब्द brothers है, इसलिए are।
-t She met ___ European in Puri. | a | an | many | some | European “ୟୁ” ଧ୍ୱନିରୁ ଆରମ୍ଭ, ତେଣୁ a। | European “यू” की आवाज़ से शुरू है, इसलिए a।
-t ___ sun gives us light. | The | A | An | Some | ଗୋଟିଏ ମାତ୍ର ଥିବା ଜିନିଷ: The। | जो चीज़ एक ही है: The।
-t There are ___ students in the hall. It is almost empty. | few | little | much | many | ଗଣାଯାଏ + ପ୍ରାୟ ନାହିଁ = few। | गिने जाते हैं + लगभग नहीं = few।
-t How ___ sugar do you take in your tea? | much | many | few | any | ଚିନି ଗଣାଯାଏ ନାହିଁ = much। | चीनी गिनी नहीं जाती = much।
-t Independence Day is ___ 15 August. | on | in | at | of | ତାରିଖ ସହ on। | तारीख़ के साथ on।
-t The child is afraid ___ dogs. | of | from | with | by | afraid of। | afraid of।
-t We arrived ___ the station at nine. | at | to | for | of | ଛୋଟ ଜାଗା: arrive at। | छोटी जगह: arrive at।
-t The soup smells ___. | good | well | goodly | badly | smell ପରେ adjective। | smell के बाद adjective।
-t He drives very ___. | carefully | careful | care | careless | କାମ କିପରି = adverb। | काम कैसे = adverb।
-t This bag is ___ than that one. | heavier | heaviest | more heavier | heavy | ଦୁଇଟିର ତୁଳନା = -er + than। | दो की तुलना = -er + than।
-t Who is ___ in your family? | the oldest | oldest | older | most oldest | ସବୁଠାରୁ = the + -est। | सबसे = the + -est।
-t Too much rain causes a | flood | drought | fog | headache | ଅଧିକ ବର୍ଷା = ବନ୍ୟା। | ज़्यादा बारिश = बाढ़।
-t Passive of “He opened the door” is | The door was opened by him. | The door is opened by him. | The door opened by him. | The door has been opened by him. | opened = V2, ତେଣୁ was + V3। | opened = V2, इसलिए was + V3।
-t English ___ all over the world. | is spoken | speaks | is speaking | spoken | କୁହାଯାଏ = is + V3। | बोली जाती है = is + V3।
-t Passive of “They will build a road” is | A road will be built by them. | A road will built by them. | A road is built by them. | A road will be build by them. | will + be + V3। | will + be + V3।
-t Indirect of: She said, “I am busy.” | She said that she was busy. | She said that I was busy. | She said me that she was busy. | She said that she be busy. | I → she, am → was। | I → she, am → was।
-t He asked me ___. | where I lived | where did I live | where do I live | where lived I | Indirect ପ୍ରଶ୍ନରେ did ଆସେ ନାହିଁ। | Indirect सवाल में did नहीं आता।
-t If you ___ the button, the light comes on. | press | will press | would press | pressing | ସବୁବେଳେ ସତ: If + present। | हमेशा सच: If + present।
-t If I ___ enough money, I would buy a house. | had | have | will have | has | କଳ୍ପନା: If + V2। | कल्पना: If + V2।
-t Which sentence is written correctly? | My friend Ravi lives in Puri. | my friend Ravi lives in puri. | My friend ravi lives in Puri. | My friend Ravi lives in puri. | ନାମ ଓ ବାକ୍ୟର ଆରମ୍ଭ ବଡ଼ ଅକ୍ଷରରେ। | नाम और वाक्य की शुरुआत बड़े अक्षर में।
-t She is your sister, ___? | isn’t she | is she | doesn’t she | wasn’t she | ବାକ୍ୟ “ହଁ”, ତେଣୁ tag “ନା”। | वाक्य “हाँ” है, इसलिए tag “ना”।
-t Which sentence is correct? | He gave me some good advice. | He gave me some good advices. | He gave me a good advices. | He gave me many advice. | advice ଗଣାଯାଏ ନାହିଁ। | advice गिना नहीं जाता।
+t agreement | Each of the girls ___ a prize. | has won | have won | are winning | were winning | Each = ଏକବଚନ, ତେଣୁ has। | Each = एकवचन, इसलिए has।
+t agreement | The price of these books ___ high. | is | are | were | have | କର୍ତ୍ତା price, books ନୁହେଁ। | कर्ता price है, books नहीं।
+t agreement | Either Ravi or his brothers ___ coming. | are | is | has | was | ପାଖର ଶବ୍ଦ brothers, ତେଣୁ are। | पास का शब्द brothers है, इसलिए are।
+t articles | She met ___ European in Puri. | a | an | many | some | European “ୟୁ” ଧ୍ୱନିରୁ ଆରମ୍ଭ, ତେଣୁ a। | European “यू” की आवाज़ से शुरू है, इसलिए a।
+t articles | ___ sun gives us light. | The | A | An | Some | ଗୋଟିଏ ମାତ୍ର ଥିବା ଜିନିଷ: The। | जो चीज़ एक ही है: The।
+t some-any | There are ___ students in the hall. It is almost empty. | few | little | much | many | ଗଣାଯାଏ + ପ୍ରାୟ ନାହିଁ = few। | गिने जाते हैं + लगभग नहीं = few।
+t some-any | How ___ sugar do you take in your tea? | much | many | few | any | ଚିନି ଗଣାଯାଏ ନାହିଁ = much। | चीनी गिनी नहीं जाती = much।
+t time-place | Independence Day is ___ 15 August. | on | in | at | of | ତାରିଖ ସହ on। | तारीख़ के साथ on।
+t time-place | The child is afraid ___ dogs. | of | from | with | by | afraid of। | afraid of।
+t time-place | We arrived ___ the station at nine. | at | to | for | of | ଛୋଟ ଜାଗା: arrive at। | छोटी जगह: arrive at।
+t adjective-adverb | The soup smells ___. | good | well | goodly | badly | smell ପରେ adjective। | smell के बाद adjective।
+t adjective-adverb | He drives very ___. | carefully | careful | care | careless | କାମ କିପରି = adverb। | काम कैसे = adverb।
+t comparison | This bag is ___ than that one. | heavier | heaviest | more heavier | heavy | ଦୁଇଟିର ତୁଳନା = -er + than। | दो की तुलना = -er + than।
+t comparison | Who is ___ in your family? | the oldest | oldest | older | most oldest | ସବୁଠାରୁ = the + -est। | सबसे = the + -est।
+t feelings-health | Too much rain causes a | flood | drought | fog | headache | ଅଧିକ ବର୍ଷା = ବନ୍ୟା। | ज़्यादा बारिश = बाढ़।
+t passive | Passive of “He opened the door” is | The door was opened by him. | The door is opened by him. | The door opened by him. | The door has been opened by him. | opened = V2, ତେଣୁ was + V3। | opened = V2, इसलिए was + V3।
+t passive | English ___ all over the world. | is spoken | speaks | is speaking | spoken | କୁହାଯାଏ = is + V3। | बोली जाती है = is + V3।
+t passive | Passive of “They will build a road” is | A road will be built by them. | A road will built by them. | A road is built by them. | A road will be build by them. | will + be + V3। | will + be + V3।
+t reported-speech | Indirect of: She said, “I am busy.” | She said that she was busy. | She said that I was busy. | She said me that she was busy. | She said that she be busy. | I → she, am → was। | I → she, am → was।
+t reported-speech | He asked me ___. | where I lived | where did I live | where do I live | where lived I | Indirect ପ୍ରଶ୍ନରେ did ଆସେ ନାହିଁ। | Indirect सवाल में did नहीं आता।
+t if-sentences | If you ___ the button, the light comes on. | press | will press | would press | pressing | ସବୁବେଳେ ସତ: If + present। | हमेशा सच: If + present।
+t if-sentences | If I ___ enough money, I would buy a house. | had | have | will have | has | କଳ୍ପନା: If + V2। | कल्पना: If + V2।
+t punctuation | Which sentence is written correctly? | My friend Ravi lives in Puri. | my friend Ravi lives in puri. | My friend ravi lives in Puri. | My friend Ravi lives in puri. | ନାମ ଓ ବାକ୍ୟର ଆରମ୍ଭ ବଡ଼ ଅକ୍ଷରରେ। | नाम और वाक्य की शुरुआत बड़े अक्षर में।
+t tags-errors | She is your sister, ___? | isn’t she | is she | doesn’t she | wasn’t she | ବାକ୍ୟ “ହଁ”, ତେଣୁ tag “ନା”। | वाक्य “हाँ” है, इसलिए tag “ना”।
+t tags-errors | Which sentence is correct? | He gave me some good advice. | He gave me some good advices. | He gave me a good advices. | He gave me many advice. | advice ଗଣାଯାଏ ନାହିଁ। | advice गिना नहीं जाता।

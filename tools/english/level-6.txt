@@ -363,28 +363,28 @@ q Which is the best start to “Tell me about yourself”? | Good morning, sir. 
 q You did not hear the question. What do you say? | Could you please repeat the question? | What? | Say again fast. | I am not hearing. | ଭଦ୍ର ଅନୁରୋଧ = Could you please…। | नम्र निवेदन = Could you please…।
 q I ___ my diploma in 2024. | completed | have completed | am completing | complete | ବର୍ଷ ଅଛି, ତେଣୁ V2। | साल है, इसलिए V2।
 q Which answer is honest and polite? | Sorry sir, I don’t know the answer. | I know, but I will not tell. | Ask another person. | This is a bad question. | ସଚ୍ଚୋଟ ଓ ଭଦ୍ର ଉତ୍ତର। | ईमानदार और नम्र उत्तर।
-t The man ___ car was stolen went to the police. | whose | who | which | whom | ଯାହାର = whose। | जिसकी = whose।
-t I still remember the day ___ we first met. | when | where | which | whose | ସମୟ = when। | समय = when।
-t In “He said that he was tired”, “that he was tired” is | a noun clause | an adjective clause | an adverb clause | a phrase | “କ’ଣ କହିଲା?” ର ଉତ୍ତର = noun clause। | “क्या कहा?” का उत्तर = noun clause।
-t “As it was raining, we stayed in” is a | complex sentence | simple sentence | compound sentence | phrase | As… ଭାଗ ଏକା ରହିପାରେ ନାହିଁ = complex। | As… वाला भाग अकेला नहीं रह सकता = complex।
-t Same meaning: “He is so weak that he cannot walk.” | He is too weak to walk. | He is weak enough to walk. | He is very weak but he walks. | He is not weak. | so … that … cannot = too … to। | so … that … cannot = too … to।
-t Same meaning: “No other boy in the class is as tall as Gopal.” | Gopal is the tallest boy in the class. | Gopal is as tall as the other boys. | Gopal is not a tall boy. | Other boys are taller than Gopal. | no other … as = the + -est। | no other … as = the + -est।
-t Would you mind ___ the window? | opening | to open | open | opened | mind ପରେ -ing। | mind के बाद -ing।
-t She decided ___ a new business. | to start | starting | start | started | decide ପରେ to + V1। | decide के बाद to + V1।
-t My parents do not let me ___ out late. | stay | to stay | staying | stayed | let ପରେ V1। | let के बाद V1।
-t Hardly had I sat down ___ the phone rang. | when | than | then | that | Hardly … when। | Hardly … when।
-t Not only Ravi ___ also his sister passed. | but | and | so | or | not only … but also। | not only … but also।
-t Arrange: (P) to the hospital (Q) the injured man (R) was taken (S) at once | Q, R, P, S | P, Q, S, R | S, P, R, Q | R, Q, S, P | କିଏ + କାମ + କେଉଁଠି + କେବେ। | कौन + काम + कहाँ + कब।
-t Arrange the story: (P) She planted it in the garden. (Q) Rina found a small seed. (R) Soon it grew into a tall plant. (S) She watered it every day. | Q, P, S, R | P, Q, R, S | Q, R, P, S | S, R, Q, P | ନାମ (Rina) ଆଗ, ତା’ପରେ She; ଶେଷରେ ଫଳ। | नाम (Rina) पहले, फिर She; अंत में नतीजा।
-t = ସେ ଏତେ ଜୋରରେ ଦୌଡ଼ିଲା ଯେ ପ୍ରଥମ ହେଲା। ~ वह इतना तेज़ दौड़ा कि पहला आया। | He ran so fast that he came first. | He ran too fast to come first. | He runs so fast that he came first. | He ran very fast that he came first. | ଏତେ … ଯେ = so … that। | इतना … कि = so … that।
-t = ଶିକ୍ଷକ ଆସିବା ପୂର୍ବରୁ ପିଲାମାନେ ଚାଲିଯାଇଥିଲେ। ~ शिक्षक के आने से पहले बच्चे जा चुके थे। | The children had left before the teacher came. | The children left before the teacher had come. | The children have left before the teacher came. | The children had leave before the teacher came. | ପ୍ରଥମ କାମ = had + V3। | पहला काम = had + V3।
-t I wish I ___ speak English well. I cannot. | could | can | will | may | I wish + V2 (could)। | I wish + V2 (could)।
-t You had better ___ now. It is getting dark. | leave | to leave | leaving | left | had better + V1। | had better + V1।
-t Choose the synonym of “diligent”. | hard-working | lazy | clever | honest | diligent = ପରିଶ୍ରମୀ। | diligent = परिश्रमी।
-t Choose the antonym of “reluctant”. | willing | slow | unwilling | afraid | ଅନିଚ୍ଛୁକ × ଇଚ୍ଛୁକ। | अनिच्छुक × इच्छुक।
-t Choose the synonym of “inevitable”. | unavoidable | impossible | invisible | unlikely | inevitable = ଅନିବାର୍ଯ୍ୟ। | inevitable = अटल।
-t Find the error: (A) One of my friend (B) has gone (C) to Delhi. (D) No error | A | B | C | D | one of ପରେ ବହୁବଚନ: one of my friends। | one of के बाद बहुवचन: one of my friends।
-t Find the error: (A) He is junior (B) than me (C) by two years. (D) No error | B | A | C | D | junior to me, than ନୁହେଁ। | junior to me, than नहीं।
-t Find the error: (A) She did not knew (B) the answer (C) to this question. (D) No error | A | B | C | D | did not ପରେ V1: did not know। | did not के बाद V1: did not know।
-t Read: “Anil gets up at five and runs for an hour. Then he studies till nine.” What does Anil do before he studies? | He runs for an hour. | He sleeps till nine. | He goes to college. | He plays cricket. | “runs for an hour. Then he studies”। | “runs for an hour. Then he studies”।
-t In an interview you are asked, “Why do you want this job?” Which is the best answer? | I want to learn and grow in this field. | I have no other work. | My father told me to come. | I don’t know. | ସକାରାତ୍ମକ ଓ ସ୍ପଷ୍ଟ ଉତ୍ତର ଦିଅନ୍ତୁ। | सकारात्मक और साफ़ उत्तर दीजिए।
+t who-which | The man ___ car was stolen went to the police. | whose | who | which | whom | ଯାହାର = whose। | जिसकी = whose।
+t who-which | I still remember the day ___ we first met. | when | where | which | whose | ସମୟ = when। | समय = when।
+t clauses | In “He said that he was tired”, “that he was tired” is | a noun clause | an adjective clause | an adverb clause | a phrase | “କ’ଣ କହିଲା?” ର ଉତ୍ତର = noun clause। | “क्या कहा?” का उत्तर = noun clause।
+t clauses | “As it was raining, we stayed in” is a | complex sentence | simple sentence | compound sentence | phrase | As… ଭାଗ ଏକା ରହିପାରେ ନାହିଁ = complex। | As… वाला भाग अकेला नहीं रह सकता = complex।
+t patterns | Same meaning: “He is so weak that he cannot walk.” | He is too weak to walk. | He is weak enough to walk. | He is very weak but he walks. | He is not weak. | so … that … cannot = too … to। | so … that … cannot = too … to।
+t transform | Same meaning: “No other boy in the class is as tall as Gopal.” | Gopal is the tallest boy in the class. | Gopal is as tall as the other boys. | Gopal is not a tall boy. | Other boys are taller than Gopal. | no other … as = the + -est। | no other … as = the + -est।
+t ing-or-to | Would you mind ___ the window? | opening | to open | open | opened | mind ପରେ -ing। | mind के बाद -ing।
+t ing-or-to | She decided ___ a new business. | to start | starting | start | started | decide ପରେ to + V1। | decide के बाद to + V1।
+t ing-or-to | My parents do not let me ___ out late. | stay | to stay | staying | stayed | let ପରେ V1। | let के बाद V1।
+t patterns | Hardly had I sat down ___ the phone rang. | when | than | then | that | Hardly … when। | Hardly … when।
+t patterns | Not only Ravi ___ also his sister passed. | but | and | so | or | not only … but also। | not only … but also।
+t arrangement | Arrange: (P) to the hospital (Q) the injured man (R) was taken (S) at once | Q, R, P, S | P, Q, S, R | S, P, R, Q | R, Q, S, P | କିଏ + କାମ + କେଉଁଠି + କେବେ। | कौन + काम + कहाँ + कब।
+t arrangement | Arrange the story: (P) She planted it in the garden. (Q) Rina found a small seed. (R) Soon it grew into a tall plant. (S) She watered it every day. | Q, P, S, R | P, Q, R, S | Q, R, P, S | S, R, Q, P | ନାମ (Rina) ଆଗ, ତା’ପରେ She; ଶେଷରେ ଫଳ। | नाम (Rina) पहले, फिर She; अंत में नतीजा।
+t translate | = ସେ ଏତେ ଜୋରରେ ଦୌଡ଼ିଲା ଯେ ପ୍ରଥମ ହେଲା। ~ वह इतना तेज़ दौड़ा कि पहला आया। | He ran so fast that he came first. | He ran too fast to come first. | He runs so fast that he came first. | He ran very fast that he came first. | ଏତେ … ଯେ = so … that। | इतना … कि = so … that।
+t translate | = ଶିକ୍ଷକ ଆସିବା ପୂର୍ବରୁ ପିଲାମାନେ ଚାଲିଯାଇଥିଲେ। ~ शिक्षक के आने से पहले बच्चे जा चुके थे। | The children had left before the teacher came. | The children left before the teacher had come. | The children have left before the teacher came. | The children had leave before the teacher came. | ପ୍ରଥମ କାମ = had + V3। | पहला काम = had + V3।
+t advanced-forms | I wish I ___ speak English well. I cannot. | could | can | will | may | I wish + V2 (could)। | I wish + V2 (could)।
+t advanced-forms | You had better ___ now. It is getting dark. | leave | to leave | leaving | left | had better + V1। | had better + V1।
+t advanced-words | Choose the synonym of “diligent”. | hard-working | lazy | clever | honest | diligent = ପରିଶ୍ରମୀ। | diligent = परिश्रमी।
+t advanced-words | Choose the antonym of “reluctant”. | willing | slow | unwilling | afraid | ଅନିଚ୍ଛୁକ × ଇଚ୍ଛୁକ। | अनिच्छुक × इच्छुक।
+t advanced-words | Choose the synonym of “inevitable”. | unavoidable | impossible | invisible | unlikely | inevitable = ଅନିବାର୍ଯ୍ୟ। | inevitable = अटल।
+t error-spotting | Find the error: (A) One of my friend (B) has gone (C) to Delhi. (D) No error | A | B | C | D | one of ପରେ ବହୁବଚନ: one of my friends। | one of के बाद बहुवचन: one of my friends।
+t error-spotting | Find the error: (A) He is junior (B) than me (C) by two years. (D) No error | B | A | C | D | junior to me, than ନୁହେଁ। | junior to me, than नहीं।
+t error-spotting | Find the error: (A) She did not knew (B) the answer (C) to this question. (D) No error | A | B | C | D | did not ପରେ V1: did not know। | did not के बाद V1: did not know।
+t paragraph | Read: “Anil gets up at five and runs for an hour. Then he studies till nine.” What does Anil do before he studies? | He runs for an hour. | He sleeps till nine. | He goes to college. | He plays cricket. | “runs for an hour. Then he studies”। | “runs for an hour. Then he studies”।
+t interview | In an interview you are asked, “Why do you want this job?” Which is the best answer? | I want to learn and grow in this field. | I have no other work. | My father told me to come. | I don’t know. | ସକାରାତ୍ମକ ଓ ସ୍ପଷ୍ଟ ଉତ୍ତର ଦିଅନ୍ତୁ। | सकारात्मक और साफ़ उत्तर दीजिए।
