@@ -34,7 +34,7 @@ Live on `main` (`096f043`): voices, translator and the new "My sentence" checker
 Test scripts for the browser are in `tools/drafts/tests/` (they expect to lie next to each other in a scratch folder; paths are at the top of each file). Sentences for the checker: `own.mjs`, `alarms.mjs`, `marks.mjs`, `check.mjs` there.
 
 ## Railway calendar 2027 (own thread, branch `claude/project-thread-gji1yo`)
-The owner asked for only a calendar page: `railway-calendar-2027.html`, two catalog entries (`railway-calendar-2027`, `-odisha`), sitemap. Built and tested, **not live: wait for the owner's yes**. The letter was not yet seen on an official railway site; the page says so.
+The owner asked for only a calendar page: `railway-calendar-2027.html`, two catalog entries (`railway-calendar-2027`, `-odisha`), sitemap. The owner said yes: **live** with PR 1. The letter was not yet seen on an official railway site; the page says so.
 
 ## Live already (1 January 2027)
 - English course, Heat Transfer tests (`heat-transfer-practice-1`, `heat-expected-1` to `-4`), new Mech Study password.
