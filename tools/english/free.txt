@@ -255,3 +255,94 @@ M i,we am,are studying,reading,learning,preparing | Very good! What are you stud
 M i,we am,are working,doing,watching,playing,walking,sitting,going,writing,listening,travelling,traveling,waiting | I see! I hope I am not disturbing you. | ବୁଝିଲି! ଆଶା କରେ ମୁଁ ତୁମକୁ ବିରକ୍ତ କରୁନାହିଁ। | अच्छा! उम्मीद है मैं तुम्हें परेशान नहीं कर रह[ा/ी]।
 M i * get up,wake up early/i * every day,morning,evening,night/i always | That is a good habit! Since when have you done that? | ଏହା ଭଲ ଅଭ୍ୟାସ! କେବେଠାରୁ ଏପରି କରୁଛ? | यह अच्छी आदत है! कब से ऐसा करते हो?
 - I have done it for two years. | ମୁଁ ଦୁଇ ବର୍ଷ ହେଲା କରୁଛି। | मैं दो साल से कर रहा हूँ।
+
+# ---------- opinions and small words ----------
+M i do not know/no idea/not sure/^do not know/can not say | No problem. Nobody knows everything. | କିଛି କଥା ନାହିଁ। କେହି ସବୁ ଜାଣନ୍ତି ନାହିଁ। | कोई बात नहीं। सब कुछ कोई नहीं जानता।
+M i do not agree/you are wrong/not true,right,correct | That is all right. Please tell me what you think. | ଠିକ୍ ଅଛି। ତୁମେ କ’ଣ ଭାବୁଛ କୁହ। | ठीक है। तुम क्या सोचते हो, बताओ।
+M i agree/you are * right,correct/that is right,true,correct/^right$/^exactly | Then we think the same! | ତେବେ ଆମେ ଏକା କଥା ଭାବୁଛୁ! | तो हम एक जैसा सोचते हैं!
+M it depends/depends on | That is a wise answer. | ଏହା ବୁଦ୍ଧିମାନ ଉତ୍ତର। | यह समझदारी का जवाब है।
+M ^maybe,perhaps/^may be | All right. You can decide later. | ଠିକ୍ ଅଛି। ପରେ ସ୍ଥିର କରିପାରିବ। | ठीक है। बाद में तय कर सकते हो।
+M because/so that/that is why | I see. That is a good reason. | ବୁଝିଲି। ଏହା ଭଲ କାରଣ। | समझ ग[या/ई]। यह अच्छा कारण है।
+M i,we think,believe/in my opinion | That is a good point. Why do you think so? | ଏହା ଭଲ କଥା। ତୁମେ ଏପରି କାହିଁକି ଭାବୁଛ? | यह अच्छी बात कही। तुम ऐसा क्यों सोचते हो?
+- Because I have seen it myself. | କାରଣ ମୁଁ ନିଜେ ଏହା ଦେଖିଛି। | क्योंकि मैंने यह ख़ुद देखा है।
+M it,that,this,they,everything,he,she was,were,is,are * good,nice,beautiful,great,interesting,wonderful,fantastic,delicious,tasty,funny,easy,amazing,awesome,excellent,best,fun,kind,helpful !not,bad | That sounds wonderful! | ଶୁଣି ବହୁତ ଭଲ ଲାଗିଲା! | सुनकर बहुत अच्छा लगा!
+M it,that,this,they,everything,he,she was,were,is,are * bad,boring,difficult,hard,terrible,ugly,dirty,expensive,costly,dangerous,sad,worst,crowded/not * good,nice,easy | Oh, that is not so nice. | ଓଃ, ଏହା ଏତେ ଭଲ ନୁହେଁ। | ओह, यह इतना अच्छा नहीं है।
+
+# ---------- people and things ----------
+M my * farmer | Farmers give food to all of us. What do you grow in your field? | ଚାଷୀମାନେ ଆମ ସମସ୍ତଙ୍କୁ ଖାଦ୍ୟ ଦିଅନ୍ତି। ତୁମ କ୍ଷେତରେ କ’ଣ ଚାଷ କର? | किसान हम सबको भोजन देते हैं। तुम्हारे खेत में क्या उगता है?
+- We grow rice and vegetables. | ଆମେ ଧାନ ଓ ପନିପରିବା ଚାଷ କରୁ। | हम धान और सब्ज़ियाँ उगाते हैं।
+M my father,brother,grandfather,uncle,husband,son,cousin/^he is,was,has,works | Please tell me more about him. | ତାଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
+M my mother,sister,grandmother,aunt,wife,daughter/^she is,was,has,works | Please tell me more about her. | ତାଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
+M my parents,friends,brothers,sisters,grandparents,children,neighbours,neighbors | Please tell me more about them. | ସେମାନଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
+M my teacher | A good teacher is a great gift. What is your teacher like? | ଭଲ ଶିକ୍ଷକ ଏକ ବଡ଼ ଉପହାର। ତୁମ ଶିକ୍ଷକ କେମିତି? | अच्छा शिक्षक बड़ा उपहार है। तुम्हारे शिक्षक कैसे हैं?
+- He is strict, but he explains well. | ସେ କଡ଼ା, କିନ୍ତୁ ଭଲ ବୁଝାନ୍ତି। | वे सख़्त हैं, पर अच्छा समझाते हैं।
+M cricket,football,kabaddi,hockey,badminton,volleyball,chess,carrom,sports,game,games | Oh, games! I like to hear about that. | ଓ, ଖେଳ! ଏହା ଶୁଣିବାକୁ ମୋତେ ଭଲ ଲାଗେ। | ओह, खेल! इसके बारे में सुनना मुझे अच्छा लगता है। | games
+M film,films,movie,movies,cinema,serial,television,tv | Films! I like good stories. | ଫିଲ୍ମ! ମୋତେ ଭଲ ଗପ ଭଲ ଲାଗେ। | फ़िल्में! मुझे अच्छी कहानियाँ पसंद हैं। | films
+M song,songs,music,singing,dance,dancing,singer | Music makes the heart light. | ସଙ୍ଗୀତ ମନକୁ ହାଲୁକା କରେ। | संगीत मन को हल्का कर देता है। | free
+M book,books,novel,library,story,stories,newspaper | Books are good friends. | ବହି ଭଲ ସାଙ୍ଗ। | किताबें अच्छी दोस्त होती हैं। | free
+M exam,exams,test,tests,ssc,osssc,ossc,opsc,upsc,railway,syllabus,vacancy,result,marks | Exams! Then you need a good plan. | ପରୀକ୍ଷା! ତେବେ ଭଲ ଯୋଜନା ଦରକାର। | परीक्षा! तब तो अच्छी योजना चाहिए। | exam
+M temple,god,pray,prayer,church,mosque | Such places are quiet and peaceful. Do you go there often? | ଏପରି ସ୍ଥାନ ଶାନ୍ତ। ତୁମେ ସେଠାକୁ ବାରମ୍ବାର ଯାଅ କି? | ऐसी जगहें शांत होती हैं। क्या तुम वहाँ अक्सर जाते हो?
+- I go there every Monday. | ମୁଁ ପ୍ରତି ସୋମବାର ସେଠାକୁ ଯାଏ। | मैं हर सोमवार वहाँ जाता हूँ।
+M festival,puja,diwali,deepavali,holi,durga,dussehra,eid,christmas,ganesh,saraswati,rath yatra,car festival | Festivals bring people together. | ପର୍ବ ଲୋକଙ୍କୁ ଏକାଠି କରେ। | त्योहार लोगों को मिलाते हैं। | festival
+M rain,raining,rainy,weather,sunny,summer,winter,storm,cyclone,very hot,very cold | Yes, the weather changes our mood. | ହଁ, ପାଗ ଆମ ମନକୁ ବଦଳାଇଦିଏ। | हाँ, मौसम हमारा मन बदल देता है। | weather
+M farm,field,fields,crop,crops,paddy,garden,vegetables | It is beautiful when plants grow. | ଗଛଲତା ବଢ଼ିଲେ ବହୁତ ସୁନ୍ଦର ଲାଗେ। | पौधों का बढ़ना बहुत सुंदर लगता है। | place
+M sea,beach,river,mountain,mountains,hill,hills,forest,waterfall,lake | Nature is the best place to rest. | ପ୍ରକୃତି ବିଶ୍ରାମ ପାଇଁ ସବୁଠାରୁ ଭଲ ସ୍ଥାନ। | प्रकृति आराम के लिए सबसे अच्छी जगह है। | travel
+M dog,cat,cow,goat,bird,birds,animal,animals,parrot,elephant | Animals are good friends. | ପଶୁପକ୍ଷୀ ଭଲ ସାଙ୍ଗ। | जानवर अच्छे दोस्त होते हैं।
+M computer,laptop | A computer is very useful. What do you do with it? | କମ୍ପ୍ୟୁଟର ବହୁତ କାମରେ ଆସେ। ତୁମେ ସେଥିରେ କ’ଣ କର? | कंप्यूटर बहुत काम का है। तुम उस पर क्या करते हो?
+- I learn typing and watch lessons. | ମୁଁ ଟାଇପିଂ ଶିଖେ ଓ ପାଠ ଦେଖେ। | मैं टाइपिंग सीखता हूँ और पाठ देखता हूँ।
+M mobile,phone,internet,youtube,facebook,instagram,whatsapp,reels,video,videos | The phone is always with us! | ଫୋନ୍ ସବୁବେଳେ ଆମ ସହ! | फ़ोन हमेशा हमारे साथ रहता है! | phone
+M money,rich,salary | Money is useful, but it is not everything. | ଟଙ୍କା ଦରକାରୀ, କିନ୍ତୁ ଏହା ସବୁକିଛି ନୁହେଁ। | पैसा काम का है, पर वही सब कुछ नहीं है। | opinion
+M job,work,office,shop,business,company,factory | Work is a big part of life. | କାମ ଜୀବନର ଏକ ବଡ଼ ଅଂଶ। | काम जीवन का बड़ा हिस्सा है। | work
+M rice,fish,chicken,biryani,tea,coffee,cake,mango,sweet,sweets,food,pitha,dosa,lunch,dinner,breakfast | Now I think of good food! | ଏବେ ମୋତେ ଭଲ ଖାଇବା କଥା ମନେ ପଡ଼ିଲା! | अब मुझे अच्छे खाने की याद आ गई! | food
+M english,grammar,tense,vocabulary,pronunciation | English becomes easy when you use it every day. | ପ୍ରତିଦିନ ବ୍ୟବହାର କଲେ ଇଂରାଜୀ ସହଜ ହୋଇଯାଏ। | हर दिन इस्तेमाल करने से अंग्रेज़ी आसान हो जाती है। | english
+M school,college,teacher,class,university,subject,mathematics,maths,science,history | School days teach us a lot. | ସ୍କୁଲ୍ ଦିନ ଆମକୁ ବହୁତ କିଛି ଶିଖାଏ। | स्कूल के दिन हमें बहुत कुछ सिखाते हैं। | study
+M friend,friends | Friends make life sweet. | ସାଙ୍ଗମାନେ ଜୀବନକୁ ମଧୁର କରନ୍ତି। | दोस्त जीवन को मीठा बना देते हैं। | friend
+M exercise,yoga,gym,health,healthy,medicine,doctor | Health is the first wealth. | ସ୍ୱାସ୍ଥ୍ୟ ହିଁ ପ୍ରଥମ ସମ୍ପଦ। | सेहत ही पहली दौलत है। | health
+M train,bus,journey,trip,travel,tour | A journey is always a story. | ଯାତ୍ରା ସବୁବେଳେ ଗୋଟିଏ ଗପ। | यात्रा हमेशा एक कहानी होती है। | travel
+M family,parents,mother,father,brother,sister,home | The family is the first school. | ପରିବାର ହିଁ ପ୍ରଥମ ସ୍କୁଲ୍। | परिवार ही पहला स्कूल है। | family
+M village,town,city | Every place has its own charm. | ପ୍ରତ୍ୟେକ ସ୍ଥାନର ନିଜର ଆକର୍ଷଣ ଅଛି। | हर जगह की अपनी ख़ूबी होती है। | place
+
+# ---------- signs for the program ----------
+S care | kill myself/want to die/wish to die/end my life/end my own life/suicide/do not want to live/not want to live/no reason to live/hurt myself/harm myself/tired of life,living/better if i die,died/want to finish my life
+S rude | fuck~/bitch/bastard/asshole/shit/sex/sexy/nude/porn/shut up/you are * stupid,idiot,mad,useless,foolish,fool/you idiot,fool
+S bye | ^bye/^goodbye/^good bye/^good night/see you/^ok bye/^okay bye/i have,need to go$/i have,need to go now/i must go$/i am going now/i want to stop/^stop$/let us stop/end the talk/talk to you later/that is all for today/bye$/bye bye
+S repeat | say it,that again/please repeat/repeat it,that,please/^repeat/^pardon/once more/^come again/what did you say/i did not,can not,could not hear/^again please/^again$
+S slow | slowly/slow down/too fast/slower
+S help | i do,did,can,could not understand/not understand * you,question,this/what should,can,shall i say,answer,write/do not know what to say,write,answer/how can,should,do i answer/how to answer/^help$/^help me$/^please help me$/tell me the answer/can not answer/can not speak english/do not know english/give me an example/^what$/meaning of this,it$/what do you mean
+S next | change the topic/another,other,different,new topic/something else/next question,topic/^next$/^skip/not want to * talk,answer,say,tell/do not ask/this is boring/ask * another/some other question
+S ask | ^ask me$/ask me * question,questions,anything,something$/^please ask/^start$/^begin$/^go on$/^continue$/let us talk$/talk to,with me$/let us start,begin,continue
+S wait | ^wait/^one minute,second,moment/^just a minute,second,moment/^hold on/let me think
+S name | do you know me/what is my name/remember me,my name/know my name/who am i
+S joke | joke,jokes/make me laugh/something funny
+S story | story to me/me * story/^story$/hear,want,know * story
+S time | what is the time/what time is it/tell me the time/what is * time now
+S date | what day is/which day is/what is the date/what is today/what date is/what is the day/today s date
+S hello | ^hello/^hi$/^hi _$/^hi there/^hey/^good morning,afternoon,evening/^namaste/^namaskar
+S thanks | ^thank you/^thanks/^many thanks/^ok,okay thank,thanks/^thank u
+S sorry | ^sorry/^i am sorry$/^i am very sorry$/excuse me
+S meet | nice,happy,glad,good to meet,see,talk
+S kind | you are * good,nice,great,kind,beautiful,smart,intelligent,clever,helpful,sweet,best,cute,wonderful,amazing/you speak * well/i like you/i love this/your voice
+S and | ^and you$/^what about you$/^how about you$/^and yours$/^what about yours$/^you$/^and what about you$
+L hi | Hello! | ନମସ୍କାର! | नमस्ते!
+L welcome | You are welcome! | ସ୍ୱାଗତ! | आपका स्वागत है!
+L fine | No problem at all. | କିଛି କଥା ନାହିଁ। | कोई बात नहीं।
+L metoo | Nice to meet you, too! | ମୋତେ ମଧ୍ୟ ତୁମକୁ ଭେଟି ଖୁସି ଲାଗିଲା! | मुझे भी तुमसे मिलकर अच्छा लगा!
+L kind | Thank you! You are very kind. | ଧନ୍ୟବାଦ! ତୁମେ ବହୁତ ଭଲ। | धन्यवाद! तुम बहुत अच्छे हो।
+L waits | Take your time. I am waiting. | ତୁମ ସମୟ ନିଅ। ମୁଁ ଅପେକ୍ଷା କରୁଛି। | आराम से सोचो। मैं इंतज़ार कर रह[ा/ी] हूँ।
+L about | All right! Let us talk about it. | ଠିକ୍ ଅଛି! ଚାଲ, ସେ ବିଷୟରେ କଥା ହେବା। | ठीक है! चलो, इसके बारे में बात करते हैं।
+L tell | That is a nice topic. What do you want to tell me about it? | ଏହା ଭଲ ବିଷୟ। ଏ ବିଷୟରେ ମୋତେ କ’ଣ କହିବାକୁ ଚାହଁ? | यह अच्छा विषय है। इसके बारे में मुझे क्या बताना चाहते हो?
+L enough | We have talked about everything that I know! Shall we begin again? | ମୁଁ ଯାହା ଜାଣେ ସେ ସବୁ ବିଷୟରେ ଆମେ କଥା ହେଲୁ! ପୁଣି ଆରମ୍ଭ କରିବା କି? | जितना मैं जानत[ा/ी] हूँ, हमने उस सब पर बात कर ली! फिर से शुरू करें?
+
+# ---------- places ----------
+P puri | Puri! The sea, the temple and the Rath Yatra are famous all over the world. | ପୁରୀ! ସମୁଦ୍ର, ମନ୍ଦିର ଓ ରଥଯାତ୍ରା ସାରା ଦୁନିଆରେ ପ୍ରସିଦ୍ଧ। | पुरी! समुद्र, मंदिर और रथयात्रा पूरी दुनिया में मशहूर हैं।
+P konark | Konark! The Sun Temple looks like a great chariot of stone. | କୋଣାର୍କ! ସୂର୍ଯ୍ୟ ମନ୍ଦିର ପଥରର ଏକ ବଡ଼ ରଥ ପରି ଦେଖାଯାଏ। | कोणार्क! सूर्य मंदिर पत्थर के एक बड़े रथ जैसा दिखता है।
+P bhubaneswar | Bhubaneswar! The city of temples. | ଭୁବନେଶ୍ୱର! ମନ୍ଦିରର ସହର। | भुवनेश्वर! मंदिरों का शहर।
+P cuttack | Cuttack! The silver city with the famous Durga Puja. | କଟକ! ପ୍ରସିଦ୍ଧ ଦୁର୍ଗାପୂଜା ଥିବା ରୂପା ସହର। | कटक! मशहूर दुर्गा पूजा वाला चाँदी का शहर।
+P sambalpur | Sambalpur! The beautiful sarees and the Hirakud Dam are famous. | ସମ୍ବଲପୁର! ସୁନ୍ଦର ଶାଢ଼ୀ ଓ ହୀରାକୁଦ ବନ୍ଧ ପ୍ରସିଦ୍ଧ। | संबलपुर! सुंदर साड़ियाँ और हीराकुंड बाँध मशहूर हैं।
+P rourkela | Rourkela! The steel city with the big hockey stadium. | ରାଉରକେଲା! ବଡ଼ ହକି ଷ୍ଟାଡିୟମ୍ ଥିବା ଇସ୍ପାତ ସହର। | राउरकेला! बड़े हॉकी स्टेडियम वाला इस्पात शहर।
+P chilika,chilka | Chilika! Thousands of birds come to the lake in winter. | ଚିଲିକା! ଶୀତଦିନେ ହ୍ରଦକୁ ହଜାର ହଜାର ପକ୍ଷୀ ଆସନ୍ତି। | चिलिका! सर्दियों में झील पर हज़ारों पक्षी आते हैं।
+P koraput,rayagada,kalahandi,kandhamal,malkangiri,nabarangpur | Green hills and waterfalls! That is a beautiful part of Odisha. | ସବୁଜ ପାହାଡ଼ ଓ ଜଳପ୍ରପାତ! ଏହା ଓଡ଼ିଶାର ଏକ ସୁନ୍ଦର ଅଞ୍ଚଳ। | हरी पहाड़ियाँ और झरने! यह ओडिशा का सुंदर इलाक़ा है।
+P balasore,bhadrak,kendrapara,jajpur,jagatsinghpur,mayurbhanj,baripada,keonjhar,angul,dhenkanal,nayagarh,khordha,khurda,ganjam,berhampur,brahmapur,gajapati,bolangir,balangir,bargarh,sonepur,subarnapur,boudh,jharsuguda,sundargarh,deogarh,nuapada | Oh, I have heard of it! Odisha has so many good places. | ଆରେ, ମୁଁ ଏହା ବିଷୟରେ ଶୁଣିଛି! ଓଡ଼ିଶାରେ ଏତେ ଭଲ ଭଲ ସ୍ଥାନ ଅଛି। | अरे, मैंने इसके बारे में सुना है! ओडिशा में कितनी अच्छी जगहें हैं।
+P delhi,mumbai,kolkata,bangalore,bengaluru,hyderabad,chennai,surat,pune | A big city! There is always something to see. | ବଡ଼ ସହର! ସେଠାରେ ସବୁବେଳେ କିଛି ନା କିଛି ଦେଖିବାକୁ ଥାଏ। | बड़ा शहर! वहाँ हमेशा कुछ न कुछ देखने को रहता है।
+P taj mahal,agra,goa,kashmir,shimla,manali,darjeeling,himalaya,himalayas,kerala,rajasthan | Many people dream of that place! | ଅନେକ ଲୋକ ସେହି ସ୍ଥାନର ସ୍ୱପ୍ନ ଦେଖନ୍ତି! | बहुत से लोग उस जगह का सपना देखते हैं!
+P odisha,orissa | Odisha is a beautiful state with kind people. | ଓଡ଼ିଶା ଭଲ ଲୋକଙ୍କ ସୁନ୍ଦର ରାଜ୍ୟ। | ओडिशा अच्छे लोगों का सुंदर राज्य है।
