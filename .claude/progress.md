@@ -3,7 +3,7 @@
 Last update: 1 January 2027, 21:25 (India). The owner said: make everything I told you live (this is the yes for all points below).
 
 ## Order of work now
-A. Students cannot delete their scores any more: **done and live** (`2f473b7`). The owner must still paste `tools/firestore.rules` version 4 in Firebase (send the text with the owner's address only in the chat, never in this repository). It is published when `documents/rules/4` answers 404 and not 403.
+A. Students cannot delete their scores any more: **done and live** (`2f473b7`). The owner published `tools/firestore.rules` version 4 in Firebase (checked: `documents/rules/4` answers 404).
 B. Choose the exam after the login: **done and live** (`e0a6966`). Each section of the catalog without a `page` is one choice (`exam`, `examFor` are its texts). Code: `fields`, `field`, `mine`, `chooseField` in `core.js`. The older browser tests need `prefs.field: 'all'` in the saved state.
 C. English course, points 2 to 4 below.
 
