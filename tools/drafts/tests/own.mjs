@@ -1,0 +1,3 @@
+// wrong sentences of a file (wrong|right): what the checker makes of them
+import fs from 'node:fs'; const K = await import('/home/user/studychakra.github.io/assets/js/english-check.js?' + Date.now()), C = await import('/home/user/studychakra.github.io/assets/js/english-core.js'); const norm = x => C.normal(x).join(' ');
+for (const f of process.argv.slice(2)) { let o = 0; const l = fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map(x => x.split('|')); for (const [b, g] of l) { const r = K.check(b); if (g.split(' / ').some(y => norm(y) === norm(r.fixed))) o++; else console.log(r.found.length ? 'OTHER ' : 'MISSED', b, '| got:', r.fixed, '| want:', g, '|', r.found.map(x => x.rule).join(' ; ')); } console.log(f, l.length, 'as wanted', o); }
