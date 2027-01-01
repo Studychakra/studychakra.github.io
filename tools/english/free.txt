@@ -5,6 +5,8 @@
 #   Q words | line                 the learner asks               M words | line   the learner tells something
 #   L name | line                  a line that the program needs. Several lines with one name are taken in turn.
 #   & | line                       another line for the same case  > | line     said right after the line before
+#   ~ words | line                 the reaction to the answer, when the line before ended with a question
+#   ! divides the rules M: grave matters come before everything, events and feelings after the reactions "=", the rest last
 # Every line is English | Odia | Hindi. "@name" stands for a line L. {…} is only shown, not spoken.
 # Words: a/b = a or b, "a,b" = one of these words, * = some words or none, _ = one word, x~ = begins with x, ^ and $ = begin and end, " !a/b" = but not with these.
 
@@ -29,13 +31,30 @@ L no | No problem. | କୌଣସି କଥା ନାହିଁ। | कोई �
 & | That is all right. | ଠିକ୍ ଅଛି, ଚଳିବ। | ठीक है, चलेगा।
 & | I understand. | ମୁଁ ବୁଝିପାରୁଛି। | मैं समझत[ा/ी] हूँ।
 L more | Can you tell me a little more? | ଆଉ ଟିକିଏ କହିବ କି? | थोड़ा और बताओगे?
+~ * | @told
 & | Please tell me more about it. | ଏହା ବିଷୟରେ ଆଉ କିଛି କୁହ। | इसके बारे में और बताओ।
+~ * | @told
 & | How do you feel about it? | ଏହା ତୁମକୁ କେମିତି ଲାଗେ? | यह तुम्हें कैसा लगता है?
+~ * | @told
 L why | Why? | କାହିଁକି? | क्यों?
 & | Why do you think so? | ତୁମେ ଏପରି କାହିଁକି ଭାବୁଛ? | तुम ऐसा क्यों सोचते हो?
+~ * | @reason
 L full | Good. Now try to say it in a full sentence. | ଭଲ। ଏବେ ଏହାକୁ ପୂରା ବାକ୍ୟରେ କହିବାକୁ ଚେଷ୍ଟା କର। | अच्छा। अब इसे पूरे वाक्य में कहने की कोशिश करो।
 L long | You speak very well! | ତୁମେ ବହୁତ ଭଲ କହୁଛ! | तुम बहुत अच्छा बोलते हो!
 & | That was a good, long sentence! | ଏହା ଗୋଟିଏ ଭଲ, ଲମ୍ବା ବାକ୍ୟ ଥିଲା! | यह एक अच्छा, लंबा वाक्य था!
+L fun | That sounds like a lot of fun! | ବହୁତ ମଜା ହୋଇଥିବ! | बहुत मज़ा आया होगा!
+L name | That is a beautiful name! | ବହୁତ ସୁନ୍ଦର ନାମ! | बहुत सुंदर नाम है!
+L reason | That is a good reason. | ଏହା ଭଲ କାରଣ। | यह अच्छा कारण है।
+L person | That sounds like a good person. | ଶୁଣି ଭଲ ମଣିଷ ପରି ଲାଗୁଛି। | सुनकर अच्छे इंसान लगते हैं।
+L journey | I wish you a safe journey! | ଯାତ୍ରା ଶୁଭ ହେଉ! | यात्रा शुभ हो!
+L together | It is nicer to go together. | ମିଶି ଯିବା ଅଧିକ ଭଲ। | साथ जाना ज़्यादा अच्छा होता है।
+L brave | You are brave to go alone! | ଏକା ଯିବା ସାହସର କଥା! | अकेले जाना हिम्मत की बात है!
+L cook | Then you are a good cook! | ତେବେ ତୁମେ ଭଲ ରାନ୍ଧୁଣିଆ! | तब तो तुम अच्छे रसोइए हो!
+L tasty | That sounds delicious! | ଶୁଣି ପାଟିରୁ ପାଣି ଆସିଲା! | सुनकर मुँह में पानी आ गया!
+L liked | I am happy that you liked it. | ତୁମକୁ ଭଲ ଲାଗିଲା ବୋଲି ମୁଁ ଖୁସି। | मुझे खुशी है कि तुम्हें अच्छा लगा।
+L keep | Very good! Keep it up. | ବହୁତ ଭଲ! ଏମିତି ଚାଲୁ ରଖ। | बहुत अच्छा! ऐसे ही करते रहो।
+L told | Thank you for telling me. | କହିଥିବାରୁ ଧନ୍ୟବାଦ। | बताने के लिए धन्यवाद।
+L safe | That may be right. Ask your teacher to be sure. | ତାହା ଠିକ୍ ହୋଇପାରେ। ନିଶ୍ଚିତ ହେବାକୁ ଶିକ୍ଷକଙ୍କୁ ପଚାର। | यह सही हो सकता है। पक्का करने के लिए अपने शिक्षक से पूछो।
 L next | Let us talk about something else. | ଚାଲ, ଅନ୍ୟ କଥା କହିବା। | चलो, कुछ और बात करते हैं।
 & | Now I have a new question for you. | ଏବେ ତୁମ ପାଇଁ ଗୋଟିଏ ନୂଆ ପ୍ରଶ୍ନ। | अब तुम्हारे लिए एक नया सवाल।
 & | Let us go to a new topic. | ଚାଲ, ନୂଆ ବିଷୟକୁ ଯିବା। | चलो, नए विषय पर चलते हैं।
@@ -46,6 +65,7 @@ L help | No problem. You can answer like this. | କିଛି କଥା ନା�
 L sorry | Sorry, I said that too fast. | କ୍ଷମା କର, ମୁଁ ବହୁତ ଶୀଘ୍ର କହିଦେଲି। | माफ़ करो, मैंने बहुत जल्दी बोल दिया।
 L there | Are you still there? | ତୁମେ ଅଛ ତ? | क्या तुम अभी भी वहाँ हो?
 L unknown | That is a good question! I do not know the answer. What do you think? | ଏହା ଭଲ ପ୍ରଶ୍ନ! ମୁଁ ଉତ୍ତର ଜାଣିନାହିଁ। ତୁମେ କ’ଣ ଭାବୁଛ? | अच्छा सवाल है! मुझे जवाब नहीं पता। तुम क्या सोचते हो?
+~ * | @safe
 & | I am not sure. I know more about English than about the world! | ମୁଁ ନିଶ୍ଚିତ ନୁହେଁ। ମୁଁ ଦୁନିଆ ଅପେକ୍ଷା ଇଂରାଜୀ ବିଷୟରେ ବେଶି ଜାଣେ! | मुझे पक्का नहीं पता। मैं दुनिया से ज़्यादा अंग्रेज़ी के बारे में जानत[ा/ी] हूँ!
 L me | I am only a program, but I like to hear about you. | ମୁଁ କେବଳ ଗୋଟିଏ ପ୍ରୋଗ୍ରାମ୍, କିନ୍ତୁ ତୁମ କଥା ଶୁଣିବାକୁ ଭଲ ଲାଗେ। | मैं तो बस एक प्रोग्राम हूँ, पर तुम्हारी बातें सुनना अच्छा लगता है।
 L bye | It was nice to talk to you{, name}. Goodbye! | ତୁମ ସହ କଥା ହୋଇ ଭଲ ଲାଗିଲା{, name}। ବିଦାୟ! | तुमसे बात करके अच्छा लगा{, name}। अलविदा!
@@ -58,6 +78,8 @@ L known | Of course I know your name!{ You are name.} | ମୁଁ ନିଶ୍�
 L noname | Not yet. What is your name? | ଏପର୍ଯ୍ୟନ୍ତ ନୁହେଁ। ତୁମର ନାମ କ’ଣ? | अभी नहीं। तुम्हारा नाम क्या है?
 L care | I am very sorry that you feel so bad. Please do not stay alone with it. | ତୁମକୁ ଏତେ ଖରାପ ଲାଗୁଛି ଶୁଣି ବହୁତ ଦୁଃଖ ଲାଗିଲା। ଦୟାକରି ଏକା ରୁହ ନାହିଁ। | मुझे बहुत दुख है कि तुम्हें इतना बुरा लग रहा है। कृपया अकेले मत रहो।
 > | Talk to someone you trust today. In India you can call one four four one six at any time. It is free. | ଆଜି ହିଁ ବିଶ୍ୱାସ ଥିବା କାହା ସହ କଥା ହୁଅ। ଭାରତରେ ଯେକୌଣସି ସମୟରେ 14416 ନମ୍ବରକୁ ଫୋନ୍ କରିପାରିବ। ଏହା ମାଗଣା। | आज ही किसी भरोसेमंद इंसान से बात करो। भारत में किसी भी समय 14416 पर फ़ोन कर सकते हो। यह मुफ़्त है।
+L harm | I am very sorry. That is not right, and it is not your fault. | ମୁଁ ବହୁତ ଦୁଃଖିତ। ଏହା ଠିକ୍ ନୁହେଁ, ଆଉ ଏଥିରେ ତୁମର ଦୋଷ ନାହିଁ। | मुझे बहुत दुख है। यह ठीक नहीं है, और इसमें तुम्हारी ग़लती नहीं है।
+> | Please tell someone you trust today. If you are in danger, call one one two at once. | ଦୟାକରି ଆଜି ହିଁ ନିଜର ବିଶ୍ୱାସୀ କାହାକୁ କୁହ। ବିପଦ ଥିଲେ ତୁରନ୍ତ ୧୧୨ କୁ ଫୋନ୍ କର। | कृपया आज ही किसी भरोसे वाले को बताओ। ख़तरा हो, तो तुरंत 112 पर फ़ोन करो।
 L care2 | Thank you for telling me. You are not alone. Please call one four four one six now. | କହିଥିବାରୁ ଧନ୍ୟବାଦ। ତୁମେ ଏକା ନୁହଁ। ଦୟାକରି ଏବେ 14416 କୁ ଫୋନ୍ କର। | बताने के लिए धन्यवाद। तुम अकेले नहीं हो। कृपया अभी 14416 पर फ़ोन करो।
 L polite | Let us use kind words, please. | ଦୟାକରି ଭଲ ଭାଷାରେ କଥା ହେବା। | कृपया अच्छे शब्दों में बात करें।
 L joke | A teacher asks: Why are you late? The boy says: I am not late. The bell was early! | ଶିକ୍ଷକ ପଚାରିଲେ: ତୁମେ ବିଳମ୍ବ କାହିଁକି କଲ? ପିଲାଟି କହିଲା: ମୁଁ ବିଳମ୍ବ କରିନାହିଁ। ଘଣ୍ଟି ଆଗରୁ ବାଜିଗଲା! | शिक्षक ने पूछा: तुम देर से क्यों आए? लड़का बोला: मैं देर से नहीं आया। घंटी जल्दी बज गई!
@@ -66,6 +88,8 @@ L joke | A teacher asks: Why are you late? The boy says: I am not late. The bell
 & | My mother said: Do not open the fridge so often. So now I do not close it! | ମା କହିଲେ: ଫ୍ରିଜ୍‌କୁ ବାରମ୍ବାର ଖୋଲ ନାହିଁ। ତେଣୁ ମୁଁ ଏବେ ତାହାକୁ ବନ୍ଦ ହିଁ କରୁନାହିଁ! | माँ ने कहा: फ़्रिज बार-बार मत खोलो। इसलिए अब मैं उसे बंद ही नहीं करत[ा/ी]!
 & | Why did the boy take a ladder to school? He wanted to go to high school! | ପିଲାଟି ସ୍କୁଲକୁ ସିଡ଼ି କାହିଁକି ନେଲା? ସେ “ହାଇ” ସ୍କୁଲ୍ ଯିବାକୁ ଚାହୁଁଥିଲା! | लड़का स्कूल में सीढ़ी क्यों ले गया? वह “हाई” स्कूल जाना चाहता था!
 L joked | Did you like the joke? | ଥଟ୍ଟାଟି ଭଲ ଲାଗିଲା କି? | चुटकुला अच्छा लगा?
+~ ^no/not | Then I will find a better one! | ତେବେ ମୁଁ ଆଉ ଭଲଟିଏ ଖୋଜିବି! | तो मैं एक बेहतर खोजूँग[ा/ी]!
+~ * | @liked
 L story | One hot day a crow was very thirsty. It found a pot with a little water in it. | ଦିନେ ଖରାବେଳେ ଗୋଟିଏ କାଉକୁ ବହୁତ ଶୋଷ ଲାଗିଲା। ସେ ଗୋଟିଏ ମାଠିଆ ପାଇଲା, ଯେଉଁଥିରେ ଅଳ୍ପ ପାଣି ଥିଲା। | एक गरम दिन एक कौवे को बहुत प्यास लगी। उसे एक घड़ा मिला, जिसमें थोड़ा पानी था।
 > | The crow could not reach the water. So it dropped small stones into the pot, one by one. | କାଉ ପାଣି ପାଖରେ ପହଞ୍ଚିପାରିଲା ନାହିଁ। ତେଣୁ ସେ ମାଠିଆରେ ଗୋଟି ଗୋଟି କରି ଛୋଟ ପଥର ପକାଇଲା। | कौवा पानी तक नहीं पहुँच सका। इसलिए उसने घड़े में एक-एक करके छोटे पत्थर डाले।
 > | The water came up, and the crow drank it. Where there is a will, there is a way. | ପାଣି ଉପରକୁ ଉଠିଲା ଓ କାଉ ପିଇଲା। ଇଚ୍ଛା ଥିଲେ ଉପାୟ ଅଛି। | पानी ऊपर आया और कौवे ने पी लिया। जहाँ चाह, वहाँ राह।
@@ -76,6 +100,8 @@ L story | One hot day a crow was very thirsty. It found a pot with a little wate
 > | The man laughed: Why now? I was in danger at the top. | ଲୋକଟି ହସିଲା: ଏବେ କାହିଁକି? ବିପଦ ତ ଉପରେ ଥିଲା। | आदमी हँसा: अब क्यों? ख़तरा तो ऊपर था।
 > | The father said: At the top you were careful. Most people fall when they feel safe. | ବାପା କହିଲେ: ଉପରେ ତୁମେ ସାବଧାନ ଥିଲ। ଅଧିକାଂଶ ଲୋକ ନିଜକୁ ସୁରକ୍ଷିତ ଭାବିଲା ବେଳେ ହିଁ ପଡ଼ନ୍ତି। | पिता ने कहा: ऊपर तुम सावधान थे। ज़्यादातर लोग तब गिरते हैं, जब वे ख़ुद को सुरक्षित समझते हैं।
 L storied | Did you like the story? | ଗପଟି ଭଲ ଲାଗିଲା କି? | कहानी अच्छी लगी?
+~ ^no/not | Then I will find a better one! | ତେବେ ମୁଁ ଆଉ ଭଲଟିଏ ଖୋଜିବି! | तो मैं एक बेहतर खोजूँग[ा/ी]!
+~ * | @liked
 L tip | Speak a little every day, even with mistakes. | ପ୍ରତିଦିନ ଟିକିଏ କୁହ, ଭୁଲ ହେଲେ ବି। | हर दिन थोड़ा बोलो, ग़लतियाँ हों तब भी।
 & | Read one page aloud every morning. | ପ୍ରତିଦିନ ସକାଳେ ଗୋଟିଏ ପୃଷ୍ଠା ବଡ଼ ପାଟିରେ ପଢ଼। | हर सुबह एक पन्ना ज़ोर से पढ़ो।
 & | Learn whole sentences, not only single words. | ଖାଲି ଶବ୍ଦ ନୁହେଁ, ପୂରା ବାକ୍ୟ ଶିଖ। | सिर्फ़ शब्द नहीं, पूरे वाक्य सीखो।
@@ -84,7 +110,7 @@ L tip | Speak a little every day, even with mistakes. | ପ୍ରତିଦିନ
 # ---------- what the learner asks ----------
 Q how are you/how do you do/how is your day/are you fine/are you okay/how are things | I am fine, thank you. | ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ। | मैं ठीक हूँ, धन्यवाद।
 & | I am very well. Thank you for asking. | ମୁଁ ବହୁତ ଭଲ ଅଛି। ପଚାରିଥିବାରୁ ଧନ୍ୟବାଦ। | मैं बहुत अच्छ[ा/ी] हूँ। पूछने के लिए धन्यवाद।
-Q what is your name/your good name/who are you/tell me your name/know your name/what should i call you | My name is Chakra. I am your English friend. | ମୋର ନାମ ଚକ୍ର। ମୁଁ ତୁମର ଇଂରାଜୀ ସାଙ୍ଗ। | मेरा नाम चक्र है। मैं तुम्हार[ा/ी] अंग्रेज़ी वाल[ा/ी] दोस्त हूँ।
+Q what is your name/your good name/who are you/about yourself/about you$/introduce yourself/tell me your name/know your name/what should i call you | My name is Chakra. I am your English friend. | ମୋର ନାମ ଚକ୍ର। ମୁଁ ତୁମର ଇଂରାଜୀ ସାଙ୍ଗ। | मेरा नाम चक्र है। मैं तुम्हार[ा/ी] अंग्रेज़ी वाल[ा/ी] दोस्त हूँ।
 Q are you * robot,human,real,machine,ai,person,computer,program,alive,man,woman,girl,boy,male,female,bot/is this a recording/real person | I am a program of Study Chakra, not a person. But you can talk to me at any time. | ମୁଁ ଷ୍ଟଡି ଚକ୍ରର ଗୋଟିଏ ପ୍ରୋଗ୍ରାମ୍, ମଣିଷ ନୁହେଁ। କିନ୍ତୁ ତୁମେ ଯେକୌଣସି ସମୟରେ ମୋ ସହ କଥା ହୋଇପାରିବ। | मैं स्टडी चक्र का एक प्रोग्राम हूँ, इंसान नहीं। पर तुम किसी भी समय मुझसे बात कर सकते हो।
 Q who made,created,built,developed you/who is your owner,boss,maker,teacher | The Study Chakra team made me for students like you. | ଷ୍ଟଡି ଚକ୍ର ଟିମ୍ ମୋତେ ତୁମ ପରି ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ତିଆରି କରିଛି। | स्टडी चक्र की टीम ने मुझे तुम्हारे जैसे छात्रों के लिए बनाया है।
 Q your father,mother,parents,family,brother,sister,children,wife,husband/do you have * brother,brothers,sister,sisters,family,children,friends | I have no family. My students are my family! | ମୋର ପରିବାର ନାହିଁ। ମୋର ଛାତ୍ରଛାତ୍ରୀ ହିଁ ମୋ ପରିବାର! | मेरा परिवार नहीं है। मेरे छात्र ही मेरा परिवार हैं!
@@ -94,14 +120,21 @@ Q what are you doing/what do you do/your job/your work | I am talking to you! My
 Q what can you do/what do you know/what can we do here/what can i do here | I can talk with you, correct your sentences and tell you the meaning of words. | ମୁଁ ତୁମ ସହ କଥା ହୋଇପାରେ, ତୁମ ବାକ୍ୟ ସୁଧାରିପାରେ ଓ ଶବ୍ଦର ଅର୍ଥ କହିପାରେ। | मैं तुमसे बात कर सकत[ा/ी] हूँ, तुम्हारे वाक्य सुधार सकत[ा/ी] हूँ और शब्दों का अर्थ बता सकत[ा/ी] हूँ।
 Q can,will,could you * help me/i need * help/help me with/can you teach me/teach me | Of course! Just talk to me in English every day. | ନିଶ୍ଚୟ! ପ୍ରତିଦିନ ମୋ ସହ ଇଂରାଜୀରେ କଥା ହୁଅ। | ज़रूर! बस हर दिन मुझसे अंग्रेज़ी में बात करो।
 Q do you eat,drink/have you eaten,had/did you eat,have/are you hungry/your favourite food,dish,fruit/what do you eat/you want to eat | I do not eat. I only need a charged phone! What did you eat today? | ମୁଁ ଖାଏ ନାହିଁ। ମୋତେ କେବଳ ଚାର୍ଜ ଥିବା ଫୋନ୍ ଦରକାର! ତୁମେ ଆଜି କ’ଣ ଖାଇଲ? | मैं खात[ा/ी] नहीं। मुझे बस चार्ज किया हुआ फ़ोन चाहिए! तुमने आज क्या खाया?
+~ nothing/not | Please eat something soon! | ଦୟାକରି ଶୀଘ୍ର କିଛି ଖାଅ! | कृपया जल्दी कुछ खाओ!
+~ * | @tasty
 Q do you sleep/when do you sleep,go to bed/are you tired,sleepy | I never sleep. You can talk to me at night, too. | ମୁଁ କେବେ ଶୁଏ ନାହିଁ। ତୁମେ ରାତିରେ ବି ମୋ ସହ କଥା ହୋଇପାରିବ। | मैं कभी सोत[ा/ी] नहीं। तुम रात में भी मुझसे बात कर सकते हो।
 Q your favourite colour/which colour do you/what colour do you | I like blue, like the sea at Puri. What is your favourite colour? | ମୋତେ ନୀଳ ରଙ୍ଗ ଭଲ ଲାଗେ, ପୁରୀ ସମୁଦ୍ର ପରି। ତୁମର ପ୍ରିୟ ରଙ୍ଗ କ’ଣ? | मुझे नीला रंग पसंद है, पुरी के समुद्र जैसा। तुम्हारा पसंदीदा रंग कौन सा है?
+~ * | That is a beautiful colour! | ଏହା ସୁନ୍ଦର ରଙ୍ଗ! | यह सुंदर रंग है!
 Q your favourite game,sport,player,cricketer,team/do you play/do you like cricket,football,games,sports | I like cricket, but I cannot hold a bat! Which game do you like? | ମୋତେ କ୍ରିକେଟ୍ ଭଲ ଲାଗେ, କିନ୍ତୁ ମୁଁ ବ୍ୟାଟ୍ ଧରିପାରେ ନାହିଁ! ତୁମକୁ କେଉଁ ଖେଳ ଭଲ ଲାଗେ? | मुझे क्रिकेट पसंद है, पर मैं बैट नहीं पकड़ सकत[ा/ी]! तुम्हें कौन सा खेल पसंद है?
+~ * | That is a great game! | ଏହା ବଢ଼ିଆ ଖେଳ! | यह बढ़िया खेल है!
 Q your favourite film,movie,actor,actress,song,singer,hero/do you watch/do you like films,movies,songs,music | I like funny films. Which film do you like? | ମୋତେ ମଜାଦାର ଫିଲ୍ମ ଭଲ ଲାଗେ। ତୁମକୁ କେଉଁ ଫିଲ୍ମ ଭଲ ଲାଗେ? | मुझे मज़ेदार फ़िल्में पसंद हैं। तुम्हें कौन सी फ़िल्म पसंद है?
+~ * | That sounds interesting! | ଶୁଣି ମଜାଦାର ଲାଗୁଛି! | सुनने में दिलचस्प है!
 Q your hobby,hobbies/your free time/do you get bored/your favourite/what do you like | My hobby is talking. I like it very much! | ମୋର ସଉକ କଥା ହେବା। ମୋତେ ଏହା ବହୁତ ଭଲ ଲାଗେ! | मेरा शौक़ बातें करना है। मुझे यह बहुत पसंद है!
 Q can you sing/sing a song/sing for me/sing something | I cannot sing well. But I can tell you a joke. Do you want to hear one? | ମୁଁ ଭଲ ଗାଇପାରେ ନାହିଁ। କିନ୍ତୁ ଗୋଟିଏ ଥଟ୍ଟା କହିପାରେ। ଶୁଣିବ କି? | मैं अच्छा नहीं गा सकत[ा/ी]। पर एक चुटकुला सुना सकत[ा/ी] हूँ। सुनोगे?
 Q can you dance,cook,drive,run,walk,swim,play,see,read,write | No, I cannot. I have no hands and no feet! Can you? | ନା, ପାରେ ନାହିଁ। ମୋର ହାତ ନାହିଁ କି ଗୋଡ଼ ନାହିଁ! ତୁମେ ପାରିବ କି? | नहीं, नहीं कर सकता। मेरे न हाथ हैं, न पैर! क्या तुम कर सकते हो?
-Q i love you/marry me/are you married/your girlfriend,boyfriend/kiss me/are you single | You are very kind! But I am only a program. Let us be good friends. | ତୁମେ ବହୁତ ଭଲ! କିନ୍ତୁ ମୁଁ କେବଳ ଗୋଟିଏ ପ୍ରୋଗ୍ରାମ୍। ଚାଲ, ଭଲ ସାଙ୍ଗ ହେବା। | तुम बहुत अच्छे हो! पर मैं तो बस एक प्रोग्राम हूँ। चलो, अच्छे दोस्त बनते हैं।
+~ ^no/not | You can learn it! | ତୁମେ ଶିଖିପାରିବ! | तुम सीख सकते हो!
+~ * | Wonderful! I would like to see that. | ଚମତ୍କାର! ମୁଁ ତାହା ଦେଖିବାକୁ ଚାହେଁ। | शानदार! मैं वह देखना चाहूँग[ा/ी]।
+Q i love you/marry me/are you married/your girlfriend,boyfriend/do you have * girlfriend,boyfriend,lover/kiss me/are you single | You are very kind! But I am only a program. Let us be good friends. | ତୁମେ ବହୁତ ଭଲ! କିନ୍ତୁ ମୁଁ କେବଳ ଗୋଟିଏ ପ୍ରୋଗ୍ରାମ୍। ଚାଲ, ଭଲ ସାଙ୍ଗ ହେବା। | तुम बहुत अच्छे हो! पर मैं तो बस एक प्रोग्राम हूँ। चलो, अच्छे दोस्त बनते हैं।
 Q are you my friend/be my friend/can we be friends/do you like,love,miss me | Of course! We are friends now. | ନିଶ୍ଚୟ! ଆମେ ଏବେ ସାଙ୍ଗ। | ज़रूर! अब हम दोस्त हैं।
 Q your number,photo,picture,whatsapp,facebook,instagram/phone number/can you call me/can we meet/i want to meet you/i want to see you | I have no phone number and no photo. You can find me here at any time. | ମୋର ଫୋନ୍ ନମ୍ବର କି ଫଟୋ ନାହିଁ। ତୁମେ ମୋତେ ଯେକୌଣସି ସମୟରେ ଏଠାରେ ପାଇବ। | मेरा न फ़ोन नंबर है, न फ़ोटो। तुम मुझे कभी भी यहाँ पा सकते हो।
 Q are you happy,sad,angry,busy,free/do you feel | I am always happy when you talk to me. | ତୁମେ ମୋ ସହ କଥା ହେଲେ ମୁଁ ସବୁବେଳେ ଖୁସି। | जब तुम मुझसे बात करते हो, मैं हमेशा खुश रहत[ा/ी] हूँ।
@@ -118,164 +151,278 @@ Q how * remember/how * learn * words,word,vocabulary/how * learn * grammar,tense
 Q how * concentrate,focus/can not concentrate,focus/not able to concentrate,focus | Put your phone away and study for twenty-five minutes. Then rest for five minutes. | ଫୋନ୍ ଦୂରରେ ରଖ ଓ ପଚିଶ ମିନିଟ୍ ପଢ଼। ତା’ପରେ ପାଞ୍ଚ ମିନିଟ୍ ବିଶ୍ରାମ ନିଅ। | फ़ोन दूर रखो और पच्चीस मिनट पढ़ो। फिर पाँच मिनट आराम करो।
 Q what should,can,shall i do$/give me * advice/what do you suggest/please advise me | Talk about it with someone you trust. Two heads are better than one. | ବିଶ୍ୱାସ ଥିବା କାହା ସହ ଏ ବିଷୟରେ କଥା ହୁଅ। ଦୁଇଟି ମୁଣ୍ଡ ଗୋଟିଏ ଅପେକ୍ଷା ଭଲ। | किसी भरोसेमंद इंसान से इस पर बात करो। एक से भले दो।
 Q is my english/how is my english/am i * correct,right,good/is it correct,right/is this correct,right/did i say it | You are doing well. Look under your sentence: there you see what was not right. | ତୁମେ ଭଲ କରୁଛ। ତୁମ ବାକ୍ୟ ତଳେ ଦେଖ: କ’ଣ ଠିକ୍ ନଥିଲା ତାହା ସେଠାରେ ଅଛି। | तुम अच्छा कर रहे हो। अपने वाक्य के नीचे देखो: क्या सही नहीं था, वह वहाँ लिखा है।
+Q happy new year/happy diwali,holi,raja,dussehra,christmas,eid,pongal | Thank you! I wish you the same. | ଧନ୍ୟବାଦ! ତୁମକୁ ମଧ୍ୟ ଶୁଭେଚ୍ଛା। | धन्यवाद! तुम्हें भी शुभकामनाएँ।
 Q capital of odisha,orissa | The capital of Odisha is Bhubaneswar. | ଓଡ଼ିଶାର ରାଜଧାନୀ ଭୁବନେଶ୍ୱର। | ओडिशा की राजधानी भुवनेश्वर है।
 Q capital of india | The capital of India is New Delhi. | ଭାରତର ରାଜଧାନୀ ନୂଆଦିଲ୍ଲୀ। | भारत की राजधानी नई दिल्ली है।
 Q your religion,caste,god/do you believe in god/which party/who will win | That is a personal matter. I respect every opinion. | ଏହା ବ୍ୟକ୍ତିଗତ କଥା। ମୁଁ ପ୍ରତ୍ୟେକ ମତକୁ ସମ୍ମାନ କରେ। | यह निजी बात है। मैं हर राय का सम्मान करत[ा/ी] हूँ।
 Q ^why$/^but why$ | I am only curious! You do not have to answer. | ମୁଁ ଖାଲି ଜାଣିବାକୁ ଚାହେଁ! ତୁମକୁ ଉତ୍ତର ଦେବାକୁ ପଡ଼ିବ ନାହିଁ। | मैं तो बस जानना चाहत[ा/ी] हूँ! तुम्हें जवाब देना ज़रूरी नहीं।
 Q do you like,love | I like many things. And you? | ମୋତେ ଅନେକ ଜିନିଷ ଭଲ ଲାଗେ। ଆଉ ତୁମକୁ? | मुझे बहुत सी चीज़ें पसंद हैं। और तुम्हें?
+~ * | @good
 
 # ---------- what the learner tells: events of life ----------
 M my,our,his,her * died,expired,dead/passed away/is,are no more$/lost my father,mother,brother,sister,grandfather,grandmother,friend | I am very sorry. That must be hard for you. Who is with you now? | ମୋତେ ବହୁତ ଦୁଃଖ ଲାଗିଲା। ତୁମ ପାଇଁ ଏହା କଷ୍ଟର ସମୟ। ଏବେ ତୁମ ସହ କିଏ ଅଛନ୍ତି? | मुझे बहुत दुख है। तुम्हारे लिए यह कठिन समय होगा। अभी तुम्हारे साथ कौन है?
 - My family is with me. | ମୋ ପରିବାର ମୋ ସହ ଅଛି। | मेरा परिवार मेरे साथ है।
+~ nobody/no one/alone | Please call someone who is close to you today. | ଦୟାକରି ଆଜି ନିଜର କାହାକୁ ଫୋନ୍ କର। | कृपया आज अपने किसी क़रीबी को फ़ोन करो।
+~ * | That is good. Stay close to each other. | ଭଲ କଥା। ପରସ୍ପର ପାଖରେ ରୁହ। | अच्छी बात है। एक-दूसरे के पास रहो।
 M accident/operation/broke my,his,her/is,are,was * in hospital/in the hospital/injured/badly hurt | Oh no! I hope everything will be fine soon. What did the doctor say? | ହେ ଭଗବାନ! ଆଶା କରେ ଶୀଘ୍ର ସବୁ ଠିକ୍ ହୋଇଯିବ। ଡାକ୍ତର କ’ଣ କହିଲେ? | अरे नहीं! उम्मीद है जल्दी सब ठीक हो जाएगा। डॉक्टर ने क्या कहा?
 - The doctor said: Take rest for a week. | ଡାକ୍ତର କହିଲେ: ଗୋଟିଏ ସପ୍ତାହ ବିଶ୍ରାମ ନିଅ। | डॉक्टर ने कहा: एक हफ़्ता आराम करो।
+~ * | Listen to the doctor. Everything will be fine. | ଡାକ୍ତରଙ୍କ କଥା ମାନ। ସବୁ ଠିକ୍ ହୋଇଯିବ। | डॉक्टर की बात मानो। सब ठीक हो जाएगा।
 M fever/ill/sick/headache/stomach ache,pain/pain in/vomiting/have,has * cold,cough/not * well !not ill,sick/not do,did,doing,speak,write,sleep,study | Oh, I am sorry. Did you see a doctor? | ଓଃ, ଶୁଣି ଦୁଃଖ ଲାଗିଲା। ଡାକ୍ତର ଦେଖାଇଲ କି? | ओह, सुनकर दुख हुआ। डॉक्टर को दिखाया?
 - Yes, he gave me some medicine. | ହଁ, ସେ ମୋତେ ଔଷଧ ଦେଲେ। | हाँ, उन्होंने मुझे दवा दी।
 - No, but I will go tomorrow. | ନା, କିନ୍ତୁ କାଲି ଯିବି। | नहीं, पर कल जाऊँगा।
+~ ^no/not | Please go to a doctor soon. Health comes first. | ଦୟାକରି ଶୀଘ୍ର ଡାକ୍ତରଙ୍କ ପାଖକୁ ଯାଅ। ସ୍ୱାସ୍ଥ୍ୟ ଆଗ। | कृपया जल्दी डॉक्टर के पास जाओ। सेहत सबसे पहले।
+~ * | That is good. Take rest and drink a lot of water. | ଭଲ କଥା। ବିଶ୍ରାମ ନିଅ ଓ ବହୁତ ପାଣି ପିଅ। | अच्छी बात है। आराम करो और खूब पानी पियो।
 M not * selected,pass,passed,win/failed/fail/bad,low,poor marks/lost the match,game/did not get * job,marks | Do not lose hope. Failure is a step to success. What will you do differently next time? | ଆଶା ହରାଅ ନାହିଁ। ବିଫଳତା ସଫଳତାର ଗୋଟିଏ ପାହାଚ। ଆଗକୁ କ’ଣ ଅଲଗା କରିବ? | उम्मीद मत छोड़ो। असफलता सफलता की एक सीढ़ी है। अगली बार क्या अलग करोगे?
 - I will start earlier and practise more. | ମୁଁ ଆଗରୁ ଆରମ୍ଭ କରିବି ଓ ଅଧିକ ଅଭ୍ୟାସ କରିବି। | मैं जल्दी शुरू करूँगा और ज़्यादा अभ्यास करूँगा।
+~ not know/nothing | Look at your mistakes first. They show you the way. | ପ୍ରଥମେ ନିଜ ଭୁଲ ଦେଖ। ସେମାନେ ତୁମକୁ ବାଟ ଦେଖାନ୍ତି। | पहले अपनी ग़लतियाँ देखो। वे तुम्हें रास्ता दिखाती हैं।
+~ * | That is the right plan. You will do better next time! | ଏହା ଠିକ୍ ଯୋଜନା। ଆଗକୁ ଭଲ କରିବ! | यह सही योजना है। अगली बार बेहतर करोगे!
+!
 M i,we,he,she,brother,sister,friend * passed,won,selected,qualified,promoted,topped/got * job,prize,selected,promotion/good,full marks/first prize/came first !passed away/not | Congratulations! That is wonderful news. How did you celebrate? | ଅଭିନନ୍ଦନ! ଏହା ବହୁତ ଖୁସିର ଖବର। କେମିତି ଖୁସି ମନାଇଲ? | बधाई हो! यह बहुत अच्छी ख़बर है। खुशी कैसे मनाई?
 - We ate sweets with the whole family. | ଆମେ ପୂରା ପରିବାର ସହ ମିଠା ଖାଇଲୁ। | हमने पूरे परिवार के साथ मिठाई खाई।
+~ ^no/not/nothing | Then eat something sweet today! | ତେବେ ଆଜି କିଛି ମିଠା ଖାଅ! | तो आज कुछ मीठा खाओ!
+~ * | What a happy day! | କେତେ ଖୁସିର ଦିନ! | कितना खुशी का दिन!
 M exam,test,paper * tomorrow,today/tomorrow,today * exam,test,paper/exam * coming,near/interview/next week,month * exam/exam * next week,month | I wish you all the best! Do you feel ready? | ମୋର ଶୁଭେଚ୍ଛା! ତୁମେ ପ୍ରସ୍ତୁତ ଲାଗୁଛ କି? | मेरी शुभकामनाएँ! क्या तुम तैयार हो?
 - Yes, I have practised a lot. | ହଁ, ମୁଁ ବହୁତ ଅଭ୍ୟାସ କରିଛି। | हाँ, मैंने बहुत अभ्यास किया है।
 - No, I am very nervous. | ନା, ମୋତେ ବହୁତ ଡର ଲାଗୁଛି। | नहीं, मुझे बहुत घबराहट हो रही है।
+~ ^no/not/nervous,afraid,little,scared | Take a deep breath. Read only your notes today, and sleep well. | ଲମ୍ବା ନିଶ୍ୱାସ ନିଅ। ଆଜି ଖାଲି ନିଜ ନୋଟ୍ ପଢ଼, ଆଉ ଭଲରେ ଶୁଅ। | लंबी साँस लो। आज सिर्फ़ अपने नोट्स पढ़ो और अच्छे से सोओ।
+~ * | Very good! Stay calm, and read every question twice. | ବହୁତ ଭଲ! ଶାନ୍ତ ରୁହ, ଆଉ ପ୍ରତ୍ୟେକ ପ୍ରଶ୍ନ ଦୁଇଥର ପଢ଼। | बहुत अच्छा! शांत रहो और हर सवाल दो बार पढ़ो।
 M today * my birthday/it is my birthday/my birthday is today | Happy birthday! How will you celebrate? | ଜନ୍ମଦିନର ଶୁଭେଚ୍ଛା! କେମିତି ପାଳିବ? | जन्मदिन मुबारक! कैसे मनाओगे?
 - I will cut a cake with my friends. | ମୁଁ ସାଙ୍ଗମାନଙ୍କ ସହ କେକ୍ କାଟିବି। | मैं दोस्तों के साथ केक काटूँगा।
+~ * | I wish you a wonderful day! | ତୁମ ଦିନ ସୁନ୍ଦର ହେଉ! | तुम्हारा दिन शानदार हो!
 M birthday | Birthdays are fun! Was there a cake? | ଜନ୍ମଦିନ ମଜାର ଦିନ! କେକ୍ ଥିଲା କି? | जन्मदिन मज़ेदार होते हैं! क्या केक था?
+~ ^no/not | No cake? Then sweets are fine, too! | କେକ୍ ନଥିଲା? ତେବେ ମିଠା ବି ଭଲ! | केक नहीं? तो मिठाई भी अच्छी है!
+~ * | Cake makes everybody happy! | କେକ୍ ସମସ୍ତଙ୍କୁ ଖୁସି କରେ! | केक सबको खुश कर देता है!
 M i am,got married/i have * wife,husband | How nice! How long have you been married? | କି ସୁନ୍ଦର! ତୁମ ବାହାଘରକୁ କେତେ ଦିନ ହେଲା? | कितनी अच्छी बात! तुम्हारी शादी को कितना समय हुआ?
 - We have been married for three years. | ଆମ ବାହାଘରକୁ ତିନି ବର୍ଷ ହେଲା। | हमारी शादी को तीन साल हुए।
+~ * | I wish you both all the best! | ତୁମ ଦୁହିଁଙ୍କୁ ମୋର ଶୁଭେଚ୍ଛା! | तुम दोनों को मेरी शुभकामनाएँ!
 M marriage/wedding/getting married/got married/reception/engagement | Weddings are fun! What do you like most there? | ବାହାଘରରେ ବହୁତ ମଜା! ସେଠାରେ ତୁମକୁ ସବୁଠାରୁ କ’ଣ ଭଲ ଲାଗେ? | शादियों में मज़ा आता है! वहाँ तुम्हें सबसे ज़्यादा क्या पसंद है?
 - I like the food and the music. | ମୋତେ ଖାଇବା ଓ ଗୀତ ଭଲ ଲାଗେ। | मुझे खाना और संगीत पसंद है।
+~ food,eat,eating,sweets,biryani | The food is the best part! | ଖାଇବା ହିଁ ସବୁଠାରୁ ଭଲ! | खाना ही सबसे अच्छा हिस्सा है!
+~ * | @fun
 M baby/was born/newborn/have * son,daughter,child,children | Children bring joy into the house. What is the name? | ପିଲାମାନେ ଘରକୁ ଖୁସି ଆଣନ୍ତି। ନାମ କ’ଣ? | बच्चे घर में खुशी लाते हैं। नाम क्या है?
-M fight,fought,quarrel~,argued,scolded,shouted/angry with me/beat,hit me | Oh, that does not feel good. Did you talk about it later? | ଓଃ, ଏହା ଭଲ ଲାଗେ ନାହିଁ। ପରେ ଏ ବିଷୟରେ କଥା ହେଲ କି? | ओह, यह अच्छा नहीं लगता। बाद में इस पर बात की?
+~ * | @name
+M fight,fought,quarrel~,argued,scolded,shouted/angry with me | Oh, that does not feel good. Did you talk about it later? | ଓଃ, ଏହା ଭଲ ଲାଗେ ନାହିଁ। ପରେ ଏ ବିଷୟରେ କଥା ହେଲ କି? | ओह, यह अच्छा नहीं लगता। बाद में इस पर बात की?
 - Yes, now we are friends again. | ହଁ, ଏବେ ଆମେ ପୁଣି ସାଙ୍ଗ। | हाँ, अब हम फिर दोस्त हैं।
+~ ^no/not | Try it. A few kind words can help. | ଚେଷ୍ଟା କର। କିଛି ଭଲ କଥା ସାହାଯ୍ୟ କରିପାରେ। | कोशिश करो। कुछ अच्छे शब्द मदद कर सकते हैं।
+~ * | Very good! Talking is better than being angry. | ବହୁତ ଭଲ! ରାଗିବା ଅପେକ୍ଷା କଥା ହେବା ଭଲ। | बहुत अच्छा! नाराज़ रहने से बात करना बेहतर है।
 M my,a girlfriend,boyfriend/in love/i love a girl,boy/broke up,break up | Love is a big word! Talk openly, and respect each other. | ପ୍ରେମ ବଡ଼ କଥା! ଖୋଲାଖୋଲି କଥା ହୁଅ ଓ ପରସ୍ପରକୁ ସମ୍ମାନ କର। | प्यार बड़ी बात है! खुलकर बात करो और एक-दूसरे का सम्मान करो।
 M lost,forgot my,the phone,mobile,money,wallet,purse,bag,key,keys,book,card/stole,stolen | Oh no! Did you find it again? | ଆରେ ନା! ପୁଣି ପାଇଲ କି? | अरे नहीं! क्या वह फिर मिला?
 - Yes, it was under the bed. | ହଁ, ତାହା ଖଟ ତଳେ ଥିଲା। | हाँ, वह खाट के नीचे था।
+~ ^no/not | Oh, I am sorry. I hope it comes back to you. | ଓଃ, ଦୁଃଖ ଲାଗିଲା। ଆଶା କରେ ତାହା ଫେରି ପାଇବ। | ओह, दुख हुआ। उम्मीद है वह तुम्हें वापस मिल जाएगा।
+~ * | What luck! | କି ଭାଗ୍ୟ! | क्या किस्मत है!
 M missed the,my,a bus,train,class,flight/was,got,am late/reached late/came late | Oh no! What did you do then? | ଆରେ ନା! ତା’ପରେ କ’ଣ କଲ? | अरे नहीं! फिर तुमने क्या किया?
 - I waited for the next bus. | ମୁଁ ପରବର୍ତ୍ତୀ ବସ୍ ପାଇଁ ଅପେକ୍ଷା କଲି। | मैंने अगली बस का इंतज़ार किया।
+~ * | Such things happen. It is good to stay calm. | ଏମିତି ହୁଏ। ଶାନ୍ତ ରହିବା ଭଲ। | ऐसा हो जाता है। शांत रहना अच्छा है।
 M no electricity,current,power,light,network,internet/power cut/network problem/network,internet * slow,bad,problem | That is annoying! I hope it comes back soon. | ଏହା ବିରକ୍ତିକର! ଆଶା କରେ ଶୀଘ୍ର ଆସିଯିବ। | यह परेशान करने वाला है! उम्मीद है जल्दी आ जाएगा।
-M happy new year/happy diwali,holi,raja,dussehra,christmas,eid,pongal | Thank you! I wish you the same. | ଧନ୍ୟବାଦ! ତୁମକୁ ମଧ୍ୟ ଶୁଭେଚ୍ଛା। | धन्यवाद! तुम्हें भी शुभकामनाएँ।
 
 # ---------- feelings ----------
 M i,we * not * happy,good,great/i,we * sad,unhappy,upset,depressed,lonely,crying,heartbroken,hopeless/i feel,am alone,bad/very bad day/i cried !not sad,bad,alone,good at | I am sorry to hear that. What happened? | ଏହା ଶୁଣି ଦୁଃଖ ଲାଗିଲା। କ’ଣ ହେଲା? | यह सुनकर दुख हुआ। क्या हुआ?
 - My friend does not talk to me. | ମୋ ସାଙ୍ଗ ମୋ ସହ କଥା ହେଉନାହିଁ। | मेरा दोस्त मुझसे बात नहीं करता।
 - I do not want to talk about it. | ମୁଁ ସେ ବିଷୟରେ କହିବାକୁ ଚାହେଁ ନାହିଁ। | मैं इस बारे में बात नहीं करना चाहता।
+~ * | Thank you for telling me. Talking about it often helps. | କହିଥିବାରୁ ଧନ୍ୟବାଦ। ଏ ବିଷୟରେ କଥା ହେଲେ ମନ ହାଲୁକା ହୁଏ। | बताने के लिए धन्यवाद। इस बारे में बात करने से मन हल्का होता है।
 M i,we * tired,exhausted,sleepy/feel sleepy/no energy !not * tired,sleepy | Then take a little rest. What made you so tired? | ତେବେ ଟିକିଏ ବିଶ୍ରାମ ନିଅ। କାହିଁକି ଏତେ ଥକିଗଲ? | तो थोड़ा आराम करो। इतना क्यों थक गए?
 - I worked the whole day. | ମୁଁ ଦିନସାରା କାମ କଲି। | मैंने दिन भर काम किया।
+~ * | Then a short rest is good for you. Drink some water, too. | ତେବେ ଟିକିଏ ବିଶ୍ରାମ ତୁମ ପାଇଁ ଭଲ। ପାଣି ବି ପିଅ। | तो थोड़ा आराम तुम्हारे लिए अच्छा है। पानी भी पियो।
 M i * angry,irritated,annoyed !not * angry | Take a deep breath and count to ten. What made you angry? | ଲମ୍ବା ନିଶ୍ୱାସ ନିଅ ଓ ଦଶ ପର୍ଯ୍ୟନ୍ତ ଗଣ। କାହିଁକି ରାଗିଲ? | लंबी साँस लो और दस तक गिनो। गुस्सा किस बात पर आया?
 - My brother took my phone. | ମୋ ଭାଇ ମୋ ଫୋନ୍ ନେଇଗଲା। | मेरा भाई मेरा फ़ोन ले गया।
+~ * | I understand. Talk about it calmly later. | ବୁଝିପାରୁଛି। ପରେ ଶାନ୍ତ ଭାବେ ଏ ବିଷୟରେ କଥା ହୁଅ। | समझत[ा/ी] हूँ। बाद में शांति से इस पर बात करो।
 M i * bored/feel boring/getting bored !not * bored | Then let us have some fun! Do you want to hear a joke? | ତେବେ ଟିକିଏ ମଜା କରିବା! ଗୋଟିଏ ଥଟ୍ଟା ଶୁଣିବ କି? | तो थोड़ा मज़ा करते हैं! एक चुटकुला सुनोगे?
 M i * afraid,scared,nervous,worried,anxious,tense,stressed/tension/i * fear/under pressure/i * stress !not * afraid,scared,nervous,worried/without fear | Take a deep breath. You are not alone with it. What are you worried about? | ଲମ୍ବା ନିଶ୍ୱାସ ନିଅ। ତୁମେ ଏକା ନୁହଁ। କେଉଁ କଥାକୁ ନେଇ ଚିନ୍ତା? | लंबी साँस लो। तुम अकेले नहीं हो। किस बात की चिंता है?
 - I am worried about my exam. | ମୁଁ ମୋ ପରୀକ୍ଷାକୁ ନେଇ ଚିନ୍ତିତ। | मुझे अपनी परीक्षा की चिंता है।
+~ exam,exams,test,paper,interview,result,study,studies | Prepare one small part every day. That helps against fear. | ପ୍ରତିଦିନ ଗୋଟିଏ ଛୋଟ ଅଂଶ ପଢ଼। ଏହା ଡର କମାଏ। | हर दिन एक छोटा हिस्सा तैयार करो। इससे डर कम होता है।
+~ * | Write it down, and think of one small step that you can take. | ଏହାକୁ ଲେଖିରଖ, ଆଉ ଗୋଟିଏ ଛୋଟ ପାହାଚ କଥା ଭାବ। | इसे लिख लो और एक छोटे क़दम के बारे में सोचो।
 M i * hungry !not * hungry | Then eat something first! What would you like to eat? | ତେବେ ପ୍ରଥମେ କିଛି ଖାଅ! କ’ଣ ଖାଇବାକୁ ଇଚ୍ଛା? | तो पहले कुछ खाओ! क्या खाना चाहोगे?
 - I would like to eat a dosa. | ମୁଁ ଗୋଟିଏ ଦୋସା ଖାଇବାକୁ ଚାହେଁ। | मैं एक डोसा खाना चाहूँगा।
+~ * | Good choice! Enjoy your meal. | ଭଲ ପସନ୍ଦ! ଭଲରେ ଖାଅ। | अच्छी पसंद! मज़े से खाओ।
 M i * thirsty | Drink a glass of water. I will wait! | ଗୋଟିଏ ଗ୍ଲାସ୍ ପାଣି ପିଅ। ମୁଁ ଅପେକ୍ଷା କରିବି! | एक गिलास पानी पियो। मैं इंतज़ार करूँग[ा/ी]!
-M i,we * busy/have * lot of work/no time/not have * time !not * busy | I understand. Even ten minutes a day are enough to learn. | ବୁଝିପାରୁଛି। ଶିଖିବା ପାଇଁ ଦିନକୁ ଦଶ ମିନିଟ୍ ବି ଯଥେଷ୍ଟ। | समझत[ा/ी] हूँ। सीखने के लिए दिन में दस मिनट भी काफ़ी हैं।
-M i * confused,shy/feel shy/people laugh~ at me/laugh~ at me | That is normal. Here nobody laughs at you. Just try! | ଏହା ସାଧାରଣ କଥା। ଏଠାରେ ତୁମକୁ କେହି ହସିବେ ନାହିଁ। ଖାଲି ଚେଷ୍ଟା କର! | यह आम बात है। यहाँ तुम पर कोई नहीं हँसेगा। बस कोशिश करो!
 M i,we * happy,glad,excited,lucky,proud/very happy | I am happy, too! What made you so happy? | ମୁଁ ମଧ୍ୟ ଖୁସି! କାହିଁକି ଏତେ ଖୁସି? | मैं भी खुश हूँ! इतनी खुशी किस बात की है?
 - I got good marks in my test. | ମୁଁ ଟେଷ୍ଟରେ ଭଲ ନମ୍ବର ପାଇଲି। | मुझे टेस्ट में अच्छे नंबर मिले।
+~ * | That is wonderful. I am happy with you! | ଏହା ବହୁତ ଭଲ କଥା। ମୁଁ ବି ତୁମ ସହ ଖୁସି! | यह बहुत अच्छी बात है। मैं भी तुम्हारे साथ खुश हूँ!
 M ^i am fine,good,well,okay,great,better/^i am * fine,good,well,okay$/^fine/^very well/^very good$/all is well/everything is fine,good,okay/^i am doing * well | Good to hear that! | ଶୁଣି ଭଲ ଲାଗିଲା! | सुनकर अच्छा लगा!
 
 # ---------- what the learner did ----------
-M ^no,never/^i do not$/^i did not$/^i am not$/^not yet,really/^nothing/^no one,nobody | @no
+!
+M i * confused,shy/feel shy/people laugh~ at me/laugh~ at me | That is normal. Here nobody laughs at you. Just try! | ଏହା ସାଧାରଣ କଥା। ଏଠାରେ ତୁମକୁ କେହି ହସିବେ ନାହିଁ। ଖାଲି ଚେଷ୍ଟା କର! | यह आम बात है। यहाँ तुम पर कोई नहीं हँसेगा। बस कोशिश करो!
+M i,we * busy/have * lot of work/no time/not have * time !not * busy | I understand. Even ten minutes a day are enough to learn. | ବୁଝିପାରୁଛି। ଶିଖିବା ପାଇଁ ଦିନକୁ ଦଶ ମିନିଟ୍ ବି ଯଥେଷ୍ଟ। | समझत[ा/ी] हूँ। सीखने के लिए दिन में दस मिनट भी काफ़ी हैं।
+M ^no$/^never$/^no never$/^i do not$/^no i do not$/^i did not$/^no i did not$/^i am not$/^no i am not$/^not yet$/^not really$/^nothing$/^no one$/^nobody$ | @no
+M i,we have never | Maybe you will do it one day! | ହୁଏତ ଦିନେ କରିବ! | शायद एक दिन करोगे!
+M ^because/^so that/^that is why/^since i | I see. That is a good reason. | ବୁଝିଲି। ଏହା ଭଲ କାରଣ। | समझ ग[या/ई]। यह अच्छा कारण है।
 M i,we * went,visited,travelled,traveled to? * hospital,doctor | Oh! Is everything all right now? | ଓଃ! ଏବେ ସବୁ ଠିକ୍ ଅଛି ତ? | ओह! अब सब ठीक है?
+~ ^no/not | I hope everything will be fine soon. | ଆଶା କରେ ଶୀଘ୍ର ସବୁ ଠିକ୍ ହୋଇଯିବ। | उम्मीद है जल्दी सब ठीक हो जाएगा।
+~ * | Good to hear that! | ଶୁଣି ଭଲ ଲାଗିଲା! | सुनकर अच्छा लगा!
 M i,we * went,visited,travelled,traveled/i,we have been to/i,we * got back from | Oh, nice! What did you do there? | ଆରେ ବାଃ! ସେଠାରେ କ’ଣ କଲ? | अरे वाह! वहाँ क्या किया?
 - We saw the temple and took photos. | ଆମେ ମନ୍ଦିର ଦେଖିଲୁ ଓ ଫଟୋ ଉଠାଇଲୁ। | हमने मंदिर देखा और फ़ोटो खींचे।
+~ nothing/not | Sometimes it is nice to do nothing! | କେବେ କେବେ କିଛି ନ କରିବା ବି ଭଲ! | कभी-कभी कुछ न करना भी अच्छा है!
+~ * | @fun
 & | That sounds nice. Who went with you? | ଶୁଣି ଭଲ ଲାଗୁଛି। ତୁମ ସହ କିଏ ଯାଇଥିଲେ? | सुनने में अच्छा लगता है। तुम्हारे साथ कौन गया था?
 - My friends went with me. | ମୋ ସାଙ୍ଗମାନେ ମୋ ସହ ଯାଇଥିଲେ। | मेरे दोस्त मेरे साथ गए थे।
+~ alone/nobody/no one | @brave
+~ * | @together
 & | Oh, really? How did you go there? | ଆରେ, ସତରେ? କେମିତି ଗଲ? | अच्छा, सच में? कैसे गए?
 - I went there by bus. | ମୁଁ ବସ୍‌ରେ ଗଲି। | मैं बस से गया।
+~ walk,walked,foot | Walking is healthy! | ଚାଲିବା ସ୍ୱାସ୍ଥ୍ୟ ପାଇଁ ଭଲ! | पैदल चलना सेहत के लिए अच्छा है!
+~ * | That is a good way to travel. | ଯିବା ପାଇଁ ଏହା ଭଲ ଉପାୟ। | जाने का यह अच्छा तरीका है।
 M i,we * ate,had * food,rice,roti,fish,chicken,mutton,biryani,dosa,idli,cake,sweets,sweet,mango,mangoes,lunch,dinner,breakfast,egg,eggs,curry,dal,pizza,noodles,vegetables,fruit,meal/i,we * ate,eaten/i,we * drank | That sounds delicious! Who cooked it? | ଶୁଣି ପାଟିରୁ ପାଣି ଆସିଲା! କିଏ ରାନ୍ଧିଥିଲା? | सुनकर मुँह में पानी आ गया! किसने पकाया?
 - My mother cooked it. | ମୋ ମା ରାନ୍ଧିଥିଲେ। | मेरी माँ ने पकाया।
+~ i/me/myself | @cook
+~ mother,mom,sister,wife,grandmother,aunt | Say thank you to her today! | ଆଜି ତାଙ୍କୁ ଧନ୍ୟବାଦ କୁହ! | आज उन्हें धन्यवाद कहो!
+~ * | Good food makes people happy. | ଭଲ ଖାଇବା ଲୋକଙ୍କୁ ଖୁସି କରେ। | अच्छा खाना लोगों को खुश करता है।
 M i,we * watched,saw,seen | Oh, nice! Did you like it? | ଆରେ ବାଃ! ଭଲ ଲାଗିଲା କି? | अरे वाह! अच्छा लगा?
 - Yes, it was very interesting. | ହଁ, ବହୁତ ମଜାଦାର ଥିଲା। | हाँ, वह बहुत मज़ेदार था।
+~ ^no/not/boring,bad | Not everything can be good. Next time it will be better! | ସବୁ ଭଲ ହୋଇପାରେ ନାହିଁ। ଆର ଥରକୁ ଭଲ ହେବ! | सब कुछ अच्छा नहीं हो सकता। अगली बार बेहतर होगा!
+~ * | @liked
 M i,we * played | That sounds like fun! Who won the game? | ମଜା ହୋଇଥିବ! କିଏ ଜିତିଲା? | मज़ा आया होगा! कौन जीता?
 - Our team won the match. | ଆମ ଦଳ ମ୍ୟାଚ୍ ଜିତିଲା। | हमारी टीम ने मैच जीता।
+~ lost,lose/other,they,their,opposite | Next time you will win! | ଆର ଥର ତୁମେ ଜିତିବ! | अगली बार तुम जीतोगे!
+~ we/our,my,i | Congratulations to your team! | ତୁମ ଦଳକୁ ଅଭିନନ୍ଦନ! | तुम्हारी टीम को बधाई!
+~ * | The most important thing is to play. | ସବୁଠାରୁ ବଡ଼ କଥା ହେଉଛି ଖେଳିବା। | सबसे बड़ी बात है खेलना।
 M i,we * studied,learned,learnt,practised,practiced,revised,solved/i,we * read * book,books,chapter,newspaper,story,lesson | Well done! Was it difficult? | ସାବାସ୍! ଏହା କଷ୍ଟ ଥିଲା କି? | शाबाश! क्या वह मुश्किल था?
 - It was not difficult, only long. | କଷ୍ଟ ନଥିଲା, ଖାଲି ଲମ୍ବା ଥିଲା। | मुश्किल नहीं था, बस लंबा था।
+~ ^no/not,easy | You see, you are getting better! | ଦେଖ, ତୁମେ ଆଗକୁ ବଢ଼ୁଛ! | देखो, तुम बेहतर हो रहे हो!
+~ * | Difficult things make us stronger. | କଷ୍ଟ କାମ ଆମକୁ ସବଳ କରେ। | मुश्किल काम हमें मज़बूत बनाते हैं।
 M i,we * met,talked,spoke,called,phoned,chatted | That is nice. What did you talk about? | ଭଲ କଥା। କ’ଣ କଥା ହେଲ? | अच्छी बात है। क्या बातें कीं?
 - We talked about our school days. | ଆମେ ଆମ ସ୍କୁଲ୍ ଦିନ ବିଷୟରେ କଥା ହେଲୁ। | हमने अपने स्कूल के दिनों की बातें कीं।
+~ * | It is good to talk with each other. | ପରସ୍ପର ସହ କଥା ହେବା ଭଲ। | एक-दूसरे से बात करना अच्छा है।
 M i,we * bought,ordered/new phone,mobile,bike,car,dress,laptop,shirt,cycle,house,shoes | Oh, something new! How much did it cost? | ଆରେ, ନୂଆ ଜିନିଷ! କେତେ ପଡ଼ିଲା? | अरे, नई चीज़! कितने की पड़ी?
 - It cost five hundred rupees. | ଏହାର ଦାମ ପାଞ୍ଚ ଶହ ଟଙ୍କା ପଡ଼ିଲା। | यह पाँच सौ रुपये की पड़ी।
+~ * | I hope you will enjoy it for a long time! | ଆଶା କରେ ଏହା ଅନେକ ଦିନ କାମରେ ଆସିବ! | उम्मीद है यह लंबे समय तक काम आएगी!
 M i,we * helped,help my,his,her,our,their,him,her,the,them,poor,people | You have a good heart. Your family can be proud of you. | ତୁମ ମନ ବହୁତ ଭଲ। ତୁମ ପରିବାର ତୁମକୁ ନେଇ ଗର୍ବ କରିପାରେ। | तुम्हारा दिल अच्छा है। तुम्हारा परिवार तुम पर गर्व कर सकता है।
 M i,we * worked,cleaned,washed,finished,completed | You worked hard. Well done! What will you do now? | ତୁମେ ବହୁତ ପରିଶ୍ରମ କଲ। ସାବାସ୍! ଏବେ କ’ଣ କରିବ? | तुमने बहुत मेहनत की। शाबाश! अब क्या करोगे?
 - Now I will take some rest. | ଏବେ ମୁଁ ଟିକିଏ ବିଶ୍ରାମ ନେବି। | अब मैं थोड़ा आराम करूँगा।
+~ * | Good idea! | ଭଲ କଥା! | अच्छा विचार!
 M i,we * cooked,made * food,rice,curry,tea,cake,roti,dinner,lunch,breakfast,pitha,fish,chicken | Wonderful! Did everybody like it? | ଚମତ୍କାର! ସମସ୍ତଙ୍କୁ ଭଲ ଲାଗିଲା କି? | शानदार! क्या सबको पसंद आया?
 - Yes, they asked for more. | ହଁ, ସେମାନେ ଆଉ ମାଗିଲେ। | हाँ, उन्होंने और माँगा।
+~ ^no/not | Next time it will taste better! | ଆର ଥର ଆହୁରି ସୁଆଦ ହେବ! | अगली बार और स्वादिष्ट बनेगा!
+~ * | @cook
 M i,we * stayed,was,were * home/did nothing/did not do anything/did not go/i,we * slept,rested | A quiet day is good, too. Could you rest a little? | ଶାନ୍ତ ଦିନ ବି ଭଲ। ଟିକିଏ ବିଶ୍ରାମ ନେଇପାରିଲ କି? | शांत दिन भी अच्छा होता है। थोड़ा आराम कर पाए?
+~ ^no/not | Then take a little time for yourself today. | ତେବେ ଆଜି ନିଜ ପାଇଁ ଟିକିଏ ସମୟ ନିଅ। | तो आज अपने लिए थोड़ा समय निकालो।
+~ * | Very good. Rest gives us new strength. | ବହୁତ ଭଲ। ବିଶ୍ରାମ ଆମକୁ ନୂଆ ଶକ୍ତି ଦିଏ। | बहुत अच्छा। आराम हमें नई ताक़त देता है।
 M i,we * enjoyed/had fun/had a good,great,nice time/was fun | That sounds like a lot of fun! | ବହୁତ ମଜା ହୋଇଥିବ! | बहुत मज़ा आया होगा!
 M i * forgot/i do not remember/i can not remember | That happens to everybody! | ଏହା ସମସ୍ତଙ୍କ ସହ ହୁଏ! | यह सबके साथ होता है!
 M i,we * started,began,joined | That is a good beginning! How is it going? | ଏହା ଭଲ ଆରମ୍ଭ! କେମିତି ଚାଲିଛି? | यह अच्छी शुरुआत है! कैसा चल रहा है?
 - It is going well. I learn a lot. | ଭଲ ଚାଲିଛି। ମୁଁ ବହୁତ କିଛି ଶିଖୁଛି। | अच्छा चल रहा है। मैं बहुत कुछ सीख रहा हूँ।
+~ not/bad,slow,difficult,hard | Every beginning is difficult. Go on! | ପ୍ରତ୍ୟେକ ଆରମ୍ଭ କଷ୍ଟକର। ଆଗକୁ ବଢ଼! | हर शुरुआत मुश्किल होती है। आगे बढ़ो!
+~ * | @keep
 
 # ---------- plans and wishes ----------
-M i,we will,shall,want,plan,going,have,like to? * go,visit,travel,come * village,home,house,temple,market,school,college,class,coaching,office,work,library,tuition | All right. How will you go there? | ଠିକ୍ ଅଛି। ସେଠାକୁ କେମିତି ଯିବ? | ठीक है। वहाँ कैसे जाओगे?
+M i,we will,shall,would,want,plan,going,have * go,visit,travel,come * village,home,house,temple,market,school,college,class,coaching,office,work,library,tuition/i,we am,are going to * village,home,house,temple,market,school,college,class,coaching,office,work,library,tuition | All right. How will you go there? | ଠିକ୍ ଅଛି। ସେଠାକୁ କେମିତି ଯିବ? | ठीक है। वहाँ कैसे जाओगे?
 - I will go by bicycle. | ମୁଁ ସାଇକେଲରେ ଯିବି। | मैं साइकिल से जाऊँगा।
-M i,we will,shall,want,plan,like to? * go,visit,travel/i,we am,are going to/i,we * planning * go,visit,travel | That will be nice! Who will go with you? | ଭଲ ହେବ! ତୁମ ସହ କିଏ ଯିବ? | अच्छा रहेगा! तुम्हारे साथ कौन जाएगा?
+~ walk,walking,foot | Walking is healthy! | ଚାଲିବା ସ୍ୱାସ୍ଥ୍ୟ ପାଇଁ ଭଲ! | पैदल चलना सेहत के लिए अच्छा है!
+~ * | @journey
+M i,we will,shall,would,want,plan * go,visit,travel/i,we am,are going to/i,we * planning * go,visit,travel | That will be nice! Who will go with you? | ଭଲ ହେବ! ତୁମ ସହ କିଏ ଯିବ? | अच्छा रहेगा! तुम्हारे साथ कौन जाएगा?
 - My family will go with me. | ମୋ ପରିବାର ମୋ ସହ ଯିବେ। | मेरा परिवार मेरे साथ जाएगा।
+~ alone/nobody/no one | @brave
+~ * | @together
 & | Good idea! When will you go? | ଭଲ ଯୋଜନା! କେବେ ଯିବ? | अच्छा विचार! कब जाओगे?
 - We will go next month. | ଆମେ ଆସନ୍ତା ମାସରେ ଯିବୁ। | हम अगले महीने जाएँगे।
+~ * | @journey
 M i * want to,will become,be,join/my dream is/my aim,goal is/i want a job,government | That is a great dream! What is the first step? | ଏହା ବଡ଼ ସ୍ୱପ୍ନ! ପ୍ରଥମ ପାହାଚ କ’ଣ? | यह बड़ा सपना है! पहला क़दम क्या है?
 - First I have to pass the exam. | ପ୍ରଥମେ ମୋତେ ପରୀକ୍ଷା ପାସ୍ କରିବାକୁ ହେବ। | पहले मुझे परीक्षा पास करनी होगी।
-M i,we will,shall,going,want,plan,like to? * buy,get | That sounds good! What will it cost? | ଭଲ କଥା! କେତେ ଟଙ୍କା ଲାଗିବ? | अच्छी बात है! कितने पैसे लगेंगे?
+~ not know/not sure | Ask somebody who already does this. | ଯିଏ ଏହା କରୁଛନ୍ତି, ତାଙ୍କୁ ପଚାର। | जो यह करते हैं, उनसे पूछो।
+~ * | Then take that step today. You can do it! | ତେବେ ଆଜି ହିଁ ସେହି ପାହାଚ ନିଅ। ତୁମେ ପାରିବ! | तो वह क़दम आज ही उठाओ। तुम कर सकते हो!
+M i,we will,shall,would,going,want,plan * buy,get | That sounds good! What will it cost? | ଭଲ କଥା! କେତେ ଟଙ୍କା ଲାଗିବ? | अच्छी बात है! कितने पैसे लगेंगे?
 - It will cost about ten thousand rupees. | ପ୍ରାୟ ଦଶ ହଜାର ଟଙ୍କା ଲାଗିବ। | लगभग दस हज़ार रुपये लगेंगे।
-M i,we will,shall,going,want,plan,like to? * study,learn,read,practise,practice,prepare,speak | That is a good plan! How much time do you have for it every day? | ଏହା ଭଲ ଯୋଜନା! ଏଥିପାଇଁ ପ୍ରତିଦିନ କେତେ ସମୟ ଅଛି? | यह अच्छी योजना है! इसके लिए हर दिन कितना समय है?
+~ * | Save a little every month, and you will get it. | ପ୍ରତି ମାସରେ କିଛି ସଞ୍ଚୟ କର, ତାହା ପାଇଯିବ। | हर महीने थोड़ा बचाओ, वह मिल जाएगा।
+M i,we will,shall,would,going,want,plan * study,learn,read,practise,practice,prepare,speak | That is a good plan! How much time do you have for it every day? | ଏହା ଭଲ ଯୋଜନା! ଏଥିପାଇଁ ପ୍ରତିଦିନ କେତେ ସମୟ ଅଛି? | यह अच्छी योजना है! इसके लिए हर दिन कितना समय है?
 - I have two hours every evening. | ମୋର ପ୍ରତିଦିନ ସନ୍ଧ୍ୟାରେ ଦୁଇ ଘଣ୍ଟା ସମୟ ଅଛି। | मेरे पास हर शाम दो घंटे हैं।
-M i,we will,shall,going,want,plan,like to? * watch,play,eat,cook,meet,sing,dance,celebrate | That will be fun! | ମଜା ହେବ! | मज़ा आएगा!
+~ ^no/not,no | Even ten minutes a day are enough to begin. | ଆରମ୍ଭ ପାଇଁ ଦିନକୁ ଦଶ ମିନିଟ୍ ବି ଯଥେଷ୍ଟ। | शुरू करने के लिए दिन में दस मिनट भी काफ़ी हैं।
+~ * | That is enough if you do it every day. | ପ୍ରତିଦିନ କଲେ ଏତିକି ଯଥେଷ୍ଟ। | अगर हर दिन करो, तो इतना काफ़ी है।
+M i,we will,shall,would,going,want,plan * watch,play,eat,cook,meet,sing,dance,celebrate | That will be fun! | ମଜା ହେବ! | मज़ा आएगा!
 M i,we will,shall,going,want * sleep,rest/go to bed | Good. Sleep well! | ଭଲ। ଭଲରେ ଶୋଇବ! | अच्छा। अच्छी नींद लेना!
 M i,we hope,wish/hopefully | I hope so, too! | ମୁଁ ମଧ୍ୟ ସେହି ଆଶା କରେ! | मुझे भी यही उम्मीद है!
 M i,we have to,must,should,need to | I see. Is it difficult for you? | ବୁଝିଲି। ଏହା ତୁମ ପାଇଁ କଷ୍ଟ କି? | समझ ग[या/ई]। क्या यह तुम्हारे लिए मुश्किल है?
 - No, I am used to it. | ନା, ମୋର ଅଭ୍ୟାସ ହୋଇଗଲାଣି। | नहीं, मुझे आदत है।
+~ ^no/not | Very good! You are strong. | ବହୁତ ଭଲ! ତୁମେ ସବଳ। | बहुत अच्छा! तुम मज़बूत हो।
+~ * | I understand. Step by step you will get there. | ବୁଝିପାରୁଛି। ଧୀରେ ଧୀରେ ପହଞ୍ଚିଯିବ। | समझत[ा/ी] हूँ। धीरे-धीरे पहुँच जाओगे।
 
 # ---------- likes, skills, things ----------
 M i,we * not like,love,enjoy/i,we * hate,dislike | Oh! Why not? | ଓ! କାହିଁକି ନୁହେଁ? | ओह! क्यों नहीं?
 - Because it is boring. | କାରଣ ଏହା ବିରକ୍ତିକର। | क्योंकि वह उबाऊ है।
+~ * | I understand. Everybody has their own taste. | ବୁଝିପାରୁଛି। ପ୍ରତ୍ୟେକଙ୍କ ପସନ୍ଦ ଅଲଗା। | समझत[ा/ी] हूँ। सबकी अपनी पसंद होती है।
 M i,we * like,love,enjoy/my favourite/is my favourite/are my favourite | That is nice! Why do you like it? | ଭଲ କଥା! ଏହା ତୁମକୁ କାହିଁକି ଭଲ ଲାଗେ? | अच्छी बात है! यह तुम्हें क्यों पसंद है?
 - Because it makes me happy. | କାରଣ ଏହା ମୋତେ ଖୁସି ଦିଏ। | क्योंकि इससे मुझे खुशी मिलती है।
+~ * | @reason
 M i,we can not,never/i,we * not able to/i do not know how | Do not worry. You can learn it step by step. | ଚିନ୍ତା କର ନାହିଁ। ତୁମେ ଧୀରେ ଧୀରେ ଶିଖିପାରିବ। | चिंता मत करो। तुम धीरे-धीरे सीख सकते हो।
 M i,we can | Great! Who taught you that? | ବଢ଼ିଆ! ଏହା ତୁମକୁ କିଏ ଶିଖାଇଲା? | बढ़िया! यह तुम्हें किसने सिखाया?
 - My father taught me. | ମୋ ବାପା ମୋତେ ଶିଖାଇଲେ। | मेरे पिता ने मुझे सिखाया।
-M i,we have never | Maybe you will do it one day! | ହୁଏତ ଦିନେ କରିବ! | शायद एक दिन करोगे!
-M i,we have * brother !sister | A brother is a friend for life. Is he older or younger than you? | ଭାଇ ଜୀବନସାରାର ସାଙ୍ଗ। ସେ ତୁମଠାରୁ ବଡ଼ ନା ସାନ? | भाई जीवन भर का दोस्त होता है। वह तुमसे बड़ा है या छोटा?
+~ myself/nobody/no one/youtube,internet | You taught yourself? That is great! | ନିଜେ ଶିଖିଲ? ଏହା ବଢ଼ିଆ କଥା! | ख़ुद सीखा? यह बढ़िया है!
+~ * | That was a good teacher! | ସେ ଭଲ ଶିକ୍ଷକ ଥିଲେ! | वे अच्छे शिक्षक थे!
+M i,we have * brothers,sisters/have * brother * sister/have * sister * brother/we are * brothers,sisters/two,three,four brothers,sisters | Brothers and sisters are friends for life. Are they older or younger than you? | ଭାଇ ଭଉଣୀ ଜୀବନସାରାର ସାଙ୍ଗ। ସେମାନେ ତୁମଠାରୁ ବଡ଼ ନା ସାନ? | भाई-बहन जीवन भर के दोस्त होते हैं। वे तुमसे बड़े हैं या छोटे?
+- They are younger than me. | ସେମାନେ ମୋଠାରୁ ସାନ। | वे मुझसे छोटे हैं।
+~ older,elder,big,bigger | Then you always have someone to ask. | ତେବେ ପଚାରିବା ପାଇଁ ସବୁବେଳେ କେହି ଅଛନ୍ତି। | तब तो पूछने के लिए हमेशा कोई है।
+~ younger,small,smaller,little | Then you can teach a lot! | ତେବେ ତୁମେ ବହୁତ କିଛି ଶିଖାଇପାରିବ! | तब तो तुम बहुत कुछ सिखा सकते हो!
+~ * | @told
+M i,we have * brother | A brother is a friend for life. Is he older or younger than you? | ଭାଇ ଜୀବନସାରାର ସାଙ୍ଗ। ସେ ତୁମଠାରୁ ବଡ଼ ନା ସାନ? | भाई जीवन भर का दोस्त होता है। वह तुमसे बड़ा है या छोटा?
 - He is two years younger than me. | ସେ ମୋଠାରୁ ଦୁଇ ବର୍ଷ ସାନ। | वह मुझसे दो साल छोटा है।
-M i,we have * sister !brother | A sister is a friend for life. Is she older or younger than you? | ଭଉଣୀ ଜୀବନସାରାର ସାଙ୍ଗ। ସେ ତୁମଠାରୁ ବଡ଼ ନା ସାନ? | बहन जीवन भर की दोस्त होती है। वह तुमसे बड़ी है या छोटी?
+~ older,elder,big,bigger | Then you always have someone to ask. | ତେବେ ପଚାରିବା ପାଇଁ ସବୁବେଳେ କେହି ଅଛନ୍ତି। | तब तो पूछने के लिए हमेशा कोई है।
+~ younger,small,smaller,little | Then you can teach a lot! | ତେବେ ତୁମେ ବହୁତ କିଛି ଶିଖାଇପାରିବ! | तब तो तुम बहुत कुछ सिखा सकते हो!
+~ * | @told
+M i,we have * sister | A sister is a friend for life. Is she older or younger than you? | ଭଉଣୀ ଜୀବନସାରାର ସାଙ୍ଗ। ସେ ତୁମଠାରୁ ବଡ଼ ନା ସାନ? | बहन जीवन भर की दोस्त होती है। वह तुमसे बड़ी है या छोटी?
 - She is three years older than me. | ସେ ମୋଠାରୁ ତିନି ବର୍ଷ ବଡ଼। | वह मुझसे तीन साल बड़ी है।
+~ older,elder,big,bigger | Then you always have someone to ask. | ତେବେ ପଚାରିବା ପାଇଁ ସବୁବେଳେ କେହି ଅଛନ୍ତି। | तब तो पूछने के लिए हमेशा कोई है।
+~ younger,small,smaller,little | Then you can teach a lot! | ତେବେ ତୁମେ ବହୁତ କିଛି ଶିଖାଇପାରିବ! | तब तो तुम बहुत कुछ सिखा सकते हो!
+~ * | @told
 M i,we have * dog,cat,cow,pet,parrot,rabbit,goat,puppy | How cute! What is its name? | କି ସୁନ୍ଦର! ତାର ନାମ କ’ଣ? | कितना प्यारा! उसका नाम क्या है?
 - Its name is Moti. | ତାର ନାମ ମୋତି। | उसका नाम मोती है।
+~ * | @name
 M have * problem,problems,difficulty,trouble/facing * problem | Please tell me. What is the problem? | ମୋତେ କୁହ। କ’ଣ ଅସୁବିଧା? | मुझे बताओ। क्या परेशानी है?
 - I do not get enough time to study. | ମୋତେ ପଢ଼ିବାକୁ ଯଥେଷ୍ଟ ସମୟ ମିଳେ ନାହିଁ। | मुझे पढ़ने का पूरा समय नहीं मिलता।
+~ time | Make a small plan for the day. Begin with the most important thing. | ଦିନ ପାଇଁ ଛୋଟ ଯୋଜନା କର। ସବୁଠାରୁ ଜରୁରୀ କାମରୁ ଆରମ୍ଭ କର। | दिन की छोटी योजना बनाओ। सबसे ज़रूरी काम से शुरू करो।
+~ * | Thank you for telling me. Think of one small step that you can take today. | କହିଥିବାରୁ ଧନ୍ୟବାଦ। ଆଜି ନେଇପାରୁଥିବା ଗୋଟିଏ ଛୋଟ ପାହାଚ କଥା ଭାବ। | बताने के लिए धन्यवाद। एक छोटा क़दम सोचो, जो आज उठा सको।
 M have * plan,idea,dream | Please tell me about it! | ମୋତେ ସେ ବିଷୟରେ କୁହ! | मुझे उसके बारे में बताओ!
+~ * | I like that idea! | ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | मुझे यह विचार अच्छा लगा!
 M no money/not have * money/poor family/we are poor/unemployed/do not have a job/no job/looking for * job,work | I understand. Every day is a new chance. Never give up! | ମୁଁ ବୁଝିପାରୁଛି। ପ୍ରତିଦିନ ଏକ ନୂଆ ସୁଯୋଗ। କେବେ ହାର ମାନ ନାହିଁ! | मैं समझत[ा/ी] हूँ। हर दिन एक नया मौका है। कभी हार मत मानो!
 M ^i am _? years old/i am * years old | That is a good age to learn something new! | ନୂଆ କିଛି ଶିଖିବା ପାଇଁ ଏହା ଭଲ ବୟସ! | कुछ नया सीखने के लिए यह अच्छी उम्र है!
 M i,we am,are eating,cooking,having | Enjoy your meal! What is it? | ଭଲରେ ଖାଅ! କ’ଣ ଅଛି? | मज़े से खाओ! क्या बना है?
 - It is rice with fish curry. | ଭାତ ସହ ମାଛ ତରକାରୀ। | चावल के साथ मछली की करी है।
+~ * | @tasty
+M preparing,prepare,study,studying for * exam,ssc,osssc,ossc,opsc,upsc,railway,bank,banking,police,je,ae,gate,neet,job | You have a clear goal. I like that! | ତୁମର ଲକ୍ଷ୍ୟ ସ୍ପଷ୍ଟ। ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | तुम्हारा लक्ष्य साफ़ है। मुझे यह अच्छा लगा! | exam 1
+M i * work,working in,at,as,for | Work teaches us many things. | କାମ ଆମକୁ ଅନେକ କିଛି ଶିଖାଏ। | काम हमें बहुत कुछ सिखाता है। | work 1
 M i,we am,are studying,reading,learning,preparing | Very good! What are you studying at the moment? | ବହୁତ ଭଲ! ଏବେ କ’ଣ ପଢ଼ୁଛ? | बहुत अच्छा! अभी क्या पढ़ रहे हो?
 - I am studying English grammar. | ମୁଁ ଇଂରାଜୀ ବ୍ୟାକରଣ ପଢ଼ୁଛି। | मैं अंग्रेज़ी व्याकरण पढ़ रहा हूँ।
+~ * | That is useful. Go on! | ଏହା କାମରେ ଆସିବ। ଆଗକୁ ବଢ଼! | यह काम आएगा। आगे बढ़ो!
 M i,we am,are working,doing,watching,playing,walking,sitting,going,writing,listening,travelling,traveling,waiting | I see! I hope I am not disturbing you. | ବୁଝିଲି! ଆଶା କରେ ମୁଁ ତୁମକୁ ବିରକ୍ତ କରୁନାହିଁ। | अच्छा! उम्मीद है मैं तुम्हें परेशान नहीं कर रह[ा/ी]।
-M i * get up,wake up early/i * every day,morning,evening,night/i always | That is a good habit! Since when have you done that? | ଏହା ଭଲ ଅଭ୍ୟାସ! କେବେଠାରୁ ଏପରି କରୁଛ? | यह अच्छी आदत है! कब से ऐसा करते हो?
+M i * get,wake up early/i * every day,morning,evening,night/i always | That is a good habit! Since when have you done that? | ଏହା ଭଲ ଅଭ୍ୟାସ! କେବେଠାରୁ ଏପରି କରୁଛ? | यह अच्छी आदत है! कब से ऐसा करते हो?
 - I have done it for two years. | ମୁଁ ଦୁଇ ବର୍ଷ ହେଲା କରୁଛି। | मैं दो साल से कर रहा हूँ।
+~ * | You can be proud of that. | ତୁମେ ଏହାକୁ ନେଇ ଗର୍ବ କରିପାର। | तुम इस पर गर्व कर सकते हो।
 
 # ---------- opinions and small words ----------
 M i do not know/no idea/not sure/^do not know/can not say | No problem. Nobody knows everything. | କିଛି କଥା ନାହିଁ। କେହି ସବୁ ଜାଣନ୍ତି ନାହିଁ। | कोई बात नहीं। सब कुछ कोई नहीं जानता।
 M i do not agree/you are wrong/not true,right,correct | That is all right. Please tell me what you think. | ଠିକ୍ ଅଛି। ତୁମେ କ’ଣ ଭାବୁଛ କୁହ। | ठीक है। तुम क्या सोचते हो, बताओ।
+~ * | That is a good point. | ଏହା ଭଲ କଥା। | यह अच्छी बात कही।
 M i agree/you are * right,correct/that is right,true,correct/^right$/^exactly | Then we think the same! | ତେବେ ଆମେ ଏକା କଥା ଭାବୁଛୁ! | तो हम एक जैसा सोचते हैं!
 M it depends/depends on | That is a wise answer. | ଏହା ବୁଦ୍ଧିମାନ ଉତ୍ତର। | यह समझदारी का जवाब है।
 M ^maybe,perhaps/^may be | All right. You can decide later. | ଠିକ୍ ଅଛି। ପରେ ସ୍ଥିର କରିପାରିବ। | ठीक है। बाद में तय कर सकते हो।
-M because/so that/that is why | I see. That is a good reason. | ବୁଝିଲି। ଏହା ଭଲ କାରଣ। | समझ ग[या/ई]। यह अच्छा कारण है।
 M i,we think,believe/in my opinion | That is a good point. Why do you think so? | ଏହା ଭଲ କଥା। ତୁମେ ଏପରି କାହିଁକି ଭାବୁଛ? | यह अच्छी बात कही। तुम ऐसा क्यों सोचते हो?
 - Because I have seen it myself. | କାରଣ ମୁଁ ନିଜେ ଏହା ଦେଖିଛି। | क्योंकि मैंने यह ख़ुद देखा है।
-M it,that,this,they,everything,he,she was,were,is,are * good,nice,beautiful,great,interesting,wonderful,fantastic,delicious,tasty,funny,easy,amazing,awesome,excellent,best,fun,kind,helpful !not,bad | That sounds wonderful! | ଶୁଣି ବହୁତ ଭଲ ଲାଗିଲା! | सुनकर बहुत अच्छा लगा!
-M it,that,this,they,everything,he,she was,were,is,are * bad,boring,difficult,hard,terrible,ugly,dirty,expensive,costly,dangerous,sad,worst,crowded/not * good,nice,easy | Oh, that is not so nice. | ଓଃ, ଏହା ଏତେ ଭଲ ନୁହେଁ। | ओह, यह इतना अच्छा नहीं है।
+~ * | @reason
+M math,maths,mathematics * difficult,hard,weak,poor/weak,poor in math,maths,mathematics | Do five sums every day. Slowly it will become easy. | ପ୍ରତିଦିନ ପାଞ୍ଚଟି ଅଙ୍କ କର। ଧୀରେ ଧୀରେ ସହଜ ହୋଇଯିବ। | हर दिन पाँच सवाल करो। धीरे-धीरे आसान हो जाएगा।
+M english,grammar * difficult,hard,weak,poor/weak,poor in * english,grammar | Do not worry. You are learning it right now! | ଚିନ୍ତା କର ନାହିଁ। ତୁମେ ଏବେ ହିଁ ଏହା ଶିଖୁଛ! | चिंता मत करो। तुम अभी यही सीख रहे हो!
+M my friend,friends,brother,sister,father,mother,teacher,uncle,aunt,neighbour,neighbours,neighbor,boss,wife,husband * is,are,was a?,an?,very?,so?,really? kind,good,nice,helpful,honest,funny,hard-working,hardworking,friendly,polite !not | @person
+M was,were,is,are a?,the?,very?,so?,really? good,nice,beautiful,great,interesting,wonderful,fantastic,delicious,tasty,funny,easy,amazing,awesome,excellent,best,fun,kind,helpful !not,bad | That sounds wonderful! | ଶୁଣି ବହୁତ ଭଲ ଲାଗିଲା! | सुनकर बहुत अच्छा लगा!
+M was,were,is,are a?,the?,very?,so?,too?,really? bad,boring,difficult,hard,terrible,ugly,dirty,expensive,costly,dangerous,sad,worst,crowded/is,are,was,were not * good,nice,easy | Oh, that is not so nice. | ଓଃ, ଏହା ଏତେ ଭଲ ନୁହେଁ। | ओह, यह इतना अच्छा नहीं है।
 
 # ---------- people and things ----------
-M my * farmer | Farmers give food to all of us. What do you grow in your field? | ଚାଷୀମାନେ ଆମ ସମସ୍ତଙ୍କୁ ଖାଦ୍ୟ ଦିଅନ୍ତି। ତୁମ କ୍ଷେତରେ କ’ଣ ଚାଷ କର? | किसान हम सबको भोजन देते हैं। तुम्हारे खेत में क्या उगता है?
+M my * farmer/in the,our,my field,fields,farm/work * farm | Farmers give food to all of us. What do you grow in your field? | ଚାଷୀମାନେ ଆମ ସମସ୍ତଙ୍କୁ ଖାଦ୍ୟ ଦିଅନ୍ତି। ତୁମ କ୍ଷେତରେ କ’ଣ ଚାଷ କର? | किसान हम सबको भोजन देते हैं। तुम्हारे खेत में क्या उगता है?
 - We grow rice and vegetables. | ଆମେ ଧାନ ଓ ପନିପରିବା ଚାଷ କରୁ। | हम धान और सब्ज़ियाँ उगाते हैं।
-M my father,brother,grandfather,uncle,husband,son,cousin/^he is,was,has,works | Please tell me more about him. | ତାଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
-M my mother,sister,grandmother,aunt,wife,daughter/^she is,was,has,works | Please tell me more about her. | ତାଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
+~ * | That is hard and honest work. | ଏହା କଷ୍ଟର ଓ ସଚ୍ଚୋଟ କାମ। | यह मेहनत का और ईमानदारी का काम है।
+M i,we * grow,grew,sow,plant,planted,cultivate | That is hard and honest work. | ଏହା କଷ୍ଟର ଓ ସଚ୍ଚୋଟ କାମ। | यह मेहनत का और ईमानदारी का काम है।
+M my father,brother,grandfather,uncle,husband,son,cousin/^he | Please tell me more about him. | ତାଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
+~ * | @person
+& | What kind of person is he? | ସେ କେମିତି ମଣିଷ? | वे कैसे इंसान हैं?
+- He is very honest and funny. | ସେ ବହୁତ ସଚ୍ଚୋଟ ଓ ମଜାଦାର। | वे बहुत ईमानदार और मज़ेदार हैं।
+~ * | @person
+M mother tongue/my language | It is beautiful to love one’s own language. | ନିଜ ଭାଷାକୁ ଭଲ ପାଇବା ସୁନ୍ଦର କଥା। | अपनी भाषा से प्यार करना सुंदर बात है।
+M my mother,sister,grandmother,aunt,wife,daughter/^she | Please tell me more about her. | ତାଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
+~ * | @person
+& | What kind of person is she? | ସେ କେମିତି ମଣିଷ? | वे कैसी इंसान हैं?
+- She is very kind and hard-working. | ସେ ବହୁତ ଦୟାଳୁ ଓ ପରିଶ୍ରମୀ। | वे बहुत दयालु और मेहनती हैं।
+~ * | @person
 M my parents,friends,brothers,sisters,grandparents,children,neighbours,neighbors | Please tell me more about them. | ସେମାନଙ୍କ ବିଷୟରେ ଆଉ କିଛି କୁହ। | उनके बारे में और बताओ।
+~ * | @told
 M my teacher | A good teacher is a great gift. What is your teacher like? | ଭଲ ଶିକ୍ଷକ ଏକ ବଡ଼ ଉପହାର। ତୁମ ଶିକ୍ଷକ କେମିତି? | अच्छा शिक्षक बड़ा उपहार है। तुम्हारे शिक्षक कैसे हैं?
 - He is strict, but he explains well. | ସେ କଡ଼ା, କିନ୍ତୁ ଭଲ ବୁଝାନ୍ତି। | वे सख़्त हैं, पर अच्छा समझाते हैं।
+~ * | A teacher like that helps you to learn. | ଏପରି ଶିକ୍ଷକ ଶିଖିବାରେ ସାହାଯ୍ୟ କରନ୍ତି। | ऐसे शिक्षक सीखने में मदद करते हैं।
 M cricket,football,kabaddi,hockey,badminton,volleyball,chess,carrom,sports,game,games | Oh, games! I like to hear about that. | ଓ, ଖେଳ! ଏହା ଶୁଣିବାକୁ ମୋତେ ଭଲ ଲାଗେ। | ओह, खेल! इसके बारे में सुनना मुझे अच्छा लगता है। | games
 M film,films,movie,movies,cinema,serial,television,tv | Films! I like good stories. | ଫିଲ୍ମ! ମୋତେ ଭଲ ଗପ ଭଲ ଲାଗେ। | फ़िल्में! मुझे अच्छी कहानियाँ पसंद हैं। | films
 M song,songs,music,singing,dance,dancing,singer | Music makes the heart light. | ସଙ୍ଗୀତ ମନକୁ ହାଲୁକା କରେ। | संगीत मन को हल्का कर देता है। | free
@@ -283,13 +430,16 @@ M book,books,novel,library,story,stories,newspaper | Books are good friends. | �
 M exam,exams,test,tests,ssc,osssc,ossc,opsc,upsc,railway,syllabus,vacancy,result,marks | Exams! Then you need a good plan. | ପରୀକ୍ଷା! ତେବେ ଭଲ ଯୋଜନା ଦରକାର। | परीक्षा! तब तो अच्छी योजना चाहिए। | exam
 M temple,god,pray,prayer,church,mosque | Such places are quiet and peaceful. Do you go there often? | ଏପରି ସ୍ଥାନ ଶାନ୍ତ। ତୁମେ ସେଠାକୁ ବାରମ୍ବାର ଯାଅ କି? | ऐसी जगहें शांत होती हैं। क्या तुम वहाँ अक्सर जाते हो?
 - I go there every Monday. | ମୁଁ ପ୍ରତି ସୋମବାର ସେଠାକୁ ଯାଏ। | मैं हर सोमवार वहाँ जाता हूँ।
-M festival,puja,diwali,deepavali,holi,durga,dussehra,eid,christmas,ganesh,saraswati,rath yatra,car festival | Festivals bring people together. | ପର୍ବ ଲୋକଙ୍କୁ ଏକାଠି କରେ। | त्योहार लोगों को मिलाते हैं। | festival
-M rain,raining,rainy,weather,sunny,summer,winter,storm,cyclone,very hot,very cold | Yes, the weather changes our mood. | ହଁ, ପାଗ ଆମ ମନକୁ ବଦଳାଇଦିଏ। | हाँ, मौसम हमारा मन बदल देता है। | weather
+~ ^no/not | Once in a while is good, too. | ବେଳେବେଳେ ଯିବା ବି ଭଲ। | कभी-कभी जाना भी अच्छा है।
+~ * | It is good to have a quiet place. | ଗୋଟିଏ ଶାନ୍ତ ସ୍ଥାନ ଥିବା ଭଲ। | एक शांत जगह होना अच्छा है।
+M festival,puja,diwali,deepavali,holi,durga,dussehra,eid,christmas,ganesh,saraswati/rath yatra/car festival | Festivals bring people together. | ପର୍ବ ଲୋକଙ୍କୁ ଏକାଠି କରେ। | त्योहार लोगों को मिलाते हैं। | festival
+M rain,raining,rainy,weather,sunny,summer,winter,storm,cyclone/very hot,cold,warm | Yes, the weather changes our mood. | ହଁ, ପାଗ ଆମ ମନକୁ ବଦଳାଇଦିଏ। | हाँ, मौसम हमारा मन बदल देता है। | weather
 M farm,field,fields,crop,crops,paddy,garden,vegetables | It is beautiful when plants grow. | ଗଛଲତା ବଢ଼ିଲେ ବହୁତ ସୁନ୍ଦର ଲାଗେ। | पौधों का बढ़ना बहुत सुंदर लगता है। | place
 M sea,beach,river,mountain,mountains,hill,hills,forest,waterfall,lake | Nature is the best place to rest. | ପ୍ରକୃତି ବିଶ୍ରାମ ପାଇଁ ସବୁଠାରୁ ଭଲ ସ୍ଥାନ। | प्रकृति आराम के लिए सबसे अच्छी जगह है। | travel
 M dog,cat,cow,goat,bird,birds,animal,animals,parrot,elephant | Animals are good friends. | ପଶୁପକ୍ଷୀ ଭଲ ସାଙ୍ଗ। | जानवर अच्छे दोस्त होते हैं।
 M computer,laptop | A computer is very useful. What do you do with it? | କମ୍ପ୍ୟୁଟର ବହୁତ କାମରେ ଆସେ। ତୁମେ ସେଥିରେ କ’ଣ କର? | कंप्यूटर बहुत काम का है। तुम उस पर क्या करते हो?
 - I learn typing and watch lessons. | ମୁଁ ଟାଇପିଂ ଶିଖେ ଓ ପାଠ ଦେଖେ। | मैं टाइपिंग सीखता हूँ और पाठ देखता हूँ।
+~ * | Very good! That is useful for every job. | ବହୁତ ଭଲ! ଏହା ପ୍ରତ୍ୟେକ କାମରେ ଦରକାରୀ। | बहुत अच्छा! यह हर काम में उपयोगी है।
 M mobile,phone,internet,youtube,facebook,instagram,whatsapp,reels,video,videos | The phone is always with us! | ଫୋନ୍ ସବୁବେଳେ ଆମ ସହ! | फ़ोन हमेशा हमारे साथ रहता है! | phone
 M money,rich,salary | Money is useful, but it is not everything. | ଟଙ୍କା ଦରକାରୀ, କିନ୍ତୁ ଏହା ସବୁକିଛି ନୁହେଁ। | पैसा काम का है, पर वही सब कुछ नहीं है। | opinion
 M job,work,office,shop,business,company,factory | Work is a big part of life. | କାମ ଜୀବନର ଏକ ବଡ଼ ଅଂଶ। | काम जीवन का बड़ा हिस्सा है। | work
@@ -303,26 +453,27 @@ M family,parents,mother,father,brother,sister,home | The family is the first sch
 M village,town,city | Every place has its own charm. | ପ୍ରତ୍ୟେକ ସ୍ଥାନର ନିଜର ଆକର୍ଷଣ ଅଛି। | हर जगह की अपनी ख़ूबी होती है। | place
 
 # ---------- signs for the program ----------
-S care | kill myself/want to die/wish to die/end my life/end my own life/suicide/do not want to live/not want to live/no reason to live/hurt myself/harm myself/tired of life,living/better if i die,died/want to finish my life
+S care | kill myself/want to die/wish to die/want death/end my life/end my own life/end it all/suicide/not want to live$/not want to live any more,anymore,longer/not want to be alive/no reason to live/hurt,harm,cut myself/tired of life,living$/better if i die,died/want to finish my life/life is not worth
+S harm | beat,beats,beating,hit,hits,slap,slaps,slapped,kicked,kicks me/beaten,slapped by/harass~/abuse,abuses,abused,abusing me/i was,am abused/rape~/molest~/blackmail~/threatens,threatened,threatening me/touched,touches,touching me !story,film,song,book,words,heart/domestic violence/stalks,stalking me
 S rude | fuck~/bitch/bastard/asshole/shit/sex/sexy/nude/porn/shut up/you are * stupid,idiot,mad,useless,foolish,fool/you idiot,fool
-S bye | ^bye/^goodbye/^good bye/^good night/see you/^ok bye/^okay bye/i have,need to go$/i have,need to go now/i must go$/i am going now/i want to stop/^stop$/let us stop/end the talk/talk to you later/that is all for today/bye$/bye bye
-S repeat | say it,that again/please repeat/repeat it,that,please/^repeat/^pardon/once more/^come again/what did you say/i did not,can not,could not hear/^again please/^again$
-S slow | slowly/slow down/too fast/slower
-S help | i do,did,can,could not understand/not understand * you,question,this/what should,can,shall i say,answer,write/do not know what to say,write,answer/how can,should,do i answer/how to answer/^help$/^help me$/^please help me$/tell me the answer/can not answer/can not speak english/do not know english/give me an example/^what$/meaning of this,it$/what do you mean
+S bye | ^bye/^goodbye/^good bye/^good night/^see you/ok,okay see you/see you tomorrow,soon,later,again/^ok,okay bye/i have,need to go$/i have,need to go now/i must go$/i must go now/i am going now/i want to stop$/^stop$/let us stop$/end the talk/talk to you later/that is all for today/bye$/bye bye
+S repeat | say,tell it,that,this? again/^please,can,could * say * again/^again$/one more time/please repeat/repeat it,that,please/^repeat/^pardon/once more/^come again/what did you say/i did not,can not,could not hear/^again please/^again$
+S slow | speak,talk,say,tell,go * slowly,slow,slower/^slowly/^slow$/slow down/you are * too fast/^too fast/please slowly !^i,my,we,he,she,they
+S help | i do,did,can,could not understand$/i do,did,can,could not understand you,it,this,that,your,the question,what,anything/not understand * you,question,this/what should,can,shall i say,answer,write/do not know what to say,write,answer/how can,should,do i answer/how to answer/^help$/^help me$/^please help me$/tell me the answer/can not answer/can not speak english/do not know english/give me an example/^what$/meaning of this,it$/what do you mean
 S next | change the topic/another,other,different,new topic/something else/next question,topic/^next$/^skip/not want to * talk,answer,say,tell/do not ask/this is boring/ask * another/some other question
-S ask | ^ask me$/ask me * question,questions,anything,something$/^please ask/^start$/^begin$/^go on$/^continue$/let us talk$/talk to,with me$/let us start,begin,continue
+S ask | ^ask me$/ask me * question,questions,anything,something$/^please ask/^start$/^begin$/^go on$/^continue$/let us talk$/^talk to,with me$/please talk to,with me/i want to talk to,with you$/i want to talk$/let us start,begin,continue
 S wait | ^wait/^one minute,second,moment/^just a minute,second,moment/^hold on/let me think
 S name | do you know me/what is my name/remember me,my name/know my name/who am i
-S joke | joke,jokes/make me laugh/something funny
-S story | story to me/me * story/^story$/hear,want,know * story
+S joke | tell,say,hear,know,want,give,another,one * joke,jokes !my,he,she,friend,friends/^joke,jokes/^a joke/make me laugh/something funny
+S story | story to me/tell me * story/^story$/^a story$/hear,listen,another,know * story !my,his,her,about
 S time | what is the time/what time is it/tell me the time/what is * time now
 S date | what day is/which day is/what is the date/what is today/what date is/what is the day/today s date
 S hello | ^hello/^hi$/^hi _$/^hi there/^hey/^good morning,afternoon,evening/^namaste/^namaskar
 S thanks | ^thank you/^thanks/^many thanks/^ok,okay thank,thanks/^thank u
 S sorry | ^sorry/^i am sorry$/^i am very sorry$/excuse me
-S meet | nice,happy,glad,good to meet,see,talk
+S meet | nice,happy,glad,good,pleasure to meet,see,know you/^nice to meet/nice talking to,with you/nice,good to talk to,with you
 S kind | you are * good,nice,great,kind,beautiful,smart,intelligent,clever,helpful,sweet,best,cute,wonderful,amazing/you speak * well/i like you/i love this/your voice
-S and | ^and you$/^what about you$/^how about you$/^and yours$/^what about yours$/^you$/^and what about you$
+S and | ^and you$/^what about you$/^how about you$/^and yours$/^what about yours$/^you$/^and what,how about you$/^and what about yours$
 L hi | Hello! | ନମସ୍କାର! | नमस्ते!
 L welcome | You are welcome! | ସ୍ୱାଗତ! | आपका स्वागत है!
 L fine | No problem at all. | କିଛି କଥା ନାହିଁ। | कोई बात नहीं।
@@ -331,6 +482,7 @@ L kind | Thank you! You are very kind. | ଧନ୍ୟବାଦ! ତୁମେ ବ
 L waits | Take your time. I am waiting. | ତୁମ ସମୟ ନିଅ। ମୁଁ ଅପେକ୍ଷା କରୁଛି। | आराम से सोचो। मैं इंतज़ार कर रह[ा/ी] हूँ।
 L about | All right! Let us talk about it. | ଠିକ୍ ଅଛି! ଚାଲ, ସେ ବିଷୟରେ କଥା ହେବା। | ठीक है! चलो, इसके बारे में बात करते हैं।
 L tell | That is a nice topic. What do you want to tell me about it? | ଏହା ଭଲ ବିଷୟ। ଏ ବିଷୟରେ ମୋତେ କ’ଣ କହିବାକୁ ଚାହଁ? | यह अच्छा विषय है। इसके बारे में मुझे क्या बताना चाहते हो?
+~ * | That was interesting. Thank you for telling me. | ଏହା ମଜାଦାର ଥିଲା। କହିଥିବାରୁ ଧନ୍ୟବାଦ। | यह दिलचस्प था। बताने के लिए धन्यवाद।
 L enough | We have talked about everything that I know! Shall we begin again? | ମୁଁ ଯାହା ଜାଣେ ସେ ସବୁ ବିଷୟରେ ଆମେ କଥା ହେଲୁ! ପୁଣି ଆରମ୍ଭ କରିବା କି? | जितना मैं जानत[ा/ी] हूँ, हमने उस सब पर बात कर ली! फिर से शुरू करें?
 
 # ---------- places ----------
@@ -364,9 +516,11 @@ T hello | Getting to know each other | ପରିଚୟ | परिचय
 - | I am a student. | ମୁଁ ଜଣେ ଛାତ୍ର। | मैं एक छात्र हूँ।
 - | I work in a shop. | ମୁଁ ଗୋଟିଏ ଦୋକାନରେ କାମ କରେ। | मैं एक दुकान में काम करता हूँ।
 - | I am preparing for an exam. | ମୁଁ ଗୋଟିଏ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଛି। | मैं एक परीक्षा की तैयारी कर रहा हूँ।
+= ssc,osssc,ossc,opsc,upsc,railway,bank,banking,police,je,ae,gate,neet,junior | You have a clear goal. I like that! | ତୁମର ଲକ୍ଷ୍ୟ ସ୍ପଷ୍ଟ। ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | तुम्हारा लक्ष्य साफ़ है। मुझे यह अच्छा लगा! | exam 1
 = exam,exams,preparing,prepare,preparation,competitive,aspirant | You have a clear goal. I like that! | ତୁମର ଲକ୍ଷ୍ୟ ସ୍ପଷ୍ଟ। ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | तुम्हारा लक्ष्य साफ़ है। मुझे यह अच्छा लगा! | exam
 = both | Both at the same time? You are very strong! | ଦୁଇଟିଯାକ ଏକାଥରେ? ତୁମେ ବହୁତ ସାହସୀ! | दोनों एक साथ? तुम बहुत मज़बूत हो! | day
 = study,student,studying,college,school,class,diploma,degree,iti,reading | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता। | study
+= work,job in,at,as,for/am a,an * teacher,farmer,engineer,driver,nurse,clerk,tailor,carpenter,electrician,mechanic,shopkeeper | Work teaches us many things. | କାମ ଆମକୁ ଅନେକ କିଛି ଶିଖାଏ। | काम हमें बहुत कुछ सिखाता है। | work 1
 = work,job,shop,teacher,farmer,engineer,driver,business,office,company | Work teaches us many things. | କାମ ଆମକୁ ଅନେକ କିଛି ଶିଖାଏ। | काम हमें बहुत कुछ सिखाता है। | work
 = no/nothing/not/home,housewife | Every day is a new chance. | ପ୍ରତିଦିନ ଏକ ନୂଆ ସୁଯୋଗ। | हर दिन एक नया मौका है। | day
 
@@ -375,6 +529,8 @@ T study | Studies | ପାଠପଢ଼ା | पढ़ाई
 ? | What are you studying now? | ତୁମେ ଏବେ କ’ଣ ପଢ଼ୁଛ? | तुम अभी क्या पढ़ रहे हो?
 - | I am studying in class twelve. | ମୁଁ ଦ୍ୱାଦଶ ଶ୍ରେଣୀରେ ପଢ଼ୁଛି। | मैं बारहवीं कक्षा में पढ़ रहा हूँ।
 - | I am doing a diploma in engineering. | ମୁଁ ଇଞ୍ଜିନିୟରିଂରେ ଡିପ୍ଲୋମା କରୁଛି। | मैं इंजीनियरिंग में डिप्लोमा कर रहा हूँ।
+= class,school,college,plus,tenth,twelfth,degree,ba,bsc,bcom | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता।
+= nothing/not/no | That is all right. Learning never ends. | ଠିକ୍ ଅଛି। ଶିଖିବା କେବେ ସରେ ନାହିଁ। | ठीक है। सीखना कभी ख़त्म नहीं होता।
 = engineering,diploma,tech,btech,iti,mechanical,civil,electrical,polytechnic | Engineers build the world! That is a good choice. | ଇଞ୍ଜିନିୟରମାନେ ଦୁନିଆ ଗଢ଼ନ୍ତି! ଏହା ଭଲ ପସନ୍ଦ। | इंजीनियर दुनिया बनाते हैं! यह अच्छा चुनाव है।
 = finished,completed,passed,graduate,graduated,graduation | Well done! That was a long way. | ସାବାସ୍! ଏହା ଲମ୍ବା ବାଟ ଥିଲା। | शाबाश! यह लंबा रास्ता था।
 ? | Which subject do you like most? | କେଉଁ ବିଷୟ ତୁମକୁ ସବୁଠାରୁ ଭଲ ଲାଗେ? | तुम्हें कौन सा विषय सबसे ज़्यादा पसंद है?
@@ -442,13 +598,17 @@ T work | Work | କାମ | काम
 = * | That sounds like useful work. | ଏହା ଦରକାରୀ କାମ ପରି ଲାଗୁଛି। | यह काम का काम लगता है।
 ? | What time does your work start? | ତୁମ କାମ କେତେବେଳେ ଆରମ୍ଭ ହୁଏ? | तुम्हारा काम कितने बजे शुरू होता है?
 - | It starts at nine in the morning. | ସକାଳ ନଅଟାରେ ଆରମ୍ଭ ହୁଏ। | सुबह नौ बजे शुरू होता है।
+= * | A fixed time is good for the day. | ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟ ଦିନ ପାଇଁ ଭଲ। | तय समय दिन के लिए अच्छा होता है।
 ? | What do you like about your work? | ତୁମ କାମର କେଉଁ କଥା ତୁମକୁ ଭଲ ଲାଗେ? | तुम्हें अपने काम में क्या अच्छा लगता है?
 - | I like the people there. | ସେଠାକାର ଲୋକ ମୋତେ ଭଲ ଲାଗନ୍ତି। | मुझे वहाँ के लोग अच्छे लगते हैं।
 = money,salary,pay | Yes, money is important, too. | ହଁ, ଟଙ୍କା ମଧ୍ୟ ଜରୁରୀ। | हाँ, पैसा भी ज़रूरी है।
 = nothing/not | I understand. Maybe you will find better work soon. | ବୁଝିପାରୁଛି। ହୁଏତ ଶୀଘ୍ର ଭଲ କାମ ମିଳିବ। | समझत[ा/ी] हूँ। शायद जल्दी बेहतर काम मिले।
+= people,colleagues,colleague,friends,team,staff,boss,children,students | Good people make every job easier. | ଭଲ ଲୋକ ପ୍ରତ୍ୟେକ କାମକୁ ସହଜ କରନ୍ତି। | अच्छे लोग हर काम को आसान बना देते हैं।
+= * | That makes the work easier. | ଏହା କାମକୁ ସହଜ କରେ। | इससे काम आसान हो जाता है।
 ? | What is difficult in your work? | ତୁମ କାମରେ କ’ଣ କଷ୍ଟ? | तुम्हारे काम में क्या मुश्किल है?
 - | I have to stand for many hours. | ମୋତେ ଅନେକ ଘଣ୍ଟା ଠିଆ ହେବାକୁ ପଡ଼େ। | मुझे कई घंटे खड़ा रहना पड़ता है।
 = nothing/no | Lucky you! | ତୁମେ ଭାଗ୍ୟବାନ! | तुम भाग्यशाली हो!
+= * | That is not easy. I respect your hard work. | ଏହା ସହଜ ନୁହେଁ। ମୁଁ ତୁମ ପରିଶ୍ରମକୁ ସମ୍ମାନ କରେ। | यह आसान नहीं है। मैं तुम्हारी मेहनत का सम्मान करत[ा/ी] हूँ।
 
 T dream | My dream | ମୋ ସ୍ୱପ୍ନ | मेरा सपना
 + | My dream is that you speak English without fear. | ମୋର ସ୍ୱପ୍ନ, ତୁମେ ବିନା ଡରରେ ଇଂରାଜୀ କୁହ। | मेरा सपना है कि तुम बिना डर के अंग्रेज़ी बोलो।
@@ -491,6 +651,8 @@ T family | Family | ପରିବାର | परिवार
 - | No, I am the only child. | ନା, ମୁଁ ଏକୁଟିଆ ସନ୍ତାନ। | नहीं, मैं इकलौती संतान हूँ।
 = ^no/only child/do not have/no brother,sister | Then you get all the sweets alone! | ତେବେ ସବୁ ମିଠା ତୁମକୁ ଏକା ମିଳେ! | तब तो सारी मिठाई तुम्हें अकेले मिलती है!
 = * | It is nice not to be alone. Do you sometimes fight with each other? | ଏକା ନ ରହିବା ଭଲ। ତୁମେ କେବେ କେବେ ଝଗଡ଼ା କର କି? | अकेले न होना अच्छा है। क्या तुम कभी-कभी आपस में झगड़ते हो?
+~ ^no/not/never | That is nice. You are good friends. | ଭଲ କଥା। ତୁମେ ଭଲ ସାଙ୍ଗ। | अच्छी बात है। तुम अच्छे दोस्त हो।
+~ * | That happens in every family! | ଏହା ପ୍ରତ୍ୟେକ ପରିବାରରେ ହୁଏ! | यह हर परिवार में होता है!
 ? | Who do you talk to most at home? | ଘରେ ସବୁଠାରୁ ବେଶି କାହା ସହ କଥା ହୁଅ? | घर में सबसे ज़्यादा किससे बात करते हो?
 - | I talk to my mother most. | ମୁଁ ମା ସହ ସବୁଠାରୁ ବେଶି କଥା ହୁଏ। | मैं माँ से सबसे ज़्यादा बात करता हूँ।
 = mother,mom,mummy | Mothers always have time to listen. | ମା ପାଖରେ ସବୁବେଳେ ଶୁଣିବାକୁ ସମୟ ଥାଏ। | माँ के पास हमेशा सुनने का समय होता है।
@@ -511,6 +673,7 @@ T day | My day | ମୋ ଦିନ | मेरा दिन
 = phone,mobile,whatsapp,facebook | Try to look at your phone a little later! | ଫୋନ୍‌କୁ ଟିକିଏ ପରେ ଦେଖିବାକୁ ଚେଷ୍ଟା କର! | फ़ोन को थोड़ा बाद में देखने की कोशिश करो!
 = pray,prayer,god,temple,meditate,meditation | That is a peaceful way to start the day. | ଦିନ ଆରମ୍ଭର ଏହା ଶାନ୍ତ ଉପାୟ। | दिन शुरू करने का यह शांत तरीका है।
 = walk,exercise,run,running,yoga | Excellent! Your body says thank you. | ବହୁତ ବଢ଼ିଆ! ତୁମ ଶରୀର ଧନ୍ୟବାଦ କହୁଛି। | बहुत बढ़िया! तुम्हारा शरीर धन्यवाद कहता है।
+= * | That is a good start to the day. | ଏହା ଦିନର ଭଲ ଆରମ୍ଭ। | यह दिन की अच्छी शुरुआत है।
 ? | What do you eat in the morning? | ସକାଳେ କ’ଣ ଖାଅ? | सुबह क्या खाते हो?
 - | I eat bread and a banana. | ମୁଁ ପାଉଁରୁଟି ଓ କଦଳୀ ଖାଏ। | मैं ब्रेड और केला खाता हूँ।
 - | I only drink tea. | ମୁଁ କେବଳ ଚା ପିଏ। | मैं सिर्फ़ चाय पीता हूँ।
@@ -518,13 +681,15 @@ T day | My day | ମୋ ଦିନ | मेरा दिन
 = * | That gives you energy for the day. | ଏହା ତୁମକୁ ଦିନସାରା ଶକ୍ତି ଦିଏ। | यह तुम्हें दिन भर के लिए ताक़त देता है।
 ? | What do you do in the evening? | ସନ୍ଧ୍ୟାରେ କ’ଣ କର? | शाम को क्या करते हो?
 - | I study, and then I watch television. | ମୁଁ ପଢ଼େ, ତା’ପରେ ଟେଲିଭିଜନ୍ ଦେଖେ। | मैं पढ़ता हूँ, फिर टीवी देखता हूँ।
+= study,read,learn,practise,prepare | You use your evening well! | ତୁମେ ସନ୍ଧ୍ୟାକୁ ଭଲରେ ବ୍ୟବହାର କର! | तुम शाम का अच्छा उपयोग करते हो!
+= * | That sounds like a good evening. | ଏହା ଭଲ ସନ୍ଧ୍ୟା ପରି ଲାଗୁଛି। | यह अच्छी शाम लगती है।
 ? | When do you go to bed? | ତୁମେ କେତେବେଳେ ଶୁଅ? | तुम कब सोते हो?
 - | I go to bed at eleven o’clock. | ମୁଁ ଏଗାରଟାରେ ଶୁଏ। | मैं ग्यारह बजे सोता हूँ।
 = twelve,one,two,three,late,midnight | That is late! Your body needs seven hours of sleep. | ଏହା ବହୁତ ବିଳମ୍ବ! ତୁମ ଶରୀରକୁ ସାତ ଘଣ୍ଟା ନିଦ ଦରକାର। | यह देर है! तुम्हारे शरीर को सात घंटे की नींद चाहिए।
 = eight,nine,ten,eleven,early | Good. Who sleeps well, learns well. | ଭଲ। ଯିଏ ଭଲ ଶୁଏ, ସିଏ ଭଲ ଶିଖେ। | अच्छा। जो अच्छा सोता है, वह अच्छा सीखता है।
 
 T yesterday | Yesterday | ଗତକାଲି | कल की बातें
-+ | Yesterday I talked with many students. | ଗତକାଲି ମୁଁ ଅନେକ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସହ କଥା ହେଲି। | कल मैंने बहुत से छात्रों से बात की।
++ | I do not remember yesterday. For me every day is new! | ମୋର ଗତକାଲି ମନେ ନାହିଁ। ମୋ ପାଇଁ ପ୍ରତିଦିନ ନୂଆ! | मुझे कल की याद नहीं रहती। मेरे लिए हर दिन नया है!
 ? | What did you do yesterday? | ଗତକାଲି ତୁମେ କ’ଣ କଲ? | कल तुमने क्या किया?
 - | I went to the market with my mother. | ମୁଁ ମା ସହ ବଜାରକୁ ଗଲି। | मैं माँ के साथ बाज़ार गया।
 - | I stayed at home and studied. | ମୁଁ ଘରେ ରହି ପଢ଼ିଲି। | मैं घर पर रहा और पढ़ाई की।
@@ -537,6 +702,7 @@ T yesterday | Yesterday | ଗତକାଲି | कल की बातें
 - | No, I did not meet anyone. | ନା, ମୁଁ କାହାକୁ ଭେଟିଲି ନାହିଁ। | नहीं, मैं किसी से नहीं मिला।
 = ^no/not/nobody | Maybe you will meet one today. | ହୁଏତ ଆଜି ଭେଟିବ। | शायद आज मिलोगे।
 = * | That is nice. What did you talk about? | ଭଲ କଥା। କ’ଣ କଥା ହେଲ? | अच्छी बात है। क्या बातें कीं?
+~ * | It is good to talk with each other. | ପରସ୍ପର ସହ କଥା ହେବା ଭଲ। | एक-दूसरे से बात करना अच्छा है।
 ? | Was yesterday a good day for you? | ଗତକାଲି ତୁମ ପାଇଁ ଭଲ ଦିନ ଥିଲା କି? | क्या कल तुम्हारे लिए अच्छा दिन था?
 - | Yes, it was a good day. | ହଁ, ଏହା ଭଲ ଦିନ ଥିଲା। | हाँ, वह अच्छा दिन था।
 - | No, I was very busy. | ନା, ମୁଁ ବହୁତ ବ୍ୟସ୍ତ ଥିଲି। | नहीं, मैं बहुत व्यस्त था।
@@ -590,12 +756,15 @@ T free | Free time | ଖାଲି ସମୟ | खाली समय
 = no free/not have/never free | Everybody needs a little free time. Take ten minutes for yourself! | ସମସ୍ତଙ୍କୁ ଟିକିଏ ଖାଲି ସମୟ ଦରକାର। ନିଜ ପାଇଁ ଦଶ ମିନିଟ୍ ନିଅ! | हर किसी को थोड़ा खाली समय चाहिए। अपने लिए दस मिनट निकालो!
 = * | That is a nice hobby! How often do you do it? | ଏହା ଭଲ ସଉକ! କେତେ ଥର କର? | यह अच्छा शौक़ है! कितनी बार करते हो?
 - | I do it almost every day. | ମୁଁ ପ୍ରାୟ ପ୍ରତିଦିନ କରେ। | मैं लगभग हर दिन करता हूँ।
+~ every,daily,always,often,all | Then you must be good at it! | ତେବେ ତୁମେ ଏଥିରେ ଭଲ ହୋଇଥିବ! | तब तो तुम इसमें अच्छे होगे!
+~ * | It is good to have time for that. | ସେଥିପାଇଁ ସମୟ ଥିବା ଭଲ। | इसके लिए समय होना अच्छा है।
 ? | Do you like to read books? | ତୁମକୁ ବହି ପଢ଼ିବା ଭଲ ଲାଗେ କି? | क्या तुम्हें किताबें पढ़ना पसंद है?
 - | Yes, I like to read stories. | ହଁ, ମୋତେ ଗପ ପଢ଼ିବା ଭଲ ଲାଗେ। | हाँ, मुझे कहानियाँ पढ़ना पसंद है।
 - | No, I like to watch videos. | ନା, ମୋତେ ଭିଡିଓ ଦେଖିବା ଭଲ ଲାଗେ। | नहीं, मुझे वीडियो देखना पसंद है।
 = ^no/not | Try a short story in English one day. You will like it. | ଦିନେ ଇଂରାଜୀରେ ଗୋଟିଏ ଛୋଟ ଗପ ପଢ଼। ଭଲ ଲାଗିବ। | किसी दिन अंग्रेज़ी में एक छोटी कहानी पढ़ो। अच्छी लगेगी।
 = * | Books are good friends. What did you read last? | ବହି ଭଲ ସାଙ୍ଗ। ଶେଷରେ କ’ଣ ପଢ଼ିଲ? | किताबें अच्छी दोस्त होती हैं। पिछली बार क्या पढ़ा?
 - | I read a story about a brave girl. | ମୁଁ ଜଣେ ସାହସୀ ଝିଅ ବିଷୟରେ ଗପ ପଢ଼ିଲି। | मैंने एक बहादुर लड़की की कहानी पढ़ी।
+~ * | That sounds interesting! | ଶୁଣି ମଜାଦାର ଲାଗୁଛି! | सुनने में दिलचस्प है!
 ? | What kind of music do you like? | ତୁମକୁ କେଉଁ ପ୍ରକାର ଗୀତ ଭଲ ଲାଗେ? | तुम्हें किस तरह का संगीत पसंद है?
 - | I like old Odia songs. | ମୋତେ ପୁରୁଣା ଓଡ଼ିଆ ଗୀତ ଭଲ ଲାଗେ। | मुझे पुराने ओड़िया गीत पसंद हैं।
 = odia,sambalpuri,old,sad,slow,classical,bhajan | Such songs go straight to the heart. | ଏପରି ଗୀତ ସିଧା ହୃଦୟକୁ ଛୁଏଁ। | ऐसे गीत सीधे दिल को छूते हैं।
@@ -638,6 +807,7 @@ T films | Films | ଫିଲ୍ମ | फ़िल्में
 = no/not/none | No problem. There are so many films in the world! | କିଛି କଥା ନାହିଁ। ଦୁନିଆରେ ଏତେ ଫିଲ୍ମ ଅଛି! | कोई बात नहीं। दुनिया में इतनी सारी फ़िल्में हैं!
 = * | I have heard of it! What is the story about? | ମୁଁ ଏହା ବିଷୟରେ ଶୁଣିଛି! ଗପଟି କ’ଣ ବିଷୟରେ? | मैंने इसके बारे में सुना है! कहानी किस बारे में है?
 - | It is about two sisters who become wrestlers. | ଏହା କୁସ୍ତିଯୋଦ୍ଧା ହୋଇଥିବା ଦୁଇ ଭଉଣୀଙ୍କ ବିଷୟରେ। | यह दो बहनों के बारे में है, जो पहलवान बनती हैं।
+~ * | I would like to see that film! | ମୁଁ ସେହି ଫିଲ୍ମ ଦେଖିବାକୁ ଚାହେଁ! | मैं वह फ़िल्म देखना चाहूँग[ा/ी]!
 ? | Do you watch films in English, too? | ତୁମେ ଇଂରାଜୀ ଫିଲ୍ମ ବି ଦେଖ କି? | क्या तुम अंग्रेज़ी फ़िल्में भी देखते हो?
 - | Yes, with English words on the screen. | ହଁ, ପରଦାରେ ଇଂରାଜୀ ଲେଖା ସହ। | हाँ, स्क्रीन पर अंग्रेज़ी शब्दों के साथ।
 - | No, I do not understand them. | ନା, ମୁଁ ତାହା ବୁଝେ ନାହିଁ। | नहीं, मैं उन्हें नहीं समझता।
@@ -688,6 +858,7 @@ T travel | Travel | ଭ୍ରମଣ | यात्रा
 = ^no/not/never | Go there one day. The sea is wonderful! | ଦିନେ ଯାଅ। ସମୁଦ୍ର ବହୁତ ସୁନ୍ଦର! | किसी दिन जाओ। समुद्र बहुत सुंदर है!
 = * | Nice! What did you like most there? | ବଢ଼ିଆ! ସେଠାରେ ସବୁଠାରୁ କ’ଣ ଭଲ ଲାଗିଲା? | बढ़िया! वहाँ सबसे अच्छा क्या लगा?
 - | I liked the sea and the temple. | ମୋତେ ସମୁଦ୍ର ଓ ମନ୍ଦିର ଭଲ ଲାଗିଲା। | मुझे समुद्र और मंदिर अच्छे लगे।
+~ * | That is beautiful. I hope you can go again! | ବହୁତ ସୁନ୍ଦର। ଆଶା କରେ ପୁଣି ଯିବ! | बहुत सुंदर। उम्मीद है फिर जाओगे!
 ? | Which place do you want to visit? | ତୁମେ କେଉଁ ସ୍ଥାନ ବୁଲିବାକୁ ଚାହଁ? | तुम कौन सी जगह घूमना चाहते हो?
 - | I want to visit Delhi. | ମୁଁ ଦିଲ୍ଲୀ ବୁଲିବାକୁ ଚାହେଁ। | मैं दिल्ली घूमना चाहता हूँ।
 = * | I hope you will go there one day! | ଆଶା କରେ ଦିନେ ସେଠାକୁ ଯିବ! | उम्मीद है किसी दिन तुम वहाँ जाओगे!
@@ -827,6 +998,7 @@ T child | When I was a child | ପିଲାଦିନ | बचपन
 = * | We never forget a good teacher. | ଭଲ ଶିକ୍ଷକଙ୍କୁ ଆମେ କେବେ ଭୁଲୁ ନାହିଁ। | अच्छे शिक्षक को हम कभी नहीं भूलते।
 ? | What is your best memory from school? | ସ୍କୁଲର ସବୁଠାରୁ ଭଲ ସ୍ମୃତି କ’ଣ? | स्कूल की सबसे अच्छी याद कौन सी है?
 - | I won a prize in a race. | ମୁଁ ଦୌଡ଼ରେ ପୁରସ୍କାର ଜିତିଥିଲି। | मैंने दौड़ में इनाम जीता था।
+= won,win,prize,first,medal,passed,trophy | What a nice memory! Keep it in your heart. | କେତେ ସୁନ୍ଦର ସ୍ମୃତି! ମନରେ ରଖ। | कितनी प्यारी याद! इसे दिल में रखना।
 = * | What a nice memory! Keep it in your heart. | କେତେ ସୁନ୍ଦର ସ୍ମୃତି! ମନରେ ରଖ। | कितनी प्यारी याद! इसे दिल में रखना।
 ? | What did you want to become when you were small? | ଛୋଟ ଥିଲାବେଳେ ତୁମେ କ’ଣ ହେବାକୁ ଚାହୁଁଥିଲ? | छोटे थे तब तुम क्या बनना चाहते थे?
 - | I wanted to become a pilot. | ମୁଁ ପାଇଲଟ୍ ହେବାକୁ ଚାହୁଁଥିଲି। | मैं पायलट बनना चाहता था।

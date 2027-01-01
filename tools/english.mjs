@@ -84,7 +84,36 @@ function talk() {
   return S;
 }
 
-const levels = Array.from({ length: LEVELS }, (_, i) => level(i + 1)), scenes = talk();
+// The open talk, free.txt: what every line means is told at the top of that file.
+// { L: lines by name, S: [sign, words], Q and M: [words, [answer, ...], topic], P: [words, answer], T: topics, hard: [how many of M are grave, how many are events and feelings] }. An answer is { l: [line, ...], i: [what the learner could say] }.
+function free() {
+  const F = { L: {}, S: [], Q: [], M: [], P: [], T: [], hard: [] }, file = 'tools/english/free.txt', made = new Set(), named = []; let list = null, last = null, topic = null, q = null;
+  const line = p => { check(p.length === 3 && !OR.test(p[0]) && !HI.test(p[0]) && OR.test(p[1]) && !HI.test(p[1]) && HI.test(p[2]) && !OR.test(p[2]), `a line is English | Odia | Hindi: ${p.join(' | ').slice(0, 60)}`); for (const x of p) check(/[.?!।:]\}?$/.test(x), `no mark at the end: ${x}`); return p; };
+  // A question at the end stands alone, so that it can be left out. "Please tell me more." is a question, too.
+  const parts = p => { const cut = p.map(x => /^(.*[.!?।:]\}?)\s+([^.!?।]+[?.।!])$/.exec(x)); if (!cut[0] || !/\?$|^Please tell me/.test(cut[0][2])) return [line(p)]; check(cut.every(Boolean), `the question at the end is not in all languages: ${p[0]}`); return cut.every(Boolean) ? [line(cut.map(x => x[1])), line(cut.map(x => x[2]))] : []; };
+  const answer = p => ({ l: p[0][0] === '@' ? (named.push([where, p[0].slice(1)]), [p[0]]) : parts(p) }), words = w => { check(w && !/[A-Z.?;:]|\d/.test(w.replace(/[a-z_]\?(?=[\s/,$]|$)/g, '')), `words: ${w}`); return w; };
+  fs.readFileSync(at(file), 'utf8').split('\n').forEach((text, i) => {
+    if (!text.trim() || text[0] === '#') return; where = `${file}:${i + 1}`; const k = text[0], p = text.slice(2).split('|').map(nfc); if (p[0] === '') p.shift(); check(k === '!' || text[1] === ' ', 'a line starts with its sign and a space');
+    if (k === 'L') { list = F.L[p[0]] ||= []; list.push(last = answer(p.slice(1))); }
+    else if (k === 'Q' || k === 'M') { check(!made.has(k + p[0]), `twice: ${p[0]}`); made.add(k + p[0]); list = [last = answer(p[1][0] === '@' ? p.slice(1) : p.slice(1, 4))]; F[k].push([words(p[0]), list, ...(p[4] ? [p[4]] : [])]); }
+    else if (k === '&') list.push(last = answer(p));
+    else if (k === '>') last.l.push(line(p));
+    else if (k === '!') F.hard.push(F.M.length);
+    else if (k === 'S') F.S.push([p[0], words(p[1])]);
+    else if (k === 'P') { last = answer(p.slice(1)); list = [last]; F.P.push([words(p[0]), last]); }
+    else if (k === 'T') { check(p.length === 4, 'a topic has an id and a name'); topic = { id: p[0], n: p.slice(1), q: [] }; F.T.push(topic); }
+    else if (k === '+') topic.me = line(p);
+    else if (k === '?') { q = { q: line(p), i: [], r: [] }; check(/\?$/.test(p[0]), 'a question ends with ?'); topic.q.push(q); last = q; }
+    else if (k === '=') { last = answer(p[1][0] === '@' ? p.slice(1) : p.slice(1, 4)); list = [last]; q.r.push([words(p[0]), last, ...(p[4] ? [p[4]] : [])]); }
+    else if (k === '-') (last.i ||= []).push(line(p));
+    else if (k === '~') { check(last !== q && /\?$|^Please tell me/.test(last.l?.at(-1)[0] || ''), 'a reaction stands behind a question'); (last.r ||= []).push([words(p[0]), answer(p[1][0] === '@' ? p.slice(1) : p.slice(1, 4))]); }
+    else check(false, `unknown sign ${k}`);
+  });
+  for (const [w, id] of named) { where = w; check(F.L[id], `no line @${id}`); } where = file; check(F.hard.length === 2, 'there are two lines with !'); const ids = new Set(F.T.map(t => t.id)); for (const r of [...F.Q, ...F.M, ...F.T.flatMap(t => t.q.flatMap(x => x.r))]) check(!r[2] || ids.has(r[2].split(' ')[0]), `no topic ${r[2]}`);
+  for (const t of F.T) check(t.me && t.q.length >= 3 && t.q.every(x => x.i.length), `the topic ${t.id} is not complete`); return F;
+}
+
+const levels = Array.from({ length: LEVELS }, (_, i) => level(i + 1)), scenes = talk(), open = free();
 where = 'course'; const ids = levels.flatMap(l => l.lessons.map(x => x.id)); check(new Set(ids).size === ids.length, 'a lesson id is there twice');
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
 
@@ -92,6 +121,7 @@ const write = (f, o) => { fs.mkdirSync(path.dirname(at(f)), { recursive: true })
 const short = l => ({ id: l.id, en: l.en, or: l.or, hi: l.hi, ...(l.w.length ? { w: l.w.length } : {}) });
 write('content/english/index.json', { levels: levels.map(l => ({ n: l.n, en: l.en, or: l.or, hi: l.hi, ao: l.ao, ah: l.ah, tone: TONES[l.n - 1], lessons: l.lessons.map(short) })), talk: scenes.map(({ l, ...s }) => ({ ...s, turns: l.length / 2 })) });
 write('content/english/talk.json', scenes);
+write('content/english/free.json', open);
 const slim = q => [q.q, q.o, q.a, q.or, q.hi, ...(q.fixed ? [1] : [])];
 for (const l of levels) write(`content/english/level-${l.n}.json`, { n: l.n, lessons: l.lessons.map(({ near, k, ...x }) => ({ ...x, ...(k ? { k } : {}), ...(near.length ? { near } : {}), q: x.q.map(slim) })) });
 
