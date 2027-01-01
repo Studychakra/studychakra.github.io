@@ -38,3 +38,13 @@ Test scripts for the browser are in `tools/drafts/tests/` (they expect to lie ne
 - English course, Heat Transfer tests (`heat-transfer-practice-1`, `heat-expected-1` to `-4`), new Mech Study password.
 - 840 questions checked, `industrial-practice-1`, five open English tests, new password of the Owner desk.
 - In the mock tests the topic "Expected questions" of any subject gets a folder of its own at the top (`assets/js/folders.js`): give its tests this topic and add the topic to the group in `content/catalog.json`.
+
+# RRB JE CBT 1 (another session, branch `claude/eloquent-heisenberg-umwb6n`)
+
+Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owner's Mech Study folder), find the exact pattern, and make expected questions for CBT 1 on the same pattern: Mathematics, Reasoning, General awareness and General science as separate sections, maths topics mixed. Full mocks as well. **No yes for going live yet.**
+
+- Pattern (100 questions, 90 minutes, +1, −1/3) in every shift: Mathematics 30, Reasoning 25, General awareness 15, General science 30.
+- The real questions are private. Only new questions go into this repository.
+- Plan: group `rrb-je-cbt1` in the section `mechanical`; 6 full mocks and 5 sets for each section. Source and generator in `tools/rrb-je/`.
+
+Next step: write `tools/rrb-je/maths.py`, `reasoning.py`, then science and general awareness as text, build, check in the browser, ask the owner before `main`.
