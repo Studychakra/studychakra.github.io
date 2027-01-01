@@ -57,6 +57,7 @@
 .en-three { list-style: none; display: flex; gap: 22px; padding: 0; margin: 6px 0 } .en-three li { display: grid; justify-items: center; gap: 4px; font-weight: 650 } .en-three .star { width: 46px; height: 46px }
 .confetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 50 } .confetti i { position: absolute; top: -20px; width: 10px; height: 14px; animation: fall var(--t) var(--d) cubic-bezier(.3, .2, .7, 1) forwards } @keyframes fall { to { transform: translate(var(--x), 105vh) rotate(var(--r)) } }
 
+.en-more > summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; color: var(--blue); font-weight: 650 } .en-more > summary::after { content: ""; width: 9px; height: 9px; margin: -4px 0 0 12px; border: solid; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg) } .en-more[open] > summary::after { transform: rotate(225deg); margin-top: 6px } .en-more > .setup { padding-top: 14px }
 .en-won { display: flex; flex-wrap: wrap; gap: 18px 24px; align-items: center } .en-won > div:last-child { flex: 1 1 240px } .en-won p { margin: 4px 0 14px } .en-won .en-big { width: 104px; height: 104px } .en-won .lamp { width: 64px; height: 64px }
 
 /* Talking */

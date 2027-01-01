@@ -16,6 +16,8 @@ export async function gate(c, t) {
 }
 export const start = t => `<p class="en-note" lang="${lang}" style="margin:0">${T.tStart(t.course, levels.length)}</p>`;
 
+export const more = ways => `<details class="en-more"><summary lang="${lang}">${T.tMore}</summary><div class="setup">${ways}</div></details>`;
+
 // "topics" holds the counts of the result page: { lesson title: { n, r } }
 export function outcome(t, r, topics) {
   const n = t.course, v = levels[n - 1], need = Math.ceil(t.count * C.PASS / 100), again = `<a class="btn line" href="english.html">${T.course}</a>`;

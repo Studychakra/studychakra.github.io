@@ -33,7 +33,7 @@ function paintDoors(c) {
   }).join('');
 }
 function paintNew(c) {
-  const all = [...c.materials.map(x => ({ x, k: 'm' })), ...c.tests.map(x => ({ x, k: 't' }))].sort((a, b) => (b.x.added || '').localeCompare(a.x.added || '') || (b.x.seq || 0) - (a.x.seq || 0));
+  const own = x => c.sec[x.section]?.page, all = [...c.materials.filter(x => !own(x)).map(x => ({ x, k: 'm' })), ...c.tests.filter(x => !own(x)).map(x => ({ x, k: 't' }))].sort((a, b) => (b.x.added || '').localeCompare(a.x.added || '') || (b.x.seq || 0) - (a.x.seq || 0));
   $('#new').innerHTML = all.slice(0, 6).map(({ x, k }) => k === 'm' ? materialItem(c, x) : testItem(c, x)).join('') || '<li class="empty"><b>Nothing has been added yet</b>New notes and tests will appear here first.</li>';
   if (s.lastVisit && s.lastVisit < t) { const n = all.filter(a => a.x.added > s.lastVisit).length; if (n) { $('#since').hidden = false; $('#since').textContent = `${plural(n, 'item')} added since your last visit on ${fmtDate(s.lastVisit)}.`; } }
   if (s.seen !== t) { s.lastVisit = s.seen || t; s.seen = t; store.save(); }

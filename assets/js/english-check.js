@@ -260,6 +260,8 @@ const HELP = set('do does did will would can could shall should may might must l
 const LEAD = set('that because if when while so then as since although though what where why how before after until unless whether think know say said hope believe sure and but or than today tomorrow yesterday now');
 const START = (s, i) => i === 0 || LEAD.has(s[i - 1]), w3 = s => !s.slice(3).some(x => /^(is|are|was|were|do|does|did)$/.test(x));
 WHY.be0x = WHY.ask;
+// A danda right after an English word looks like the letter l, so a space that does not break keeps them apart
+for (const k in WHY) WHY[k] = WHY[k].map(x => x.replace(/([A-Za-z0-9])।/g, '$1\u00a0।'));
 
 const compiled = RULES.map(([p, out, why, when]) => ({ first: p[0] === '^', part: p[0] === '~', last: p.endsWith(' $'), slots: p.replace(/^[\^~]/, '').replace(/ \$$/, '').split(' ').map(x => { const opt = x.endsWith('?'), all = x.replace(/\?$/, '').split('|'), cls = all.filter(a => a[0] === ':').map(a => CLASS[a.slice(1)]), lit = new Set(all.filter(a => a[0] !== ':')); return { opt, ok: w => lit.has(w) || cls.some(f => f(w)) }; }), out, why, when, p }));
 for (const r of compiled) for (const x of r.slots) if (!x.ok) throw new Error(r.p);

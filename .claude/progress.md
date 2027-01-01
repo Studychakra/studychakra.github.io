@@ -22,10 +22,13 @@ Done and saved on the work branch:
 - Text: `tools/english/level-1.txt` ... `level-6.txt` (77 lessons) and `talk.txt` (12 talks), spelling checked against word lists. `node tools/english.mjs` checks the text and writes `content/english/*.json`, `content/tests/english-level-N.json` and the catalog entries; `node tools/english.mjs pdf` prints `content/pdf/english-level-N.pdf` (needs `FONT_CSS`, see the top of the file).
 - Page: `english.html`, `assets/css/english.css`, `assets/js/english*.js` (core = levels and questions, tense = tense machine, check = finds mistakes, say = voice and microphone, ui = frame and texts, talk, tools). One lesson was gone through in the browser from start to end.
 
+- Level tests (`assets/js/english-test.js`, `test.js`), front page card, menu, footers, search, practice, progress, folders, offline list, site map and privacy line are connected.
+- Books: `content/pdf/english-level-1.pdf` ... `-6.pdf` (132 pages). The level test is not in the book on purpose, so nobody can copy its answers from there. The answer key was compared with the course by a script.
+
 ## Next step
-1. Test the talk (call and chat), tense machine, My sentence, revision, certificate; look at Hindi, dark mode and desktop.
-2. Change `test.js` (lock and result of level tests), `home.js`, `section.js`, `practice.js`, `progress.js`, `folders.js`, `core.js` (search), `admin.js`, `sw.js`, `sitemap.xml`, about page, footers.
-3. Print the PDFs, run all the tests, then ask the owner for the yes to go live. The catalog already points to `english.html`, so the course goes live as one piece.
+1. Run all browser tests again (course, level tests, old tests with the new counts 498 / 572 / 24), search, offline use, the Owner desk, large text sizes.
+2. Spelling of the texts in `english-ui.js` and of the reasons in `english-check.js`.
+3. Ask the owner for the yes to go live. The catalog already points to `english.html`, so the course goes live as one piece.
 
 Waiting for the owner's yes to go live (`main`): the Heat Transfer tests and the new Mech Study password.
 After going live: if students were let in to Mech Study with Google, the owner opens Mech Study once and presses "Give them the key" in the Students tab.
