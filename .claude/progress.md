@@ -1,11 +1,11 @@
 # Progress
 
-Last update: 1 January 2027, 21:25 (India). The owner said: make everything I told you live (this is the yes for all points below).
+Last update: 1 January 2027, 21:50 (India). Everything that the owner asked for is done and live.
 
-## Order of work now
-A. Students cannot delete their scores any more: **done and live** (`2f473b7`). The owner published `tools/firestore.rules` version 4 in Firebase (checked: `documents/rules/4` answers 404).
-B. Choose the exam after the login: **done and live** (`e0a6966`). Each section of the catalog without a `page` is one choice (`exam`, `examFor` are its texts). Code: `fields`, `field`, `mine`, `chooseField` in `core.js`. The older browser tests need `prefs.field: 'all'` in the saved state.
-C. English course, points 2 to 4 below.
+## Done and live on 1 January 2027
+A. Students cannot delete their scores. The owner published `tools/firestore.rules` version 4 (checked: `documents/rules/4` answers 404).
+B. Choose the exam after the login. Each section of the catalog without a `page` is one choice (`exam`, `examFor` are its texts). Code: `fields`, `field`, `mine`, `chooseField` in `core.js`.
+C. English course: recorded voices, translator, "My sentence" checker, open talk (`8496e02`).
 
 ## Asked on 1 January 2027: English course (zero to advanced)
 The owner gave the yes for going live for all work on the English course (also the Heat Transfer tests and the new Mech Study password) and said that no further question is needed for this work.
@@ -23,15 +23,12 @@ Asked later the same day:
 4. Whatever the learner types (Hindi, Odia, off-topic) comes out in English, and a choice of Indian, British and American English.
 
 ## Next step
-Live on `main` (`096f043`): voices, translator and the new "My sentence" checker.
+Nothing is unfinished. Only if the owner asks:
+- Real AI in the open talk: the owner must first switch on Firebase AI Logic (Gemini) in the Firebase console. Google allows it for users of 18 and older only, and the free limits are shared by all students. Nothing is built for it yet.
+- A recorded-like woman's voice for freely typed text needs a small voice model from huggingface.co, which this environment cannot reach. Today the phone's own voice reads typed text.
 
-1. **Open talk ("like an AI")**: written and tested on the work branch, not live yet. Text `tools/english/free.txt` (`node tools/english.mjs` makes `content/english/free.json`), engine `assets/js/english-partner.js`, screen `assets/js/english-free.js`, call and keyboard `assets/js/english-phone.js`. Tests: `tools/drafts/tests/open.cjs`, tools in `tools/drafts/talk/`.
-   Left: the recordings of its lines. `node tools/voice/list.mjs`, `node tools/voice/sounds.mjs`, `tools/voice/make.py speak`, then `make.py pack` (46 new packs `free...`, pack `site` changes, all others must stay the same). Then all browser tests, then live (never `tools/drafts/`).
-2. Translator: 700 more Odia words, habits, exams, food, names: **done on the work branch**, goes live together with the open talk.
-3. Real AI: Firebase AI Logic (Gemini) is not switched on in the project, only the owner can do that in the Firebase console. Not built: it cannot be tested before that. Only explain it in the report (18+ rule of Google, shared free limits).
-4. At the end: delete `tools/drafts/`, look at the live site, final report to the owner in simple Hindi: rules for Firebase to paste, translator (17 MB once), choice of the exam, "Erase my progress", reminder about the Mech Study password.
-
-Test scripts for the browser are in `tools/drafts/tests/` (they expect to lie next to each other in a scratch folder; paths are at the top of each file). Sentences for the checker: `own.mjs`, `alarms.mjs`, `marks.mjs`, `check.mjs` there.
+How to change the open talk: text `tools/english/free.txt`, then `node tools/english.mjs`; engine `assets/js/english-partner.js`, screen `assets/js/english-free.js`, call `assets/js/english-phone.js`. New spoken lines need recordings: `tools/voice/list.mjs`, `sounds.mjs`, `make.py speak`, `make.py pack`.
+The browser tests and test sentences were in `tools/drafts/` of the work branch, see commit `eb96963`.
 
 ## Live already (1 January 2027)
 - English course, Heat Transfer tests (`heat-transfer-practice-1`, `heat-expected-1` to `-4`), new Mech Study password.

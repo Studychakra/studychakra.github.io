@@ -1,2 +1,0 @@
-import fs from 'fs'; import { roman, isRoman } from '/home/user/studychakra.github.io/assets/js/english-roman.js';
-const d = JSON.parse(fs.readFileSync('pieces.json')), R = roman(d.hi), en = new Set(d.en.slice(0, 6000)), L = fs.readFileSync(process.argv[2], 'utf8').split('\n').filter(Boolean); console.error('not seen as Hindi:', L.filter(x => !isRoman(x))); fs.writeFileSync('ro.out', L.map(x => R(x, en) + '।').join('\n'));

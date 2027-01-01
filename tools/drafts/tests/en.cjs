@@ -1,5 +1,0 @@
-// what the learner writes in Hindi or Odia, in English, with the code of the website: node en.cjs file | node en.cjs "sentence" ...
-const { chromium } = require('playwright'), serve = require('./serve.cjs'), fs = require('fs'), a = process.argv.slice(2), list = a.length === 1 && fs.existsSync(a[0]) ? fs.readFileSync(a[0], 'utf8').split('\n').map(x => x.trim()).filter(x => x && x[0] !== '#') : a;
-(async () => { const s = await serve('/home/user/studychakra.github.io'), b = await chromium.launch(), p = await (await b.newContext({ serviceWorkers: 'block' })).newPage(); await p.route(/fonts\./, r => r.abort()); await p.goto(s.url + 'tests.html');
-  const r = await p.evaluate(async list => { const X = await import('/assets/js/english-translate.js'); await X.fetchModel(); const out = []; for (const t of list) { const x = await X.translate(t); out.push([x.from, t, x.hindi || '', x.en]); } return out; }, list);
-  r.forEach(x => console.log(x[0], '|', x[1], x[0][0] === 'o' ? `| ${x[2]}` : '', '=>', x[3])); await b.close(); s.close(); })();

@@ -1,1 +1,0 @@
-import fs from 'node:fs'; const K = await import('/home/user/studychakra.github.io/assets/js/english-check.js?' + Date.now()); for (const l of fs.readFileSync(process.argv[2], 'utf8').split('\n').filter(Boolean)) { const r = K.check(l, true); console.log('-', l, '\n  =>', r.fixed, '\n    ', r.found.map(f => `${f.from} > ${f.to}`).join(' ; ')); }

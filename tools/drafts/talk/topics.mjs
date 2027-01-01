@@ -1,4 +1,0 @@
-// every topic with its own sample answers: does the partner answer them sensibly?
-import fs from 'node:fs'; const R = '/home/user/studychakra.github.io/', P = await import(`${R}assets/js/english-partner.js?${Date.now()}`); const raw = fs.readFileSync(`${R}content/english/free.json`, 'utf8'), only = process.argv.slice(2);
-for (const t of JSON.parse(raw).T) { if (only.length && !only.includes(t.id)) continue; console.log(`== ${t.id}`);
-  t.q.forEach((q, i) => q.i.forEach(s => { const d = JSON.parse(raw), p = P.partner(d, { past: { name: 'Ravi', n: 1 }, rest: () => .1 }); p.start(); d.T.forEach(x => x.q.forEach((y, k) => { if (x.id === t.id && k !== i) y.skip = 1; })); const T = d.T.find(x => x.id === t.id); const keep = T.q[i]; T.q = [keep, ...T.q.filter(x => x !== keep)]; p.choose(t.id); const r = p.answer(s[0]); console.log(`  ${q.q[0]} — ${s[0]} => ${r.l.map(x => P.shown(x[0], 'Ravi')).join(' | ')}`); })); }
