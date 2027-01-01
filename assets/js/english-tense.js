@@ -24,10 +24,10 @@ const AM = ['ଛି', 'ଛୁ', 'ଛ', 'ଛି', 'ଛି', 'ଛନ୍ତି'], N
 const HOON = ['हूँ', 'हैं', 'हो', 'है', 'है', 'हैं'], THA = ['था', 'थे', 'थे', 'था', 'थी', 'थे'], HOGA = ['हूँगा', 'होंगे', 'होगे', 'होगा', 'होगी', 'होंगे'], RAHA = ['रहा', 'रहे', 'रहे', 'रहा', 'रही', 'रहे'], TA = ['ता', 'ते', 'ते', 'ता', 'ती', 'ते'], GAYA = ['गया', 'गए', 'गए', 'गया', 'गई', 'गए'], CHUKA = ['चुका', 'चुके', 'चुके', 'चुका', 'चुकी', 'चुके'];
 const join = (...x) => x.filter(Boolean).join(' ');
 
-// i subject 0-5, v verb, t past, present or future, a 0-3 for simple, continuous, perfect, perfect continuous, k '+', '-' or '?'
-export function make(i, v, t, a, k) {
+// i subject 0-5, v verb, t past, present or future, a 0-3 for simple, continuous, perfect, perfect continuous, k '+', '-' or '?'. "bare" leaves out the word of time.
+export function make(i, v, t, a, k, bare) {
   const V = VERBS[v], [v1, vs, v2, v3, ing] = V.v, one = i === 3 || i === 4, he = one, no = k === '-';
-  const dur = V.time || ['two hours', 'ଦୁଇ ଘଣ୍ଟା', 'दो घंटे'], when = a === 3 ? [`for ${dur[0]}`, t === 'present' ? `${dur[1]} ହେଲା` : `${dur[1]} ଧରି`, `${dur[2]} से`] : WHEN[t][a];
+  const dur = V.time || ['two hours', 'ଦୁଇ ଘଣ୍ଟା', 'दो घंटे'], when = a === 3 ? [`for ${dur[0]}`, t === 'present' ? `${dur[1]} ହେଲା` : `${dur[1]} ଧରି`, `${dur[2]} से`] : bare ? ['', '', ''] : WHEN[t][a];
   // English
   const be = t === 'past' ? (i === 0 || he ? 'was' : 'were') : i === 0 ? 'am' : he ? 'is' : 'are', hv = t === 'past' ? 'had' : he ? 'has' : 'have';
   let help, main;

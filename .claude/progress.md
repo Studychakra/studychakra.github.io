@@ -15,15 +15,17 @@ Heat Transfer tests for AE and JE exams, at the level of previous-year questions
 ## Asked on 1 January 2027, in progress: English course (zero to advanced)
 For Odia-medium students who make many tense mistakes. Explained in Odia, with a Hindi button. Everything in one system on the website: lessons, PDF, questions, listening, speaking (pronunciation), a talk like a voice call, translation, vocabulary, all grammar (verbs, noun, clause, sentence arrangement, idioms ...).
 - The owner wants levels: the next level opens only when the one before is completed, and it must be fun (stars, small games).
-- Plan: page `english.html` + `assets/js/english.js`. The lesson text is in `tools/english/level-1.txt` ... `level-6.txt`; `tools/english.mjs` makes from it `content/english/*.json`, a level test for each level in `content/tests/` and a PDF for each level in `content/pdf/`.
-- No open AI chat (needs a paid service and a server; the owner was told). Talk = role play on fixed topics.
+- The level test of a level opens when all its lessons are done; the next level opens when that test is passed with 60%. On the owner's device everything is open.
+- No open AI chat (needs a paid service and a server; the owner was told). Talk = role play on fixed topics, as a call or as a chat.
 
-Done: the text of all 6 levels (71 lessons, 420 words) is written; the spelling and the facts are not checked yet.
+Done and saved on the work branch:
+- Text: `tools/english/level-1.txt` ... `level-6.txt` (77 lessons) and `talk.txt` (12 talks), spelling checked against word lists. `node tools/english.mjs` checks the text and writes `content/english/*.json`, `content/tests/english-level-N.json` and the catalog entries; `node tools/english.mjs pdf` prints `content/pdf/english-level-N.pdf` (needs `FONT_CSS`, see the top of the file).
+- Page: `english.html`, `assets/css/english.css`, `assets/js/english*.js` (core = levels and questions, tense = tense machine, check = finds mistakes, say = voice and microphone, ui = frame and texts, talk, tools). One lesson was gone through in the browser from start to end.
 
 ## Next step
-1. Spell check and re-read the six text files, add level-test questions (`t` lines) and the talk scenes.
-2. Write `tools/english.mjs`, the page, the PDFs and the tests; add the section to `content/catalog.json`, home page, search, `sw.js`, `sitemap.xml`.
-3. Test in the browser, then ask the owner for the yes to go live.
+1. Test the talk (call and chat), tense machine, My sentence, revision, certificate; look at Hindi, dark mode and desktop.
+2. Change `test.js` (lock and result of level tests), `home.js`, `section.js`, `practice.js`, `progress.js`, `folders.js`, `core.js` (search), `admin.js`, `sw.js`, `sitemap.xml`, about page, footers.
+3. Print the PDFs, run all the tests, then ask the owner for the yes to go live. The catalog already points to `english.html`, so the course goes live as one piece.
 
 Waiting for the owner's yes to go live (`main`): the Heat Transfer tests and the new Mech Study password.
 After going live: if students were let in to Mech Study with Google, the owner opens Mech Study once and presses "Give them the key" in the Students tab.

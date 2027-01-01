@@ -86,7 +86,13 @@ export function toggleMark(kind, id) {
 }
 
 // ---- attempts ----
-export function addAttempt(a) { const s = state(); s.attempts.push(a); if (s.attempts.length > 300) s.attempts.splice(0, s.attempts.length - 300); }
+export function addAttempt(a) {
+  const s = state(); s.attempts.push(a); if (s.attempts.length > 300) s.attempts.splice(0, s.attempts.length - 300);
+  const n = /^english-level-(\d+)$/.exec(a.id || '')?.[1]; if (n && a.max > 0) { const t = english().tests; t[n] = Math.max(t[n] || 0, Math.round(a.score / a.max * 100)); }
+}
+
+// ---- the English course: language, stars of every lesson, best result in per cent of every level test, questions to repeat, talks ----
+export function english() { const o = state().english ||= {}, d = { lang: 'or', stars: {}, tests: {}, miss: [], talk: {} }; for (const k in d) o[k] ??= d[k]; return o; }
 
 // ---- a test in progress (kept apart because it is written often) ----
 const RUN = 'studychakra.run';

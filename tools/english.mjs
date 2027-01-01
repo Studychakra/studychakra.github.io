@@ -93,6 +93,17 @@ write('content/english/talk.json', scenes);
 const slim = q => [q.q, q.o, q.a, q.or, q.hi, ...(q.fixed ? [1] : [])];
 for (const l of levels) write(`content/english/level-${l.n}.json`, { n: l.n, lessons: l.lessons.map(({ near, k, ...x }) => ({ ...x, ...(k ? { k } : {}), ...(near.length ? { near } : {}), q: x.q.map(slim) })) });
 
+// A small dictionary for the page "My sentence": every sentence and word of the course with its meaning. TABLES names the tables that hold words: lesson, columns with English, column with the meaning.
+const TABLES = { people: [[0], 1], 'my-your': [[1], 2], 'there-is': [[0], 1], verbs: [[0, 2, 3, 4], 1], 'me-him': [[1], 2], 'can-must': [[0], 1], questions: [[0], 1], prepositions: [[0], 1], joining: [[0], 1] };
+const dict = { s: {}, w: {} }, learn = (o, k, v) => { k = k.toLowerCase().replace(/’/g, "'").replace(/[.?!,]/g, '').trim(); if (k && !o[k]) o[k] = v; };
+for (const l of levels) for (const x of l.lessons) {
+  for (const e of x.e) learn(dict.s, e[0], [e[1], e[2]]);
+  for (const w of x.w) learn(dict.w, w[0], [w[1], w[2]]);
+  if (TABLES[x.id]) for (const r of x.t[0].r) for (const c of TABLES[x.id][0]) if (typeof r[c] === 'string' && Array.isArray(r[TABLES[x.id][1]])) for (const w of r[c].split(',')) learn(dict.w, w, r[TABLES[x.id][1]]);
+}
+for (const s of scenes) s.l.forEach((t, i) => learn(dict.s, i % 2 ? t[0][0] : t[0], [t[1], t[2]]));
+write('content/english/words.json', dict);
+
 // The level tests are ordinary tests of the website, so their scores reach the Owner desk. Every place A to D is right equally often.
 function rng(seed) { let h = 2166136261; for (const ch of seed) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return () => { h += 0x6D2B79F5; let t = h; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const mix = (a, r) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
