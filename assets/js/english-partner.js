@@ -139,7 +139,7 @@ export function partner(data, { past = {}, rest = Math.random, now = () => new D
     if (about && !VOID.test(about)) return stop(offer('tell'));
     if (sign(w) === 'ask') return stop(line('sure'), wait?.key && backs < 1 ? again() : ask('', false));
     const n = sum(en); if (n) return l([n]);
-    const asking = QUESTION.test(s) || /\?$/.test(en) && !/^ (?:yes|no|i) /.test(s), m = rule(data.Q, w); if (m && (asking || !reaction(w, false))) { const a = open(pick(`Q ${m[0]}`, m[1])); if (!asks(a.l)) return l(a.l); loose(a.l.at(-1), a.i, a.r); return stop(a.l); }
+    const asking = QUESTION.test(s) && !(/^ which /.test(s) && !/\?$/.test(en)) || /\?$/.test(en) && !/^ (?:yes|no|i) /.test(s), m = rule(data.Q, w); if (m && (asking || !reaction(w, false))) { const a = open(pick(`Q ${m[0]}`, m[1])); if (!asks(a.l)) return l(a.l); loose(a.l.at(-1), a.i, a.r); return stop(a.l); }
     if (asking) { const a = offer('unknown'); return asks(a) ? stop(a) : l(a); }
     return null;
   }

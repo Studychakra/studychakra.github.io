@@ -522,10 +522,11 @@ T hello | Getting to know each other | ପରିଚୟ | परिचय
 - | I am a student. | ମୁଁ ଜଣେ ଛାତ୍ର। | मैं एक छात्र हूँ।
 - | I work in a shop. | ମୁଁ ଗୋଟିଏ ଦୋକାନରେ କାମ କରେ। | मैं एक दुकान में काम करता हूँ।
 - | I am preparing for an exam. | ମୁଁ ଗୋଟିଏ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତ ହେଉଛି। | मैं एक परीक्षा की तैयारी कर रहा हूँ।
+= looking,searching for/unemployed/jobless/no job/not * job | I understand. Every day is a new chance. Never give up! | ମୁଁ ବୁଝିପାରୁଛି। ପ୍ରତିଦିନ ଏକ ନୂଆ ସୁଯୋଗ। କେବେ ହାର ମାନ ନାହିଁ! | मैं समझत[ा/ी] हूँ। हर दिन एक नया मौका है। कभी हार मत मानो! | exam
 = ssc,osssc,ossc,opsc,upsc,railway,bank,banking,police,je,ae,gate,neet,junior | You have a clear goal. I like that! | ତୁମର ଲକ୍ଷ୍ୟ ସ୍ପଷ୍ଟ। ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | तुम्हारा लक्ष्य साफ़ है। मुझे यह अच्छा लगा! | exam 1
 = exam,exams,preparing,prepare,preparation,competitive,aspirant | You have a clear goal. I like that! | ତୁମର ଲକ୍ଷ୍ୟ ସ୍ପଷ୍ଟ। ମୋତେ ଏହା ଭଲ ଲାଗିଲା! | तुम्हारा लक्ष्य साफ़ है। मुझे यह अच्छा लगा! | exam
 = both | Both at the same time? You are very strong! | ଦୁଇଟିଯାକ ଏକାଥରେ? ତୁମେ ବହୁତ ସାହସୀ! | दोनों एक साथ? तुम बहुत मज़बूत हो! | day
-= study,student,studying,college,school,class,diploma,degree,iti,reading | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता। | study
+= study,student,studying,college,school,class,diploma,degree,iti,reading/doing b,ba,bsc,bcom,ma,msc,btech,mba,bca,plus | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता। | study
 = work,job in,at,as,for/am a,an * teacher,farmer,engineer,driver,nurse,clerk,tailor,carpenter,electrician,mechanic,shopkeeper | Work teaches us many things. | କାମ ଆମକୁ ଅନେକ କିଛି ଶିଖାଏ। | काम हमें बहुत कुछ सिखाता है। | work 1
 = work,job,shop,teacher,farmer,engineer,driver,business,office,company | Work teaches us many things. | କାମ ଆମକୁ ଅନେକ କିଛି ଶିଖାଏ। | काम हमें बहुत कुछ सिखाता है। | work
 = no/nothing/not/home,housewife | Every day is a new chance. | ପ୍ରତିଦିନ ଏକ ନୂଆ ସୁଯୋଗ। | हर दिन एक नया मौका है। | day
@@ -535,9 +536,9 @@ T study | Studies | ପାଠପଢ଼ା | पढ़ाई
 ? | What are you studying now? | ତୁମେ ଏବେ କ’ଣ ପଢ଼ୁଛ? | तुम अभी क्या पढ़ रहे हो?
 - | I am studying in class twelve. | ମୁଁ ଦ୍ୱାଦଶ ଶ୍ରେଣୀରେ ପଢ଼ୁଛି। | मैं बारहवीं कक्षा में पढ़ रहा हूँ।
 - | I am doing a diploma in engineering. | ମୁଁ ଇଞ୍ଜିନିୟରିଂରେ ଡିପ୍ଲୋମା କରୁଛି। | मैं इंजीनियरिंग में डिप्लोमा कर रहा हूँ।
-= class,school,college,plus,tenth,twelfth,degree,ba,bsc,bcom | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता।
-= nothing/not/no | That is all right. Learning never ends. | ଠିକ୍ ଅଛି। ଶିଖିବା କେବେ ସରେ ନାହିଁ। | ठीक है। सीखना कभी ख़त्म नहीं होता।
 = engineering,diploma,tech,btech,iti,mechanical,civil,electrical,polytechnic | Engineers build the world! That is a good choice. | ଇଞ୍ଜିନିୟରମାନେ ଦୁନିଆ ଗଢ଼ନ୍ତି! ଏହା ଭଲ ପସନ୍ଦ। | इंजीनियर दुनिया बनाते हैं! यह अच्छा चुनाव है।
+= class,school,college,plus,tenth,twelfth,degree,ba,bsc,bcom,b,bca,ma,msc,mba,matric/i,we am,are doing,studying,reading | Very good! Learning is never lost. | ବହୁତ ଭଲ! ଶିଖିବା କେବେ ବୃଥା ଯାଏ ନାହିଁ। | बहुत अच्छा! सीखना कभी बेकार नहीं जाता।
+= nothing/not/no | That is all right. Learning never ends. | ଠିକ୍ ଅଛି। ଶିଖିବା କେବେ ସରେ ନାହିଁ। | ठीक है। सीखना कभी ख़त्म नहीं होता।
 = finished,completed,passed,graduate,graduated,graduation | Well done! That was a long way. | ସାବାସ୍! ଏହା ଲମ୍ବା ବାଟ ଥିଲା। | शाबाश! यह लंबा रास्ता था।
 ? | Which subject do you like most? | କେଉଁ ବିଷୟ ତୁମକୁ ସବୁଠାରୁ ଭଲ ଲାଗେ? | तुम्हें कौन सा विषय सबसे ज़्यादा पसंद है?
 - | I like mathematics most. | ମୋତେ ଗଣିତ ସବୁଠାରୁ ଭଲ ଲାଗେ। | मुझे गणित सबसे ज़्यादा पसंद है।
@@ -967,6 +968,7 @@ T english | Learning English | ଇଂରାଜୀ ଶିଖିବା | अंग
 ? | Are you afraid of making mistakes? | ଭୁଲ କରିବାକୁ ତୁମେ ଡର କି? | क्या तुम ग़लती करने से डरते हो?
 - | Yes, a little. | ହଁ, ଟିକିଏ। | हाँ, थोड़ा।
 - | No, I learn from my mistakes. | ନା, ମୁଁ ମୋ ଭୁଲରୁ ଶିଖେ। | नहीं, मैं अपनी ग़लतियों से सीखता हूँ।
+= yes/afraid,scared,fear,nervous,shy,ashamed,laugh !not,no,never | Do not be afraid. Everybody makes mistakes. That is how we learn. | ଡର ନାହିଁ। ସମସ୍ତେ ଭୁଲ କରନ୍ତି। ଆମେ ସେହିପରି ଶିଖୁ। | डरो मत। ग़लती सब करते हैं। हम ऐसे ही सीखते हैं।
 = ^no/not/learn | That is the right way! | ଏହା ହିଁ ଠିକ୍ ବାଟ! | यही सही तरीका है!
 = * | Do not be afraid. Everybody makes mistakes. That is how we learn. | ଡର ନାହିଁ। ସମସ୍ତେ ଭୁଲ କରନ୍ତି। ଆମେ ସେହିପରି ଶିଖୁ। | डरो मत। ग़लती सब करते हैं। हम ऐसे ही सीखते हैं।
 
