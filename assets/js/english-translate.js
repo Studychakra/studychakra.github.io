@@ -1,48 +1,59 @@
-// Turns Hindi into English on the phone itself, with the small models that Mozilla made for Firefox. Nothing that is written here leaves the phone.
-// Engine and models: assets/translate (see the README there). A model is fetched once, after a touch, and then stays on the phone.
-const DIR = 'assets/translate/', STORE = 'models-1', PARTS = ['model.bin.gz', 'lex.bin.gz', 'vocab.spm.gz'];
-export const MODELS = { hi: { dir: 'hi-en', size: 15501784 } };
-export const able = typeof WebAssembly === 'object' && typeof DecompressionStream === 'function' && typeof Worker === 'function' && 'caches' in window;
+// Turns Hindi and Odia, also in English letters, into English on the phone itself, with the small model that Mozilla made for Firefox. Nothing that is written here leaves the phone.
+// Engine and model: assets/translate (see the README there). They are fetched once, after a touch, and then stay on the phone. Odia becomes Hindi first (english-odia.js), because nobody has an Odia model this small.
+import { which, sentences, prepare, polish } from './english-bridge.js';
+import { isRoman, roman } from './english-roman.js';
+const DIR = 'assets/translate/', STORE = 'models-1', FILES = ['bergamot-translator-worker.wasm.gz', 'hi-en/model.bin.gz', 'hi-en/lex.bin.gz', 'hi-en/vocab.spm.gz'].map(f => DIR + f);
+export const SIZE = 17324093, MB = Math.ceil(SIZE / 1e6);
+// The engine needs WebAssembly with its fast instructions: Chrome and Edge since 2021, Safari since 16.4
+const fast = () => { try { return WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 253, 15, 253, 98, 11])); } catch { return false; } };
+export const able = typeof WebAssembly === 'object' && typeof DecompressionStream === 'function' && typeof Worker === 'function' && 'caches' in window && fast();
 
-// The writing tells the language: Hindi, Odia, English, or Hindi in English letters
-export function which(text) {
-  const n = re => (text.match(re) || []).length, hi = n(/[\u0900-\u097f]/g), or = n(/[\u0b00-\u0b7f]/g), en = n(/[a-z]/gi);
-  return !hi && !or && !en ? '' : or >= hi && or * 2 >= en && or ? 'or' : hi * 2 >= en && hi ? 'hi' : 'en';
-}
+// What was written: 'or' Odia, 'hi' Hindi, 'ro' Hindi in English letters, 'en' English, '' nothing
+export const kind = text => { const k = which(text); return k === 'en' && isRoman(text) ? 'ro' : k; };
 
-const files = l => PARTS.map(p => `${DIR}${MODELS[l].dir}/${p}`), kept = async f => (await caches.open(STORE)).match(f);
-// Is the model of this language on the phone already?
-export async function ready(l) { try { return able && !!MODELS[l] && (await Promise.all(files(l).map(kept))).every(Boolean); } catch { return false; } }
+const kept = async f => (await caches.open(STORE)).match(f);
+// Is everything on the phone already?
+export async function ready() { try { return able && (await Promise.all(FILES.map(kept))).every(Boolean); } catch { return false; } }
 // Fetches what is missing. "part" gets a number from 0 to 1.
-export async function fetchModel(l, part = () => { }) {
-  const c = await caches.open(STORE); let done = 0;
-  for (const f of files(l)) {
-    const old = await c.match(f); if (old) { done += (await old.clone().blob()).size; continue; }
-    const r = await fetch(f); if (!r.ok) throw new Error(r.status); const list = [], body = r.body.getReader();
-    for (;;) { const { done: end, value } = await body.read(); if (end) break; list.push(value); done += value.length; part(Math.min(1, done / MODELS[l].size)); }
+export async function fetchModel(part = () => { }) {
+  const c = await caches.open(STORE); let done = 0; const more = n => { done += n; part(Math.min(1, done / SIZE)); };
+  for (const f of FILES) {
+    const old = await c.match(f); if (old) { more((await old.blob()).size); continue; }
+    const r = await fetch(f); if (!r.ok) throw new Error(r.status); const list = [], body = r.body.getReader(); for (;;) { const { done: end, value } = await body.read(); if (end) break; list.push(value); more(value.length); }
     await c.put(f, new Response(new Blob(list)));
   }
   part(1); navigator.storage?.persist?.().catch(() => { });
 }
 
 // ---------- the engine ----------
-let work, n = 0; const wait = new Map(), loaded = {};
-function ask(name, ...args) {
-  if (!work) {
-    work = new Worker(`${DIR}translator-worker.js`);
-    work.onmessage = ({ data: { id, result, error } }) => { const p = wait.get(id); wait.delete(id); error ? p[1](new Error(error.message)) : p[0](result); };
-    work.onerror = () => { wait.forEach(p => p[1](new Error('engine'))); wait.clear(); work.terminate(); work = null; for (const k in loaded) delete loaded[k]; };
-  }
-  return new Promise((ok, no) => { wait.set(++n, [ok, no]); work.postMessage({ id: n, name, args }); });
+let work, n = 0; const wait = new Map();
+function ask(name, args, give = []) {
+  if (!work) { work = new Worker(`${DIR}worker.js`); work.onmessage = ({ data: [id, r, bad] }) => { const p = wait.get(id); wait.delete(id); bad ? p[1](new Error(bad)) : p[0](r); }; work.onerror = () => { wait.forEach(p => p[1](new Error('engine'))); wait.clear(); work.terminate(); work = begun = null; }; }
+  return new Promise((ok, no) => { wait.set(++n, [ok, no]); work.postMessage([n, name, ...args], give); });
 }
 const open = async f => new Response((await kept(f)).body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-let begun; const engine = () => begun ||= ask('initialize', {}).catch(x => { begun = null; throw x; });
-const model = l => loaded[l] ||= (async () => { const [m, lex, voc] = await Promise.all(files(l).map(open)); await engine(); await ask('loadTranslationModel', { from: l, to: 'en' }, { model: m, shortlist: lex, vocabs: [voc] }); })().catch(x => { delete loaded[l]; throw x; });
+// The words of the model, the most frequent first: { hi, en }
+function words(buffer) {
+  const b = new Uint8Array(buffer), td = new TextDecoder(), hi = [], en = []; let i = 0; const num = () => { let v = 0, s = 0, c; do { c = b[i++]; v += (c & 127) * 2 ** s; s += 7; } while (c > 127); return v; };
+  while (i < b.length) {
+    const t = num(), w = t & 7; if (w === 0) { num(); continue; } if (w === 5) { i += 4; continue; } if (w === 1) { i += 8; continue; } const end = num() + i;
+    if (t >> 3 === 1) while (i < end) { const u = num(), x = u & 7; if (x === 2) { const k = num(), s = td.decode(b.subarray(i, i + k)); i += k; if (/^▁[\u0900-\u097f]+$/.test(s)) hi.push(s.slice(1)); else if (/^▁[a-z]+$/.test(s)) en.push(s.slice(1)); } else if (x === 5) i += 4; else num(); }
+    i = end;
+  }
+  return { hi, en };
+}
+let begun, list; const engine = () => begun ||= (async () => {
+  const [wasm, model, lex, vocab] = await Promise.all(FILES.map(open)); list = words(vocab); await ask('start', [wasm], [wasm]); await ask('load', ['hi', model, lex, vocab], [model, lex, vocab]);
+})().catch(x => { begun = null; throw x; });
 // Starts the engine before it is needed
-export const warm = l => ready(l).then(ok => ok && model(l)).catch(() => { });
+export const warm = () => ready().then(ok => ok && engine()).catch(() => { });
+let odia; const bridge = () => odia ||= Promise.all([import('./english-odia.js'), fetch('content/english/odia.txt').then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })]).then(([m, t]) => m.build(t, new Set(list.hi))).catch(x => { odia = null; throw x; });
+let latin;
 
-const sentences = t => t.replace(/\s+/g, ' ').match(/[^।॥.!?]+[।॥.!?]*/g)?.map(s => s.trim()).filter(s => /[^\s।॥.!?]/.test(s)) || [];
-export async function translate(text, l) {
-  const list = sentences(text).map(s => /[।॥.!?]$/.test(s) ? s : `${s}।`); await model(l);
-  const r = await ask('translate', { models: [{ from: l, to: 'en' }], texts: list.map(t => ({ text: t, html: false })) }); return r.map(x => x.target.text.trim()).filter(Boolean).join(' ');
+// { from: the kind of the text, en: the English }
+export async function translate(text) {
+  const from = kind(text); if (!from || from === 'en') return { from, en: text.trim() }; await engine();
+  const asked = sentences(text).map(s => /\?/.test(s)), hindi = from === 'or' ? (await bridge()).hindi(text) : from === 'ro' ? (latin ||= roman(list.hi))(text, new Set(list.en.slice(0, 6000))) : text, all = sentences(hindi).map(s => ({ q: /\?/.test(s), ...prepare(s, from === 'or') })), todo = all.filter(x => !x.en);
+  const out = todo.length ? await ask('translate', ['hi', todo.map(x => x.text)]) : []; todo.forEach((x, i) => { x.en = polish(out[i], x.back, x.q || asked.length === all.length && asked[all.indexOf(x)]); });
+  return { from, hindi, en: all.map(x => x.en).filter(Boolean).join(' ') };
 }
