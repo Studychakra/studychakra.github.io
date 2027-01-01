@@ -1,4 +1,4 @@
-import { $, $$, catalog, store, url, icon, esc, rich, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, markBtn, num, lockBox, typingCard } from './core.js';
+import { $, $$, catalog, store, url, icon, esc, rich, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, markBtn, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup } from './core.js';
 import { wheel, gear } from './wheel.js';
 
 const s = store.state(), t = store.today();
@@ -7,12 +7,12 @@ let shown = -1;
 function paintWheel() { const n = lit(); if (n === shown) return; shown = n; const el = $('#spin .turn'); if (el) el.innerHTML = wheel(n); }
 
 function paintToday(c) {
-  const d = s.daily[t], st = store.streak(), track = c.sec[s.prefs.track] ? s.prefs.track : 'mix';
-  const tracks = [['mix', 'Mixed'], ...c.sections.filter(x => c.tests.some(q => q.section === x.id && q.daily !== false && !q.lock)).map(x => [x.id, x.short || x.name])];
+  const d = s.daily[t], st = store.streak(), track = c.field?.id || (c.sec[s.prefs.track] ? s.prefs.track : 'mix');
+  const tracks = c.field ? [] : [['mix', 'Mixed'], ...c.sections.filter(x => c.tests.some(q => q.section === x.id && q.daily !== false && !q.lock)).map(x => [x.id, x.short || x.name])];
   $('#quiz').innerHTML = d
     ? `<h2>Today’s quiz is done</h2><p>You got <b>${d.right} of ${d.total}</b> right. A new set opens after midnight.</p><div class="row"><a class="btn" href="practice.html">Keep practising</a></div>`
-    : `<h2>Today’s ${10} questions</h2><p>A new set every day, the same for everyone.${st.now && !st.doneToday ? ` Finish it to make your streak ${plural(st.now + 1, 'day')}.` : ''}</p>
-<fieldset class="seg"><legend class="sr">Quiz subject</legend>${tracks.map(([k, n]) => `<label><input type="radio" name="track" value="${k}" ${k === track ? 'checked' : ''}><span>${esc(n)}</span></label>`).join('')}</fieldset><div><a class="btn" id="dq" href="${url('test.html', { mode: 'daily', track })}">Start the quiz</a></div>`;
+    : `<h2>Today’s ${10} questions</h2><p>A new set every day, ${c.field ? `for everyone who prepares for ${esc(fieldName(c.field))}` : 'the same for everyone'}.${st.now && !st.doneToday ? ` Finish it to make your streak ${plural(st.now + 1, 'day')}.` : ''}</p>
+${tracks.length ? `<fieldset class="seg"><legend class="sr">Quiz subject</legend>${tracks.map(([k, n]) => `<label><input type="radio" name="track" value="${k}" ${k === track ? 'checked' : ''}><span>${esc(n)}</span></label>`).join('')}</fieldset>` : ''}<div><a class="btn" id="dq" href="${url('test.html', { mode: 'daily', track })}">Start the quiz</a></div>`;
   if (d) { const h = $('#hero-quiz'); h.textContent = 'Keep practising'; h.href = 'practice.html'; } else $('#hero-quiz').href = url('test.html', { mode: 'daily', track });
   $$('#quiz [name=track]').forEach(r => r.onchange = () => { store.state().prefs.track = r.value; store.save(); $('#dq').href = $('#hero-quiz').href = url('test.html', { mode: 'daily', track: r.value }); });
 
@@ -27,6 +27,13 @@ function paintToday(c) {
 }
 
 function paintDoors(c) {
+  const f = c.field, box = $('#doors');
+  if (f) {       // one exam is chosen: its folders instead of a door for every exam
+    const all = f.groups.map(g => [g, c.tests.filter(x => inGroup(x, f.id, g.id)).length, c.materials.filter(x => inGroup(x, f.id, g.id)).length]).filter(x => x[1] + x[2]), T = ['blue', 'red', 'leaf', 'plum', 'teal'], at = Math.max(0, T.indexOf(f.tone));
+    box.closest('section').querySelector('h2').textContent = `Tests and notes for ${fieldName(f)}`; box.className = 'in-folds';
+    box.innerHTML = `<ul class="folds">${all.map(([g, n, m], i) => `<li><a class="fold" data-tone="${T[(i + at) % 5]}" href="${url('section.html', { s: f.id, g: g.id })}"><b>${esc(g.name)}</b><span>${[n && plural(n, 'test'), m && plural(m, 'PDF')].filter(Boolean).join(', ')}</span></a></li>`).join('')}</ul>`;
+    return;
+  }
   $('#doors').innerHTML = c.sections.map((x, i) => {
     const n = c.tests.filter(q => q.section === x.id).length, m = c.materials.filter(q => q.section === x.id).length;
     return `<a class="door" data-tone="${x.tone}" href="${x.page || url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.slice(0, 5).map(g => `<li>${esc(g.name)}</li>`).join('')}${x.groups.length > 5 ? `<li>and ${x.groups.length - 5} more</li>` : ''}</ul><p style="margin:16px 0 0"><b>${esc(x.holds || '') || [n && plural(n, 'mock test'), m && plural(m, 'PDF')].filter(Boolean).join(' and ') || 'Content is being added'}</b></p></a>`;
@@ -38,21 +45,21 @@ function paintNew(c) {
   if (s.lastVisit && s.lastVisit < t) { const n = all.filter(a => a.x.added > s.lastVisit).length; if (n) { $('#since').hidden = false; $('#since').textContent = `${plural(n, 'item')} added since your last visit on ${fmtDate(s.lastVisit)}.`; } }
   if (s.seen !== t) { s.lastVisit = s.seen || t; s.seen = t; store.save(); }
 }
-function paintExam() {
+function paintExam(f) {
   const e = s.exam, box = $('#exam');
   if (e && e.date) {
     const days = Math.round((store.fromKey(e.date) - store.fromKey(t)) / 864e5);
     box.innerHTML = `<p style="font-size:1.15em;margin:0"><b style="font-size:2.4em;font-weight:800;line-height:1.1;display:block">${days > 0 ? plural(days, 'day') : days === 0 ? 'Today' : 'Finished'}</b>${days > 0 ? 'to go for' : days === 0 ? 'is the day of' : 'You had set'} <b>${esc(e.name)}</b>, ${fmtDate(e.date)}</p><button class="linkish" id="ex-edit">Change exam</button>`;
-    $('#ex-edit').onclick = () => { s.exam = null; paintExam(); $('#ex-n').value = e.name; $('#ex-d').value = e.date; };
+    $('#ex-edit').onclick = () => { s.exam = null; paintExam(f); $('#ex-n').value = e.name; $('#ex-d').value = e.date; };
   } else {
-    box.innerHTML = `<form><label class="field"><span>Exam name</span><input id="ex-n" required maxlength="60" placeholder="For example, SSC JE Mechanical"></label><label class="field"><span>Exam date</span><input id="ex-d" type="date" required></label><button class="btn line">Start the countdown</button><small class="hint">You set the date yourself. Check it on the official website.</small></form>`;
-    $('form', box).onsubmit = ev => { ev.preventDefault(); s.exam = { name: $('#ex-n').value.trim(), date: $('#ex-d').value }; store.save(); paintExam(); };
+    box.innerHTML = `<form><label class="field"><span>Exam name</span><input id="ex-n" required maxlength="60" placeholder="For example, ${esc(f?.groupWord === 'exam' && f.groups.find(g => !/^All /.test(g.name))?.name || 'SSC JE Mechanical')}"></label><label class="field"><span>Exam date</span><input id="ex-d" type="date" required></label><button class="btn line">Start the countdown</button><small class="hint">You set the date yourself. Check it on the official website.</small></form>`;
+    $('form', box).onsubmit = ev => { ev.preventDefault(); s.exam = { name: $('#ex-n').value.trim(), date: $('#ex-d').value }; store.save(); paintExam(f); };
   }
 }
-async function paintFormula() {
+async function paintFormula(c) {
   try {
-    const { items } = await (await fetch('content/formulas.json')).json();
-    if (!items.length) return $('#fod').closest('div').remove();
+    const items = formulasFor(c, (await (await fetch('content/formulas.json')).json()).items);
+    if (!items.length) return $('#fod').parentElement.remove();
     const f = items[Math.floor(store.fromKey(t) / 864e5) % items.length];
     $('#fod').innerHTML = `<div class="row between"><h3>${esc(f.t)}</h3>${markBtn('f', f.id, f.t)}</div>${rich(`$$${f.f}$$`)}<p class="mute">${rich(f.n)}</p><a href="formulas.html">All formulas and flash cards</a>`;
   } catch { $('#fod').innerHTML = '<p>Formulas could not be loaded.</p>'; }
@@ -80,8 +87,14 @@ async function spin(c) {
   tr.classList.remove('fast'); busy = false;
 }
 
-$('#typing-card').innerHTML = typingCard(); paintCourse(); paintWheel(); paintExam(); paintFormula();
-catalog().then(c => {
-  paintToday(c); paintDoors(c); paintNew(c); lockBox(c, $('#locks'), { opened: true });
+// What does not depend on the chosen exam is there at once
+const chosen = s.prefs.field && s.prefs.field !== 'all';
+if (!chosen) $('#typing-card').innerHTML = typingCard();
+paintCourse(); paintWheel(); paintExam();
+catalog().then(all => {
+  const c = mine(all), f = c.field; if (chosen && hasTyping(f)) $('#typing-card').innerHTML = typingCard();
+  if (f && !s.exam) paintExam(f);
+  if (f) $('.hero-text p').textContent = `Free notes and mock tests for ${fieldName(f)}, with nothing to pay.`;
+  paintToday(c); paintDoors(c); paintNew(c); paintFormula(c); lockBox(c, $('#locks'), { opened: true, s: f?.id || '' });
   $('#spin').onclick = () => spin(c);
 }).catch(() => failed($('#today')));

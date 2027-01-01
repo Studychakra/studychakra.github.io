@@ -1,5 +1,5 @@
 // Study material: search, filters and sorting. Mock tests have folders.js
-import { inGroup, $, $$, catalog, params, url, icon, esc, plural, materialItem, hay, isNew, failed, lockBox } from './core.js';
+import { inGroup, $, $$, catalog, params, url, icon, esc, plural, materialItem, hay, isNew, failed, lockBox, mine } from './core.js';
 
 const app = $('#app');
 const F = { q: params.get('q') || '', s: params.get('s') || '', g: params.get('g') || '', t: params.get('t') || '', k: params.get('k') || '', sort: params.get('sort') || 'new', fresh: params.get('fresh') || '' };
@@ -45,4 +45,5 @@ function draw(c) {
   list();
 }
 const nameOf = (c, sg) => { const [s, g] = sg.split('/'); return c.sec[s]?.groups.find(x => x.id === g)?.name || g; };
-catalog().then(c => { draw(c); const el = document.createElement('div'); app.before(el); lockBox(c, el); }).catch(() => failed(app));
+// A link to the notes of another exam shows all exams
+catalog().then(all => { const own = mine(all), c = F.s && !own.sections.some(x => x.id === F.s) ? all : own; draw(c); const el = document.createElement('div'); app.before(el); lockBox(c, el, { s: c.field?.id || '' }); }).catch(() => failed(app));

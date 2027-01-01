@@ -56,6 +56,21 @@ export const inGroup = (x, s, g) => x.section === s && (x.group === g || !!x.als
 export const groupName = (c, s, g) => c.sec[s]?.groups.find(x => x.id === g)?.name || '';
 export const whereName = (c, x) => [groupName(c, x.section, x.group) || c.sec[x.section]?.name, x.topic].filter(Boolean).join(', ');
 
+// ---------- the exam a student prepares for ----------
+// Each section without a page of its own is one choice: Odisha exams, Mechanical Engineering, and whatever the owner adds.
+// The lists then show this section only, and the sections with a page of their own (the English course), which are for everybody.
+// A link to other content still opens, so students can send each other any test.
+export const fields = c => c.sections.filter(x => !x.page);
+export const field = c => fields(c).find(x => x.id === store.state().prefs.field) || null;
+export const fieldName = x => x.exam || x.name;
+export const hasTyping = x => !x || x.groups.some(g => g.links?.some(l => /^typing\//.test(l.url)));
+export function mine(c) {
+  const f = field(c); if (!f) return c; const ok = id => id === f.id || !!c.sec[id]?.page;
+  return { ...c, whole: c, field: f, sections: c.sections.filter(x => ok(x.id)), tests: c.tests.filter(x => ok(x.section)), materials: c.materials.filter(x => ok(x.section)), formulas: formulasFor(c, c.formulas || []) };
+}
+// A formula belongs to another field when its subject is one of the subjects there
+export function formulasFor(c, items) { const f = field(c); if (!f) return items; const names = x => x.groups.map(g => g.name), own = names(f), other = fields(c.whole || c).filter(x => x !== f).flatMap(names); return items.filter(x => own.includes(x.g) || !other.includes(x.g)); }
+
 // Same day → same quiz for everybody
 export function rng(seed) { let h = 2166136261; for (const ch of seed) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h += 0x6D2B79F5; let t = h; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export function shuffle(a, r = Math.random) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -178,9 +193,37 @@ function loginBox(c, l) {
   };
 }
 function accountBox(c) {
-  const m = me(), d = dialog(`<h2>My account</h2><p><b>${esc(m.name)}</b><br>${esc(m.email)}</p><p class="mute">${{ new: 'You are logged in. The mock tests you finish are also shown to the owner.', ok: `The owner has let you in to ${esc(lockNames(c))}.`, wait: 'You are waiting for the owner to let you in.', no: 'The owner has not let this account in to the locked content.' }[m.st]}</p><div class="row"><button class="btn" data-out>Log out</button></div><small class="hint">Logging out closes the locked content on this device. Your own record in “My progress” stays. The scores that the owner sees stay too. Only the owner can delete them. If you want your name, email and scores deleted, ask the owner.</small>`);
+  const m = me(), d = dialog(`<h2>My account</h2><p><b>${esc(m.name)}</b><br>${esc(m.email)}</p><p class="mute">${{ new: 'You are logged in. The mock tests you finish are also shown to the owner.', ok: `The owner has let you in to ${esc(lockNames(c))}.`, wait: 'You are waiting for the owner to let you in.', no: 'The owner has not let this account in to the locked content.' }[m.st]}</p>${fields(c).length > 1 ? `<p>The website shows you <b>${esc(field(c) ? fieldName(field(c)) : 'all exams')}</b>. <button type="button" class="linkish" data-field>Change</button></p>` : ''}<div class="row"><button class="btn" data-out>Log out</button></div><small class="hint">Logging out closes the locked content on this device. Your own record in “My progress” stays. The scores that the owner sees stay too. Only the owner can delete them. If you want your name, email and scores deleted, ask the owner.</small>`);
   const go = async (x, fn) => { x.disabled = true; x.textContent = 'Please wait…'; try { await fn(c); location.reload(); } catch (e) { d.close(); toast(sayLogin(e)); } };
-  $('[data-out]', d).onclick = e => go(e.target, logout);
+  $('[data-out]', d).onclick = e => go(e.target, async c => { await logout(c); delete store.state().prefs.field; store.save(); }); if ($('[data-field]', d)) $('[data-field]', d).onclick = () => { d.close(); chooseField(c); };
+}
+
+// The first thing after the login. With "must" it stays until something is chosen; later it opens from "Change"
+async function chooseField(c, must) {
+  const { wheel, gear } = await import('./wheel.js'), now = store.state().prefs.field || '', n = x => c.tests.filter(t => t.section === x.id).length;
+  const card = (x, i) => `<button type="button" class="door" data-tone="${x.tone}" data-pick="${esc(x.id)}"${x.id === now ? ' aria-current="true"' : ''}><span class="bg" aria-hidden="true">${hasTyping(x) || i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><b>${esc(fieldName(x))}</b><span>${esc(x.examFor || x.blurb || '')}</span><i>${x.id === now ? 'You see this now' : n(x) ? plural(n(x), 'mock test') : 'Content is being added'}</i></button>`;
+  const d = dialog(`<h2>Which exam are you preparing for?</h2><p lang="or">ଆପଣ କେଉଁ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତି କରୁଛନ୍ତି?</p><div class="doors picks-x">${[...fields(c)].sort((a, b) => n(b) - n(a)).map(card).join('')}</div><p>Only the tests and notes for this exam are then shown. The English course stays open for everyone. You can change your choice at any time.</p><button type="button" class="btn line" data-pick="all">${now === 'all' ? 'Keep showing all exams' : 'Show all exams'}</button>`, { stay: must, cls: 'pick-d' });
+  d.addEventListener('click', async e => {
+    const b = e.target.closest('[data-pick]'); if (!b || d.dataset.busy) return; d.dataset.busy = 1; $$('[data-pick]', d).forEach(x => { x.disabled = true; });
+    const id = b.dataset.pick, x = c.sec[id], p = store.state().prefs; Object.assign(p, { field: id, track: x ? id : 'mix' }); store.save();
+    await noteField(c); location.reload();
+  });
+}
+// Keeps the name next to the choice, so that the next page can show it at once, and whether there are formulas for this exam
+async function noteField(c) {
+  const p = store.state().prefs, f = field(c), items = f && await fetch('content/formulas.json').then(r => r.json()).then(j => j.items, () => null);
+  const now = { as: f ? fieldName(f) : '', tone: f?.tone || '', noForms: items ? !formulasFor(c, [...items, ...c.formulas]).length : f ? !!p.noForms : false };
+  if (Object.keys(now).some(k => p[k] !== now[k])) { Object.assign(p, now); store.save(); }
+  return now;
+}
+// The strip under the header of every page with lists, and a menu without formulas where there are none
+const LISTS = ['home', 'tests', 'section', 'library', 'practice'];
+function paintField(c) {
+  const p = store.state().prefs; $$('a[href="formulas.html"]').forEach(a => { (a.closest('li') || a).hidden = !!(p.field && p.noForms); });
+  if (!p.field || !me() || !LISTS.includes(document.body.dataset.page)) return;
+  let el = $('.mine'); if (!el) { el = document.createElement('div'); el.className = 'mine'; $('.top')?.after(el); }
+  el.dataset.tone = p.tone || 'blue'; el.innerHTML = `<div class="wrap"><span>${p.as ? `Showing <b>${esc(p.as)}</b>` : 'Showing <b>all exams</b>'}</span><button type="button" class="linkish">Change<span class="sr"> your exam</span></button></div>`;
+  $('button', el).onclick = () => catalog().then(x => chooseField(x), () => toast('This needs the internet. Check your connection.'));
 }
 export function unlock(l) {
   const d = dialog(`<h2>Open ${esc(l.name)}</h2><form><label class="field"><span>Password</span><input type="password" name="p" required autocomplete="off" autocapitalize="none" spellcheck="false"></label><label class="check"><input type="checkbox" name="show"><span>Show the password</span></label><p class="lock-msg" role="alert" hidden></p><div class="row"><button class="btn">Open</button><button type="button" class="btn line" data-close>Cancel</button></div><small class="hint">It stays open on this device until you lock it again.</small></form>`);
@@ -242,19 +285,21 @@ export function searchBox() {
   const d = dialog(`<h2>Search everything</h2><div class="search">${icon('search')}<input type="search" placeholder="Try “stress” or “Odisha”" aria-label="Search notes, tests and formulas" autocomplete="off"></div><div class="res" aria-live="polite" style="margin-top:10px;min-height:40vh"></div>`, { cls: 'wide' });
   const inp = $('input', d), res = $('.res', d); inp.focus();
   const F = fetch('content/formulas.json').then(r => r.json()).catch(() => ({ items: [] })), EN = fetch('content/english/index.json').then(r => r.json()).catch(() => ({ levels: [] }));
+  let wide = false;
   const go = async () => {
     const words = inp.value.toLowerCase().split(/\s+/).filter(Boolean);
     if (!words.length) { res.innerHTML = '<p class="mute">Type a subject, topic, exam or title.</p>'; return; }
     try {
-      const c = await catalog(), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
-      const T = c.tests.filter(t => hit(hay(c, t))), M = c.materials.filter(m => hit(hay(c, m))), Q = f.filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8);
+      const c = await catalog(), v = wide ? c : mine(c), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
+      const inC = l => l.filter(t => hit(hay(c, t))), T = inC(v.tests), M = inC(v.materials), Q = (wide ? f : formulasFor(c, f)).filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8), more = v === c ? 0 : inC(c.tests).length + inC(c.materials).length - T.length - M.length;
       const typing = typingFor(words), english = lessonsFor(words, (await EN).levels);
-      res.innerHTML = english + (typing ? `<h3 style="margin-top:14px">Typing test</h3>${typing}` : '') + (T.length + M.length + Q.length || typing || english ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
+      res.innerHTML = english + (typing ? `<h3 style="margin-top:14px">Typing test</h3>${typing}` : '') + (T.length + M.length + Q.length || typing || english ? '' : `<p>Nothing ${v.field ? `for ${esc(fieldName(v.field))} ` : ''}matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +
-        (Q.length ? `<h3 style="margin:18px 0 8px">Formulas</h3>${Q.map(x => `<p>${esc(x.t)}: ${rich('$' + x.f + '$')}</p>`).join('')}` : '');
+        (Q.length ? `<h3 style="margin:18px 0 8px">Formulas</h3>${Q.map(x => `<p>${esc(x.t)}: ${rich('$' + x.f + '$')}</p>`).join('')}` : '') + (more ? `<button type="button" class="btn line" data-wide style="margin-top:18px">Show ${more}${T.length + M.length ? ' more' : ''} from other exams</button>` : '');
     } catch { res.innerHTML = '<p>The list could not be loaded. Check your connection and try again.</p>'; }
   };
-  inp.oninput = go; go();
+  res.onclick = e => { if (e.target.closest('[data-wide]')) { wide = true; go(); } };
+  inp.oninput = () => { wide = false; go(); }; go();
 }
 export const hay = (c, x) => `${x.title} ${whereName(c, x)} ${c.sec[x.section]?.name || ''} ${x.kind || ''} ${x.type === 'full' ? 'full mock' : ''} ${x.desc || ''} ${x.tags || ''} ${x.lang || ''}`;
 
@@ -265,12 +310,15 @@ function frame() {
   $('#go-search')?.addEventListener('click', searchBox);
   $('#go-theme')?.addEventListener('click', () => { const n = theme() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = n; try { localStorage.setItem('sc.theme', n); } catch { /* blocked */ } });
   addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && !$('dialog[open]') && !document.body.classList.contains('play')) { e.preventDefault(); searchBox(); } });
-  paintTop(); document.addEventListener('sc:change', paintTop);
+  paintTop(); document.addEventListener('sc:change', paintTop); paintField();
   catalog().then(c => {
     if (c.site.name) { $$('.brand span,[data-site]').forEach(b => b.textContent = c.site.name); if (!document.title.includes(c.site.name)) document.title = document.title.replace(/Study Chakra/g, c.site.name); }
     if (c.site.notice && !document.body.classList.contains('play')) { const n = document.createElement('div'); n.className = 'notice'; n.innerHTML = `<div class="wrap">${/^https:/.test(c.site.noticeUrl || '') ? `<a href="${esc(c.site.noticeUrl)}">${esc(c.site.notice)}</a>` : esc(c.site.notice)}</div>`; $('.top')?.after(n); }
     startCount(c); const page = document.body.dataset.page;
-    if (mustLogin(c, page, params.get('mode') === 'preview')) loginBox(c);
+    const preview = params.get('mode') === 'preview', free = ['about', 'admin', '404'].includes(page) || preview || (page === 'test' && store.getRun());
+    if (mustLogin(c, page, preview)) loginBox(c);
+    else if (hasLogin(c) && me() && !free && fields(c).length > 1 && !field(c) && store.state().prefs.field !== 'all') chooseField(c, true);
+    else if (field(c) && page !== 'admin') noteField(c).then(() => paintField(c));
     if (hasLogin(c) && me() && page !== 'admin') { $('.foot ul')?.insertAdjacentHTML('beforeend', '<li><button class="linkish" id="my-acc" style="color:inherit;font:inherit">My account</button></li>'); $('#my-acc')?.addEventListener('click', () => accountBox(c)); }
     if (document.body.dataset.page !== 'admin') keepUp(c).then(changed => { if (changed && !document.body.classList.contains('play')) location.reload(); });
     if (!c.owner || hasKey(c.owner)) $('.foot ul')?.insertAdjacentHTML('beforeend', '<li><a href="admin.html" rel="nofollow">Owner desk</a></li>');   // only on the owner's devices

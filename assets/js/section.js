@@ -1,4 +1,4 @@
-import { $, inGroup, catalog, params, url, icon, esc, plural, failed, materialItem, testItem, lockBox } from './core.js';
+import { $, inGroup, catalog, params, url, icon, esc, plural, failed, materialItem, testItem, lockBox, field } from './core.js';
 import { wheel, gear } from './wheel.js';
 
 const main = $('#main');
@@ -6,7 +6,7 @@ const counts = (c, f) => ({ t: c.tests.filter(f).length, m: c.materials.filter(f
 const text = n => [n.t && plural(n.t, 'test'), n.m && plural(n.m, 'PDF')].filter(Boolean).join(', ');
 
 catalog().then(c => {
-  const s = c.sec[params.get('s')];
+  const s = c.sec[params.get('s')] || field(c);      // without a name in the link: the exam the student has chosen
   if (!s) {
     main.innerHTML = `<div class="page-head"><h1>Subjects and exams</h1><p>Pick a section to see everything in it.</p></div><div class="doors">${c.sections.map((x, i) => `<a class="door" data-tone="${x.tone}" href="${x.page || url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18)}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.map(g => `<li>${esc(g.name)}</li>`).join('')}</ul></a>`).join('')}</div>`;
     return;
