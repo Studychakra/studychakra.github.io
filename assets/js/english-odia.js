@@ -36,7 +36,7 @@ function verb(stem, t, p, f, pl) {
   }
 }
 // What comes over somebody: the person gets "ko", and the verb agrees with the thing (मुझे नींद आ रही है)
-const COMES = /^(देर हो|नींद आ|भूख लग|प्यास लग|ठंड लग|गर्मी लग|याद आ|याद है|मज़ा आ|शर्म आ|उल्टी हो|दुख हो|खुशी हो|डर लग|पसंद आ)/, ILL = /^(बुखार|सर्दी|खाँसी|सिरदर्द|ज़ुकाम|बीमारी|चोट|भूख|प्यास|नींद|ठंड|गर्मी)$/;
+const COMES = /^(देर हो|नींद आ|भूख लग|प्यास लग|ठंड लग|गर्मी लग|याद आ|याद है|याद रह|मज़ा आ|शर्म आ|उल्टी हो|दुख हो|खुशी हो|डर लग|पसंद आ)/, ILL = /^(बुखार|सर्दी|खाँसी|सिरदर्द|ज़ुकाम|बीमारी|चोट|भूख|प्यास|नींद|ठंड|गर्मी)$/;
 // Of these verbs the last word alone takes the "not": चिंता मत करो
 const NOUNS = /^(?!(वापस|चला|ले|आ|जा|सो|बैठ|उठ|भूल|खो|मर|गिर|टूट|थक|रुक|फट|खत्म) ).+ (कर|हो|दे|ले|लग|आ|बना|गा|सुन|खींच|माँग|बोल|खोल|खेल|रख|सक|पा|चुक|भर|मिल|है)$/;
 // The forms of a Hindi noun or adjective
@@ -47,7 +47,7 @@ function noun(h, { f, pl, ob }) {
   if (h === 'आदमी' && pl) return ob ? 'लोगों' : 'लोग'; if (KEEP.test(h) || /ो$/.test(h) || / /.test(h) && !/[ािी]$/.test(h)) return h; if (f) return !pl ? h : ob ? /ी$/.test(h) ? `${h.slice(0, -1)}ियों` : /ि$/.test(h) ? `${h}यों` : /ा$/.test(h) ? `${h}ओं` : `${h}ों` : /ी$/.test(h) ? `${h.slice(0, -1)}ियाँ` : /ि$/.test(h) ? `${h}याँ` : /ा$/.test(h) ? `${h}एँ` : `${h}ें`;
   if (/ा$/.test(h)) return pl && ob ? `${h.slice(0, -1)}ों` : pl || ob ? `${h.slice(0, -1)}े` : h; return pl && ob ? /ी$/.test(h) ? `${h.slice(0, -1)}ियों` : /[ूु]$/.test(h) ? `${h.replace(/ू$/, 'ु')}ओं` : /[ेोिँ]$/.test(h) ? h : `${h}ों` : h;
 }
-const like = (h, { f, pl, ob } = {}) => / हुआ$/.test(h) ? like(h.slice(0, -4), { f, pl, ob }) + (f ? ' हुई' : pl || ob ? ' हुए' : ' हुआ') : /ाँ$/.test(h) ? h.slice(0, -2) + (f ? 'ईं' : pl || ob ? 'एँ' : 'ाँ') : /[^ािी]ा$|या$/.test(h) && !/^(अच्छा तरह)$/.test(h) ? h.replace(/या$/, f ? 'ई' : pl || ob ? 'ए' : 'या').replace(/ा$/, f ? 'ी' : pl || ob ? 'े' : 'ा') : h;
+const like = (h, { f, pl, ob } = {}) => / हुआ$/.test(h) ? like(h.slice(0, -4), { f, pl, ob }) + (f ? ' हुई' : pl || ob ? ' हुए' : ' हुआ') : /ाँ$/.test(h) ? h.slice(0, -2) + (f ? 'ईं' : pl || ob ? 'एँ' : 'ाँ') : /[^ािी]ा$|या$/.test(h) && !/^(अच्छा तरह|पसंदीदा|ओडिया)$/.test(h) ? h.replace(/या$/, f ? 'ई' : pl || ob ? 'ए' : 'या').replace(/ा$/, f ? 'ी' : pl || ob ? 'े' : 'ा') : h;
 
 // ---------- who ----------
 // who did it, whom, whose (without its ending), after him; person; plural
@@ -55,7 +55,7 @@ const WHO = { I: ['मैं', 'मैंने', 'मुझे', 'मेर', '
   it: ['यह', 'इसने', 'इसे', 'इसक', 'इस', '3'], that: ['वह', 'उसने', 'उसे', 'उसक', 'उस', '3'], these: ['ये', 'इन्होंने', 'इन्हें', 'इनक', 'इन', 'r', 1], those2: ['वे', 'उन्होंने', 'उन्हें', 'उनक', 'उन', 'r', 1], who: ['कौन', 'किसने', 'किसे', 'किसक', 'किस', '3'], some: ['कोई', 'किसी ने', 'किसी को', 'किसी क', 'किसी', '3'], self: ['खुद', 'खुद', 'खुद को', 'अपन', 'अपने', ''], all: ['सब', 'सबने', 'सबको', 'सबक', 'सब', 'r', 1], which: ['जो', 'जिसने', 'जिसे', 'जिसक', 'जिस', '3'], those: ['जो लोग', 'जिन लोगों ने', 'जिन लोगों को', 'जिन लोगों क', 'जिन लोगों', 'r', 1] };
 const PRO = { I: ['ମୁଁ,ମୁ', 'ମୋତେ,ମତେ,ମୋକୁ', 'ମୋର,ମୋ,ମୋହର', 'ମୋଠାରୁ,ମୋଠୁ'], we: ['ଆମେ,ଆମେମାନେ,ଆମ୍ଭେମାନେ', 'ଆମକୁ,ଆମମାନଙ୍କୁ,ଆମ୍ଭମାନଙ୍କୁ', 'ଆମର,ଆମ,ଆମମାନଙ୍କର,ଆମମାନଙ୍କ', 'ଆମଠାରୁ,ଆମଠୁ'], thou: ['ତୁ', 'ତୋତେ,ତତେ', 'ତୋର,ତୋ', 'ତୋଠାରୁ,ତୋଠୁ'], you: ['ତୁମେ,ତମେ,ତୁମେମାନେ,ତମେମାନେ', 'ତୁମକୁ,ତମକୁ,ତୁମମାନଙ୍କୁ', 'ତୁମର,ତମର,ତୁମ,ତମ,ତୁମମାନଙ୍କର', 'ତୁମଠାରୁ,ତୁମଠୁ,ତମଠୁ'], sir: ['ଆପଣ,ଆପଣମାନେ', 'ଆପଣଙ୍କୁ,ଆପଣମାନଙ୍କୁ', 'ଆପଣଙ୍କର,ଆପଣଙ୍କ,ଆପଣମାନଙ୍କର,ଆପଣମାନଙ୍କ', 'ଆପଣଙ୍କଠାରୁ,ଆପଣଙ୍କଠୁ'],
   he: ['ସେ', 'ତାକୁ,ତାହାକୁ', 'ତାର,ତା,ତାହାର', 'ତାଠାରୁ,ତାଠୁ,ତାହାଠାରୁ'], his: ['', 'ତାଙ୍କୁ', 'ତାଙ୍କର,ତାଙ୍କ', 'ତାଙ୍କଠାରୁ,ତାଙ୍କଠୁ'], they: ['ସେମାନେ', 'ସେମାନଙ୍କୁ', 'ସେମାନଙ୍କର,ସେମାନଙ୍କ', 'ସେମାନଙ୍କଠାରୁ,ସେମାନଙ୍କଠୁ'], it: ['ଏହା,ଏଇଟା,ଏଇଟି,ଏଟା,ଏଟି,ଇଏ,ୟେ', 'ଏହାକୁ,ଏଇଟାକୁ,ୟାକୁ', 'ଏହାର,ୟାର,ୟାଙ୍କର', 'ଏହାଠାରୁ,ଏଥିରୁ', 'ଏଥିରେ'], that: ['ତାହା,ସେଇଟା,ସେଇଟି,ସେଟା,ସେଟି', 'ସେଇଟାକୁ,ସେଟାକୁ', '', 'ସେଥିରୁ', 'ସେଥିରେ'], these: ['ଏମାନେ,ଏଗୁଡ଼ିକ,ଏଗୁଡ଼ା', 'ଏମାନଙ୍କୁ,ଏଗୁଡ଼ିକୁ', 'ଏମାନଙ୍କର,ଏମାନଙ୍କ,ଏଗୁଡ଼ିକର', ''], those2: ['ସେଗୁଡ଼ିକ,ସେଗୁଡ଼ା', 'ସେଗୁଡ଼ିକୁ', 'ସେଗୁଡ଼ିକର', ''],
-  who: ['କିଏ,କେ', 'କାହାକୁ', 'କାହାର', 'କାହାଠାରୁ,କାହାଠୁ'], some: ['କେହି', 'କାହାରିକୁ', 'କାହାରି', ''], self: ['ନିଜେ', 'ନିଜକୁ', 'ନିଜର,ନିଜ', ''], all: ['ସମସ୍ତେ,ସଭିଏଁ', 'ସମସ୍ତଙ୍କୁ', 'ସମସ୍ତଙ୍କର,ସମସ୍ତଙ୍କ', ''], which: ['ଯିଏ', 'ଯାହାକୁ', 'ଯାହାର,ଯାହାଙ୍କର,ଯାହାଙ୍କ', ''], those: ['ଯେଉଁମାନେ', 'ଯେଉଁମାନଙ୍କୁ', 'ଯେଉଁମାନଙ୍କର,ଯେଉଁମାନଙ୍କ', ''] };
+  who: ['କିଏ,କେ', 'କାହାକୁ', 'କାହାର,କାହା', 'କାହାଠାରୁ,କାହାଠୁ'], some: ['କେହି', 'କାହାରିକୁ', 'କାହାରି', ''], self: ['ନିଜେ', 'ନିଜକୁ', 'ନିଜର,ନିଜ', ''], all: ['ସମସ୍ତେ,ସଭିଏଁ', 'ସମସ୍ତଙ୍କୁ', 'ସମସ୍ତଙ୍କର,ସମସ୍ତଙ୍କ', ''], which: ['ଯିଏ', 'ଯାହାକୁ', 'ଯାହାର,ଯାହାଙ୍କର,ଯାହାଙ୍କ', ''], those: ['ଯେଉଁମାନେ', 'ଯେଉଁମାନଙ୍କୁ', 'ଯେଉଁମାନଙ୍କର,ଯେଉଁମାନଙ୍କ', ''] };
 const CASE = ['', 'ko', 'ka', 'se', 'me'];
 
 // ---------- the words ----------
@@ -75,7 +75,7 @@ export function build(text, known = new Set()) {
     const five = (w, t, more) => { put(`${w}ି`, t, '1'); put(`${w}ୁ`, t, 'w'); put(w, t, more || 'u'); put(`${w}େ`, t, 'r'); if (!more) put(`${w}ା`, t, '3'); };
     put(P, 'does', '13'); put(U, 'u', 'w'); put(A, 'do', 'u'); put(N, 'does', 'r'); if (!c && !parts.length) { put(`${s}ଆନ୍ତି`, 'does', 'r'); put(`${s}ଆନ୍ତୁ`, 'do', 'r'); put(`${s}ଅନ୍ତୁ`, 'do', 'r'); } put(N.replace(/ି$/, 'ୁ'), 'do', 'r'); put(I, 'i'); for (const e of ['କି', 'କରି', 'କିନା']) put(I + e, 'i2');
     for (const [b, t] of [[U, 'doing'], [I, 'has']]) for (const k of ['ଛ', 'ଚ']) { put(`${b}${k}ି`, t, '13'); put(`${b}${k}ୁ`, t, 'w'); put(b + k, t, 'u'); put(`${b}${k}ନ୍ତି`, t, 'r'); }
-    five(D, 'past'); put(`${D}ାଣି`, 'has', '3'); put(`${D}େଣି`, 'has', 'r'); put(`${D}ିଣି`, 'has', '1'); five(`${U}ଥିଲ`, 'wasdoing'); five(`${I}ଥିଲ`, 'had'); five(W, 'will', 'u3'); five(`${U}ଥିବ`, 'willdo', 'u3'); five(`${I}ଥିବ`, 'willhave', 'u3'); five(`${I}ଥାନ୍ତ`, 'wouldhave'); const n = N.replace(/ି$/, ''); put(`${n}ା`, 'would', '3'); put(`${n}େ`, 'would', 'r'); put(N, 'would', '1');
+    five(D, 'past'); put(`${D}ାଣି`, 'has', '3'); put(`${D}େଣି`, 'has', 'r'); put(`${D}ିଣି`, 'has', '1'); put(`${D}ଣି`, 'has', 'u'); put(`${D}ୁଣି`, 'has', 'w'); five(`${U}ଥିଲ`, 'wasdoing'); five(`${I}ଥିଲ`, 'had'); five(W, 'will', 'u3'); five(`${U}ଥିବ`, 'willdo', 'u3'); five(`${I}ଥିବ`, 'willhave', 'u3'); five(`${I}ଥାନ୍ତ`, 'wouldhave'); const n = N.replace(/ି$/, ''); put(`${n}ା`, 'would', '3'); put(`${n}େ`, 'would', 'r'); put(N, 'would', '1');
     for (const [e, t] of [['ା', 'inf'], ['ାକୁ', 'to'], ['ାର', 'of'], ['ାରେ', 'in'], ['ାରୁ', 'as'], ['ାଠାରୁ', 'from'], ['ାଯାଏଁ', 'till']]) put(W + e, t); put(`${I}ଥିବା`, 'whodid'); put(`${U}ଥିବା`, 'whodoes'); put(`${I}ଥିବାରୁ`, 'as'); put(`${U}ଥିବାରୁ`, 'as'); if (X) put(X, 'x');
   };
   const verbs = new Map(); for (const x of sect.verbs) { const e = entry(x), v = { or: e.or[0], hi: e.hi, t: e.m.includes('t'), s: e.m.includes('s') }; verbs.set(v.or, v); conj(v, e.parts); }
@@ -86,7 +86,7 @@ export function build(text, known = new Set()) {
 
   for (const x of sect.after) { const e = entry(x); for (const w of e.or) put(w, { k: 'post', hi: e.hi }); }
   for (const x of sect.together) { const e = entry(x), v = /n/.test(e.m) ? { k: 'n', hi: e.hi, f: /f/.test(e.m), pl: /p/.test(e.m), man: /m/.test(e.m), by: 'में' } : { k: 'i', hi: e.hi, fixed: true }; for (const w of e.or) many.set(w.split(' ').map(loose).join(' '), v); }
-  for (const [k, name] of [['n', 'people'], ['n', 'names'], ['n', 'things'], ['a', 'qualities'], ['i', 'small']]) for (const x of sect[name]) { const e = entry(x), [hi, alt] = e.hi.split('~'); for (const w of e.or) put(w, { k, hi, alt, f: /f/.test(e.m), r: /r/.test(e.m), pl: /p/.test(e.m), by: /v/.test(e.m) ? 'से' : /o/.test(e.m) ? 'पर' : /d/.test(e.m) ? 'को' : /n/.test(e.m) ? '' : 'में', day: /[dn]/.test(e.m), man: name === 'people' || name === 'names' }); }
+  for (const [k, name] of [['n', 'people'], ['n', 'names'], ['n', 'places'], ['n', 'things'], ['a', 'qualities'], ['i', 'small']]) for (const x of sect[name]) { const e = entry(x), [hi, alt] = e.hi.split('~'); for (const w of e.or) put(w, { k, hi, alt, f: /f/.test(e.m), r: /r/.test(e.m), pl: /p/.test(e.m), by: /v/.test(e.m) ? 'से' : /o/.test(e.m) ? 'पर' : /d/.test(e.m) ? 'को' : /n/.test(e.m) ? '' : 'में', day: /[dn]/.test(e.m), man: name === 'people' || name === 'names', place: name === 'places' }); }
   for (const [who, list] of Object.entries(PRO)) list.forEach((l, c) => l && l.split(',').forEach(w => put(w, { k: 'who', who: WHO[who], c: CASE[c] })));
   for (const [w, h] of [['ଏହି', 'it'], ['ଏଇ', 'it'], ['ଏ', 'it'], ['ସେହି', 'that'], ['ସେଇ', 'that'], ['ଯେଉଁ', 'which']]) put(w, { k: 'this', who: WHO[h], which: h === 'which' });
 
@@ -127,8 +127,8 @@ export function build(text, known = new Set()) {
   }
 
   // ---------- one sentence ----------
-  let before = null;   // who did it in the clause before
-  const JOIN = /^(कि|लेकिन|क्योंकि|इसलिए|तो|जब|अगर|नहीं तो|फिर भी|हालाँकि)$/, FINITE = /^(does|doing|has|past|wasdoing|had|will|willdo|willhave|would|wouldhave|do)$/, UNIT = /(सेकंड|मिनट|घंटा|दिन|हफ्ता|महीना|साल|समय|देर)$/;
+  let before = null, tongue = false;   // who did it in the clause before; is a language named in the sentence?
+  const JOIN = /^(कि|लेकिन|क्योंकि|इसलिए|तो|जब|अगर|नहीं तो|फिर भी|हालाँकि)$/, FINITE = /^(does|doing|has|past|wasdoing|had|will|willdo|willhave|would|wouldhave|do)$/, UNIT = /(^| )(सेकंड|मिनट|घंटा|दिन|हफ्ता|महीना|साल|समय|देर)$/, LONE = { 'के पास': 'पास', पर: 'ऊपर', 'के बाद': 'बाद में', 'के ऊपर': 'ऊपर', 'के नीचे': 'नीचे', 'के अंदर': 'अंदर', 'के बाहर': 'बाहर', 'के पीछे': 'पीछे', 'के सामने': 'सामने', 'के साथ': 'साथ में' };
   const finite = x => x.verb?.some(r => FINITE.test(r.t)), no = x => x?.verb?.some(r => r.not), only = x => x.verb?.length && x.verb.every(r => r.t === 'past' && r.p === 'r' || r.t === 'had' && r.p === 'r');
   function sentence(text, ask, bang) {
     before = null; let t = [], wish = false, tag = '', or = false; for (const w of text.split(/[\s;:"“”()।॥!?-]+|\.(?!\d)/).filter(Boolean)) { const s = w.replace(/,+$/, ''); if (s) t.push(...s.split(',').filter(Boolean).map(x => ({ w: x }))); if (s !== w && t.length) t.at(-1).comma = true; }
@@ -138,11 +138,14 @@ export function build(text, known = new Set()) {
       if (e) { t.splice(i, n, { w: t.slice(i, i + n).map(x => x.w).join(' '), fix: { c: '', ...many.get(e[0] ? cut(e[0]) : key), ...(e[2] && { c: e[2] }) }, comma: t[i + n - 1].comma }); break; }
     }
     t = t.flatMap(x => x.fix ? [x] : parts(x.w).map((w, i, l) => ({ w, comma: i === l.length - 1 && x.comma, join: i > 0 }))); t = t.map((x, i) => x.fix ? { ...x.fix, w: x.w, comma: x.comma } : { ...x, ...read(x.w, t[i + 1]) });
+    if (t.length > 1 && t[0].comma && no(t[0]) && /^ନା/.test(clean(t[0].w))) t[0] = { w: t[0].w, k: 'i', hi: 'नहीं', comma: true };
     // words that only count (ଜଣ, ମସିହା) hand their ending to the number; "two persons" keeps a word for the persons
     t = t.flatMap((x, i) => { if (x.hi !== '-') return [x]; const b = t[i - 1], n = t[i + 1]; if (x.c && b?.num) { b.c = x.c; b.clock = false; } return clean(x.w) === 'ଜଣ' && !(n && (n.k === 'n' || n.k === 'a')) ? [{ ...x, hi: 'आदमी', k: 'n', man: true, pl: true }] : []; });
     // the end of a question: କି, ନା, ତ, ନୁହେଁ କି; "or not" in the middle
     const at = (n, r) => r.test(clean(t.at(-n)?.w || '')); const k0 = t.findIndex((x, i) => i && clean(x.w) === 'କି' && t[i + 1] && /^ନାହି?ଁ$/.test(clean(t[i + 1].w))); if (k0 > 0) { t.splice(k0, 2); or = true; if (ask) ask = 1; }
     if (ask && t.length > 2) { const n = at(1, /^କି$/) ? 2 : 1, b = t.at(-n - 1); if (b && (at(n, /^ନୁହେଁ$/) && (b.comma || finite(b)) || at(n, /^(ନାହିଁ|ନା)$/) && b.comma && finite(b))) { t.splice(-n); tag = ', है न?'; b.comma = false; ask = 0; } }
+    // "a human or a robot?"
+    for (let i = 1; i < t.length - 1; i++) if (clean(t[i].w) === 'କି' && !finite(t[i - 1]) && /^[na]$/.test(t[i - 1].k) && /^[na]$/.test(t[i + 1].k) && !t[i - 1].c && !t[i + 1].c) { t[i] = { w: '', k: 'i', hi: 'या' }; if (!ask) ask = 1; }
     if (t.length > 1 && at(1, /^ତ$/) && ask) { t.pop(); tag = ' न?'; ask = 0; } else if (t.length > 1 && at(1, /^(କି|ନା)$/)) { const y = at(1, /^କି$/); t.pop(); if (bang && y) wish = true; else ask = y || ask ? 2 : 0; }
     if (ask && t.length > 3 && clean(t.at(-2).w) === 'ନା' && finite(t.at(-3)) && !t.at(-1).verb) { const [v, , y] = t.splice(-3); v.comma = false; t.push({ w: '', k: 'i', hi: 'या' }, y, v); ask = 2; }
     t.forEach((x, i) => {
@@ -154,12 +157,18 @@ export function build(text, known = new Set()) {
       // "happy" or "happiness", "cold" or "the cold"
       const a = x.all?.find(q => q.k === 'a'), s = x.all?.find(q => q.k === 'n'); if (b && /वार$/.test(b.hi) && b.day && x.hi === 'दिन' && !x.c) x.drop = true;
       if (a && s && !x.c) Object.assign(x, n?.k === 'post' || n?.verb?.some(r => /^(ଲାଗ|ମିଳ|ଦେ|ଅନୁଭବ)$/.test(r.v.or)) || b?.c === 'ka' ? s : a);
+      if (clean(x.w) === 'ବିଷୟ' && x.k === 'post' && b && (b.k === 'a' || b.k === 'this' || b.num || NUMBER.test(b.hi) || /^(कौन सा|सब|कितना|कुछ)$/.test(b.hi))) Object.assign(x, { k: 'n', hi: 'विषय', by: 'में', all: null });
+      if (/^(ओडिया|हिंदी|अंग्रेज़ी|संस्कृत)$/.test(x.hi) && x.k === 'n' && !x.c && !x.comma && n?.k === 'n' && !n.is && !n.man) Object.assign(x, { k: 'a', all: null });
+      if (x.k === 'post' && LONE[x.hi] && b && /ମାନେ$/.test(clean(b.w))) Object.assign(x, { k: 'i', hi: LONE[x.hi], all: null });
+      if (clean(x.w) === 'କଷ୍ଟ' && a && n?.verb?.some(r => r.v.or === 'ଲାଗ') && t.slice(0, i).some(y => y.k === 'n' && !y.man && !y.c && !y.day || y.verb?.some(r => r.t === 'inf'))) Object.assign(x, a);
+      if (x.hi === 'दो' && !x.c && i > 2 && (!n || n.is) && t[i - 2].hi === 'और') x.hi = 'दोनों';
       // a verb or a noun: ବହି, ଖେଳ, ଭୁଲ
       if (x.verb && x.k !== 'v') { const end = !n || no(n) || n.k === 'i' && JOIN.test(n.hi) || x.comma, help = n?.verb?.some(r => HELP.has(r.v.or) && r.v.or !== 'ହେ' && r.v.or !== 'ନେ' && r.v.or !== 'ଦେ') && x.verb.some(r => r.t === 'i' || r.t === 'u'); x.is = help || end && i > 0 && finite(x) && !(b && (b.k === 'a' || b.k === 'this' || b.c === 'ka' || b.num || NUMBER.test(b.hi))); } else x.is = x.k === 'v';
-      if (x.hi === 'सर') x.is = !!x.verb && !!b && (!!b.verb?.some(r => r.t === 'i') || b.k === 'n' && !b.c && !b.comma);   // ସାର୍: "sir" or "finish"
+      if (clean(x.w) === 'କମ' && x.k !== 'v') x.is = false;
+      if (x.hi === 'सर') x.is = !!x.verb && !!b && (!!b.verb?.some(r => r.t === 'i') || b.k === 'n' && !b.c && !b.comma && !b.man);   // ସାର୍: "sir" or "finish"
       if (n?.verb?.some(r => idiom.get(`${loose(x.w)} ${r.v.or}`)?.sure)) { x.is = false; x.k = 'n'; }
       // calling somebody: "Ravi, come here"
-      if (x.man && !x.is && !x.c && !x.pl && !(n && (n.man || n.hi === 'और')) && (/^(सर|मैडम)$/.test(x.hi) ? x.comma || !n : x.comma && (!i || b.comma) || !n && b?.comma)) Object.assign(x, { k: 'i', fixed: true, man: false });
+      if (x.man && !x.is && !x.c && !x.pl && !(n && (n.man || n.hi === 'और')) && (/^(सर|मैडम)$/.test(x.hi) ? (x.comma || !n) && !(b?.man && !b.c && !b.comma) : x.comma && (!i || b.comma) || !n && b?.comma)) Object.assign(x, { k: 'i', fixed: true, man: false });
       if (x.hi === 'आदमी' && !x.pl && x.c && /ଙ୍କ/.test(x.w) && !(b && (b.k === 'this' || b.c === 'ka' || b.hi === 'एक'))) x.pl = true;
     }); t = t.filter(x => !x.drop);
     // "... ବୋଲି ...": what was said comes after the speaker
@@ -167,6 +176,8 @@ export function build(text, known = new Set()) {
       let said = t.slice(0, b), by = t.slice(b + 1); const first = t[0]; if (!by.some(x => x.k === 'who' && !x.c || x.k === 'n' && x.man && !x.c)) { by = [first, ...by]; if (first.k !== 'who') said = [{ w: 'ସେ', k: 'who', who: WHO.he, c: '' }, ...said.slice(1)]; }
       const first2 = clause(by); before = null; return `${ask === 2 ? 'क्या ' : ''}${first2} कि ${clause(said)}${or ? ' या नहीं' : ''}${ask ? '?' : '।'}`;
     }
+    const m = t.findIndex((x, i) => i && /^(ଥିଲେ|ଥିଲା)$/.test(clean(x.w)) && t[i - 1].k !== 'post'); if (m > 0 && m < t.length - 1 && t.slice(m + 1).every(x => !x.is && (/^[na]$/.test(x.k) || x.num || x.c === 'ka')) && t.slice(m + 1).some(x => x.k === 'n' && !x.c)) t.push(...t.splice(m, 1));
+    tongue = t.some(x => /^(ओडिया|हिंदी|अंग्रेज़ी|भाषा)$/.test(x.hi));
     // a clause ends after its verb, and before words such as "but" and "because"
     const cl = [[]]; t.forEach((x, i) => {
       const n = t[i + 1], now = cl.at(-1); if (x.k === 'i' && (JOIN.test(x.hi) || x.hi === 'जो' && t[i - 1]?.comma) && now.length && !(now.length === 1 && now[0].k === 'i')) cl.push([]); cl.at(-1).push(x); if (!n || !x.is || !finite(x) && !no(x)) return;
@@ -214,6 +225,15 @@ export function build(text, known = new Set()) {
     for (const x of t) if (x.hi === 'फल' && (V?.v?.or === 'ବାହାର' || t.some(y => /^(परीक्षा|टेस्ट|इंटरव्यू)$/.test(y.hi)))) x.hi = 'परिणाम';
     // "I will become an engineer"
     if (V?.v?.or === 'ହେ' && !V.v.idiom && /^(will|inf|would)$/.test(V.r.t) && t.length > 1 && t.at(-1).k === 'n' && t.at(-1).man && !t.at(-1).c && t.some((x, n) => n < t.length - 1 && !x.c && (x.k === 'who' || x.man))) { V.hi = 'बन'; V.v = { ...V.v, idiom: true }; }
+    // "I am preparing for the exam", not "I am getting ready"; cooking without naming the food; never has he sat in a plane; he is no more
+    if (V?.hi === 'तैयार हो' && /^(doing|wasdoing)$/.test(V.r.t) && t.some((x, n) => x.k === 'n' && !x.man && t[n + 1]?.hi === 'के लिए')) V = { ...V, hi: 'तैयारी कर' };
+    if (V?.v?.or === 'ରାନ୍ଧ' && !V.v.idiom && !t.some((x, n) => x.k === 'n' && !x.c && !x.man && !x.day && t[n + 1]?.k !== 'post')) V = { ...V, hi: V.hi.replace('पका', 'खाना बना') };
+    if (V?.v?.or === 'ବସ' && V.no && V.r.t === 'has' && !V.v.aux && t.some(x => x.hi === 'कब' || x.hi === 'कभी')) V = { ...V, r: { ...V.r, t: 'past' } };
+    if (V?.v?.be && V.no && V.r.t === 'does' && t.some(x => x.man && !x.c) && t.every(x => x.man && !x.c || x.c === 'ka' || x.k === 'a' || clean(x.w) === 'ଆଉ')) { const k = t.findIndex(x => clean(x.w) === 'ଆଉ'); if (k > 0) { t.splice(k, 1); V.gone = true; } }
+    if (V?.v?.s && /मिल/.test(V.hi)) for (const x of t) if (x.k === 'post' && x.hi === 'के साथ') x.hi = 'से';
+    // "uncle house": the house of the uncle. "My home Cuttack": it is there
+    for (let n = 0; n < t.length - 1; n++) if (t[n].k === 'n' && t[n].man && !t[n].c && !t[n].is && t[n + 1].hi === 'घर' && !t[n + 1].is && (/^[1wu]$/.test(V?.r?.p || '') || t.some(x => x.k === 'who' && !x.c))) t[n].c = 'ka';
+    if (!V || V.v?.be) { const h = t.findIndex(x => x.hi === 'घर' && !x.c), q = t.findIndex((x, n) => n > h && x.place && !x.c && t[n + 1]?.k !== 'post'); if (h >= 0 && q > 0 && !t.some(x => x.c === 'me')) t[q].c = 'me'; }
     // who does it
     const inner = x => x.is && x.verb.some(r => /^(to|inf|i|i2|whodid|whodoes|as|of|in)$/.test(r.t)), p0 = V?.r?.p || '', about = n => t[n + 1]?.k === 'post', led = ([x, n]) => !x.man && t.slice(n + 1).some(inner);
     // a person who belongs to a verb inside the clause: "before HE came", "the film WE saw"
@@ -235,12 +255,13 @@ export function build(text, known = new Set()) {
     // a number makes the next noun plural
     t.forEach((x, n) => { if (!(x.num || NUMBER.test(x.hi) && x.hi !== 'एक' || /^(बहुत सारा|कुछ|कितना|सभी|दोनों)$/.test(x.hi)) || clean(x.w) === 'କେଡ଼େ' || x.c || x.clock) return; const h = t.slice(n + 1).find(y => !(y.k === 'a' || y.k === 'i' && !y.c)); if (h?.k === 'n' && !/^(तारीख|जनवरी|फरवरी|मार्च|अप्रैल|मई|जून|जुलाई|अगस्त|सितंबर|अक्टूबर|नवंबर|दिसंबर)$/.test(h.hi) && !(x.hi === 'कितना' && !/ଟି/.test(x.w) && !COUNT.test(h.hi)) && !(x.hi === 'कुछ' && !COUNT.test(h.hi))) { h.pl = true; if (h === S) numbered = true; } });
     if (S && !who && !isInf && p === '3' && (S.pl || numbered || group)) p = 'r'; if (S && !who && p0 === 'r' && S.man && !S.r && !S.pl && !S.many && !/^(शिक्षक|डॉक्टर|अध्यापक|मैनेजर|सर|मैडम|प्रधानमंत्री|मुख्यमंत्री|अधिकारी|मालिक)$/.test(S.hi) && S.hi !== '' && /^(बच्चा|लड़का|लड़की|छात्र|छात्रा|आदमी|औरत|दोस्त|किसान|मज़दूर)$/.test(S.hi)) S.pl = true; if (V?.v?.be && S && !who) { /* they are my friends */ } else if (V?.v?.be || !V) { if (who?.[6] && who[5] !== 'u' && who !== WHO.sir) for (const x of t) if (x.k === 'n' && !x.c && x !== S && !t.some(y => /^(एक)$/.test(y.hi))) x.pl = true; }
+    if (S?.hi === 'गाना' && !S.pl && /^(लग|है)$/.test(V?.hi) && !t.some(x => x.k === 'this' || x.hi === 'एक')) { S.pl = true; if (p === '3') p = 'r'; }
     const fem = !!S?.f && !who, more = S ? who ? !!who[6] : !!(S.pl || S.r || S.many || group || p === 'r') : p === 'w' || p === 'r' || p === 'u';
     if (/^(ହେ|ପଡ଼)$/.test(V?.v?.or) && !V.v.idiom && t.at(-1)?.is && t.at(-1).verb.some(r => r.t === 'to') || V?.v?.be && t.at(-1)?.is && t.at(-1).verb.some(r => r.t === 'to') && t.some(x => x.c === 'ko' || x.c === 'ka')) V.must = true;
     // special verbs: he is sleeping, he is sitting, I know, I used to live
     if (V?.r?.t === 'u' && V.v.aux) V.r = { ...V.r, t: sp === '3' ? 'if' : 'does' };
-    if (V?.r && !V.v.aux) { const o = V.v.or, k = V.r.t; if (V.v.idiom && /^इंतज़ार /.test(V.v.hi)) V.r = { ...V.r, t: { has: 'doing', had: 'wasdoing', willhave: 'willdo' }[k] || k }; if (o === 'ଶୋ' && k === 'willhave') V.r = { ...V.r, t: 'willdo' }; if (k === 'u') V.r = { ...V.r, t: sp === '3' || sp === 'r' && !who ? 'if' : V.r.p === 'w' && !S && !V.no ? 'if' : 'does' }; if (k === 'do' && p === 'u' && (who === WHO.you || ask) && !(V.no && !ask && /^(चिंता कर|परेशान हो|डर|डर लग|रो|गुस्सा कर|दुखी हो|उदास हो|झूठ बोल|शोर कर|देर कर|भूल)$/.test(V.hi))) V.r = { ...V.r, t: 'does' }; if (/^(ଜାଣ|ଚିହ୍ନ)$/.test(o) && /^(has|wouldhave)$/.test(k)) V.r = { ...V.r, t: k === 'has' ? 'does' : 'would' }; if (o === 'ଶୋ' && /^ha[sd]$/.test(k) || o === 'ଚାଲ' && k === 'has' && !V.v.idiom) V.r = { ...V.r, t: k === 'has' ? 'doing' : 'wasdoing' }; if (o === 'ବସ' && /^ha[sd]$/.test(k)) V.still = true; if (o === 'ରହ' && k === 'doing') V.r = { ...V.r, t: 'does' }; if (k === 'wasdoing' && (o === 'ରହ' || t.some(x => x.k === 'i' && clean(x.w) === 'ଆଗେ'))) V.r = { ...V.r, t: 'used' }; }
-    if (V?.v?.or === 'ପଢ଼' && !V.v.idiom && !V.v.aux && !t.some((x, n) => n !== sub && x.k === 'n' && !x.day && (!x.c || x.c === 'me' && !/^(माध्यम|भाषा|स्कूल|कॉलेज|कक्षा|श्रेणी|विश्वविद्यालय|घर|लाइब्रेरी|पुस्तकालय|गाँव|शहर|हॉस्टल|छात्रावास)$/.test(x.hi)) && !/^(माध्यम|भाषा)$/.test(t[n + 1]?.hi) && !about(n)) && !t.some(x => /^(कुछ|क्या|कितना|जो|सब|यह|वह)$/.test(x.hi)) && !t.some((x, n) => n !== sub && x.k === 'who' && !x.c)) V.hi = 'पढ़ाई कर';   // without a book: to study
+    if (V?.r && !V.v.aux) { const o = V.v.or, k = V.r.t; if (V.v.idiom && /^इंतज़ार /.test(V.v.hi)) V.r = { ...V.r, t: { has: 'doing', had: 'wasdoing', willhave: 'willdo' }[k] || k }; if (o === 'ଶୋ' && k === 'willhave') V.r = { ...V.r, t: 'willdo' }; if (k === 'u') V.r = { ...V.r, t: sp === '3' || sp === 'r' && !who ? 'if' : V.r.p === 'w' && !S && !V.no ? 'if' : 'does' }; if (k === 'do' && p === 'u' && (who === WHO.you || ask) && !(V.no && !ask && /^(चिंता कर|परेशान हो|डर|डर लग|रो|गुस्सा कर|दुखी हो|उदास हो|झूठ बोल|शोर कर|देर कर|भूल)$/.test(V.hi))) V.r = { ...V.r, t: 'does' }; if (/^(ଜାଣ|ଚିହ୍ନ)$/.test(o) && /^(has|wouldhave)$/.test(k)) V.r = { ...V.r, t: k === 'has' ? 'does' : 'would' }; if (o === 'ଶୋ' && /^ha[sd]$/.test(k) || o === 'ଚାଲ' && k === 'has' && !V.v.idiom) V.r = { ...V.r, t: k === 'has' ? 'doing' : 'wasdoing' }; if (o === 'ବସ' && /^ha[sd]$/.test(k)) V.still = true; if (o === 'ରହ' && k === 'doing') V.r = { ...V.r, t: 'does' }; if (k === 'wasdoing' && (o === 'ରହ' || t.some(x => x.k === 'i' && (clean(x.w) === 'ଆଗେ' || /^बचपन/.test(x.hi))))) V.r = { ...V.r, t: 'used' }; }
+    if (V?.v?.or === 'ପଢ଼' && !V.v.idiom && !V.v.aux && !t.some((x, n) => n !== sub && x.k === 'n' && !x.day && (!x.c || x.c === 'me' && !/^(माध्यम|भाषा|स्कूल|कॉलेज|कक्षा|श्रेणी|विश्वविद्यालय|घर|लाइब्रेरी|पुस्तकालय|गाँव|शहर|हॉस्टल|छात्रावास|फ़ोन|कंप्यूटर|लैपटॉप|यूट्यूब|कमरा|छत|मेज़|बिस्तर|पार्क|बगीचा)$/.test(x.hi)) && !/^(माध्यम|भाषा)$/.test(t[n + 1]?.hi) && !about(n)) && !t.some(x => /^(कुछ|क्या|कितना|जो|सब|यह|वह)$/.test(x.hi)) && !t.some((x, n) => n !== sub && x.k === 'who' && !x.c)) V.hi = 'पढ़ाई कर';   // without a book: to study
     // Odia leaves "I" out more often than English can
     const lead = S || !V?.r || V.need || V.must || V.please || V.still || /^(do|inf|if)$/.test(V.r.t) ? null : { 1: WHO.I, w: WHO.we, u: WHO.you, r: ask ? WHO.sir : null }[p] || null, add = lead && lead !== before; before = S ? who : lead || before;
     const byWhom = V && !V.need && !V.must && V.trans && PERFECT.has(V.r.t), wants = V?.need, obj = t.filter((x, n) => n !== sub && x.k === 'n' && !x.c && !x.day && !UNIT.test(x.hi) && !about(n)).at(-1);
@@ -250,7 +271,7 @@ export function build(text, known = new Set()) {
     const verbAfter = n => t.slice(n + 1).find(y => y.is)?.verb[0].v || V?.v, part = v => v?.k ? ' का' : v?.K ? ' की' : v?.s ? ' से' : ' को', comes = !!V?.v && !V.v.be && COMES.test(V.hi); let when = false;
     if (comes ? !t.some(x => x.k === 'who' || x.man) && /^(does|doing|has|past|wasdoing)$/.test(V.r.t) : add) out.push(comes ? ask ? 'तुम्हें' : 'मुझे' : lead[byWhom ? 1 : 0]);
     for (let n = 0; n < t.length; n++) {
-      const x = t[n], nx = t[n + 1], head = t.slice(n + 1).find(y => !(y.k === 'a' || y.k === 'i' && !y.c || y.k === 'who' && y.c === 'ka' || y.k === 'this')), H = head?.k === 'n' ? { f: head.f, pl: head.pl || head.many || head.r && !head.f, ob: !!head.c || head.day || UNIT.test(head.hi) || about(t.indexOf(head)) || head === S && byWhom } : null, post = nx?.k === 'post' ? nx : null, say = w => out.push(w + (x.comma && n < t.length - 1 ? ',' : ''));
+      const x = t[n], nx = t[n + 1], head = t.slice(n + 1).find(y => !(y.k === 'a' || y.k === 'i' && !y.c || y.k === 'who' && y.c === 'ka' || y.k === 'this')), H = head?.k === 'n' ? { f: head.f, pl: head.pl || head.many || head.r && !head.f, ob: !!head.c || (head.day || UNIT.test(head.hi)) && head !== S || about(t.indexOf(head)) || head === S && (byWhom || wants) } : null, post = nx?.k === 'post' ? nx : null, say = w => out.push(w + (x.comma && n < t.length - 1 ? ',' : ''));
       if (x.is) { // a verb inside the clause
         const r = x.verb.find(q => /^(inf|to|i|i2|of|in|as|from|till|whodid|whodoes|past|had|u|x)$/.test(q.t)) || x.verb[0], s = r.v.be ? 'हो' : r.v.or === 'ପଢ଼' && !r.v.idiom && !t.slice(0, n).some(y => y.k === 'n' && !y.day && !y.man && (!y.c || y.c === 'me') || /^(कुछ|क्या|कितना|जो|सब|यह|वह)$/.test(y.hi)) ? 'पढ़ाई कर' : r.v.hi, main = V?.v?.or;
         if (r.t === 'i' && nx?.is && nx.verb.some(q => q.v.or === 'ସାର' && /^i2?$/.test(q.t))) { n++; say(`${s}ने के बाद`); continue; }
@@ -261,6 +282,7 @@ export function build(text, known = new Set()) {
         const end = { of: 'ने का', in: 'ने में', as: 'ने के कारण', from: 'ने से', till: 'ने तक', whodoes: 'ने वाला', u: 'ते हुए' }[r.t]; if (end) { say(s + end); continue; }
         if (r.t === 'whodid') { say(r.v.be ? 'होने वाला' : `${done(s, H?.f, H?.pl)} ${H?.f ? 'हुई' : H?.pl || H?.ob ? 'हुए' : 'हुआ'}`); continue; } if (r.t === 'x') { say(done(s, H?.f, H?.pl)); continue; }
         // ...ଲେ: if
+        if (!r.v.be && r.t === 'past' && V?.r?.t === 'does' && !ask && !V.no && (!S || S.k === 'n' && !S.man) && !t.slice(0, n).some(y => y.k === 'who' && !y.c || y.man && !y.c) && /^(मिल|हो|रह|बढ़|सुधर|बन|आ|है|कम हो|ठीक हो)$/.test(V.hi)) { say(`${s}ने से`); continue; }
         const back = t.slice(0, n).reverse(), w = t.slice(0, n).find(y => y.k === 'who' && !y.c) || back.find(y => y.k === 'n' && !y.c && y.man) || back.find(y => y.k === 'n' && !y.c && !y.day); if (!pre.includes('अगर')) pre.push('अगर'); say(`${r.v.be || r.t === 'had' ? V?.r?.t === 'will' ? may(s, w?.k === 'who' ? w.who[5] || '3' : '3') : r.v.be ? habit(s, w?.f, 0) : verb(s, 'wouldhave', '3', w?.f, 0) : may(s, w?.k === 'who' ? w.who[5] || '3' : w?.pl || w?.r ? 'r' : '3')} तो`); continue;
       }
       if (x.k === 'who') {
@@ -276,7 +298,7 @@ export function build(text, known = new Set()) {
         say(n === sub && isInf !== true && (wants || V?.must || comes) ? to : n === sub && !V && t.some(y => y.is && y.verb.some(r => r.t === 'inf')) ? `${his}ा` : n === sub && byWhom ? by : a); continue;
       }
       if (x.k === 'this') { say(x.which ? H?.ob ? 'जिस' : 'जो' : H?.ob ? H.pl ? { यह: 'इन', वह: 'उन' }[x.who[0]] : x.who[4] : H?.pl ? { यह: 'ये', वह: 'वे' }[x.who[0]] : x.who[0]); continue; }
-      if (x.k === 'post') { if (x.hi === 'के बिना' && nx?.k === 'n') { out.push('बिना'); nx.c = ''; nx.end = ' के'; continue; } const lone = { 'के पास': 'पास', पर: 'ऊपर', 'से पहले': V?.already ? 'पहले ही' : 'पहले', 'के बाद': 'बाद में', 'के ऊपर': 'ऊपर', 'के नीचे': 'नीचे', 'के अंदर': 'अंदर', 'के बाहर': 'बाहर', 'के पीछे': 'पीछे', 'के सामने': 'सामने', 'के साथ': 'साथ में' }[x.hi]; say(lone || x.hi); continue; }
+      if (x.k === 'post') { if (x.hi === 'के बिना' && nx?.k === 'n') { out.push('बिना'); nx.c = ''; nx.end = ' के'; continue; } const lone = x.hi === 'से पहले' ? V?.already ? 'पहले ही' : 'पहले' : LONE[x.hi]; say(lone || x.hi); continue; }
       if (x.k === 'a') { const z = x.c && !H; if (z && /ଙ୍କ|ମାନ/.test(x.w)) { if (post) n++; say(`${x.hi.replace(/ा$/, '')}ों${post ? ` ${post.hi}` : x.c === 'ko' ? part(verbAfter(n)) : { ka: ' का', se: ' से', me: ' में' }[x.c]}`); continue; } say(like(x.hi, good ? {} : H || (S && !isInf && (!V || V.v?.be || /^(लग|हो)$/.test(V.hi)) ? { f: S.f && !who, pl: who ? who[6] : S.pl } : {})) + (z ? { ko: ' को', ka: ' का', se: ' से', me: ' में' }[x.c] || '' : '')); continue; }
       if (x.k === 'i') {
         if (x.hi === 'अब' && V?.no) { say('अभी'); continue; }
@@ -288,7 +310,7 @@ export function build(text, known = new Set()) {
         say((/^(कितना|इतना|उतना|जितना|कौन सा|थोड़ा|पूरा|बहुत सारा)$/.test(x.hi) ? like(x.hi, H || { f: S?.f }) : x.hi) + (x.c ? ` ${{ ko: 'को', ka: 'का', se: 'से', me: 'में' }[x.c]}` : '')); continue;
       }
       // nouns
-      const mine = t.slice(Math.max(0, n - 2), n).some(y => y.c === 'ka'), word = x.alt && mine ? x.alt : x.hi, erg = n === sub && byWhom, v = verbAfter(n), far = x.c === 'ko' && !x.man && (FAR.has(v?.or) || FAR.has(v?.aux)), N = noun(word, { f: x.f, pl: x.pl || x.many, ob: !!x.c || !!post || erg || !!x.end }); if (x.one) out.push('एक');
+      const mine = t.slice(Math.max(0, n - 2), n).some(y => y.c === 'ka'), word = x.alt && (mine || x.man && out.at(-2) === 'और' || x.hi === 'रुपये' && !(t[n - 1]?.num || NUMBER.test(t[n - 1]?.hi) || /^(कितना|इतना|उतना|जितना)$/.test(t[n - 1]?.hi))) ? x.alt : x.hi, erg = n === sub && byWhom, v = verbAfter(n), far = x.c === 'ko' && !x.man && (FAR.has(v?.or) || FAR.has(v?.aux)), N = x.place ? word : noun(word, { f: x.f, pl: x.pl || x.many, ob: !!x.c || !!post || erg || !!x.end || n === sub && wants }); if (x.one) out.push('एक');
       const b = t[n - 1], days = UNIT.test(x.hi) && (b?.num || NUMBER.test(b?.hi) || /^(कुछ|कितना|बहुत सारा)$/.test(b?.hi) || /^(एक|कुछ|कितनी) /.test(x.hi));
       if (post && days && /^(के नीचे|से पहले|के बाद)$/.test(post.hi)) { n++; say(`${noun(x.hi, { f: x.f, ob: true })} ${post.hi === 'के बाद' ? 'बाद' : 'पहले'}`); continue; }
       if (post) { n++; out.push(`${N} ${post.hi}${post.comma ? ',' : ''}`); continue; }
@@ -308,8 +330,9 @@ export function build(text, known = new Set()) {
       if (t1 === 'inf') { if (!ask) pre.unshift('चलो'); t1 = 'if'; q = 'w'; }
       if (t1 === 'will' && /^[ur3]$/.test(q) && !S && !ask && pre.concat(out).some(x => /^(कृपया|माफ)/.test(x))) { t1 = 'do'; q = 'r'; } if (t1 === 'will' && ask && /^[1w]$/.test(q)) t1 = / सक$/.test(hi) ? 'does' : 'if';
       if (byWhom) { const o = V.v.k || V.v.K ? null : obj; f = o ? !!o.f : V.v.K || WOMAN.test(hi); m = !!o?.pl; q = m ? 'r' : '3'; } if (V.must) { f = m = false; q = '3'; if (V.v.or === 'ପଡ଼') hi = 'पड़'; } if (t1 === 'if' && S && !who) q = S.pl ? 'r' : '3'; if (comes) { f = /^(याद|पसंद)/.test(hi) ? fem : /^(देर|नींद|भूख|प्यास|ठंड|गर्मी|शर्म|उल्टी|खुशी)/.test(hi); m = false; q = '3'; } if (V.v.pass) hi = `${done(V.v.pass.or === 'କହ' && /^(ओडिया|हिंदी|अंग्रेज़ी|भाषा)$/.test(S?.hi) ? 'बोल' : V.v.pass.hi, f, m)} जा`; if (/^(ନାଁ|ନାମ)$/.test(S?.w) && hi === 'कह') hi = 'बोल';
+      if (V.v.or === 'କହ' && !V.v.idiom && /^कह/.test(hi) && (obj ? /^(सच|झूठ)$/.test(obj.hi) : (tongue || t.some(x => /^(धीरे|ज़ोर से|साफ|जल्दी)/.test(x.hi))) && !t.some(x => x.c === 'ko' || /^(कुछ|क्या|यह|वह|फिर से)$/.test(x.hi)))) hi = hi.replace('कह', 'बोल');
       if (V.v.or === 'କହ' && !V.v.idiom && r.t === 'doing') { if (who === WHO.I && obj?.man && !obj.c) { out.push('हूँ'); return end(); } if (obj?.man && who || who === WHO.who) hi = 'बोल'; }
-      const s = V.v.be ? t1 === 'does' ? IS[q] : t1 === 'past' ? was(q, f) : t1 === 'will' ? will('हो', q, f) : t1 === 'would' ? habit('हो', f, m) : 'हो' : / है$/.test(hi) ? hi : V.still ? `${done(hi, f, m)} ${f ? 'हुई' : m ? 'हुए' : 'हुआ'} ${t1 === 'has' ? IS[q] : was(q, f)}` : V.please && t1 === 'will' ? `${hi}ना` : verb(hi, t1, q, f, m), not = !V.no ? '' : t1 === 'do' || V.please ? 'मत ' : 'नहीं ', [a] = split(hi); out.push(not && a && NOUNS.test(hi) && s.startsWith(a) ? a + not + s.slice(a.length) : not + s);
+      const s = V.gone ? `अब नहीं ${f ? 'रही' : 'रहे'}` : V.v.be ? t1 === 'does' ? IS[q] : t1 === 'past' ? was(q, f) : t1 === 'will' ? will('हो', q, f) : t1 === 'would' ? habit('हो', f, m) : 'हो' : / है$/.test(hi) ? hi : V.still ? `${done(hi, f, m)} ${f ? 'हुई' : m ? 'हुए' : 'हुआ'} ${t1 === 'has' ? IS[q] : was(q, f)}` : V.please && t1 === 'will' ? `${hi}ना` : verb(hi, t1, q, f, m), not = !V.no || V.gone ? '' : t1 === 'do' || V.please ? 'मत ' : 'नहीं ', [a] = split(hi); out.push(not && a && (NOUNS.test(hi) || hi === 'याद रह') && s.startsWith(a) ? a + not + s.slice(a.length) : not + s);
     }
     return end();
   }

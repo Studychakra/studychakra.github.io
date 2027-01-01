@@ -1,9 +1,9 @@
 # Progress
 
-Last update: 1 January 2027, 17:40 (India). The owner went to sleep and said: make everything I told you live (this is the yes for all points below). Work goes on in the cloud without the owner.
+Last update: 1 January 2027, 21:25 (India). The owner said: make everything I told you live (this is the yes for all points below).
 
 ## Order of work now
-A. Students cannot delete their scores any more: **done and live** (`2f473b7`). The owner must still paste `tools/firestore.rules` version 4 in Firebase (send the text with the owner's address only in the chat, never in this repository). It is published when `documents/rules/4` answers 404 and not 403.
+A. Students cannot delete their scores any more: **done and live** (`2f473b7`). The owner published `tools/firestore.rules` version 4 in Firebase (checked: `documents/rules/4` answers 404).
 B. Choose the exam after the login: **done and live** (`e0a6966`). Each section of the catalog without a `page` is one choice (`exam`, `examFor` are its texts). Code: `fields`, `field`, `mine`, `chooseField` in `core.js`. The older browser tests need `prefs.field: 'all'` in the saved state.
 C. English course, points 2 to 4 below.
 
@@ -23,16 +23,15 @@ Asked later the same day:
 4. Whatever the learner types (Hindi, Odia, off-topic) comes out in English, and a choice of Indian, British and American English.
 
 ## Next step
-`main` is at `5098f81` (A and B). On the work branch and **tested, going live next**: the recorded voices (six voices in `assets/voice/`) and the translator (any language in My sentence, chat and call).
+Live on `main` (`096f043`): voices, translator and the new "My sentence" checker.
 
-1. **Going live with voices and translator.** Bring everything except `assets/js/english-check.js` and `tools/drafts/` into a clean copy of `main`, run the tests there (`any`, `voice`, `mic`, `flow`, `flow2`, `flow3`, `links`, `all`), push, look at the live site.
-2. **Open talk ("like an AI").** A partner that works without an account and without cost: `tools/english/free.txt` to `content/english/free.json`, engine `assets/js/english-partner.js`: topic questions with follow-ups, answers to the questions of the learner, reactions to nouns and verbs, every language through `english-any.js`, first entry in the list of talks, always open, as chat and as call. Speak its lines with `tools/voice/make.py` (new pack `free`, also the four `ASIDE` lines of `english-talk.js`).
-   Real AI: Firebase AI Logic (Gemini) is not switched on in the project, only the owner can do that in the Firebase console. Prepare it behind a switch in `content/catalog.json` (18+ rule of Google, shared free limits).
-3. **"My sentence" checker** (`assets/js/english-check.js`): the new version is in `tools/drafts/english-check.js` and `sense.js`. The file in `assets/js/` is the live version.
-4. More Odia words for `content/english/odia.txt` (test: `tools/drafts/translate/`).
-5. At the end: delete `tools/drafts/`, look at the live site, final report to the owner in simple Hindi: rules for Firebase to paste, translator (17 MB once), choice of the exam, "Erase my progress", reminder about the Mech Study password.
+1. **Open talk ("like an AI")**: written and tested on the work branch, not live yet. Text `tools/english/free.txt` (`node tools/english.mjs` makes `content/english/free.json`), engine `assets/js/english-partner.js`, screen `assets/js/english-free.js`, call and keyboard `assets/js/english-phone.js`. Tests: `tools/drafts/tests/open.cjs`, tools in `tools/drafts/talk/`.
+   Left: the recordings of its lines. `node tools/voice/list.mjs`, `node tools/voice/sounds.mjs`, `tools/voice/make.py speak`, then `make.py pack` (46 new packs `free...`, pack `site` changes, all others must stay the same). Then all browser tests, then live (never `tools/drafts/`).
+2. Translator: 700 more Odia words, habits, exams, food, names: **done on the work branch**, goes live together with the open talk.
+3. Real AI: Firebase AI Logic (Gemini) is not switched on in the project, only the owner can do that in the Firebase console. Not built: it cannot be tested before that. Only explain it in the report (18+ rule of Google, shared free limits).
+4. At the end: delete `tools/drafts/`, look at the live site, final report to the owner in simple Hindi: rules for Firebase to paste, translator (17 MB once), choice of the exam, "Erase my progress", reminder about the Mech Study password.
 
-Test scripts for the browser are in `tools/drafts/tests/` (they expect to lie next to each other in a scratch folder; paths are at the top of each file).
+Test scripts for the browser are in `tools/drafts/tests/` (they expect to lie next to each other in a scratch folder; paths are at the top of each file). Sentences for the checker: `own.mjs`, `alarms.mjs`, `marks.mjs`, `check.mjs` there.
 
 ## Live already (1 January 2027)
 - English course, Heat Transfer tests (`heat-transfer-practice-1`, `heat-expected-1` to `-4`), new Mech Study password.

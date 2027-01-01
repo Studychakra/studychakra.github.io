@@ -1,7 +1,7 @@
 // Turns Hindi and Odia, also in English letters, into English on the phone itself, with the small model that Mozilla made for Firefox. Nothing that is written here leaves the phone.
 // Engine and model: assets/translate (see the README there). They are fetched once, after a touch, and then stay on the phone. Odia becomes Hindi first (english-odia.js), because nobody has an Odia model this small.
 import { which, sentences, prepare, polish } from './english-bridge.js';
-import { isRoman, isOdia, roman, romanOdia } from './english-roman.js';
+import { isRoman, isOdia, roman, romanOdia, rightName, typedName } from './english-roman.js';
 const DIR = 'assets/translate/', STORE = 'models-1', FILES = ['bergamot-translator-worker.wasm.gz', 'hi-en/model.bin.gz', 'hi-en/lex.bin.gz', 'hi-en/vocab.spm.gz'].map(f => DIR + f);
 export const SIZE = 17324093, MB = Math.round(SIZE / 1e6);
 // The engine needs WebAssembly with its fast instructions: Chrome and Edge since 2021, Safari since 16.4
@@ -54,8 +54,8 @@ let latin, latinOdia;
 
 // { from: the kind of the text, en: the English }
 export async function translate(text) {
-  const from = kind(text); if (!from || from === 'en') return { from, en: text.trim() }; await engine();
+  const from = kind(text); if (!from || from === 'en') return { from, en: text.trim() }; const named = /o$/.test(from) && typedName(text); if (named) return { from, en: named }; await engine();
   const asked = sentences(text).map(s => /\?/.test(s)), odia = /^o/.test(from) && await bridge(), hindi = odia ? odia.hindi(from === 'oo' ? (latinOdia ||= romanOdia(odia))(text) : text) : from === 'ro' ? (latin ||= roman(list.hi))(text, new Set(list.en.slice(0, 6000))) : text, all = sentences(hindi).map(s => ({ q: /\?/.test(s), ...prepare(s, !!odia) })), todo = all.filter(x => !x.en);
-  const out = todo.length ? await ask('translate', ['hi', todo.map(x => x.text)]) : []; todo.forEach((x, i) => { x.en = polish(out[i], x.back, x.q || x.asked || asked.length === all.length && asked[all.indexOf(x)]); });
+  const out = todo.length ? await ask('translate', ['hi', todo.map(x => x.text)]) : []; todo.forEach((x, i) => { x.en = polish(out[i], x.back, x.q || x.asked || asked.length === all.length && asked[all.indexOf(x)]); if (x.name) x.en = rightName(x.en, x.name); });
   return { from, hindi, en: all.map(x => x.en).filter(Boolean).join(' ') };
 }

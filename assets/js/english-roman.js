@@ -41,6 +41,24 @@ function soundOf(w) {
   return u.map(([c, v]) => c + (v === 'A' ? 'a' : v)).join('');
 }
 export const keyOf = w => tidy(soundOf(w));
+// ---------- names ----------
+// Family names have a fixed spelling. Other names are written by their sound.
+const FAMILY = { साहू: 'Sahu', साहु: 'Sahu', बेहेरा: 'Behera', महांति: 'Mohanty', मोहंती: 'Mohanty', महापात्र: 'Mohapatra', राउत: 'Rout', जेना: 'Jena', सेठी: 'Sethi', मल्लिक: 'Mallick', स्वाईं: 'Swain', पंडा: 'Panda', पटनायक: 'Patnaik', नायक: 'Nayak', बिस्वाल: 'Biswal', परिडा: 'Parida', सामल: 'Samal', लेंका: 'Lenka', दास: 'Das', दाश: 'Dash', मिश्रा: 'Mishra', मिश्र: 'Mishra', त्रिपाठी: 'Tripathy', पाणिग्रही: 'Panigrahi', प्रधान: 'Pradhan', सिंह: 'Singh', कुमार: 'Kumar', कुमारी: 'Kumari', शर्मा: 'Sharma', गुप्ता: 'Gupta', मांझी: 'Majhi', महाराणा: 'Maharana', दलाई: 'Dalai', बारिक: 'Barik', सेन: 'Sen', रेड्डी: 'Reddy', यादव: 'Yadav', आचार्य: 'Acharya', सतपथी: 'Satapathy', रथ: 'Rath', नंदा: 'Nanda', साहनी: 'Sahni' };
+const cap = w => w ? w[0].toUpperCase() + w.slice(1).toLowerCase() : w;
+export const nameOf = h => h.split(' ').map(w => FAMILY[w] || (/^[A-Za-z]+$/.test(w) ? cap(w) : cap(soundOf(w).replace(/aa/g, 'a').replace(/ii/g, 'i').replace(/uu/g, 'u').replace(/c(?!h)/g, 'ch').replace(/sv/g, 'sw') + (/\u094d[यरवल]$/.test(w) ? 'a' : '')))).join(' ');
+// How a name sounds, without its vowels
+const bones = s => s.toLowerCase().replace(/[^a-z ]/g, '').replace(/ph/g, 'f').replace(/sh|ch/g, 's').replace(/([bdgjkt])h/g, '$1').replace(/[aeiouyh ]/g, '').replace(/ck|q|c/g, 'k').replace(/[vw]/g, 'b').replace(/z/g, 'j').replace(/x/g, 'ks').replace(/(.)\1+/g, '$1');
+// "My name is …": the model knows many names, but it also turns Prakash into "the light"
+export function rightName(en, hindi) {
+  const m = en.match(/^(.*\bname(?:'s| is| was)) ([^.!?]+)([.!]?.*)$/i); if (!m || /^(not|what|who)\b/i.test(m[2])) return en; const ours = nameOf(hindi), own = ours.split(' '), got = m[2].replace(/^(?:the|a|an|Mr|Mrs|Ms)\.? /, '').split(' ');
+  const full = own.map((w, i) => got.length === own.length && /^[A-Z]/.test(got[i]) && bones(got[i]) === bones(w) && Math.abs(got[i].length - w.length) < 3 ? got[i] : w).join(' '); return `${m[1]} ${full}${m[3] || '.'}`;
+}
+// "mora nama debasis sahu", "mera naam rahul hai": the name is there in English letters already
+export function typedName(text) {
+  const m = text.trim().match(/^(?:(namaskar|namaskara|namaste|hello|hi+|hey)[,!. ]+)?(?:mera|mora|mor|mo|mero|moro)\s+(?:naam|nama|nam|naa|na|nan|naan|naama|name)\s+(?:(?:hai|hau?chh?i|heuchhi)\s+)?([a-z]+(?:\s+[a-z]+){0,2}?)(?:\s+(?:hai|he|hain|h|ate|aate|hei))?\s*[.!।]*$/i);
+  if (!m || m[2].split(/\s+/).some(w => /^(kya|kana|kan|kon|kaun|ki|ka|ko|ke|kahinki|nahi|nahin|nai|nuhen|nuhe|bhi|sabu|jana|jane|janata|jante|pata|to|ta|re|ru|ku|pain|aur|au|main|mein|mu|se|hai|lekin|kintu|likha|likh|batao|kaha|kuha|pachara|pucha|sahi|thik|accha|achha|bhala|sundar|bada|chhota|tha|thila|rakha|diya|liya|hun|hoon|i|my|is|mat|lo|le|de|do|par|pe|bol|bolo|puch|pucho|yaad|sun|suno)$/i.test(w))) return '';
+  return `${m[1] ? 'Hello! ' : ''}My name is ${m[2].split(/\s+/).map(cap).join(' ')}.`;
+}
 export const typedKey = w => tidy(w.toLowerCase().replace(/[^a-z]/g, '').replace(/chh?/g, 'c').replace(/ph/g, 'f').replace(/w/g, 'v').replace(/z/g, 'j').replace(/q/g, 'k').replace(/x/g, 'ks').replace(/aa/g, 'a').replace(/ee|ii/g, 'i').replace(/oo|uu/g, 'u').replace(/ou/g, 'au').replace(/ck/g, 'k'));
 const loose = k => k.replace(/([kgtdbjs])h/g, '$1').replace(/n$/, '').replace(/ai/g, 'e').replace(/au/g, 'o').replace(/m(?=[bp])/g, 'n').replace(/v/g, 'b');
 
