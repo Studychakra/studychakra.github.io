@@ -62,12 +62,6 @@ export async function check(c) {
 }
 function forget(c) { for (const l of c.locks || []) if (me()?.locks?.includes(l.id)) closeLock(l); put(ME, null); put(QUEUE, null); }
 export async function logout(c) { try { await flush(c); } catch { /* scores that could not be sent stay only on this device */ } forget(c); try { const { m, auth } = await firebase(c); await m.signOut(auth); } catch { /* offline */ } }
-export async function deleteMine(c) {
-  const user = await session(c), { m, db } = await firebase(c); if (!user) throw new Error('login');
-  put(QUEUE, null);
-  for (;;) { const r = await m.getDocs(m.query(m.collection(db, 'scores'), m.where('uid', '==', user.uid), m.limit(200))); if (r.empty) break; const b = m.writeBatch(db); r.docs.forEach(d => b.delete(d.ref)); await b.commit(); }
-  await m.deleteDoc(m.doc(db, 'students', user.uid)); forget(c); await m.signOut((await firebase(c)).auth);
-}
 
 // ---------- scores ----------
 // Gives a promise that says whether the score has reached the owner, or nothing if this score is not sent at all
