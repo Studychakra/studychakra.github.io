@@ -215,8 +215,14 @@ function inline(text) {
   }).join('').replace(/\uE000/g, '$');
 }
 // Two or more lines like |12|15|18| make a small table. A cell in **bold** is a heading.
-const TABLE = /\n*((?:^\|[^\n]+\|(?:\n|$)){2,})\n*/gm;
-const table = t => `<span class="qtab"><table>${t.trim().split('\n').map(r => `<tr>${r.slice(1, -1).split('|').map(c => /^\*\*[^*]+\*\*$/.test(c) ? `<th>${inline(c.slice(2, -2))}</th>` : `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table></span>`;
+// A wide table with a heading at the left is cut into pieces: they stand side by side on a computer and below each other on a phone.
+const TABLE = /\n*((?:^\|[^\n]+\|(?:\n|$)){2,})\n*/gm, HEAD = /^\*\*[^*]+\*\*$/, PIECE = 5;
+const cell = c => HEAD.test(c) ? `<th>${inline(c.slice(2, -2))}</th>` : `<td>${inline(c)}</td>`;
+function table(t) {
+  const rows = t.trim().split('\n').map(r => r.slice(1, -1).split('|')), n = rows[0].length - 1, cut = n > PIECE + 1 && rows.every(r => r.length === n + 1 && HEAD.test(r[0]));
+  const pieces = cut ? Array.from({ length: Math.ceil(n / PIECE) }, (_, i) => rows.map(r => [r[0], ...r.slice(1 + i * PIECE, 1 + (i + 1) * PIECE)])) : [rows];
+  return `<span class="qtab${cut ? ' cut' : ''}">${pieces.map(p => `<table>${p.map(r => `<tr>${r.map(cell).join('')}</tr>`).join('')}</table>`).join('')}</span>`;
+}
 export const rich = text => String(text ?? '').replace(/\r\n?/g, '\n').split(TABLE).map((p, i) => i % 2 ? table(p) : inline(p)).join('');
 
 // Plain text version, for search, sharing and lists

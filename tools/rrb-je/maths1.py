@@ -274,8 +274,8 @@ def fraction_power(r, v):
 def telescope_surds(r, v):
     a, b = r.choice([(4, 49), (1, 64), (9, 100), (4, 81), (16, 121), (9, 144), (25, 169)])
     right = isqrt(b) - isqrt(a)
-    parts = ' + '.join(over(1, rf'\sqrt{{{k+1}}} + \sqrt{{{k}}}') for k in (a, a + 1))
-    return Q(f'Find the value of\n\n${parts} + \\dots + {over(1, chr(92) + "sqrt{%d} + " % b + chr(92) + "sqrt{%d}" % (b-1))}$', num(right),
+    term = lambda k: m(over(1, rf'\sqrt{{{k+1}}} + \sqrt{{{k}}}'))   # one formula for each term, so that the line can break on a phone
+    return Q(f'Find the value of\n\n{term(a)} + {term(a + 1)} + … + {term(b - 1)}', num(right),
              wrong(r, right, [isqrt(a) + isqrt(b), isqrt(b)], [1, 2]),
              f'Rationalise each term: ${over(1, rf"{chr(92)}sqrt{{n+1}} + {chr(92)}sqrt{{n}}")} = \\sqrt{{n+1}} - \\sqrt{{n}}$. All middle terms cancel, and $\\sqrt{{{b}}} - \\sqrt{{{a}}}$ = {isqrt(b)} − {isqrt(a)} = {right} remains.')
 

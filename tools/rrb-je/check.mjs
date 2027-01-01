@@ -26,7 +26,7 @@ for (const t of mine) {
     if (q.o.length !== 4 || new Set(q.o.map(o => plain(o).toLowerCase())).size !== 4) say(at, 'options are not different', q.o);
     if (!(q.a >= 0 && q.a < 4)) say(at, 'no right option');
     if (!q.x) say(at, 'no explanation');
-    if (rich(q.q).includes('<table>')) tables++;
+    if (rich(q.q).includes('class="qtab')) tables++;
   });
   const by = sections(Q.map(q => ({ topic: q.t })), t.type === 'full'), want = t.type === 'full' ? 4 : 0;
   if ((by ? new Set(by).size : 0) !== want) say(t.id, 'shows', by ? new Set(by).size : 0, 'section tabs, wanted', want);
