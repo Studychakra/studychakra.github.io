@@ -1,18 +1,15 @@
 # Progress
 
-Last update: 31 December 2026
+Last update: 1 January 2027
 
-## 1. Check all 840 questions of the 7 new tests: done on the work branch, not live yet
-- Solved without the key and compared, facts searched on the web, compared with all other tests: no wrong key, no clash.
-- Changed: 9 doubtful Odia questions in `opsc-aso-mock-7-paper-3` (104, 118, 136, 141, 146, 147, 148, 160, 171), spelling of Hubback in `ossc-cgl-prelims-mock-1` (105), note in `opsc-aso-mock-7-paper-1` (93).
+Nothing is unfinished. Last work, approved by the owner for the website (`main`):
+- All 840 questions of the 7 new tests checked; 9 doubtful Odia questions in `opsc-aso-mock-7-paper-3` changed.
+- New test `industrial-practice-1`: 50 industrial engineering questions.
+- Five new English tests `odisha-english-*-1`, 50 questions each, open to everyone (the owner does not want them locked), in the English folders of the Odisha exams.
 
-## 2. New test `industrial-practice-1`: 50 industrial engineering questions, no repeats: done on the work branch, not live yet
-
-## 3. Five new English tests for Odisha exams, 50 questions each: done on the work branch, not live yet
-- Error detection, misspelt words, reading comprehension, synonyms, antonyms. Checked with open dictionaries.
-- They are locked in a pack of their own, `odisha-english`, with its own password (the owner has it from the chat). The plain text is not in this repository; `tools/lock.mjs unpack` gives it back.
-- Open question to the owner: "डेट भी लॉक कर दीजिए" = is the password lock right, or was a date meant?
+## Ideas offered, not asked for yet
+- More tests for topics with few questions: Heat Transfer, IC Engines, Refrigeration, Metrology, Power Plant.
+- Typing test marks in the Analysis tab.
 
 ## Next step
-- Ask the owner before going live (`main`) with 1, 2 and 3.
-- After going live the owner opens "Odisha English tests" on the own phone with the password, then Owner desk, Students, "Give them the key", so that students who are let in can open it.
+- None. Ask the owner what to do next.
