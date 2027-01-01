@@ -1,0 +1,12 @@
+// node shot.cjs <outdir> [light|dark] [w] : screenshots of the course pages
+const { chromium } = require('playwright'), serve = require('./serve.cjs'), fonts = require('./fonts.cjs'), fs = require('fs');
+(async () => {
+  const out = process.argv[2], dark = process.argv[3] === 'dark', w = +(process.argv[4] || 390), only = process.argv[5]; fs.mkdirSync(out, { recursive: true });
+  const s = await serve('/home/user/studychakra.github.io'), b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: w, height: w > 700 ? 900 : 844 }, colorScheme: dark ? 'dark' : 'light', deviceScaleFactor: +(process.env.DPR || 1), serviceWorkers: 'block' }); await fonts(ctx);
+  await ctx.addInitScript(() => location.protocol === 'about:' || localStorage.setItem('sc.login', JSON.stringify({ uid: 'u1', name: 'Test Student', email: 'x@example.com', st: 'new', at: Date.now(), locks: [] })));
+  const errs = [], p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && !/ERR_FAILED|Failed to load/.test(m.text()) && errs.push(m.text()));
+  const seed = process.env.SEED ? JSON.parse(process.env.SEED) : null; if (seed) await ctx.addInitScript(x => { if (location.protocol !== 'about:' && !localStorage.getItem('studychakra.v1')) localStorage.setItem('studychakra.v1', JSON.stringify(x)); }, seed);
+  const pages = { home: 'english.html', letters: 'english.html?l=letters', lesson: 'english.html?l=am-is-are', play: 'english.html?l=am-is-are#2', pairs: 'english.html?l=first-words#2', ask: 'english.html?l=am-is-are#3', speak: 'english.html?l=am-is-are#4', talk: 'english.html?do=talk', scene: 'english.html?do=talk&id=friend', tense: 'english.html?do=tense', check: 'english.html?do=check', revise: 'english.html?do=revise', cert1: 'english.html?do=cert&n=1', cert6: 'english.html?do=cert&n=6', who: 'english.html?l=choose-tense', words: 'english.html?l=confusing-words' };
+  for (const [n, u] of Object.entries(pages)) { if (only && !only.split(',').includes(n)) continue; await p.goto('about:blank'); await p.goto(s.url + u); await p.waitForTimeout(900); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: `${out}/${n}.png`, fullPage: ['home', 'lesson', 'letters', 'tense', 'talk'].includes(n) }); const sw = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (sw > 0) console.log(n, 'too wide by', sw); }
+  console.log('errors', errs); await b.close(); s.close();
+})();

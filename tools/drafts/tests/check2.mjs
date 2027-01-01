@@ -1,0 +1,2 @@
+import fs from 'node:fs'; const R='/home/user/studychakra.github.io/', K=await import(R+'assets/js/english-check.js?'+Date.now()), C=await import(R+'assets/js/english-core.js'); const norm=x=>C.normal(x).join(' ');
+let o=0; const l=fs.readFileSync(process.argv[2]||'wrong2.txt','utf8').split('\n').filter(Boolean).map(l=>l.split('|')); for(const [b,g] of l){ const r=K.check(b); if(g.split(' / ').some(y=>norm(r.fixed)===norm(y))) o++; else console.log(r.found.length?'OTHER ':'MISSED',b,'| got:',r.fixed,'| want:',g); } console.log(l.length,'wrong sentences, as wanted',o);

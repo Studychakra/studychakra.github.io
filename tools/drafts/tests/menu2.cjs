@@ -1,0 +1,5 @@
+const { chromium } = require('playwright'), serve = require('./serve.cjs'), fonts = require('./fonts.cjs');
+(async () => { const s = await serve('/home/user/studychakra.github.io'), b = await chromium.launch();
+  for (const login of [0, 1]) { const ctx = await b.newContext({ viewport: { width: 1241, height: 800 }, serviceWorkers: 'block' }); await fonts(ctx); if (login) await ctx.addInitScript(() => { if (location.protocol !== 'about:') localStorage.setItem('sc.login', JSON.stringify({ uid: 'u', name: 'T', email: 'x@example.com', st: 'new', at: Date.now(), locks: [] })); });
+    const p = await ctx.newPage(); await p.goto(s.url + 'tests.html?s=odisha'); await p.waitForTimeout(900); console.log(login, await p.evaluate(() => [...document.querySelectorAll('.top .wrap > *, .top nav a')].map(x => `${x.className || x.tagName}:${Math.round(x.getBoundingClientRect().left)}+${Math.round(x.getBoundingClientRect().width)}/${x.scrollWidth}`).join('  '))); await p.screenshot({ path: `../shots/menu${login}.png`, clip: { x: 0, y: 0, width: 1241, height: 90 } }); }
+  await b.close(); s.close(); })();

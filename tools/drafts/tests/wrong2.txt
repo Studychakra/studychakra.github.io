@@ -1,0 +1,169 @@
+Yesterday she go to market and buyed a mango.|Yesterday she went to the market and bought a mango.
+She go to Puri yesterday.|She went to Puri yesterday.
+He come late yesterday.|He came late yesterday.
+Yesterday he come late.|Yesterday he came late.
+Yesterday my father go to Cuttack.|Yesterday my father went to Cuttack.
+My father go to Cuttack yesterday.|My father went to Cuttack yesterday.
+My father goes to Cuttack yesterday.|My father went to Cuttack yesterday.
+My brother buys a bike last week.|My brother bought a bike last week.
+Ravi come to my house yesterday.|Ravi came to my house yesterday.
+Ravi comes to my house yesterday.|Ravi came to my house yesterday.
+Yesterday Sita sing a song.|Yesterday Sita sang a song.
+Last night I see a film.|Last night I saw a film.
+Last night we eat fish.|Last night we ate fish.
+Last Sunday they play cricket.|Last Sunday they played cricket.
+Two days ago I meet him.|Two days ago I met him.
+I meet him two days ago.|I met him two days ago.
+She write a letter two days ago.|She wrote a letter two days ago.
+She writes a letter yesterday.|She wrote a letter yesterday.
+He take my pen yesterday.|He took my pen yesterday.
+The teacher give us homework yesterday.|The teacher gave us homework yesterday.
+Our teacher teach us English yesterday.|Our teacher taught us English yesterday.
+The boy break the glass yesterday.|The boy broke the glass yesterday.
+The train come late yesterday.|The train came late yesterday.
+The bus leave at six yesterday.|The bus left at six yesterday.
+The students play football yesterday.|The students played football yesterday.
+My friends come to my house last Sunday.|My friends came to my house last Sunday.
+I am going to market yesterday.|I went to the market yesterday.
+Yesterday I am going to school.|Yesterday I went to school.
+He is going to Puri yesterday.|He went to Puri yesterday.
+I am ill yesterday.|I was ill yesterday.
+Yesterday I am at home.|Yesterday I was at home.
+She is absent yesterday.|She was absent yesterday.
+They are in Puri last week.|They were in Puri last week.
+My father is ill yesterday.|My father was ill yesterday.
+Ravi is absent yesterday.|Ravi was absent yesterday.
+I go to market yesterday and bought rice.|I went to the market yesterday and bought rice.
+I went to market yesterday and buy rice.|I went to the market yesterday and bought rice.
+Yesterday I went to school and meet my friend.|Yesterday I went to school and met my friend.
+Yesterday he came and eat rice.|Yesterday he came and ate rice.
+Yesterday she came home and sleep.|Yesterday she came home and slept.
+He does not come yesterday.|He did not come yesterday.
+I do not go to school yesterday.|I did not go to school yesterday.
+She don't come yesterday.|She didn't come yesterday.
+I don't see him yesterday.|I didn't see him yesterday.
+I not go to school yesterday.|I did not go to school yesterday.
+He not come yesterday.|He did not come yesterday.
+He not come to school.|He does not come to school.
+I not like tea.|I do not like tea.
+She not eat fish.|She does not eat fish.
+They not know me.|They do not know me.
+Do you go to school yesterday?|Did you go to school yesterday?
+Does he come yesterday?|Did he come yesterday?
+Where do you go yesterday?|Where did you go yesterday?
+What do you eat last night?|What did you eat last night?
+Where you went yesterday?|Where did you go yesterday?
+When you came?|When did you come?
+You went to school yesterday?|Did you go to school yesterday?
+He came yesterday?|Did he come yesterday?
+I have go there.|I have gone there.
+I had go there.|I had gone there.
+He has come yesterday.|He came yesterday.
+I have bought a pen yesterday.|I bought a pen yesterday.
+She has gone to Delhi last week.|She went to Delhi last week.
+I had seen him yesterday.|I saw him yesterday.
+I was go to market.|I was going to the market.
+He was sleep.|He was sleeping.
+They was go home.|They were going home.
+I am eat rice.|I am eating rice.
+She is cook food.|She is cooking food.
+He is write a letter.|He is writing a letter.
+We are play cricket.|We are playing cricket.
+The baby is sleep.|The baby is sleeping.
+My mother is cook rice.|My mother is cooking rice.
+Ravi is go to school.|Ravi is going to school.
+The boys are play football.|The boys are playing football.
+I going to school.|I am going to school.
+He going to market.|He is going to the market.
+My father going to office.|My father is going to the office.
+Ravi going to school.|Ravi is going to school.
+The boys playing cricket.|The boys are playing cricket.
+The baby crying.|The baby is crying.
+My mother cooking rice.|My mother is cooking rice.
+What you doing?|What are you doing?
+Where he going?|Where is he going?
+Where you going?|Where are you going?
+Why you crying?|Why are you crying?
+You are go where?|Where are you going?
+Tomorrow I went to Puri.|Tomorrow I will go to Puri.
+I went to Puri tomorrow.|I will go to Puri tomorrow.
+He go to Delhi tomorrow.|He will go to Delhi tomorrow.
+Ravi go to Delhi tomorrow.|Ravi will go to Delhi tomorrow.
+My father go to Delhi tomorrow.|My father will go to Delhi tomorrow.
+She come tomorrow.|She will come tomorrow.
+I will going tomorrow.|I will go tomorrow.
+I will be go tomorrow.|I will go tomorrow.
+He will comes tomorrow.|He will come tomorrow.
+I will goes there.|I will go there.
+He will went there.|He will go there.
+Ravi go to school every day.|Ravi goes to school every day.
+My sister go to college.|My sister goes to college.
+The boy go to school every day.|The boy goes to school every day.
+The dog bark at night.|The dog barks at night.
+The sun rise in the east.|The sun rises in the east.
+The train arrive at six every day.|The train arrives at six every day.
+My friends goes to school.|My friends go to school.
+The boys plays cricket.|The boys play cricket.
+The children goes to school.|The children go to school.
+My parents lives in Cuttack.|My parents live in Cuttack.
+Ravi and Gopal goes to school.|Ravi and Gopal go to school.
+Ravi and Gopal is friends.|Ravi and Gopal are friends.
+Ravi and Gopal plays cricket.|Ravi and Gopal play cricket.
+The boys is playing.|The boys are playing.
+My friends is coming.|My friends are coming.
+My books is on the table.|My books are on the table.
+The students was late.|The students were late.
+My parents is at home.|My parents are at home.
+I am read a book now.|I am reading a book now.
+I read a book now.|I am reading a book now.
+He sleeps now.|He is sleeping now.
+Now I go to school.|Now I am going to school.
+Look! The bus comes.|Look! The bus is coming.
+I play cricket now.|I am playing cricket now.
+I know him since five years.|I have known him for five years.
+I live here since 2010.|I have lived here since 2010. / I have been living here since 2010.
+He works here since 2015.|He has worked here since 2015. / He has been working here since 2015.
+He is ill since Monday.|He has been ill since Monday.
+I wait for you since morning.|I have been waiting for you since morning.
+It rains since morning.|It has been raining since morning.
+It is raining since morning.|It has been raining since morning.
+It rain yesterday.|It rained yesterday.
+It rains yesterday.|It rained yesterday.
+It is rain now.|It is raining now.
+It raining now.|It is raining now.
+I did my work tomorrow.|I will do my work tomorrow.
+Yesterday I do my work.|Yesterday I did my work.
+I do my homework yesterday.|I did my homework yesterday.
+Yesterday I have a fever.|Yesterday I had a fever.
+He has a fever yesterday.|He had a fever yesterday.
+I have to go there yesterday.|I had to go there yesterday.
+I can not go yesterday.|I could not go yesterday.
+I cannot come to school yesterday.|I could not come to school yesterday.
+I pass matric in 2015.|I passed matric in 2015.
+India get freedom in 1947.|India got freedom in 1947.
+He do his work every day.|He does his work every day.
+She have two brothers.|She has two brothers.
+I eated rice.|I ate rice.
+He goed home.|He went home.
+She teached me English.|She taught me English.
+I catched the bus.|I caught the bus.
+He runned fast.|He ran fast.
+I writed a letter.|I wrote a letter.
+I didn't went.|I didn't go.
+I wasn't go.|I didn't go. / I was not going.
+He didn't came.|He didn't come.
+Did he came?|Did he come?
+Did you saw the film?|Did you see the film?
+Did she cooked rice?|Did she cook rice?
+Why did you went there?|Why did you go there?
+When did he came?|When did he come?
+Does she likes tea?|Does she like tea?
+Do he like tea?|Does he like tea?
+Is he go to school?|Does he go to school? / Is he going to school?
+Are you like tea?|Do you like tea?
+Was you there?|Were you there?
+Were he at home?|Was he at home?
+Have you went to Puri?|Have you gone to Puri?
+Have you ate?|Have you eaten?
+Has he come yesterday?|Did he come yesterday?
+Have you see the film?|Have you seen the film?

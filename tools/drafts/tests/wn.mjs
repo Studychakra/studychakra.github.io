@@ -1,0 +1,5 @@
+// Example sentences of WordNet (correct English, written by people): only for finding false alarms, nothing of it goes into the website
+import fs from 'node:fs'; const D='/tmp/claude-0/s/439134525963/scratchpad/wn/x/package/dict/'; const out=new Set();
+for(const f of ['data.verb','data.noun','data.adj','data.adv']) for(const l of fs.readFileSync(D+f,'utf8').split('\n')){ const g=l.split(' | ')[1]; if(!g) continue; for(const m of g.matchAll(/"([^"]{12,140})"/g)){ let s=m[1].trim().replace(/;$/,''); const w=s.split(' '); if(w.length<4||/[^A-Za-z0-9 ,.?!'-]/.test(s)) continue;
+  if(!/^(i|you|he|she|it|we|they|my|your|his|her|our|their|the|a|an|this|that|these|those|don't|do|does|did|is|are|was|were|can|could|will|would|what|where|when|why|how|who|if|there|every|all|some|many|john|mary|yesterday|last|after|before|while)$/i.test(w[0])) continue; s=s[0].toUpperCase()+s.slice(1); if(!/[.?!]$/.test(s)) s+=/^(Do|Does|Did|Is|Are|Was|Were|Can|Could|Will|Would|What|Where|When|Why|How|Who) /.test(s)&&!/^(When|What|Who|How|Where) .*(, | is | was )/.test(s)?'?':'.'; out.add(s); } }
+fs.writeFileSync('wn.txt',[...out].join('\n')); console.log(out.size,'sentences');
