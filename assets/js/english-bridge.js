@@ -6,7 +6,8 @@ export function which(text) {
   const n = re => (text.match(re) || []).length, hi = n(/[\u0900-\u0963\u0966-\u097f]/g), or = n(/[\u0b00-\u0b7f]/g), en = n(/[a-z]/gi);
   return !hi && !or && !en ? '' : or >= hi && or * 2 >= en && or ? 'or' : hi * 2 >= en && hi ? 'hi' : 'en';
 }
-export const sentences = t => t.replace(/\u0b64|\u0965/g, '।').replace(/\s+/g, ' ').match(/[^।.!?]+(?:\.(?=\d)[^।.!?]+)*[।.!?]*/g)?.map(s => s.trim()).filter(s => /[\p{L}\p{N}]/u.test(s)) || [];
+// "I am fine how are you" without a stop between the two is two sentences
+export const sentences = t => t.replace(/\u0b64|\u0965/g, '।').replace(/\s+/g, ' ').replace(/ (हूँ|हूं|है|हैं),? (?:और )?(आप|तुम|तू) (कैसे|कैसी|कैसा|क्या|कहाँ|कब|क्यों)(?= )/g, ' $1। $2 $3').match(/[^।.!?]+(?:\.(?=\d)[^।.!?]+)*[।.!?]*/g)?.map(s => s.trim()).filter(s => /[\p{L}\p{N}]/u.test(s)) || [];
 
 // ---------- Hindi ----------
 const L = '\u0900-\u0963\u0966-\u097f', word = (s, f = 'g') => new RegExp(`(?<![${L}])(?:${s})(?![${L}])`, f);
@@ -27,7 +28,7 @@ const STAND = [['भतीजा|भतीजे|भांजा|भांजे
   ['बस(?= (?:से|में|पर|का|की|के|को|नहीं|छूट|आ|आई|आएगी|आती|चल|चली|चलती|निकल|निकलती|निकली|निकलेगी|रुक|रुकी|रुकती|कब|कहाँ|कितने|लेट|भरी|खाली|पकड़|पकड़नी|पकड़ने|ड्राइवर|वाला|वाले|सुबह|शाम|रात|है|हैं|थी|चला|चलाता|चलाते|जा|जाएगी|जाती|पहुँच|पहुँची|पहुँचेगी|और|\\S+ बजे))', RIDE, 'bus'], ['(यह|वह|मेरी|हमारी|तुम्हारी|आपकी|पहली|आखिरी|दूसरी|अगली|स्कूल|कॉलेज|सरकारी|सी|इस|उस|एक) बस(?! (?:स्टैंड|स्टॉप|अड्ड))', RIDE, 'bus', '$1 ']];
 // From the Odia bridge these two are always the mango and the bus
 const SURE = [['आम', STAND[4][1], 'mango'], ['बस(?! (?:स्टैंड|स्टॉप|अड्ड))', RIDE, 'bus']];
-const SAME = [['मामा|मौसा|फूफा', 'चाचा'], ['मामी|बुआ', 'चाची'], ['नानी', 'दादी'], ['नाना', 'दादाजी'], ['दीदी', 'बहन'], ['(मेरा|मेरे) मन (?:बहुत )?(?:उदास|दुखी) है', 'मैं उदास हूँ'], ['(मेरी|हमारी) ([' + L + ']+) छूट गई(?: है)?', (_, w, x) => `${w === 'मेरी' ? 'मैं' : 'हम'} ${x} नहीं पकड़ ${w === 'मेरी' ? 'पाया' : 'पाए'}`], ['शादी है', 'शादी हो रही है'], ['नींद आ रही', 'नींद लग रही']];
+const SAME = [['मामा|मौसा|फूफा', 'चाचा'], ['मामी|बुआ', 'चाची'], ['नानी', 'दादी'], ['नाना', 'दादाजी'], ['दीदी', 'बहन'], ['(मेरा|मेरे) मन (?:बहुत )?(?:उदास|दुखी) है', 'मैं उदास हूँ'], ['(मेरी|हमारी) ([' + L + ']+) छूट गई(?: है)?', (_, w, x) => `${w === 'मेरी' ? 'मैं' : 'हम'} ${x} नहीं पकड़ ${w === 'मेरी' ? 'पाया' : 'पाए'}`], ['शादी है', 'शादी हो रही है'], ['(परीक्षा में |)पास (हो|कर)', 'परीक्षा में उत्तीर्ण $2'], ['नींद आ रही', 'नींद लग रही']];
 const FIXED = Object.entries({ "It's all right.": 'कोई बात नहीं|कोई बात नहीं है', 'How are you?': 'क्या हाल है|क्या हाल चाल है|कैसे हो|कैसे हैं|कैसी हो|आप कैसे हैं|तुम कैसे हो', 'Thank you.': 'धन्यवाद|शुक्रिया', 'Thank you very much.': 'बहुत धन्यवाद|बहुत बहुत धन्यवाद|बहुत शुक्रिया', 'You are welcome.': 'स्वागत है|आपका स्वागत है|स्वागत', 'Please forgive me.': 'मुझे माफ कर दो|मुझे माफ कर दीजिए|मुझे माफ कीजिए|कृपया मुझे माफ कीजिए|मुझे माफ करो', 'I am sorry.': 'माफ कीजिए|माफ करना|माफ करो', 'Good night.': 'शुभ रात्रि', 'Good morning.': 'सुप्रभात', 'Good evening.': 'शुभ संध्या', 'Goodbye.': 'अलविदा', 'See you again.': 'फिर मिलेंगे|हम फिर मिलेंगे', 'See you tomorrow.': 'कल मिलेंगे|हम कल मिलेंगे|कल मिलते हैं', 'Yes.': 'हाँ|जी हाँ|जी', 'No.': 'नहीं|जी नहीं', 'All right.': 'ठीक है|ठीक', 'OK.': 'अच्छा', 'Very good.': 'बहुत अच्छा|बहुत अच्छा है|बहुत बढ़िया', 'Hello.': 'नमस्ते|नमस्कार|प्रणाम', 'Happy birthday!': 'जन्मदिन मुबारक|जन्मदिन मुबारक हो|जन्मदिन की शुभकामनाएँ', "I don't know.": 'पता नहीं|मुझे नहीं पता|मुझे पता नहीं|मुझे नहीं मालूम|मालूम नहीं', "Let's go.": 'चलो|चलिए|चलो चलते हैं|चलो चलें', 'Excuse me.': 'सुनिए|सुनो', 'What happened?': 'क्या हुआ|क्या हो गया', "That's enough.": 'बस करो|बस कीजिए|बस', 'Nothing.': 'कुछ नहीं', 'What is the time?': 'कितने बजे हैं|समय क्या है|समय क्या हुआ है|कितना समय हुआ है|कितने बज रहे हैं' }).reduce((m, [en, l]) => { l.split('|').forEach(h => m.set(h, en)); return m; }, new Map());
 
 // One Hindi sentence: { text: what the model gets, back: what must be changed back } or { en: the whole answer }
@@ -37,7 +38,9 @@ export function prepare(s, odia) {
   for (const [a, b] of SAME) t = t.replace(word(a), b);
   for (const [a, list, en, keep = ''] of odia ? [...STAND.slice(0, 4), ...SURE] : STAND) { if (!word(a).test(t)) continue; const [hi, e] = (list.find(x => !t.includes(x.split(':')[0])) || list[0]).split(':'); t = t.replace(word(a), keep + hi); if (!back.some(x => x[0] === e)) back.push([e, en]); }
   if (/(की|तुम्हारी|आपकी|मेरी|उसकी) (बहुत )?याद (आ|सता)/.test(t)) back.push(['remember', 'miss']);
-  return { text: /[।.!?]$/.test(t) ? t : `${t}।`, back };
+  // Many leave out the question mark. "I do not know where he is" is no question.
+  const ask = /^क्या /.test(t) || word('कब|कहाँ|कौन|कैसे|कैसा|कैसी|क्यों|कितना|कितने|कितनी|किसने|किसका|किसकी|किसके|किसे|किसको|क्या', '').test(t) && !word('पता|मालूम|मालूम|जानता|जानती|जानते|जानना|समझ|बताओ|बताइए|बताना|बता|पूछा|पूछो|पूछ|सोच|याद|कि|जो|जब|चाहे', '').test(t);
+  return { text: /[।.!?]$/.test(t) ? ask ? t.replace(/[।.]$/, '?') : t : t + (ask ? '?' : '।'), back, asked: ask };
 }
 
 // ---------- English ----------
@@ -46,7 +49,8 @@ export function polish(en, back = [], asked = false) {
   let t = ` ${en.trim()} `.replace(/’/g, "'");
   t = t.replace(/\b(do|does|did|ca|wo|is|are|was|were|have|has|had|could|should|would|must|need)nt\b/gi, "$1n't").replace(/\b(I)(m|ve|ll)\b/g, "$1'$2").replace(/\b(he|she|there|that|what|who|where|how|let)s (?=[a-z])/gi, "$1's ").replace(/\b(they|you|we)(re|ve|ll) (?=[a-z])/gi, (m, a, b) => /^(were|well)$/i.test(a + b) ? m : `${a}'${b} `)
     .replace(/\bits (?=(?:very|a|an|the|not|so|too|my|your|been|going|raining|time|hot|cold|okay|ok|good|bad|nice|great|better|hard|easy|all|just|now|only|really|quite|difficult|important|possible|impossible|true|late|early|here|there|mine|yours|our|their|his|her|[a-z]+ing)\b)/gi, m => m[0] === 'I' ? "It's " : "it's ");
-  t = t.replace(/\bRs\.? ?(\d[\d,]*(?:\.\d+)?)( lakh| crore)?\b/g, '$1$2 rupees').replace(/\bit is priced at\b/gi, m => m[0] === 'I' ? 'It costs' : 'it costs').replace(/\blong (boys?|girls?|m[ae]n|wom[ae]n|persons?|people|child|children)\b/gi, 'tall $1').replace(/\b(boy|girl|man|woman|brother|sister|father|mother|he|she) is (very |so |too )?long\b/gi, '$1 is $2tall').replace(/\bI('ve| have) lost\.(?=\s*$)/, 'I am lost.');
+  t = t.replace(/\bRs\.? ?(\d[\d,]*(?:\.\d+)?)( lakh| crore)?\b/g, '$1$2 rupees').replace(/\bit is priced at\b/gi, m => m[0] === 'I' ? 'It costs' : 'it costs').replace(/\blong (boys?|girls?|m[ae]n|wom[ae]n|persons?|people|child|children)\b/gi, 'tall $1').replace(/\b(boy|girl|man|woman|brother|sister|father|mother|he|she) is (very |so |too )?long\b/gi, '$1 is $2tall').replace(/\bI('ve| have) lost\.(?=\s*$)/, 'I am lost.')
+    .replace(/\b(eat|eats|ate|eaten|eating|have eaten) ((?:the|your|my|his|her|our|their|some|any|a|this|these|one|two) )?((?:\w+ )?(?:medicines?|medication|pills?|tablets?|drugs?))\b/gi, (m, v, d = '', w) => { const x = { eat: 'take', eats: 'takes', ate: 'took', eaten: 'taken', eating: 'taking' }[v.toLowerCase()] || v; return `${v[0] === v[0].toUpperCase() ? big(x) : x} ${d}${w}`; }).replace(/\b(go|goes|going|went|gone) (?:to|for) (?:a |the )?picnic\b/gi, '$1 on a picnic');
   for (const [a, b] of back) {
     const A = a[0].toUpperCase() + a.slice(1), B = big(b); if (/^[aeiou]/i.test(a) !== /^[aeiou]/i.test(b)) t = t.replace(new RegExp(`\\b(a|an) (${a})\\b`, 'gi'), (_, x, y) => `${x[0]}${/^[aeiou]/i.test(b) ? 'n' : ''} ${y}`);
     t = t.replace(new RegExp(`\\b${many(a)}\\b`, 'g'), many(b)).replace(new RegExp(`\\b${many(A)}\\b`, 'g'), big(many(b))).replace(new RegExp(`\\b${a}(ed)?\\b`, 'g'), (_, e) => b + (e || '')).replace(new RegExp(`\\b${A}\\b`, 'g'), B);

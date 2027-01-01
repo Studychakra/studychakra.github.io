@@ -9,7 +9,7 @@ import { hearOn } from './english-mic.js';
 import { compare } from './english-core.js';
 import { T, ic, calm } from './english-ui.js';
 
-export const foreign = t => /^(or|hi|ro)$/.test(X.kind(t)), warm = X.warm;
+export const foreign = t => /^(or|hi|ro|oo)$/.test(X.kind(t)), warm = X.warm;
 const google = (text, label) => `<a href="${esc(url('https://translate.google.com/', { sl: 'auto', tl: 'en', text, op: 'translate' }))}" target="_blank" rel="noopener">${label}</a>`;
 
 const show = el => el.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
