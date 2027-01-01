@@ -55,3 +55,11 @@ Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owne
 - **Live** on `main` since 1 January 2027.
 
 Nothing is unfinished here. To change or add questions: edit the text or the writers in `tools/rrb-je/`, run `python3 tools/rrb-je/build.py`, then `node tools/rrb-je/check.mjs`. Spare questions stand at the end of some chapters in the text files.
+
+## BARC syllabus (same session, asked on 2 January 2027)
+Asked: find the syllabus of the last BARC Stipendiary Trainee exam, diploma level (Category-I). Answered in the chat; nothing was changed on the website.
+- Last exam: 18 to 24 November 2023, Advt. 03/2023/BARC. One hour, 40 questions, +3, −1, 120 marks. Then an interview, which alone decides the selection.
+- The quoted notice says only "subjects at Diploma/B.Sc. level". An official list of topics was not found. Topic lists come from coaching sites (Testbook, QuestionPapersOnline, seen only through web search) and do not agree fully.
+- The mechanical section of the website already has tests on all these subjects, except Instrumentation and Control.
+
+Next step: only if the owner says yes, make mock tests on this pattern (Mechanical, 40 questions, 60 minutes, +3, −1).
