@@ -11,7 +11,7 @@ r that | ଉଭୟ ~ दोनों | The book that I read was good.
 r whose | ଯାହାର ~ जिसका | The girl whose bag was lost is crying.
 r where | ଯେଉଁଠାରେ ~ जहाँ | The village where I live is small.
 e The boy who won the prize is my brother. | ଯେଉଁ ପୁଅଟି ପୁରସ୍କାର ଜିତିଲା ସେ ମୋର ଭାଇ। | जिस लड़के ने इनाम जीता वह मेरा भाई है।
-e This is the pen which I lost. | ମୁଁ ହଜାଇଥିବା କଲମ ଏହି। | यह वही पेन है जो मैंने खोया था।
+e This is the pen which I lost. | ଏହା ସେହି କଲମ, ଯାହା ମୁଁ ହଜାଇ ଦେଇଥିଲି। | यह वही पेन है जो मैंने खोया था।
 e The village where I live is small. | ମୁଁ ଯେଉଁ ଗାଁରେ ରହେ ତାହା ଛୋଟ। | जिस गाँव में मैं रहता हूँ वह छोटा है।
 e I know a man whose son is a pilot. | ମୁଁ ଜଣଙ୍କୁ ଜାଣେ ଯାହାଙ୍କ ପୁଅ ପାଇଲଟ୍। | मैं एक आदमी को जानता हूँ जिसका बेटा पायलट है।
 e God helps those who help themselves. | ଯେଉଁମାନେ ନିଜକୁ ସାହାଯ୍ୟ କରନ୍ତି, ଭଗବାନ ସେମାନଙ୍କୁ ସାହାଯ୍ୟ କରନ୍ତି। | जो अपनी मदद करते हैं, भगवान उनकी मदद करते हैं।
@@ -101,6 +101,33 @@ q He was so tired ___ he fell asleep. | that | than | to | when | so … that।
 q No sooner had the thief seen the police ___ he ran away. | than | when | then | that | No sooner … than। | No sooner … than।
 q She is not only kind ___ honest. | but also | and also | but | also but | not only … but also। | not only … but also।
 q There ___ be a tree here, but it was cut last year. | used to | use to | is used to | uses to | ଆଗେ ଥିଲା, ଏବେ ନାହିଁ। | पहले था, अब नहीं।
+@ transform | Same meaning, another sentence | ଅର୍ଥ ସମାନ, ବାକ୍ୟ ଅଲଗା (Transformation) | अर्थ वही, वाक्य अलग (Transformation)
+o ପରୀକ୍ଷାରେ ବାକ୍ୟ ବଦଳାଇବାକୁ କୁହାଯାଏ, କିନ୍ତୁ ଅର୍ଥ ବଦଳିବା ଉଚିତ ନୁହେଁ। too … to କୁ so … that, as … as କୁ -er than, and କୁ Having + V3 କରିହୁଏ।
+h परीक्षा में वाक्य बदलने को कहा जाता है, पर अर्थ नहीं बदलना चाहिए। too … to को so … that, as … as को -er than, and को Having + V3 में बदल सकते हैं।
+o “ନା” ବାକ୍ୟ କରିବା ପାଇଁ ଓଲଟା ଶବ୍ଦ + not: He is honest = He is not dishonest.
+h “ना” वाला वाक्य बनाने के लिए उल्टा शब्द + not: He is honest = He is not dishonest.
+T ପ୍ରକାର ~ प्रकार | ବାକ୍ୟ ୧ ~ वाक्य 1 | ବାକ୍ୟ ୨ ~ वाक्य 2
+r too = so that | The box is too heavy to lift. | The box is so heavy that I cannot lift it.
+r as … as = -er than | Gopal is not as tall as Ravi. | Ravi is taller than Gopal.
+r -est = no other | Puri is the cleanest town here. | No other town here is as clean as Puri.
+r only = none but | Only Ravi can do it. | None but Ravi can do it.
+r if not = unless | If you do not run, you will be late. | Unless you run, you will be late.
+r and = Having + V3 | He ate and went to bed. | Having eaten, he went to bed.
+r What a … ! = very | What a fine song it is! | It is a very fine song.
+r as soon as = no sooner | As soon as he saw me, he ran. | No sooner did he see me than he ran.
+e No other boy in the class is as tall as Ravi. | ଶ୍ରେଣୀରେ ରବି ଭଳି ଡେଙ୍ଗା ଆଉ କୌଣସି ପୁଅ ନାହିଁ। | कक्षा में रवि जितना लंबा कोई दूसरा लड़का नहीं है।
+e Having eaten, he went to bed. | ଖାଇସାରି ସେ ଶୋଇବାକୁ ଗଲା। | खाना खाकर वह सोने चला गया।
+e Only Ravi can do it. | କେବଳ ରବି ଏହା କରିପାରିବ। | केवल रवि यह कर सकता है।
+e The box is so heavy that I cannot lift it. | ବାକ୍ସଟି ଏତେ ଓଜନିଆ ଯେ ମୁଁ ଉଠାଇ ପାରିବି ନାହିଁ। | बक्सा इतना भारी है कि मैं उसे उठा नहीं सकता।
+e What a fine song it is! | କେଡ଼େ ସୁନ୍ଦର ଗୀତ! | कितना सुंदर गाना है!
+e Everyone likes him. | ସମସ୍ତେ ତାହାକୁ ଭଲ ପାଆନ୍ତି। | सब उसे पसंद करते हैं।
+x No other boy is as tall than Ravi. | No other boy is as tall as Ravi. | as … as, than ନୁହେଁ। | as … as, than नहीं।
+x Unless you do not run, you will be late. | Unless you run, you will be late. | unless ଭିତରେ not ଅଛି। | unless में not पहले से है।
+q Same meaning: “He is too old to work.” | He is so old that he cannot work. | He is old enough to work. | He is so old that he can work. | He is very old but he works. | too … to = so … that … cannot। | too … to = so … that … cannot।
+q Same meaning: “Everyone likes him.” | No one dislikes him. | No one likes him. | Someone likes him. | Everyone is like him. | Everyone + like = No one + dislike। | Everyone + like = No one + dislike।
+q Same meaning: “Only Ravi passed.” | None but Ravi passed. | None passed. | Ravi also passed. | All but Ravi passed. | only = none but। | only = none but।
+q Same meaning: “Iron is heavier than wood.” | Wood is not as heavy as iron. | Wood is as heavy as iron. | Iron is as heavy as wood. | Wood is heavier than iron. | -er than = not as … as। | -er than = not as … as।
+q Which question means “No one can beat him”? | Who can beat him? | Can he beat anyone? | Who is he? | Did he beat no one? | Who can…? ର ଉତ୍ତର “କେହି ନୁହେଁ”। | Who can…? का उत्तर “कोई नहीं”।
 @ arrangement | Putting sentences in order | ବାକ୍ୟ ସଜାଇବା (Jumbled sentences) | वाक्य सजाना (Jumbled sentences)
 o ପରୀକ୍ଷାରେ P, Q, R, S ଭାଗକୁ ସଜାଇବାକୁ ପଡ଼େ। ପ୍ରଥମେ କର୍ତ୍ତା ଥିବା ଭାଗ ଖୋଜନ୍ତୁ, ତା’ପରେ କ୍ରିୟା, ଶେଷରେ ସ୍ଥାନ ଓ ସମୟ।
 h परीक्षा में P, Q, R, S भागों को सजाना होता है। पहले कर्ता वाला भाग खोजिए, फिर क्रिया, अंत में जगह और समय।
@@ -142,10 +169,10 @@ e He has been preparing for the exam for six months. | ସେ ଛଅ ମାସ �
 e If I get the job, my parents will be happy. | ମୁଁ ଚାକିରି ପାଇଲେ ମୋ ବାପା ମା ଖୁସି ହେବେ। | अगर मुझे नौकरी मिली तो मेरे माता-पिता खुश होंगे।
 x My age is twenty years old. | I am twenty years old. | ବୟସ ପାଇଁ I am … years old। | उम्र के लिए I am … years old।
 x I am having two brothers. | I have two brothers. | ସମ୍ପର୍କ ଓ ଜିନିଷ ପାଇଁ have, having ନୁହେଁ। | रिश्ते और चीज़ के लिए have, having नहीं।
-q = ସେ ତିନି ବର୍ଷ ହେଲା ଏଠାରେ ରହୁଛି। | He has been living here for three years. | He is living here since three years. | He lives here from three years. | He was living here for three years ago. | “ହେଲା … ରହୁଛି” = has been + -ing + for। | “से … रह रहा है” = has been + -ing + for।
-q = ପୁରୀ ସମୁଦ୍ର କୂଳରେ ଅବସ୍ଥିତ। | Puri is situated on the sea coast. | Puri situated on the sea coast. | Puri has situated in the sea coast. | Puri is situating on the sea coast. | is situated = ଅବସ୍ଥିତ। | is situated = स्थित है।
-q = ମୋର ବୟସ କୋଡ଼ିଏ ବର୍ଷ। | I am twenty years old. | My age is twenty years old. | I have twenty years. | I am twenty year old. | I am … years old। | I am … years old।
-q = ବର୍ଷା ହେବା ପୂର୍ବରୁ ଆମେ ଘରେ ପହଞ୍ଚି ସାରିଥିଲୁ। | We had reached home before it rained. | We reached home before it had rained. | We have reached home before it rained. | We had reach home before it rained. | ପ୍ରଥମ କାମ = had + V3। | पहला काम = had + V3।
+q = ସେ ତିନି ବର୍ଷ ହେଲା ଏଠାରେ ରହୁଛି। ~ वह तीन साल से यहाँ रह रहा है। | He has been living here for three years. | He is living here since three years. | He lives here from three years. | He was living here for three years ago. | “ହେଲା … ରହୁଛି” = has been + -ing + for। | “से … रह रहा है” = has been + -ing + for।
+q = ପୁରୀ ସମୁଦ୍ର କୂଳରେ ଅବସ୍ଥିତ। ~ पुरी समुद्र तट पर स्थित है। | Puri is situated on the sea coast. | Puri situated on the sea coast. | Puri has situated in the sea coast. | Puri is situating on the sea coast. | is situated = ଅବସ୍ଥିତ। | is situated = स्थित है।
+q = ମୋର ବୟସ କୋଡ଼ିଏ ବର୍ଷ। ~ मेरी उम्र बीस साल है। | I am twenty years old. | My age is twenty years old. | I have twenty years. | I am twenty year old. | I am … years old। | I am … years old।
+q = ବର୍ଷା ହେବା ପୂର୍ବରୁ ଆମେ ଘରେ ପହଞ୍ଚି ସାରିଥିଲୁ। ~ बारिश होने से पहले हम घर पहुँच चुके थे। | We had reached home before it rained. | We reached home before it had rained. | We have reached home before it rained. | We had reach home before it rained. | ପ୍ରଥମ କାମ = had + V3। | पहला काम = had + V3।
 @ advanced-forms | Advanced sentence forms: wish, had better, never have I | ଉଚ୍ଚ ସ୍ତରର ବାକ୍ୟ: wish, had better | ऊँचे स्तर के वाक्य: wish, had better
 o I wish + V2 = “ଯଦି ଏମିତି ହୋଇଥାନ୍ତା” (ଏବେ ନୁହେଁ): I wish I were tall. I wish + had + V3 = ଅତୀତ ପାଇଁ ଦୁଃଖ: I wish I had studied.
 h I wish + V2 = “काश ऐसा होता” (अभी नहीं है): I wish I were tall. I wish + had + V3 = बीते समय का पछतावा: I wish I had studied.
@@ -153,7 +180,7 @@ o ଜୋର ଦେଇ କହିବା ପାଇଁ Never, Hardly, Not only, Only
 h ज़ोर देकर कहने के लिए Never, Hardly, Not only, Only then आगे आते हैं और क्रम सवाल जैसा हो जाता है: Never have I seen such a crowd.
 T Form | ଅର୍ଥ ~ अर्थ | Example
 r I wish + V2 | କଳ୍ପନା (ଏବେ) ~ काश (अभी) | I wish I knew the answer.
-r I wish + had + V3 | ପସ୍ତାବା (ଅତୀତ) ~ पछतावा (बीता) | I wish I had gone.
+r I wish + had + V3 | ପଶ୍ଚାତ୍ତାପ (ଅତୀତ) ~ पछतावा (बीता) | I wish I had gone.
 r had better + V1 | କରିଦେଲେ ଭଲ ~ कर लो तो अच्छा | You had better go now.
 r would rather + V1 + than | ଏହା ଅପେକ୍ଷା ତାହା ଭଲ ~ इसके बजाय वह | I would rather walk than wait.
 r It is time + V2 | ସମୟ ହୋଇଗଲାଣି ~ समय हो गया | It is time we left.
@@ -172,7 +199,7 @@ q I wish I ___ a bird. | were | am | will be | be | ଅସମ୍ଭବ ଇଚ୍
 q It is time you ___ to bed. | went | go | going | have gone | It is time + V2। | It is time + V2।
 q I had my house ___ last month. | painted | paint | painting | to paint | have + ଜିନିଷ + V3। | have + चीज़ + V3।
 q Never ___ such a beautiful place. | have I seen | I have seen | I saw | have seen I | Never ଆଗରେ = have I seen। | Never आगे = have I seen।
-q I wish I ___ harder last year. | had worked | worked | have worked | work | ଅତୀତର ପସ୍ତାବା = had + V3। | बीते समय का पछतावा = had + V3।
+q I wish I ___ harder last year. | had worked | worked | have worked | work | ଅତୀତର ପଶ୍ଚାତ୍ତାପ = had + V3। | बीते समय का पछतावा = had + V3।
 @ advanced-words | Advanced exam words | ପରୀକ୍ଷାର କଠିନ ଶବ୍ଦ | परीक्षा के कठिन शब्द
 k syn
 o ଏହି ଶବ୍ଦଗୁଡ଼ିକ SSC, OSSC, OPSC ଓ ବ୍ୟାଙ୍କ ପରୀକ୍ଷାର ସ୍ତରର। ପ୍ରତିଦିନ ଆଠଟି ଶିଖନ୍ତୁ।
@@ -267,6 +294,27 @@ q Read the paragraph about Balipada. Where is the village? | Near a river | Near
 q What do most of the people do there? | They are farmers. | They are teachers. | They are fishermen. | They work in a factory. | “Most of them are farmers”। | “Most of them are farmers”।
 q Which sentence is the best first sentence for a paragraph on “My school”? | My school is the best place in my village. | The tiffin break is at one. | So I love it. | Because it is big. | ପ୍ରଥମ ବାକ୍ୟରେ ମୁଖ୍ୟ କଥା କୁହନ୍ତୁ। | पहले वाक्य में मुख्य बात कहिए।
 q Put in order: (P) Then he went to school. (Q) Ravi woke up at six. (R) He took a bath and ate. | Q, R, P | P, Q, R | R, P, Q | Q, P, R | ଉଠିବା, ଗାଧୋଇବା, ସ୍କୁଲ ଯିବା। | उठना, नहाना, स्कूल जाना।
+@ cloze | Filling the gaps in a passage | ଅନୁଚ୍ଛେଦର ଖାଲି ଜାଗା (Cloze test) | अनुच्छेद की ख़ाली जगह (Cloze test)
+o ପ୍ରଥମେ ପୂରା ଅନୁଚ୍ଛେଦ ଥରେ ପଢ଼ି କଥାଟି ବୁଝନ୍ତୁ। ତା’ପରେ ଖାଲି ଜାଗାର ଆଗ ଓ ପଛ ଶବ୍ଦ ଦେଖନ୍ତୁ: ସେଠାରେ ନାମ, କ୍ରିୟା, preposition ନା article ଦରକାର?
+h पहले पूरा अनुच्छेद एक बार पढ़कर बात समझिए। फिर ख़ाली जगह के आगे-पीछे के शब्द देखिए: वहाँ नाम, क्रिया, preposition या article चाहिए?
+o ସବୁ କ୍ରିୟାର Tense ପ୍ରାୟ ସମାନ ରହେ। ଶେଷରେ ପୂରା ଅନୁଚ୍ଛେଦ ଆଉ ଥରେ ପଢ଼ି ଦେଖନ୍ତୁ।
+h सारी क्रियाओं का Tense अक्सर एक ही रहता है। अंत में पूरा अनुच्छेद फिर से पढ़कर देखिए।
+T Passage: ଖାଲି ଜାଗା ପୂରଣ କରନ୍ତୁ ~ Passage: ख़ाली जगह भरिए
+r Last year a cyclone (1) ______ the coast of Odisha. The government had (2) ______ the people two days before.
+r Thousands of families (3) ______ to safe shelters. (4) ______ of this early action, very few lives were lost.
+r After the storm, young people worked (5) ______ night to clear the roads.
+e The government warned the people. | ସରକାର ଲୋକଙ୍କୁ ସତର୍କ କରାଇଲେ। | सरकार ने लोगों को चेतावनी दी।
+e They moved to safe shelters. | ସେମାନେ ସୁରକ୍ଷିତ ଆଶ୍ରୟସ୍ଥଳକୁ ଗଲେ। | वे सुरक्षित आश्रय-स्थलों में चले गए।
+e Very few lives were lost. | ବହୁତ କମ୍ ଲୋକ ପ୍ରାଣ ହରାଇଲେ। | बहुत कम लोगों की जान गई।
+e Young people cleared the roads. | ଯୁବକମାନେ ରାସ୍ତା ସଫା କଲେ। | युवाओं ने सड़कें साफ़ कीं।
+e They worked day and night. | ସେମାନେ ଦିନରାତି କାମ କଲେ। | उन्होंने दिन-रात काम किया।
+e The storm lasted for six hours. | ଝଡ଼ ଛଅ ଘଣ୍ଟା ଧରି ରହିଲା। | तूफ़ान छह घंटे तक चला।
+x Last year a cyclone hits the coast. | Last year a cyclone hit the coast. | Last year = V2, hit ର V2 ମଧ୍ୟ hit। | Last year = V2, hit का V2 भी hit।
+q Gap (1): “Last year a cyclone ___ the coast of Odisha.” | hit | hits | has hit | hitting | Last year = Simple past, hit ର V2 ମଧ୍ୟ hit। | Last year = Simple past, hit का V2 भी hit।
+q Gap (2): “The government had ___ the people two days before.” | warned | warn | warning | warns | had + V3। | had + V3।
+q Gap (3): “Thousands of families ___ to safe shelters.” | moved | moves | moving | has moved | ପୂରା ଅନୁଚ୍ଛେଦ ଅତୀତରେ, ତେଣୁ V2। | पूरा अनुच्छेद बीते समय में है, इसलिए V2।
+q Gap (4): “___ of this early action, very few lives were lost.” | Because | Although | But | So | Because of = କାରଣରୁ। | Because of = की वजह से।
+q Gap (5): “Young people worked ___ night to clear the roads.” | all | whole | every of | many | all night = ସାରା ରାତି। | all night = सारी रात।
 @ application | Writing an application or a letter | ଦରଖାସ୍ତ ଓ ଚିଠି ଲେଖିବା | आवेदन और चिट्ठी लिखना
 o ଦରଖାସ୍ତର ଭାଗ: କାହାକୁ (To), ତାରିଖ, ବିଷୟ (Subject), ସମ୍ବୋଧନ (Sir/Madam), ମୂଳ କଥା, ଧନ୍ୟବାଦ, ନିଜ ନାମ।
 h आवेदन के हिस्से: किसको (To), तारीख़, विषय (Subject), संबोधन (Sir/Madam), मुख्य बात, धन्यवाद, अपना नाम।
@@ -315,3 +363,28 @@ q Which is the best start to “Tell me about yourself”? | Good morning, sir. 
 q You did not hear the question. What do you say? | Could you please repeat the question? | What? | Say again fast. | I am not hearing. | ଭଦ୍ର ଅନୁରୋଧ = Could you please…। | नम्र निवेदन = Could you please…।
 q I ___ my diploma in 2024. | completed | have completed | am completing | complete | ବର୍ଷ ଅଛି, ତେଣୁ V2। | साल है, इसलिए V2।
 q Which answer is honest and polite? | Sorry sir, I don’t know the answer. | I know, but I will not tell. | Ask another person. | This is a bad question. | ସଚ୍ଚୋଟ ଓ ଭଦ୍ର ଉତ୍ତର। | ईमानदार और नम्र उत्तर।
+t The man ___ car was stolen went to the police. | whose | who | which | whom | ଯାହାର = whose। | जिसकी = whose।
+t I still remember the day ___ we first met. | when | where | which | whose | ସମୟ = when। | समय = when।
+t In “He said that he was tired”, “that he was tired” is | a noun clause | an adjective clause | an adverb clause | a phrase | “କ’ଣ କହିଲା?” ର ଉତ୍ତର = noun clause। | “क्या कहा?” का उत्तर = noun clause।
+t “As it was raining, we stayed in” is a | complex sentence | simple sentence | compound sentence | phrase | As… ଭାଗ ଏକା ରହିପାରେ ନାହିଁ = complex। | As… वाला भाग अकेला नहीं रह सकता = complex।
+t Same meaning: “He is so weak that he cannot walk.” | He is too weak to walk. | He is weak enough to walk. | He is very weak but he walks. | He is not weak. | so … that … cannot = too … to। | so … that … cannot = too … to।
+t Same meaning: “No other boy in the class is as tall as Gopal.” | Gopal is the tallest boy in the class. | Gopal is as tall as the other boys. | Gopal is not a tall boy. | Other boys are taller than Gopal. | no other … as = the + -est। | no other … as = the + -est।
+t Would you mind ___ the window? | opening | to open | open | opened | mind ପରେ -ing। | mind के बाद -ing।
+t She decided ___ a new business. | to start | starting | start | started | decide ପରେ to + V1। | decide के बाद to + V1।
+t My parents do not let me ___ out late. | stay | to stay | staying | stayed | let ପରେ V1। | let के बाद V1।
+t Hardly had I sat down ___ the phone rang. | when | than | then | that | Hardly … when। | Hardly … when।
+t Not only Ravi ___ also his sister passed. | but | and | so | or | not only … but also। | not only … but also।
+t Arrange: (P) to the hospital (Q) the injured man (R) was taken (S) at once | Q, R, P, S | P, Q, S, R | S, P, R, Q | R, Q, S, P | କିଏ + କାମ + କେଉଁଠି + କେବେ। | कौन + काम + कहाँ + कब।
+t Arrange the story: (P) She planted it in the garden. (Q) Rina found a small seed. (R) Soon it grew into a tall plant. (S) She watered it every day. | Q, P, S, R | P, Q, R, S | Q, R, P, S | S, R, Q, P | ନାମ (Rina) ଆଗ, ତା’ପରେ She; ଶେଷରେ ଫଳ। | नाम (Rina) पहले, फिर She; अंत में नतीजा।
+t = ସେ ଏତେ ଜୋରରେ ଦୌଡ଼ିଲା ଯେ ପ୍ରଥମ ହେଲା। ~ वह इतना तेज़ दौड़ा कि पहला आया। | He ran so fast that he came first. | He ran too fast to come first. | He runs so fast that he came first. | He ran very fast that he came first. | ଏତେ … ଯେ = so … that। | इतना … कि = so … that।
+t = ଶିକ୍ଷକ ଆସିବା ପୂର୍ବରୁ ପିଲାମାନେ ଚାଲିଯାଇଥିଲେ। ~ शिक्षक के आने से पहले बच्चे जा चुके थे। | The children had left before the teacher came. | The children left before the teacher had come. | The children have left before the teacher came. | The children had leave before the teacher came. | ପ୍ରଥମ କାମ = had + V3। | पहला काम = had + V3।
+t I wish I ___ speak English well. I cannot. | could | can | will | may | I wish + V2 (could)। | I wish + V2 (could)।
+t You had better ___ now. It is getting dark. | leave | to leave | leaving | left | had better + V1। | had better + V1।
+t Choose the synonym of “diligent”. | hard-working | lazy | clever | honest | diligent = ପରିଶ୍ରମୀ। | diligent = परिश्रमी।
+t Choose the antonym of “reluctant”. | willing | slow | unwilling | afraid | ଅନିଚ୍ଛୁକ × ଇଚ୍ଛୁକ। | अनिच्छुक × इच्छुक।
+t Choose the synonym of “inevitable”. | unavoidable | impossible | invisible | unlikely | inevitable = ଅନିବାର୍ଯ୍ୟ। | inevitable = अटल।
+t Find the error: (A) One of my friend (B) has gone (C) to Delhi. (D) No error | A | B | C | D | one of ପରେ ବହୁବଚନ: one of my friends। | one of के बाद बहुवचन: one of my friends।
+t Find the error: (A) He is junior (B) than me (C) by two years. (D) No error | B | A | C | D | junior to me, than ନୁହେଁ। | junior to me, than नहीं।
+t Find the error: (A) She did not knew (B) the answer (C) to this question. (D) No error | A | B | C | D | did not ପରେ V1: did not know। | did not के बाद V1: did not know।
+t Read: “Anil gets up at five and runs for an hour. Then he studies till nine.” What does Anil do before he studies? | He runs for an hour. | He sleeps till nine. | He goes to college. | He plays cricket. | “runs for an hour. Then he studies”। | “runs for an hour. Then he studies”।
+t In an interview you are asked, “Why do you want this job?” Which is the best answer? | I want to learn and grow in this field. | I have no other work. | My father told me to come. | I don’t know. | ସକାରାତ୍ମକ ଓ ସ୍ପଷ୍ଟ ଉତ୍ତର ଦିଅନ୍ତୁ। | सकारात्मक और साफ़ उत्तर दीजिए।

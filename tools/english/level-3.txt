@@ -21,11 +21,11 @@ e I will eat. | ମୁଁ ଖାଇବି। | मैं खाऊँगा।
 e I will be eating. | ମୁଁ ଖାଉଥିବି। | मैं खा रहा हूँगा।
 x I am eat. | I eat. / I am eating. | am ସହ eat ନୁହେଁ, eating। | am के साथ eat नहीं, eating।
 x I will going. | I will go. | will ପରେ ସାଧା V1। | will के बाद सादा V1।
-q “ମୁଁ ଲେଖୁଛି” is which tense? | Present continuous | Simple present | Present perfect | Simple past | “ଲେଖୁଛି” = କାମ ଏବେ ଚାଲିଛି। | “लिख रहा हूँ” = काम अभी चल रहा है।
-q “ସେ ଯାଇଥିଲା” is closest to | He had gone. | He goes. | He will go. | He is going. | “ଯାଇଥିଲା” = Past perfect। | “गया था” = Past perfect।
+q {“ମୁଁ ଲେଖୁଛି” ~ “मैं लिख रहा हूँ”} is which tense? | Present continuous | Simple present | Present perfect | Simple past | “ଲେଖୁଛି” = କାମ ଏବେ ଚାଲିଛି। | “लिख रहा हूँ” = काम अभी चल रहा है।
+q {“ସେ ଯାଇଥିଲା” ~ “वह गया था”} is closest to | He had gone. | He goes. | He will go. | He is going. | “ଯାଇଥିଲା” = Past perfect। | “गया था” = Past perfect।
 q How many tenses are there in the usual list? | 12 | 3 | 4 | 7 | ତିନି ସମୟ × ଚାରି ଅବସ୍ଥା। | तीन समय × चार अवस्थाएँ।
 q “I will eat” is | Simple future | Simple present | Future perfect | Present continuous | will + V1 = Simple future। | will + V1 = Simple future।
-q “I was eating” in Odia is | ମୁଁ ଖାଉଥିଲି। | ମୁଁ ଖାଏ। | ମୁଁ ଖାଇବି। | ମୁଁ ଖାଇଛି। | was + -ing = ଅତୀତରେ ଚାଲୁ ଥିବା କାମ। | was + -ing = बीते समय में चल रहा काम।
+q “I was eating” in {Odia ~ Hindi} is | {ମୁଁ ଖାଉଥିଲି। ~ मैं खा रहा था।} | {ମୁଁ ଖାଏ। ~ मैं खाता हूँ।} | {ମୁଁ ଖାଇବି। ~ मैं खाऊँगा।} | {ମୁଁ ଖାଇଛି। ~ मैंने खाया है।} | was + -ing = ଅତୀତରେ ଚାଲୁ ଥିବା କାମ। | was + -ing = बीते समय में चल रहा काम।
 @ simple-present | Simple present: I go | ସାଧାରଣ ବର୍ତ୍ତମାନ: ମୁଁ ଯାଏ | सामान्य वर्तमान: मैं जाता हूँ
 o ଅଭ୍ୟାସ, ପ୍ରତିଦିନର କାମ ଓ ସବୁବେଳେ ସତ କଥା ପାଇଁ ଏହି Tense। ଓଡ଼ିଆରେ କ୍ରିୟା “ଯାଏ, ଖାଏ, କରେ, ଯାଆନ୍ତି” ପରି ଶେଷ ହୁଏ।
 h आदत, रोज़ का काम और हमेशा सच रहने वाली बात के लिए यह Tense है। हिंदी में क्रिया “ता है, ते हैं, ता हूँ” पर ख़त्म होती है।
@@ -39,7 +39,7 @@ r He, She, It | He goes. | He does not go. | Does he go?
 e I go to school every day. | ମୁଁ ପ୍ରତିଦିନ ସ୍କୁଲକୁ ଯାଏ। | मैं रोज़ स्कूल जाता हूँ।
 e She goes to the temple on Monday. | ସେ ସୋମବାର ମନ୍ଦିରକୁ ଯାଆନ୍ତି। | वह सोमवार को मंदिर जाती हैं।
 e My father works in a factory. | ମୋର ବାପା ଗୋଟିଏ କାରଖାନାରେ କାମ କରନ୍ତି। | मेरे पिता एक कारखाने में काम करते हैं।
-e The sun rises in the east. | ସୂର୍ଯ୍ୟ ପୂର୍ବ ଦିଗରେ ଉଠନ୍ତି। | सूरज पूरब में उगता है।
+e The sun rises in the east. | ସୂର୍ଯ୍ୟ ପୂର୍ବ ଦିଗରେ ଉଦୟ ହୁଅନ୍ତି। | सूरज पूरब में उगता है।
 e We do not eat meat. | ଆମେ ମାଂସ ଖାଉ ନାହୁଁ। | हम मांस नहीं खाते।
 e He does not know me. | ସେ ମୋତେ ଜାଣେ ନାହିଁ। | वह मुझे नहीं जानता।
 e Do you play cricket? | ତୁମେ କ୍ରିକେଟ୍ ଖେଳ କି? | क्या तुम क्रिकेट खेलते हो?
@@ -49,7 +49,7 @@ x She does not goes. | She does not go. | does ପରେ s ଲାଗେ ନା�
 x I am not know. | I do not know. | know ସହ am ନୁହେଁ, do not। | know के साथ am नहीं, do not।
 q My sister ___ milk every morning. | drinks | drink | is drink | drinking | My sister = She, ତେଣୁ drinks। | My sister = She, इसलिए drinks।
 q They ___ live in Puri. | do not | does not | are not | is not | They ସହ do not। | They के साथ do not।
-q = ସେ (ରବି) ଭଲ ଗୀତ ଗାଏ। | Ravi sings well. | Ravi sing well. | Ravi is sing well. | Ravi singing well. | ଅଭ୍ୟାସ + ଜଣେ ଲୋକ = sings। | आदत + एक व्यक्ति = sings।
+q = ରବି ଭଲ ଗୀତ ଗାଏ। ~ रवि अच्छा गाता है। | Ravi sings well. | Ravi sing well. | Ravi is sing well. | Ravi singing well. | ଅଭ୍ୟାସ + ଜଣେ ଲୋକ = sings। | आदत + एक व्यक्ति = sings।
 q ___ your brother work here? | Does | Do | Is | Are | your brother = He, ତେଣୁ Does। | your brother = He, इसलिए Does।
 q Water ___ at 100 °C. | boils | boil | is boil | boiled | ସବୁବେଳେ ସତ କଥା, ତେଣୁ Simple present। | हमेशा सच बात, इसलिए Simple present।
 @ present-continuous | Present continuous: I am going | ଚାଲୁ ବର୍ତ୍ତମାନ: ମୁଁ ଯାଉଛି | चालू वर्तमान: मैं जा रहा हूँ
@@ -74,7 +74,7 @@ x She is read a book. | She is reading a book. | is ପରେ reading। | is �
 x I am knowing him. | I know him. | know, like, want, need ସହ -ing ଲାଗେ ନାହିଁ। | know, like, want, need के साथ -ing नहीं लगता।
 q Look! The baby ___. | is crying | cries | cry | are crying | Look! = ଏହି ସମୟରେ, ତେଣୁ is crying। | Look! = इसी समय, इसलिए is crying।
 q I ___ my homework now. | am doing | do | doing | is doing | now ଅଛି, ତେଣୁ am doing। | now है, इसलिए am doing।
-q = ସେମାନେ ଚା ପିଉଛନ୍ତି। | They are drinking tea. | They drink tea. | They drinking tea. | They is drinking tea. | “ପିଉଛନ୍ତି” = are drinking। | “पी रहे हैं” = are drinking।
+q = ସେମାନେ ଚା ପିଉଛନ୍ତି। ~ वे चाय पी रहे हैं। | They are drinking tea. | They drink tea. | They drinking tea. | They is drinking tea. | “ପିଉଛନ୍ତି” = are drinking। | “पी रहे हैं” = are drinking।
 q Which one is correct? | I want some water. | I am wanting some water. | I wanting some water. | I am want some water. | want ସହ -ing ଲାଗେ ନାହିଁ। | want के साथ -ing नहीं लगता।
 q ___ he working today? | Is | Does | Are | Do | he + working, ତେଣୁ Is। | he + working, इसलिए Is।
 @ go-or-going | “I go” or “I am going”? | “ଯାଏ” ନା “ଯାଉଛି”? | “जाता हूँ” या “जा रहा हूँ”?
@@ -97,7 +97,7 @@ x I am going to school every day. | I go to school every day. | every day = ଅ�
 x He works now. | He is working now. | now = ଏବେ ଚାଲିଛି। | now = अभी चल रहा है।
 q She usually ___ at six. | gets up | is getting up | get up | getting up | usually = ଅଭ୍ୟାସ। | usually = आदत।
 q Be quiet! The child ___. | is sleeping | sleeps | sleep | sleeping | ଏବେ ଶୋଉଛି। | अभी सो रहा है।
-q = ମୁଁ ପ୍ରତିଦିନ ସନ୍ଧ୍ୟାରେ ଖେଳେ। | I play every evening. | I am playing every evening. | I playing every evening. | I am play every evening. | ପ୍ରତିଦିନ + “ଖେଳେ” = Simple present। | रोज़ + “खेलता हूँ” = Simple present।
+q = ମୁଁ ପ୍ରତିଦିନ ସନ୍ଧ୍ୟାରେ ଖେଳେ। ~ मैं रोज़ शाम को खेलता हूँ। | I play every evening. | I am playing every evening. | I playing every evening. | I am play every evening. | ପ୍ରତିଦିନ + “ଖେଳେ” = Simple present। | रोज़ + “खेलता हूँ” = Simple present।
 q The Mahanadi ___ into the Bay of Bengal. | flows | is flowing | flow | are flowing | ସବୁବେଳେ ସତ, ତେଣୁ flows। | हमेशा सच, इसलिए flows।
 @ was-were | Was and were | ଥିଲି, ଥିଲା, ଥିଲେ: was, were | था, थी, थे: was, were
 o am, is ର ଅତୀତ ରୂପ was। are ର ଅତୀତ ରୂପ were। ଓଡ଼ିଆରେ “ଥିଲି, ଥିଲା, ଥିଲେ”।
@@ -120,7 +120,7 @@ x They was late. | They were late. | They ସହ were। | They के साथ
 x I am at home yesterday. | I was at home yesterday. | yesterday = ଅତୀତ, ତେଣୁ was। | yesterday = बीता हुआ, इसलिए was।
 q We ___ in Delhi last year. | were | was | are | am | We + ଅତୀତ = were। | We + बीता समय = were।
 q ___ the food good? | Was | Were | Did | Are | the food = It, ତେଣୁ Was। | the food = It, इसलिए Was।
-q = ସେ (ସୀତା) କାଲି ସ୍କୁଲରେ ନଥିଲା। | Sita was not at school yesterday. | Sita is not at school yesterday. | Sita were not at school yesterday. | Sita not was at school yesterday. | “ନଥିଲା” = was not। | “नहीं थी” = was not।
+q = ସୀତା କାଲି ସ୍କୁଲରେ ନଥିଲା। ~ सीता कल स्कूल में नहीं थी। | Sita was not at school yesterday. | Sita is not at school yesterday. | Sita were not at school yesterday. | Sita not was at school yesterday. | “ନଥିଲା” = was not। | “नहीं थी” = was not।
 q I ___ two dogs when I was a child. | had | have | has | was | ପାଖରେ ଥିଲା = had। | पास में था = had।
 @ simple-past | Simple past: I went | ସାଧାରଣ ଅତୀତ: ମୁଁ ଗଲି | सामान्य भूत: मैं गया
 o କାମଟି ଅତୀତରେ ହୋଇ ସରିଗଲା। ଓଡ଼ିଆରେ “ଗଲି, ଖାଇଲା, କଲେ”। ସୂତ୍ର: କିଏ + V2। ସମସ୍ତଙ୍କ ପାଇଁ V2 ସମାନ, s ଲାଗେ ନାହିଁ।
@@ -146,7 +146,7 @@ x Did you saw him? | Did you see him? | Did ଅଛି, ତେଣୁ see। | Did
 x I go there yesterday. | I went there yesterday. | yesterday ସହ V2। | yesterday के साथ V2।
 q He ___ a new phone last month. | bought | buys | has bought | buy | last month ଅଛି, ତେଣୁ V2। | last month है, इसलिए V2।
 q I did not ___ the door. | open | opened | opening | opens | did not ପରେ V1। | did not के बाद V1।
-q = ସେମାନେ କାଲି କ୍ରିକେଟ୍ ଖେଳିଲେ। | They played cricket yesterday. | They play cricket yesterday. | They are playing cricket yesterday. | They did played cricket yesterday. | କାଲି + “ଖେଳିଲେ” = V2। | कल + “खेला” = V2।
+q = ସେମାନେ କାଲି କ୍ରିକେଟ୍ ଖେଳିଲେ। ~ उन्होंने कल क्रिकेट खेला। | They played cricket yesterday. | They play cricket yesterday. | They are playing cricket yesterday. | They did played cricket yesterday. | କାଲି + “ଖେଳିଲେ” = V2। | कल + “खेला” = V2।
 q ___ she call you last night? | Did | Does | Was | Has | last night + V1, ତେଣୁ Did। | last night + V1, इसलिए Did।
 q Which one is correct? | She wrote a letter two days ago. | She has wrote a letter two days ago. | She write a letter two days ago. | She writes a letter two days ago. | ago ଥିଲେ Simple past। | ago हो तो Simple past।
 @ past-continuous | Past continuous: I was going | ଚାଲୁ ଅତୀତ: ମୁଁ ଯାଉଥିଲି | चालू भूत: मैं जा रहा था
@@ -168,7 +168,7 @@ x I was sleep when he came. | I was sleeping when he came. | was ପରେ -ing�
 x They was playing. | They were playing. | They ସହ were। | They के साथ were।
 q I ___ TV when the light went out. | was watching | watch | am watching | were watching | ଲମ୍ବା କାମ ଅତୀତରେ ଚାଲିଥିଲା। | लंबा काम बीते समय में चल रहा था।
 q While they were eating, the guest ___. | arrived | arrive | arrives | was arrive | ଛୋଟ କାମ = V2। | छोटा काम = V2।
-q = ସେ (ରବି) ଗୋଟିଏ ଚିଠି ଲେଖୁଥିଲା। | Ravi was writing a letter. | Ravi is writing a letter. | Ravi wrote writing a letter. | Ravi were writing a letter. | “ଲେଖୁଥିଲା” = was writing। | “लिख रहा था” = was writing।
+q = ରବି ଗୋଟିଏ ଚିଠି ଲେଖୁଥିଲା। ~ रवि एक चिट्ठी लिख रहा था। | Ravi was writing a letter. | Ravi is writing a letter. | Ravi wrote writing a letter. | Ravi were writing a letter. | “ଲେଖୁଥିଲା” = was writing। | “लिख रहा था” = was writing।
 q At 7 o’clock yesterday we ___ dinner. | were having | are having | was having | have | କାଲିର ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟରେ ଚାଲିଥିବା କାମ। | कल के तय समय पर चल रहा काम।
 @ places-jobs | Words: jobs, places and travel | ଶବ୍ଦ: କାମଧନ୍ଦା, ଜାଗା ଓ ଯାତ୍ରା | शब्द: काम-धंधे, जगह और यात्रा
 o ଟିକିଏ ବିରାମ! Tense ପରେ କିଛି ନୂଆ ଶବ୍ଦ ଶିଖନ୍ତୁ। ରାସ୍ତା ପଚାରିବା ଓ ଯାତ୍ରା ବେଳେ ଏହି ଶବ୍ଦ କାମରେ ଲାଗିବ।
@@ -182,7 +182,7 @@ w cook | ରୋଷେୟା | रसोइया
 w lawyer | ଓକିଲ | वकील
 w judge | ବିଚାରପତି | न्यायाधीश
 w soldier | ସୈନିକ | सैनिक
-w fisherman | ମାଛଧରାଳି | मछुआरा
+w fisherman | ମତ୍ସ୍ୟଜୀବୀ | मछुआरा
 w labourer | ଶ୍ରମିକ | मज़दूर
 w engineer | ଯନ୍ତ୍ରୀ, ଇଞ୍ଜିନିୟର | इंजीनियर
 w clerk | କିରାଣି | क्लर्क, बाबू
@@ -230,7 +230,7 @@ x I will going tomorrow. | I will go tomorrow. | will + go, going ନୁହେ�
 x When he will come, I will go. | When he comes, I will go. | when, if ଭାଗରେ will ଆସେ ନାହିଁ। | when, if वाले भाग में will नहीं आता।
 q She ___ 20 next month. | will be | is | was | will | will + be। | will + be।
 q I will ___ you the book. | give | gives | giving | gave | will ପରେ V1। | will के बाद V1।
-q = ସେମାନେ କାଲି ଆସିବେ ନାହିଁ। | They will not come tomorrow. | They do not come tomorrow. | They will not coming tomorrow. | They not will come tomorrow. | “ଆସିବେ ନାହିଁ” = will not come। | “नहीं आएँगे” = will not come।
+q = ସେମାନେ କାଲି ଆସିବେ ନାହିଁ। ~ वे कल नहीं आएँगे। | They will not come tomorrow. | They do not come tomorrow. | They will not coming tomorrow. | They not will come tomorrow. | “ଆସିବେ ନାହିଁ” = will not come। | “नहीं आएँगे” = will not come।
 q Look at those clouds! It ___. | is going to rain | rains | rained | has rained | ଲକ୍ଷଣ ଦେଖି କହିଲେ going to। | लक्षण देखकर कहें तो going to।
 q Short form of “will not” is | won’t | willn’t | wouldn’t | win’t | will not = won’t। | will not = won’t।
 @ present-perfect | Present perfect: I have gone | ସରିଥିବା କାମ: ମୁଁ ଯାଇଛି | पूरा हुआ काम: मैं जा चुका हूँ
@@ -254,7 +254,7 @@ x She have finished. | She has finished. | She ସହ has। | She के सा
 x I have seen him yesterday. | I saw him yesterday. | yesterday ସହ have + V3 ନୁହେଁ। | yesterday के साथ have + V3 नहीं।
 q He has ___ the letter. | written | wrote | write | writing | has + V3 (written)। | has + V3 (written)।
 q I have ___ finished my homework. | already | yesterday | ago | tomorrow | already = ଆଗରୁ। | already = पहले ही।
-q = ସେମାନେ ଘର କିଣିଛନ୍ତି। | They have bought a house. | They has bought a house. | They have buy a house. | They are bought a house. | They + have + bought। | They + have + bought।
+q = ସେମାନେ ଘର କିଣିଛନ୍ତି। ~ उन्होंने घर ख़रीदा है। | They have bought a house. | They has bought a house. | They have buy a house. | They are bought a house. | They + have + bought। | They + have + bought।
 q ___ she finished her work? | Has | Have | Did | Is | she + V3 (finished), ତେଣୁ Has। | she + V3 (finished), इसलिए Has।
 q The train has not come ___. | yet | just | ever | ago | ନାହିଁ ବାକ୍ୟ ଶେଷରେ yet। | ना वाले वाक्य के अंत में yet।
 @ went-or-gone | “I went” or “I have gone”? | “ଗଲି” ନା “ଯାଇଛି”? | “गया” या “गया हूँ”?
@@ -300,7 +300,7 @@ x I have been knowing him for years. | I have known him for years. | know ସହ
 q They have been playing ___ 4 o’clock. | since | for | from | at | ଆରମ୍ଭ ସମୟ = since। | शुरू होने का समय = since।
 q He has lived here ___ six years. | for | since | from | in | କେତେ ସମୟ = for। | कितना समय = for।
 q I ___ here since 2018. | have been working | am working | work | was working | since 2018 ଓ ଏବେ ବି ଚାଲିଛି। | since 2018 और अभी भी चल रहा है।
-q = ସେ ତିନି ଦିନ ହେଲା ଅସୁସ୍ଥ ଅଛି। | He has been ill for three days. | He is ill since three days. | He is ill for three days ago. | He has ill since three days. | has been + for three days। | has been + for three days।
+q = ସେ ତିନି ଦିନ ହେଲା ଅସୁସ୍ଥ ଅଛି। ~ वह तीन दिन से बीमार है। | He has been ill for three days. | He is ill since three days. | He is ill for three days ago. | He has ill since three days. | has been + for three days। | has been + for three days।
 q She ___ been teaching for ten years. | has | have | is | was | She ସହ has। | She के साथ has।
 @ past-perfect | Past perfect: I had gone | ଦୁଇଟି ଅତୀତ କାମ: ପ୍ରଥମେ କେଉଁଟି? | दो बीते काम: पहले कौन सा?
 o ଅତୀତରେ ଦୁଇଟି କାମ ହେଲା। ଯେଉଁଟି ଆଗରୁ ସରିଥିଲା, ସେଥିପାଇଁ had + V3। ପରର କାମ ପାଇଁ V2: The train had left before I reached.
@@ -344,6 +344,32 @@ q At this time tomorrow we ___ to Delhi. | will be flying | flew | have flown | 
 q By 2030 they ___ the bridge. | will have built | have built | are building | built | by 2030 = ସୁଦ୍ଧା ସରିଯାଇଥିବ। | by 2030 = तब तक पूरा हो चुका होगा।
 q By next month I will have been living here ___ two years. | for | since | from | by | କେତେ ସମୟ = for। | कितना समय = for।
 q She will have ___ by then. | left | leave | leaving | leaves | will have + V3। | will have + V3।
+@ my-day | One day in three tenses | ଗୋଟିଏ ଦିନ, ତିନୋଟି Tense | एक दिन, तीन Tense
+o ଗୋଟିଏ କଥାକୁ ତିନି ଥର କୁହନ୍ତୁ: ପ୍ରତିଦିନ କ’ଣ କରନ୍ତି, ଗତକାଲି କ’ଣ କଲେ, ଆସନ୍ତାକାଲି କ’ଣ କରିବେ। ଏହା Tense ଶିଖିବାର ସବୁଠାରୁ ସହଜ ଅଭ୍ୟାସ।
+h एक ही बात तीन बार कहिए: रोज़ क्या करते हैं, कल क्या किया, आने वाले कल क्या करेंगे। Tense सीखने का यह सबसे आसान अभ्यास है।
+o ଗୋଟିଏ କାହାଣୀରେ Tense ବଦଳାନ୍ତୁ ନାହିଁ: ଗତକାଲିର କଥାରେ ସବୁ କ୍ରିୟା V2: I got up, ate and went out.
+h एक कहानी में Tense मत बदलिए: कल की बात में सारी क्रियाएँ V2: I got up, ate and went out.
+T ପ୍ରତିଦିନ ~ रोज़ | ଗତକାଲି ~ बीता कल | ଆସନ୍ତାକାଲି ~ आने वाला कल
+r I get up at six. | I got up at six. | I will get up at six.
+r I drink tea. | I drank tea. | I will drink tea.
+r I go to college. | I went to college. | I will go to college.
+r My friend helps me. | My friend helped me. | My friend will help me.
+r We play in the evening. | We played in the evening. | We will play in the evening.
+r I do not watch TV. | I did not watch TV. | I will not watch TV.
+r I sleep at ten. | I slept at ten. | I will sleep at ten.
+e I get up at six every day. | ମୁଁ ପ୍ରତିଦିନ ଛଅଟାରେ ଉଠେ। | मैं रोज़ छह बजे उठता हूँ।
+e Yesterday I got up at eight. | ଗତକାଲି ମୁଁ ଆଠଟାରେ ଉଠିଲି। | कल मैं आठ बजे उठा।
+e Tomorrow I will get up at five. | ଆସନ୍ତାକାଲି ମୁଁ ପାଞ୍ଚଟାରେ ଉଠିବି। | कल मैं पाँच बजे उठूँगा।
+e I went to college by bus. | ମୁଁ ବସ୍‌ରେ କଲେଜ ଗଲି। | मैं बस से कॉलेज गया।
+e My friend helped me in the library. | ମୋ ସାଙ୍ଗ ଲାଇବ୍ରେରୀରେ ମୋତେ ସାହାଯ୍ୟ କଲା। | मेरे दोस्त ने लाइब्रेरी में मेरी मदद की।
+e We will play cricket in the evening. | ଆମେ ସନ୍ଧ୍ୟାରେ କ୍ରିକେଟ୍ ଖେଳିବୁ। | हम शाम को क्रिकेट खेलेंगे।
+e I did not watch TV last night. | ଗତ ରାତିରେ ମୁଁ ଟିଭି ଦେଖିଲି ନାହିଁ। | कल रात मैंने टीवी नहीं देखा।
+x Yesterday I get up late and missed the bus. | Yesterday I got up late and missed the bus. | ଗତକାଲିର କଥାରେ ସବୁ କ୍ରିୟା V2। | कल की बात में सारी क्रियाएँ V2।
+x Tomorrow I went to Puri. | Tomorrow I will go to Puri. | Tomorrow = ଭବିଷ୍ୟତ, ତେଣୁ will। | Tomorrow = भविष्य, इसलिए will।
+q Every day she ___ tea, but yesterday she ___ milk. | drinks, drank | drank, drinks | drink, drank | drinks, drunk | ଅଭ୍ୟାସ = drinks, ଗତକାଲି = drank। | आदत = drinks, बीता कल = drank।
+q Yesterday we ___ to the market and ___ fish. | went, bought | go, buy | went, buy | goes, bought | ଗତକାଲିର ଦୁଇଟି କାମ = V2, V2। | कल के दोनों काम = V2, V2।
+q Tomorrow I ___ my uncle. | will visit | visited | was visiting | have visited | Tomorrow = will + V1। | Tomorrow = will + V1।
+q Which story has the right tenses? | I woke up, ate and went out. | I woke up, eat and went out. | I wake up, ate and goes out. | I woke up, ate and goes out. | ଗୋଟିଏ କାହାଣୀରେ ସବୁ V2। | एक कहानी में सब V2।
 @ choose-tense | How to choose the right tense | ଠିକ୍ Tense କିପରି ବାଛିବା | सही Tense कैसे चुनें
 o ତିନୋଟି ପାଦ: (୧) କେବେ? ଏବେ, ଆଗରୁ ନା ପରେ। (୨) କାମର ଅବସ୍ଥା? ଅଭ୍ୟାସ, ଚାଲୁଛି ନା ସରିଛି। (୩) କିଏ? He, She, It ହେଲେ is, has, was ବା s।
 h तीन क़दम: (1) कब? अभी, पहले या बाद में। (2) काम की अवस्था? आदत, चल रहा है या हो चुका है। (3) कौन? He, She, It हो तो is, has, was या s।
@@ -360,14 +386,14 @@ r before, after (ପ୍ରଥମ କାମ) ~ before, after (पहला का
 r tomorrow, next, soon | Simple future | He will go tomorrow.
 r at this time tomorrow | Future continuous | He will be going at this time tomorrow.
 r by tomorrow, by 2030 | Future perfect | He will have gone by tomorrow.
-e He goes to office every day. | ସେ ପ୍ରତିଦିନ ଅଫିସ୍ ଯାଏ। | वह रोज़ दफ़्तर जाता है।
-e He is going to office now. | ସେ ଏବେ ଅଫିସ୍ ଯାଉଛି। | वह अभी दफ़्तर जा रहा है।
-e He has just gone to office. | ସେ ଏଇମାତ୍ର ଅଫିସ୍ ଯାଇଛି। | वह अभी-अभी दफ़्तर गया है।
-e He went to office yesterday. | ସେ କାଲି ଅଫିସ୍ ଗଲା। | वह कल दफ़्तर गया।
-e He was going to office when I saw him. | ମୁଁ ଦେଖିଲା ବେଳେ ସେ ଅଫିସ୍ ଯାଉଥିଲା। | जब मैंने उसे देखा तब वह दफ़्तर जा रहा था।
-e He had gone to office before I came. | ମୁଁ ଆସିବା ପୂର୍ବରୁ ସେ ଅଫିସ୍ ଯାଇଥିଲା। | मेरे आने से पहले वह दफ़्तर जा चुका था।
-e He will go to office tomorrow. | ସେ କାଲି ଅଫିସ୍ ଯିବ। | वह कल दफ़्तर जाएगा।
-x He is going to office every day. | He goes to office every day. | every day ଦେଖିଲେ Simple present। | every day दिखे तो Simple present।
+e He goes to the office every day. | ସେ ପ୍ରତିଦିନ ଅଫିସ୍ ଯାଏ। | वह रोज़ दफ़्तर जाता है।
+e He is going to the office now. | ସେ ଏବେ ଅଫିସ୍ ଯାଉଛି। | वह अभी दफ़्तर जा रहा है।
+e He has just gone to the office. | ସେ ଏଇମାତ୍ର ଅଫିସ୍ ଯାଇଛି। | वह अभी-अभी दफ़्तर गया है।
+e He went to the office yesterday. | ସେ କାଲି ଅଫିସ୍ ଗଲା। | वह कल दफ़्तर गया।
+e He was going to the office when I saw him. | ମୁଁ ଦେଖିଲା ବେଳେ ସେ ଅଫିସ୍ ଯାଉଥିଲା। | जब मैंने उसे देखा तब वह दफ़्तर जा रहा था।
+e He had gone to the office before I came. | ମୁଁ ଆସିବା ପୂର୍ବରୁ ସେ ଅଫିସ୍ ଯାଇଥିଲା। | मेरे आने से पहले वह दफ़्तर जा चुका था।
+e He will go to the office tomorrow. | ସେ କାଲି ଅଫିସ୍ ଯିବ। | वह कल दफ़्तर जाएगा।
+x He is going to the office every day. | He goes to the office every day. | every day ଦେଖିଲେ Simple present। | every day दिखे तो Simple present।
 x He has gone yesterday. | He went yesterday. | yesterday ଦେଖିଲେ V2। | yesterday दिखे तो V2।
 q He ___ to the gym every morning. | goes | is going | has gone | went | every morning = ଅଭ୍ୟାସ। | every morning = आदत।
 q I ___ him since childhood. | have known | know | am knowing | knew | since childhood ଓ ଏବେ ବି। | since childhood और अभी भी।
@@ -375,3 +401,28 @@ q We ___ dinner when the guests came. | were having | have | are having | have h
 q The match ___ before we reached the ground. | had started | starts | has started | will start | before ପୂର୍ବର କାମ = had + V3। | before से पहले का काम = had + V3।
 q She ___ the work by next Friday. | will have finished | finished | has finished | finishes | by next Friday = Future perfect। | by next Friday = Future perfect।
 q The boys ___ in the field now. | are playing | play | played | is playing | now + ଅନେକ = are playing। | now + अनेक = are playing।
+t My aunt ___ to the temple every Monday. | goes | go | going | is go | ଅଭ୍ୟାସ + ଜଣେ ଲୋକ = goes। | आदत + एक व्यक्ति = goes।
+t They ___ eat meat. They eat only vegetables. | do not | does not | are not | is not | They ସହ do not। | They के साथ do not।
+t ___ he play football? | Does | Do | Is | Are | he ସହ Does। | he के साथ Does।
+t Be quiet! I ___ to the news. | am listening | listen | listens | was listen | ଏହି ସମୟରେ ଚାଲିଛି = am listening। | इसी समय चल रहा है = am listening।
+t = ପିଲାମାନେ ଖେଳୁଛନ୍ତି। ~ बच्चे खेल रहे हैं। | The children are playing. | The children play. | The children is playing. | The children playing. | “ଖେଳୁଛନ୍ତି” = are playing। | “खेल रहे हैं” = are playing।
+t Which sentence is correct? | I know the answer. | I am knowing the answer. | I knowing the answer. | I knows the answer. | know ସହ -ing ଲାଗେ ନାହିଁ। | know के साथ -ing नहीं लगता।
+t The children ___ hungry after the match. | were | was | is | has | ଅନେକ + ଅତୀତ = were। | अनेक + बीता समय = were।
+t We ___ a good time in Puri last week. | had | have | has | were | ଅତୀତ ସମୟ = had। | बीता समय = had।
+t I ___ my phone in the bus yesterday. | left | leave | have left | am leaving | yesterday = V2 (left)। | yesterday = V2 (left)।
+t He did not ___ the answer. | know | knew | known | knows | did not ପରେ V1। | did not के बाद V1।
+t = ତୁମେ କାଲି କୁଆଡ଼େ ଗଲ? ~ तुम कल कहाँ गए? | Where did you go yesterday? | Where did you went yesterday? | Where you went yesterday? | Where do you go yesterday? | did + you + V1। | did + you + V1।
+t It ___ when we came out of the school. | was raining | is raining | rains | has rained | ଅତୀତରେ ଚାଲିଥିବା କାମ = was raining। | बीते समय में चल रहा काम = was raining।
+t A person who sews clothes is a | tailor | carpenter | lawyer | judge | ଦରଜୀ = tailor। | दर्ज़ी = tailor।
+t I think it ___ tomorrow. | will rain | rained | has rained | was raining | tomorrow = will + V1। | tomorrow = will + V1।
+t She ___ her homework, so she can play now. | has finished | finish | finishing | have finished | କାମ ସରିଛି, ଫଳ ଏବେ ଅଛି = has + V3। | काम हो चुका, असर अभी है = has + V3।
+t We ___ never seen snow. | have | has | are | did | We + have + V3। | We + have + V3।
+t I ___ him at the market two days ago. | met | have met | meet | has met | ago ଥିଲେ V2। | ago हो तो V2।
+t Ravi has lived in Cuttack ___ 2015. | since | for | from | in | ଆରମ୍ଭ ସମୟ = since। | शुरू का समय = since।
+t He ___ for an hour, and the bus has not come yet. | has been waiting | is waiting | waits | wait | ଘଣ୍ଟାଏ ହେଲା ଚାଲିଛି = has been waiting। | एक घंटे से चल रहा है = has been waiting।
+t When we reached the cinema hall, the film ___. | had started | has started | starts | will start | ଆଗର କାମ = had + V3। | पहले का काम = had + V3।
+t At this time tomorrow I ___ in the exam hall. | will be sitting | sat | have sat | am sit | କାଲି ଏହି ସମୟରେ ଚାଲିଥିବ = will be + -ing। | कल इस समय चल रहा होगा = will be + -ing।
+t By next year she ___ the course. | will have completed | completed | has completed | completes | By + ଭବିଷ୍ୟତ = will have + V3। | By + भविष्य = will have + V3।
+t Every Sunday we ___ fish, but last Sunday we ___ chicken. | cook, cooked | cooked, cook | cooks, cooked | cook, cooking | ଅଭ୍ୟାସ = cook, ଗତ ରବିବାର = cooked। | आदत = cook, पिछला रविवार = cooked।
+t Choose the past perfect sentence. | She had gone out. | She has gone out. | She went out. | She was going out. | had + V3 = Past perfect। | had + V3 = Past perfect।
+t Which sentence is correct? | I will call you when I reach home. | I will call you when I will reach home. | I call you when I will reach home. | I will calling you when I reach home. | when ଭାଗରେ will ଆସେ ନାହିଁ। | when वाले भाग में will नहीं आता।

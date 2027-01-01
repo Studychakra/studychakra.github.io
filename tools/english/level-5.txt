@@ -37,19 +37,19 @@ w easy | ସହଜ | आसान | simple
 w correct | ଠିକ୍ | सही | accurate
 w abandon | ଛାଡ଼ିଦେବା | छोड़ देना | forsake
 w abundant | ପ୍ରଚୁର | भरपूर | plentiful
-w ancient | ପ୍ରାଚୀନ | प्राचीन | antique
+w ancient | ପ୍ରାଚୀନ | प्राचीन | very old
 w brief | ସଂକ୍ଷିପ୍ତ | संक्षिप्त | short
 w cruel | ନିଷ୍ଠୁର | क्रूर | brutal
 w eager | ଆଗ୍ରହୀ | उत्सुक | keen
 w essential | ଅତ୍ୟାବଶ୍ୟକ | बहुत ज़रूरी | necessary
 w generous | ଉଦାର | उदार | charitable
-w obstinate | ଜିଦିଆ | ज़िद्दी | stubborn
+w obstinate | ଜିଦ୍‌ଖୋର | ज़िद्दी | stubborn
 w vacant | ଖାଲି | ख़ाली | empty
 w vanish | ଅଦୃଶ୍ୟ ହେବା | ग़ायब होना | disappear
 w feeble | ଦୁର୍ବଳ | कमज़ोर | weak
 q Choose the synonym of “courageous”. | brave | lazy | cruel | angry | courageous = ସାହସୀ = brave। | courageous = बहादुर = brave।
 q Choose the synonym of “purchase”. | buy | sell | lend | steal | purchase = କିଣିବା। | purchase = ख़रीदना।
-q Choose the synonym of “stubborn”. | obstinate | generous | famous | quiet | stubborn = ଜିଦିଆ। | stubborn = ज़िद्दी।
+q Choose the synonym of “stubborn”. | obstinate | generous | famous | quiet | stubborn = ଜିଦ୍‌ଖୋର। | stubborn = ज़िद्दी।
 q The opposite idea to “abundant” is “scarce”. Which word is a synonym of “abundant”? | plentiful | empty | weak | rare | abundant = ପ୍ରଚୁର = plentiful। | abundant = भरपूर = plentiful।
 q “He gave a brief answer.” Here “brief” means | short | wrong | long | rude | brief = ସଂକ୍ଷିପ୍ତ। | brief = संक्षिप्त।
 @ antonyms | Antonyms: opposite meaning | ବିପରୀତ ଶବ୍ଦ | विलोम शब्द
@@ -155,7 +155,7 @@ w lose | ହଜାଇବା, ହାରିବା | खोना, हारना 
 w loose | ଢିଲା | ढीला | This shirt is loose.
 w then | ତା’ପରେ, ସେତେବେଳେ | फिर, तब | Eat, then sleep.
 w than | ଠାରୁ (ତୁଳନା) | से (तुलना) | He is taller than me.
-w principal | ପ୍ରଧାନ ଶିକ୍ଷକ, ମୁଖ୍ୟ | प्रधानाचार्य, मुख्य | The principal came to our class.
+w principal | ଅଧ୍ୟକ୍ଷ, ମୁଖ୍ୟ | प्रधानाचार्य, मुख्य | The principal came to our class.
 w principle | ନୀତି | सिद्धांत | He is a man of principle.
 w stationary | ସ୍ଥିର | स्थिर | The bus was stationary.
 w stationery | ଲେଖାଲେଖି ସାମଗ୍ରୀ | लिखने का सामान | Pens are stationery.
@@ -204,7 +204,7 @@ w transfer | ବଦଳି | तबादला
 w promotion | ପଦୋନ୍ନତି | पदोन्नति
 w law | ଆଇନ | क़ानून
 q The monthly money that an office pays a worker is the | salary | tax | revenue | scheme | ଦରମା = salary। | वेतन = salary।
-q There are ten ___ for the post of clerk. (ଖାଲି ପଦବୀ) | vacancies | vacancys | transfers | taxes | vacancy ର ବହୁବଚନ vacancies। | vacancy का बहुवचन vacancies।
+q There are ten ___ for the post of clerk. {(ଖାଲି ପଦବୀ) ~ (ख़ाली पद)} | vacancies | vacancys | transfers | taxes | vacancy ର ବହୁବଚନ vacancies। | vacancy का बहुवचन vacancies।
 q You are not ___ for this exam because you are below 18. | eligible | legible | edible | audible | eligible = ଯୋଗ୍ୟ। | eligible = योग्य।
 q Please put your ___ at the bottom of the form. | signature | salary | minister | election | ଫର୍ମ ତଳେ ଦସ୍ତଖତ। | फ़ॉर्म के नीचे हस्ताक्षर।
 q She got a ___ and is now the head clerk. | promotion | complaint | notice | leave | ପଦୋନ୍ନତି = promotion। | पदोन्नति = promotion।
@@ -220,13 +220,13 @@ w vegetarian | ନିରାମିଷାଶୀ | शाकाहारी | a per
 w polyglot | ବହୁଭାଷୀ | बहुभाषी | a person who knows many languages
 w autobiography | ଆତ୍ମଜୀବନୀ | आत्मकथा | the story of one’s own life, written by oneself
 w biography | ଜୀବନୀ | जीवनी | the story of a person’s life, written by another person
-w inaudible | ଶୁଣିହେଉନଥିବା | जो सुनाई न दे | that cannot be heard
+w inaudible | ଯାହା ଶୁଣାଯାଏ ନାହିଁ | जो सुनाई न दे | that cannot be heard
 w invisible | ଅଦୃଶ୍ୟ | अदृश्य | that cannot be seen
-w illegible | ପଢ଼ିହେଉନଥିବା | जो पढ़ा न जा सके | handwriting that cannot be read
+w illegible | ଯାହା ପଢ଼ିହୁଏ ନାହିଁ | जो पढ़ा न जा सके | handwriting that cannot be read
 w aviary | ପକ୍ଷୀଶାଳା | पक्षीशाला | a place where birds are kept
 w mortuary | ଶବଗୃହ | मुर्दाघर | a place where dead bodies are kept
 w bibliophile | ପୁସ୍ତକପ୍ରେମୀ | पुस्तक प्रेमी | a person who loves books
-w pedestrian | ପଦଯାତ୍ରୀ | पैदल यात्री | a person who walks on the road
+w pedestrian | ପଥଚାରୀ | पैदल यात्री | a person who walks on the road
 w democracy | ଗଣତନ୍ତ୍ର | लोकतंत्र | government by the people
 w obsolete | ଅପ୍ରଚଳିତ | अप्रचलित | no longer in use
 w annual | ବାର୍ଷିକ | वार्षिक | happening once a year
@@ -236,11 +236,11 @@ w decade | ଦଶନ୍ଧି | दशक | a period of ten years
 w widow | ବିଧବା | विधवा | a woman whose husband is dead
 w orphan | ଅନାଥ | अनाथ | a child whose parents are dead
 w veterinarian | ପଶୁ ଡାକ୍ତର | पशु चिकित्सक | a doctor who treats animals
-w contagious | ସଂକ୍ରାମକ | छूत का (रोग) | a disease that spreads by touch
+w contagious | ସଂକ୍ରାମକ | छूत का (रोग) | (a disease) that spreads by touch
 w omnipresent | ସର୍ବବ୍ୟାପୀ | सर्वव्यापी | present everywhere
 w omnipotent | ସର୍ବଶକ୍ତିମାନ | सर्वशक्तिमान | all-powerful
 w edible | ଖାଇବା ଯୋଗ୍ୟ | खाने योग्य | fit to be eaten
-w potable | ପିଇବା ଯୋଗ୍ୟ | पीने योग्य | water that is fit to drink
+w potable | ପିଇବା ଯୋଗ୍ୟ | पीने योग्य | fit to drink (water)
 w bachelor | ଅବିବାହିତ ପୁରୁଷ | कुँवारा | a man who is not married
 w fragile | ସହଜରେ ଭାଙ୍ଗୁଥିବା | नाज़ुक | easily broken
 w unanimous | ସର୍ବସମ୍ମତ | सर्वसम्मत | with the agreement of everyone
@@ -268,7 +268,7 @@ w burn the midnight oil | ରାତି ଅନିଦ୍ରା ହୋଇ ପଢ଼
 w turn over a new leaf | ନୂଆ ଭାବେ ଭଲ ଜୀବନ ଆରମ୍ଭ କରିବା | अच्छी नई शुरुआत करना | change one’s life for the better
 w at the eleventh hour | ଶେଷ ମୁହୂର୍ତ୍ତରେ | आख़िरी समय पर | at the last moment
 w beat about the bush | ସିଧା କଥା ନ କହିବା | घुमा-फिराकर बोलना | avoid the main point
-w cry over spilt milk | ହୋଇଯାଇଥିବା କଥାରେ ପସ୍ତାଇବା | बीती बात पर पछताना | regret what cannot be changed
+w cry over spilt milk | ବିତିଯାଇଥିବା କଥାରେ ଦୁଃଖ କରିବା | बीती बात पर पछताना | regret what cannot be changed
 w keep an eye on | ନଜର ରଖିବା | नज़र रखना | watch carefully
 w by leaps and bounds | ବହୁତ ଶୀଘ୍ର (ଉନ୍ନତି) | बहुत तेज़ी से | very rapidly
 w in black and white | ଲିଖିତ ଭାବରେ | लिखित रूप में | in writing
@@ -276,11 +276,11 @@ w the apple of one’s eye | ଅତି ପ୍ରିୟ ଲୋକ | आँख क
 w leave no stone unturned | ସବୁ ପ୍ରକାର ଚେଷ୍ଟା କରିବା | हर संभव कोशिश करना | try every possible way
 w add fuel to the fire | ନିଆଁରେ ଘିଅ ଢାଳିବା | आग में घी डालना | make a bad situation worse
 w a white elephant | ମହଙ୍ଗା କିନ୍ତୁ ଅଦରକାରୀ ଜିନିଷ | महँगी पर बेकार चीज़ | something costly but useless
-w red-handed | ହାତେନାତେ | रंगे हाथ | in the act of doing wrong
+w red-handed | ଦୋଷ କରୁଥିବା ବେଳେ (ଧରାପଡ଼ିବା) | रंगे हाथ | in the act of doing wrong
 w pull someone’s leg | ଥଟ୍ଟା କରିବା | मज़ाक करना | joke with someone
 w nip in the bud | ଆରମ୍ଭରୁ ବନ୍ଦ କରିବା | शुरू में ही रोक देना | stop at the very beginning
 q “He comes here once in a blue moon” means he comes | very rarely | every month | at night | very often | once in a blue moon = କ୍ୱଚିତ୍। | once in a blue moon = कभी-कभार।
-q The thief was caught ___. | red-handed | white-handed | open-handed | empty-hand | ହାତେନାତେ = red-handed। | रंगे हाथ = red-handed।
+q The thief was caught ___. | red-handed | white-handed | open-handed | empty-hand | ଦୋଷ କରୁଥିବା ବେଳେ ଧରାପଡ଼ିବା = red-handed। | रंगे हाथ = red-handed।
 q “To beat about the bush” means | to avoid the main point | to work in a garden | to hit someone | to run fast | ସିଧା କଥା ନ କହିବା। | घुमा-फिराकर बोलना।
 q Please give me your promise in black and white. It means | in writing | in secret | in a photo | at once | ଲିଖିତ ଭାବରେ। | लिखित रूप में।
 q Which idiom means “be very expensive”? | cost an arm and a leg | pull someone’s leg | in hot water | call it a day | ବହୁତ ମହଙ୍ଗା। | बहुत महँगा।
@@ -294,10 +294,10 @@ w give up | ଛାଡ଼ିଦେବା | छोड़ देना | stop tryin
 w look after | ଯତ୍ନ ନେବା | देखभाल करना | take care of
 w look for | ଖୋଜିବା | ढूँढना | search for
 w put on | ପିନ୍ଧିବା | पहनना | wear
-w take off | ଓହ୍ଲାଇବା, ଉଡ଼ିବା | उतारना, उड़ना | remove, or leave the ground
+w take off | କାଢ଼ିବା (ଲୁଗା), ଉଡ଼ିବା (ବିମାନ) | उतारना (कपड़े), उड़ना (विमान) | remove, or leave the ground
 w turn on | ଚାଲୁ କରିବା | चालू करना | start a machine or light
 w turn down | ମନା କରିବା | ठुकराना | refuse
-w put off | ପଛେଇ ଦେବା | टालना | postpone
+w put off | ପଛକୁ ଘୁଞ୍ଚାଇବା | टालना | postpone
 w call off | ବାତିଲ କରିବା | रद्द करना | cancel
 w carry on | ଜାରି ରଖିବା | जारी रखना | continue
 w find out | ଜାଣିବା, ପତା ଲଗାଇବା | पता लगाना | discover
@@ -311,12 +311,12 @@ w pass away | ମରିଯିବା | गुज़र जाना | die
 w get along with | ମିଳିମିଶି ରହିବା | मिल-जुलकर रहना | be friendly with
 w fill in | ପୂରଣ କରିବା (ଫର୍ମ) | भरना (फ़ॉर्म) | complete a form
 w cut down on | କମାଇବା | कम करना | reduce
-w make up | ମନରୁ ଗଢ଼ିବା | मन से बनाना | invent a story
-q The meeting was ___ because of the rain. (ବାତିଲ) | called off | called up | put on | taken off | call off = ବାତିଲ କରିବା। | call off = रद्द करना।
-q Who will ___ the baby? (ଯତ୍ନ ନେବ) | look after | look for | look at | look down | look after = ଯତ୍ନ ନେବା। | look after = देखभाल करना।
+w make up | ମନଗଢ଼ା କଥା କହିବା | मन से बनाना | invent a story
+q The meeting was ___ because of the rain. {(ବାତିଲ) ~ (रद्द)} | called off | called up | put on | taken off | call off = ବାତିଲ କରିବା। | call off = रद्द करना।
+q Who will ___ the baby? {(ଯତ୍ନ ନେବ) ~ (देखभाल करेगा)} | look after | look for | look at | look down | look after = ଯତ୍ନ ନେବା। | look after = देखभाल करना।
 q Never ___. Try again. | give up | give in to | put on | run out | give up = ଛାଡ଼ିଦେବା। | give up = छोड़ देना।
-q Our car ___ on the way. (ଖରାପ ହୋଇଗଲା) | broke down | broke up | fell off | cut down | break down = ଖରାପ ହେବା। | break down = ख़राब हो जाना।
-q “Put off” means | postpone | wear | cancel for ever | switch on | put off = ପଛେଇ ଦେବା। | put off = टालना।
+q Our car ___ on the way. {(ଖରାପ ହୋଇଗଲା) ~ (ख़राब हो गई)} | broke down | broke up | fell off | cut down | break down = ଖରାପ ହେବା। | break down = ख़राब हो जाना।
+q “Put off” means | postpone | wear | cancel for ever | switch on | put off = ପଛକୁ ଘୁଞ୍ଚାଇବା। | put off = टालना।
 @ spelling | Spelling | ବନାନ | स्पेलिंग (वर्तनी)
 k spell
 o ନିୟମ ୧: i before e, except after c: believe, କିନ୍ତୁ receive। ନିୟମ ୨: make + ing = making (e ଚାଲିଯାଏ)। ନିୟମ ୩: run + ing = running (n ଦୁଇଥର)।
@@ -354,3 +354,28 @@ q Choose the correct spelling. | privilege | priviledge | privelege | previlege 
 q Which word is spelled wrongly? | grammer | calendar | separate | until | ଠିକ୍ ବନାନ grammar। | सही स्पेलिंग grammar।
 q “swim” + ing = | swimming | swiming | swimmeing | swimeing | m ଦୁଇଥର। | m दो बार।
 q “hope” + ing = | hoping | hopping | hopeing | hoppeing | e ଚାଲିଯାଏ: hoping। hopping = ଡେଇଁବା। | e हट जाता है: hoping। hopping = उछलना।
+t Choose the synonym of “begin”. | commence | finish | leave | delay | begin = ଆରମ୍ଭ କରିବା = commence। | begin = शुरू करना = commence।
+t Choose the synonym of “vacant”. | empty | full | busy | heavy | vacant = ଖାଲି = empty। | vacant = ख़ाली = empty।
+t Choose the synonym of “eager”. | keen | lazy | angry | bored | eager = ଆଗ୍ରହୀ = keen। | eager = उत्सुक = keen।
+t Choose the synonym of “abandon”. | forsake | keep | adopt | support | abandon = ଛାଡ଼ିଦେବା = forsake। | abandon = छोड़ देना = forsake।
+t Choose the synonym of “peril”. | danger | safety | prize | pearl | peril = ବିପଦ = danger। | peril = ख़तरा = danger।
+t Choose the antonym of “permanent”. | temporary | lasting | strong | fixed | ସ୍ଥାୟୀ × ଅସ୍ଥାୟୀ। | स्थायी × अस्थायी।
+t Choose the antonym of “guilty”. | innocent | criminal | ashamed | wrong | ଦୋଷୀ × ନିର୍ଦ୍ଦୋଷ। | दोषी × निर्दोष।
+t Choose the antonym of “arrival”. | departure | entry | journey | welcome | ଆଗମନ × ପ୍ରସ୍ଥାନ। | आगमन × प्रस्थान।
+t Choose the antonym of “optimist”. | pessimist | artist | scientist | tourist | ଆଶାବାଦୀ × ନିରାଶାବାଦୀ। | आशावादी × निराशावादी।
+t Choose the antonym of “transparent”. | opaque | clear | bright | thin | ସ୍ୱଚ୍ଛ × ଅସ୍ୱଚ୍ଛ। | पारदर्शी × अपारदर्शी।
+t Which word means “not legal”? | illegal | unlegal | inlegal | dislegal | l ପୂର୍ବରୁ il- ଲାଗେ। | l से पहले il- लगता है।
+t The noun of “honest” is | honesty | honestly | dishonest | honestness | ଗୁଣର ନାମ = honesty। | गुण का नाम = honesty।
+t Please ___ me your pen. I will return it soon. | lend | borrow | take | owe | ଧାର ଦେବା = lend। | उधार देना = lend।
+t He will not ___ the job. It is too far from home. | accept | except | aspect | excerpt | ଗ୍ରହଣ କରିବା = accept। | स्वीकार करना = accept।
+t The ___ of our college gave a speech. | principal | principle | principles | principled | ଅଧ୍ୟକ୍ଷ = principal। | प्रधानाचार्य = principal।
+t I do not know ___ to go or stay. | whether | weather | wether | either | କି ନାହିଁ = whether। | कि नहीं = whether।
+t Please put your ___ at the bottom of this form. | signature | vacancy | salary | revenue | ଦସ୍ତଖତ = signature। | हस्ताक्षर = signature।
+t A period of ten years is a | decade | century | annual | month | ଦଶନ୍ଧି = decade। | दशक = decade।
+t A person who knows many languages is a | polyglot | bibliophile | pedestrian | atheist | ବହୁଭାଷୀ = polyglot। | बहुभाषी = polyglot।
+t Handwriting that cannot be read is | illegible | illiterate | eligible | inaudible | ଯାହା ପଢ଼ିହୁଏ ନାହିଁ = illegible। | जो पढ़ा न जा सके = illegible।
+t “She finished the work at the eleventh hour.” It means she finished it | at the last moment | at eleven o’clock | very early | in eleven hours | ଶେଷ ମୁହୂର୍ତ୍ତରେ। | आख़िरी समय पर।
+t “The exam was a piece of cake.” It means the exam was | very easy | very sweet | very long | very hard | ବହୁତ ସହଜ। | बहुत आसान।
+t He ___ smoking last year. He does not smoke now. | gave up | gave in | put on | looked after | give up = ଛାଡ଼ିଦେବା। | give up = छोड़ देना।
+t Choose the correct spelling. | necessary | neccessary | necesary | neccesary | ଗୋଟିଏ c, ଦୁଇଟି s। | एक c, दो s।
+t Choose the correct spelling. | committee | comittee | commitee | comitee | ଦୁଇଟି m, ଦୁଇଟି t, ଦୁଇଟି e। | दो m, दो t, दो e।

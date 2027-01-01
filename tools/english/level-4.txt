@@ -1,6 +1,6 @@
 L Correct English | ଶୁଦ୍ଧ ଇଂରାଜୀ | सही अंग्रेज़ी | ପରୀକ୍ଷାରେ ଆସୁଥିବା ବ୍ୟାକରଣ: ଭୁଲ ବିନା ଲେଖିବା ଶିଖନ୍ତୁ। | परीक्षा में आने वाला व्याकरण: बिना ग़लती लिखना सीखिए।
 @ agreement | Subject and verb must match | କର୍ତ୍ତା ଓ କ୍ରିୟାର ମେଳ | कर्ता और क्रिया का मेल
-o କର୍ତ୍ତା ଗୋଟିଏ ହେଲେ is, has, goes; ଅନେକ ହେଲେ are, have, go. ମଝିରେ ଥିବା ଶବ୍ଦ ଦେଖି ଠକନ୍ତୁ ନାହିଁ: The box of mangoes is heavy (box = ଗୋଟିଏ)।
+o କର୍ତ୍ତା ଗୋଟିଏ ହେଲେ is, has, goes; ଅନେକ ହେଲେ are, have, go. ମଝିରେ ଥିବା ଶବ୍ଦ ଦେଖି ଭୁଲ କରନ୍ତୁ ନାହିଁ: The box of mangoes is heavy (box = ଗୋଟିଏ)।
 h कर्ता एक हो तो is, has, goes; अनेक हों तो are, have, go. बीच वाले शब्द से धोखा मत खाइए: The box of mangoes is heavy (box = एक)।
 o each, every, everyone, one of ସହ ଏକବଚନ: One of my friends is here. either…or, neither…nor ରେ ପାଖର ଶବ୍ଦ ଦେଖନ୍ତୁ।
 h each, every, everyone, one of के साथ एकवचन: One of my friends is here. either…or, neither…nor में पास वाला शब्द देखिए।
@@ -63,7 +63,7 @@ r some books, any books | some water, any water
 r a lot of books | a lot of water
 e I have some money. | ମୋ ପାଖରେ କିଛି ଟଙ୍କା ଅଛି। | मेरे पास कुछ पैसे हैं।
 e I do not have any money. | ମୋ ପାଖରେ କିଛି ଟଙ୍କା ନାହିଁ। | मेरे पास कुछ पैसे नहीं हैं।
-e A few students are absent. | କେତେ ଜଣ ଛାତ୍ର ଅନୁପସ୍ଥିତ। | कुछ छात्र अनुपस्थित हैं।
+e A few students are absent. | କିଛି ଛାତ୍ର ଅନୁପସ୍ଥିତ ଅଛନ୍ତି। | कुछ छात्र अनुपस्थित हैं।
 e There is a little milk in the glass. | ଗ୍ଲାସରେ ଟିକିଏ କ୍ଷୀର ଅଛି। | गिलास में थोड़ा दूध है।
 e He has few friends. | ତାହାର ସାଙ୍ଗ ପ୍ରାୟ ନାହାନ୍ତି। | उसके दोस्त बहुत कम हैं।
 e Do you have any questions? | ତୁମର କିଛି ପ୍ରଶ୍ନ ଅଛି କି? | क्या तुम्हारा कोई सवाल है?
@@ -91,7 +91,7 @@ r married to | ସହ ବିବାହିତ ~ से विवाहित | dif
 r die of (ରୋଗରେ) ~ die of (बीमारी से) | ରୋଗରେ ମରିବା ~ बीमारी से मरना | prefer A to B | B ଠାରୁ A କୁ ପସନ୍ଦ ~ B से ज़्यादा A पसंद
 e The bus leaves at six. | ବସ୍ ଛଅଟାରେ ଛାଡ଼େ। | बस छह बजे चलती है।
 e I was born in May. | ମୁଁ ମଇ ମାସରେ ଜନ୍ମ ହୋଇଥିଲି। | मैं मई में पैदा हुआ था।
-e We meet on Sunday. | ଆମେ ରବିବାର ଦେଖା ହେଉ। | हम रविवार को मिलते हैं।
+e We meet on Sunday. | ଆମେ ରବିବାର ଦିନ ଦେଖା ହେଉ। | हम रविवार को मिलते हैं।
 e She is afraid of snakes. | ସେ ସାପକୁ ଡରେ। | वह साँपों से डरती है।
 e He is good at mathematics. | ସେ ଗଣିତରେ ଭଲ। | वह गणित में अच्छा है।
 e Listen to your teacher. | ତୁମ ଶିକ୍ଷକଙ୍କ କଥା ଶୁଣ। | अपने शिक्षक की बात सुनो।
@@ -128,7 +128,7 @@ x He comes always late. | He always comes late. | always ମୁଖ୍ୟ କ୍�
 q She sings ___. | beautifully | beautiful | beauty | more beautiful | କାମ କିପରି = adverb। | काम कैसे = adverb।
 q The mangoes taste ___. | sweet | sweetly | sweetness | more sweetly | taste ପରେ adjective। | taste के बाद adjective।
 q Which sentence is correct? | I usually get up at six. | I get usually up at six. | I get up usually at six o’clock late. | Usually I am get up at six. | usually ମୁଖ୍ୟ କ୍ରିୟା ଆଗରେ। | usually मुख्य क्रिया से पहले।
-q He is rich. He ___ works now. (ପ୍ରାୟ କାମ କରେ ନାହିଁ) | hardly | hard | harder | hardest | hardly = ପ୍ରାୟ ନୁହେଁ। | hardly = मुश्किल से।
+q He is rich. He ___ works now. {(ପ୍ରାୟ କାମ କରେ ନାହିଁ) ~ (लगभग काम नहीं करता)} | hardly | hard | harder | hardest | hardly = ପ୍ରାୟ ନୁହେଁ। | hardly = मुश्किल से।
 @ comparison | Big, bigger, biggest | ତୁଳନା: ବଡ଼, ଅଧିକ ବଡ଼, ସବୁଠାରୁ ବଡ଼ | तुलना: बड़ा, ज़्यादा बड़ा, सबसे बड़ा
 o ଦୁଇଟିର ତୁଳନା: -er + than (bigger than)। ସବୁଠାରୁ: the + -est (the biggest)। ସମାନ: as big as।
 h दो की तुलना: -er + than (bigger than)। सबसे: the + -est (the biggest)। बराबर: as big as।
@@ -213,7 +213,7 @@ x The letter was wrote by him. | The letter was written by him. | Passive ରେ
 x The house is build in 2010. | The house was built in 2010. | in 2010 = ଅତୀତ, ତେଣୁ was + built। | in 2010 = बीता समय, इसलिए was + built।
 q Passive of “She sings a song” is | A song is sung by her. | A song was sung by her. | A song is singing by her. | A song is sang by her. | sings → is sung। | sings → is sung।
 q Passive of “They are building a bridge” is | A bridge is being built by them. | A bridge is built by them. | A bridge was being built by them. | A bridge has been built by them. | are building → is being built। | are building → is being built।
-q The lamp ___ by Edison. (invent) | was invented | invented | is inventing | has invented | ଅତୀତ ଘଟଣା, passive। | बीती घटना, passive।
+q The telephone ___ by Alexander Graham Bell. (invent) | was invented | invented | is inventing | has invented | ଅତୀତ ଘଟଣା, passive। | बीती घटना, passive।
 q Active of “The tree was cut by him” is | He cut the tree. | He cuts the tree. | He has cut the tree. | He was cut the tree. | was cut = Simple past। | was cut = Simple past।
 q You must do this work. Passive: This work must ___ by you. | be done | is done | been done | be did | must + be + V3। | must + be + V3।
 @ reported-speech | Direct and indirect speech | କାହାର କଥା କହିବା: Direct, Indirect | किसी की बात बताना: Direct, Indirect
@@ -233,7 +233,7 @@ e He said that he was ill. | ସେ କହିଲା ଯେ ସେ ଅସୁସ�
 e She said that she would come. | ସେ କହିଲା ଯେ ସେ ଆସିବ। | उसने कहा कि वह आएगी।
 e He told me to sit down. | ସେ ମୋତେ ବସିବାକୁ କହିଲେ। | उन्होंने मुझे बैठने को कहा।
 e He asked me where I lived. | ମୁଁ କେଉଁଠି ରହେ ବୋଲି ସେ ମୋତେ ପଚାରିଲେ। | उन्होंने मुझसे पूछा कि मैं कहाँ रहता हूँ।
-e She asked if I was ready. | ମୁଁ ପ୍ରସ୍ତୁତ କି ବୋଲି ସେ ପଚାରିଲା। | उसने पूछा कि क्या मैं तैयार हूँ।
+e She asked if I was ready. | ମୁଁ ପ୍ରସ୍ତୁତ କି ନାହିଁ ବୋଲି ସେ ପଚାରିଲା। | उसने पूछा कि क्या मैं तैयार हूँ।
 x He asked me where did I live. | He asked me where I lived. | Indirect ପ୍ରଶ୍ନରେ did ଆସେ ନାହିଁ। | Indirect सवाल में did नहीं आता।
 x He said me that he was ill. | He told me that he was ill. | ଲୋକ କୁହାଯାଇଥିଲେ told me, said to me। | व्यक्ति बताया हो तो told me, said to me।
 q Indirect of: He said, “I will help you.” | He said that he would help me. | He said that I will help you. | He said that he will helped me. | He said that he would helped me. | will → would, I → he, you → me। | will → would, I → he, you → me।
@@ -263,6 +263,32 @@ q If he ___ hard, he will succeed. | works | will work | worked | work | ପ୍�
 q If I ___ a bird, I would fly. | were | am | will be | be | କଳ୍ପନା = were। | कल्पना = were।
 q If she had asked me, I ___ her. | would have helped | will help | would help | helped | ପ୍ରକାର ୩: would have + V3। | प्रकार 3: would have + V3।
 q You will not pass ___ you study. | unless | if not | because | although | unless = ଯଦି ନ। | unless = अगर नहीं।
+@ punctuation | Capital letters and punctuation | ବଡ଼ ଅକ୍ଷର ଓ ବିରାମ ଚିହ୍ନ | बड़े अक्षर और विराम चिह्न
+o ବାକ୍ୟର ପ୍ରଥମ ଅକ୍ଷର, I, ଲୋକ, ଜାଗା, ବାର ଓ ମାସର ନାମ ବଡ଼ ଅକ୍ଷରରେ। ବାକ୍ୟ ଶେଷରେ . କିମ୍ବା ? କିମ୍ବା ! ଦିଅନ୍ତୁ।
+h वाक्य का पहला अक्षर, I, व्यक्ति, जगह, दिन और महीने का नाम बड़े अक्षर में। वाक्य के अंत में . या ? या ! लगाइए।
+o ଅନେକ ଜିନିଷ ଲେଖିଲେ comma: rice, oil and salt. ’ ଚିହ୍ନ ଦୁଇଟି କାମ କରେ: Ravi’s (ରବିର) ଓ don’t (do not)।
+h कई चीज़ें लिखें तो comma: rice, oil and salt. ’ चिह्न दो काम करता है: Ravi’s (रवि का) और don’t (do not)।
+T ଚିହ୍ନ ~ चिह्न | ନାମ ~ नाम | Example
+r . | Full stop | I am a student.
+r ? | Question mark | Where are you?
+r ! | Exclamation mark | What a goal!
+r , | Comma | I bought rice, oil and salt.
+r ’ | Apostrophe | This is Sita’s book. I don’t know.
+r “ ” | Inverted commas | He said, “I am ready.”
+r : | Colon | Bring these things: a pen, a pencil and a ruler.
+e What a beautiful place! | କେଡ଼େ ସୁନ୍ଦର ଜାଗା! | कितनी सुंदर जगह है!
+e I bought rice, oil and salt. | ମୁଁ ଚାଉଳ, ତେଲ ଓ ଲୁଣ କିଣିଲି। | मैंने चावल, तेल और नमक ख़रीदा।
+e She said, “I am ready.” | ସେ କହିଲା, “ମୁଁ ପ୍ରସ୍ତୁତ।” | उसने कहा, “मैं तैयार हूँ।”
+e My exam is on Monday, 5 July. | ମୋର ପରୀକ୍ଷା ସୋମବାର, ୫ ଜୁଲାଇରେ। | मेरी परीक्षा सोमवार, 5 जुलाई को है।
+e Yes, it is Sita’s book. | ହଁ, ଏହା ସୀତାର ବହି। | हाँ, यह सीता की किताब है।
+e Ravi, please come here. | ରବି, ଦୟାକରି ଏଠାକୁ ଆସ। | रवि, कृपया यहाँ आओ।
+x my name is ravi. | My name is Ravi. | ବାକ୍ୟର ଆରମ୍ଭ ଓ ନାମ ବଡ଼ ଅକ୍ଷରରେ। | वाक्य की शुरुआत और नाम बड़े अक्षर में।
+x Where is he. | Where is he? | ପ୍ରଶ୍ନ ଶେଷରେ ? ଚିହ୍ନ। | सवाल के अंत में ? चिह्न।
+x The dog wagged it’s tail. | The dog wagged its tail. | it’s = it is, its = ତାହାର। | it’s = it is, its = उसका।
+q Which sentence is written correctly? | On Sunday I went to Puri. | on sunday I went to puri. | On sunday i went to Puri. | On Sunday i went to puri. | ବାର, ଜାଗା ଓ I ବଡ଼ ଅକ୍ଷରରେ। | दिन, जगह और I बड़े अक्षर में।
+q Which one ends correctly? | How old are you? | How old are you. | How old are you! | How old are you, | ପ୍ରଶ୍ନ ପାଇଁ ? ଚିହ୍ନ। | सवाल के लिए ? चिह्न।
+q “Do not” in short is | don’t | dont’ | do’nt | dont | o ବାଦ୍ ଯାଏ, ସେହି ଜାଗାରେ ’ ଆସେ। | o हटता है, उसी जगह ’ आता है।
+q Which one is correct? | I need a pen, a book and a bag. | I need, a pen a book and a bag. | I need a pen a book, and, a bag. | I, need a pen a book and a bag. | ଜିନିଷର ନାମ ମଝିରେ comma। | चीज़ों के नाम के बीच comma।
 @ tags-errors | Question tags and common mistakes | Question tag ଓ ସାଧାରଣ ଭୁଲ | Question tag और आम ग़लतियाँ
 o “ନୁହେଁ କି?” ପାଇଁ ବାକ୍ୟ ଶେଷରେ ଛୋଟ ପ୍ରଶ୍ନ: You are tired, aren’t you? ବାକ୍ୟ “ହଁ” ହେଲେ tag “ନା”, ବାକ୍ୟ “ନା” ହେଲେ tag “ହଁ”।
 h “है न?” के लिए वाक्य के अंत में छोटा सवाल: You are tired, aren’t you? वाक्य “हाँ” हो तो tag “ना”, वाक्य “ना” हो तो tag “हाँ”।
@@ -293,3 +319,28 @@ q Ravi has passed, ___? | hasn’t he | doesn’t he | isn’t he | has he | ସ
 q Let’s go out, ___? | shall we | will we | don’t we | let we | Let’s ସହ shall we। | Let’s के साथ shall we।
 q Find the correct sentence. | I don’t know anything. | I don’t know nothing. | I know not nothing. | I not know anything. | ଗୋଟିଏ “ନା” ଯଥେଷ୍ଟ। | एक “ना” काफ़ी है।
 q Find the part with a mistake: (A) He gave me (B) many good (C) advices (D) yesterday. | C | A | B | D | advice ରେ s ଲାଗେ ନାହିଁ: a lot of good advice। | advice में s नहीं लगता: a lot of good advice।
+t Each of the girls ___ a prize. | has won | have won | are winning | were winning | Each = ଏକବଚନ, ତେଣୁ has। | Each = एकवचन, इसलिए has।
+t The price of these books ___ high. | is | are | were | have | କର୍ତ୍ତା price, books ନୁହେଁ। | कर्ता price है, books नहीं।
+t Either Ravi or his brothers ___ coming. | are | is | has | was | ପାଖର ଶବ୍ଦ brothers, ତେଣୁ are। | पास का शब्द brothers है, इसलिए are।
+t She met ___ European in Puri. | a | an | many | some | European “ୟୁ” ଧ୍ୱନିରୁ ଆରମ୍ଭ, ତେଣୁ a। | European “यू” की आवाज़ से शुरू है, इसलिए a।
+t ___ sun gives us light. | The | A | An | Some | ଗୋଟିଏ ମାତ୍ର ଥିବା ଜିନିଷ: The। | जो चीज़ एक ही है: The।
+t There are ___ students in the hall. It is almost empty. | few | little | much | many | ଗଣାଯାଏ + ପ୍ରାୟ ନାହିଁ = few। | गिने जाते हैं + लगभग नहीं = few।
+t How ___ sugar do you take in your tea? | much | many | few | any | ଚିନି ଗଣାଯାଏ ନାହିଁ = much। | चीनी गिनी नहीं जाती = much।
+t Independence Day is ___ 15 August. | on | in | at | of | ତାରିଖ ସହ on। | तारीख़ के साथ on।
+t The child is afraid ___ dogs. | of | from | with | by | afraid of। | afraid of।
+t We arrived ___ the station at nine. | at | to | for | of | ଛୋଟ ଜାଗା: arrive at। | छोटी जगह: arrive at।
+t The soup smells ___. | good | well | goodly | badly | smell ପରେ adjective। | smell के बाद adjective।
+t He drives very ___. | carefully | careful | care | careless | କାମ କିପରି = adverb। | काम कैसे = adverb।
+t This bag is ___ than that one. | heavier | heaviest | more heavier | heavy | ଦୁଇଟିର ତୁଳନା = -er + than। | दो की तुलना = -er + than।
+t Who is ___ in your family? | the oldest | oldest | older | most oldest | ସବୁଠାରୁ = the + -est। | सबसे = the + -est।
+t Too much rain causes a | flood | drought | fog | headache | ଅଧିକ ବର୍ଷା = ବନ୍ୟା। | ज़्यादा बारिश = बाढ़।
+t Passive of “He opened the door” is | The door was opened by him. | The door is opened by him. | The door opened by him. | The door has been opened by him. | opened = V2, ତେଣୁ was + V3। | opened = V2, इसलिए was + V3।
+t English ___ all over the world. | is spoken | speaks | is speaking | spoken | କୁହାଯାଏ = is + V3। | बोली जाती है = is + V3।
+t Passive of “They will build a road” is | A road will be built by them. | A road will built by them. | A road is built by them. | A road will be build by them. | will + be + V3। | will + be + V3।
+t Indirect of: She said, “I am busy.” | She said that she was busy. | She said that I was busy. | She said me that she was busy. | She said that she be busy. | I → she, am → was। | I → she, am → was।
+t He asked me ___. | where I lived | where did I live | where do I live | where lived I | Indirect ପ୍ରଶ୍ନରେ did ଆସେ ନାହିଁ। | Indirect सवाल में did नहीं आता।
+t If you ___ the button, the light comes on. | press | will press | would press | pressing | ସବୁବେଳେ ସତ: If + present। | हमेशा सच: If + present।
+t If I ___ enough money, I would buy a house. | had | have | will have | has | କଳ୍ପନା: If + V2। | कल्पना: If + V2।
+t Which sentence is written correctly? | My friend Ravi lives in Puri. | my friend Ravi lives in puri. | My friend ravi lives in Puri. | My friend Ravi lives in puri. | ନାମ ଓ ବାକ୍ୟର ଆରମ୍ଭ ବଡ଼ ଅକ୍ଷରରେ। | नाम और वाक्य की शुरुआत बड़े अक्षर में।
+t She is your sister, ___? | isn’t she | is she | doesn’t she | wasn’t she | ବାକ୍ୟ “ହଁ”, ତେଣୁ tag “ନା”। | वाक्य “हाँ” है, इसलिए tag “ना”।
+t Which sentence is correct? | He gave me some good advice. | He gave me some good advices. | He gave me a good advices. | He gave me many advice. | advice ଗଣାଯାଏ ନାହିଁ। | advice गिना नहीं जाता।

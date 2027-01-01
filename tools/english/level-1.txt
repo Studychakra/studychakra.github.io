@@ -42,8 +42,8 @@ w water | ପାଣି | पानी
 w know | ଜାଣିବା | जानना
 w hour | ଘଣ୍ଟା | घंटा
 w school | ସ୍କୁଲ | स्कूल
-q Which of these is a vowel (ସ୍ୱର)? | e | b | t | m | ସ୍ୱର ପାଞ୍ଚଟି: a, e, i, o, u। | स्वर पाँच हैं: a, e, i, o, u।
-q Which word starts with the sound “ଚ”? | chair | car | king | city | ch ର ଧ୍ୱନି “ଚ”। | ch की आवाज़ “च” है।
+q Which of these is a vowel {(ସ୍ୱର) ~ (स्वर)}? | e | b | t | m | ସ୍ୱର ପାଞ୍ଚଟି: a, e, i, o, u। | स्वर पाँच हैं: a, e, i, o, u।
+q Which word starts with the sound {“ଚ” ~ “च”}? | chair | car | king | city | ch ର ଧ୍ୱନି “ଚ”। | ch की आवाज़ “च” है।
 q Which letter is silent in “know”? | k | n | o | w and n | know କୁ “ନୋ” ପଢ଼ାଯାଏ, k ଚୁପ୍। | know को “नो” पढ़ते हैं, k चुप है।
 q Which word is spelled correctly? | school | skool | scool | schol | “ସ୍କୁଲ” = school। | “स्कूल” = school।
 q How many letters are there in English? | 26 | 24 | 21 | 30 | A ରୁ Z ପର୍ଯ୍ୟନ୍ତ ୨୬ଟି। | A से Z तक 26।
@@ -84,10 +84,10 @@ w Thursday | ଗୁରୁବାର | गुरुवार
 w Friday | ଶୁକ୍ରବାର | शुक्रवार
 w Saturday | ଶନିବାର | शनिवार
 w Sunday | ରବିବାର | रविवार
-q “ଭଉଣୀ” in English is | sister | brother | mother | aunt | ଭଉଣୀ = sister। | बहन = sister।
+q {“ଭଉଣୀ” ~ “बहन”} in English is | sister | brother | mother | aunt | ଭଉଣୀ = sister। | बहन = sister।
 q Which day comes after Tuesday? | Wednesday | Thursday | Monday | Friday | ମଙ୍ଗଳବାର ପରେ ବୁଧବାର। | मंगलवार के बाद बुधवार।
 q Which spelling is correct? | Wednesday | Wensday | Wednsday | Wedensday | Wed-nes-day, କିନ୍ତୁ କୁହାଯାଏ “ୱେନ୍ସଡେ”। | Wed-nes-day, पर बोलते हैं “वेन्ज़डे”।
-q “କାଲି (ଗତ)” in English is | yesterday | tomorrow | today | tonight | ଗତକାଲି = yesterday। | बीता हुआ कल = yesterday।
+q {“କାଲି (ଗତ)” ~ “कल (बीता हुआ)”} in English is | yesterday | tomorrow | today | tonight | ଗତକାଲି = yesterday। | बीता हुआ कल = yesterday।
 q 40 in words is | forty | fourty | fourteen | forteen | four ରେ u ଅଛି, କିନ୍ତୁ forty ରେ ନାହିଁ। | four में u है, पर forty में नहीं।
 @ people | I, we, you, he, she, it, they | କିଏ: ମୁଁ, ଆମେ, ତୁମେ, ସେ | कौन: मैं, हम, तुम, वह
 o ଇଂରାଜୀ ବାକ୍ୟ “କିଏ” ଶବ୍ଦରୁ ଆରମ୍ଭ ହୁଏ। “କିଏ” ପାଇଁ ସାତଟି ଛୋଟ ଶବ୍ଦ ଅଛି। ପ୍ରଥମେ ଏହି ସାତଟି ଶବ୍ଦ ମନେ ରଖନ୍ତୁ।
@@ -117,7 +117,7 @@ q Ravi is a boy. ___ is my friend. | He | She | It | They | ରବି ଜଣେ 
 q My mother is at home. ___ is cooking. | She | He | It | They | ମା ଜଣେ ମହିଳା, ତେଣୁ She। | माँ महिला हैं, इसलिए She।
 q This is a pen. ___ is blue. | It | He | She | They | କଲମ ଗୋଟିଏ ଜିନିଷ, ତେଣୁ It। | पेन एक चीज़ है, इसलिए It।
 q Ravi and Sita are here. ___ are students. | They | He | She | It | ଦୁଇ ଜଣଙ୍କ ପାଇଁ They। | दो लोगों के लिए They।
-q Which word is used for both “ତୁମେ” and “ଆପଣ”? | You | They | We | He | ଇଂରାଜୀରେ ତୁ, ତୁମେ, ଆପଣ ସବୁ ପାଇଁ You। | अंग्रेज़ी में तू, तुम, आप सबके लिए You।
+q Which word is used for both {“ତୁମେ” and “ଆପଣ” ~ “तुम” and “आप”}? | You | They | We | He | ଇଂରାଜୀରେ ତୁ, ତୁମେ, ଆପଣ ସବୁ ପାଇଁ You। | अंग्रेज़ी में तू, तुम, आप सबके लिए You।
 @ am-is-are | am, is, are | am, is, are ର ବ୍ୟବହାର | am, is, are का प्रयोग
 o ଓଡ଼ିଆରେ ଆମେ କହୁ “ମୁଁ ଛାତ୍ର”। ଏଥିରେ କୌଣସି କ୍ରିୟା ନାହିଁ। କିନ୍ତୁ ଇଂରାଜୀରେ କ୍ରିୟା ବିନା ବାକ୍ୟ ହୁଏ ନାହିଁ। ତେଣୁ am, is କିମ୍ବା are ଲେଖିବାକୁ ପଡ଼େ: I am a student.
 h “मैं छात्र हूँ” में “हूँ” के लिए अंग्रेज़ी में am आता है। अंग्रेज़ी में क्रिया के बिना वाक्य नहीं बनता। इसलिए am, is या are लिखना ज़रूरी है: I am a student.
@@ -141,8 +141,8 @@ x I am go to school. | I go to school. | am ସହ go ଏକାଠି ଆସେ 
 q I ___ a student. | am | is | are | be | I ସହ am। | I के साथ am।
 q My brother ___ a doctor. | is | am | are | be | ଜଣେ ଲୋକ, ତେଣୁ is। | एक व्यक्ति, इसलिए is।
 q Ravi and I ___ friends. | are | am | is | be | ଦୁଇ ଜଣ, ଅର୍ଥାତ୍ We, ତେଣୁ are। | दो लोग, यानी We, इसलिए are।
-q = ସେମାନେ ପ୍ରସ୍ତୁତ। | They are ready. | They is ready. | They ready. | He are ready. | They ସହ are ଆସେ। | They के साथ are आता है।
-q = ପାଣି ଗରମ ଅଛି। | The water is hot. | The water are hot. | The water hot. | Is the water hot. | ପାଣି ପାଇଁ is। | पानी के लिए is।
+q = ସେମାନେ ପ୍ରସ୍ତୁତ। ~ वे तैयार हैं। | They are ready. | They is ready. | They ready. | He are ready. | They ସହ are ଆସେ। | They के साथ are आता है।
+q = ପାଣି ଗରମ ଅଛି। ~ पानी गर्म है। | The water is hot. | The water are hot. | The water hot. | Is the water hot. | ପାଣି ପାଇଁ is। | पानी के लिए is।
 @ not-question | I am not… Are you…? | ନାହିଁ କହିବା ଓ ପ୍ରଶ୍ନ ପଚାରିବା | ना कहना और सवाल पूछना
 o “ନୁହେଁ” କହିବା ପାଇଁ am, is, are ପରେ not ଲଗାନ୍ତୁ: I am not a doctor.
 h “नहीं” कहने के लिए am, is, are के बाद not लगाइए: I am not a doctor.
@@ -153,7 +153,7 @@ r I am late. | I am not late. | Am I late?
 r He is at home. | He is not at home. | Is he at home?
 r They are ready. | They are not ready. | Are they ready?
 e I am not tired. | ମୁଁ ଥକି ନାହିଁ। | मैं थका नहीं हूँ।
-e He is not at home. | ସେ ଘରେ ନାହାନ୍ତି। | वह घर पर नहीं है।
+e He is not at home. | ସେ ଘରେ ନାହିଁ। | वह घर पर नहीं है।
 e We are not late. | ଆମର ଡେରି ହୋଇନାହିଁ। | हमें देर नहीं हुई है।
 e Are you ready? | ତୁମେ ପ୍ରସ୍ତୁତ କି? | क्या तुम तैयार हो?
 e Is she your sister? | ସେ ତୁମର ଭଉଣୀ କି? | क्या वह तुम्हारी बहन है?
@@ -165,7 +165,7 @@ x He not is here. | He is not here. | not ସବୁବେଳେ is ପରେ ଆ
 x I amn’t ready. | I’m not ready. | amn’t ବୋଲି ଶବ୍ଦ ନାହିଁ। | amn’t कोई शब्द नहीं है।
 q ___ you a student? | Are | Is | Am | Do | you ସହ are, ଏବଂ ପ୍ରଶ୍ନରେ ଏହା ପ୍ରଥମେ। | you के साथ are, और सवाल में यह पहले।
 q She ___ at home. She is at school. | is not | are not | am not | not is | She ସହ is, ତା’ପରେ not। | She के साथ is, उसके बाद not।
-q = ସେ ତୁମର ଭାଇ କି? | Is he your brother? | He is your brother. | Are he your brother? | Is your brother he? | ପ୍ରଶ୍ନରେ Is ପ୍ରଥମେ, ତା’ପରେ he। | सवाल में Is पहले, फिर he।
+q = ସେ ତୁମର ଭାଇ କି? ~ क्या वह तुम्हारा भाई है? | Is he your brother? | He is your brother. | Are he your brother? | Is your brother he? | ପ୍ରଶ୍ନରେ Is ପ୍ରଥମେ, ତା’ପରେ he। | सवाल में Is पहले, फिर he।
 q Are they ready? No, they ___. | are not | is not | are | am not | ଉତ୍ତର No, ତେଣୁ they are not। | उत्तर No है, इसलिए they are not।
 q Put in order: late / not / I / am | I am not late. | I not am late. | Not I am late. | I late am not. | କିଏ + am + not + କଥା। | कौन + am + not + बात।
 @ this-that | This, that, a, an | ଏହା, ତାହା ଓ ଗୋଟିଏ | यह, वह और एक
@@ -188,8 +188,8 @@ x This are my books. | These are my books. | ଅନେକ ବହି, ତେଣ�
 x It is a apple. | It is an apple. | apple ସ୍ୱର ଧ୍ୱନିରୁ ଆରମ୍ଭ, ତେଣୁ an। | apple स्वर की आवाज़ से शुरू है, इसलिए an।
 x He is teacher. | He is a teacher. | ଜଣେ ଶିକ୍ଷକ, ତେଣୁ a ଦରକାର। | एक शिक्षक, इसलिए a चाहिए।
 q This is ___ umbrella. | an | a | are | these | umbrella ସ୍ୱର ଧ୍ୱନିରୁ ଆରମ୍ଭ, ତେଣୁ an। | umbrella स्वर की आवाज़ से शुरू है, इसलिए an।
-q ___ are my shoes. (ପାଖରେ) | These | This | That | It | ପାଖର ଅନେକ ଜିନିଷ: These। | पास की कई चीज़ें: These।
-q = ତାହା ଗୋଟିଏ ପାହାଡ଼। | That is a hill. | This is a hill. | That are a hill. | Those is a hill. | ଦୂରର ଗୋଟିଏ ଜିନିଷ: That is। | दूर की एक चीज़: That is।
+q ___ are my shoes. {(ପାଖରେ) ~ (पास में)} | These | This | That | It | ପାଖର ଅନେକ ଜିନିଷ: These। | पास की कई चीज़ें: These।
+q = ତାହା ଗୋଟିଏ ପାହାଡ଼। ~ वह एक पहाड़ी है। | That is a hill. | This is a hill. | That are a hill. | Those is a hill. | ଦୂରର ଗୋଟିଏ ଜିନିଷ: That is। | दूर की एक चीज़: That is।
 q She is ___ nurse. | a | an | are | am | nurse ଶବ୍ଦ “ନ” ଧ୍ୱନିରୁ ଆରମ୍ଭ, ତେଣୁ a। | nurse “न” की आवाज़ से शुरू है, इसलिए a।
 q Which one is correct? | Those are birds. | Those is birds. | That are birds. | This are birds. | Those ସହ are ଓ ଅନେକ ଜିନିଷ। | Those के साथ are और कई चीज़ें।
 @ things | Words: colours, animals, fruit, nature | ଶବ୍ଦ: ରଙ୍ଗ, ପଶୁ, ଫଳ, ପ୍ରକୃତି | शब्द: रंग, जानवर, फल, प्रकृति
@@ -229,7 +229,7 @@ w flower | ଫୁଲ | फूल
 w tree | ଗଛ | पेड़
 q What colour is the grass? | green | red | black | white | ଘାସ ସବୁଜ। | घास हरी है।
 q Which one is an animal? | goat | guava | onion | star | goat = ଛେଳି। | goat = बकरी।
-q “ନଡ଼ିଆ” in English is | coconut | banana | pumpkin | mango | ନଡ଼ିଆ = coconut। | नारियल = coconut।
+q {“ନଡ଼ିଆ” ~ “नारियल”} in English is | coconut | banana | pumpkin | mango | ନଡ଼ିଆ = coconut। | नारियल = coconut।
 q We see it in the sky at night. | moon | river | mountain | flower | ରାତିରେ ଆକାଶରେ ଜହ୍ନ। | रात को आसमान में चाँद।
 q An ___ is the biggest animal on land. | elephant | tiger | horse | monkey | ହାତୀ ସ୍ଥଳଭାଗର ସବୁଠାରୁ ବଡ଼ ପଶୁ। | हाथी ज़मीन का सबसे बड़ा जानवर है।
 @ my-your | My, your, his, her | ମୋର, ତୁମର, ତାଙ୍କର | मेरा, तुम्हारा, उसका
@@ -252,11 +252,11 @@ e Our school is near. | ଆମର ସ୍କୁଲ ପାଖରେ ଅଛି। |
 e This is Ravi’s phone. | ଏହା ରବିର ଫୋନ୍। | यह रवि का फ़ोन है।
 e Their house is new. | ସେମାନଙ୍କର ଘର ନୂଆ। | उनका घर नया है।
 x This is Ravi bag. | This is Ravi’s bag. | “ରବିର” ପାଇଁ ’s ଦରକାର। | “रवि का” के लिए ’s चाहिए।
-x She loves his mother. (ନିଜ ମା) | She loves her mother. | ଝିଅର ନିଜ ମା, ତେଣୁ her। | लड़की की अपनी माँ, इसलिए her।
+x She loves his mother. {(ନିଜ ମା) ~ (अपनी माँ)} | She loves her mother. | ଝିଅର ନିଜ ମା, ତେଣୁ her। | लड़की की अपनी माँ, इसलिए her।
 x You name is Sita. | Your name is Sita. | ନାମ ପୂର୍ବରୁ Your ଆସେ, You ନୁହେଁ। | नाम से पहले Your आता है, You नहीं।
 q Sita is here. ___ brother is a teacher. | Her | His | She | Your | ସୀତାର ଭାଇ: Her brother। | सीता का भाई: Her brother।
 q We love ___ country. | our | us | we | their | We ପାଇଁ our। | We के लिए our।
-q = ଏହା ମୋର ଭାଇର ଘର। | This is my brother’s house. | This is my brother house. | This is me brother’s house. | This my brother is house. | my + brother’s + house। | my + brother’s + house।
+q = ଏହା ମୋର ଭାଇର ଘର। ~ यह मेरे भाई का घर है। | This is my brother’s house. | This is my brother house. | This is me brother’s house. | This my brother is house. | my + brother’s + house। | my + brother’s + house।
 q They are in ___ classroom. | their | they | them | his | They ପାଇଁ their। | They के लिए their।
 q Ravi has a cycle. It is ___ cycle. | his | her | he | him | ରବି ପୁଅ, ତେଣୁ his। | रवि लड़का है, इसलिए his।
 @ have-has | Have and has | ମୋ ପାଖରେ ଅଛି: have, has | मेरे पास है: have, has
@@ -268,7 +268,7 @@ T କିଏ ~ कौन | ଅଛି ~ है | ନାହିଁ ~ नहीं �
 r I, We, You, They | have | do not have (don’t have) | Do you have…?
 r He, She, It | has | does not have (doesn’t have) | Does he have…?
 e I have a pen. | ମୋ ପାଖରେ ଗୋଟିଏ କଲମ ଅଛି। | मेरे पास एक पेन है।
-e She has two brothers. | ତାହାର ଦୁଇଟି ଭାଇ ଅଛନ୍ତି। | उसके दो भाई हैं।
+e She has two brothers. | ତାହାର ଦୁଇ ଭାଇ ଅଛନ୍ତି। | उसके दो भाई हैं।
 e We have a small house. | ଆମର ଗୋଟିଏ ଛୋଟ ଘର ଅଛି। | हमारा एक छोटा घर है।
 e He has a fever. | ତାହାକୁ ଜ୍ୱର ହୋଇଛି। | उसे बुखार है।
 e I do not have money. | ମୋ ପାଖରେ ଟଙ୍କା ନାହିଁ। | मेरे पास पैसे नहीं हैं।
@@ -281,7 +281,7 @@ x My near is a pen. | I have a pen. | “ମୋ ପାଖରେ ଅଛି” ର
 q My uncle ___ three cows. | has | have | is | are | My uncle = He, ତେଣୁ has। | My uncle = He, इसलिए has।
 q They ___ a big farm. | have | has | is | are | They ସହ have। | They के साथ have।
 q He does not ___ a laptop. | have | has | is | having | does not ପରେ have। | does not के बाद have।
-q = ମୋ ପାଖରେ ଦୁଇଟି ବହି ଅଛି। | I have two books. | I has two books. | I am two books. | My have two books. | I ସହ have। | I के साथ have।
+q = ମୋ ପାଖରେ ଦୁଇଟି ବହି ଅଛି। ~ मेरे पास दो किताबें हैं। | I have two books. | I has two books. | I am two books. | My have two books. | I ସହ have। | I के साथ have।
 q ___ she have a ticket? | Does | Do | Is | Has | she ସହ ପ୍ରଶ୍ନରେ Does … have। | she के साथ सवाल में Does … have।
 @ there-is | There is, there are | କେଉଁଠି କ’ଣ ଅଛି | कहाँ क्या है
 o କୌଣସି ଜାଗାରେ କିଛି ଅଛି ବୋଲି କହିବା ପାଇଁ There is (ଗୋଟିଏ) କିମ୍ବା There are (ଅନେକ) ରୁ ଆରମ୍ଭ କରନ୍ତୁ। ଜାଗାର ନାମ ଶେଷରେ ଆସେ।
@@ -307,8 +307,8 @@ x There is many people. | There are many people. | ଅନେକ ଲୋକ, ତ�
 x The book is the table on. | The book is on the table. | on ସବୁବେଳେ ଜାଗାର ନାମ ପୂର୍ବରୁ ଆସେ। | on हमेशा जगह के नाम से पहले आता है।
 q There ___ five boys in the room. | are | is | am | have | ପାଞ୍ଚ ଜଣ, ତେଣୁ are। | पाँच लोग, इसलिए are।
 q There ___ a shop near my house. | is | are | am | has | ଗୋଟିଏ ଦୋକାନ, ତେଣୁ is। | एक दुकान, इसलिए is।
-q The cat is ___ the bed. (ତଳେ) | under | on | in | between | ତଳେ = under। | नीचे = under।
-q = ବ୍ୟାଗ୍ ଭିତରେ ଗୋଟିଏ କଲମ ଅଛି। | There is a pen in the bag. | There are a pen in the bag. | There is a pen on the bag. | The bag in is a pen. | ଗୋଟିଏ = is, ଭିତରେ = in। | एक = is, अंदर = in।
+q The cat is ___ the bed. {(ତଳେ) ~ (नीचे)} | under | on | in | between | ତଳେ = under। | नीचे = under।
+q = ବ୍ୟାଗ୍ ଭିତରେ ଗୋଟିଏ କଲମ ଅଛି। ~ बैग में एक पेन है। | There is a pen in the bag. | There are a pen in the bag. | There is a pen on the bag. | The bag in is a pen. | ଗୋଟିଏ = is, ଭିତରେ = in। | एक = is, अंदर = in।
 q The bank is ___ the school and the temple. | between | under | on | in | ଦୁଇଟିର ମଝିରେ = between। | दो के बीच = between।
 @ one-many | One and many | ଗୋଟିଏ ଓ ଅନେକ | एक और अनेक
 o ଅଧିକାଂଶ ଶବ୍ଦରେ ଶେଷରେ s ଲଗାଇଲେ “ଅନେକ” ହୁଏ: book, books। ଯେଉଁ ଶବ୍ଦର ଶେଷରେ s, sh, ch, x ଥାଏ, ସେଥିରେ es ଲାଗେ: bus, buses।
@@ -337,3 +337,28 @@ q There are many ___ in the basket. | mangoes | mango | mangos’ | mangoies | �
 q How ___ water do you drink? | much | many | few | any | ପାଣି ଗଣାଯାଏ ନାହିଁ, ତେଣୁ much। | पानी गिना नहीं जाता, इसलिए much।
 q Which word is correct for more than one? | babies | babys | babyes | babie’s | y ବଦଳରେ ies। | y की जगह ies।
 q We bought new ___ for the office. | furniture | furnitures | a furniture | furnituries | furniture ରେ s କିମ୍ବା a ଲାଗେ ନାହିଁ। | furniture में s या a नहीं लगता।
+t Which word begins with a vowel sound? | egg | book | chair | tree | egg “ଏ” ଧ୍ୱନିରୁ ଆରମ୍ଭ। | egg “ए” की आवाज़ से शुरू है।
+t In which word is the first letter silent? | knee | pen | cat | bus | knee କୁ “ନୀ” ପଢ଼ାଯାଏ, k ଚୁପ୍। | knee को “नी” पढ़ते हैं, k चुप है।
+t Which day comes after Saturday? | Sunday | Friday | Monday | Thursday | ଶନିବାର ପରେ ରବିବାର। | शनिवार के बाद रविवार।
+t My father’s brother is my | uncle | aunt | grandfather | sister | ବାପାଙ୍କ ଭାଇ = uncle। | पिता के भाई = uncle।
+t Gita is a girl. ___ is ten years old. | She | He | It | They | ଝିଅ ପାଇଁ She। | लड़की के लिए She।
+t The dogs are hungry. ___ want food. | They | It | He | She | ଅନେକ କୁକୁର = They। | कई कुत्ते = They।
+t You ___ very kind. | are | is | am | be | You ସହ are। | You के साथ are।
+t The door ___ open. | is | are | am | be | ଗୋଟିଏ କବାଟ = is। | एक दरवाज़ा = is।
+t Which sentence is correct? | I am hungry. | I is hungry. | I hungry. | I are hungry. | I ସହ am। | I के साथ am।
+t = ସେମାନେ ଛାତ୍ର। ~ वे छात्र हैं। | They are students. | They is students. | They students. | He are students. | They + are। | They + are।
+t He ___ a thief. He is a good man. | is not | are not | am not | not | He + is + not। | He + is + not।
+t ___ they your friends? Yes, they are. | Are | Is | Am | Be | ପ୍ରଶ୍ନରେ Are ପ୍ରଥମେ ଆସେ। | सवाल में Are पहले आता है।
+t Make a question: “She is a doctor.” | Is she a doctor? | She a doctor is? | Are she a doctor? | Does she a doctor? | Is ପ୍ରଥମେ, ତା’ପରେ she। | Is पहले, फिर she।
+t ___ house is mine. (one house, far away) | That | This | These | Those | ଦୂରର ଗୋଟିଏ ଜିନିଷ = That। | दूर की एक चीज़ = That।
+t ___ mangoes here are sweet. | These | This | That | It | ପାଖର ଅନେକ ଜିନିଷ = These। | पास की कई चीज़ें = These।
+t I eat ___ orange every day. | an | a | are | these | orange ସ୍ୱର ଧ୍ୱନିରୁ ଆରମ୍ଭ। | orange स्वर की आवाज़ से शुरू है।
+t Which one is a vegetable? | brinjal | guava | banana | flower | brinjal = ବାଇଗଣ। | brinjal = बैंगन।
+t Ravi and Gopal love ___ school. | their | they | his | her | ଦୁଇ ଜଣଙ୍କର = their। | दो लोगों का = their।
+t The umbrella belongs to Sita. It is ___ umbrella. | Sita’s | Sita | Sitas | she | ସୀତାର = Sita’s। | सीता का = Sita’s।
+t My village ___ a big pond. | has | have | is | are | My village = It, ତେଣୁ has। | My village = It, इसलिए has।
+t I do not ___ a car. | have | has | am | is | do not ପରେ have। | do not के बाद have।
+t There ___ three cows in the field. | are | is | am | has | ତିନୋଟି ଗାଈ = are। | तीन गायें = are।
+t The ball is inside the box. It is ___ the box. | in | on | under | behind | ଭିତରେ = in। | अंदर = in।
+t One child, five ___. | children | childs | childrens | childes | child ର ବହୁବଚନ children। | child का बहुवचन children।
+t Which sentence is correct? | I need some rice. | I need some rices. | I need a rice. | I need many rice. | rice ଗଣାଯାଏ ନାହିଁ। | rice गिना नहीं जाता।
