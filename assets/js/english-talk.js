@@ -1,9 +1,9 @@
 // Talking in English: a chat at one's own speed, or a call where the website speaks and listens by itself.
 // The website's side is written in tools/english/talk.txt. No person and no outside service is on the other end.
-import { $, $$, url, icon, esc, store } from './core.js';
+import { $, url, icon, esc, store } from './core.js';
 import { say, hush, stop, listen, canSay, canHear, chime } from './english-say.js';
 import * as C from './english-core.js';
-import { e, main, lang, T, mean, ic, star, save, pickOne, frame, page, go, left, progress, live, confetti } from './english-ui.js';
+import { e, main, T, mean, ic, star, save, frame, page, go, left, progress, live, confetti } from './english-ui.js';
 
 const link = id => url('english.html', { do: 'talk', id }), m = x => mean(x[1], x[2]), nice = s => { const t = s.trim(); return t && t[0].toUpperCase() + t.slice(1); }, wait = ms => new Promise(r => setTimeout(r, ms));
 const DENIED = /^(not-allowed|service-not-allowed|audio-capture)$/;

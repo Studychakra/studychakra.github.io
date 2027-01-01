@@ -6,7 +6,7 @@ import { $, $$, inGroup, catalog, params, url, icon, esc, rich, plural, store, l
 
 const main = $('#main'), mode = params.get('mode') || 'test', id = params.get('id') || '';
 const SECS = [20, 30, 45, 60], L = 'ABCDEF';
-let c, set, run, tick, X;
+let c, set, run, tick, X, E;      // E: what the English course adds to its level tests
 
 // ---------- which screen: standard, or the one that looks like a computer-based exam ----------
 const examOn = () => store.state().prefs.screen === 'exam';
@@ -46,7 +46,7 @@ async function prepare() {
   }
   if (mode === 'mix') {
     const want = (params.get('from') || '').split(',').filter(Boolean), n = Math.min(100, Math.max(5, +params.get('n') || 10)), topic = params.get('topic');
-    let pool = c.tests.filter(t => !want.length || want.includes(t.section) || want.some(w => w.includes('/') && inGroup(t, ...w.split('/'))));
+    let pool = c.tests.filter(t => !t.course && (!want.length || want.includes(t.section) || want.some(w => w.includes('/') && inGroup(t, ...w.split('/')))));
     // a chosen topic is looked for in the likely tests first, 12 files at a time, until there are enough questions
     const near = t => !!topic && (t.topic === topic || t.title.toLowerCase().includes(topic.toLowerCase()));
     pool = shuffle(pool).sort((a, b) => near(b) - near(a)); let qs = [];
@@ -56,9 +56,12 @@ async function prepare() {
     return { kind: 'mix', part: 'Mixed quiz', title: topic || 'Mixed quiz', desc: qs.length < n ? `Only ${plural(qs.length, 'question')} available for this choice.` : 'Questions picked at random from the subjects you chose.', marks: 1, neg: params.get('neg') === '1' ? .25 : 0, qs: qs.slice(0, n) };
   }
   const t = c.tests.find(x => x.id === id); if (!t && lockGate(c, main)) return; if (!t) return empty('This test is not here any more', 'It may have been replaced or removed.', 'tests.html', 'See all tests');
+  if (t.course) { E = await import('./english-test.js'); const shut = await E.gate(c, t); if (shut) return empty(...shut); }
   const d = await loadTest(c, id);
   return { kind: 'test', id, t, full: t.type === 'full', part: t.topic || whereName(c, t) || 'Questions', title: t.title, desc: t.desc, where: whereName(c, t), marks: t.marks || 1, neg: t.neg || 0, negText: t.negText, secs: t.secs, mins: t.mins, origin: t.origin, note: t.originNote, badges: badges(t), qs: d.questions.map(q => toQ(t, q)) };
 }
+
+const home = () => set?.t?.course ? 'english.html' : set?.id || run?.id ? 'tests.html' : 'practice.html';
 
 // ---------- start page ----------
 function setup() {
@@ -66,7 +69,7 @@ function setup() {
   const p = store.state().prefs, secs = SECS.includes(set.secs) ? set.secs : p.secs, n = set.qs.length, clock = set.learn ? 'none' : set.mins ? 'total' : p.clock;   // mins: the real time of the paper, kept in catalog.json
   const tries = set.id ? store.state().attempts.filter(a => a.id === set.id) : [], old = store.getRun(), same = old && old.href === location.pathname.split('/').pop() + location.search;
   const radio = (name, v, text, on) => `<label><input type="radio" name="${name}" value="${v}" ${on ? 'checked' : ''}><span>${text}</span></label>`;
-  main.innerHTML = `<div class="wrap setup" style="padding-top:26px"><div><h1 style="font-size:calc(clamp(27px,6vw,38px)*var(--step))">${esc(set.title)}</h1>${set.where ? `<p class="mute" style="margin:8px 0 0">${esc(set.where)}</p>` : ''}${set.badges ? `<p style="margin:10px 0 0">${set.badges}</p>` : ''}${set.desc ? `<p style="margin:10px 0 0;max-width:62ch">${esc(set.desc)}</p>` : ''}</div>
+  main.innerHTML = `<div class="wrap setup" style="padding-top:26px"><div><h1 style="font-size:calc(clamp(27px,6vw,38px)*var(--step))">${esc(set.title)}</h1>${set.where ? `<p class="mute" style="margin:8px 0 0">${esc(set.where)}</p>` : ''}${set.badges ? `<p style="margin:10px 0 0">${set.badges}</p>` : ''}${set.desc ? `<p style="margin:10px 0 0;max-width:62ch">${esc(set.desc)}</p>` : ''}</div>${set.t?.course ? E.start(set.t) : ''}
 ${same ? `<div class="panel"><h3>You have an unfinished attempt</h3><p style="margin:6px 0 14px">${plural(old.ans.filter(a => a != null).length, 'question')} answered.</p><div class="row"><button class="btn" id="resume">Continue it</button></div></div>` : ''}
 <dl class="facts"><div><dt>Questions</dt><dd>${n}</dd></div><div><dt>Right answer</dt><dd>+${num(set.marks)}</dd></div><div><dt>Wrong answer</dt><dd>${set.neg ? esc(negLabel(set)) : '0'}</dd></div><div><dt>Total marks</dt><dd>${num(n * set.marks)}</dd></div></dl>
 <fieldset class="seg"><legend>Which test screen?</legend>${radio('screen', 'simple', 'Standard', !examOn())}${radio('screen', 'exam', 'Real Exam Interface', examOn())}</fieldset>
@@ -76,12 +79,12 @@ ${same ? `<div class="panel"><h3>You have an unfinished attempt</h3><p style="ma
 <p class="hint" id="explain" style="margin:-12px 0 0" role="status"></p>
 <label class="check"><input type="checkbox" id="mixup"><span>Mix the order of the questions</span></label>
 ${set.origin && mode !== 'daily' ? `<p class="origin"><b>Source.</b> ${esc(ORIGIN[set.origin] || '')}${set.note ? `: ${esc(set.note)}` : '.'}</p>` : ''}
-<div class="row"><button class="btn" id="go" style="min-width:180px">${same ? 'Start again' : 'Start'}</button><a class="btn line" href="${set.id ? 'tests.html' : 'practice.html'}">Back</a></div>
+<div class="row"><button class="btn" id="go" style="min-width:180px">${same ? 'Start again' : 'Start'}</button><a class="btn line" href="${home()}">Back</a></div>
 ${tries.length ? `<div><h3 style="margin-bottom:6px">Your earlier attempts</h3>${tries.slice(-5).reverse().map(a => `<p style="margin:0 0 4px">${fmtDate(a.date)}: <b>${num(a.score)}</b> of ${num(a.max)}, ${a.right} right, ${a.wrong} wrong</p>`).join('')}</div>` : ''}</div>`;
   const val = k => $(`[name=${k}]:checked`).value;
   const upd = () => {
     const k = val('clock'), s = +val('secs'), real = k === 'total' && set.mins; $('#secs').hidden = k === 'none' || !!real;
-    $('#explain').textContent = k === 'each' ? `Each question gets ${s} seconds, then the test moves on. You can go back to a question while it has time left. Longest possible time: ${mins(s * n)}.` : k === 'total' ? `You get ${mins(real ? real * 60 : s * n)} for all ${n} questions${real ? ', the time of the real paper,' : ''} and can move freely between them, as in a computer-based exam.` : 'You see the answer and explanation straight after each question.';
+    $('#explain').textContent = k === 'each' ? `Each question gets ${s} seconds, then the test moves on. You can go back to a question while it has time left. Longest possible time: ${mins(s * n)}.` : k === 'total' ? `You get ${mins(real ? real * 60 : s * n)} for all ${n} questions${real && !set.t?.course ? ', the time of the real paper,' : ''} and can move freely between them, as in a computer-based exam.` : 'You see the answer and explanation straight after each question.';
   };
   $$('[name=clock],[name=secs]').forEach(r => r.onchange = upd); upd();
   const look = () => { $('#look').textContent = val('screen') === 'exam' ? 'Looks and works like a computer-based exam: Save & Next, Mark for Review, section tabs and the coloured question list. You can change the screen during the test.' : 'The simple screen of this website. An option counts as soon as you tap it.'; };
@@ -124,7 +127,7 @@ function standard() {
   run.at = Date.now(); shared.every(beat); paint(); beat();
 }
 const swap = () => { spend(); screen('exam'); play(); };
-async function leave() { if (run.kind === 'preview') { close(); return; } if (await ask('Leave this test?', 'Your answers are kept on this device, so you can continue later.', 'Leave', { no: 'Stay' })) { spend(); keep(); location.href = set?.id || run.id ? 'tests.html' : 'practice.html'; } }
+async function leave() { if (run.kind === 'preview') { close(); return; } if (await ask('Leave this test?', 'Your answers are kept on this device, so you can continue later.', 'Leave', { no: 'Stay' })) { spend(); keep(); location.href = home(); } }
 const nextOpen = step => { let j = run.i + step; while (run.clock === 'each' && j >= 0 && j < run.qs.length && isOut(j)) j += step; return Math.max(0, Math.min(run.qs.length - 1, j)); };
 function go(j) { if (j < 0 || j >= run.qs.length) return; if (j !== run.i && isOut(j)) { toast('The time for this question is over.'); return; } spend(); run.i = j; keep(); paint(); scrollTo(0, 0); $('#q h2')?.focus({ preventScroll: true }); }
 let lastSay = -1;
@@ -212,7 +215,7 @@ function result(r, msg, before) {
 <section class="result"><div><div class="score">${num(r.score)}<small>of ${num(r.max)}</small></div><p>${r.lost ? `${num(r.right * run.marks)} earned, ${num(r.lost)} lost to negative marking` : `${acc}% of your answers were right`}</p></div>
 <div><div class="mix" role="img" aria-label="${r.right} right, ${r.wrong} wrong, ${r.skip} not answered"><i class="c" style="width:${r.right / n * 100}%"></i><i class="w" style="width:${r.wrong / n * 100}%"></i></div><div class="mixkey"><span><i style="background:#39b98a"></i>${r.right} right</span><span><i style="background:#ff7a68"></i>${r.wrong} wrong</span><span><i style="background:#8c8ab8"></i>${r.skip} not answered</span></div>
 <p style="margin-top:12px">Accuracy ${acc}%. Time ${mins(r.time)}${slow && slow[0] > 1 ? `, longest on question ${slow[1] + 1} (${mins(Math.round(slow[0]))})` : ''}.${diff != null ? ` ${diff > 0 ? `${num(diff)} more than` : diff < 0 ? `${num(-diff)} less than` : 'Same as'} your last attempt.` : ''} ${line}</p></div></section>
-<div class="row" style="margin:20px 0 34px">${r.wrong && run.kind !== 'preview' ? `<button class="btn" id="again">Retry the ${plural(r.wrong, 'wrong answer')} now</button>` : ''}${run.kind === 'preview' ? '<button class="btn" id="cl">Close preview</button>' : run.kind === 'test' ? '<button class="btn line" id="re">Take it again</button>' : '<a class="btn line" href="practice.html">More practice</a>'}${run.kind === 'preview' ? '' : `<button class="btn line" id="sh">${icon('share')}Share</button>`}</div>
+${run.id && set.t?.course ? `<div style="margin-top:20px">${E.outcome(set.t, r, tp)}</div>` : ''}<div class="row" style="margin:20px 0 34px">${r.wrong && run.kind !== 'preview' ? `<button class="btn" id="again">Retry the ${plural(r.wrong, 'wrong answer')} now</button>` : ''}${run.kind === 'preview' ? '<button class="btn" id="cl">Close preview</button>' : run.kind === 'test' ? '<button class="btn line" id="re">Take it again</button>' : '<a class="btn line" href="practice.html">More practice</a>'}${run.kind === 'preview' ? '' : `<button class="btn line" id="sh">${icon('share')}Share</button>`}</div>
 ${real ? [X.marksTable(run), guess?.html].filter(Boolean).map(h => `<section style="margin-bottom:30px;max-width:820px">${h}</section>`).join('') : Object.keys(tp).length > 1 ? `<section style="margin-bottom:34px;max-width:720px"><h2 style="margin-bottom:14px">By topic</h2><ul class="bars">${Object.entries(tp).sort((a, b) => a[1].r / a[1].n - b[1].r / b[1].n).map(([k, t]) => `<li><div class="lbl"><span>${esc(k)}</span><span>${t.r} of ${t.n} right</span></div><div class="trk"><i style="width:${t.r / t.n * 100}%"></i></div></li>`).join('')}</ul></section>` : ''}
 <div class="row between"><h2 id="ans">Answers and explanations</h2><fieldset class="seg"><legend class="sr">Show</legend>${[['', 'All'], ['wrong', `Wrong ${r.wrong}`], ['skip', `Not answered ${r.skip}`], ['right', `Right ${r.right}`], ...(flagged ? [['mark', `Marked ${flagged}`]] : [])].map(([v, t]) => `<label><input type="radio" name="f" value="${v}" ${v === '' ? 'checked' : ''}><span>${t}</span></label>`).join('')}</fieldset></div>
 <div id="rev">${run.qs.map((q, i) => reviewCard(c, q, i, run.ans[i], (run.clock !== 'none' && run.used[i] >= 1 ? `<span>${mins(Math.round(run.used[i]))}</span>` : '') + (run.conf?.[i] && X ? `<span>${X.HOW[run.conf[i]]}</span>` : ''))).join('')}</div><p class="empty" id="none" hidden>No questions in this group.</p></div>`;

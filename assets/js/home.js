@@ -8,7 +8,7 @@ function paintWheel() { const n = lit(); if (n === shown) return; shown = n; con
 
 function paintToday(c) {
   const d = s.daily[t], st = store.streak(), track = c.sec[s.prefs.track] ? s.prefs.track : 'mix';
-  const tracks = [['mix', 'Mixed'], ...c.sections.filter(x => c.tests.some(q => q.section === x.id)).map(x => [x.id, x.short || x.name])];
+  const tracks = [['mix', 'Mixed'], ...c.sections.filter(x => c.tests.some(q => q.section === x.id && q.daily !== false && !q.lock)).map(x => [x.id, x.short || x.name])];
   $('#quiz').innerHTML = d
     ? `<h2>Today’s quiz is done</h2><p>You got <b>${d.right} of ${d.total}</b> right. A new set opens after midnight.</p><div class="row"><a class="btn" href="practice.html">Keep practising</a></div>`
     : `<h2>Today’s ${10} questions</h2><p>A new set every day, the same for everyone.${st.now && !st.doneToday ? ` Finish it to make your streak ${plural(st.now + 1, 'day')}.` : ''}</p>
@@ -29,7 +29,7 @@ function paintToday(c) {
 function paintDoors(c) {
   $('#doors').innerHTML = c.sections.map((x, i) => {
     const n = c.tests.filter(q => q.section === x.id).length, m = c.materials.filter(q => q.section === x.id).length;
-    return `<a class="door" data-tone="${x.tone}" href="${url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.slice(0, 5).map(g => `<li>${esc(g.name)}</li>`).join('')}${x.groups.length > 5 ? `<li>and ${x.groups.length - 5} more</li>` : ''}</ul><p style="margin:16px 0 0"><b>${[n && plural(n, 'mock test'), m && plural(m, 'PDF')].filter(Boolean).join(' and ') || 'Content is being added'}</b></p></a>`;
+    return `<a class="door" data-tone="${x.tone}" href="${x.page || url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.slice(0, 5).map(g => `<li>${esc(g.name)}</li>`).join('')}${x.groups.length > 5 ? `<li>and ${x.groups.length - 5} more</li>` : ''}</ul><p style="margin:16px 0 0"><b>${esc(x.holds || '') || [n && plural(n, 'mock test'), m && plural(m, 'PDF')].filter(Boolean).join(' and ') || 'Content is being added'}</b></p></a>`;
   }).join('');
 }
 function paintNew(c) {
@@ -58,6 +58,12 @@ async function paintFormula() {
   } catch { $('#fod').innerHTML = '<p>Formulas could not be loaded.</p>'; }
 }
 
+// The English course: the roof of Konark in six steps, one for each level
+function paintCourse() {
+  const lit = Object.values(store.english().stars).filter(x => x.includes('q')).length, roof = ['#2338c4', '#0b7650', '#c42a1b', '#8c1d68', '#0a6f83', '#9a6400'].map((f, i) => { const w = 108 - i * 13, x = 60 - w / 2, y = 104 - i * 15; return `<path fill="${f}" d="M${x} ${y}v-9l3-3h${w - 6}l3 3v9z"/><path fill="#ffc629" d="M${x - 2} ${y}h${w + 4}v2h-${w + 4}z"/>`; }).join('');
+  $('#english-card').innerHTML = `<section class="eng" aria-labelledby="eng-h"><svg viewBox="0 0 120 110" aria-hidden="true">${roof}<path fill="#ffc629" d="M46 17h28v-2a14 5 0 0 0-10-5v-3a4 4 0 0 0-3-4V0h-2v3a4 4 0 0 0-3 4v3a14 5 0 0 0-10 5z"/></svg><div><h2 id="eng-h">English from zero</h2><p lang="or">ଶୂନରୁ ଇଂରାଜୀ ଶିଖନ୍ତୁ, ଓଡ଼ିଆରେ</p><p>77 short lessons explained in Odia or Hindi, with games, questions and speaking. Six levels, from the first sentence to a job interview.${lit ? ` <b>${lit} of 77 lamps are lit.</b>` : ''}</p><div class="row"><a class="btn gold" href="english.html">${lit ? 'Continue learning' : 'Start learning'}</a><a class="btn line" href="english.html?do=talk">Talk in English</a></div></div></section>`;
+}
+
 // Tap the wheel: it speeds up, then a random question appears
 let busy = false, bag = [];
 async function spin(c) {
@@ -65,7 +71,7 @@ async function spin(c) {
   const tr = $('.train'); tr.classList.add('fast');
   const wait = new Promise(r => setTimeout(r, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900));
   try {
-    if (!bag.length) { const set = await loadTest(c, shuffle(c.tests.filter(x => x.count))[0].id); bag = shuffle(set.questions.map(q => toQ(set, q))); }
+    if (!bag.length) { const set = await loadTest(c, shuffle(c.tests.filter(x => x.count && !x.course))[0].id); bag = shuffle(set.questions.map(q => toQ(set, q))); }
     await wait;
     const q = bag.pop(), d = dialog(`<h2>Wheel question</h2><p class="mute">From ${esc(q.from)}</p><div class="qq"></div><div class="row" style="margin-top:16px"><button class="btn" data-more>Another question</button><button class="btn line" data-close>Close</button></div>`, { cls: 'sheet wide', onclose: () => { paintToday(c); paintWheel(); } });
     quick($('.qq', d), q);
@@ -74,7 +80,7 @@ async function spin(c) {
   tr.classList.remove('fast'); busy = false;
 }
 
-$('#typing-card').innerHTML = typingCard(); paintWheel(); paintExam(); paintFormula();
+$('#typing-card').innerHTML = typingCard(); paintCourse(); paintWheel(); paintExam(); paintFormula();
 catalog().then(c => {
   paintToday(c); paintDoors(c); paintNew(c); lockBox(c, $('#locks'), { opened: true });
   $('#spin').onclick = () => spin(c);

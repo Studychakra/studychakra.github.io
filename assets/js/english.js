@@ -3,7 +3,7 @@ import { $, $$, params, url, icon, catalog, esc, store, shuffle } from './core.j
 import { hasKey } from './lock.js';
 import { say, hush, stop, listen, canSay, canHear, chime } from './english-say.js';
 import * as C from './english-core.js';
-import { e, main, lang, T, N, mean, ic, mark, lamp, star, stars, save, addStar, pickOne, langSwitch, wireLang, speakOn, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
+import { e, main, lang, T, N, mean, ic, mark, lamp, star, stars, save, addStar, pickOne, langSwitch, wireLang, speakOn, tier, ROOF, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
 
 const li = C.LANGS[lang], files = {}, LAMPS = l => l.reduce((n, v) => n + v.lessons.length, 0);
 const get = f => files[f] ||= fetch(`content/english/${f}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(x => { delete files[f]; throw x; });
@@ -11,17 +11,14 @@ const lessonUrl = id => url('english.html', { l: id }), testUrl = n => url('test
 let app;
 
 // ---------- the course page ----------
-// The stepped roof of Konark: one tier for every level, one lamp for every lesson
 function temple(next) {
-  const W = 360, parts = [], all = app.index.levels, done = all.every(v => C.levelPassed(e, v.n));
-  all.forEach((v, i) => {
-    const w = 340 - i * 33, x = (W - w) / 2, b = 334 - i * 46, h = 40, n = v.lessons.length, top = Math.ceil(n / 2), gap = (w - 66) / top, passed = C.levelPassed(e, v.n), open = C.levelOpen(e, v.n, app.owner);
-    const lamps = v.lessons.map((l, k) => { const r = k < top ? 0 : 1, j = r ? k - top : k, on = C.lessonDone(e, l.id); return `<use href="#${on ? 'd-on' : next?.lesson === l ? 'd-next' : 'd-off'}"${next?.lesson === l ? ' class="next"' : ''} x="${(x + 44 + gap * (j + (r ? .5 : 0)) + gap / 2 - 8).toFixed(1)}" y="${b - h + 4 + r * 17}" width="16" height="16"/>`; }).join('');
-    parts.push(`<a href="#level-${v.n}" data-level="${v.n}" aria-label="Level ${v.n}: ${esc(mean(v.or, v.hi))}. ${T.doneN(C.doneIn(v, e), n)}"><g data-tone="${v.tone}" class="tier${passed ? ' full' : open ? ' open' : ''}"><path class="ti" d="M${x + 5} ${b}V${b - h + 7}L${x + 12} ${b - h}H${x + w - 12}L${x + w - 5} ${b - h + 7}V${b}Z"/><path class="ed" d="M${x - 2} ${b + 1}h${w + 4}v4h-${w + 4}z"/><text x="${x + 27}" y="${b - h / 2 + 8}" text-anchor="middle">${v.n}</text>${lamps}</g></a>`);
-  });
-  const wheel = cx => `<g transform="translate(${cx} 352)"><circle r="9.500"/><path d="M0-9.500V9.500M-9.500 0H9.500M-6.700-6.700L6.700 6.700M6.700-6.700L-6.700 6.700"/></g>`, c = W / 2;
-  return `<svg class="temple${done ? ' done' : ''}" viewBox="0 0 ${W} 364" role="group" aria-label="${T.lamps(app.lit, LAMPS(all))}"><defs><symbol id="d-off" viewBox="0 0 24 24"><path fill="#ffffff59" d="M2 14.500h20c-.5 5-4.500 8-10 8s-9.500-3-10-8z"/></symbol><symbol id="d-next" viewBox="0 0 24 24"><path fill="none" stroke="#ffc629" stroke-width="2" d="M12 1.500C15.500 5.500 16.500 8 15.300 10.800A3.700 3.700 0 0 1 8.700 10.800C7.500 8 9.500 5.500 12 1.500z"/><path fill="#fff" d="M2 14.500h20c-.5 5-4.500 8-10 8s-9.500-3-10-8z"/></symbol><symbol id="d-on" viewBox="0 0 24 24"><path fill="#ffb02e" d="M12 0C16 5 17.200 8 15.800 11A4.200 4.200 0 0 1 8.200 11C6.800 8 8 5 12 0z"/><path fill="#fff3c4" d="M12 6c1.600 2.200 1.800 3.500 1.100 4.900a1.300 1.300 0 0 1-2.200 0c-.7-1.400-.5-2.700 1.100-4.900z"/><path fill="#ffe7a8" d="M2 14.500h20c-.5 5-4.500 8-10 8s-9.500-3-10-8z"/></symbol></defs>
-<g class="crown"><path class="flag" d="M${c + 1} 5h25l-7 6.500 7 6.500h-25z"/><path class="pole" d="M${c} 4v20"/><path d="M${c - 5} 24h10c6 3 6 9 1 12h-12c-5-3-5-9 1-12z"/><path d="M${c - 20} 42c2-6 38-6 40 0z"/><path d="M${c - 34} 42h68c9 4 9 11 0 15h-68c-9-4-9-11 0-15z"/><path class="rib" d="M${c - 26} 42c-3 5-3 10 0 15M${c - 13} 42c-2 5-2 10 0 15M${c} 42v15M${c + 13} 42c2 5 2 10 0 15M${c + 26} 42c3 5 3 10 0 15"/><path d="M${c - 24} 57h48v7h-48z"/></g>${parts.join('')}<path class="plinth" d="M2 343h356v20H2z"/><g class="wh">${[24, 102, 180, 258, 336].map(wheel).join('')}</g></svg>`;
+  const all = app.index.levels, done = all.every(v => C.levelPassed(e, v.n)), R = ROOF;
+  const tiers = all.map((v, i) => {
+    const n = v.lessons.length, k = tier(i, n), cls = C.levelPassed(e, v.n) ? ' full' : C.levelOpen(e, v.n, app.owner) ? ' open' : '';
+    return `<a href="#level-${v.n}" data-level="${v.n}" aria-label="Level ${v.n}: ${esc(mean(v.or, v.hi))}. ${T.doneN(C.doneIn(v, e), n)}"><g data-tone="${v.tone}" class="tier${cls}"><path class="ti" d="${k.d}"/><path class="ed" d="${k.eave}"/><text x="${k.x + 27}" y="${k.b - 12}" text-anchor="middle">${v.n}</text>${v.lessons.map((l, j) => { const here = next?.lesson === l; return `<use href="#${C.lessonDone(e, l.id) ? 'd-on' : here ? 'd-next' : 'd-off'}"${here ? ' class="next"' : ''} x="${k.lamps[j][0]}" y="${k.lamps[j][1]}" width="16" height="16"/>`; }).join('')}</g></a>`;
+  }).join('');
+  return `<svg class="temple${done ? ' done' : ''}" viewBox="0 0 360 364" role="group" aria-label="${T.lamps(app.lit, LAMPS(all))}"><defs><symbol id="d-off" viewBox="0 0 24 24"><path fill="#ffffff59" d="${R.bowl}"/></symbol><symbol id="d-next" viewBox="0 0 24 24"><path fill="none" stroke="#ffc629" stroke-width="2" d="M12 1.500C15.500 5.500 16.500 8 15.300 10.800A3.700 3.700 0 0 1 8.700 10.800C7.500 8 9.500 5.500 12 1.500z"/><path fill="#fff" d="${R.bowl}"/></symbol><symbol id="d-on" viewBox="0 0 24 24"><path fill="#ffb02e" d="${R.flame}"/><path fill="#fff3c4" d="${R.core}"/><path fill="#ffe7a8" d="${R.bowl}"/></symbol></defs>
+<path class="flag" d="${R.flag}"/><path class="pole" d="${R.pole}"/><path class="crown" d="${R.crown}"/><path class="rib" d="${R.ribs}"/>${tiers}<path class="plinth" d="${R.plinth}"/><path class="wh" d="${R.wheels}"/></svg>`;
 }
 
 function home() {
@@ -84,7 +81,7 @@ ${L.x.length ? `${head(T.wrongs)}<ul class="en-mis">${L.x.map(x => `<li><p class
   // The end of a game: a star for 60 % or more
   const ended = (head, k, got, of, next) => {
     const ok = got / of >= C.PASS / 100, fresh = ok && addStar(id, k); hush(); progress(1); chime(ok ? 'star' : 'right');
-    $('#st').innerHTML = `<section class="en-end"><div class="en-big">${star(ok || C.has(e, id, k))}</div><h2 tabindex="-1">${head}</h2><p>${T.score(got, of)}. ${ok ? fresh ? T.starGot : '' : T.starNo}</p><button type="button" class="btn line" id="re">${T.again}</button></section>`;
+    $('#st').innerHTML = `<section class="en-end"><div class="en-big">${star(ok || C.has(e, id, k))}</div><h2 tabindex="-1">${head}</h2><p>${T.score(got, of)}। ${ok ? fresh ? T.starGot : '' : T.starNo}</p><button type="button" class="btn line" id="re">${T.again}</button></section>`;
     $('#re').onclick = () => open(C_STEP.indexOf(k)); left(''); go(next[0], next[1]); $('#st h2').focus({ preventScroll: true }); live($('#st .en-end').textContent);
   };
 
@@ -149,7 +146,7 @@ ${L.x.length ? `${head(T.wrongs)}<ul class="en-mis">${L.x.map(x => `<li><p class
     round(C.quizFor(L, lang, { hear: canSay }).map(q => ({ ...q, key: `${id}:${q.id}`, where, redo: () => C.questionById(L, q.id, lang) })), (right, total) => {
       const ok = right / total >= C.PASS / 100, fresh = ok && addStar(id, 'q'); progress(1); left('');
       if (fresh) { confetti(); chime('win'); } else chime(ok ? 'star' : 'wrong');
-      $('#st').innerHTML = `<section class="en-end"><div class="en-big">${lamp(ok || C.has(e, id, 'q') ? 'lit' : '')}</div><h2 tabindex="-1">${ok ? fresh ? T.doneT : pickOne(T.good) : T.notT}</h2><p>${ok ? `${T.score(right, total)}. ${fresh ? T.doneP : ''}` : T.notP(right, total)}</p><div class="row">${ok ? '' : `<button type="button" class="btn line" id="rd">${T.read}</button>`}<button type="button" class="btn line" id="re">${T.again}</button></div></section>`;
+      $('#st').innerHTML = `<section class="en-end"><div class="en-big">${lamp(ok || C.has(e, id, 'q') ? 'lit' : '')}</div><h2 tabindex="-1">${ok ? fresh ? T.doneT : pickOne(T.good) : T.notT}</h2><p>${ok ? `${T.score(right, total)}। ${fresh ? T.doneP : ''}` : T.notP(right, total)}</p><div class="row">${ok ? '' : `<button type="button" class="btn line" id="rd">${T.read}</button>`}<button type="button" class="btn line" id="re">${T.again}</button></div></section>`;
       $('#re').onclick = () => open(2); $('#rd')?.addEventListener('click', () => open(0)); go(ok ? T.toSay : T.again, () => open(ok ? 3 : 2)); $('#st h2').focus({ preventScroll: true }); live($('#st .en-end').textContent);
     });
   }
@@ -191,7 +188,7 @@ const C_STEP = ['', 'g', 'q', 's'];
 
 // ---------- which page ----------
 const failed = x => { console.warn(x); document.body.classList.remove('play'); main.className = 'wrap'; main.innerHTML = `<div class="empty"><b>${T.failT}</b>${T.failP}<br><button class="btn" data-reload>${T.reload}</button></div>`; };
-document.documentElement.dataset.en = lang; main.lang = lang;
+main.lang = lang;
 Promise.all([get('index'), catalog().catch(() => null)]).then(async ([index, c]) => {
   app = { index, c, owner: !!c?.owner && hasKey(c.owner), get, lessonUrl, testUrl, shutPage };
   const l = params.get('l'), topic = params.get('topic'), what = params.get('do');

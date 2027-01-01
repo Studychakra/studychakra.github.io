@@ -38,6 +38,7 @@ function inFolder() {
   };
   if (!S) body = typingCard() + folders(c.sections.map(x => [x, c.tests.filter(q => q.section === x.id)]).filter(x => x[1].length).map(([x, l]) => folder(x.name, { s: x.id }, l, x.tone, tried, x.groups.filter(q => l.some(i => inGroup(i, x.id, q.id))).slice(0, 5).map(q => q.name).join(', ') + ' and more')), 'big')
     + `<h3 class="folds-h">Quick lists</h3><div class="row quick">${[['Newest tests', { all: 1 }], ['Full mocks', { k: 'full' }], ['Chapter tests', { k: 'chapter' }], ['Not tried yet', { all: 1, sort: 'todo' }]].map(([n, o]) => `<a class="btn line sm" data-in href="${href(o)}">${n}</a>`).join('')}</div>`;
+  else if (!G && S.page) body = `<p><a class="btn line sm" href="${S.page}">Open the course</a></p>${items([...T].sort(byTitle))}`;
   else if (!G) {
     const list = S.groups.map(q => [q, T.filter(x => inGroup(x, s, q.id))]).filter(x => x[1].length), typing = S.groups.findIndex(q => q.links?.some(l => /^typing\//.test(l.url)));
     const out = list.map(([q, l], i) => folder(q.name, { s, g: q.id }, l, TONES[(i + Math.max(0, TONES.indexOf(S.tone))) % 5], tried));

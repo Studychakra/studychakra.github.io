@@ -8,9 +8,10 @@ const text = n => [n.t && plural(n.t, 'test'), n.m && plural(n.m, 'PDF')].filter
 catalog().then(c => {
   const s = c.sec[params.get('s')];
   if (!s) {
-    main.innerHTML = `<div class="page-head"><h1>Subjects and exams</h1><p>Pick a section to see everything in it.</p></div><div class="doors">${c.sections.map((x, i) => `<a class="door" data-tone="${x.tone}" href="${url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18)}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.map(g => `<li>${esc(g.name)}</li>`).join('')}</ul></a>`).join('')}</div>`;
+    main.innerHTML = `<div class="page-head"><h1>Subjects and exams</h1><p>Pick a section to see everything in it.</p></div><div class="doors">${c.sections.map((x, i) => `<a class="door" data-tone="${x.tone}" href="${x.page || url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18)}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.map(g => `<li>${esc(g.name)}</li>`).join('')}</ul></a>`).join('')}</div>`;
     return;
   }
+  if (s.page) return location.replace(s.page);      // a section with a page of its own
   document.title = document.title.replace('Subjects and exams', s.name);
   const open = params.get('g');
   const groups = s.groups.map(g => ({ g, n: counts(c, i => inGroup(i, s.id, g.id)) })).map(x => ({ ...x, any: x.n.t + x.n.m }));

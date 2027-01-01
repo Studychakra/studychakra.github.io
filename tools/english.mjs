@@ -156,7 +156,7 @@ table { border-collapse: collapse; width: 100%; margin: 3mm 0; font-size: 10.2pt
 // ---------- the place in the content list ----------
 const file = at('content/catalog.json'), c = JSON.parse(fs.readFileSync(file)), day = new Date().toISOString().slice(0, 10), before = JSON.stringify([c.sections, c.tests, c.materials]);
 const put = (list, x) => { const i = list.findIndex(y => y.id === x.id); if (i < 0) list.push({ ...x, added: day }); else list[i] = { ...x, added: list[i].added }; };
-const section = { id: 'english', name: 'English from zero', short: 'English', tone: 'plum', groupWord: 'level', topicWord: 'Topic', blurb: 'Learn English in Odia or Hindi, from the first sentence to a job interview. Read, play, answer and speak, one level at a time.', page: 'english.html', groups: levels.map(l => ({ id: `level-${l.n}`, name: `Level ${l.n}: ${l.en}`, topics: ['Level test', 'Books'] })) };
+const section = { id: 'english', name: 'English from zero', short: 'English', tone: 'plum', groupWord: 'level', topicWord: 'Topic', blurb: 'Learn English in Odia or Hindi, from the first sentence to a job interview. Read, play, answer and speak, one level at a time.', page: 'english.html', holds: `${levels.reduce((n, l) => n + l.lessons.length, 0)} lessons, ${scenes.length} talks and ${levels.length} level tests`, groups: levels.map(l => ({ id: `level-${l.n}`, name: `Level ${l.n}: ${l.en}`, topics: ['Level test', 'Books'] })) };
 const si = c.sections.findIndex(s => s.id === 'english'); if (si < 0) c.sections.push(section); else c.sections[si] = section;
 const top = Math.max(0, ...[...c.tests, ...c.materials].filter(x => x.section !== 'english').map(x => x.seq || 0)), seqOf = (list, id, n) => list.find(x => x.id === id)?.seq || top + n;
 for (const l of levels) {

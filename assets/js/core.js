@@ -101,6 +101,13 @@ export function materialItem(c, m) {
 const TYPING = [['OSSC JEA typing test', '400 words in 10 minutes, with marks', 'ossc-jea', 'odisha junior executive assistant'], ['SSC CHSL typing test', '35 words a minute', 'ssc-chsl', 'ldc jsa'], ['SSC CGL typing test', 'About 2,000 key presses in 15 minutes', 'ssc-cgl', 'dest data entry speed'], ['RRB NTPC typing test', '30 words a minute', 'rrb-ntpc', 'railway'], ['Odisha district courts typing test', '400 words in 10 minutes', 'odisha-courts', 'junior typist high court']];
 const TYPED = 'type typist speed wpm words a minute keyboard finger mock टाइपिंग टाइप टेस्ट ଟାଇପିଂ ଟାଇପ ଟେଷ୍ଟ';
 export const typingFor = words => { const l = words.length ? TYPING.filter(x => words.every(w => `${x[0]} ${x[1]} ${x[3]} ${TYPED}`.toLowerCase().includes(w))) : []; return l.length ? `<ul class="items cols">${l.map(([n, d, id]) => `<li class="item" data-tone="teal"><span class="spine q">${icon('keys')}</span><div><h3><a href="typing/#/test/${id}">${n}</a></h3></div><div class="acts"></div><div class="meta"><span>${d}</span><span class="badges"><span class="badge new">Typing</span></span></div></li>`).join('')}</ul>` : ''; };
+// The English course has its own page and its own lessons
+const ENGLISH = 'english course grammar tense tenses verb verbs speaking spoken vocabulary pronunciation translation translate learn zero इंग्लिश अंग्रेजी अंग्रेज़ी ଇଂରାଜୀ';
+const lessonsFor = (words, levels) => {
+  const all = levels.flatMap(v => v.lessons.map(l => [v, l])), hit = all.filter(([, l]) => words.every(w => `${l.en} ${l.or} ${l.hi} ${l.id.replace(/-/g, ' ')}`.toLowerCase().includes(w))).slice(0, 8), row = (href, name, small, or) => `<li class="item" data-tone="plum"><span class="spine q">${icon('book')}</span><div><h3><a href="${href}">${esc(name)}</a></h3></div><div class="acts"></div><div class="meta"><span>${small}</span>${or ? `<span lang="or">${esc(or)}</span>` : ''}</div></li>`;
+  const course = words.every(w => ENGLISH.includes(w)); if (!course && !hit.length) return '';
+  return `<h3 style="margin-top:14px">English from zero</h3><ul class="items">${course ? row('english.html', 'English from zero', `${all.length} lessons in Odia and Hindi`, 'ଶୂନରୁ ଇଂରାଜୀ') : ''}${hit.map(([v, l]) => row(url('english.html', { l: l.id }), l.en, `Lesson in level ${v.n}`, l.or)).join('')}</ul>`;
+};
 export const typingCard = () => `<section class="typ" aria-labelledby="typ-h"><div class="typ-k" aria-hidden="true">${['T', 'Y', 'P', 'E'].map(k => `<i>${k}</i>`).join('')}<i class="sp"></i></div><div><h2 id="typ-h">Typing test</h2><p>400 words in 10 minutes, on a screen like the real exam and marked like it. For OSSC JEA, SSC CHSL, SSC CGL, RRB NTPC and Odisha courts.</p><div class="row"><a class="btn" href="typing/#/test/ossc-jea">Take the typing test</a><a class="btn line" href="typing/#/learn">Learn to type</a></div></div></section>`;
 export const fileName = m => m.title.replace(/[^\w\u0B00-\u0B7F ()-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
 export function testItem(c, t) {
@@ -235,15 +242,15 @@ function paintTop() {
 export function searchBox() {
   const d = dialog(`<h2>Search everything</h2><div class="search">${icon('search')}<input type="search" placeholder="Try “stress” or “Odisha”" aria-label="Search notes, tests and formulas" autocomplete="off"></div><div class="res" aria-live="polite" style="margin-top:10px;min-height:40vh"></div>`, { cls: 'wide' });
   const inp = $('input', d), res = $('.res', d); inp.focus();
-  const F = fetch('content/formulas.json').then(r => r.json()).catch(() => ({ items: [] }));
+  const F = fetch('content/formulas.json').then(r => r.json()).catch(() => ({ items: [] })), EN = fetch('content/english/index.json').then(r => r.json()).catch(() => ({ levels: [] }));
   const go = async () => {
     const words = inp.value.toLowerCase().split(/\s+/).filter(Boolean);
     if (!words.length) { res.innerHTML = '<p class="mute">Type a subject, topic, exam or title.</p>'; return; }
     try {
       const c = await catalog(), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
       const T = c.tests.filter(t => hit(hay(c, t))), M = c.materials.filter(m => hit(hay(c, m))), Q = f.filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8);
-      const typing = typingFor(words);
-      res.innerHTML = (typing ? `<h3 style="margin-top:14px">Typing test</h3>${typing}` : '') + (T.length + M.length + Q.length || typing ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
+      const typing = typingFor(words), english = lessonsFor(words, (await EN).levels);
+      res.innerHTML = english + (typing ? `<h3 style="margin-top:14px">Typing test</h3>${typing}` : '') + (T.length + M.length + Q.length || typing || english ? '' : `<p>Nothing matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +
         (Q.length ? `<h3 style="margin:18px 0 8px">Formulas</h3>${Q.map(x => `<p>${esc(x.t)}: ${rich('$' + x.f + '$')}</p>`).join('')}` : '');
     } catch { res.innerHTML = '<p>The list could not be loaded. Check your connection and try again.</p>'; }

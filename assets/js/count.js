@@ -25,6 +25,7 @@ function where(c) {
   if (f === 'admin') return null;
   if (f === 'read') { const m = c.materials.find(x => x.id === id); return m ? [`/read/${m.id}`, m.title] : null; }
   if (f === 'test') { const mode = q.get('mode') || 'test', t = c.tests.find(x => x.id === id); return mode !== 'test' ? null : t ? [`/test/${t.id}`, t.title] : null; }
+  if (f === 'english') { const l = (q.get('l') || q.get('do') || '').replace(/[^a-z-]/g, ''); return l ? [`/english/${l}`, `English course: ${l}`] : ['/english', 'English from zero']; }
   if (f === 'section') { const s = c.sec[q.get('s')]; return s ? [`/section/${s.id}`, s.name] : ['/section', 'Subjects and exams']; }
   return [f === 'index' ? '/' : `/${f}`, document.querySelector('h1')?.textContent.trim().slice(0, 80) || document.title];
 }

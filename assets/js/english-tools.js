@@ -3,7 +3,7 @@ import { $, $$, url, icon, esc, store, shuffle, share, toast, fmtDate } from './
 import { say, listen, stop, canSay, canHear, chime } from './english-say.js';
 import * as C from './english-core.js';
 import { me } from './account.js';
-import { e, lang, T, N, mean, ic, mark, star, lamp, save, pickOne, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
+import { e, lang, T, mean, ic, mark, star, save, tier, ROOF, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
 
 const li = C.LANGS[lang], any = n => Math.floor(Math.random() * n);
 
@@ -106,9 +106,11 @@ export async function cert(app, n) {
   const draw = () => {
     const name = $('#nm').value.trim(); x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = '#fbfbff'; x.fillRect(0, 0, 1600, 1130); x.textAlign = 'center'; x.textBaseline = 'alphabetic';
     const p = x.createPattern(band, 'repeat'); if (p) { x.fillStyle = p; x.save(); x.scale(1.5, 1.5); x.fillRect(0, 0, 1600 / 1.5, 28); x.translate(0, 1088 / 1.5); x.fillRect(0, 0, 1600 / 1.5, 28); x.restore(); }
-    // the temple, lit up to the completed level
-    for (let i = 0; i < 6; i++) { const w = 300 - i * 34, y = 300 - i * 30; x.fillStyle = i < n ? TONES[i] : '#dcddef'; x.beginPath(); x.moveTo(800 - w / 2, y); x.lineTo(800 - w / 2 + 12, y - 24); x.lineTo(800 + w / 2 - 12, y - 24); x.lineTo(800 + w / 2, y); x.fill(); x.fillStyle = i < n ? '#ffc629' : '#b9bbdb'; x.fillRect(800 - w / 2 - 3, y, w + 6, 4); }
-    x.fillStyle = '#ffc629'; x.beginPath(); x.ellipse(800, 114, 40, 10, 0, 0, 7); x.fill(); x.beginPath(); x.ellipse(800, 97, 11, 11, 0, 0, 7); x.fill(); x.fillRect(797, 74, 6, 16);
+    // the temple of the course page, lit up to the completed level
+    const fill = (d, c) => { x.fillStyle = c; x.fill(new Path2D(d)); }, line = (d, c, w) => { x.strokeStyle = c; x.lineWidth = w; x.stroke(new Path2D(d)); }, at = [800 - 180 * .7, 62, .7], R = ROOF, all = n === app.index.levels.length, top = all ? '#e0a100' : '#c9cae4';
+    x.save(); x.translate(at[0], at[1]); x.scale(at[2], at[2]); line(R.pole, top, 2.5); if (all) fill(R.flag, '#cf2e1e'); fill(R.crown, top); line(R.ribs, '#fbfbff', 2);
+    app.index.levels.forEach((l, i) => { const on = i < n, k = tier(i, l.lessons.length); fill(k.d, on ? TONES[i] : '#dcddef'); fill(k.eave, on ? '#ffc629' : '#b9bbdb'); for (const [u, w] of k.lamps) { x.save(); x.translate(u, w); x.scale(2 / 3, 2 / 3); fill(R.bowl, on ? '#ffe7a8' : '#c3c5e0'); if (on) fill(R.flame, '#ffb02e'); x.restore(); } });
+    fill(R.plinth, '#1a1744'); line(R.wheels, '#ffc629', 1.8); x.restore();
     text('Certificate of completion', 408, 62, 800, '#1a1744'); text('This is to certify that', 470, 30, 400, '#4b4975'); text(name || '…………………………', 582, 96, 800, TONES[n - 1]); x.fillStyle = '#b9bbdb'; x.fillRect(360, 612, 880, 3);
     text(`has completed level ${n} of ${app.index.levels.length} of the course English from zero,`, 680, 34, 400, '#1a1744'); text(`“${v.en}”, and passed the level test with ${e.tests[n]}%.`, 728, 34, 400, '#1a1744'); text(`${v.lessons.length} lessons: ${v.or}`, 800, 34, 600, '#4b4975');
     x.textAlign = 'left'; x.font = `700 36px ${F}`; x.fillStyle = '#1a1744'; x.fillText(fmtDate(day), 170, 975); x.textAlign = 'right'; x.fillText('Study Chakra', 1430, 975); x.font = `400 26px ${F}`; x.fillStyle = '#4b4975'; x.fillText('studychakra.github.io', 1430, 1014); x.textAlign = 'left'; x.fillText('Date', 170, 1014);
