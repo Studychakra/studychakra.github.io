@@ -284,7 +284,7 @@ Q. The group of temples at Khajuraho in Madhya Pradesh was built by the rulers o
 
 Q. The wall paintings of the Ajanta Caves mainly show:
 * stories of the Buddha and the Jataka tales
-- battles of the Maratha rulers
+- battles and victories of the Maratha rulers
 - court scenes of the Mughal emperors
 - scenes from the life of Mahavira only
 > The caves are in Maharashtra and were made from about the 2nd century BCE to the 6th century CE.
@@ -488,7 +488,7 @@ Q. The strong, hot and dry winds that blow over north India in the afternoons of
 > Kal baisakhi is the name of the thunderstorms of West Bengal before the monsoon.
 
 Q. The Tamil Nadu coast gets most of its rain in October to December from the:
-* north-east (retreating) monsoon
+* north-east monsoon
 - south-west monsoon
 - western disturbances
 - mango showers
@@ -580,9 +580,9 @@ Q. Neyveli in Tamil Nadu is known for the mining of:
 
 Q. Mumbai High, in the Arabian Sea, is important for the production of:
 * petroleum and natural gas
-- salt
+- common salt and magnesium
 - pearls
-- tidal energy
+- electricity from the tides
 > Oil was found there in 1974. It is the largest offshore oilfield of India.
 
 Q. Which is the oldest nuclear power station of India?

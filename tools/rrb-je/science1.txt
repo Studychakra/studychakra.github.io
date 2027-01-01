@@ -32,7 +32,7 @@ Q. While catching a fast-moving cricket ball, a fielder pulls the hands backward
 * increases the stopping time and so reduces the force on the hands
 - increases the momentum of the ball before it stops
 - decreases the mass of the ball at the moment of catching
-- increases the rate of change of momentum of the ball
+- increases the rate of change of momentum of the ball in the hands
 > The change in momentum is the same, but it takes a longer time. Force = change in momentum ÷ time, so the force becomes smaller.
 
 Q. A 50 kg girl runs at 4 m/s and jumps onto a stationary 30 kg trolley that can move without friction. With what common velocity do the girl and the trolley move?
@@ -45,7 +45,7 @@ Q. A 50 kg girl runs at 4 m/s and jumps onto a stationary 30 kg trolley that can
 Q. Which of the following has the greatest inertia?
 * A loaded goods train standing at a station
 - A car moving at 120 km/h on a highway
-- A bullet moving at 800 m/s
+- A bullet moving at 800 m/s towards its target
 - A cricket ball bowled at 150 km/h
 > Inertia depends only on mass, not on speed. The loaded goods train has the largest mass.
 
@@ -66,7 +66,7 @@ Q. An athlete runs one and a half rounds of a circular track of diameter 140 m. 
 Q. A stone tied to a thread is whirled in a circle at constant speed. Which statement about its motion is correct?
 * Its velocity changes at every point because its direction changes
 - Its velocity stays constant because its speed is constant
-- It has no acceleration because its speed is constant
+- It has no acceleration because its speed stays constant all the time
 - No force acts on it while it moves in the circle
 > Velocity has direction as well. In uniform circular motion the direction changes at every point, so the motion is accelerated.
 
@@ -409,7 +409,7 @@ Q. A ray of light parallel to the principal axis falls on a convex lens. After r
 * passes through the principal focus on the other side
 - passes through the optical centre of the lens
 - goes back along the same path
-- becomes parallel to the principal axis again
+- becomes parallel to the principal axis on the other side
 > All rays parallel to the principal axis meet at the principal focus on the other side of a convex lens.
 
 Q. Two thin lenses of power +3.5 D and −1.5 D are placed in contact. The focal length of the combination is:
@@ -442,7 +442,7 @@ Q. Stars appear to twinkle in the night sky, mainly because of:
 
 Q. The clear sky appears blue because:
 * fine particles of the air scatter blue light more than red light
-- the air absorbs all colours except blue
+- the air absorbs all the colours of sunlight except the blue colour
 - sea water reflects its blue colour to the sky
 - blue light has the longest wavelength
 > Light of shorter wavelength is scattered more strongly. Blue light has a shorter wavelength than red light.
@@ -512,7 +512,7 @@ Q. The power of a lens is −2.5 D. The lens is:
 
 Q. To use a convex lens as a magnifying glass, the object should be placed:
 * between the optical centre and the principal focus
-- exactly at twice the focal length
+- exactly at twice the focal length from the lens
 - between F and 2F
 - beyond twice the focal length
 > Only in this position does a convex lens give a virtual, erect and enlarged image.
@@ -528,7 +528,7 @@ Q. Optical fibres, used in telecommunication and in medical endoscopes, work on 
 * total internal reflection
 - dispersion of light
 - scattering of light
-- diffuse reflection
+- diffuse reflection of light
 > Light strikes the inner wall of the fibre at an angle greater than the critical angle and is reflected again and again.
 
 Q. When white light passes through a glass prism, which colour bends the most?
@@ -602,15 +602,15 @@ Q. To get a strong parallel beam of light from a torch, its bulb is placed:
 > Rays that start from the focus of a concave mirror become parallel to the axis after reflection.
 
 Q. The Sun looks reddish at sunrise and sunset because, at these times:
-* most of the blue light is scattered away during the longer path through the air
+* most of the blue light is scattered away by the air
 - the Sun gives out only red light
 - the air absorbs all the red light
-- the Sun is much closer to the Earth
+- the Sun comes much closer to the Earth at these times
 > Near the horizon sunlight passes through a thicker layer of air. Mostly red light reaches our eyes.
 
 Q. The refractive index of kerosene is 1.44 and that of water is 1.33. Kerosene floats on water. Which statement is correct?
 * Kerosene is optically denser than water, although its mass density is less
-- Water is optically denser than kerosene because it is heavier
+- Water is optically denser than kerosene, because its mass density is more
 - Light travels faster in kerosene than in water
 - Optical density and mass density are always the same
 > A higher refractive index means a higher optical density. It is not the same thing as mass per unit volume.
@@ -660,8 +660,8 @@ Q. A wire of resistance 27 Ω is cut into three equal parts, and the parts are j
 > Each part has 27 ÷ 3 = 9 Ω. Three such parts in parallel give 9 ÷ 3 = 3 Ω.
 
 Q. The electrical appliances in a house are connected in parallel mainly because, in this arrangement:
-* each appliance gets the full voltage and can be switched on or off separately
-- the same current flows through all the appliances
+* each appliance gets the full voltage and can be switched separately
+- the same current always flows through each one of the appliances
 - the total resistance of the circuit becomes very large
 - no fuse is needed in the circuit
 > In a parallel circuit, if one appliance stops working the others keep working at the full 220 V.
@@ -674,7 +674,7 @@ Q. In a household circuit, the fuse is always connected in the:
 > When the current is too high, the fuse melts and cuts off the live wire, so the appliance is no longer connected to the supply.
 
 Q. The metal body of an electric iron is connected to the earth wire in order to:
-* protect the user from an electric shock if the current leaks to the body
+* protect the user from an electric shock
 - increase the current that flows through the heating coil
 - reduce the amount of electricity used by the iron
 - make the iron heat up faster
@@ -688,9 +688,9 @@ Q. In Fleming's left-hand rule, the forefinger shows the direction of the:
 > Forefinger – field, middle finger – current, thumb – force or motion of the conductor.
 
 Q. Two magnetic field lines never cross each other because, if they did:
-* a compass needle at that point would have to show two directions at once
+* a compass needle there would have to point in two directions
 - the magnet would lose all its magnetism
-- the magnetic field at that point would become zero
+- the magnetic field at that point would at once become exactly zero
 - both poles of the magnet would become north poles
 > At every point the field has only one direction, so two lines cannot meet.
 
@@ -711,7 +711,7 @@ Q. The current through a heater coil is doubled, and its resistance and the time
 Q. Nichrome is used for the heating elements of toasters and heaters because it:
 * has high resistivity and does not oxidise easily when red hot
 - has very low resistivity and a low melting point
-- is a pure metal that conducts better than copper
+- is a pure metal that conducts electricity better than copper does
 - becomes a strong magnet when it is heated
 > Alloys like nichrome have a higher resistivity than pure metals and do not burn easily at high temperatures.
 
@@ -738,7 +738,7 @@ Q. The frequency of the alternating current supplied to homes in India is 50 Hz.
 
 Q. A short circuit takes place when:
 * the live wire and the neutral wire touch each other directly
-- the earth wire is connected to the body of an appliance
+- the earth wire is connected to the metal body of an appliance
 - too few appliances are connected to one socket
 - the fuse wire is thicker than usual
 > The resistance becomes very small, so the current suddenly becomes very large.

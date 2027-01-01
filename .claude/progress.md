@@ -46,6 +46,9 @@ Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owne
 - The real questions are private. Only new questions go into this repository.
 - Plan: group `rrb-je-cbt1` in the section `mechanical`; 6 full mocks and 5 sets for each section. Source and generator in `tools/rrb-je/`.
 
-- Done: `tools/rrb-je/kit.py` (helpers), `maths1.py` to `maths3.py` (188 writers), `reasoning.py` (36 writers), `science1.txt` to `science3.txt` (334 questions), `awareness1.txt` to `awareness3.txt` (249 questions). Every writer tried with many seeds, samples read.
+- Written: `tools/rrb-je/kit.py` (helpers), `maths1.py` to `maths3.py` (188 writers), `reasoning.py` (36 writers), `science1.txt` to `science3.txt` (334 questions), `awareness1.txt` to `awareness3.txt` (249 questions).
+- Built: `python3 tools/rrb-je/build.py` writes the 26 tests (1,175 questions), the group and entries in `content/catalog.json`, `version` and the sitemap lines (`--check` only checks, it can be run again after a merge). `node tools/rrb-je/check.mjs` reads the tests the way the site does. Both: 0 problems.
+- Small tables in questions: lines `|a|b|` in the text, see `TABLE` in `assets/js/math.js` and `.qtab` in `site.css`.
+- All 330 maths and all 275 reasoning questions were read and solved again, and all written questions were read.
 
-Next step: `tools/rrb-je/build.py` (makes the test files, catalog entries, sitemap and `version`, with all checks), small tables in `assets/js/math.js`, check in the browser, merge `origin/main`, go live.
+Next step: check in the browser (both test screens, desktop and phone width, a question with a table, the folder `rrb-je-cbt1`), merge `origin/main`, run `build.py` again, push to `main`, look at the live site.

@@ -423,14 +423,14 @@ Q. The AI Impact Summit of February 2026 was held in:
 Q. DHRUV64, developed in India by C-DAC, is a:
 * 64-bit microprocessor
 - supercomputer
-- light helicopter
+- light combat helicopter
 - weather satellite
 > It is a 64-bit dual-core chip.
 
 Q. RudraM-II, tested by the DRDO in June 2026, is a missile that is fired from:
 * the air at targets on the ground
 - a submarine at ships
-- the ground at enemy aircraft
+- the ground at enemy aircraft in the air
 - a ship at submarines
 > RudraM is a family of Indian air-to-surface missiles.
 

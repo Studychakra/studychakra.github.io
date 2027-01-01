@@ -162,8 +162,8 @@ Q. The panchayati raj system was first started in 1959 at Nagaur, a town in:
 > Prime Minister Jawaharlal Nehru opened it on 2 October 1959. Andhra Pradesh followed in the same year.
 
 Q. Who are the members of a Gram Sabha?
-* All the registered voters of the village panchayat area
-- Only the elected ward members
+* All the registered voters of the village
+- Only the elected members of the Gram Panchayat
 - The Sarpanch and the village officers
 - Only the heads of the families
 > The Gram Sabha meets to discuss the plans and the accounts of the Gram Panchayat.
@@ -183,10 +183,10 @@ Q. What is the minimum age for contesting an election to a panchayat?
 > This is given in Article 243F. The minimum age for voting is 18 years.
 
 Q. The PESA Act of 1996 extends the panchayat system, with special powers for the Gram Sabha, to:
-* the Scheduled Areas (Fifth Schedule)
+* the Fifth Schedule areas
 - the Union Territories
 - large cities and towns
-- the border districts
+- the border districts of India
 > It helps tribal communities to protect their customs and their rights over local resources.
 
 Q. The words "Socialist" and "Secular" were added to the Preamble by which Amendment?
@@ -232,10 +232,10 @@ Q. The 106th Constitutional Amendment of 2023 reserves one-third of the seats in
 > It is called the Nari Shakti Vandan Adhiniyam.
 
 Q. The Gram Nyayalayas Act was passed in 2008 to:
-* give people quick justice near their homes in villages
+* give people quick justice near their homes
 - collect land revenue from farmers
 - elect the Sarpanch directly
-- audit the accounts of village panchayats
+- check the accounts of all the village panchayats
 > These mobile village courts hear small civil and criminal cases.
 
 Q. The Constitution of India was adopted by the Constituent Assembly on:
@@ -249,7 +249,7 @@ Q. The Constitution of India was adopted by the Constituent Assembly on:
 
 Q. The First Five-Year Plan of India (1951–56) gave the highest priority to:
 * agriculture and irrigation
-- heavy industries
+- heavy and basic industries
 - export of services
 - removal of poverty
 > Food shortage was the main problem after Partition. The Second Plan gave priority to heavy industries.
@@ -271,7 +271,7 @@ Q. NITI Aayog was set up on 1 January 2015 in place of the:
 Q. If the Reserve Bank of India raises the repo rate, which of the following is most likely to happen?
 * Bank loans become costlier and demand slows down
 - Bank loans become cheaper and demand rises
-- The supply of money in the market increases
+- The supply of money in the market increases quickly
 - The government stops collecting taxes
 > Banks pay more to borrow from the RBI, so they charge more for loans. It is a step to control inflation.
 
@@ -299,7 +299,7 @@ Q. Which bank was set up in 1982 as the main institution for credit to agricultu
 Q. Pradhan Mantri Jan Dhan Yojana, launched in August 2014, is a scheme for:
 * financial inclusion through bank accounts
 - free houses in villages
-- insurance of crops
+- insurance of crops against floods and drought
 - training of women farmers
 > It gives every family without a bank account access to a basic savings account, a RuPay card and insurance.
 
@@ -340,9 +340,9 @@ Q. The Swachh Bharat Mission was launched on the birth anniversary of which lead
 
 Q. Beti Bachao Beti Padhao was launched in January 2015 at Panipat mainly to:
 * improve the child sex ratio and the education of girls
-- give cooking gas to women
+- give cooking gas connections to women of poor families
 - give loans to women who run shops
-- provide hostels for working women
+- provide hostels for working women in the large cities
 > Panipat is in Haryana, a state that had a very low child sex ratio at that time.
 
 Q. Pradhan Mantri Gram Sadak Yojana, launched in December 2000, provides villages with:
@@ -355,7 +355,7 @@ Q. Pradhan Mantri Gram Sadak Yojana, launched in December 2000, provides village
 Q. The aim of the Jal Jeevan Mission, launched in 2019, is to give every rural household:
 * a tap water connection
 - a toilet
-- an irrigation pump
+- an electric irrigation pump
 - a rain gauge
 > The slogan of the mission is "Har Ghar Jal".
 
@@ -405,13 +405,13 @@ Q. The Stand-Up India scheme (2016) gives bank loans between ₹10 lakh and ₹1
 * women and SC/ST borrowers who start new enterprises
 - farmers who buy tractors
 - students who go abroad for studies
-- large companies that export goods
+- large companies that export their goods to other countries
 > Each bank branch should give at least one such loan to an SC or ST borrower and one to a woman.
 
 Q. The PM Vishwakarma scheme, launched in September 2023, supports:
 * traditional artisans and craftspeople
 - teachers in rural schools
-- workers of large factories
+- workers of large textile and steel factories
 - owners of cold storages
 > It covers 18 trades, such as those of carpenter, blacksmith, potter and tailor.
 
@@ -447,7 +447,7 @@ Q. The Antyodaya Anna Yojana (2000) provides foodgrains at very low prices to:
 * the poorest of the poor families
 - all government employees
 - all the students of colleges
-- families that pay income tax
+- all the families that pay income tax
 > Each such family gets 35 kg of foodgrains a month.
 
 Q. Which body regulates the stock market in India?
@@ -560,13 +560,13 @@ Q. India has announced that it will reach net zero emissions by the year:
 Q. A high value of Biochemical Oxygen Demand (BOD) in a river shows that the water:
 * has a large amount of organic waste
 - is safe for drinking
-- is rich in dissolved oxygen
+- is clean and rich in dissolved oxygen
 - has no bacteria
 > Bacteria need more oxygen to break down more organic waste.
 
 Q. World Environment Day is observed on 5 June because on this day in 1972:
 * the UN conference on the human environment began at Stockholm
-- the Wildlife Protection Act was passed in India
+- the Wildlife Protection Act was passed by the Parliament of India
 - the ozone hole was discovered
 - the first Earth Day was held
 > The theme and the host country of the day change every year.

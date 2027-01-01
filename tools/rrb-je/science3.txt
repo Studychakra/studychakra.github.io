@@ -37,7 +37,7 @@ Q. Dry raisins swell up when they are kept in plain water for some time. This is
 
 Q. The plasma membrane of a cell is called selectively permeable because it:
 * lets some substances pass and stops others
-- lets every substance pass freely
+- lets every substance pass freely in both directions
 - does not let any substance pass
 - lets only solid particles pass
 > The membrane controls the entry and exit of materials. It is made mainly of lipids and proteins.
@@ -58,7 +58,7 @@ Q. In the liver cells of vertebrates, which organelle helps in making many poiso
 
 Q. The large central vacuole of a mature plant cell:
 * keeps the cell firm by holding cell sap
-- controls the division of the cell
+- controls the division and the growth of the cell
 - makes ATP for the cell
 - contains the DNA of the cell
 > The cell sap gives turgidity and rigidity to the cell. Animal cells have small vacuoles.
@@ -107,7 +107,7 @@ Q. Which type of epithelium lines the blood vessels and the air sacs of the lung
 
 Q. The cilia present on the epithelium of the respiratory tract:
 * push the mucus forward to clear the passage
-- absorb oxygen directly from the air
+- absorb oxygen directly from the air we breathe
 - produce red blood cells
 - carry messages to the brain
 > Cilia are hair-like structures. Their movement pushes mucus and dust out of the air passage.
@@ -180,7 +180,7 @@ Q. What happens to the guard cells when the stomatal pore opens?
 Q. What is the role of hydrochloric acid in the stomach?
 * It makes the medium acidic so that pepsin can act
 - It changes starch into maltose
-- It breaks fats into small globules
+- It breaks the large drops of fat into very small globules
 - It absorbs water from the food
 > The acid also kills many germs that enter with the food. Mucus protects the stomach wall from the acid.
 
@@ -188,7 +188,7 @@ Q. The inner lining of the small intestine has a large number of finger-like vil
 * increase the surface area for absorbing digested food
 - produce bile for the digestion of fats
 - grind the food into small pieces
-- stop the food from moving forward
+- stop the undigested food from moving to the large intestine
 > The villi are richly supplied with blood vessels, which carry the absorbed food to every cell.
 
 Q. In our cells, the breakdown of pyruvate using oxygen takes place in the:
@@ -276,10 +276,10 @@ Q. Which plant hormone stops growth and causes the wilting of leaves?
 > Auxins, gibberellins and cytokinins help growth. Abscisic acid signals the plant to stop growing.
 
 Q. The leaves of the touch-me-not plant (Mimosa) fold up quickly when touched because:
-* their cells change shape by changing the amount of water in them
+* their cells lose water and change their shape
 - their muscle cells contract quickly
 - their nerve cells send a message to the root
-- new cells grow on one side of the leaf
+- new cells grow quickly on one side of the leaf
 > Plants have no nervous or muscular tissue. The movement does not depend on growth.
 
 Q. In a frightening situation, which hormone makes the heart beat faster and prepares the body for action?
@@ -407,14 +407,14 @@ Q. Banana, rose and jasmine plants are usually grown by vegetative propagation b
 * they have lost the ability to produce seeds
 - their seeds are too heavy to sow
 - they cannot grow in sunlight from seeds
-- their flowers are always eaten by birds
+- their flowers are always eaten by birds and insects
 > Plants raised in this way are also genetically similar to the parent and bear flowers and fruits earlier.
 
 Q. Small changes that occur while DNA is copied during reproduction are useful because they:
 * help the species to survive when conditions change
 - stop the organism from growing old
 - make all the offspring exactly alike
-- increase the number of cells in an organism
+- increase the number of cells in the body of an organism
 > Some individuals with useful variations survive when the environment changes sharply.
 
 Q. Pollen grains are produced in which part of a flower?
@@ -446,7 +446,7 @@ Q. Transfer of pollen from the anther of a flower to the stigma of a flower on a
 > Wind, water and animals carry the pollen in cross-pollination.
 
 Q. In human females, the egg is normally fertilised in the:
-* fallopian tube (oviduct)
+* fallopian tube
 - ovary
 - uterus
 - cervix
@@ -637,7 +637,7 @@ Q. Maize, wheat and grass have leaves with parallel veins, fibrous roots and one
 > Dicots such as gram and mango have net-like veins, a tap root and two cotyledons.
 
 Q. A lichen is a permanent partnership between:
-* a fungus and an alga (or blue-green alga)
+* a fungus and an alga
 - a bacterium and a virus
 - a moss and a fern
 - a fungus and an insect
@@ -661,9 +661,9 @@ Q. Which feature is found in birds but NOT in any other class of animals?
 
 Q. Which chemicals, once widely used in refrigerators and fire extinguishers, are mainly responsible for the thinning of the ozone layer?
 * Chlorofluorocarbons (CFCs)
+- Hydrogen carbonates of calcium
 - Carbohydrates
-- Carbonates
-- Nitrates
+- Nitrates and phosphates
 > In 1987 an agreement was reached under UNEP to freeze the production of CFCs at the level of 1986.
 
 Q. In the food chain grass → grasshopper → frog → snake, which organism is likely to have the highest concentration of a pesticide that does not break down?
@@ -689,14 +689,14 @@ Q. Which of the following groups has only biodegradable things?
 
 Q. What is the role of bacteria and fungi as decomposers in an ecosystem?
 * They break down dead matter and return nutrients to the soil
-- They prepare food for all the animals by photosynthesis
+- They prepare food for all the animals by the process of photosynthesis
 - They eat only the living plants of the ecosystem
 - They stop the growth of all green plants
 > Without decomposers, dead plants and animals would pile up and nutrients would not be recycled.
 
 Q. Farmers grow peas, beans and other legumes between two crops because bacteria in the roots of these plants:
 * fix nitrogen of the air and make the soil richer
-- remove all the nitrogen from the soil
+- remove all the nitrogen and the water from the soil
 - kill the weeds of the next crop
 - turn the soil strongly acidic
 > Rhizobium bacteria live in the root nodules of legumes.
@@ -710,7 +710,7 @@ Q. Which of the following gases does NOT trap heat in the atmosphere as a greenh
 
 Q. The temperature on the Moon changes from about −190 °C to 110 °C, although the Moon is about as far from the Sun as the Earth is. The reason is that the Moon:
 * has no atmosphere to control the temperature
-- gives out its own heat during the day
+- gives out a large amount of its own heat by day
 - has large oceans that heat up quickly
 - moves closer to the Sun every day
 > The atmosphere of the Earth works like a blanket. It stops a sudden rise in temperature by day and slows the loss of heat at night.
@@ -719,11 +719,11 @@ Q. Acid rain is caused mainly by which gases released when fossil fuels are burn
 * Oxides of sulphur and nitrogen
 - Oxygen and ozone
 - Hydrogen and helium
-- Carbon monoxide and methane
+- Carbon monoxide and water vapour
 > They dissolve in rain water and form sulphuric acid and nitric acid.
 
 Q. In coastal areas, the wind blows from the sea to the land during the day because:
-* the land heats up faster than the sea, and the air over it rises
+* the land heats up faster than the sea
 - the sea heats up faster than the land
 - the land and the sea heat up at the same rate
 - the air over the sea is always hotter
@@ -738,21 +738,21 @@ Q. Which of the following is an abiotic component of a pond ecosystem?
 
 Q. Food chains usually have only three or four steps because:
 * a large part of the energy is lost at each step
-- there are not enough plants on the Earth
+- there are not enough green plants on land and in water
 - animals do not like to eat other animals
 - energy increases at each step
 > Only about 10% of the energy goes to the next level, so very little is left after the fourth level.
 
 Q. In the upper atmosphere, ozone is formed when:
-* ultraviolet rays split oxygen molecules, and the free atoms join with O₂
+* atoms of oxygen join with oxygen molecules
 - carbon dioxide reacts with water vapour
-- nitrogen combines with hydrogen
-- infrared rays split water molecules
-> O₂ → O + O, and then O + O₂ → O₃.
+- nitrogen combines with hydrogen under pressure
+- infrared rays split the molecules of water
+> Ultraviolet rays of high energy split some oxygen molecules: O₂ → O + O. Then O + O₂ → O₃.
 
 Q. Which of these is an advantage of storing rain water as ground water?
-* It does not evaporate and does not become a breeding place for mosquitoes
-- It evaporates quickly and cools the air around it
+* It does not evaporate and does not breed mosquitoes
+- It evaporates quickly and cools the air around the wells
 - It increases the salt content of the sea
 - It turns the soil hard and dry
 > It also recharges wells and gives moisture to plants over a large area.
@@ -773,7 +773,7 @@ Q. Lichens disappear from the trees of a city where the air has a high level of:
 
 Q. Water vapour in the air condenses to form tiny droplets easily when the air contains:
 * dust and other fine particles
-- more nitrogen than usual
+- more nitrogen than the usual amount
 - no particles at all
 - only warm and dry gases
 > The particles act as a nucleus around which the droplets form. Many droplets together make a cloud.
@@ -782,5 +782,5 @@ Q. Fertilisers washed from fields into a lake first cause a rapid growth of alga
 * decomposition of the algae uses up the dissolved oxygen
 - the algae turn the water into ice
 - the water becomes too clean for the fish
-- the dead algae increase the oxygen of the water
+- the dead algae increase the amount of oxygen in the water
 > Bacteria that break down the dead algae use the oxygen dissolved in the water, so the fish cannot breathe.

@@ -207,17 +207,21 @@ export function math(tex, block = false) {
 // ![width](picture) puts a small picture inside a line, for papers that print a formula as a picture
 const PIC = /!\[(\d{1,3})\]\((data:image\/(?:png|webp|svg\+xml);base64,[A-Za-z0-9+/=]+|content\/img\/[\w./-]+)\)/g;
 // Text with $formula$, $$centred formula$$, **bold**, [u]underlined[/u] and line breaks. Everything else is escaped.
-export function rich(text) {
-  const parts = String(text ?? '').replace(/\r\n?/g, '\n').replace(/\\\$/g, '\uE000').split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);
+function inline(text) {
+  const parts = text.replace(/\\\$/g, '\uE000').split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);
   return parts.map((p, i) => {
     if (i % 2) return p.startsWith('$$') ? math(p.slice(2, -2), true) : math(p.slice(1, -1));
     return esc(p).replace(PIC, (_, w, src) => `<img class="inl" src="${src}" width="${w}" alt="Part of the question, shown as a picture">`).replace(/\[u\]([\s\S]+?)\[\/u\]/g, '<u>$1</u>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
   }).join('').replace(/\uE000/g, '$');
 }
+// Two or more lines like |12|15|18| make a small table. A cell in **bold** is a heading.
+const TABLE = /\n*((?:^\|[^\n]+\|(?:\n|$)){2,})\n*/gm;
+const table = t => `<span class="qtab"><table>${t.trim().split('\n').map(r => `<tr>${r.slice(1, -1).split('|').map(c => /^\*\*[^*]+\*\*$/.test(c) ? `<th>${inline(c.slice(2, -2))}</th>` : `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table></span>`;
+export const rich = text => String(text ?? '').replace(/\r\n?/g, '\n').split(TABLE).map((p, i) => i % 2 ? table(p) : inline(p)).join('');
 
 // Plain text version, for search, sharing and lists
 export function plain(text) {
-  return String(text ?? '').replace(PIC, ' (picture) ').replace(/\[\/?u\]/g, '').replace(/\\\$/g, '\uE000').replace(/\$\$?([^$]+?)\$\$?/g, (_, t) => {
+  return String(text ?? '').replace(TABLE, (_, t) => ` ${t.trim().split('\n').map(r => r.slice(1, -1).split('|').join(', ')).join('; ')} `).replace(PIC, ' (picture) ').replace(/\[\/?u\]/g, '').replace(/\\\$/g, '\uE000').replace(/\$\$?([^$]+?)\$\$?/g, (_, t) => {
     const m = /aria-label="([^"]*)"/.exec(math(t));
     return m ? m[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'") : t;
   }).replace(/\*\*/g, '').replace(/\uE000/g, '$').replace(/\s+/g, ' ').trim();

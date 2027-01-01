@@ -840,7 +840,7 @@ def two_amounts(r, v):
     fmt = (lambda x: num(x, 2) + '%') if exact else (lambda x: dec(x) + '%')
     return Q(f'A sum of money lent at simple interest amounts to {rs(A)} in {n1} years and to {rs(B)} in {n2} years. What is the rate of interest per annum{"" if exact else " (rounded off to two decimal places)"}?', fmt(R),
              wrong(r, R, [Fr(100 * I, A), R + 1, R - 1, R * 2], [2, 3], fmt=fmt),
-             f'Interest for {n2-n1} year{"s" if n2-n1 > 1 else ""} = {rs(B)} − {rs(A)} = {rs(B-A)}, so the interest for 1 year is {rs(I)}. Principal = {rs(A)} − {n1} × {rs(I)} = {rs(P)}. Rate = {m(over(I, P))} × 100 = {fmt(R)}.')
+             f'Interest for {n2-n1} year{"s" if n2-n1 > 1 else ""} = {rs(B)} − {rs(A)} = {rs(B-A)}{f", so the interest for 1 year is {rs(I)}" if n2 - n1 > 1 else ""}. Principal = {rs(A)} − {n1} × {rs(I)} = {rs(P)}. Rate = {m(over(I, P))} × 100 = {fmt(R)}.')
 
 
 @writer(INT)

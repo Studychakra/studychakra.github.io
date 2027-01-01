@@ -255,9 +255,10 @@ def ages_ratio(r, v):
     p, q = names(r, 2)
     kind = v % 3
     ans, ask = [(x, f'What is the present age of {p}?'), (x - y, 'What is the difference between their present ages?'), (x + y, 'What is the sum of their present ages?')][kind]
+    A, B = [('' if n == 1 else str(n)) + 'k' for n in (a, b)]
     return Q(f'{ago} years ago, the ages of {p} and {q} were in the ratio {a} : {b}. {later} years from now, the ratio of their ages will be {c} : {d}. {ask}', f'{ans} years',
              wrong(r, ans, [[y, x - ago, x + later], [k + 1, a * k - b * k + 2], [x + y - 2 * ago, x + y + 2 * later]][kind], [1, 2, 4], fmt=lambda z: num(z) + ' years'),
-             f'Let their ages {ago} years ago be {a}k and {b}k. After {ago} + {later} = {ago+later} years, ({a}k + {ago+later}) : ({b}k + {ago+later}) = {c} : {d}. This gives k = {k}. The present ages are {a*k} + {ago} = {x} years and {b*k} + {ago} = {y} years' + ['.', f', and the difference is {x-y} years.', f', and the sum is {x+y} years.'][kind])
+             f'Let their ages {ago} years ago be {A} and {B}. After {ago} + {later} = {ago+later} years, ({A} + {ago+later}) : ({B} + {ago+later}) = {c} : {d}. This gives k = {k}. The present ages are {a*k} + {ago} = {x} years and {b*k} + {ago} = {y} years' + ['.', f', and the difference is {x-y} years.', f', and the sum is {x+y} years.'][kind])
 
 
 @writer(AVG)
@@ -495,7 +496,7 @@ def parts_of_way(r, v):
     P, Q_, R, a, b, c, f = find(r, t)
     return Q(f'A bus covers {fr(P)} of its route at {a} km/h, {fr(Q_)} of it at {b} km/h and the rest at {c} km/h. What is its average speed for the whole route? (Round off to two decimal places.)', f'{dec(f)} km/h',
              wrong(r, f, [P * a + Q_ * b + R * c, Fr(a + b + c, 3), f + 1, f - Fr(3, 2)], [2, 3], fmt=lambda z: dec(z) + ' km/h'),
-             f'The rest is {fr(R)}. For a route of 1 km, time = {m(over(frac(P), a))} + {m(over(frac(Q_), b))} + {m(over(frac(R), c))} = {fr(1/f)} hour. Average speed = {fr(f)} = {dec(f)} km/h.')
+             f'The rest is {fr(R)}. For a route of 1 km, time = {m(over(frac(P), a))} + {m(over(frac(Q_), b))} + {m(over(frac(R), c))} = {fr(1/f)} hour. Average speed = {fr(f) + " = " if f.denominator > 1 else ""}{dec(f)} km/h.')
 
 
 @writer(SPD)
@@ -723,7 +724,7 @@ def three_unknown_value(r, v):
     def t(r):
         M_ = [[r.choice([1, 2, 3, 4, 5, -1, -2, -3]) for _ in range(3)] for _ in range(3)]
         s = [r.choice([-3, -2, -1, 1, 2, 3, 4, 5]) for _ in range(3)]
-        if det3(M_) == 0 or len(set(s)) < 3 or s[2] in (1,):
+        if det3(M_) == 0 or len(set(s)) < 3 or s[2] in (1,) or any(len(set(map(abs, row))) == 1 and abs(row[0]) > 1 for row in M_):
             return None
         return M_, s
     M_, s = find(r, t)

@@ -149,7 +149,7 @@ Q. How is magnesium chloride (MgCl₂) formed from its atoms?
 
 Q. Most covalent compounds are poor conductors of electricity because they:
 * have no free electrons or ions to carry the charge
-- are always found in the gaseous state
+- are always found in the liquid or the gaseous state
 - have very high melting points
 - are made of metals only
 > The electrons are shared between atoms, so no charged particles are formed.
@@ -172,7 +172,7 @@ Q. Helium, neon and argon are chemically almost inactive because:
 * their outermost shells are completely filled
 - they have no electrons in their atoms
 - they are lighter than all other gases
-- they have only one shell in their atoms
+- they have only one shell in each of their atoms
 > Atoms with a full outermost shell do not need to gain, lose or share electrons.
 
 Q. The atomic number of an element is 12. In the modern periodic table it is placed in:
@@ -333,7 +333,7 @@ Q. Rutherford chose gold for his scattering experiment because gold:
 * can be beaten into an extremely thin sheet
 - does not conduct electricity
 - is the lightest of all metals
-- gives out alpha particles on its own
+- gives out alpha particles on its own when heated
 > He wanted a layer only about 1,000 atoms thick. Gold is the most malleable metal.
 
 Q. In a molecule of oxygen (O₂), the two atoms share:
@@ -397,7 +397,7 @@ Q. A separating funnel is used to separate a mixture of:
 Q. Which of the following is a pure substance?
 * Distilled water
 - Brass
-- Air
+- Soda water
 - Milk
 > Distilled water is a compound with a fixed composition. Brass, air and milk are mixtures.
 
@@ -419,7 +419,7 @@ Q. Quicklime reacts vigorously with water to form slaked lime and a lot of heat.
 
 Q. Why is a magnesium ribbon rubbed with sandpaper before it is burnt in air?
 * To remove the layer of magnesium oxide from its surface
-- To make the ribbon thinner so that it weighs less
+- To make the ribbon thinner so that it weighs less than before
 - To add a little carbon to its surface
 - To melt the ribbon before burning
 > Magnesium reacts slowly with oxygen of the air. The oxide layer stops it from burning easily.
@@ -533,12 +533,12 @@ Q. Dry hydrogen chloride gas does not change the colour of dry blue litmus paper
 * H⁺ ions are formed only in the presence of water
 - hydrogen chloride gas is a base
 - litmus works only at high temperatures
-- hydrogen chloride gas is too heavy
+- hydrogen chloride gas is too heavy to reach the litmus paper
 > The acidic nature shows only when HCl dissolves in water: HCl + H₂O → H₃O⁺ + Cl⁻.
 
 Q. Respiration is considered an exothermic process because:
 * glucose combines with oxygen in the cells and energy is released
-- heat is absorbed from the surroundings in the lungs
+- heat is absorbed from the surroundings by the cells of the lungs
 - carbon dioxide and water combine to form glucose
 - oxygen is given out during the process
 > C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy.
@@ -561,7 +561,7 @@ Q. Curd and other sour foods should not be stored in copper or brass vessels bec
 * the acids in them react with the metal and form harmful compounds
 - the metal makes the food freeze quickly
 - the metal absorbs all the water of the food
-- the food turns into a strong base in these vessels
+- the food turns into a strong base when it is kept in these vessels
 > Curd contains lactic acid, which reacts with copper and its alloys.
 
 Q. Silver bromide is used in black and white photography because light:
@@ -574,15 +574,15 @@ Q. Silver bromide is used in black and white photography because light:
 Q. The pH of fresh milk is about 6. When the milk changes into curd, its pH:
 * falls, because lactic acid is formed
 - rises, because a base is formed
-- does not change at all
+- stays the same, because milk is neutral
 - becomes exactly 7
 > Bacteria change the sugar of milk into lactic acid, so the pH becomes lower than 6.
 
 Q. Which of these reactions absorbs heat?
-* Breaking up of calcium carbonate into quicklime and carbon dioxide
+* Decomposition of calcium carbonate
 - Burning of natural gas in air
 - Mixing of quicklime with water
-- Reaction of an acid with a base
+- Neutralisation of an acid by a base
 > Decomposition of limestone needs continuous heating, so it is endothermic. The other three give out heat.
 
 Q. Five solutions A, B, C, D and E have pH 4, 1, 11, 7 and 9. Which of them is neutral and which is strongly alkaline?
@@ -796,7 +796,7 @@ Q. Graphite is soft and slippery because:
 * its layers of carbon atoms can slide over one another
 - its atoms are joined by ionic bonds
 - it contains water between its atoms
-- each of its atoms is joined to four others
+- each of its carbon atoms is joined to four other carbon atoms
 > In graphite each carbon atom is joined to three others in a flat layer, and the layers are held only by weak forces.
 
 Q. Ethanol meant for industrial use is made unfit for drinking by adding a poisonous substance such as:
