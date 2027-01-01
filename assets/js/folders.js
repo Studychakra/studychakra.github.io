@@ -3,7 +3,7 @@
 import { $, $$, inGroup, catalog, url, icon, esc, plural, testItem, hay, isNew, failed, store, lockBox, typingCard, typingFor } from './core.js';
 
 const app = $('#app'), TONES = ['blue', 'red', 'leaf', 'plum', 'teal'], KEYS = ['q', 's', 'g', 't', 'c', 'k', 'sort', 'fresh', 'all'], blank = Object.fromEntries(KEYS.map(k => [k, '']));
-const FIRST = ['Full mocks', 'Previous-year papers'], MONTHS = 'January February March April May June July August September October November December'.split(' ');
+const EXPECTED = 'Expected questions', FIRST = ['Full mocks', 'Previous-year papers'], MONTHS = 'January February March April May June July August September October November December'.split(' ');
 const read = () => { const p = new URLSearchParams(location.search), o = Object.fromEntries(KEYS.map(k => [k, p.get(k) || ''])); if (o.g.includes('/')) [o.s, o.g] = o.g.split('/'); return o; };
 let F = read(), c, limit = 24, before = null;
 
@@ -44,8 +44,9 @@ function inFolder() {
     if (typing >= 0) out.splice(Math.min(typing, out.length), 0, typingFolder);
     const rest = T.filter(x => !S.groups.some(q => inGroup(x, s, q.id))); body = folders(out) + (rest.length ? items(rest) : '');
   } else if (!t && !ch) {
+    const hard = T.filter(x => x.topic === EXPECTED), all = T; T = T.filter(x => x.topic !== EXPECTED);      // the expected questions always have a folder of their own, at the top
     const m = [...split(T, x => x.topic || '')].sort((a, b) => topicOrder(a[0]) - topicOrder(b[0]) || a[0].localeCompare(b[0]));
-    body = (G.links?.some(l => /^typing\//.test(l.url)) ? typingCard() : '') + (m.length < 2 ? chapters(T) : T.length <= 12 || m.some(x => !x[0]) ? m.map(([k, l]) => `<h3 class="folds-h">${esc(k || 'Other tests')}</h3>${items(l.sort(byTitle))}`).join('') : folders(m.map(([k, l], i) => folder(k, { ...at, t: k }, l, TONES[i % 5], tried))));
+    body = (G.links?.some(l => /^typing\//.test(l.url)) ? typingCard() : '') + (hard.length ? folders([folder(EXPECTED, { ...at, t: EXPECTED }, hard, 'red', tried, 'Hard level, the whole subject')]) + (T.length && m.length < 2 ? '<h3 class="folds-h">More tests</h3>' : '') : '') + (m.length < 2 ? chapters(T) : T.length <= 12 || m.some(x => !x[0]) ? m.map(([k, l]) => `<h3 class="folds-h">${esc(k || 'Other tests')}</h3>${items(l.sort(byTitle))}`).join('') : folders(m.map(([k, l], i) => folder(k, { ...at, t: k }, l, TONES[i % 5], tried)))); T = all;
   } else body = ch ? items(T.sort(byTitle)) : chapters(T);
   const n = T.filter(x => tried.has(x.id)).length, last = path.at(-1)[0];
   $('#view').innerHTML = (S ? `<nav class="crumbs" aria-label="Folders">${path.slice(0, -1).map(([n, o]) => `<a data-in href="${href(o)}">${esc(n)}</a>`).join(icon('chev'))}</nav><div class="folds-top"><h2 tabindex="-1">${esc(last)}</h2><p id="n" role="status">${plural(T.length, 'test')}${n ? `, ${n} done` : ''}</p></div>` : `<p class="sr" id="n" role="status">${plural(T.length, 'test')}</p>`) + (T.length ? body : '<div class="empty"><b>This folder is empty</b>New tests will appear here as soon as they are added.</div>');

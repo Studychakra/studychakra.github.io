@@ -2,15 +2,18 @@
 
 Last update: 1 January 2027
 
-Nothing is unfinished. Last work, approved by the owner for the website (`main`):
-- All 840 questions of the 7 new tests checked; 9 doubtful Odia questions in `opsc-aso-mock-7-paper-3` changed.
-- New test `industrial-practice-1`: 50 industrial engineering questions.
-- Five new English tests `odisha-english-*-1`, 50 questions each, open to everyone (the owner does not want them locked), in the English folders of the Odisha exams.
-- The owner changed the password of the Owner desk (1 January 2027). It is known only to the owner.
+## Asked
+Heat Transfer tests for AE and JE exams, at the level of previous-year questions and below GATE level, and a separate folder of hard "expected" questions that cover the whole topic.
 
-## Ideas offered, not asked for yet
-- More tests for topics with few questions: Heat Transfer, IC Engines, Refrigeration, Metrology, Power Plant.
-- Typing test marks in the Analysis tab.
+## Done on the work branch, not live yet
+- `heat-transfer-practice-1`: 50 questions.
+- `heat-expected-1` to `heat-expected-4`: 25 hard questions each (conduction and insulation; fins, transient, convection and boiling; heat exchangers; radiation).
+- In the mock tests, the topic "Expected questions" of any subject gets a folder of its own at the top (`assets/js/folders.js`). To make one for another subject, give its tests the topic "Expected questions" and add that topic to the group in `content/catalog.json`.
+- Every numerical answer was worked out again by a script, and the questions were compared with the old tests.
 
 ## Next step
-- None. Ask the owner what to do next.
+- Ask the owner before going live (`main`).
+- Then offer the same pair (practice set and expected questions) for the next subject with few questions: IC Engines, Refrigeration, Metrology, Power Plant.
+
+## Live already (1 January 2027)
+- 840 questions checked, `industrial-practice-1`, five open English tests, new password of the Owner desk.
