@@ -220,7 +220,7 @@ async function noteField(c) {
 const LISTS = ['home', 'tests', 'section', 'library', 'practice'];
 function paintField(c) {
   const p = store.state().prefs; $$('a[href="formulas.html"]').forEach(a => { (a.closest('li') || a).hidden = !!(p.field && p.noForms); });
-  if (!p.field || !me() || !LISTS.includes(document.body.dataset.page)) return;
+  if (!p.field || !p.as && p.field !== 'all' || !me() || !LISTS.includes(document.body.dataset.page)) return;
   let el = $('.mine'); if (!el) { el = document.createElement('div'); el.className = 'mine'; $('.top')?.after(el); }
   el.dataset.tone = p.tone || 'blue'; el.innerHTML = `<div class="wrap"><span>${p.as ? `Showing <b>${esc(p.as)}</b>` : 'Showing <b>all exams</b>'}</span><button type="button" class="linkish">Change<span class="sr"> your exam</span></button></div>`;
   $('button', el).onclick = () => catalog().then(x => chooseField(x), () => toast('This needs the internet. Check your connection.'));
