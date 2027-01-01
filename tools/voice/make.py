@@ -27,7 +27,7 @@ LONG = {'in': [(0, .92), (0, .84), (1, .9), (1, .82), (0, .92, *AND), (1, .9, *A
 SHORT = {'in': [(1, .8, *IN_A_ROW), (1, .85, 'lˈɪsən. '), (1, .85), (2, .8, *IN_A_ROW), (1, .7, *IN_A_ROW), (2, .85)], 'gb': [(1, .88), (1, .85, 'lˈɪsən. '), (1, .8, *IN_A_ROW), (2, .85), (1, .75), (1, .85, *AND), (1, .9, *IN_A_ROW)], 'us': [(2, .88), (2, .85, 'lˈɪsən. '), (2, .8, *IN_A_ROW), (1, .85), (2, .75), (2, .85, *AND)]}
 # { voice: { text: number of the way } } for the texts that need another way than the first
 WAYS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ways.json')))
-spoken_by_man = lambda pack: pack == 'site' or pack.startswith('talk-')
+spoken_by_man = lambda pack: pack == 'site' or pack.startswith(('talk-', 'free'))
 
 
 def mark(text):
