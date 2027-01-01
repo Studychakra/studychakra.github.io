@@ -3,8 +3,9 @@ import { $, $$, params, url, icon, catalog, esc, store, shuffle } from './core.j
 import { hasKey } from './lock.js';
 import { say, hush, stop, canSay, canHear, chime } from './english-say.js';
 import { hearOn } from './english-mic.js';
+import { prepare } from './english-voice.js';
 import * as C from './english-core.js';
-import { e, main, lang, T, N, mean, ic, mark, lamp, star, stars, save, addStar, pickOne, langSwitch, wireLang, speakOn, tier, ROOF, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
+import { e, main, lang, T, N, mean, ic, mark, lamp, star, stars, save, addStar, pickOne, langSwitch, wireLang, speakOn, tier, ROOF, frame, page, go, left, progress, live, round, confetti, voiceBox } from './english-ui.js';
 
 const li = C.LANGS[lang], files = {}, LAMPS = l => l.reduce((n, v) => n + v.lessons.length, 0);
 const get = f => files[f] ||= fetch(`content/english/${f}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(x => { delete files[f]; throw x; });
@@ -37,7 +38,7 @@ ${b ? `<li><a href="${url('read.html', { id: b.id })}"><span class="en-no">${ico
   };
   const tool = (k, i, name, text) => `<a href="${url('english.html', { do: k })}"><span class="num">${ic(i)}</span><span><b>${name}</b><small>${text}</small></span></a>`;
   main.innerHTML = `<section class="en-hero"><div class="wrap"><div class="en-intro"><h1>${T.title}</h1><p>${T.lead}</p>${langSwitch()}${button}<p class="en-count">${lamp(app.lit ? 'lit' : '')}<span>${app.lit === total && done ? T.allDone : T.lamps(app.lit, total)}</span></p></div>${temple(next)}</div></section>
-<div class="wrap en-home">${owner ? `<p class="hint">${T.owner}</p>` : ''}<section class="en-tools"><h2>${T.tools}</h2><a class="en-callcard" href="${url('english.html', { do: 'talk' })}"><span class="en-ring">${ic('phone')}</span><span><b>${T.talk}</b><small>${T.talkP}</small></span></a><div class="todo" data-tone="teal">${tool('tense', 'clock', T.tense, T.tenseP)}${tool('check', 'pen', T.mine, T.mineP)}${tool('revise', 'again', T.rev, T.revP)}</div></section>
+<div class="wrap en-home">${owner ? `<p class="hint">${T.owner}</p>` : ''}<section class="en-tools"><h2>${T.tools}</h2><a class="en-callcard" href="${url('english.html', { do: 'talk' })}"><span class="en-ring">${ic('phone')}</span><span><b>${T.talk}</b><small>${T.talkP}</small></span></a><div class="todo" data-tone="teal">${tool('tense', 'clock', T.tense, T.tenseP)}${tool('check', 'pen', T.mine, T.mineP)}${tool('revise', 'again', T.rev, T.revP)}</div>${voiceBox()}</section>
 <section class="en-levels"><h2>${T.levels}</h2><p class="mute">${T.levelsP}</p>${all.map(level).join('')}</section></div>`;
   wireLang();
   const show = n => { const d = $(`#level-${n}`); if (d) { d.open = true; d.scrollIntoView(); } };
@@ -51,7 +52,7 @@ async function lesson(id) {
   const v = app.index.levels.find(x => x.lessons.some(l => l.id === id)); if (!v) { page({ title: T.notHere }); $('#st').innerHTML = `<a class="btn" href="english.html">${T.course}</a>`; return; }
   if (!C.levelOpen(e, v.n, app.owner)) return shutPage(v);
   const L = (await get(`level-${v.n}`)).lessons.find(x => x.id === id), no = v.lessons.findIndex(l => l.id === id) + 1, where = `english|level-${v.n}|${L.en}`, STEP = [learn, play, asking, speaking];
-  const title = esc(mean(L.or, L.hi)); document.title = `${L.en} | English from zero | Study Chakra`;
+  prepare(id); const title = esc(mean(L.or, L.hi)); document.title = `${L.en} | English from zero | Study Chakra`;
   const open = k => {
     history.replaceState(null, '', `${location.pathname}${location.search}#${k + 1}`);
     frame({ title, sub: `Level ${v.n}, ${T.lesson(no)}`, tone: v.tone, langs: k === 0, steps: `<nav class="en-steps wrap" aria-label="${title}">${T.steps.map((s, i) => `<button type="button"${i === k ? ' aria-current="step"' : ''} data-k="${i}">${i && C.has(e, id, C_STEP[i]) ? star(true) : `<i>${N(i + 1)}</i>`}<span>${s}</span></button>`).join('')}</nav>` });
@@ -60,8 +61,8 @@ async function lesson(id) {
   };
 
   // 1. Learn: read, listen, see the usual mistakes
-  const tap = s => /^[A-Za-z][A-Za-z0-9 ,’'.?!-]*$/.test(s) && !/\b(V[1-4]|Level)\b/.test(s) ? `<button type="button" class="tap" data-say="${esc(s)}" lang="en">${esc(s)}</button>` : mark(s);
-  const table = t => `<div class="tw"><table class="tb en-tb${t.h.length > 4 ? ' w5' : ''}"><thead><tr>${t.h.map(h => `<th>${mark(C.cell(h, lang))}</th>`).join('')}</tr></thead><tbody>${t.r.map(r => `<tr>${r.map(x => `<td>${Array.isArray(x) ? mark(x[li]) : tap(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const tap = (s, as = s) => /^[A-Za-z][A-Za-z0-9 ,’'.?!-]*$/.test(s) && !/\b(V[1-4]|Level)\b/.test(s) ? `<button type="button" class="tap" data-say="${esc(as)}" lang="en">${esc(s)}</button>` : mark(s);
+  const table = t => `<div class="tw"><table class="tb en-tb${t.h.length > 4 ? ' w5' : ''}"><thead><tr>${t.h.map(h => `<th>${mark(C.cell(h, lang))}</th>`).join('')}</tr></thead><tbody>${t.r.map(r => `<tr>${r.map((x, i) => `<td>${Array.isArray(x) ? mark(x[li]) : tap(x, x === 'read' && i > 1 && r[0] === x ? 'red' : x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   const word = w => `<li><button type="button" data-say="${esc(w[0])}"><b lang="en">${esc(w[0])}</b><small>${esc(w[1 + li])}</small>${w[3] ? `<span lang="en">${{ syn: '= ', ant: '× ' }[L.k] || ''}${L.k === 'spell' ? `<s>${esc(w[3])}</s>` : esc(w[3])}</span>` : ''}${canSay ? ic('say') : ''}</button></li>`;
   function learn() {
     const list = [...L.e.map(x => x[0]), ...L.w.map(w => w[0])], head = (t, all) => `<div class="en-h"><h2>${t}</h2>${all && canSay ? `<button type="button" class="btn line sm" data-all>${ic('play')}<span>${T.all}</span></button>` : ''}</div>${all && canSay ? `<p class="hint">${T.tapS}</p>` : ''}`;

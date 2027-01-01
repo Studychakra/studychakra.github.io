@@ -1,10 +1,10 @@
 // The practice tools of the English course: tense machine, "My sentence", revision and the certificate of a level.
 import { $, $$, url, icon, esc, store, shuffle, share, toast, fmtDate } from './core.js';
-import { say, canSay, canHear, chime } from './english-say.js';
+import { canSay, canHear, chime } from './english-say.js';
 import { hearOn } from './english-mic.js';
 import * as C from './english-core.js';
 import { me } from './account.js';
-import { e, lang, T, mean, ic, mark, star, save, tier, ROOF, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
+import { e, lang, T, mean, ic, mark, star, save, tier, ROOF, frame, page, go, left, progress, live, round, confetti, voiceBox } from './english-ui.js';
 
 const li = C.LANGS[lang], any = n => Math.floor(Math.random() * n);
 
@@ -54,28 +54,36 @@ export async function tense(app) {
 // ---------- my sentence ----------
 const nice = t => t[0].toUpperCase() + t.slice(1), flat = s => s.toLowerCase().replace(/’/g, "'").replace(/[.?!,]/g, '').replace(/\s+/g, ' ').trim();
 export async function check(app) {
-  const [K, M] = await Promise.all([import('./english-check.js'), import('./english-tense.js')]); let dict = { s: {}, w: {} }; app.get('words').then(d => { dict = d; }).catch(() => { });
-  document.title = 'My sentence | English from zero | Study Chakra'; page({ title: T.mine, lead: T.mineLead, tone: 'red' });
-  const TRY = shuffle(['He go to school.', 'I am agree with you.', 'She did not went there.', 'What you are doing?', 'I am working here since two years.', 'One of my friend is a doctor.', 'He can speaks English.', 'we discussed about the matter']).slice(0, 3), gt = (from, to, text) => url('https://translate.google.com/', { sl: from, tl: to, text, op: 'translate' });
-  $('#st').innerHTML = `<form class="en-form"><label class="field"><span>${T.box}</span><textarea lang="en" rows="2" maxlength="300" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea></label><div class="row"><button class="btn">${T.check}</button>${canHear ? `<button type="button" class="btn line" id="mic">${ic('mic')}<span>${T.mic}</span></button>` : ''}</div><p class="en-try"><span>${T.tryOne}</span>${TRY.map(t => `<button type="button" class="tap" lang="en">${esc(t)}</button>`).join('')}</p></form><div id="res" role="status"></div>
-<p class="en-gt"><a href="${esc(gt(lang, 'en', ''))}" target="_blank" rel="noopener">${T.gt2}</a><small>${T.gt2P}</small></p>`;
+  const [K, M, A] = await Promise.all([import('./english-check.js'), import('./english-tense.js'), import('./english-any.js')]); let dict = { s: {}, w: {} }; app.get('words').then(d => { dict = d; }).catch(() => { });
+  document.title = 'My sentence | English from zero | Study Chakra'; page({ title: T.mine, lead: T.mineLead });
+  const own = { or: ['ମୁଁ କାଲି ପୁରୀ ଯିବି', 'ମୋତେ ପାଣି ଦରକାର', 'ତୁମେ କ’ଣ କରୁଛ?', 'ଆଜି ବହୁତ ଗରମ ହେଉଛି'], hi: ['मैं कल बाज़ार गया था', 'मुझे अंग्रेज़ी सीखनी है', 'तुम क्या कर रहे हो?', 'mujhe bhook lagi hai'] }[lang], slips = ['He go to school.', 'I am agree with you.', 'She did not went there.', 'What you are doing?', 'I am working here since two years.', 'One of my friend is a doctor.', 'He can speaks English.', 'we discussed about the matter'];
+  const TRY = [...shuffle(own).slice(0, 2), ...shuffle(slips).slice(0, 1)], gt = (from, to, text) => url('https://translate.google.com/', { sl: from, tl: to, text, op: 'translate' });
+  $('#st').innerHTML = `<form class="en-form"><label class="field"><span>${T.box}</span><textarea rows="2" maxlength="300" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea></label><div class="row"><button class="btn">${T.any.go}</button>${canHear ? `<button type="button" class="btn line" id="mic">${ic('mic')}<span>${T.mic}</span></button>` : ''}</div>${A.speakBox(lang)}<p class="en-try"><span>${T.tryOne}</span>${TRY.map(t => `<button type="button" class="tap"${/^[ -~]+$/.test(t) ? ' lang="en"' : ''}>${esc(t)}</button>`).join('')}</p></form><div id="res" role="status"></div>${voiceBox()}`;
   const box = $('textarea'), base = w => [w, w.replace(/ies$/, 'y'), w.replace(/es$/, ''), w.replace(/s$/, ''), w.replace(/ied$/, 'y'), w.replace(/ed$/, ''), w.replace(/d$/, ''), w.replace(/ing$/, ''), w.replace(/ing$/, 'e'), w.replace(/ly$/, '')].find(x => dict.w[x]);
   let made; const machine = t => { if (!made) { made = {}; M.SUBJECTS.forEach((_, i) => M.VERBS.forEach((_, v) => M.TIMES.forEach(t => [0, 1, 2, 3].forEach(a => ['+', '-', '?'].forEach(k => [true, false].forEach(b => { const x = M.make(i, v, t, a, k, b); made[flat(x.en)] ||= [x.or, x.hi]; })))))); } return made[t]; };
-  const meaning = s => {
-    const whole = dict.s[flat(s)] || machine(flat(s)); if (whole) return `<h3>${T.mean}</h3><p class="en-mean">${esc(whole[li])}</p>`;
-    const list = [...new Set(flat(s).split(' '))].filter(w => !/^(a|an|the|is|am|are|was|were|be|been|do|does|did|not|to|of)$/.test(w)).map(w => [w, dict.w[base(w)]?.[li]]).filter(x => x[1]).slice(0, 12);
+  // "from": the Hindi of a translation. Then only the words are shown whose meaning is in it, because a word like "leave" has several.
+  const meaning = (s, from = '') => {
+    const whole = !from && (dict.s[flat(s)] || machine(flat(s))), in2 = from.split(/[\s।?!,.]+/).filter(Boolean), same = m => !from || m[1].split(/[\s,()/]+/).some(a => a.length > 1 && in2.some(b => b.slice(0, 2) === a.slice(0, 2))); if (whole) return `<h3>${T.mean}</h3><p class="en-mean">${esc(whole[li])}</p>`;
+    const list = [...new Set(flat(s).split(' '))].filter(w => !/^(a|an|the|is|am|are|was|were|be|been|do|does|did|not|to|of)$/.test(w)).map(w => [w, dict.w[base(w)]]).filter(x => x[1] && same(x[1])).map(([w, m]) => [w === 'i' ? 'I' : w, m[li]]).slice(0, 12);
     return list.length ? `<h3>${T.wordsIn}</h3><p class="en-gloss">${list.map(([w, m]) => `<span><b lang="en">${esc(w)}</b> ${esc(m)}</span>`).join('')}</p>` : '';
   };
   const show = (text, typed) => {
-    const r = K.check(text, typed); if (!r.fixed) return box.focus(); const n = r.found.length; chime(n ? 'wrong' : 'right'); store.recordAnswer({ correct: !n }); save();
-    $('#res').innerHTML = `<section class="en-res${n ? '' : ' fine'}"><h2>${n ? T.bad(n) : `${ic('ok')}${T.none}`}</h2>${n ? `<ul class="en-mis">${r.found.map(f => `<li><p class="no">${icon('x')}<span lang="en">${esc(f.from)}</span></p><p class="yes">${ic('ok')}<span lang="en">${esc(f.to)}</span></p><small>${mark(mean(f.or, f.hi))}</small></li>`).join('')}</ul><h3>${T.fixed}</h3>` : ''}<button type="button" class="en-fixed" data-say="${esc(r.fixed)}"><span lang="en">${esc(r.fixed)}</span>${canSay ? ic('say') : ''}</button>${meaning(r.fixed)}<p><a href="${esc(gt('en', lang, r.fixed))}" target="_blank" rel="noopener">${T.gt}</a></p><p class="hint">${T.note}</p></section>`;
-    say(r.fixed); $('#res').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    $('.en-try').hidden = true; const r = K.check(text, typed); if (!r.fixed) return box.focus(); const n = r.found.length, res = $('#res'); chime(n ? 'wrong' : 'right'); store.recordAnswer({ correct: !n }); save();
+    res.innerHTML = `<section class="en-res${n ? '' : ' fine'}"><h2>${n ? T.bad(n) : `${ic('ok')}${T.none}`}</h2>${n ? `<ul class="en-mis">${r.found.map(f => `<li><p class="no">${icon('x')}<span lang="en">${esc(f.from)}</span></p><p class="yes">${ic('ok')}<span lang="en">${esc(f.to)}</span></p><small>${mark(mean(f.or, f.hi))}</small></li>`).join('')}</ul><h3>${T.fixed}</h3>` : ''}<div id="card"></div>${meaning(r.fixed)}<p><a href="${esc(gt('en', lang, r.fixed))}" target="_blank" rel="noopener">${T.gt}</a></p><p class="hint">${T.note}</p></section>`;
+    A.card($('#card'), { en: r.fixed, own: true })(); res.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
-  $('form').onsubmit = ev => { ev.preventDefault(); show(box.value, true); }; $$('.en-try .tap').forEach(b => b.onclick = () => { box.value = b.textContent; show(box.value, true); });
-  box.onkeydown = ev => { if (ev.key === 'Enter' && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); show(box.value, true); } };
+  // Hindi and Odia, also in English letters, come out in English. An English sentence is checked.
+  const run = async (text, typed) => {
+    const res = $('#res'); text = text.trim(); if (!text) return box.focus(); if (!A.foreign(text)) return show(text, typed);
+    $('.en-try').hidden = true; const r = await A.english(text, res); if (!r) return;
+    res.innerHTML = `<section class="en-res"><h2>${T.any.in}</h2><div id="card"></div>${meaning(r.en, r.hindi)}<p class="hint">${T.any.note} <a href="${esc(gt('auto', 'en', text))}" target="_blank" rel="noopener">${T.any.google}</a></p></section>`;
+    chime('right'); A.card($('#card'), r)(); res.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  };
+  $('form').onsubmit = ev => { ev.preventDefault(); run(box.value, true); }; $$('.en-try .tap').forEach(b => b.onclick = () => { box.value = b.textContent; run(box.value, true); }); box.onfocus = () => { A.warm(); box.onfocus = null; };
+  box.onkeydown = ev => { if (ev.key === 'Enter' && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); run(box.value, true); } };
   if (canHear) $('#mic').onclick = async () => {
-    const b = $('#mic'), heard = await hearOn(b, { wait: 12000, label: $('span', b), note: h => { $('#res').innerHTML = h; }, part: t => { box.value = nice(t); } });
-    if (heard) { box.value = nice(heard[0]); show(box.value, false); }
+    const b = $('#mic'), heard = await hearOn(b, { wait: 12000, lang: A.spokenIn(), label: $('span', b), note: h => { $('#res').innerHTML = h; }, part: t => { box.value = nice(t); } });
+    if (heard) { box.value = nice(heard[0]); run(box.value, false); }
   };
 }
 

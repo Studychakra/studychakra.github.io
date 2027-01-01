@@ -154,3 +154,15 @@ export function accepts(variants, heard) {
   }
   return best || { ok: false, heard: [].concat(heard)[0] || '' };
 }
+
+const SMALL = new Set('a an the i am is are was were be you he she it we they my your his her to of in on at for and or not do does did have has had will can yes no this that there me us them very so please'.split(' '));
+export const near = (variants, heard) => { const got = normal(heard).filter(w => !SMALL.has(w)); return Math.max(0, ...variants.map(v => { const w = normal(v.replace(/\*/g, ' ')).filter(x => !SMALL.has(x)); return w.length ? match(w, got).filter(Boolean).length / w.length : 0; })); };
+
+// The finished sentence of a question, which is read aloud after a right answer, or nothing
+export function finished(q) {
+  const gap = /_{3,}/g, right = q.o[q.a], parts = right.split(/,\s*/), n = (q.q.match(gap) || []).length, each = n > 1 && parts.length === n;
+  const s = (n ? q.q.replace(gap, () => each ? parts.shift() : right) : right).replace(/^Gap \(\d\):\s*/, ''); return /^[\x20-\x7e‘’“”–—₹…]+$/.test(s) && s.split(' ').length > 2 ? s : '';
+}
+
+// A written text as it is read aloud. The recorded voice finds its sound by this text too.
+export const aloud = t => t.replace(/_{2,}/g, ' blank ').replace(/\s*\/\s*/g, ', ').replace(/’/g, "'").replace(/[“”"()→+=×*]/g, ' ').replace(/…/g, ' ').replace(/\s+/g, ' ').trim();
