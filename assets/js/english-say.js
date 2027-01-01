@@ -28,22 +28,42 @@ export function say(text, slow = false) {
 }
 export function hush() { turn++; if (canSay && (synth.speaking || synth.pending)) synth.cancel(); }
 
-// Resolves to { heard: [what the browser thinks it heard, best first] } or { error: 'none' | 'not-allowed' | 'no-speech' | 'network' | 'stopped' | ... }
+// Resolves to { heard: [what the browser thinks it heard, best first] } or { error: 'none' | 'not-allowed' | 'no-speech' | 'network' | 'stopped' | ... }.
+// "part" gets the words while the learner still speaks.
 let rec = null;
-export function listen(wait = 9000) {
+// Some phones send every new word as a new result with all the words before it, others send piece after piece
+const joined = l => l.reduce((a, t) => t.toLowerCase().startsWith(a.toLowerCase()) ? t : a.toLowerCase().endsWith(t.toLowerCase()) ? a : `${a} ${t}`, '');
+export function listen({ wait = 9000, lang = 'en-IN', part } = {}) {
   hush(); stop();
   return new Promise(done => {
     if (!Rec) return done({ error: 'none' });
-    let heard = [], error = '', timer; const r = rec = new Rec();
-    r.lang = 'en-IN'; r.interimResults = false; r.maxAlternatives = 6; r.continuous = false;
-    r.onresult = e => { const all = Array.from(e.results, x => Array.from(x, a => a.transcript.trim())); heard = all.length === 1 ? all[0].filter(Boolean) : [all.map(x => x[0]).join(' ')]; };
+    let heard = [], error = '', timer, over = false; const r = rec = new Rec();
+    const end = () => { if (over) return; over = true; clearTimeout(timer); if (rec === r) rec = null; done(heard.length && !r.cut ? { heard } : { error: r.cut ? 'stopped' : error || 'no-speech' }); };
+    // After "time is over" a browser has three seconds to report the end, then it goes on without the report
+    const close = () => { try { r.stop(); } catch { /* already over */ } timer = setTimeout(end, 3000); }, arm = ms => { clearTimeout(timer); timer = setTimeout(close, ms); };
+    r.lang = lang; r.interimResults = true; r.maxAlternatives = 6; r.continuous = false; r.close = close;
+    r.onstart = () => arm(wait);                               // the time in which the browser asks for the microphone does not count
+    r.onresult = e => { const all = Array.from(e.results, x => Array.from(x, a => a.transcript.trim()).filter(Boolean)).filter(x => x.length); if (!all.length) return; heard = all.length === 1 ? all[0] : [joined(all.map(x => x[0]))]; part?.(heard[0]); };
     r.onerror = e => { error = e.error || 'error'; };
-    r.onend = () => { clearTimeout(timer); if (rec === r) rec = null; done(heard.length ? { heard } : { error: r.cut ? 'stopped' : error || 'no-speech' }); };
-    timer = setTimeout(() => { try { r.stop(); } catch { /* already over */ } }, wait);
-    try { r.start(); } catch { clearTimeout(timer); rec = null; done({ error: 'busy' }); }
+    r.onend = end; arm(wait + 30000);
+    try { r.start(); } catch { clearTimeout(timer); rec = null; over = true; done({ error: 'busy' }); }
   });
 }
 export function stop() { const r = rec; rec = null; if (r) { r.cut = true; try { r.abort(); } catch { /* already over */ } } }
+export function finish() { rec?.close(); }                     // the learner has finished: take what was heard so far
+
+// Opens the microphone for a moment: 'ok' | 'denied' | 'busy' (another app or a call has it) | 'nomic'.
+// A phone gives the microphone to one app only. The others get perfect silence, and a real microphone is never perfectly silent.
+export async function probe(ms = 900) {
+  let s, x; try { s = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }); } catch (e) { return !e || /NotAllowed|Security|TypeError/.test(e.name) ? 'denied' : e.name === 'NotFoundError' ? 'nomic' : 'busy'; }
+  try {
+    if (!ms) return 'ok'; x = new (window.AudioContext || window.webkitAudioContext)(); await x.resume?.(); const a = x.createAnalyser(), d = new Float32Array(a.fftSize); x.createMediaStreamSource(s).connect(a); let any = x.state !== 'running';
+    for (let t = 0; t < ms && !any; t += 100) { await new Promise(r => setTimeout(r, 100)); a.getFloatTimeDomainData(d); any = d.some(v => v !== 0); }
+    return any ? 'ok' : 'busy';
+  } catch { return 'ok'; } finally { s.getTracks().forEach(t => t.stop()); x?.close?.(); }
+}
+// 'granted' | 'denied' | 'prompt' | '' when the browser does not tell
+export const allowed = async () => { try { return (await navigator.permissions.query({ name: 'microphone' })).state; } catch { return ''; } };
 document.addEventListener('visibilitychange', () => { if (document.hidden) { hush(); stop(); } });
 addEventListener('pagehide', () => { hush(); stop(); });
 

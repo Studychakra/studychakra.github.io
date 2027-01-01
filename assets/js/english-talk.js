@@ -1,12 +1,12 @@
 // Talking in English: a chat at one's own speed, or a call where the website speaks and listens by itself.
 // The website's side is written in tools/english/talk.txt. No person and no outside service is on the other end.
 import { $, url, icon, esc, store } from './core.js';
-import { say, hush, stop, listen, canSay, canHear, chime } from './english-say.js';
+import { say, hush, stop, listen, finish, canSay, canHear, chime } from './english-say.js';
+import { hearOn, ready, cause, help } from './english-mic.js';
 import * as C from './english-core.js';
 import { e, main, T, mean, ic, star, save, frame, page, go, left, progress, live, confetti } from './english-ui.js';
 
 const link = id => url('english.html', { do: 'talk', id }), m = x => mean(x[1], x[2]), nice = s => { const t = s.trim(); return t && t[0].toUpperCase() + t.slice(1); }, wait = ms => new Promise(r => setTimeout(r, ms));
-const DENIED = /^(not-allowed|service-not-allowed|audio-capture)$/;
 let app, scenes;
 
 export async function talk(a, id) { app = a; scenes = await a.get('talk'); const s = scenes.find(x => x.id === id); document.title = `${s ? s.en : 'Talk in English'} | English from zero | Study Chakra`; s ? intro(s) : list(); }
@@ -23,7 +23,7 @@ const tone = s => app.index.levels[s.n - 1].tone, BACK = url('english.html', { d
 function intro(s) {
   const v = app.index.levels[s.n - 1]; if (!C.levelOpen(e, s.n, app.owner)) return app.shutPage(v);
   frame({ title: esc(mean(s.or, s.hi)), sub: T.talk, back: BACK, tone: tone(s), langs: true }); go('', null); left(''); $('.ctl').hidden = true;
-  $('#st').innerHTML = `<section class="en-talk0"><h1>${esc(mean(s.or, s.hi))}</h1><p lang="en">${esc(s.en)}</p><div class="en-ways"><button type="button" class="en-callcard" id="call"${canHear && canSay ? '' : ' disabled'}><span class="en-ring">${ic('phone')}</span><span><b>${T.call}</b><small>${canHear && canSay ? T.callP : T.callNo}</small></span></button><button type="button" class="en-callcard quiet" id="chat"><span class="en-ring">${ic('chat')}</span><span><b>${T.chat}</b><small>${T.chatP}</small></span></button></div>
+  $('#st').innerHTML = `<section class="en-talk0"><h1>${esc(mean(s.or, s.hi))}</h1><p lang="en">${esc(s.en)}</p><div class="en-ways"><button type="button" class="en-callcard" id="call"><span class="en-ring">${ic('phone')}</span><span><b>${T.call}</b><small>${canHear ? T.callP : T.callNo}</small></span></button><button type="button" class="en-callcard quiet" id="chat"><span class="en-ring">${ic('chat')}</span><span><b>${T.chat}</b><small>${T.chatP}</small></span></button></div>
 <details class="group"><summary><span><h3>${T.script}</h3></span>${icon('chev', 'chev')}</summary><ul class="en-ex en-script">${s.l.map((x, i) => { const en = i % 2 ? x[0][0] : x[0]; return `<li class="${i % 2 ? 'me' : ''}"><button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(m(x))}</small>${canSay ? ic('say') : ''}</button></li>`; }).join('')}</ul></details><p class="hint">${T.privacy}</p></section>`;
   $('#call').onclick = () => call(s); $('#chat').onclick = () => chat(s);
 }
@@ -56,9 +56,7 @@ function chat(s) {
     $('#hint').onclick = () => { show(); say(u[0][0]); }; $('#skip').onclick = () => { count(false); bubble('me', u[0][0]); $('#turn').innerHTML = ''; on(); };
     $('#turn form').onsubmit = ev => { ev.preventDefault(); const t = $('#turn input').value.trim(); if (t) answer([t]); };
     if (canHear) $('#mic').onclick = async () => {
-      const mic = $('#mic'); if (mic.classList.contains('on')) return stop(); mic.classList.add('on'); $('#note').innerHTML = `<p class="en-note">${T.hearing}</p>`;
-      const r = await listen(); if (!mic.isConnected) return; mic.classList.remove('on'); $('#note').innerHTML = '';
-      if (r.heard) return answer(r.heard); if (r.error !== 'stopped') $('#note').innerHTML = `<p class="en-note bad">${DENIED.test(r.error) ? T.noMic : r.error === 'network' ? T.noNet : T.silent}</p>`;
+      const box = $('#turn input'), heard = await hearOn($('#mic'), { note: h => { $('#note').innerHTML = h; }, part: t => { box.value = t; } }); if (heard) { box.value = ''; answer(heard); }
     };
     $('#turn').scrollIntoView({ block: 'end' });
   };
@@ -67,31 +65,49 @@ function chat(s) {
 
 // ---------- call ----------
 async function call(s) {
-  hush(); stop(); document.body.classList.add('play', 'calling'); let on = true, good = 0, tapped = null; const of = s.l.length / 2, since = Date.now();
-  main.innerHTML = `<section class="en-call" aria-label="${T.call}"><header><div class="en-face" aria-hidden="true">${ic('phone')}<i></i><i></i></div><h1>${esc(mean(s.or, s.hi))}</h1><p id="time" role="timer">${T.ringing}</p></header><div class="en-cap" id="them" aria-live="polite"></div><div class="en-you" id="you" aria-live="polite"></div><footer><button type="button" class="en-mic" id="mic" disabled>${ic('mic')}<span class="sr">${T.mic}</span></button><button type="button" class="en-hang" id="hang">${ic('hang')}<span>${T.hang}</span></button></footer></section>`;
-  const mic = $('#mic'), you = h => { $('#you').innerHTML = h; }, face = k => { $('.en-call').dataset.now = k; };
+  const asked = ready(); hush(); stop();                       // asked in the touch itself, so that the browser may ask for the microphone now
+  document.body.classList.add('play', 'calling'); let on = true, good = 0, act = null, type = null, early = '', shut = false, silent = 0; const of = s.l.length / 2, since = Date.now();
+  main.innerHTML = `<section class="en-call" aria-label="${T.call}"><header><div class="en-face" aria-hidden="true">${ic('phone')}<i></i><i></i></div><h1>${esc(mean(s.or, s.hi))}</h1><p id="time" role="timer">${T.ringing}</p></header><div class="en-cap" id="them" aria-live="polite"></div><div class="en-you" id="you" aria-live="polite"></div>
+<div class="en-pad"><form class="en-type" id="type" hidden><input lang="en" placeholder="${T.type}" aria-label="${T.type}" autocomplete="off" autocapitalize="sentences" spellcheck="false"><button class="icon-btn" aria-label="${T.send}">${ic('send')}</button></form><p class="en-mt" id="mt" role="status"></p>
+<footer><button type="button" class="en-side" id="pen" aria-expanded="false" aria-controls="type">${ic('pen')}<span>${T.typeIt}</span></button><button type="button" class="en-mic" id="mic">${ic('mic')}<span class="sr">${T.mic}</span></button><button type="button" class="en-side hang" id="hang">${ic('hang')}<span>${T.hang}</span></button></footer></div></section>`;
+  const mic = $('#mic'), box = $('#type'), you = h => { $('#you').innerHTML = h; }, set = (k, t = '') => { $('.en-call').dataset.now = k; mic.classList.toggle('on', k === 'you'); $('#mt').textContent = t; };
   const clock = setInterval(() => { if (!on || !mic.isConnected) return clearInterval(clock); const t = Math.floor((Date.now() - since) / 1000); if (t > 1) $('#time').textContent = `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; }, 500);
   const over = fn => { if (!on) return; on = false; clearInterval(clock); hush(); stop(); document.body.classList.remove('calling'); fn(); };
-  $('#hang').onclick = () => over(() => intro(s)); mic.onclick = () => tapped?.();
-  // Some phones start listening only after a touch. Then the microphone asks for one.
+  const pen = open => { box.hidden = !open; $('#pen').setAttribute('aria-expanded', open); };
+  $('#hang').onclick = () => over(() => intro(s)); mic.onclick = () => act?.();
+  $('#pen').onclick = () => { pen(box.hidden); if (!box.hidden) { stop(); $('input', box).focus(); } };
+  box.onsubmit = ev => { ev.preventDefault(); const i = $('input', box), t = i.value.trim(); if (!t) return; i.value = ''; if (type) type(t); else { early = t; act?.(); } };
+  // The website speaks. A touch on the microphone stops it, and the learner speaks at once.
+  const speak = (t, slow) => new Promise(ok => { let done = false; const end = () => { if (!done) { done = true; act = null; ok(); } }; set('them', T.cutIn); act = () => { end(); hush(); }; say(t, slow).then(end); });
+  // The learner speaks or types. One silence is no matter. After the second one, or any other trouble, the cause is shown and the call waits for a touch.
   const hear = async () => {
-    await wait(180); if (!on) return {}; face('you'); mic.disabled = false; mic.classList.add('on'); let r = await listen();
-    if (on && (r.error === 'busy' || r.error === 'service-not-allowed' || r.error === 'not-allowed' && !hear.worked)) { mic.classList.remove('on'); $('#you').insertAdjacentHTML('beforeend', `<p class="en-note" id="tapm">${r.error === 'not-allowed' ? T.noMic : ''} ${T.tapMic}</p>`); r = await new Promise(ok => { tapped = () => { tapped = null; mic.classList.add('on'); $('#tapm')?.remove(); ok(listen()); }; }); }
-    if (r.heard) hear.worked = true; mic.classList.remove('on'); mic.disabled = true; face(''); return r;
+    await wait(180);
+    for (let now = !shut && box.hidden && !document.hidden; on; now = false) {
+      const r = early ? { heard: [early], typed: true } : await new Promise(ok => {
+        type = t => { ok({ heard: [t], typed: true }); stop(); };
+        const go = () => { $('#you .en-help')?.remove(); pen(false); set('you', T.endMic); act = finish; listen({ part: t => { const p = $('#part'); if (p) p.textContent = t; } }).then(ok); };
+        if (now) go(); else { set('', T.tapMic); act = go; }
+      });
+      act = type = null; early = ''; set(''); if (!on) return {};
+      if (r.heard) { if (!r.typed) { shut = false; silent = 0; } return r; }
+      if (r.error === 'stopped') continue;
+      if (r.error === 'no-speech' && !silent++) return {};
+      set('', T.looking); const k = await cause(r); if (!on) return {}; shut = k !== 'quiet'; $('#you .en-help')?.remove(); $('#you').insertAdjacentHTML('beforeend', help(k));
+    }
+    return {};
   };
-  face('ring'); chime('ring'); await wait(1900);
+  set('ring'); chime('ring'); let [trouble] = await Promise.all([asked, new Promise(r => { act = r; setTimeout(r, 1900); })]); act = null; if (!on) return; if (trouble === 'ok') trouble = ''; else { shut = true; pen(true); }
   for (let i = 0; i < s.l.length && on; i += 2) {
-    const b = s.l[i], u = s.l[i + 1]; you(''); $('#them').innerHTML = `<p lang="en">${esc(b[0])}</p><small>${esc(m(b))}</small>`; face('them'); await say(b[0]); if (!on) return;
+    const b = s.l[i], u = s.l[i + 1]; you(''); $('#them').innerHTML = `<p lang="en">${esc(b[0])}</p><small>${esc(m(b))}</small>`; await speak(b[0]); if (!on) return;
     let ok = false, seen = false;
     for (let t = 0; t < 3 && on && !ok; t++) {
-      you(`<p>${T.turn}</p><p class="en-mean">${esc(m(u))}</p>${seen ? `<p class="en-model"><span lang="en">${esc(u[0][0])}</span></p>` : ''}`);
+      you(`<p>${T.turn}</p><p class="en-mean">${esc(m(u))}</p>${seen ? `<p class="en-model"><span lang="en">${esc(u[0][0])}</span></p>` : ''}<p class="en-live" id="part" lang="en"></p>${trouble ? help(trouble) : ''}`); trouble = '';
       const r = await hear(); if (!on) return;
       const a = r.heard ? C.accepts(u[0], r.heard) : { ok: false };
       if (a.ok) { ok = true; if (!seen) good++; chime('right'); you(`<p class="en-did">${ic('ok')}<span lang="en">${esc(nice(a.heard))}</span></p>`); await wait(650); break; }
-      face('them');
-      if (t === 0) { you(`<p class="en-note">${r.heard ? `${T.heard} “<span lang="en">${esc(nice(r.heard[0]))}</span>”` : T.silent}</p>`); await say(r.heard ? 'Sorry, please say it again.' : 'I cannot hear you. Please say it again.'); }
-      else if (t === 1) { seen = true; you(`<p>${T.like}</p><p class="en-model"><span lang="en">${esc(u[0][0])}</span></p>`); await say('You can say:'); if (on) await say(u[0][0], true); }
-      else await say('No problem. Let us go on.');
+      if (t === 0) { you(`<p class="en-note">${r.heard ? `${T.heard} “<span lang="en">${esc(nice(r.heard[0]))}</span>”` : T.silent}</p>`); await speak(r.heard ? 'Sorry, please say it again.' : 'I cannot hear you. Please say it again.'); }
+      else if (t === 1) { seen = true; you(`<p>${T.like}</p><p class="en-model"><span lang="en">${esc(u[0][0])}</span></p>`); await speak('You can say:'); if (on) await speak(u[0][0], true); }
+      else await speak('No problem. Let us go on.');
     }
     if (on) count(ok && !seen);
   }

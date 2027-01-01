@@ -1,7 +1,8 @@
 // English from zero: the course page and its lessons. Talks are in english-talk.js, the other tools in english-tools.js.
 import { $, $$, params, url, icon, catalog, esc, store, shuffle } from './core.js';
 import { hasKey } from './lock.js';
-import { say, hush, stop, listen, canSay, canHear, chime } from './english-say.js';
+import { say, hush, stop, canSay, canHear, chime } from './english-say.js';
+import { hearOn } from './english-mic.js';
 import * as C from './english-core.js';
 import { e, main, lang, T, N, mean, ic, mark, lamp, star, stars, save, addStar, pickOne, langSwitch, wireLang, speakOn, tier, ROOF, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
 
@@ -162,10 +163,8 @@ ${canHear ? `<div class="en-c"><button type="button" class="en-mic" id="mic">${i
       left(`<button type="button" class="btn line sm" id="said">${T.iSaid}</button>`); go(T.next, next, true); $('#said').onclick = () => { if (!over) { over = true; good++; } hush(); stop(); next(); }; $('.en-ask').focus({ preventScroll: true });
       if (canSay) setTimeout(() => $('#tx') && !over && say(s), 350);
       if (canHear) $('#mic').onclick = async () => {
-        const mic = $('#mic'); if (mic.classList.contains('on')) return stop(); mic.classList.add('on'); $('#mt').textContent = T.hearing; $('#after').innerHTML = '';
-        const r = await listen(); if (!mic.isConnected) return; mic.classList.remove('on'); $('#mt').textContent = T.mic; if (r.error === 'stopped') return;
-        if (!r.heard) { $('#after').innerHTML = `<p class="en-note bad">${r.error === 'not-allowed' || r.error === 'service-not-allowed' || r.error === 'audio-capture' ? T.noMic : r.error === 'network' ? T.noNet : T.silent}</p>`; return; }
-        const x = C.compare(s, r.heard); tries++; $('#tx').innerHTML = x.parts.map(([w, ok]) => `<span class="${ok ? 'ok' : 'bad'}">${esc(w)}</span>`).join(' ');
+        $('#after').innerHTML = ''; const heard = await hearOn($('#mic'), { label: $('#mt'), note: h => { $('#after').innerHTML = h; }, part: t => { $('#after').innerHTML = `<p class="en-live" lang="en">${esc(t)}</p>`; } }); if (!heard) return;
+        const x = C.compare(s, heard); tries++; $('#tx').innerHTML = x.parts.map(([w, ok]) => `<span class="${ok ? 'ok' : 'bad'}">${esc(w)}</span>`).join(' ');
         const text = x.ok ? x.miss ? T.nearly : T.said : T.sayRed; $('#after').innerHTML = `<div class="why ${x.ok ? '' : 'miss'}"><b>${text}</b>${T.heard} <span lang="en">${esc(x.heard)}</span></div>`;
         if (x.ok && !over) { over = true; good++; store.recordAnswer({ correct: true }); save(); } chime(x.ok ? x.miss ? 'right' : 'star' : 'wrong');
         if (x.ok || tries > 1) go(T.next, next); $('#after').scrollIntoView({ block: 'nearest' });

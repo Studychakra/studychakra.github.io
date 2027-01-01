@@ -1,6 +1,7 @@
 // The practice tools of the English course: tense machine, "My sentence", revision and the certificate of a level.
 import { $, $$, url, icon, esc, store, shuffle, share, toast, fmtDate } from './core.js';
-import { say, listen, stop, canSay, canHear, chime } from './english-say.js';
+import { say, canSay, canHear, chime } from './english-say.js';
+import { hearOn } from './english-mic.js';
 import * as C from './english-core.js';
 import { me } from './account.js';
 import { e, lang, T, mean, ic, mark, star, save, tier, ROOF, frame, page, go, left, progress, live, round, confetti } from './english-ui.js';
@@ -51,7 +52,7 @@ export async function tense(app) {
 }
 
 // ---------- my sentence ----------
-const flat = s => s.toLowerCase().replace(/’/g, "'").replace(/[.?!,]/g, '').replace(/\s+/g, ' ').trim();
+const nice = t => t[0].toUpperCase() + t.slice(1), flat = s => s.toLowerCase().replace(/’/g, "'").replace(/[.?!,]/g, '').replace(/\s+/g, ' ').trim();
 export async function check(app) {
   const [K, M] = await Promise.all([import('./english-check.js'), import('./english-tense.js')]); let dict = { s: {}, w: {} }; app.get('words').then(d => { dict = d; }).catch(() => { });
   document.title = 'My sentence | English from zero | Study Chakra'; page({ title: T.mine, lead: T.mineLead, tone: 'red' });
@@ -73,8 +74,8 @@ export async function check(app) {
   $('form').onsubmit = ev => { ev.preventDefault(); show(box.value, true); }; $$('.en-try .tap').forEach(b => b.onclick = () => { box.value = b.textContent; show(box.value, true); });
   box.onkeydown = ev => { if (ev.key === 'Enter' && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); show(box.value, true); } };
   if (canHear) $('#mic').onclick = async () => {
-    const b = $('#mic'); if (b.classList.contains('on')) return stop(); b.classList.add('on'); $('span', b).textContent = T.hearing; const r = await listen(12000); if (!b.isConnected) return; b.classList.remove('on'); $('span', b).textContent = T.mic;
-    if (r.heard) { const t = r.heard[0]; box.value = t[0].toUpperCase() + t.slice(1); show(box.value, false); } else if (r.error !== 'stopped') $('#res').innerHTML = `<p class="en-note bad">${/allowed|capture/.test(r.error) ? T.noMic : r.error === 'network' ? T.noNet : T.silent}</p>`;
+    const b = $('#mic'), heard = await hearOn(b, { wait: 12000, label: $('span', b), note: h => { $('#res').innerHTML = h; }, part: t => { box.value = nice(t); } });
+    if (heard) { box.value = nice(heard[0]); show(box.value, false); }
   };
 }
 
