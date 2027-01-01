@@ -1,6 +1,6 @@
 # Progress
 
-Last update: 1 January 2027, 18:40 (India). The owner went to sleep and said: make everything I told you live (this is the yes for all points below). Work goes on in the cloud without the owner.
+Last update: 1 January 2027, 18:50 (India). The owner went to sleep and said: make everything I told you live (this is the yes for all points below). Work goes on in the cloud without the owner.
 
 ## Order of work now
 A. Students cannot delete their scores any more: **done and live** (`2f473b7`). The owner must still paste `tools/firestore.rules` version 4 in Firebase (send the text with the owner's address only in the chat, never in this repository). It is published when `documents/rules/4` answers 404 and not 403.
@@ -23,12 +23,13 @@ Asked later the same day:
 4. Whatever the learner types (Hindi, Odia, off-topic) comes out in English, and a choice of Indian, British and American English.
 
 ## Next step
-Live on `main`: voices, translator and the new "My sentence" checker (January 1, evening).
+Live on `main` (`096f043`): voices, translator and the new "My sentence" checker.
 
-1. **Open talk ("like an AI").** A partner that works without an account and without cost: `tools/english/free.txt` to `content/english/free.json`, engine `assets/js/english-partner.js`: topic questions with follow-ups, answers to the questions of the learner, reactions to nouns and verbs, every language through `english-any.js`, first entry in the list of talks, always open, as chat and as call. Speak its lines with `tools/voice/make.py` (new pack `free`, also the four `ASIDE` lines of `english-talk.js`).
-   Real AI: Firebase AI Logic (Gemini) is not switched on in the project, only the owner can do that in the Firebase console. Prepare it behind a switch in `content/catalog.json` (18+ rule of Google, shared free limits).
-2. More Odia words for `content/english/odia.txt` (test: `tools/drafts/translate/`).
-3. At the end: delete `tools/drafts/`, look at the live site, final report to the owner in simple Hindi: rules for Firebase to paste, translator (17 MB once), choice of the exam, "Erase my progress", reminder about the Mech Study password.
+1. **Open talk ("like an AI")**: written and tested on the work branch, not live yet. Text `tools/english/free.txt` (`node tools/english.mjs` makes `content/english/free.json`), engine `assets/js/english-partner.js`, screen `assets/js/english-free.js`, call and keyboard `assets/js/english-phone.js`. Tests: `tools/drafts/tests/open.cjs`, tools in `tools/drafts/talk/`.
+   Left: the recordings of its lines. `node tools/voice/list.mjs`, `node tools/voice/sounds.mjs`, `tools/voice/make.py speak`, then `make.py pack` (46 new packs `free...`, pack `site` changes, all others must stay the same). Then all browser tests, then live (never `tools/drafts/`).
+2. More Odia words for `content/english/odia.txt` (test: `tools/drafts/translate/`, `tools/drafts/tests/en.cjs`, answers in Hindi and Odia: `tools/drafts/talk/ans.txt`).
+3. Real AI: Firebase AI Logic (Gemini) is not switched on in the project, only the owner can do that in the Firebase console. Prepare it behind a switch in `content/catalog.json` (18+ rule of Google, shared free limits).
+4. At the end: delete `tools/drafts/`, look at the live site, final report to the owner in simple Hindi: rules for Firebase to paste, translator (17 MB once), choice of the exam, "Erase my progress", reminder about the Mech Study password.
 
 Test scripts for the browser are in `tools/drafts/tests/` (they expect to lie next to each other in a scratch folder; paths are at the top of each file). Sentences for the checker: `own.mjs`, `alarms.mjs`, `marks.mjs`, `check.mjs` there.
 
