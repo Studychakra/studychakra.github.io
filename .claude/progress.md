@@ -35,7 +35,7 @@ Done and saved on the work branch:
 
 ## Next step
 1. Done: microphone (`assets/js/english-mic.js`, `english-say.js`, `english-talk.js`): always answers, finds the cause, typing inside the call.
-2. Voices: choice of female or male and of the three kinds of English. Read the 12 talks with an open voice model (Kokoro, Apache-2.0, weights from npm) and keep the sound files in the website, because Chrome on Android offers only one voice for each country.
+2. Voices (code saved, sound files being made): `assets/js/english-voice.js` plays the recorded voice (woman, man; Indian, British, American), the phone reads the rest. The choice is the panel `voiceBox` in `english-ui.js`. The sounds are made by `tools/voice/` (`list.mjs`, `sounds.mjs`, `make.py`, see the top of each file) with the open voice model Kokoro-82M v1.0 (Apache-2.0; weights: npm packages `kokoro-fp32a`, `-b`, `-c` "shards", voices: `kokoro-js`, sounds: `misaki-js`). Do not go live before `assets/voice/` is filled and checked.
 3. Translator Hindi to English on the phone itself: Mozilla's free model hi-en (17 MB) is at storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data (list: db/models.json). There is no Odia model; Odia needs the AI service or the link to Google Translate.
 4. Open AI talk: Firebase AI Logic (Gemini). On 1 January 2027 it was not switched on in the project: the owner must do that in the Firebase console. Prepare the code behind a switch in `content/catalog.json`.
 5. "My sentence" (`assets/js/english-check.js`): a large improvement for tense mistakes is being tested and is not saved yet.

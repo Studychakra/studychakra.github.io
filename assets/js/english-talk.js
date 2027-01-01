@@ -3,8 +3,9 @@
 import { $, url, icon, esc, store } from './core.js';
 import { say, hush, stop, listen, finish, canSay, canHear, chime } from './english-say.js';
 import { hearOn, ready, cause, help } from './english-mic.js';
+import { prepare } from './english-voice.js';
 import * as C from './english-core.js';
-import { e, main, T, mean, ic, star, save, frame, page, go, left, progress, live, confetti } from './english-ui.js';
+import { e, main, T, mean, ic, star, save, frame, page, go, left, progress, live, confetti, voiceBox } from './english-ui.js';
 
 const link = id => url('english.html', { do: 'talk', id }), m = x => mean(x[1], x[2]), nice = s => { const t = s.trim(); return t && t[0].toUpperCase() + t.slice(1); }, wait = ms => new Promise(r => setTimeout(r, ms));
 let app, scenes;
@@ -16,15 +17,15 @@ function list() {
   $('#st').innerHTML = `<ul class="en-less en-scenes">${scenes.map(s => {
     const open = C.levelOpen(e, s.n, app.owner), best = e.talk[s.id], body = `<span class="en-no">${open ? ic('phone') : icon('lock')}</span><span class="en-n"><b>${esc(mean(s.or, s.hi))}</b><small>${open ? `<span lang="en">${esc(s.en)}</span>` : T.opens(s.n)}</small></span>${open ? `<span class="stars">${star(best >= C.PASS)}</span>` : ''}`;
     return `<li data-tone="${app.index.levels[s.n - 1].tone}">${open ? `<a href="${link(s.id)}">${body}</a>` : `<span class="shut">${body}</span>`}</li>`;
-  }).join('')}</ul><p class="hint">${T.privacy}</p>`;
+  }).join('')}</ul>${voiceBox(true)}<p class="hint">${T.privacy}</p>`; prepare('site');
 }
 
 const tone = s => app.index.levels[s.n - 1].tone, BACK = url('english.html', { do: 'talk' });
 function intro(s) {
   const v = app.index.levels[s.n - 1]; if (!C.levelOpen(e, s.n, app.owner)) return app.shutPage(v);
-  frame({ title: esc(mean(s.or, s.hi)), sub: T.talk, back: BACK, tone: tone(s), langs: true }); go('', null); left(''); $('.ctl').hidden = true;
+  frame({ title: esc(mean(s.or, s.hi)), sub: T.talk, back: BACK, tone: tone(s), langs: true }); go('', null); left(''); $('.ctl').hidden = true; prepare(`talk-${s.id}`);
   $('#st').innerHTML = `<section class="en-talk0"><h1>${esc(mean(s.or, s.hi))}</h1><p lang="en">${esc(s.en)}</p><div class="en-ways"><button type="button" class="en-callcard" id="call"><span class="en-ring">${ic('phone')}</span><span><b>${T.call}</b><small>${canHear ? T.callP : T.callNo}</small></span></button><button type="button" class="en-callcard quiet" id="chat"><span class="en-ring">${ic('chat')}</span><span><b>${T.chat}</b><small>${T.chatP}</small></span></button></div>
-<details class="group"><summary><span><h3>${T.script}</h3></span>${icon('chev', 'chev')}</summary><ul class="en-ex en-script">${s.l.map((x, i) => { const en = i % 2 ? x[0][0] : x[0]; return `<li class="${i % 2 ? 'me' : ''}"><button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(m(x))}</small>${canSay ? ic('say') : ''}</button></li>`; }).join('')}</ul></details><p class="hint">${T.privacy}</p></section>`;
+<details class="group"><summary><span><h3>${T.script}</h3></span>${icon('chev', 'chev')}</summary><ul class="en-ex en-script">${s.l.map((x, i) => { const en = i % 2 ? x[0][0] : x[0]; return `<li class="${i % 2 ? 'me' : ''}"><button type="button" data-say="${esc(en)}"><b lang="en">${esc(en)}</b><small>${esc(m(x))}</small>${canSay ? ic('say') : ''}</button></li>`; }).join('')}</ul></details>${voiceBox()}<p class="hint">${T.privacy}</p></section>`;
   $('#call').onclick = () => call(s); $('#chat').onclick = () => chat(s);
 }
 

@@ -1,6 +1,7 @@
 // Shared by the pages of the English course: the words of the interface in Odia and Hindi, the screen frame, the question round, stars and confetti.
 import { $, $$, icon, esc, store } from './core.js';
 import { say, hush, stop, canSay, chime, sound } from './english-say.js';
+import { voice, setVoice, HOW } from './english-voice.js';
 import * as C from './english-core.js';
 
 export let e = store.english(); export const main = $('#main');
@@ -45,6 +46,7 @@ const OR = {
     nomic: ['ମାଇକ୍ ମିଳିଲା ନାହିଁ', 'ଏହି ଡିଭାଇସରେ ମାଇକ୍ ଲଗାନ୍ତୁ, କିମ୍ବା ଲେଖି ଉତ୍ତର ଦିଅନ୍ତୁ।'],
     quiet: ['କିଛି ଶୁଣାଗଲା ନାହିଁ', 'ମାଇକ୍ ଚାଲୁ ଅଛି। ଫୋନ୍ ପାଖକୁ ଆଣି ଟିକେ ଜୋରରେ କୁହନ୍ତୁ।', 'ପୁଣି କହିବାକୁ ମାଇକ୍ ଛୁଅନ୍ତୁ।']
   },
+  vo: { t: 'ସ୍ୱର', who: 'କିଏ କଥା ହେବେ?', whos: ['ମହିଳା', 'ପୁରୁଷ'], how: 'କେଉଁ ଇଂରାଜୀ?', hows: ['ଭାରତୀୟ', 'ବ୍ରିଟିଶ', 'ଆମେରିକୀୟ'], now: (a, b) => `${a}, ${b} ଇଂରାଜୀ`, hear: 'ନମୁନା ଶୁଣନ୍ତୁ', note: 'ପୁରୁଷଙ୍କ ସ୍ୱର କଥାବାର୍ତ୍ତାରେ ଶୁଭିବ। ପାଠ ସବୁବେଳେ ମହିଳାଙ୍କ ସ୍ୱରରେ।' },
   name: 'ଆପଣଙ୍କ ନାମ (ଇଂରାଜୀରେ)', save: 'ଛବି ସେଭ୍ କରନ୍ତୁ', share: 'ସେୟାର୍ କରନ୍ତୁ', certNote: 'ଏହା Study Chakra କୋର୍ସର ପ୍ରମାଣପତ୍ର, ସରକାରୀ ପ୍ରମାଣପତ୍ର ନୁହେଁ। ନାମ କେବଳ ଆପଣଙ୍କ ଫୋନରେ ରହେ।', certNo: n => `Level\u00a0${n} ପରୀକ୍ଷାରେ ପାସ୍ ହେଲେ ପ୍ରମାଣପତ୍ର ମିଳିବ।`,
   close: 'ବନ୍ଦ କରନ୍ତୁ', langN: 'ଭାଷା', soundN: 'ଖେଳର ଶବ୍ଦ', notHere: 'ଏହି ପାଠ ମିଳିଲା ନାହିଁ', tShut: n => `Level\u00a0${n} ପରୀକ୍ଷା ଏବେ ବନ୍ଦ ଅଛି`, tMore: 'ପରୀକ୍ଷାର ପରଦା ଓ ସମୟ ବଦଳାନ୍ତୁ', tStart: (n, all) => `୨୫ଟି ପ୍ରଶ୍ନ, ୨୫ ମିନିଟ୍। ୧୫ଟି ଠିକ୍ ହେଲେ ପାସ୍${n < all ? ` ଓ Level\u00a0${n + 1} ଖୋଲିବ` : ''}। ଭୁଲ ଉତ୍ତର ପାଇଁ ନମ୍ବର କଟିବ ନାହିଁ।`, tWin: n => `ସାବାସ୍! Level\u00a0${n} ପାସ୍ ହେଲେ।`, tWinP: (n, end) => end ? 'ପୂରା କୋର୍ସ ଶେଷ ହେଲା। ଆପଣଙ୍କ ପ୍ରମାଣପତ୍ର ନିଅନ୍ତୁ।' : `Level\u00a0${n + 1} ଏବେ ଖୋଲା ଅଛି।`, tGo: n => `Level\u00a0${n} ଆରମ୍ଭ କରନ୍ତୁ`, tLose: k => `ପାସ୍ ହେବାକୁ ଆଉ ${N(k)}ଟି ଠିକ୍ ଉତ୍ତର ଦରକାର। ଏହି ପାଠ ପୁଣି ପଢ଼ନ୍ତୁ, ତା’ପରେ ପରୀକ୍ଷା ପୁଣି ଦିଅନ୍ତୁ।`, tKeep: n => `Level\u00a0${n} ଆଗରୁ ପାସ୍ ଅଛି, ତେଣୁ ପରବର୍ତ୍ତୀ ସ୍ତର ଖୋଲା ରହିବ।`,
   owner: 'ଆପଣ owner, ତେଣୁ ସବୁ ସ୍ତର ଖୋଲା ଅଛି।', failT: 'ପାଠ ଲୋଡ୍ ହେଲା ନାହିଁ', failP: 'ଇଣ୍ଟରନେଟ୍ ଦେଖି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।', reload: 'ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ'
@@ -74,6 +76,7 @@ const HI = {
     nomic: ['माइक नहीं मिला', 'इस डिवाइस में माइक लगाइए, या लिखकर जवाब दीजिए।'],
     quiet: ['कुछ सुनाई नहीं दिया', 'माइक चालू है। फ़ोन पास लाकर थोड़ा ज़ोर से बोलिए।', 'फिर बोलने के लिए माइक छुइए।']
   },
+  vo: { t: 'आवाज़', who: 'कौन बात करे?', whos: ['महिला', 'पुरुष'], how: 'कौन सी अंग्रेज़ी?', hows: ['भारतीय', 'ब्रिटिश', 'अमेरिकन'], now: (a, b) => `${a}, ${b} अंग्रेज़ी`, hear: 'नमूना सुनिए', note: 'पुरुष की आवाज़ बातचीत में सुनाई देगी। पाठ हमेशा महिला की आवाज़ में।' },
   name: 'आपका नाम (अंग्रेज़ी में)', save: 'चित्र सहेजिए', share: 'शेयर कीजिए', certNote: 'यह Study Chakra कोर्स का प्रमाण-पत्र है, सरकारी प्रमाण-पत्र नहीं। नाम केवल आपके फ़ोन में रहता है।', certNo: n => `Level\u00a0${n} की परीक्षा पास करने पर प्रमाण-पत्र मिलेगा।`,
   close: 'बंद कीजिए', langN: 'भाषा', soundN: 'खेल की आवाज़', notHere: 'यह पाठ नहीं मिला', tShut: n => `Level\u00a0${n} की परीक्षा अभी बंद है`, tMore: 'परीक्षा की स्क्रीन और समय बदलिए', tStart: (n, all) => `25 सवाल, 25 मिनट। 15 सही होने पर पास${n < all ? ` और Level\u00a0${n + 1} खुलेगा` : ''}। गलत जवाब पर नंबर नहीं कटेंगे।`, tWin: n => `शाबाश! आपने Level\u00a0${n} पास कर लिया।`, tWinP: (n, end) => end ? 'पूरा कोर्स पूरा हुआ। अपना प्रमाण-पत्र लीजिए।' : `Level\u00a0${n + 1} अब खुला है।`, tGo: n => `Level\u00a0${n} शुरू कीजिए`, tLose: k => `पास होने के लिए ${k} सही जवाब और चाहिए। ये पाठ फिर पढ़िए, फिर परीक्षा दोबारा दीजिए।`, tKeep: n => `Level\u00a0${n} पहले से पास है, इसलिए अगला स्तर खुला रहेगा।`,
   owner: 'आप owner हैं, इसलिए सब स्तर खुले हैं।', failT: 'पाठ लोड नहीं हुआ', failP: 'इंटरनेट देखकर फिर कोशिश कीजिए।', reload: 'फिर कोशिश कीजिए'
@@ -111,6 +114,16 @@ export const tier = (i, n) => {
 };
 export const ROOF = { flag: 'M181 5h25l-7 6.500 7 6.500h-25z', pole: 'M180 4v20', crown: 'M175 24h10c6 3 6 9 1 12h-12c-5-3-5-9 1-12zM160 42c2-6 38-6 40 0zM146 42h68c9 4 9 11 0 15h-68c-9-4-9-11 0-15zM156 57h48v7h-48z', ribs: 'M154 42c-3 5-3 10 0 15M167 42c-2 5-2 10 0 15M180 42v15M193 42c2 5 2 10 0 15M206 42c3 5 3 10 0 15', plinth: 'M2 343h356v20H2z', wheels: [24, 102, 180, 258, 336].map(x => `M${x - 9.5} 352a9.500 9.500 0 1 0 19 0a9.500 9.500 0 1 0-19 0zM${x} 342.500v19M${x - 9.5} 352h19M${x - 6.7} 345.300l13.400 13.400M${x + 6.7} 345.300l-13.400 13.400`).join(''), bowl: 'M2 14.500h20c-.5 5-4.500 8-10 8s-9.500-3-10-8z', flame: 'M12 0C16 5 17.200 8 15.800 11A4.200 4.200 0 0 1 8.200 11C6.800 8 8 5 12 0z', core: 'M12 6c1.600 2.200 1.800 3.500 1.100 4.900a1.300 1.300 0 0 1-2.200 0c-.7-1.400-.5-2.700 1.100-4.900z' };
 
+// ---------- whose voice reads ----------
+// Shown wherever something is read aloud. Every change is heard at once.
+const HELLO = 'Hello! I am your English friend. Shall we talk?';
+const nowVoice = () => { const v = voice(); return T.vo.now(T.vo.whos[v.who === 'm' ? 1 : 0], T.vo.hows[HOW.indexOf(v.how)]); };
+export const voiceBox = (open = false) => {
+  if (!canSay) return ''; const v = voice(), seg = (name, title, keys, labels) => `<fieldset class="seg"><legend>${title}</legend>${keys.map((k, i) => `<label><input type="radio" name="vo-${name}" value="${k}"${v[name] === k ? ' checked' : ''}><span>${labels[i]}</span></label>`).join('')}</fieldset>`;
+  return `<details class="group en-vo"${open ? ' open' : ''}><summary><span><h3>${T.vo.t}</h3><small>${nowVoice()}</small></span>${icon('chev', 'chev')}</summary><div class="en-set">${seg('who', T.vo.who, ['f', 'm'], T.vo.whos)}${seg('how', T.vo.how, HOW, T.vo.hows)}<p><button type="button" class="en-hear" data-say="${HELLO}">${ic('say')}<span>${T.vo.hear}</span></button></p><p class="hint">${T.vo.note}</p></div></details>`;
+};
+document.addEventListener('change', ev => { const i = ev.target.closest('.en-vo input'); if (!i) return; setVoice({ [i.name.slice(3)]: i.value }); $$('.en-vo summary small').forEach(x => { x.textContent = nowVoice(); }); say(HELLO); });
+
 // ---------- the screen of a lesson, talk or round ----------
 export function frame({ title, sub = '', back = 'english.html', steps = '', tone = 'blue', langs }) {
   hush(); stop(); document.body.classList.add('play'); document.body.classList.remove('calling'); main.dataset.tone = tone; main.className = ''; document.documentElement.scrollTop = 0;
@@ -140,7 +153,7 @@ export function round(list, done) {
   const show = () => {
     if (!queue.length) return done(right, total);
     const q = queue.shift(), second = q.second; if (!second) at++; progress((at - 1) / total);
-    const talk = q.say && canSay, latin = s => /^[\x20-\x7e‘’“”–—₹…]+$/.test(s);
+    const talk = q.say && canSay;
     $('#st').innerHTML = `<section class="en-q"><p class="qno">${second ? `<span class="badge">${T.again}</span>` : `<span>${N(at)} / ${N(total)}</span>`}${row > 2 ? `<span class="en-row">${lamp('lit')}${T.row(row)}</span>` : ''}</p>
 <h2 class="qtext" id="qt" tabindex="-1">${mark2(q.q)}</h2>${talk ? `<button type="button" class="en-hear" data-say="${esc(q.say)}">${ic('say')}<span>${T.listen}</span></button>` : ''}
 <div class="opts" role="group" aria-labelledby="qt">${q.o.map((o, i) => `<button type="button" class="opt" data-i="${i}"><span class="k">${'ABCD'[i]}</span><span>${mark2(o)}</span><em></em></button>`).join('')}</div><div id="after"></div></section>`;
@@ -155,7 +168,7 @@ export function round(list, done) {
       save(); chime(ok ? 'right' : 'wrong'); if (navigator.vibrate && !ok) navigator.vibrate(60);
       $('#after').innerHTML = `<div class="why ${ok ? '' : 'miss'}"><b>${ok ? pickOne(T.good) : T.nope}</b>${mark(q.why)}${!ok && !second && queue.at(-1)?.second ? `<br><small>${T.back}</small>` : ''}</div>`; live($('#after').textContent);
       // the finished sentence is read aloud, so the ear learns it too
-      const full = /_{3,}/.test(q.q) ? q.q.replace(/_{3,}/, q.o[q.a]) : q.o[q.a]; if (ok && !talk && latin(full) && full.split(' ').length > 2) say(full);
+      const full = ok && !talk && C.finished(q); if (full) say(full);
       progress(at / total); go(queue.length ? T.next : T.finish, show); $('#go').focus({ preventScroll: true }); $('#after').scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
     };
   };

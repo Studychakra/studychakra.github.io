@@ -154,3 +154,12 @@ export function accepts(variants, heard) {
   }
   return best || { ok: false, heard: [].concat(heard)[0] || '' };
 }
+
+// The finished sentence of a question, which is read aloud after a right answer, or nothing
+export function finished(q) {
+  const gap = /_{3,}/g, right = q.o[q.a], parts = right.split(/,\s*/), n = (q.q.match(gap) || []).length, each = n > 1 && parts.length === n;
+  const s = (n ? q.q.replace(gap, () => each ? parts.shift() : right) : right).replace(/^Gap \(\d\):\s*/, ''); return /^[\x20-\x7e‘’“”–—₹…]+$/.test(s) && s.split(' ').length > 2 ? s : '';
+}
+
+// A written text as it is read aloud. The recorded voice finds its sound by this text too.
+export const aloud = t => t.replace(/_{2,}/g, ' blank ').replace(/\s*\/\s*/g, ', ').replace(/’/g, "'").replace(/[“”"()→+=×*]/g, ' ').replace(/…/g, ' ').replace(/\s+/g, ' ').trim();

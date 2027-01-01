@@ -1,32 +1,31 @@
 // The voice of the English course: reading aloud, listening to the learner, and the small sounds of the games.
 // Reading aloud works in almost every browser. Listening needs Chrome, Edge or Safari: the browser itself turns speech into text.
-const synth = window.speechSynthesis, Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
-export const canSay = !!synth && 'SpeechSynthesisUtterance' in window, canHear = !!Rec;
+import { aloud } from './english-core.js';
+import { recorded, quiet, plays, phoneVoice } from './english-voice.js';
+const synth = 'SpeechSynthesisUtterance' in window ? window.speechSynthesis : null, Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+export const canSay = !!synth || plays, canHear = !!Rec; synth?.getVoices();       // some browsers only collect their voices after they were asked once
 
-// An Indian English voice if the phone has one, then British, then American
-const ORDER = ['en-in', 'en-gb', 'en-us', 'en']; let voice = null, turn = 0, keep = null;
-function choose() {
-  const rank = l => { const i = ORDER.findIndex(x => l.startsWith(x)); return i < 0 ? 9 : i; };
-  const list = synth.getVoices().map(v => ({ v, l: (v.lang || '').toLowerCase().replace('_', '-') })).filter(x => x.l.startsWith('en')).sort((a, b) => rank(a.l) - rank(b.l));
-  voice = list[0]?.v || null;
-}
-if (canSay) { choose(); synth.addEventListener?.('voiceschanged', choose); }
-
-const aloud = t => t.replace(/_{2,}/g, ' blank ').replace(/\s*\/\s*/g, ', ').replace(/’/g, "'").replace(/[“”"()→+=×*]/g, ' ').replace(/…/g, ' ').replace(/\s+/g, ' ').trim();
+let turn = 0, keep = null;
 // Resolves when the reading is over: true if it was read to the end
-export function say(text, slow = false) {
-  const t = aloud(text), my = ++turn; if (!canSay || !t) return Promise.resolve(false);
-  const busy = synth.speaking || synth.pending; if (busy) synth.cancel();
+export async function say(text, slow = false) {
+  const t = aloud(text), my = ++turn; if (!canSay || !t) return false; still();
+  const r = await recorded(text, slow, () => my === turn); if (my !== turn) return false;
+  return r ?? phone(t, slow, my);
+}
+// The phone reads a text that was not recorded
+function phone(t, slow, my) {
+  if (!synth) return false; const busy = synth.speaking || synth.pending; if (busy) synth.cancel();
   return new Promise(done => {
-    let timer; const over = ok => { clearTimeout(timer); done(ok && my === turn); };
+    let timer; const over = ok => { clearTimeout(timer); done(ok && my === turn); }, v = phoneVoice();
     const u = keep = new SpeechSynthesisUtterance(t);          // kept, because Chrome forgets to report the end of a reading it has thrown away
-    if (voice) u.voice = voice; u.lang = voice ? voice.lang.replace('_', '-') : 'en-IN'; u.rate = slow ? .55 : .88;
+    if (v.voice) u.voice = v.voice; u.lang = v.lang; u.pitch = v.pitch; u.rate = slow ? .55 : .88;
     u.onend = () => over(true); u.onerror = () => over(false);
     timer = setTimeout(() => over(true), 2600 + t.length * (slow ? 200 : 115));   // some phones never report the end
     setTimeout(() => { if (my !== turn) return over(false); try { synth.speak(u); } catch { over(false); } }, busy ? 80 : 0);
   });
 }
-export function hush() { turn++; if (canSay && (synth.speaking || synth.pending)) synth.cancel(); }
+function still() { quiet(); if (synth && (synth.speaking || synth.pending)) synth.cancel(); }
+export function hush() { turn++; still(); }
 
 // Resolves to { heard: [what the browser thinks it heard, best first] } or { error: 'none' | 'not-allowed' | 'no-speech' | 'network' | 'stopped' | ... }.
 // "part" gets the words while the learner still speaks.
