@@ -48,9 +48,13 @@ export const wordAsked = t => { const s = String(t).trim().replace(/[?.!]+$/, ''
 export const sayAsked = t => { const s = String(t).trim().replace(/[?.!।]+$/, '').replace(/[“”"]/g, '').trim(), m = /(?:how (?:do|can|should|to) (?:you|i|we)?\s*(?:say|tell|speak|write)\s+(.+?)\s+in english|what (?:is|do (?:you|we) (?:say|call)(?: for)?) (.+?) in english|translate (.+?)(?: (?:in|into|to) english)?|^(.+?) (?:ko|ku|कु|को|କୁ)?\s*(?:english|angrezi|ingraji|अंग्रेज़ी|अंग्रेजी|इंग्लिश|ଇଂରାଜୀ|ଇଂରାଜି|ଇଂଲିଶ୍)\s*(?:me|mein|mai|re|में|मे|ରେ)?\s*(?:kya|ka?na|kan|kaise|kemiti|क्या|कैसे|କ'ଣ|କ’ଣ|କଣ|କେମିତି|କିପରି).*)$/iu.exec(s), w = m && (m[1] || m[2] || m[3] || m[4]).replace(/(?:କୁ|को|ko|ku)$/iu, '').trim(); return w || ''; };
 
 // ---------- what is shown and what is read aloud ----------
-// {…} is only shown, and only when the name is known. [a/b] is the form for the voice of a man and for that of a woman.
+// {…} is only shown; with "name" in it only when the name is known. [a/b] is the form for the voice of a man and for that of a woman.
 export const spoken = t => t.replace(/\{[^}]*\}/g, '');
-export const shown = (t, name = '', woman = true) => t.replace(/\{([^}]*)\}/g, (_, x) => name ? x.replace('name', name) : '').replace(/\[([^/\]]*)\/([^\]]*)\]/g, woman ? '$2' : '$1');
+export const shown = (t, name = '', woman = true) => t.replace(/\{([^}]*)\}/g, (_, x) => name || !x.includes('name') ? x.replace('name', name) : '').replace(/\[([^/\]]*)\/([^\]]*)\]/g, woman ? '$2' : '$1');
+
+// Words that nobody should have to translate first. Gives the English sentence that the partner answers.
+const GRAVE = [['I want to die.', /आत्महत्या|ख़ुदकुशी|खुदकुशी|मर(?:ना|ने|\s?जाना|\s?जाने) (?:चाह|का मन|की इच्छा)|(?:जीना|जीने|ज़िंदा रहना|जिंदा रहना) (?:नहीं चाह|का मन नहीं|की इच्छा नहीं)|जान दे (?:दूँ|दूं|देना चाह)|ଆତ୍ମହତ୍ୟା|ମରି(?:ବା|ଯିବା)(?:କୁ|ର) (?:ଚାହ|ଇଚ୍ଛା|ମନ)|ବଞ୍ଚିବା(?:କୁ|ର) (?:ଚାହୁଁନ|ଚାହେଁ ନ|ଇଚ୍ଛା ନା|ମନ ନା)|\b(?:aa?tma ?hat+ya|khud ?kushi|mar(?:na|ne| jana) (?:chah|ka man)|ji+na nahi+n? chah|mari(?:ba|jiba)(?:ku|ra) (?:chah|ichh?a|mana)|banchibaku (?:chahunah?|chahu?ni))/i], ['Someone abuses me.', /बलात्कार|ब्लैक ?मेल|ବଳାତ୍କାର|ଦୁଷ୍କର୍ମ|ବ୍ଲାକ୍?\s?ମେଲ୍?|\b(?:balatkar|blackmail)\b/i]];
+export const grave = t => GRAVE.find(([, r]) => r.test(t))?.[0] || '';
 
 const HELP = '(?:is|are|am|was|were|do|does|did|will|would|can|could|should|shall|has|have|may)';
 const QUESTION = new RegExp(`^ (?:(?:and|but|so|then|okay|ok|well|please) )?(?:(?:what|who|whom|whose|which|where|when|why|how)(?: (?!i |you |he |she |we |they |it )\\S+){0,2} ${HELP} |${HELP} (?:i|you|he|she|it|we|they|there|this|that|my|your|the|people) |who \\S+|(?:please )?(?:tell|teach|show|give) me )`);

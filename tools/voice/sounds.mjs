@@ -12,13 +12,16 @@ const OWN = {
   Bhubaneswar: ['bʰˌʊbəneːʃʋˈəɾ', 'bˌuːbənˈAʃwə', 'bˌubənˈAʃwəɹ'], Aadhaar: ['ˈaːdʰaːɾ', 'ˈɑːdhɑː', 'ˈɑdhɑɹ'], Sambalpur: ['sˈəmbəlpˌʊɾ', 'sˈʌmbəlpˌʊə', 'sˈʌmbəlpˌʊɹ'], Mahanadi: ['məhaːnˈədiː', 'məhˈɑːnədi', 'məhˈɑnədi'], Delhi: ['dˈɛːliː', 'dˈɛli', 'dˈɛli'],
   Himalayas: ['hɪmˈaːləjəz', 'hˌɪməlˈAəz', 'hˌɪməlˈAəz'], Ramayana: ['ɾaːmˈaːjəɳ', 'ɹɑːmˈIənə', 'ɹɑmˈIənə'], Gopal: ['ɡoːpˈaːl', 'ɡQpˈɑːl', 'ɡOpˈɑl'], Mohan: ['mˈoːhən', 'mˈQhən', 'mˈOhən'], Gandhiji: ['ɡˈaːndʰiːʤiː', 'ɡˈɑːndiʤi', 'ɡˈɑndiʤi'],
   Rourkela: ['ɾaʊɾkˈeːlaː', 'ɹWkˈAlə', 'ɹWɹkˈAlə'], Balipada: ['bˌaːliːpˈədaː', 'bˌɑːlipˈʌdɑː', 'bˌɑlipˈʌdɑ'], Khordha: ['kʰˈoːɾdʰaː', 'kˈɔːdə', 'kˈɔɹdə'], Sahu: ['sˈaːhuː', 'sˈɑːhuː', 'sˈɑhu'], Ganjam: ['ɡˈənʤaːm', 'ɡˈʌnʤəm', 'ɡˈʌnʤəm'], brinjal: ['bɾˈɪnʤəl', 'bɹˈɪnʤəl', 'bɹˈɪnʤəl'],
-  enquiry: ['ɪŋkʋˈaːɪɾiː', 'ɪŋkwˈIəɹi', 'ɪnkwˈIɹi']
+  enquiry: ['ɪŋkʋˈaːɪɾiː', 'ɪŋkwˈIəɹi', 'ɪnkwˈIɹi'],
+  Chakra: ['ʧˈəkɾə', 'ʧˈʌkɹə', 'ʧˈʌkɹə'], Chilika: ['ʧˈɪlɪkaː', 'ʧˈɪlɪkə', 'ʧˈɪlɪkə'], Hirakud: ['hˈiːɾaːkˌʊd', 'hˈɪɹəkˌʊd', 'hˈɪɹəkˌʊd'], Konark: ['koːɳˈaːɾk', 'kQnˈɑːk', 'kOnˈɑɹk'], Pakhala: ['pˈɔkʰaːlˌɔ', 'pəkˈɑːlə', 'pəkˈɑlə'], pitha: ['pˈɪʈʰaː', 'pˈɪtɑː', 'pˈɪtɑ'],
+  Raja: ['ɾˈɔːʤɔ', 'ɹˈɒʤə', 'ɹˈɔʤə'], Rath: ['ɾˈətʰ', 'ɹˈʌt', 'ɹˈʌt'], Yatra: ['jˈaːtɾaː', 'jˈɑːtɹə', 'jˈɑtɹə'], Durga: ['dˈʊɾɡaː', 'dˈʊəɡə', 'dˈʊɹɡə'], Puja: ['pˈuːʤaː', 'pˈuːʤə', 'pˈuʤə'], Diwali: ['dɪʋˈaːliː', 'dɪwˈɑːli', 'dɪwˈɑli'],
+  Virat: ['ʋɪɾˈaːʈ', 'vɪɹˈɑːt', 'vɪɹˈɑt'], Kohli: ['kˈoːhliː', 'kˈQli', 'kˈOli'], Dangal: ['dˈəŋɡəl', 'dˈʌŋɡəl', 'dˈʌŋɡəl'], Amit: ['əmˈɪt', 'əmˈɪt', 'əmˈɪt'], biryani: ['bɪɾjˈaːniː', 'bˌɪɹiˈɑːni', 'bˌɪɹiˈɑni'], Moti: ['mˈoːtiː', 'mˈQti', 'mˈOti'], Das: ['dˈaːs', 'dˈɑːs', 'dˈɑs']
 };
 // Words with two pronunciations, where the dictionary chose the other one: { text: { word: sounds } }
-const READ = ['ɾˈiːɖ', 'ɹˈiːd', 'ɹˈid'], PERFECT = ['pˈəɾfɛkʈ', 'pˈɜːfɪkt', 'pˈɜɹfɪkt'];
+const READ = ['ɾˈiːɖ', 'ɹˈiːd', 'ɹˈid'], PERFECT = ['pˈəɾfɛkʈ', 'pˈɜːfɪkt', 'pˈɜɹfɪkt'], USED = ['jˈuːsʈ', 'jˈuːst', 'jˈust'];
 const HERE = {
   'I read a newspaper every day.': { read: READ }, 'The more you read, the more you learn.': { read: READ }, Perfect: { Perfect: PERFECT }, 'Perfect Continuous': { Perfect: PERFECT },
-  close: { close: ['klˈoːz', 'klˈQz', 'klˈOz'] }, increase: { increase: ['ɪŋkɾˈiːs', 'ɪnkɹˈiːs', 'ɪnkɹˈis'] }, 'used to': { used: ['jˈuːsʈ', 'jˈuːst', 'jˈust'] }
+  close: { close: ['klˈoːz', 'klˈQz', 'klˈOz'] }, increase: { increase: ['ɪŋkɾˈiːs', 'ɪnkɹˈiːs', 'ɪnkɹˈis'] }, 'used to': { used: USED }, 'No, I am used to it.': { used: USED }, 'Very good! Stay calm, and read every question twice.': { read: READ }
 };
 // A letter that stands alone is read by its name
 const NAMES = { a: 'ˈA', b: 'bˈi', c: 'sˈi', d: 'dˈi', e: 'ˈi', f: 'ˈɛf', g: 'ʤˈi', h: 'ˈAʧ', i: 'ˈI', j: 'ʤˈA', k: 'kˈA', l: 'ˈɛl', m: 'ˈɛm', n: 'ˈɛn', o: 'ˈO', p: 'pˈi', q: 'kjˈu', r: 'ˈɑɹ', s: 'ˈɛs', t: 'tˈi', u: 'jˈu', v: 'vˈi', w: 'dˈʌbəlju', x: 'ˈɛks', y: 'wˈI', z: 'zˈi' };

@@ -7,7 +7,7 @@
 #   & | line                       another line for the same case  > | line     said right after the line before
 #   ~ words | line                 the reaction to the answer, when the line before ended with a question
 #   ! divides the rules M: grave matters come before everything, events and feelings after the reactions "=", the rest last
-# Every line is English | Odia | Hindi. "@name" stands for a line L. {…} is only shown, not spoken.
+# Every line is English | Odia | Hindi. "@name" stands for a line L. {…} is only shown, not spoken; with "name" in it only when the name is known.
 # Words: a/b = a or b, "a,b" = one of these words, * = some words or none, _ = one word, x~ = begins with x, ^ and $ = begin and end, " !a/b" = but not with these.
 
 # ---------- lines for the program ----------
@@ -80,10 +80,10 @@ L idea | I do not know. | ମୁଁ ଜାଣେ ନାହିଁ। | मुझ�
 & | Please say it again slowly. | ଦୟାକରି ଆଉ ଥରେ ଧୀରେ କୁହ। | कृपया फिर से धीरे बोलो।
 & | Let us talk about something else. | ଚାଲ ଅନ୍ୟ କିଛି ବିଷୟରେ କଥା ହେବା। | चलो किसी और चीज़ के बारे में बात करें।
 L care | I am very sorry that you feel so bad. Please do not stay alone with it. | ତୁମକୁ ଏତେ ଖରାପ ଲାଗୁଛି ଶୁଣି ବହୁତ ଦୁଃଖ ଲାଗିଲା। ଦୟାକରି ଏକା ରୁହ ନାହିଁ। | मुझे बहुत दुख है कि तुम्हें इतना बुरा लग रहा है। कृपया अकेले मत रहो।
-> | Talk to someone you trust today. In India you can call one four four one six at any time. It is free. | ଆଜି ହିଁ ବିଶ୍ୱାସ ଥିବା କାହା ସହ କଥା ହୁଅ। ଭାରତରେ ଯେକୌଣସି ସମୟରେ 14416 ନମ୍ବରକୁ ଫୋନ୍ କରିପାରିବ। ଏହା ମାଗଣା। | आज ही किसी भरोसेमंद इंसान से बात करो। भारत में किसी भी समय 14416 पर फ़ोन कर सकते हो। यह मुफ़्त है।
+> | Talk to someone you trust today. In India you can call one four four one six{ (14416)} at any time. It is free. | ଆଜି ହିଁ ବିଶ୍ୱାସ ଥିବା କାହା ସହ କଥା ହୁଅ। ଭାରତରେ ଯେକୌଣସି ସମୟରେ 14416 ନମ୍ବରକୁ ଫୋନ୍ କରିପାରିବ। ଏହା ମାଗଣା। | आज ही किसी भरोसेमंद इंसान से बात करो। भारत में किसी भी समय 14416 पर फ़ोन कर सकते हो। यह मुफ़्त है।
 L harm | I am very sorry. That is not right, and it is not your fault. | ମୁଁ ବହୁତ ଦୁଃଖିତ। ଏହା ଠିକ୍ ନୁହେଁ, ଆଉ ଏଥିରେ ତୁମର ଦୋଷ ନାହିଁ। | मुझे बहुत दुख है। यह ठीक नहीं है, और इसमें तुम्हारी ग़लती नहीं है।
-> | Please tell someone you trust today. If you are in danger, call one one two at once. | ଦୟାକରି ଆଜି ହିଁ ନିଜର ବିଶ୍ୱାସୀ କାହାକୁ କୁହ। ବିପଦ ଥିଲେ ତୁରନ୍ତ ୧୧୨ କୁ ଫୋନ୍ କର। | कृपया आज ही किसी भरोसे वाले को बताओ। ख़तरा हो, तो तुरंत 112 पर फ़ोन करो।
-L care2 | Thank you for telling me. You are not alone. Please call one four four one six now. | କହିଥିବାରୁ ଧନ୍ୟବାଦ। ତୁମେ ଏକା ନୁହଁ। ଦୟାକରି ଏବେ 14416 କୁ ଫୋନ୍ କର। | बताने के लिए धन्यवाद। तुम अकेले नहीं हो। कृपया अभी 14416 पर फ़ोन करो।
+> | Please tell someone you trust today. If you are in danger, call one one two{ (112)} at once. | ଦୟାକରି ଆଜି ହିଁ ନିଜର ବିଶ୍ୱାସୀ କାହାକୁ କୁହ। ବିପଦ ଥିଲେ ତୁରନ୍ତ ୧୧୨ କୁ ଫୋନ୍ କର। | कृपया आज ही किसी भरोसे वाले को बताओ। ख़तरा हो, तो तुरंत 112 पर फ़ोन करो।
+L care2 | Thank you for telling me. You are not alone. Please call one four four one six{ (14416)} now. | କହିଥିବାରୁ ଧନ୍ୟବାଦ। ତୁମେ ଏକା ନୁହଁ। ଦୟାକରି ଏବେ 14416 କୁ ଫୋନ୍ କର। | बताने के लिए धन्यवाद। तुम अकेले नहीं हो। कृपया अभी 14416 पर फ़ोन करो।
 L polite | Let us use kind words, please. | ଦୟାକରି ଭଲ ଭାଷାରେ କଥା ହେବା। | कृपया अच्छे शब्दों में बात करें।
 L joke | A teacher asks: Why are you late? The boy says: I am not late. The bell was early! | ଶିକ୍ଷକ ପଚାରିଲେ: ତୁମେ ବିଳମ୍ବ କାହିଁକି କଲ? ପିଲାଟି କହିଲା: ମୁଁ ବିଳମ୍ବ କରିନାହିଁ। ଘଣ୍ଟି ଆଗରୁ ବାଜିଗଲା! | शिक्षक ने पूछा: तुम देर से क्यों आए? लड़का बोला: मैं देर से नहीं आया। घंटी जल्दी बज गई!
 & | What has hands but cannot clap? A clock! | କାହାର ହାତ ଅଛି କିନ୍ତୁ ତାଳି ମାରିପାରେ ନାହିଁ? ଘଣ୍ଟାର! | किसके हाथ होते हैं पर वह ताली नहीं बजा सकती? घड़ी!
@@ -461,7 +461,7 @@ M village,town,city | Every place has its own charm. | ପ୍ରତ୍ୟେକ 
 # ---------- signs for the program ----------
 S care | kill myself/want to die/wish to die/want death/end my life/end my own life/end it all/suicide/not want to live$/not want to live any more,anymore,longer/not want to be alive/no reason to live/hurt,harm,cut myself/tired of life,living$/better if i die,died/want to finish my life/life is not worth
 S harm | beat,beats,beating,hit,hits,slap,slaps,slapped,kicked,kicks me/beaten,slapped by/harass~/abuse,abuses,abused,abusing me/i was,am abused/rape~/molest~/blackmail~/threatens,threatened,threatening me/touched,touches,touching me !story,film,song,book,words,heart/domestic violence/stalks,stalking me
-S rude | fuck~/bitch/bastard/asshole/shit/sex/sexy/nude/porn/shut up/you are * stupid,idiot,mad,useless,foolish,fool/you idiot,fool
+S rude | fuck~/bitch/bastard/asshole/shit/have,having,want,do,doing,like,love,need,about sex/sex with,chat,video,story,talk/sexy/nude/porn/shut up/you are * stupid,idiot,mad,useless,foolish,fool/you idiot,fool
 S bye | ^bye/^goodbye/^good bye/^good night/^see you/ok,okay see you/see you tomorrow,soon,later,again/^ok,okay bye/i have,need to go$/i have,need to go now/i must go$/i must go now/i am going now/i want to stop$/^stop$/let us stop$/end the talk/talk to you later/that is all for today/bye$/bye bye
 S repeat | say,tell it,that,this? again/^please,can,could * say * again/^again$/one more time/please repeat/repeat it,that,please/^repeat/^pardon/once more/^come again/what did you say/i did not,can not,could not hear/^again please/^again$
 S slow | speak,talk,say,tell,go * slowly,slow,slower/^slowly/^slow$/slow down/you are * too fast/^too fast/please slowly !^i,my,we,he,she,they

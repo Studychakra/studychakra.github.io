@@ -6,7 +6,7 @@ import { hearOn } from './english-mic.js';
 import { prepare, voice } from './english-voice.js';
 import { check } from './english-check.js';
 import { normal, PASS } from './english-core.js';
-import { partner, spoken, shown, sayAsked } from './english-partner.js';
+import { partner, spoken, shown, sayAsked, grave } from './english-partner.js';
 import * as A from './english-any.js';
 import { dial, wait } from './english-phone.js';
 import { e, T, mean, mark, ic, star, save, speakOn, frame, go, left, progress, live, confetti, voiceBox } from './english-ui.js';
@@ -33,7 +33,7 @@ function begin() {
     // x: what "take" made of the learner's words, text: these words. Gives what the partner says.
     answer(x, text) {
       all++; if (x.found) { if (!x.found.length) right++; store.recordAnswer({ correct: !x.found.length }); } if (x.was) keep.push(x);
-      const r = x.asked ? friend.saying([x.asked, '', '']) : friend.answer(x.en, text); e.friend = friend.memory(); save(); return r;
+      const r = x.asked ? friend.saying([x.asked, '', '']) : friend.answer(x.grave || x.en, text); e.friend = friend.memory(); save(); return r;
     },
     // The recordings of the topic are fetched as soon as the talk comes to it
     ready() { if (friend.topic !== near) { near = friend.topic; prepare(`free-${near}`); } }
@@ -41,8 +41,9 @@ function begin() {
 }
 const nice = s => { const t = s.trim(); return t && t[0].toUpperCase() + t.slice(1); };
 // What the learner wrote or said, in right English: { en, was: the own words when they differ, found: mistakes of an English sentence, asked: the English of a word that the learner asks for }.
-// null: there is no English now. "at" is the place for messages.
+// null: there is no English now. "at" is the place for messages. Somebody in great need gets the answer at once, in whatever language it was said.
 async function take(text, at) {
+  const g = grave(text); if (g) return { en: text, was: '', grave: g };
   const w = sayAsked(text); if (w && A.foreign(w)) { const x = await A.english(w, at); return x && { en: `How do you say “${w}” in English?`, was: '', asked: x.en }; }
   if (A.foreign(text)) { const x = await A.english(text, at); return x && { en: x.en, was: text }; }
   const en = check(text, true).fixed || nice(text); return { en, was: normal(en).join() === normal(text).join() ? '' : text, found: check(text).found };      // small letters and missing full stops are no mistakes in a talk
