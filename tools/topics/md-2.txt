@@ -60,13 +60,13 @@ Q. A hollow shaft and a solid shaft have the same weight, length and material. T
 - not able to carry torque
 > Its material lies farther from the axis, where the shear stress is high.
 
-Q. The diameter of a solid shaft is doubled. The torque that it can carry becomes
-* 8 times as large
-- 2 times as large
-- 4 times as large
-- 16 times as large
-> It grows with d³. The stiffness grows with d⁴, so 16 times.
-= 2 ** 3 == 8
+Q. A solid shaft of 40 mm is replaced by one of 50 mm of the same steel. How much more torque can it carry?
+* 95% more
+- 25% more
+- 56% more
+- 144% more
+> The torque grows with d³: 1.25³ = 1.95. The stiffness grows with d⁴, so by 144%.
+= near(1.25 ** 3, 1.953) and near(1.25 ** 4, 2.441)
 
 Q. Shafts up to about 90 mm diameter are mostly made by
 * cold drawing or turning from hot-rolled bars
@@ -80,7 +80,7 @@ Q. A transmission shaft is designed for stiffness. What is limited?
 - Only the weight
 - Only the shear stress
 - The temperature
-> For line shafts about 0.25° per metre is a usual limit for the twist.
+> Camshafts of engines may twist by about 0.25° per metre, line shafts by 2.5° to 3° per metre.
 
 Q. What is the purpose of a key?
 * To stop relative rotation between shaft and hub
@@ -151,7 +151,7 @@ Q. For a square key that is equally strong in shear and crushing, the allowed cr
 - equal to the allowed shear stress
 - half of the allowed shear stress
 - four times the allowed shear stress
-> l b τ = l (t/2) σ_c and b = t.
+> From $l b \tau = l \frac{t}{2} \sigma_c$ with b = t.
 
 Q. A key and its shaft are made of the same material. The key is as strong as the shaft in shear if its length is about (width d/4)
 * 1.57 d
@@ -173,7 +173,7 @@ Q. A keyway in a shaft
 - raises its strength
 - changes nothing
 - raises its stiffness
-> By Moore's formula the strength falls to about 75% for a usual keyway.
+> A common rule (ASME) takes only 75% of the allowed stress of a shaft without a keyway.
 
 Q. Which coupling is a rigid coupling?
 * Flange coupling
@@ -272,7 +272,7 @@ Q. A knuckle pin of 25 mm diameter carries 49.1 kN. What is its shear stress?
 
 Q. A journal bearing supports a load that acts
 * at a right angle to the shaft axis
-- along the shaft axis
+- along the shaft axis, from one end to the other
 - only when the shaft stands still
 - as a torque
 > Loads along the axis need a thrust bearing, such as a footstep or collar bearing.
@@ -294,7 +294,7 @@ Q. A journal of 60 mm diameter and 90 mm length carries 10.8 kN. What is the bea
 
 Q. In hydrodynamic lubrication, the pressure in the oil film is produced by
 * the motion of the journal that draws oil into a wedge-shaped gap
-- a pump outside the bearing
+- a pump outside the bearing that presses the oil into the gap all the time
 - the weight of the oil
 - the heat of the shaft
 > So at the start and the stop the surfaces still touch each other.
@@ -302,13 +302,13 @@ Q. In hydrodynamic lubrication, the pressure in the oil film is produced by
 Q. In a hydrostatic bearing,
 * oil is pumped in under pressure, so the shaft floats even at rest
 - no oil is used
-- the shaft must turn very fast before it floats
+- the shaft must turn very fast before the oil film can lift it from the metal
 - grease fills the space between balls
 > It is used for very heavy, slow parts such as large telescopes and mills.
 
 Q. Boundary lubrication means that
 * only a very thin film separates the surfaces, and their peaks touch
-- a thick film separates the surfaces completely
+- a thick film separates the surfaces completely at every point of the bearing
 - there is no lubricant at all
 - air is used as the lubricant
 > It happens at low speed, high load and at starting.
@@ -324,7 +324,7 @@ Q. At the lowest point of the Stribeck curve,
 * the lubrication changes from mixed to thick film
 - the shaft stands still
 - the viscosity is zero
-- the bearing has its largest friction
+- the bearing has its largest friction and its largest wear
 > A bearing should work well to the right of it, at about 3 times this value or more.
 
 Q. A bearing works in the thick-film range. Its temperature rises and the oil gets thinner. What happens to the friction?
@@ -335,9 +335,9 @@ Q. A bearing works in the thick-film range. Its temperature rises and the oil ge
 > Less friction means less heat. Left of the minimum it is the other way round, and the bearing may seize.
 
 Q. The Sommerfeld number contains
-* viscosity, speed, bearing pressure and the ratio of radius to clearance
+* viscosity, speed, pressure and the ratio of radius to clearance
 - only the load and the length
-- the hardness of the shaft and the lining
+- the hardness of the shaft, the hardness of the lining and the speed
 - the mass of the shaft
 > $S = \frac{\mu N}{p} \left(\frac{r}{c}\right)^2$. It has no dimension.
 
@@ -358,7 +358,7 @@ Q. A bearing has a radial clearance of 0.05 mm and an eccentricity ratio of 0.6.
 
 Q. The eccentricity ratio of a journal bearing is 0. Then the journal
 * turns in the middle of the bearing and carries no load
-- touches the bearing
+- touches the bearing at its lowest point and wears it
 - carries the largest load
 - stands still
 > At the value 1 the journal touches the bearing.
@@ -372,7 +372,7 @@ Q. The usual diametral clearance of a journal bearing is about
 
 Q. Petroff's equation gives the friction of a journal bearing that is
 * lightly loaded, with the journal in the middle
-- heavily loaded at low speed
+- heavily loaded at low speed, with mixed friction
 - without oil
 - filled with balls
 > $f = 2 \pi^2 \frac{\mu N}{p} \cdot \frac{r}{c}$
@@ -395,7 +395,7 @@ Q. Which property of an oil is the most important for a journal bearing?
 Q. The viscosity index of an oil tells
 * how little its viscosity changes with temperature
 - how thick it is at 20 °C
-- at which temperature it burns
+- at which temperature its vapour catches fire for the first time
 - how old it is
 > A high index is good. Multigrade engine oils have a high one.
 
@@ -410,12 +410,12 @@ Q. The flash point of an oil is the temperature at which
 * its vapour catches fire for a moment near a flame
 - it becomes solid
 - it starts to flow
-- it burns on by itself for hours
+- it burns on by itself for hours without any flame near it
 > The fire point, where it keeps burning, is a little higher. The pour point is the lowest temperature at which it flows.
 
 Q. Where is grease preferred to oil?
 * In slow or hard-to-reach bearings where oil would leak away
-- In fast turbine bearings that must be cooled
+- In fast turbine bearings where much heat must be carried away
 - In gearboxes at very high speed
 - In the cylinder of a petrol engine
 > Oil also carries heat away, grease does not.
@@ -431,12 +431,12 @@ Q. Bushes that need no oiling for a long time are made of
 * porous sintered bronze soaked with oil
 - hard chrome steel
 - glass
-- grey cast iron painted inside
+- grey cast iron that is painted inside
 > When the bush gets warm, the oil comes out of the pores.
 
 Q. A bearing material must have good embeddability. This means that it
 * takes in small dirt particles so that they do not scratch the shaft
-- bonds well to the steel shell
+- bonds so well to the steel shell that it never comes off it
 - stands high temperature
 - does not rust
 > Conformability means that it adapts to small errors of the shaft.
@@ -451,7 +451,7 @@ Q. The l/d ratio of a bearing is 0.5. This bearing is called
 Q. Why should the oil not be fed in where the film pressure is high?
 * The oil could not enter and the film would be disturbed
 - The oil would freeze
-- The shaft would stop at once
+- The shaft would stop at once and weld to the bearing
 - The pressure would become infinite
 > The hole and the grooves are placed in the unloaded part.
 
@@ -472,7 +472,7 @@ Q. Which bearing carries a large axial load of a turbine or ship's propeller sha
 Q. The bearings of a crankshaft are split into two halves so that
 * they can be fitted around the crank pins and journals
 - they need no oil
-- they can turn with the shaft
+- they can turn together with the shaft at high speed
 - they weigh twice as much
 > Plummer blocks also have a split bearing.
 
@@ -493,7 +493,7 @@ Q. Which bearing needs the smallest force to start to move?
 
 Q. At very high speed and for a very long life, large power plants use
 * journal bearings with thick-film lubrication
-- ball bearings filled with grease
+- deep groove ball bearings that are filled with grease
 - wooden bearings
 - needle bearings
 > Without metal contact there is almost no wear. They also damp vibration.
@@ -509,9 +509,24 @@ Q. The bearing pressure is halved and the speed is doubled with the same oil. Th
 Q. Air bearings are used
 * at very high speed and small load, as in dental drills
 - for railway axles
-- for heavy crane hooks
+- for heavy crane hooks at low speed in steel works
 - in crankshafts of trucks
 > Air has a very small viscosity, so friction is tiny, but it carries little.
+
+Q. A journal bearing runs in the thick-film range. Which change makes its oil film thicker?
+* A higher speed
+- A higher load
+- A thinner oil
+- A lower speed
+> The bearing characteristic number grows with viscosity and speed and falls with the bearing pressure.
+
+Q. A bearing must carry 12 kN at an allowed pressure of 1.5 MPa. Its length is twice its diameter. What diameter is needed?
+* 63 mm
+- 89 mm
+- 126 mm
+- 45 mm
+> 12,000 ÷ 1.5 = 8,000 mm² = 2d², so d = √4,000 = 63.
+= near(sqrt(12000 / 1.5 / 2), 63.2)
 
 ## Rolling bearings
 
@@ -630,13 +645,13 @@ Q. A ball bearing has C = 30 kN and an equivalent load of 6 kN. What is its rati
 > (30 ÷ 6)³ = 125.
 = (30 / 6) ** 3 == 125
 
-Q. The load on a ball bearing is doubled. Its life becomes
-* 1/8
-- 1/2
-- 1/4
-- 1/16
-> It changes with the third power of the load.
-= (1 / 2) ** 3 == 1 / 8
+Q. A ball bearing is used with only half of its former load. Its life becomes
+* 8 times as long
+- twice as long
+- 4 times as long
+- 10 times as long
+> It changes with the third power of the load. For a roller bearing it would be about 10 times.
+= 2 ** 3 == 8 and near(2 ** (10 / 3), 10.08)
 
 Q. The load on a ball bearing is reduced by 10%. Its life becomes about
 * 1.37 times as long
@@ -677,7 +692,7 @@ Q. The equivalent dynamic load of a bearing is
 - $P = X F_a + Y F_r$
 > X and Y are the radial and the thrust factor. V is 1 if the inner ring turns and 1.2 if the outer ring turns.
 
-Q. A bearing has F_r = 4 kN, F_a = 2 kN, X = 0.56, Y = 1.6 and V = 1. What is the equivalent load?
+Q. A bearing has a radial load of 4 kN and an axial load of 2 kN, with X = 0.56, Y = 1.6 and V = 1. What is the equivalent load?
 * 5.44 kN
 - 6.00 kN
 - 4.32 kN
@@ -772,12 +787,12 @@ Q. What is the contact stress between a ball and its race called?
 
 ## Gear design and springs
 
-Q. In the Lewis equation, a gear tooth is treated as
-* a cantilever beam
-- a simply supported beam
-- a column
-- a thin cylinder
-> The load acts at the tip, and the bending stress is largest at the root.
+Q. Which assumption is made in the Lewis equation?
+* One tooth carries the whole load at its tip
+- Three teeth share the load equally at any time
+- The tooth is twisted but not bent
+- The radial force causes the bending
+> The tooth is seen as a cantilever, and the bending stress is largest at the root.
 
 Q. The beam strength of a tooth by Lewis is (b = face width, m = module, Y = form factor)
 * $\sigma_b b m Y$
@@ -806,7 +821,7 @@ Q. Pinion and gear are made of the same material. Which one is weaker in bending
 - The gear
 - Both are equal
 - It depends on the oil
-> Its form factor is smaller. So pinions are often made of a harder steel. In general the product σ_b × Y decides.
+> Its form factor is smaller. So pinions are often made of a harder steel. In general the product $\sigma_b Y$ decides.
 
 Q. The face width of a spur gear is usually
 * 8 to 12 times the module
@@ -837,7 +852,7 @@ Q. Buckingham's equation gives for gears
 - the efficiency of a belt
 > A design is safe if the beam strength and the wear strength are larger than the dynamic load.
 
-Q. The force between two involute teeth acts along the line of action. Its radial component is (F_t = tangential force)
+Q. The force between two involute teeth acts along the line of action. Its radial component is ($F_t$ = tangential force)
 * $F_t \tan \varphi$
 - $F_t \sin \varphi$
 - $F_t \cos \varphi$
@@ -873,7 +888,7 @@ Q. The formative (virtual) number of teeth of a helical gear with T teeth and th
 - $T \sin \beta$
 > For a bevel gear it is $\frac{T}{\cos \gamma}$, with γ as the pitch angle.
 
-Q. The axial thrust of a helical gear with the tangential force F_t is
+Q. The axial thrust of a helical gear with the tangential force $F_t$ is
 * $F_t \tan \beta$
 - $F_t \cos \beta$
 - $F_t \sin \beta$

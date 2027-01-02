@@ -408,7 +408,7 @@ Q. Which line for changing stress joins the endurance limit with the yield stres
 - Mohr's envelope
 > It is the safest of the three. Goodman's line ends at the ultimate stress and so does Gerber's parabola.
 
-Q. The Goodman line has the equation (σ_a = amplitude, σ_m = mean stress)
+Q. The Goodman line has the equation ($\sigma_a$ = amplitude, $\sigma_m$ = mean stress)
 * $\frac{\sigma_a}{\sigma_e} + \frac{\sigma_m}{\sigma_u} = 1$
 - $\frac{\sigma_a}{\sigma_e} + \frac{\sigma_m}{\sigma_y} = 1$
 - $\frac{\sigma_a}{\sigma_u} + \frac{\sigma_m}{\sigma_e} = 1$
@@ -484,7 +484,7 @@ Q. Miner's rule for changing amplitudes says that failure comes when
 * $\sum \frac{n_i}{N_i} = 1$
 - $\sum n_i N_i = 1$
 - $\sum n_i = 1$
-- $\sum \frac{N_i}{n_i} = 1$
+- $\sum \frac{N_i}{n_i} = 0$
 > $n_i$ is the number of cycles at one stress level and $N_i$ the life at this level.
 
 Q. A part has used 40,000 cycles at a stress for which its life is 100,000 cycles. By Miner's rule, how many cycles are left at a stress with a life of 50,000 cycles?
@@ -641,14 +641,14 @@ Q. Per pitch, a joint has a tearing strength of 40 kN, a shearing strength of 25
 - 40 kN
 - 95 kN
 > The weakest way decides. Here the rivet shears off.
-= min(40, 25, 30) == 25
+= 25 < 30 < 40
 
-Q. The efficiency of a riveted joint is the ratio of
-* the smallest strength of the joint to the strength of the plate without holes
-- the strength of the rivet to the strength of the plate with holes
-- the weight of the rivets to the weight of the plate
-- the largest strength of the joint to the smallest one
-> It shows how much of the plate is used.
+Q. A riveted joint has an efficiency of 80%. What does this mean?
+* It carries 80% of the load of the plate without holes
+- It loses 80% of the strength of the plate
+- 80% of its rivets carry a load
+- It will last for 80% of the life of the plate
+> Efficiency = smallest strength of the joint ÷ strength of the solid plate.
 
 Q. The plate without holes carries 60 kN per pitch, and the joint fails at 42 kN. What is its efficiency?
 * 70%
@@ -866,10 +866,10 @@ Q. Why is about 12.5 mm added to the calculated length of each weld?
 > Crater and poor fusion make the ends weak.
 
 Q. The strength of a full-penetration butt weld in tension is
-* t l σ_t
-- 0.707 t l σ_t
-- 1.414 t l σ_t
-- 0.5 t l σ_t
+* $t l \sigma_t$
+- $0.707 \, t l \sigma_t$
+- $1.414 \, t l \sigma_t$
+- $0.5 \, t l \sigma_t$
 > Its throat is equal to the plate thickness. The reinforcement is not counted.
 
 Q. A butt weld joins plates of 12 mm thickness and 200 mm width. The allowed tensile stress of the weld is 80 MPa. Which load can it carry?
@@ -931,12 +931,12 @@ Q. Why are steels with high carbon content hard to weld?
 - They are too soft
 > Preheating and slow cooling help. Steels with a carbon equivalent below about 0.4% are easy to weld.
 
-Q. Which test finds cracks inside a weld without destroying it?
-* Ultrasonic or X-ray test
-- Tensile test
-- Bend test
-- Impact test
-> Dye penetrant and magnetic particle tests show cracks at the surface.
+Q. What does a dye penetrant test show on a weld?
+* Cracks that are open at the surface
+- Gas bubbles deep inside the weld
+- The tensile strength of the weld
+- The carbon content of the plate
+> For flaws inside, ultrasonic or X-ray tests are needed.
 
 Q. Undercut is a weld defect in which
 * a groove is melted into the plate beside the weld
@@ -1108,14 +1108,14 @@ Q. Which thread is used for the couplings of railway wagons and for bottle caps?
 Q. Why do power screws have square or trapezoidal threads and not V-threads?
 * Their friction is smaller
 - They are easier to cut than all others
-- They need no nut
+- They hold a tightened joint better without a lock nut
 - They look better
 > The square thread has the best efficiency, the trapezoidal one is stronger at the root and can be cut more easily.
 
 Q. Why is the lead screw of a lathe given an Acme thread?
 * The split nut can be closed on it easily
-- It has no friction
-- It has the best efficiency
+- It has no friction at all
+- It has a better efficiency than a square thread
 - It cannot wear
 > The sloped flanks guide the half nuts, and wear can be taken up.
 
@@ -1153,7 +1153,7 @@ Q. What is the yield stress of a bolt of the class 10.9?
 
 Q. A bolt of uniform strength is made by
 * turning the shank down to the core diameter or drilling a hole in it
-- making the head larger
+- making the head larger and the nut higher than usual
 - using two nuts
 - hardening the thread only
 > The whole shank then stretches, and the bolt takes up more shock energy.
@@ -1161,20 +1161,20 @@ Q. A bolt of uniform strength is made by
 Q. Why is a long, thin bolt better against shock loads than a short, thick one?
 * It can take up more strain energy
 - It is heavier
-- It has a larger stiffness
+- It has a much larger stiffness
 - It has more threads in the nut
 > The energy is proportional to the stretched volume at the same stress. Engine bolts are made so.
 
 Q. Two nuts are screwed tightly against each other on a bolt. This is done
 * to stop them from loosening by vibration
-- to double the strength of the bolt
+- to double the strength of the bolt under a shock load
 - to make the bolt longer
 - to protect the thread from rust
 > The second nut is a lock nut. Castle nut with split pin, spring washer and nylon insert are other ways.
 
 Q. What is the purpose of a plain washer under a nut?
 * To spread the load and protect the surface
-- To make the bolt stronger
+- To make the bolt stronger in shear and in bending
 - To shorten the bolt
 - To raise the pitch
 > A spring washer also keeps the joint tight.
@@ -1284,7 +1284,7 @@ Q. In a power screw, the compressive stress in the body is found with
 
 Q. The nut of a power screw is usually made of bronze or cast iron because
 * the nut should wear before the screw and have little friction
-- it must be stronger than the screw
+- it must be stronger and harder than the steel screw
 - steel cannot be threaded inside
 - it must rust
 > The nut is cheaper to replace.

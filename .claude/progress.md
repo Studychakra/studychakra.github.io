@@ -14,7 +14,7 @@ Cause: with a weak signal the page waited up to 3 seconds for each of five steps
 - Live: Heat Transfer, group `heat-topics`, 8 tests, 291 questions. All four subjects are done.
 - On 2 January 2027 the owner asked for Theory of Machines and Machine Design in the same way.
 - Live: Theory of Machines, group `tom-topics`, 11 tests, 400 questions.
-- Next step: Machine Design (`md-*.txt`, group `md-topics`, 9 topics of at least 35 questions): write, add to `SUBJECTS`, build, check, live. See which files exist already.
+- Live: Machine Design, group `md-topics`, 9 tests, 322 questions. All six subjects are done; nothing is left open here.
 - To add another subject: new file, entry in `SUBJECTS`, group id in `tools/rrb-je/check.mjs`. New questions for a finished subject go into a file with a name after its `first` value, so that the old order stays.
 
 ## Asked on 2 January 2027: weekly current affairs and an Odisha folder (live)
