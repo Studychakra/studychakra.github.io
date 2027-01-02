@@ -182,14 +182,13 @@ Q. According to the older Indian standard on limits and fits (IS 919), as most t
 > **Note:** newer editions contain some more letters and grades, so a question always refers to the standard it names.
 > **Remember:** 25 positions, 18 widths.
 
-Q. The standard tolerance unit is i = 0.45 D^(1/3) + 0.001 D, with D in mm and i in µm. What is i for D = 64 mm?
+Q. The standard tolerance unit is $i = 0.45 D^{1/3} + 0.001 D$, with D in mm and i in µm. What is i for D = 64 mm?
 * 1.86 µm
 - 1.80 µm
 - 3.66 µm
 - 2.44 µm
 > **Given:** D = 64 mm (geometric mean of a diameter step).
-> **Formula:** $i = 0.45 D^{1/3} + 0.001 D$
-> **Step 1:** the cube root of 64 is 4.
+> **Step 1:** D to the power 1/3 is the cube root. The cube root of 64 is 4.
 > **Step 2:** 0.45 × 4 = 1.80.
 > **Step 3:** 0.001 × 64 = 0.064.
 > **Step 4:** i = 1.80 + 0.064 = **1.86 µm**.

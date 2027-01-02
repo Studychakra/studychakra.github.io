@@ -53,6 +53,7 @@ Q. The service times at a counter are exponential with a mean of 4 minutes. A cu
 > **Typical mistake:** 4 − 3 = 1 minute. This would be right only for a constant service time of exactly 4 minutes.
 > **In symbols:** P(T > s + t, given T > s) = P(T > t).
 > **Why it is used:** the state of the system is then fully given by the number of customers in it, and this makes the formulas of the M/M/1 model so simple.
+= near(4 * exp(-3 / 4) / exp(-3 / 4), 4)
 
 Q. What does the notation M/M/2 stand for?
 * Random (Poisson) arrivals, exponential service times and two servers

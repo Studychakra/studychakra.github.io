@@ -224,8 +224,7 @@ Q. A machine costs ₹40,000. Depreciation is 20% a year by the declining balanc
 > **Formula:** book value = C (1 − r)ⁿ.
 > **Step 1:** 1 − 0.20 = 0.80.
 > **Step 2:** 0.80³ = 0.512.
-> **Step 3:** 40,000 × 0.512 = **₹20,480**.
-> **Year by year:** 32,000, then 25,600, then 20,480.
+> **Step 3:** 40,000 × 0.512 = **₹20,480**. Year by year: 32,000, then 25,600, then 20,480.
 > **Typical mistake:** taking 20% of ₹40,000 three times gives 40,000 − 24,000 = ₹16,000. This is the straight-line idea.
 > **Remember:** the charge is highest in the first year and becomes smaller each year.
 = near(40000 * (1 - 0.20) ** 3, 20480, 0.0001)

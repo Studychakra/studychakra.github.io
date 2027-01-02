@@ -438,7 +438,7 @@ Q. A keyway 3 mm deep is broached. Each cutting tooth removes a layer of 0.05 mm
 > **Given:** total depth h = 3 mm, rise per tooth 0.05 mm.
 > **Formula:** number of cutting teeth = h ÷ rise per tooth
 > **Step 1:** 3 ÷ 0.05 = **60**.
-> **In practice:** the last teeth of these are semi-finishing teeth with a smaller rise. Some finishing teeth without any rise are added, which only give the exact size.
+> **In practice:** some semi-finishing teeth with a smaller rise and some finishing teeth without any rise are added. The last ones only give the exact size.
 > **Length:** with a tooth spacing of, say, 10 mm the cutting part alone would be 600 mm long. This is why broaches are long and expensive.
 > **Use:** they pay only in quantity production, for keyways, splines and square holes. Roughing and finishing are done in one stroke.
 > **Remember:** the feed is built into the tool, the machine gives only the cutting movement.

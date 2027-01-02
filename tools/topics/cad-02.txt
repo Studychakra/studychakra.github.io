@@ -109,6 +109,7 @@ Q. A point (7, 2) is reflected about the line y = x. What is the image point?
 > **About the Y axis:** the sign of x changes, which gives (−7, 2).
 > **About the line y = −x:** the coordinates change places and both signs change, which gives (−2, −7).
 > **Use:** in CAD the command "mirror" draws only half of a symmetrical part and makes the other half by reflection.
+= near(7 * cos(rad(90)) + 2 * sin(rad(90)), 2) and near(7 * sin(rad(90)) - 2 * cos(rad(90)), 7)
 
 Q. A shear in the x direction with the factor 2 is applied to the point (3, 4), with the X axis as the fixed line. What is the new point?
 * (11, 4)

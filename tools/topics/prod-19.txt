@@ -1,0 +1,474 @@
+## Measuring instruments and surface finish
+
+Q. On what is the definition of the metre based today?
+* The distance that light travels in vacuum in a fixed time
+- The distance between two fine lines on a platinum bar
+- The distance between the end faces of a quartz rod
+- The length of a pendulum that beats once in a second
+> **Definition:** one metre is the distance that light travels in vacuum in 1/299,792,458 of a second. So the speed of light has a fixed value.
+> **Practice:** laboratories realise it with the wavelength of stabilised lasers, so it is called a wavelength standard. It does not wear or bend and is the same everywhere.
+> **Older standards:** first a line standard, the distance between two lines on a platinum–iridium bar. Then, from 1960 to 1983, a number of wavelengths of krypton-86 light.
+> **End standards:** for workshops, slip gauges and length bars are used, which are checked against light waves.
+> **Remember:** line standard, end standard, wavelength standard.
+
+Q. Why is a steel rule less accurate than a slip gauge?
+* The thickness of its lines and the viewing angle limit the reading
+- Its steel expands much more with temperature than that of a slip gauge
+- Its end faces are lapped and wear away quickly in normal use
+- Its lines are so fine that they can be seen only in ultraviolet light
+> **Line standard:** the length is the distance between two engraved lines. The lines are about 0.1 mm thick or more, and the eye can look at them at a slant (parallax error). So readings are good to about 0.2 to 0.5 mm.
+> **End standard:** the length is the distance between two flat, parallel, lapped faces. It can be exact to less than 1 µm.
+> **Strong points of the rule:** it is quick, cheap and has a wide range. Its scale does not wear as the end faces of gauges do.
+> **Material:** steel rules and slip gauges expand almost equally.
+> **Remember:** yard bar and rule: lines. Slip gauge and micrometer anvils: end faces.
+
+Q. The same length is measured ten times and the mean is taken. Which kind of error is made smaller by this?
+* Random error
+- Zero error of the instrument
+- Error from a wrong scale pitch
+- Error from a constant wrong temperature
+> **Random errors:** small changes of position, contact force and reading go sometimes up and sometimes down. In the mean value they partly cancel. The error of the mean falls with 1/√n.
+> **Systematic errors:** zero error, wrong scale and a constant wrong temperature act in the same direction every time. So the mean contains them in full size.
+> **Remedy for systematic errors:** calibrate the instrument and apply a correction.
+> **Link to the terms:** small random error means high precision. Small systematic error means high accuracy.
+> **Remember:** repeating makes a result more precise but not more correct.
+
+Q. On a vernier caliper with a least count of 0.02 mm the zero of the vernier has passed 32 mm. The 14th vernier line agrees with a main scale line. What is the reading?
+* 32.28 mm
+- 32.14 mm
+- 32.07 mm
+- 33.40 mm
+> **Given:** main scale reading 32 mm, vernier line in agreement n = 14, least count 0.02 mm.
+> **Formula:** reading = main scale + n × least count
+> **Step 1:** 14 × 0.02 = 0.28 mm.
+> **Step 2:** 32 + 0.28 = **32.28 mm**.
+> **Typical mistakes:** taking 14 as hundredths gives 32.14 mm. A least count of 0.1 mm would give 33.40 mm, which is more than one main division further and so impossible.
+> **Remember:** read first what the vernier zero has passed, then look for the line in agreement, and at the end correct the zero error.
+= near(32 + 14 * 0.02, 32.28, 0.0001)
+
+Q. The vernier scale of a bevel protractor has 12 divisions that cover 23 degrees of the main scale. What is its least count?
+* 5 minutes
+- 1 minute
+- 12 minutes
+- 23 minutes
+> **Given:** 12 vernier divisions = 23°, main scale division 1°.
+> **Step 1:** one vernier division = 23° ÷ 12 = 1.9167° = 1° 55'.
+> **Step 2:** two main scale divisions = 2°.
+> **Step 3:** least count = 2° − 1° 55' = 1/12 of a degree = **5 minutes**.
+> **Why two main divisions:** the vernier lines are then farther apart and easier to read, while the least count stays 1° ÷ 12.
+> **Use:** the bevel protractor measures angles between two faces directly. For more accuracy the sine bar is used.
+> **Remember:** 60 minutes ÷ 12 divisions = 5 minutes.
+= near((2 - 23 / 12) * 60, 5)
+
+Q. A micrometer has a screw of 0.5 mm pitch and 50 divisions on the thimble. The sleeve shows 7.5 mm, and line 28 of the thimble agrees with the reference line. What is the reading?
+* 7.78 mm
+- 7.28 mm
+- 7.53 mm
+- 10.30 mm
+> **Given:** sleeve reading 7.5 mm, thimble line 28, pitch 0.5 mm, 50 divisions.
+> **Step 1:** least count = 0.5 ÷ 50 = 0.01 mm.
+> **Step 2:** thimble reading = 28 × 0.01 = 0.28 mm.
+> **Step 3:** 7.5 + 0.28 = **7.78 mm**.
+> **Typical mistake:** overlooking the half-millimetre line on the sleeve gives 7.28 mm. This is the most common reading error with a micrometer.
+> **Remember:** the sleeve has whole millimetres on one side of the line and half millimetres on the other. Check first whether the half line can be seen.
+= near(7.5 + 28 * 0.5 / 50, 7.78, 0.0001)
+
+Q. A micrometer reads −0.03 mm when its anvils are closed. It shows 15.46 mm on a pin. What is the true diameter?
+* 15.49 mm
+- 15.43 mm
+- 15.46 mm
+- 15.52 mm
+> **Given:** zero error e = −0.03 mm, reading 15.46 mm.
+> **Formula:** true size = reading − zero error
+> **Step 1:** 15.46 − (−0.03) = 15.46 + 0.03 = **15.49 mm**.
+> **Sense:** the instrument shows too little at zero, so it shows too little everywhere. The missing amount has to be added.
+> **Typical mistake:** subtracting 0.03 mm gives 15.43 mm. This would be right for a positive zero error.
+> **Remember:** the correction has the opposite sign of the error. Better still, set the sleeve with the small key so that the zero is exact.
+= near(15.46 - (-0.03), 15.49, 0.0001)
+
+Q. What is the purpose of the ratchet stop on a micrometer?
+* To give the same measuring force each time
+- To lock the spindle after the measurement
+- To move the spindle quickly over long ways
+- To correct the zero error automatically
+> **How it works:** when the spindle touches the part with a certain force, the ratchet slips and clicks. So the spindle cannot be pressed on harder.
+> **Why it matters:** too much force bends the frame and flattens small or thin parts, so the reading becomes too small. Different force by different persons would give different readings.
+> **Locking:** this is the job of the lock nut or lock lever.
+> **Zero error:** it is corrected by turning the sleeve with a special key.
+> **Long ways:** the thimble is turned directly, and only the last contact is made with the ratchet.
+> **Remember:** two or three clicks, then read.
+
+Q. Which instrument satisfies Abbe's principle, that the scale should lie in line with the length to be measured?
+* Outside micrometer
+- Vernier caliper
+- Vernier height gauge
+- Gear tooth vernier
+> **Abbe's principle:** the smallest error arises when the measured length and the scale lie on the same straight line. A tilt then has almost no influence.
+> **Micrometer:** the axis of the screw, which is its scale, passes through the measured length.
+> **Vernier caliper:** the scale lies beside the jaws. If the sliding jaw tilts a little under the force, an error arises that grows with the distance from the beam. So the part should be held close to the beam.
+> **Height gauge and gear tooth vernier:** they have the same weak point, since their jaws also stand out from the scale.
+> **Remember:** this is one reason why the micrometer is more accurate than the caliper.
+
+Q. The size 41.125 mm is built up from a normal set of slip gauges with as few pieces as possible. Which piece is chosen first?
+* 1.005 mm
+- 1.120 mm
+- 9.000 mm
+- 30.000 mm
+> **Rule:** begin with the last decimal place and remove one place after the other.
+> **Step 1:** the last figure 5 in 41.125 is removed with the **1.005 mm** piece. The rest is 40.12 mm.
+> **Step 2:** 1.12 mm removes the next two decimals. The rest is 39 mm.
+> **Step 3:** 9 mm and 30 mm complete the size.
+> **Check:** 1.005 + 1.12 + 9 + 30 = 41.125 mm, four pieces.
+> **Reason:** starting with the largest piece often leads to more pieces, and each joint adds a small error.
+> **Remember:** clean the faces, slide them on each other crosswise and turn, until they stick without any air gap.
+= near(1.005 + 1.12 + 9 + 30, 41.125, 0.00001)
+
+Q. A sine bar has a distance of 100 mm between its rollers. A stack of 34.2 mm under one roller makes the top of the work parallel to the surface plate. What is the angle of the work?
+* 20°
+- 18.9°
+- 34.2°
+- 70°
+> **Given:** L = 100 mm, h = 34.2 mm.
+> **Formula:** $\sin\theta = \frac{h}{L}$
+> **Step 1:** sin θ = 34.2 ÷ 100 = 0.342.
+> **Step 2:** θ = arcsin 0.342 = **20°**.
+> **Typical mistakes:** using the tangent gives 18.9°, and using the cosine gives 70°. The bar itself is the sloping side of the triangle, so the sine is right.
+> **Procedure:** a dial gauge is moved along the top of the work, and the stack is changed until the reading stays constant.
+> **Remember:** the size of a sine bar is the distance between the centres of its rollers, usually 100, 200 or 250 mm.
+= near(100 * sin(rad(20)), 34.2)
+
+Q. Why does a sine bar become inaccurate at large angles?
+* A small error in the height then causes a large error in the angle
+- The rollers of the bar then lose contact with the surface plate
+- The slip gauges then expand more because of the greater height
+- The sine of a large angle then becomes smaller than the cosine
+> **Calculation:** from sin θ = h/L follows the error of the angle: dθ = dh ÷ (L cos θ).
+> **Effect:** the cosine becomes smaller with the angle. At 60° it is 0.5, so the same error of the height counts twice as much as near 0°. Near 90° the error would grow without limit.
+> **Further reason:** a steep bar stands less firmly, and the heavy work tends to slip.
+> **Remedy:** measure the complement, that is 90° − θ, from a surface at right angles, or use a sine centre or angle gauges.
+> **Others:** above 45° the sine is larger than the cosine, not smaller, and expansion plays no part here.
+> **Remember:** good up to about 45°, best for small angles.
+
+Q. A set of angle gauges contains the pieces 1°, 3°, 9°, 27° and 41°. How is an angle of 32° built with two pieces?
+* 41° and 9° with opposite slopes
+- 27° and 9° with opposite slopes
+- 27° and 3° with the same slope
+- 41° and 3° with the same slope
+> **Rule:** angle gauges are wedges. Two of them wrung together with the slopes in the same direction add up, with opposite slopes they are subtracted.
+> **Step 1:** 41° − 9° = **32°**.
+> **Others:** 27° − 9° = 18°, 27° + 3° = 30° and 41° + 3° = 44°.
+> **Gain of subtracting:** with a few pieces very many angles can be set. Together with the pieces in minutes and seconds the steps are only 3 seconds.
+> **Compare slip gauges:** their lengths can only be added, never subtracted in one stack.
+> **Remember:** each piece is marked with a sign that shows its thicker end.
+= 41 - 9 == 32
+
+Q. A spirit level shows a slope of 0.02 mm per metre for one division. On a base of 500 mm the bubble moves 3 divisions. What is the difference in height of the two ends?
+* 0.03 mm
+- 0.06 mm
+- 0.12 mm
+- 0.01 mm
+> **Given:** sensitivity 0.02 mm per m and division, 3 divisions, base length 500 mm = 0.5 m.
+> **Formula:** height difference = sensitivity × divisions × length
+> **Step 1:** slope = 0.02 × 3 = 0.06 mm per metre.
+> **Step 2:** on 0.5 m: 0.06 × 0.5 = **0.03 mm**.
+> **Typical mistake:** 0.06 mm holds only for a length of one metre.
+> **As an angle:** 0.02 mm per metre is about 4 seconds of arc.
+> **Use:** levelling of machines, straightness and flatness of beds, by moving the level step by step.
+> **Remember:** a larger radius of the glass tube makes the level more sensitive.
+= near(0.02 * 3 * 0.5, 0.03)
+
+Q. Which instrument is a spirit level on a rotating member with a scale of degrees, used to measure the slope of a surface?
+* Clinometer
+- Autocollimator
+- Sine centre
+- Planimeter
+> **Clinometer:** the base is put on the sloping surface, and the member with the level is turned until the bubble is in the middle. The scale then shows the angle to the horizontal.
+> **Uses:** angles of large machine parts, setting of tables, checking clearance angles on big cutting tools.
+> **Difference between two faces:** read both slopes and subtract them.
+> **Others:** the autocollimator measures very small changes of angle with a beam of light. The sine centre is a sine bar with centres for conical parts. The planimeter measures areas on a drawing.
+> **Remember:** the spirit level alone measures only very small slopes, the clinometer any angle.
+
+Q. An autocollimator has an objective of 500 mm focal length. The plane mirror tilts by 1 minute (0.000291 rad). How far does the image move?
+* 0.29 mm
+- 0.15 mm
+- 0.58 mm
+- 1.00 mm
+> **Given:** f = 500 mm, θ = 1 minute = 0.000291 rad.
+> **Rule:** a mirror that tilts by θ turns the reflected ray by 2 θ.
+> **Formula:** $x = 2 f \theta$
+> **Step 1:** 2 × 500 = 1,000 mm.
+> **Step 2:** 1,000 × 0.000291 = **0.29 mm**.
+> **Typical mistake:** forgetting the 2 gives 0.15 mm.
+> **Note:** the distance between mirror and instrument does not appear, because the light comes as a parallel beam. So a long machine bed can be checked.
+> **Uses:** straightness of guideways, flatness of surface plates, squareness, and checking of index tables.
+= near(2 * 500 * 0.000291, 0.291)
+
+Q. What does a comparator measure?
+* The difference between a part and a set standard size
+- The full size of a part without any standard piece
+- The hardness of a part compared with a test block
+- The ratio between the length and the width of a part
+> **Working:** the instrument is first set to zero with a slip gauge or master part. Then the part is put in its place, and the pointer shows how much larger or smaller it is.
+> **Strong point:** the small difference is magnified from some hundred up to many thousand times. So deviations of about 1 µm can be seen, and the operator needs little skill.
+> **Weak point:** the range is small, and a standard is needed for each size.
+> **Kinds:** mechanical (dial gauge, Mikrokator), optical, electrical (LVDT), pneumatic.
+> **Compare:** micrometers and vernier calipers give the full size and are direct measuring instruments.
+> **Remember:** ideal for checking large numbers of equal parts.
+
+Q. Which mechanical comparator magnifies with a thin twisted metal strip and has almost no friction?
+* Johansson Mikrokator
+- Dial gauge with rack
+- Solex air gauge
+- Parkinson gear tester
+> **Mikrokator:** a thin bronze strip is twisted from its middle in opposite directions and carries a light glass pointer. When the plunger stretches the strip a little, it untwists and the pointer turns.
+> **Gain:** there are no gears and bearings that could rub or have play. So the magnification can be several thousand times.
+> **Dial gauge:** a rack on the plunger turns a pinion and a gear train. Its range is larger, but friction and play limit the accuracy.
+> **Solex:** works with air pressure. **Parkinson tester:** checks gears by rolling them with a master gear.
+> **Remember:** twisted strip: Mikrokator. Rack and gears: dial gauge.
+
+Q. What is the output of an LVDT comparator when its iron core is exactly in the middle position?
+* Zero, because the two secondary voltages cancel
+- Maximum, because the two secondary voltages add up
+- Half of the supply voltage, as in a transformer
+- A steady direct voltage that shows the position
+> **Construction:** one primary coil is fed with alternating current. Two equal secondary coils lie on both sides of it and are connected in opposition. An iron core moves inside.
+> **Middle position:** the two secondary coils get equal voltages, which cancel each other: output zero.
+> **Core moved:** one coil gets more, the other less. The difference is in proportion to the distance, and the phase shows the direction.
+> **Gains:** no friction between core and coil, very high magnification, and the signal can be sent to a recorder or a computer.
+> **Name:** linear variable differential transformer.
+
+Q. In an optical comparator a small mirror is tilted by 1°. By which angle does the reflected beam turn?
+* 2°
+- 1°
+- 0.5°
+- 4°
+> **Law of reflection:** the angle of incidence equals the angle of reflection, both measured from the normal of the mirror.
+> **Step 1:** when the mirror tilts by 1°, its normal tilts by 1°. So the angle of incidence grows by 1°.
+> **Step 2:** the angle of reflection grows by 1° too. Together the reflected beam turns by **2°**.
+> **Use:** the optical lever doubles the movement without any friction. With a long way of the light to the scale, a tiny movement of the plunger becomes a large movement of the spot.
+> **Weak point:** heat from the lamp and the need for a darker room.
+> **Remember:** the same factor 2 appears in the autocollimator.
+= (45 + 1) + (45 + 1) - (45 + 45) == 2
+
+Q. What is the best wire diameter for measuring a metric thread (60°) of 2 mm pitch?
+* 1.155 mm
+- 1.000 mm
+- 2.000 mm
+- 1.732 mm
+> **Given:** pitch p = 2 mm, thread angle 60°, so the half angle is 30°.
+> **Idea:** the best wire touches the flanks exactly at the pitch line. Then an error of the thread angle has hardly any influence on the result.
+> **Formula:** $d = \frac{p}{2\cos 30\degree} = 0.577 p$
+> **Step 1:** 2 × cos 30° = 1.732.
+> **Step 2:** d = 2 ÷ 1.732 = **1.155 mm**.
+> **Typical mistake:** taking half the pitch, 1.000 mm. This is the width of the groove at the pitch line and not the diameter of the wire.
+> **Remember:** the factor is 0.577 for 60° threads, and 0.564 for Whitworth threads of 55°.
+= near(2 / (2 * cos(rad(30))), 1.155)
+
+Q. A metric thread of 2 mm pitch is measured with three wires of 1.155 mm diameter. The size over the wires is 20.43 mm. What is the effective diameter? Use M = E + 3d − 0.866p.
+* 18.70 mm
+- 16.97 mm
+- 19.85 mm
+- 22.16 mm
+> **Given:** M = 20.43 mm, d = 1.155 mm, p = 2 mm.
+> **Formula:** E = M − 3d + 0.866p
+> **Step 1:** 3d = 3.465 mm.
+> **Step 2:** 0.866p = 1.732 mm.
+> **Step 3:** E = 20.43 − 3.465 + 1.732 = **18.70 mm**.
+> **Check:** for an M20 × 2 thread the basic effective diameter is 20 − 0.65 × 2 = 18.70 mm.
+> **Typical mistakes:** leaving out the term with the pitch gives about 16.97 mm.
+> **Why three wires:** two on one side and one on the other hold the micrometer square to the axis, so the method is quick and reliable.
+= near(20.43 - 3 * 1.155 + 0.866 * 2, 18.70)
+
+Q. How are the measuring ends of a screw thread micrometer shaped?
+* One end is a cone, the other has a V-groove
+- One end is a ball, the other is a flat disc
+- The two ends are flat discs of large diameter
+- The two ends are sharp knife edges in parallel
+> **Shape:** the cone of the spindle goes into the thread groove, and the V-shaped anvil sits on a thread crest on the opposite side. Both touch the flanks near the pitch line.
+> **Result:** the instrument shows the effective (pitch) diameter directly. At zero the cone lies fully in the V-groove.
+> **Limits:** each pair of anvils suits only a small range of pitches, and the helix angle causes a small error. So it is set with a thread plug gauge.
+> **Others:** flat discs are for the span over gear teeth, and knife edges for narrow grooves.
+> **More accurate:** the wire method with a floating carriage micrometer.
+
+Q. A spur gear has 30 teeth and 5 mm module. To which chordal tooth thickness at the pitch circle should a gear tooth vernier read? Use w = z m sin(90°/z).
+* 7.85 mm
+- 15.70 mm
+- 5.00 mm
+- 3.93 mm
+> **Given:** z = 30, m = 5 mm.
+> **Formula:** $w = z m \sin(\frac{90\degree}{z})$
+> **Step 1:** 90° ÷ 30 = 3°, and sin 3° = 0.0523.
+> **Step 2:** z × m = 150 mm, the pitch diameter.
+> **Step 3:** w = 150 × 0.0523 = **7.85 mm**.
+> **Others:** 15.70 mm is the circular pitch π m, so tooth plus gap. 5.00 mm is the addendum.
+> **Instrument:** it has two scales at right angles. The upright one is set to the chordal addendum, a little more than one module, and the other then reads the thickness.
+> **Remember:** the chord is always a little shorter than the arc π m/2.
+= near(30 * 5 * sin(rad(90 / 30)), 7.85)
+
+Q. What does the Parkinson gear tester show?
+* The change of centre distance when a gear rolls with a master gear
+- The speed at which the teeth of a gear begin to make a loud noise
+- The bending strength of one tooth under a slowly rising load
+- The hardness of the tooth flanks near the pitch circle
+> **Set-up:** the master gear sits on a fixed spindle. The gear to be tested sits on a slide, and a spring presses the two together without any backlash.
+> **Test:** the gears are turned by hand. Errors of tooth thickness, profile, pitch or run-out push the slide to and fro, and a dial gauge shows this movement.
+> **Name of the error:** the composite error, because all single errors act together.
+> **Gain:** quick and close to real use. **Weak point:** the cause of an error is not shown, and an exact master gear is needed.
+> **Single errors:** these are measured with gear tooth vernier, involute tester and pitch tester.
+
+Q. Under an optical flat 4 fringes are seen between the line of contact and the edge of a block. The light has a wavelength of 0.6 µm. What is the height of the air gap at this edge?
+* 1.2 µm
+- 2.4 µm
+- 0.6 µm
+- 4.8 µm
+> **Given:** number of fringes n = 4, wavelength λ = 0.6 µm.
+> **Rule:** from one dark fringe to the next the air gap grows by half a wavelength, because the light passes the gap twice, down and up.
+> **Formula:** $h = n\frac{\lambda}{2}$
+> **Step 1:** λ ÷ 2 = 0.3 µm.
+> **Step 2:** h = 4 × 0.3 = **1.2 µm**.
+> **Typical mistake:** using the full wavelength gives 2.4 µm.
+> **Use:** in this way a slip gauge can be compared with a standard one beside it to a small part of a µm.
+> **Remember:** light of one single colour is needed, for example from a sodium or helium lamp.
+= near(4 * 0.6 / 2, 1.2)
+
+Q. An optical flat rests with a slight wedge of air on a lapped surface. The fringes are straight, parallel and equally spaced. What does this show?
+* The surface is flat
+- The surface is convex
+- The surface is concave
+- The surface has a cylindrical form
+> **Idea:** each fringe joins points with the same height of the air gap, like a contour line on a map.
+> **Flat surface:** the gap grows evenly in one direction. So the lines of equal height are straight and have equal distances.
+> **Convex or concave:** the fringes are curved or form rings. The way in which the rings move when the glass is pressed lightly shows which of the two it is.
+> **Cylindrical:** the lines are straight, but their spacing changes from place to place.
+> **How curved is allowed:** a bend of one full fringe spacing means a deviation of half a wavelength, about 0.3 µm.
+
+Q. What is an advantage of a granite surface plate over one of cast iron?
+* It does not rust, and a scratch does not raise a burr
+- It is magnetic, so steel parts can be held firmly
+- It is softer, so gauges sink in and stand safely
+- It can be made flat by casting without any grinding
+> **Granite:** it does not rust, is very stable in shape, damps vibration and expands only little with heat.
+> **Burr:** if something falls on cast iron, metal is pushed up around the dent and disturbs every measurement. In granite a small piece only chips out, so the surface around it stays flat.
+> **Not magnetic:** this is rather an advantage, as chips do not stick. But magnetic stands do not hold on it.
+> **Making:** each type of plate must be lapped or scraped flat. Three plates are worked against each other in turns (three-plate method).
+> **Use of the plate:** it is the reference plane for height gauges, dial gauges, sine bars and squares.
+
+Q. What is a telescopic gauge used for?
+* To take the size of a bore, which is then read with a micrometer
+- To read the depth of a blind hole directly on a vernier scale
+- To check the gap between valve and rocker with thin steel strips
+- To see the form of a thread at large magnification on a screen
+> **Construction:** a T-shaped tool with two plungers pressed outwards by a spring, and a handle with a lock screw.
+> **Use:** it is put into the bore a little tilted, released, locked and swung through the axis. Then it is taken out, and the length over the plungers is measured with an outside micrometer.
+> **Transfer instrument:** it has no scale of its own, like spring calipers.
+> **Others:** the depth is measured with a depth gauge. Gaps are checked with a feeler gauge. Thread forms are seen on a profile projector.
+> **Remember:** the swinging motion lets the plungers set themselves to the smallest length across the axis, that is the diameter.
+
+Q. What is the main advantage of a coordinate measuring machine (CMM) over a set of fixed gauges?
+* Many kinds of parts can be measured by changing only the program
+- Each part is checked faster than with a GO and NOT GO gauge
+- The parts need not be cleaned or brought to room temperature
+- The probe never needs calibration once the machine is installed
+> **Principle:** a probe touches points on the part, and three scales at right angles give their X, Y and Z values. The computer calculates diameters, distances, angles and errors of form from them.
+> **Flexible:** for a new part only the program is changed. Fixed gauges would have to be made again for each size.
+> **Limits:** for one single hole a limit gauge is much faster and cheaper. The part must be clean and near 20 °C, and the probe is calibrated regularly on a precision ball.
+> **Construction:** often a bridge over a granite table, running on air bearings almost without friction.
+> **Remember:** best for complicated parts in small and medium numbers.
+
+Q. The heights of a surface profile from the mean line are +4, −2, +3, −5, +6, −4, +2 and −4 µm. What is the Ra value?
+* 3.75 µm
+- 3.97 µm
+- 11.0 µm
+- 0 µm
+> **Given:** 8 values, measured from the mean line.
+> **Formula:** Ra = (sum of the heights without their signs) ÷ (number of values)
+> **Step 1:** sum without signs: 4 + 2 + 3 + 5 + 6 + 4 + 2 + 4 = 30 µm.
+> **Step 2:** Ra = 30 ÷ 8 = **3.75 µm**.
+> **Others:** with signs the sum is 0, as the mean line demands. 11.0 µm is the distance from the highest peak to the deepest valley.
+> **Root mean square value:** the squares add up to 126, 126 ÷ 8 = 15.75, and the root is 3.97 µm.
+> **Remember:** the rms value is never smaller than Ra.
+= near((4 + 2 + 3 + 5 + 6 + 4 + 2 + 4) / 8, 3.75) and near(sqrt((16 + 4 + 9 + 25 + 36 + 16 + 4 + 16) / 8), 3.97)
+
+Q. How do the rms value (Rq) and the Ra value of the same machined surface compare?
+* Rq is usually somewhat larger than Ra
+- Rq is usually somewhat smaller than Ra
+- Rq and Ra are always exactly equal
+- Rq is always ten times as large as Ra
+> **Ra:** the mean of all heights without sign. **Rq:** the root of the mean of the squares.
+> **Reason:** squaring gives high peaks and deep valleys more weight. So Rq is larger as soon as the heights are not all the same.
+> **Size of the difference:** for a sine-shaped profile Rq = 1.11 × Ra, so about 11% more.
+> **Equal values:** they are equal only for a profile whose points all have the same distance from the mean line, for example a square wave.
+> **Practice:** Ra is the value most often written on drawings. Rq is used for optical surfaces.
+> **Remember:** neither of the two tells whether the surface has peaks or valleys.
+
+Q. How was the ten-point height Rz of a surface found according to the older standard?
+* From the five highest peaks and the five deepest valleys
+- From the mean of ten Ra values at ten different places
+- From the single highest peak within a length of ten mm
+- From the sum of ten neighbouring peaks without valleys
+> **Ten-point height:** within the sampling length the mean height of the five highest peaks and the mean depth of the five deepest valleys are taken. Rz is the distance between these two means.
+> **Use:** it is more sensitive to single deep scratches than Ra, which averages everything. It also suits short surfaces.
+> **Newer standard:** there Rz means the greatest distance from peak to valley within a sampling length, averaged over five such lengths.
+> **Rough relation:** Rz is often about 4 to 7 times Ra for machined surfaces.
+> **Remember:** Ra: average of all the points. Rz: only the extremes.
+
+Q. What is the usual cause of waviness on a machined surface, in contrast to roughness?
+* Vibration and deflection of the machine or the work
+- Feed marks left by the cutting edge of the tool
+- Grain marks left by the abrasive in the wheel
+- Tearing of small chips at the built-up edge
+> **Roughness:** the finest irregularities with a small spacing. They come directly from the process: feed marks, scratches of grains, torn metal at the built-up edge.
+> **Waviness:** irregularities with a much longer spacing. They come from vibration, bending, errors of guideways or warping by heat. The roughness lies on top of the waves.
+> **Error of form:** still longer than the waves, for example a surface that is hollow over its whole length.
+> **Separation:** the measuring instrument filters the profile. What is longer than the cut-off length is not counted as roughness.
+> **Remember:** short waves: tool. Long waves: machine.
+
+Q. Which cut-off (sampling) length is normally used when nothing is written beside the value of the surface roughness?
+* 0.8 mm
+- 0.008 mm
+- 20 mm
+- 80 mm
+> **Meaning:** the cut-off is the length over which the roughness is judged. Longer waves are filtered out as waviness.
+> **Standard values:** 0.08, 0.25, **0.8**, 2.5 and 8 mm. 0.8 mm suits most ground and finely turned surfaces.
+> **Choice:** very smooth, lapped surfaces use 0.25 mm. Rough turned or milled surfaces with a large feed use 2.5 mm, as the length must contain several feed marks.
+> **Whole path:** usually five sampling lengths are measured one after the other, so 4 mm for a cut-off of 0.8 mm.
+> **Too small a value:** part of the real roughness is left out, and the result is too good.
+> **Others:** 0.008 mm would hold less than one feed mark, 20 or 80 mm would count the waves too.
+
+Q. On a surface finish symbol the letter C is given for the lay. What does it mean?
+* The marks are roughly circular about the centre of the surface
+- The marks cross each other in two slanting directions
+- The marks are parallel to the line that shows the surface
+- The marks run from the centre outwards like spokes
+> **Lay:** the direction of the main pattern left by the tool. It matters for sliding, sealing and appearance.
+> **C:** circular, as after facing on a lathe.
+> **Other signs:** R means radial, from the centre outwards. X means crossed in two slanting directions, as after honing. M means many directions, as after lapping.
+> **Lines as signs:** two parallel strokes mean parallel to the edge of the view, an upside-down T means at right angles to it.
+> **Measuring:** the stylus is moved across the lay, because in this direction the roughness is largest.
+> **Remember:** C for circles, R for rays, M for many directions.
+
+Q. A surface finish symbol looks like a tick mark with a small circle in its angle. What does the circle tell?
+* Metal must not be removed from this surface
+- The surface must be machined by turning only
+- The surface must be measured with a ring gauge
+- The surface must be ground on all sides
+> **Basic symbol:** an open tick mark with two legs of different length. It tells only that something is said about the surface.
+> **With a cross bar:** the tick is closed to a triangle. The metal must be removed by machining.
+> **With a circle:** removal of metal is **not allowed**. The surface stays as it was cast, forged, rolled or left by an earlier process.
+> **Additional figures:** the roughness value, the process, the cut-off length, the lay and the machining allowance have fixed places around the symbol.
+> **Older drawings:** one to four small triangles showed the quality. More triangles meant a smoother surface.
+
+Q. A steel bar with a true length of 200.000 mm at 20 °C is measured at 30 °C with a gauge that is still at 20 °C. Take α = 12 × 10⁻⁶ per K. By how much is the result too large?
+* 0.024 mm
+- 0.072 mm
+- 0.0024 mm
+- 0.240 mm
+> **Given:** L = 200 mm, α = 12 × 10⁻⁶ per K, ΔT = 30 − 20 = 10 K.
+> **Formula:** ΔL = α L ΔT
+> **Step 1:** 12 × 10⁻⁶ × 200 = 0.0024 mm per K.
+> **Step 2:** 0.0024 × 10 = **0.024 mm**.
+> **Meaning:** this is as much as the whole IT7 tolerance of a 50 mm hole. So temperature is one of the largest sources of error.
+> **Standard temperature:** all sizes on drawings hold at 20 °C.
+> **Typical mistake:** using the full 30 °C in place of the difference gives 0.072 mm.
+> **Remember:** let part and gauge lie together until they have the same temperature. If they are both of steel, the error nearly disappears.
+= near(12e-6 * 200 * (30 - 20), 0.024)

@@ -93,7 +93,7 @@ Q. What does the constant C in Taylor's equation VTⁿ = C mean?
 > **Exponent n:** it depends mainly on the tool material.
 > **Remember:** a large C means that the combination of tool and work allows high cutting speed. On a log–log plot the equation is a straight line with the slope −n.
 
-Q. Taylor's equation for a tool is VT^0.2 = 100, with V in m/min and T in min. Which cutting speed gives a tool life of 32 minutes?
+Q. Taylor's equation for a tool is $VT^{0.2} = 100$, with V in m/min and T in min. Which cutting speed gives a tool life of 32 minutes?
 * 50 m/min
 - 200 m/min
 - 84 m/min
@@ -131,7 +131,7 @@ Q. More metal must be removed each minute, with the smallest possible loss of to
 > **Limits:** the depth is limited by the stock to be removed, by the power of the machine and by chatter.
 > **Remember:** choose the largest depth first, then the largest feed that the finish allows, and the speed last.
 
-Q. For a certain tool the extended Taylor equation is VT^0.25 f^0.5 = C. The feed is doubled at the same cutting speed. What happens to the tool life?
+Q. For a certain tool the extended Taylor equation is $V T^{0.25} f^{0.5} = C$. The feed is doubled at the same cutting speed. What happens to the tool life?
 * It falls to 1/4 of the old value
 - It falls to 1/2 of the old value
 - It falls to 1/16 of the old value
@@ -141,7 +141,7 @@ Q. For a certain tool the extended Taylor equation is VT^0.25 f^0.5 = C. The fee
 > **Step 1:** the feed becomes 2 times as large.
 > **Step 2:** T₂ ÷ T₁ = 1 ÷ 2² = **1/4**.
 > **Compare with speed:** doubling the speed would change the life by 1 ÷ 2⁴ = 1/16, so the speed is much more harmful.
-> **Typical mistake:** 7/10 is 1 ÷ 2^0.5; here the power 1/0.25 on T has been forgotten.
+> **Typical mistake:** 7/10 is about 1 ÷ √2. Here the power 1/0.25 on T has been forgotten.
 = near(2 ** (-0.5 / 0.25), 1 / 4)
 
 Q. For the same tool life a new steel can be turned at 45 m/min and the standard free-cutting steel at 60 m/min. What is the machinability index of the new steel?
@@ -219,16 +219,16 @@ Q. Which list shows the tool materials in the order of rising hot hardness?
 > **Opposite order:** toughness falls in the same direction. Carbon steel and HSS bear shocks well, ceramic breaks easily.
 > **Remember:** cast alloys (stellite) lie between HSS and carbide. Cubic boron nitride and diamond are harder still.
 
-Q. Up to about which temperature does high speed steel keep enough hardness for cutting?
-* 600 °C
-- 200 °C
-- 1,000 °C
-- 1,400 °C
-> **Reason:** tungsten, molybdenum, chromium and vanadium form hard carbides in the steel. They do not soften until about 600 °C, the so-called red heat.
-> **Others:** about 200 °C is the limit of plain carbon tool steel. About 1,000 °C is reached by cemented carbide. At 1,400 °C steel is close to melting.
-> **Effect:** HSS could cut about twice or three times as fast as carbon steel, and so it got its name.
-> **Uses:** drills, taps, reamers, milling cutters, broaches and gear hobs, where a tough and complicated tool is needed.
-> **Remember:** cobalt is added to HSS to raise its red hardness further.
+Q. Carbide can cut much faster, yet most taps, broaches and small drills are still made of high speed steel. Why?
+* It is tougher, so slender tools with fine edges do not break
+- It is harder when hot, so it can work without any coolant
+- It is lighter, so slender tools do not bend by their own weight
+- It is more resistant to wear at cutting speeds above 200 m/min
+> **Toughness:** taps, broaches and thin drills have narrow cross-sections and sharp edges, and they are twisted or pulled. Brittle carbide breaks there, tough HSS bends a little and survives.
+> **Making:** HSS can be turned, milled and ground to complicated shapes in the soft state and is hardened afterwards. Carbide can only be ground with diamond after sintering.
+> **Hot hardness:** here carbide is clearly better. HSS softens above about 600 °C, carbide only near 1,000 °C.
+> **Speed:** HSS cuts steel at about 20 to 50 m/min, carbide at several times this speed.
+> **Remember:** HSS where the tool must be tough, carbide where it must be fast.
 
 Q. What does the figure 4 stand for in 18-4-1 high speed steel?
 * 4% chromium
@@ -427,7 +427,7 @@ Q. A sharp tool without nose radius has a side cutting edge angle of 30° and an
 > **Remember:** tan for the side angle, cot for the end angle.
 = near(0.2 / (tan(rad(30)) + 1 / tan(rad(10))) * 1000, 32)
 
-Q. A carbide tool follows VT^0.25 = 160 (V in m/min, T in min). Each part needs 4 min of cutting at 80 m/min. How many parts can be made with one sharp edge?
+Q. A carbide tool follows $VT^{0.25} = 160$ (V in m/min, T in min). Each part needs 4 min of cutting at 80 m/min. How many parts can be made with one sharp edge?
 * 4 parts
 - 2 parts
 - 8 parts

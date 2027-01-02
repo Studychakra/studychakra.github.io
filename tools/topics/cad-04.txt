@@ -52,6 +52,7 @@ Q. In the XY plane a cutter moves on a quarter circle from (50, 0) to (0, 50). T
 > **Rule:** G02 is clockwise, **G03 is counter-clockwise**.
 > **Block:** G03 X0 Y50 I−50 J0 F100 (in absolute dimensions).
 > **Others:** G01 would cut the straight chord between the two points. G41 is cutter compensation and not a kind of path.
+= 50 * 50 - 0 * 0 > 0
 
 Q. An arc starts at (20, 30) and its centre is at (50, 10). What are I and J, if they are given as distances from the start to the centre?
 * I30 J−20
@@ -186,7 +187,7 @@ Q. A bar is turned with G95 F0.2 at a spindle speed of 600 rpm. Which feed in mm
 > **Step 1:** 0.2 × 600 = **120 mm/min**.
 > **Same feed with G94:** F120.
 > **Typical mistake:** 3,000 comes from dividing 600 by 0.2.
-> **Use:** G95 is usual in turning, because the surface roughness depends on the feed per revolution. G94 is usual in milling.
+> **Use:** feed per revolution is usual in turning, because the surface roughness depends on it. G94 is usual in milling. Some lathe controls write G99 instead of G95.
 = near(0.2 * 600, 120)
 
 Q. A milling cutter with 4 teeth shall cut with 0.1 mm per tooth at 500 rpm. Which F word is needed with G94?
@@ -326,6 +327,7 @@ Q. Holes of 8 mm diameter and 70 mm depth are drilled in steel. Which canned cyc
 > **G81:** good for shallow holes, as a rule up to a depth of about 3 times the diameter.
 > **G82:** good for counterbores and blind holes with a clean bottom.
 > **G84:** cuts an internal thread and does not drill.
+= 8 < 70 / 8 < 9
 
 Q. What does the spindle do in the tapping cycle G84 when the tap has reached its depth?
 * It reverses, and the tap is fed out of the hole
