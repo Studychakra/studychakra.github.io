@@ -291,7 +291,7 @@ export function searchBox() {
     if (!words.length) { res.innerHTML = '<p class="mute">Type a subject, topic, exam or title.</p>'; return; }
     try {
       const c = await catalog(), v = wide ? c : mine(c), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
-      const inC = l => l.filter(t => hit(hay(c, t))), T = inC(v.tests), M = inC(v.materials), Q = (wide ? f : formulasFor(c, f)).filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8), more = v === c ? 0 : inC(c.tests).length + inC(c.materials).length - T.length - M.length;
+      const inC = l => l.filter(t => hit(hay(c, t))), T = inC(v.tests), M = inC(v.materials), Q = (wide ? f : formulasFor(c, f)).filter(x => hit(`${x.t} ${x.g} ${x.n} ${(x.s || []).map(r => r[1]).join(' ')}`)).slice(0, 8), more = v === c ? 0 : inC(c.tests).length + inC(c.materials).length - T.length - M.length;
       const typing = typingFor(words), english = lessonsFor(words, (await EN).levels);
       res.innerHTML = english + (typing ? `<h3 style="margin-top:14px">Typing test</h3>${typing}` : '') + (T.length + M.length + Q.length || typing || english ? '' : `<p>Nothing ${v.field ? `for ${esc(fieldName(v.field))} ` : ''}matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +

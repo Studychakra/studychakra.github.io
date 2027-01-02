@@ -1,5 +1,6 @@
-import { $, $$, catalog, store, url, icon, esc, rich, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, markBtn, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup } from './core.js';
+import { $, $$, catalog, store, url, icon, esc, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup } from './core.js';
 import { wheel, gear } from './wheel.js';
+import { formulaCard } from './formula-card.js';
 
 const s = store.state(), t = store.today();
 const lit = () => Math.min(8, Math.floor((store.state().days[t]?.q || 0) / store.state().goal * 8));
@@ -61,7 +62,7 @@ async function paintFormula(c) {
     const items = formulasFor(c, (await (await fetch('content/formulas.json')).json()).items);
     if (!items.length) return $('#fod').parentElement.remove();
     const f = items[Math.floor(store.fromKey(t) / 864e5) % items.length];
-    $('#fod').innerHTML = `<div class="row between"><h3>${esc(f.t)}</h3>${markBtn('f', f.id, f.t)}</div>${rich(`$$${f.f}$$`)}<p class="mute">${rich(f.n)}</p><a href="formulas.html">All formulas and flash cards</a>`;
+    $('#fod').innerHTML = `${formulaCard(f, true)}<a class="btn line" href="formulas.html">All formulas and flash cards</a>`;
   } catch { $('#fod').innerHTML = '<p>Formulas could not be loaded.</p>'; }
 }
 
