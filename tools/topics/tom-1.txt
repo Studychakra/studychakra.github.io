@@ -1,0 +1,814 @@
+## Mechanisms and inversions
+
+Q. A link of a mechanism is
+* a part that moves relative to another part or is fixed
+- always a straight bar
+- a part that carries only tension
+- a joint between two parts
+> Parts that are fixed together, such as a crank and its shaft, count as one link.
+
+Q. What is the difference between a machine and a mechanism?
+* A machine does useful work, a mechanism only passes on motion
+- A machine has no fixed link
+- A mechanism always has more links
+- A machine has only lower pairs
+> A clockwork is mainly a mechanism. A lathe or an engine is a machine.
+
+Q. A chain in which all links can move in only one definite way is called
+* a constrained kinematic chain
+- a structure
+- a locked chain
+- an unconstrained chain
+> If one link of it is fixed, it becomes a mechanism.
+
+Q. If one link of a constrained kinematic chain is fixed, the result is
+* a mechanism
+- a structure
+- a pair
+- a machine element
+> By fixing another link, an inversion is made.
+
+Q. A round shaft with collars on both sides turns in a bearing. Which pair do they form?
+* A turning pair
+- A sliding pair
+- A rolling pair
+- A spherical pair
+> The collars stop the movement along the axis, so only turning is left.
+
+Q. Piston and cylinder of an engine form
+* a sliding pair
+- a turning pair
+- a rolling pair
+- a screw pair
+> The piston moves only to and fro along the axis.
+
+Q. A ball in a round socket, such as the mirror arm of a car, forms
+* a spherical pair
+- a turning pair
+- a screw pair
+- a sliding pair
+> It allows three rotations. The hip joint of the body works in the same way.
+
+Q. The lead screw of a lathe and its nut form
+* a screw pair
+- a sliding pair
+- a rolling pair
+- a turning pair
+> Turning and sliding are connected by the lead of the thread, so it has one degree of freedom.
+
+Q. Which of these is a higher pair?
+* Cam and follower
+- Piston and cylinder
+- Shaft and bearing
+- Nut and screw
+> The contact is a line or a point. Meshing gears and ball bearings are higher pairs as well.
+
+Q. Two links are held in contact only by a spring or by weight. This pair is called
+* an open (force-closed) pair
+- a closed pair
+- a lower pair
+- a screw pair
+> A cam and its spring-loaded follower are an example. In a closed pair the shape of the parts holds them together.
+
+Q. How many degrees of freedom does a free body have in space?
+* 6
+- 3
+- 4
+- 12
+> Three movements along the axes and three rotations. In a plane it has 3.
+
+Q. How many degrees of freedom does a turning pair leave in a plane mechanism?
+* 1
+- 2
+- 3
+- 0
+> It takes away two of the three. So does a sliding pair.
+
+Q. By Grübler's equation, a plane mechanism with n links, j simple lower pairs and one degree of freedom satisfies
+* 3n − 2j − 4 = 0
+- 2n − 3j − 4 = 0
+- 3n − 2j + 4 = 0
+- n − 2j − 3 = 0
+> It comes from 3(n − 1) − 2j = 1. With n = 4 it gives j = 4.
+= 3 * 4 - 2 * 4 - 4 == 0
+
+Q. A plane mechanism has 6 links, 7 turning pairs and no higher pair. What is its degree of freedom?
+* 1
+- 2
+- 0
+- 3
+> 3 × (6 − 1) − 2 × 7 = 1.
+= 3 * 5 - 14 == 1
+
+Q. A plane linkage has 5 links and 5 turning pairs. What is its degree of freedom?
+* 2
+- 1
+- 0
+- 3
+> 3 × 4 − 2 × 5 = 2. Two motors are needed for a definite motion.
+= 3 * 4 - 10 == 2
+
+Q. Three links are joined with three pins to a triangle. Its degree of freedom is
+* 0
+- 1
+- −1
+- 3
+> 3 × 2 − 2 × 3 = 0, so it is a structure. This is why roof trusses are made of triangles.
+= 3 * 2 - 6 == 0
+
+Q. A structure with a degree of freedom of −1 is called
+* a statically indeterminate (redundant) structure
+- a mechanism
+- an unconstrained chain
+- a pair
+> It has more links than are needed to be rigid.
+
+Q. At a joint where three links meet at one pin, the number of simple (binary) joints is
+* 2
+- 1
+- 3
+- 6
+> A joint of l links counts as l − 1 simple joints.
+= 3 - 1 == 2
+
+Q. By Grashof's law, a four-bar chain with the shortest link s, the longest link l and the others p and q has a link that can turn fully if
+* s + l ≤ p + q
+- s + l ≥ p + q
+- s + p = l + q
+- s × l = p × q
+> If it does not hold, all moving links can only swing (triple rocker).
+
+Q. A four-bar chain has links of 30, 60, 70 and 90 mm. The shortest link is fixed. What is the mechanism?
+* Double crank
+- Crank and rocker
+- Double rocker
+- A structure
+> 30 + 90 = 120 is less than 60 + 70 = 130, so Grashof's law holds. With the shortest link fixed, both neighbours turn fully.
+= 30 + 90 < 60 + 70
+
+Q. In a four-bar chain that follows Grashof's law, a link next to the shortest one is fixed. The mechanism is
+* a crank and rocker
+- a double crank
+- a double rocker
+- a structure
+> The shortest link turns fully, and the opposite one swings. A foot-driven sewing machine is an example.
+
+Q. In a four-bar chain that follows Grashof's law, the link opposite to the shortest one is fixed. The mechanism is
+* a double rocker
+- a double crank
+- a crank and rocker
+- a slider crank
+> Both links at the frame only swing, while the shortest one can turn fully between them.
+
+Q. A four-bar chain has links of 40, 60, 80 and 110 mm. Which motion is possible?
+* No link can turn fully
+- The 40 mm link can turn fully
+- All links can turn fully
+- It is a structure
+> 40 + 110 = 150 is more than 60 + 80 = 140.
+= 40 + 110 > 60 + 80
+
+Q. The coupled wheels of a steam locomotive are an example of
+* a parallel crank (double crank) mechanism
+- a crank and rocker mechanism
+- a double slider crank mechanism
+- a double rocker mechanism
+> Opposite links are equal, so both wheels turn at the same speed.
+
+Q. The beam engine is an inversion of
+* the four-bar chain
+- the single slider crank chain
+- the double slider crank chain
+- the epicyclic train
+> The crank turns and the beam swings, so it is a crank and lever mechanism.
+
+Q. Which mechanism changes turning into straight to-and-fro motion in an engine or a compressor?
+* Slider crank mechanism
+- Four-bar mechanism with four turning pairs
+- Oldham's coupling
+- Geneva mechanism
+> It has three turning pairs and one sliding pair.
+
+Q. In the single slider crank chain, fixing the connecting rod gives
+* the oscillating cylinder engine and the crank and slotted lever mechanism
+- the reciprocating engine
+- the hand pump
+- the Whitworth quick return mechanism
+> Fixing the crank gives the Whitworth mechanism, and fixing the slider gives the hand pump.
+
+Q. Which link is fixed in the hand pump (pendulum pump)?
+* The slider
+- The crank
+- The connecting rod
+- The cylinder and the crank
+> It is an inversion of the single slider crank chain.
+
+Q. The Gnome (rotary) engine is an inversion of the single slider crank chain with the fixed
+* crank
+- cylinder
+- connecting rod
+- piston
+> The cylinders turned around the fixed crank. It was used in old aeroplanes.
+
+Q. Which of these is an inversion of the double slider crank chain?
+* Scotch yoke
+- Beam engine
+- Hand pump
+- Oscillating cylinder engine
+> Elliptical trammel and Oldham's coupling are the other two.
+
+Q. An elliptical trammel is used to draw ellipses. For the middle point of its rod, the path is
+* a circle
+- a straight line
+- a parabola
+- a hyperbola
+> Both half axes of the ellipse are then equal.
+
+Q. In a quick return mechanism, the cutting stroke takes 220° of the crank and the return stroke 140°. What is the time ratio?
+* 1.57
+- 0.64
+- 2.2
+- 1.4
+> 220 ÷ 140 = 1.57.
+= near(220 / 140, 1.571)
+
+Q. Why does a shaper use a quick return mechanism?
+* The return stroke does no cutting, so it should take less time
+- The return stroke needs a larger force
+- The tool must cut in both strokes
+- The crank cannot turn at constant speed
+> The crank turns evenly, but uses a smaller angle for the return.
+
+Q. The transmission angle of a four-bar mechanism is the angle between
+* the coupler and the output link
+- the input link and the frame
+- the input link and the coupler
+- the output link and the frame
+> The best value is 90°. Below about 40° to 45° the mechanism moves badly and may jam.
+
+Q. When the crank and the coupler lie in one straight line, the mechanism is at its
+* toggle (dead centre) position
+- largest speed
+- best transmission angle
+- point of balance
+> A small force then gives a very large force at the output, as in stone crushers, presses and clamps.
+
+Q. Which mechanism turns a wheel in steps with rests in between?
+* Geneva wheel
+- Scotch yoke
+- Hooke's joint
+- Watt's linkage
+> It was used in film projectors and is used for indexing tables. A ratchet and pawl also gives steps.
+
+Q. Which of these gives an exact straight line with turning pairs only?
+* Peaucellier mechanism
+- Watt mechanism
+- Grasshopper mechanism
+- Tchebicheff mechanism
+> It has 8 links. The other three give only nearly straight lines.
+
+Q. Which mechanism draws a copy of a figure on a larger or smaller scale?
+* Pantograph
+- Geneva wheel
+- Oldham's coupling
+- Scott–Russell mechanism
+> It is based on a parallelogram. Engraving machines use it.
+
+Q. The correct steering of a car needs that the axes of all wheels meet in one point during a turn. The condition for the outer angle φ and the inner angle θ is
+* $\cot \varphi - \cot \theta = \frac{b}{L}$
+- $\cot \theta - \cot \varphi = \frac{b}{L}$
+- $\tan \varphi - \tan \theta = \frac{b}{L}$
+- $\cot \varphi + \cot \theta = \frac{L}{b}$
+> b is the distance between the pivots of the front wheels and L the wheel base. So the inner wheel turns more.
+
+Q. A shaft drives another one through a single Hooke's joint at an angle α. The speed of the driven shaft
+* changes twice above and below the mean in each turn
+- is constant
+- is always smaller
+- is always larger
+> Its largest value is $\frac{\omega}{\cos \alpha}$ and its smallest $\omega \cos \alpha$. Two joints with a middle shaft cancel this.
+
+## Velocity and acceleration of mechanisms
+
+Q. The instantaneous centre of a moving body is a point about which the body at that moment seems to
+* turn
+- slide
+- stand still completely
+- vibrate
+> The velocity of every point is at a right angle to the line that joins it with this centre.
+
+Q. The instantaneous centre of a wheel that rolls without slip lies at
+* the point of contact with the ground
+- the centre of the wheel
+- the top of the wheel
+- infinity
+> The point that touches the ground has no velocity at that moment.
+
+Q. A wheel rolls without slip at 10 m/s. What is the velocity of its highest point?
+* 20 m/s
+- 10 m/s
+- 0
+- 14.1 m/s
+> It is 2r away from the instantaneous centre: 2 × 10.
+= 2 * 10 == 20
+
+Q. A wheel rolls without slip at 10 m/s. What is the velocity of a point of the rim at the height of the axle?
+* 14.1 m/s
+- 10 m/s
+- 20 m/s
+- 7.1 m/s
+> Its distance from the contact point is √2 r.
+= near(10 * sqrt(2), 14.14)
+
+Q. The instantaneous centre of a block that slides on a flat surface lies
+* at infinity, at a right angle to the surface
+- at the point of contact
+- at the centre of the block
+- on the surface
+> If the surface is curved, it lies at the centre of curvature.
+
+Q. How many instantaneous centres does a four-bar mechanism have?
+* 6
+- 4
+- 8
+- 3
+> $\frac{n(n - 1)}{2}$ = 4 × 3 ÷ 2.
+= 4 * 3 / 2 == 6
+
+Q. How many instantaneous centres does a mechanism with 8 links have?
+* 28
+- 8
+- 56
+- 16
+> 8 × 7 ÷ 2 = 28.
+= 8 * 7 / 2 == 28
+
+Q. The relative velocity of two points on the same rigid link is always
+* at a right angle to the line that joins them
+- along the line that joins them
+- zero
+- at 45° to the line that joins them
+> Their distance cannot change, so there is no component along the line.
+
+Q. A crank of 0.1 m turns at 300 rpm. What is the velocity of the crank pin?
+* 3.14 m/s
+- 30 m/s
+- 1.57 m/s
+- 6.28 m/s
+> ω = 2π × 300 ÷ 60 = 31.4 rad/s, and 31.4 × 0.1 = 3.14.
+= near(2 * pi * 300 / 60 * .1, 3.1416)
+
+Q. The angular velocity of a shaft at 600 rpm is about
+* 62.8 rad/s
+- 600 rad/s
+- 10 rad/s
+- 3,770 rad/s
+> 2π × 600 ÷ 60 = 62.8.
+= near(2 * pi * 10, 62.83)
+
+Q. A point moves on a circle with constant speed. Its acceleration
+* points to the centre
+- is zero
+- points along the path
+- points away from the centre
+> It is $\omega^2 r$ and only changes the direction of the velocity.
+
+Q. A link of 0.5 m turns with 10 rad/s and an angular acceleration of 20 rad/s². What is the centripetal acceleration of its end?
+* 50 m/s²
+- 10 m/s²
+- 5 m/s²
+- 100 m/s²
+> ω²r = 100 × 0.5 = 50 m/s².
+= 10 ** 2 * .5 == 50
+
+Q. For the same link of 0.5 m with 10 rad/s and 20 rad/s², the tangential acceleration of its end is
+* 10 m/s²
+- 50 m/s²
+- 40 m/s²
+- 5 m/s²
+> αr = 20 × 0.5. The total acceleration is √(50² + 10²) = 51 m/s².
+= 20 * .5 == 10
+
+Q. A point has a centripetal acceleration of 3 m/s² and a tangential acceleration of 4 m/s². What is its total acceleration?
+* 5 m/s²
+- 7 m/s²
+- 1 m/s²
+- 12 m/s²
+> They are at a right angle to each other.
+= near(sqrt(9 + 16), 5)
+
+Q. The Coriolis acceleration appears when
+* a point slides along a link that turns
+- a link turns with constant speed
+- a point moves on a fixed straight line
+- two links are joined by a pin
+> The quick return mechanism with a slotted lever is the usual example.
+
+Q. The size of the Coriolis acceleration is (v = sliding velocity, ω = angular velocity of the link)
+* $2 v \omega$
+- $v \omega$
+- $v \omega^2$
+- $\frac{v^2}{\omega}$
+> One half comes from the turning of the velocity v, the other from the change of the radius.
+
+Q. A slider moves at 0.5 m/s along a link that turns at 12 rad/s. What is the Coriolis acceleration?
+* 12 m/s²
+- 6 m/s²
+- 3 m/s²
+- 72 m/s²
+> 2 × 0.5 × 12 = 12 m/s².
+= 2 * .5 * 12 == 12
+
+Q. The direction of the Coriolis acceleration is found by turning
+* the sliding velocity by 90° in the sense of ω
+- the sliding velocity by 90° against the sense of ω
+- the link by 180°
+- the centripetal acceleration by 45°
+> It is always at a right angle to the link on which the slider moves.
+
+Q. The velocity of a piston is nearly (r = crank radius, n = ratio of rod to crank, θ = crank angle)
+* $\omega r \left(\sin \theta + \frac{\sin 2\theta}{2n}\right)$
+- $\omega r \left(\cos \theta + \frac{\cos 2\theta}{n}\right)$
+- $\omega^2 r \left(\cos \theta + \frac{\cos 2\theta}{n}\right)$
+- $\omega r \sin \theta \cos \theta$
+> The formula with cos and ω² gives the acceleration.
+
+Q. The acceleration of a piston is nearly
+* $\omega^2 r \left(\cos \theta + \frac{\cos 2\theta}{n}\right)$
+- $\omega r \left(\sin \theta + \frac{\sin 2\theta}{2n}\right)$
+- $\omega^2 r \left(\sin \theta + \frac{\sin 2\theta}{n}\right)$
+- $\omega^2 r \cos \theta \sin \theta$
+> The first part is the primary and the second the secondary acceleration.
+
+Q. At which position of the crank is the acceleration of the piston the largest?
+* At the inner (top) dead centre
+- At 90°
+- At the outer (bottom) dead centre
+- At 45°
+> It is $\omega^2 r \left(1 + \frac{1}{n}\right)$ there, and $\omega^2 r \left(1 - \frac{1}{n}\right)$ at the outer dead centre in size.
+
+Q. A crank of 0.1 m turns at 100 rad/s, and the connecting rod is 4 times as long. What is the acceleration of the piston at the inner dead centre?
+* 1,250 m/s²
+- 1,000 m/s²
+- 750 m/s²
+- 125 m/s²
+> 100² × 0.1 × (1 + 1/4) = 1,250.
+= near(100 ** 2 * .1 * 1.25, 1250)
+
+Q. A piston has its largest velocity when
+* the crank and the connecting rod are nearly at a right angle
+- it is at a dead centre
+- the crank angle is exactly 45°
+- the crank angle is 180°
+> For usual rod lengths this is at about 75° to 80° after the inner dead centre.
+
+Q. What is the velocity of the piston at the dead centres?
+* Zero
+- Largest
+- Equal to the velocity of the crank pin
+- Half of the velocity of the crank pin
+> It changes its direction there, and its acceleration is large.
+
+Q. If the connecting rod were infinitely long, the piston would move
+* with simple harmonic motion
+- with constant speed
+- with constant acceleration
+- not at all
+> The Scotch yoke gives exactly this motion.
+
+Q. The crank turns evenly. At 90° after the dead centre the velocity of the piston is
+* equal to the velocity of the crank pin
+- zero
+- twice the velocity of the crank pin
+- half the velocity of the crank pin
+> In the formula, sin 90° = 1 and sin 180° = 0.
+
+Q. Klein's construction gives
+* the velocity and acceleration of a slider crank mechanism
+- the profile of a cam
+- the teeth of a gear
+- the speed of a governor
+> The triangle of the velocities is drawn directly on the mechanism. The crank must turn with constant speed.
+
+Q. In Klein's construction, the velocity diagram is turned with respect to the real directions by
+* 90°
+- 180°
+- 45°
+- 0°
+> Its sides are at a right angle to the links, so the real directions follow after a turn of 90°.
+
+Q. The rubbing velocity at a pin of radius r that joins two links turning in opposite directions is
+* $(\omega_1 + \omega_2) r$
+- $(\omega_1 - \omega_2) r$
+- $\omega_1 \omega_2 r$
+- $\frac{\omega_1 + \omega_2}{r}$
+> If both turn in the same direction, the difference is taken.
+
+Q. Two links turn with 6 rad/s and 4 rad/s in opposite directions about a pin of 20 mm radius. What is the rubbing velocity?
+* 0.2 m/s
+- 0.04 m/s
+- 2 m/s
+- 0.48 m/s
+> (6 + 4) × 0.02 = 0.2 m/s.
+= near(10 * .02, .2)
+
+Q. The mechanical advantage of a mechanism without friction is the ratio of
+* output force to input force
+- input force to output force
+- output speed to input speed
+- output power to input power
+> Without loss it is equal to the ratio of the input velocity to the output velocity.
+
+Q. A link AB turns about A at 5 rad/s, and B is 0.4 m from A. C is the middle of AB. What is the velocity of C?
+* 1 m/s
+- 2 m/s
+- 0.5 m/s
+- 4 m/s
+> 5 × 0.2 = 1 m/s. Velocities on a link are proportional to the distance from its centre of turning.
+= near(5 * .2, 1)
+
+Q. A ladder slides down a wall. Its instantaneous centre is
+* where the normals to the wall and the floor at its ends meet
+- at its lower end
+- at its upper end
+- at its middle
+> The ends move along the wall and along the floor. So the centre lies on lines at a right angle to them.
+
+Q. A ladder of 5 m has its foot 3 m from the wall. The foot moves away at 1 m/s. How fast does the top slide down?
+* 0.75 m/s
+- 1.33 m/s
+- 1 m/s
+- 0.6 m/s
+> The top is at 4 m. From 3 × 1 = 4 × v, v = 0.75 m/s.
+= 3 / 4 == .75
+
+Q. Simple harmonic motion has the largest acceleration
+* at the ends of its path
+- in the middle of its path
+- at one quarter of its path
+- at no point, it is constant
+> It is $\omega^2 x$ and points to the middle. The velocity is the largest in the middle.
+
+Q. A body moves with simple harmonic motion, amplitude 0.05 m and ω = 20 rad/s. What is its largest velocity?
+* 1 m/s
+- 20 m/s
+- 0.4 m/s
+- 2 m/s
+> ω × amplitude = 20 × 0.05.
+= near(20 * .05, 1)
+
+## Friction, clutches and brakes
+
+Q. The force of limiting friction is proportional to
+* the normal force
+- the area of contact
+- the speed
+- the weight of the earth
+> This is the law of Coulomb (Amontons). It does not depend on the apparent area of contact.
+
+Q. The coefficient of static friction is, compared with that of kinetic friction,
+* a little larger
+- a little smaller
+- always equal
+- zero
+> So it is harder to start a heavy box than to keep it moving.
+
+Q. The angle of friction φ and the coefficient of friction μ are connected by
+* $\tan \varphi = \mu$
+- $\sin \varphi = \mu$
+- $\cos \varphi = \mu$
+- $\varphi = \mu^2$
+> It is the angle between the normal force and the resultant reaction.
+
+Q. The angle of repose of a plane is equal to
+* the angle of friction
+- twice the angle of friction
+- 45°
+- the complement of the angle of friction
+> At this slope a body just begins to slide down by its own weight.
+
+Q. A body just slides down a plane of 30°. What is the coefficient of friction?
+* 0.577
+- 0.5
+- 0.866
+- 1.73
+> tan 30° = 0.577.
+= near(1 / sqrt(3), .577)
+
+Q. A horizontal force moves a body of 200 N on a level floor with μ = 0.3. What force is needed?
+* 60 N
+- 200 N
+- 667 N
+- 6 N
+> 0.3 × 200 = 60 N.
+= near(.3 * 200, 60)
+
+Q. Rolling friction is, compared with sliding friction,
+* much smaller
+- much larger
+- equal
+- zero
+> So heavy loads are moved on wheels and rollers, and shafts run in ball bearings.
+
+Q. The torque to raise a load W with a square-threaded screw is (d = mean diameter, α = helix angle, φ = friction angle)
+* $\frac{W d}{2} \tan(\varphi + \alpha)$
+- $\frac{W d}{2} \tan(\varphi - \alpha)$
+- $W d \tan \alpha$
+- $\frac{W d}{2} \sin(\varphi + \alpha)$
+> For lowering it is $\frac{Wd}{2} \tan(\varphi - \alpha)$.
+
+Q. The efficiency of a square-threaded screw is
+* $\frac{\tan \alpha}{\tan(\alpha + \varphi)}$
+- $\frac{\tan(\alpha + \varphi)}{\tan \alpha}$
+- $\frac{\tan \varphi}{\tan(\alpha + \varphi)}$
+- $\tan \alpha \tan \varphi$
+> It is the largest for α = 45° − φ/2.
+
+Q. The largest efficiency of a square-threaded screw is
+* $\frac{1 - \sin \varphi}{1 + \sin \varphi}$
+- $\frac{1 + \sin \varphi}{1 - \sin \varphi}$
+- $\frac{1 - \cos \varphi}{1 + \cos \varphi}$
+- $1 - \sin \varphi$
+> With φ = 6° it is about 81%.
+= near((1 - .1045) / (1 + .1045), .81)
+
+Q. The efficiency of a self-locking screw is
+* less than 50%
+- more than 50%
+- exactly 100%
+- equal to zero
+> It does not run back under the load, because α is smaller than φ. Screw jacks must be self-locking.
+
+Q. Compared with a square thread, the friction of a V-thread is
+* larger
+- smaller
+- the same
+- zero
+> The effective coefficient is $\frac{\mu}{\cos \beta}$, with β as half of the thread angle. So V-threads are good for fastening.
+
+Q. The frictional torque of a flat pivot bearing under uniform pressure is (R = radius)
+* $\frac{2}{3} \mu W R$
+- $\frac{1}{2} \mu W R$
+- $\mu W R$
+- $\frac{1}{3} \mu W R$
+> Under uniform wear it is $\frac{1}{2} \mu W R$, which is smaller.
+
+Q. Why are clutches designed with the theory of uniform wear?
+* It gives the smaller torque, so the design is safe
+- It gives the larger torque
+- It needs no friction
+- New linings always wear evenly
+> After a short use the lining wears evenly, and then the torque is lower than at the beginning.
+
+Q. In the theory of uniform wear, which product is constant?
+* Pressure × radius
+- Pressure × radius²
+- Pressure ÷ radius
+- Pressure × area
+> So the pressure is the largest at the inner radius.
+
+Q. The mean radius of a plate clutch under uniform wear is
+* $\frac{r_1 + r_2}{2}$
+- $\frac{2}{3} \cdot \frac{r_1^3 - r_2^3}{r_1^2 - r_2^2}$
+- $\sqrt{r_1 r_2}$
+- $r_1 - r_2$
+> The long formula belongs to uniform pressure.
+
+Q. A single-plate clutch with both sides effective has μ = 0.3, a mean radius of 0.1 m and an axial force of 5 kN. What torque can it carry?
+* 300 N·m
+- 150 N·m
+- 600 N·m
+- 75 N·m
+> T = nμWR = 2 × 0.3 × 5,000 × 0.1 = 300 N·m.
+= near(2 * .3 * 5000 * .1, 300)
+
+Q. A multi-plate clutch has 3 discs on the driving shaft and 2 on the driven shaft. How many pairs of friction surfaces are there?
+* 4
+- 5
+- 6
+- 3
+> n₁ + n₂ − 1 = 4.
+= 3 + 2 - 1 == 4
+
+Q. Where is a multi-plate clutch used most?
+* In motorcycles
+- In wrist watches
+- In steam turbines
+- In bicycles
+> There is little space, so several small plates are used in place of one large plate.
+
+Q. The torque of a cone clutch is larger than that of a plate clutch of the same size because
+* the normal force is the axial force divided by sin α
+- its friction coefficient is larger
+- it has more plates
+- it runs in oil
+> α is the semi-cone angle, usually about 12.5°. If it is too small, the clutch sticks.
+
+Q. A centrifugal clutch
+* engages by itself above a certain speed
+- must be pressed by foot
+- works only in reverse
+- needs an electric magnet
+> Shoes move outward and press on the drum. Mopeds and chainsaws have it.
+
+Q. The function of a brake is to
+* take up energy of a moving body and change it into heat
+- connect two shafts
+- raise the speed
+- store energy
+> So the lining must stand heat and must keep its friction coefficient.
+
+Q. In a simple band brake, the ratio of the tensions is
+* $e^{\mu \theta}$
+- $\mu \theta$
+- $e^{\mu / \theta}$
+- $1 + \mu \theta$
+> θ is the angle of contact in radians.
+
+Q. The braking torque of a band brake with the tensions T₁ and T₂ and the drum radius r is
+* (T₁ − T₂) r
+- (T₁ + T₂) r
+- T₁ T₂ r
+- (T₁ − T₂) ÷ r
+> Only the difference of the tensions brakes the drum.
+
+Q. A band brake has tensions of 3,000 N and 1,000 N on a drum of 0.2 m radius. What is the braking torque?
+* 400 N·m
+- 800 N·m
+- 600 N·m
+- 200 N·m
+> (3,000 − 1,000) × 0.2 = 400 N·m.
+= near(2000 * .2, 400)
+
+Q. In a block brake, the friction force helps to press the block on the drum. This brake is called
+* self-energising
+- self-locking in every case
+- a dynamometer
+- a centrifugal brake
+> If no outer force at all is needed, it is self-locking. This is not wanted in a vehicle.
+
+Q. Which brakes do most cars have on the front wheels?
+* Disc brakes
+- Band brakes
+- Block brakes with a wooden block
+- Cone brakes
+> They cool well and fade less. When a car brakes, more load comes on the front wheels.
+
+Q. A vehicle brakes only with its rear wheels. Compared with brakes on all four wheels, the distance to stop is
+* longer
+- shorter
+- the same
+- zero
+> The rear wheels carry only a part of the weight, which gets even smaller while braking.
+
+Q. A car with brakes on all wheels and μ = 0.5 stops on a level road. What is the largest retardation? (g = 10 m/s²)
+* 5 m/s²
+- 10 m/s²
+- 2.5 m/s²
+- 20 m/s²
+> μg = 0.5 × 10.
+= .5 * 10 == 5
+
+Q. A car at 20 m/s brakes with 5 m/s². What is the distance to stop?
+* 40 m
+- 80 m
+- 4 m
+- 20 m
+> v² ÷ 2a = 400 ÷ 10 = 40 m.
+= 20 ** 2 / 10 == 40
+
+Q. An absorption dynamometer
+* changes the measured power into heat
+- passes the power on to the machine
+- stores the power in a battery
+- measures only speed
+> Prony brake and rope brake are examples. They brake the engine on a test stand.
+
+Q. Which of these is a transmission dynamometer?
+* Torsion dynamometer
+- Prony brake
+- Rope brake
+- Hydraulic brake (Froude)
+> It measures the twist of the shaft while the power goes on to the machine, as on a ship.
+
+Q. A rope brake has a load of 500 N and a spring balance reading of 100 N on a drum of 0.5 m effective radius at 300 rpm. What is the brake power?
+* 6.28 kW
+- 7.85 kW
+- 3.14 kW
+- 62.8 kW
+> Torque = 400 × 0.5 = 200 N·m, and 200 × 31.4 = 6,283 W.
+= near(400 * .5 * 2 * pi * 5, 6283)
+
+Q. The friction circle of a journal bearing with the radius r has the radius
+* μr (nearly)
+- r ÷ μ
+- μ² r
+- 2r
+> The reaction of the bearing touches this circle when the shaft turns.
+
+Q. Dry, clean metal surfaces in a vacuum can have a very high friction because
+* they can weld together at their points of contact
+- there is no gravity
+- they get wet
+- air presses them together
+> In air a thin layer of oxide and dirt prevents this.
