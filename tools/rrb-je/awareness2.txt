@@ -1,5 +1,145 @@
 ## Constitution, polity and panchayati raj
 
+Q. The police arrest a man on Monday morning and keep him at the police station without taking him before a magistrate. Within which time does Article 22 of the Constitution order them to do this?
+* 24 hours
+- 48 hours
+- 7 days
+- 90 days
+> The time of the journey to the magistrate is not counted. Article 22 also gives the arrested person the right to know the reason and to meet a lawyer.
+
+Q. A person is kept in jail against the law, and the family goes to the High Court. Which writ orders the officers to bring the person before the court?
+* Habeas corpus
+- Mandamus
+- Certiorari
+- Quo warranto
+> Habeas corpus means "you may have the body". The Supreme Court can give writs under Article 32 and the High Courts under Article 226.
+
+Q. A public office refuses to do a work that the law orders it to do. With which writ can a court make the office do its duty?
+* Mandamus
+- Habeas corpus
+- Quo warranto
+- Prohibition
+> Mandamus means "we command". Quo warranto asks by what right a person holds an office, and prohibition stops a lower court from going on with a case outside its powers.
+
+Q. The 86th Amendment of 2002 added Article 21A to the Constitution. To children of which age does it promise free and compulsory education?
+* 6 to 14 years
+- 3 to 6 years
+- 5 to 16 years
+- 6 to 18 years
+> The Right to Education Act, 2009 put this into practice from 1 April 2010. The care of children below six years is a Directive Principle (Article 45).
+
+Q. An engineer is refused a post under the State only because she was born in another part of the same state. Which Article, on equal opportunity in public employment, can she use?
+* Article 16
+- Article 19
+- Article 25
+- Article 29
+> Article 16 forbids discrimination in public jobs on grounds such as religion, caste, sex and place of birth. Article 19 is about freedoms, Article 25 about religion and Article 29 about the culture of minorities.
+
+Q. A village panchayat is dissolved two years after its election. Within which time must the election of the new panchayat be completed?
+* Six months
+- One month
+- One year
+- Three years
+> Article 243E fixes the term at five years. After a dissolution the new election must take place within six months, and the new panchayat works only for the rest of the term.
+
+Q. A small state has less than 20 lakh people. Which level of the panchayats need not be formed there?
+* Intermediate level
+- Village level
+- District level
+- All the three levels
+> Article 243B orders three levels: village, intermediate and district. A state with up to 20 lakh people may leave out the middle one, which is the Panchayat Samiti or Block Panchayat.
+
+Q. Every state sets up a commission that looks at the money matters of the panchayats and says what share of the state taxes they should get. How often is this State Finance Commission formed?
+* Every five years
+- Every year
+- Every three years
+- Every ten years
+> The Governor forms it under Article 243-I. The Finance Commission of Article 280, formed by the President, does the same for the Union and the states.
+
+Q. On what basis are seats reserved for the Scheduled Castes and Scheduled Tribes in a panchayat?
+* Their share in the population of the area
+- The number of schools in the area
+- Half of all the seats in every state
+- The amount of tax paid by the village
+> Article 243D orders this, so the number of reserved seats is different from one panchayat to another. At least one-third of these seats are for women of these groups.
+
+Q. A village is growing quickly and is turning into a town. Which type of municipality does the 74th Amendment plan for such an area in change?
+* Nagar Panchayat
+- Municipal Council
+- Municipal Corporation
+- Cantonment Board
+> A Municipal Council is for a smaller city area and a Municipal Corporation for a larger one. The 74th Amendment came into force on 1 June 1993.
+
+Q. Which Viceroy is called the father of local self-government in India because of his resolution of 1882 on elected local boards?
+* Lord Ripon
+- Lord Lytton
+- Lord Curzon
+- Lord Dufferin
+> The resolution wanted local boards with a majority of non-official members, if possible elected ones. Lord Ripon also ended the Vernacular Press Act of Lord Lytton.
+
+Q. A flood reaches a district. Who leads the District Disaster Management Authority, which has to plan the rescue and relief work under the Act of 2005?
+* District Magistrate (Collector)
+- Superintendent of Police
+- Chief Medical Officer
+- Member of Parliament
+> The chairperson of the Zila Parishad is the co-chairperson. The Chief Minister leads the state authority and the Prime Minister the national one.
+
+Q. Parliament is not in session, and a law is needed at once. The President issues an ordinance under Article 123. How long can it stay in force after Parliament meets again, if Parliament does not approve it?
+* Six weeks
+- Six months
+- Two weeks
+- One year
+> As the two Houses may be up to six months apart between their sessions, an ordinance can live for about seven and a half months at the most. A Governor has the same power under Article 213.
+
+Q. In the Rajya Sabha 90 members vote for a motion and 90 against it. What can the Vice-President do as the Chairman?
+* Decide the matter with a casting vote
+- Send the motion to the Supreme Court
+- Call the members of the Lok Sabha to vote
+- Count the members who are absent
+> Article 100 gives the person in the chair a vote only when the votes are equal. At other times the Chairman does not vote, because the Vice-President is not a member of the House.
+
+Q. A report of the Comptroller and Auditor General shows that a ministry has spent money against the rules. Which committee of Parliament examines this report?
+* Public Accounts Committee
+- Estimates Committee
+- Business Advisory Committee
+- Committee on Petitions
+> It has 15 members of the Lok Sabha and 7 of the Rajya Sabha, and by custom a member of the opposition leads it. The Comptroller and Auditor General is appointed under Article 148.
+
+Q. The Lok Sabha has passed a Money Bill and sends it to the Rajya Sabha. Within how many days must the Rajya Sabha return it?
+* 14 days
+- 30 days
+- 60 days
+- 6 months
+> If it does not return the Bill within 14 days, the Bill is taken as passed by both Houses. The Lok Sabha need not accept the advice of the Rajya Sabha on a Money Bill.
+
+Q. Before 1978 a national emergency could be declared because of an "internal disturbance". Which words did the 44th Amendment put in their place in Article 352?
+* Armed rebellion
+- Financial crisis
+- Natural disaster
+- Failure of elections
+> The other two grounds are war and external aggression. The change was made so that an emergency such as that of 1975 could not be declared so easily again.
+
+Q. Parliament and a state have made different rules on the same subject of the Concurrent List. Which rule is followed in general?
+* The law of Parliament
+- The law of the state
+- The law that was made first
+- The law chosen by the District Judge
+> This is laid down in Article 254. The law of the state is followed in that state only if the President has given assent to it. Education and forests are in the Concurrent List.
+
+Q. The Lok Sabha passes a motion of no confidence against the government by a majority. What must happen then?
+* The whole Council of Ministers must resign
+- Only the Prime Minister loses the post
+- The President must leave the office
+- The Rajya Sabha votes on the motion too
+> Under Article 75 the Council of Ministers is collectively responsible to the Lok Sabha. Such a motion can be brought only in the Lok Sabha and is taken up if 50 members support it.
+
+Q. Articles 5 to 11 of the Constitution tell who was a citizen when it came into force. Which law made by Parliament gives the rules for becoming a citizen after that?
+* Citizenship Act, 1955
+- Foreigners Act, 1946
+- Passports Act, 1967
+- Representation of the People Act, 1951
+> One can become a citizen by birth, descent, registration, naturalisation or the joining of a territory to India. Article 11 gives Parliament the power to make this law.
+
 Q. Which Part of the Constitution of India contains the Fundamental Rights?
 * Part III
 - Part II
@@ -7,40 +147,12 @@ Q. Which Part of the Constitution of India contains the Fundamental Rights?
 - Part IV-A
 > Articles 12 to 35 are in Part III. Part IV has the Directive Principles and Part IV-A the Fundamental Duties.
 
-Q. The idea of the Directive Principles of State Policy was taken from the constitution of:
-* Ireland
-- the United States
-- Canada
-- Australia
-> Ireland had borrowed it from Spain. Fundamental Rights follow the example of the United States.
-
-Q. The Fundamental Duties of citizens are listed in which Article of the Constitution?
-* Article 51A
-- Article 32
-- Article 40
-- Article 21A
-> They were added by the 42nd Amendment in 1976. There are now 11 duties.
-
-Q. Which Article did B. R. Ambedkar call the "heart and soul" of the Constitution?
-* Article 32
-- Article 14
-- Article 19
-- Article 21
-> Article 32 gives the right to go directly to the Supreme Court for the protection of Fundamental Rights.
-
 Q. The practice of untouchability is abolished by which Article of the Constitution?
 * Article 17
 - Article 15
 - Article 18
 - Article 23
 > Article 15 bars discrimination, Article 18 abolishes titles and Article 23 bans human trafficking and forced labour.
-
-Q. Employment of children below the age of 14 years in factories and mines is prohibited by:
-* Article 24
-- Article 21A
-- Article 19
-- Article 39A
-> It is a part of the Right against Exploitation (Articles 23 and 24).
 
 Q. By which Constitutional Amendment was the voting age reduced from 21 years to 18 years?
 * 61st Amendment
@@ -77,13 +189,6 @@ Q. The President of India can be removed from office before the end of the term 
 - a no-confidence motion in the Lok Sabha
 > The procedure is given in Article 61. Either House of Parliament can start it.
 
-Q. Who decides whether a Bill is a Money Bill or not?
-* Speaker of the Lok Sabha
-- Chairman of the Rajya Sabha
-- President of India
-- Finance Minister
-> Money Bills are defined in Article 110 and can be introduced only in the Lok Sabha.
-
 Q. Who presides over a joint sitting of both Houses of Parliament?
 * Speaker of the Lok Sabha
 - Vice-President of India
@@ -118,13 +223,6 @@ Q. President's Rule can be imposed in a State under which Article of the Constit
 - Article 360
 - Article 370
 > Article 352 is about a national emergency and Article 360 about a financial emergency.
-
-Q. Who is the highest law officer of the Government of India?
-* Attorney General
-- Solicitor General
-- Law Minister
-- Chief Justice of India
-> The Attorney General is appointed under Article 76 and can speak in both Houses of Parliament, but cannot vote.
 
 Q. Which Directive Principle asks the State to organise village panchayats as units of self-government?
 * Article 40
@@ -161,13 +259,6 @@ Q. The panchayati raj system was first started in 1959 at Nagaur, a town in:
 - Madhya Pradesh
 > Prime Minister Jawaharlal Nehru opened it on 2 October 1959. Andhra Pradesh followed in the same year.
 
-Q. Who are the members of a Gram Sabha?
-* All the registered voters of the village
-- Only the elected members of the Gram Panchayat
-- The Sarpanch and the village officers
-- Only the heads of the families
-> The Gram Sabha meets to discuss the plans and the accounts of the Gram Panchayat.
-
 Q. Elections to the panchayats are conducted by the:
 * State Election Commission
 - Election Commission of India
@@ -189,13 +280,6 @@ Q. The PESA Act of 1996 extends the panchayat system, with special powers for th
 - the border districts of India
 > It helps tribal communities to protect their customs and their rights over local resources.
 
-Q. The words "Socialist" and "Secular" were added to the Preamble by which Amendment?
-* 42nd Amendment
-- 44th Amendment
-- 24th Amendment
-- 61st Amendment
-> The word "Integrity" was also added by the same amendment in 1976.
-
 Q. Who was the chairman of the Drafting Committee of the Constituent Assembly?
 * B. R. Ambedkar
 - Rajendra Prasad
@@ -210,26 +294,12 @@ Q. Under the Right to Information Act, 2005, information must normally be given 
 - 90 days
 > If the matter is about the life or liberty of a person, it must be given within 48 hours.
 
-Q. Who heads the State Disaster Management Authority?
-* Chief Minister
-- Governor
-- Chief Secretary
-- Home Minister of the State
-> The Prime Minister heads the national authority. The District Magistrate (Collector) heads the district authority.
-
 Q. After the 44th Amendment (1978), the right to property is:
 * a legal right under Article 300A
 - a Fundamental Right under Article 31
 - a Fundamental Duty under Article 51A
 - a Directive Principle under Article 39
 > The Fundamental Right to property was removed, and Article 300A was added.
-
-Q. The 106th Constitutional Amendment of 2023 reserves one-third of the seats in the Lok Sabha and the State Assemblies for:
-* women
-- farmers
-- senior citizens
-- economically weaker sections
-> It is called the Nari Shakti Vandan Adhiniyam.
 
 Q. The Gram Nyayalayas Act was passed in 2008 to:
 * give people quick justice near their homes
@@ -245,14 +315,196 @@ Q. The Constitution of India was adopted by the Constituent Assembly on:
 - 9 December 1946
 > It came into force on 26 January 1950. 26 November is observed as Constitution Day.
 
+Q. The idea of the Directive Principles of State Policy was taken from the constitution of:
+* Ireland
+- the United States
+- Canada
+- Australia
+> Ireland had borrowed it from Spain. Fundamental Rights follow the example of the United States.
+
+Q. The Fundamental Duties of citizens are listed in which Article of the Constitution?
+* Article 51A
+- Article 32
+- Article 40
+- Article 21A
+> They were added by the 42nd Amendment in 1976. There are now 11 duties.
+
+Q. Which Article did B. R. Ambedkar call the "heart and soul" of the Constitution?
+* Article 32
+- Article 14
+- Article 19
+- Article 21
+> Article 32 gives the right to go directly to the Supreme Court for the protection of Fundamental Rights.
+
+Q. Employment of children below the age of 14 years in factories and mines is prohibited by:
+* Article 24
+- Article 21A
+- Article 19
+- Article 39A
+> It is a part of the Right against Exploitation (Articles 23 and 24).
+
+Q. Who decides whether a Bill is a Money Bill or not?
+* Speaker of the Lok Sabha
+- Chairman of the Rajya Sabha
+- President of India
+- Finance Minister
+> Money Bills are defined in Article 110 and can be introduced only in the Lok Sabha.
+
+Q. Who is the highest law officer of the Government of India?
+* Attorney General
+- Solicitor General
+- Law Minister
+- Chief Justice of India
+> The Attorney General is appointed under Article 76 and can speak in both Houses of Parliament, but cannot vote.
+
+Q. Who are the members of a Gram Sabha?
+* All the registered voters of the village
+- Only the elected members of the Gram Panchayat
+- The Sarpanch and the village officers
+- Only the heads of the families
+> The Gram Sabha meets to discuss the plans and the accounts of the Gram Panchayat.
+
+Q. The words "Socialist" and "Secular" were added to the Preamble by which Amendment?
+* 42nd Amendment
+- 44th Amendment
+- 24th Amendment
+- 61st Amendment
+> The word "Integrity" was also added by the same amendment in 1976.
+
+Q. Who heads the State Disaster Management Authority?
+* Chief Minister
+- Governor
+- Chief Secretary
+- Home Minister of the State
+> The Prime Minister heads the national authority. The District Magistrate (Collector) heads the district authority.
+
+Q. The 106th Constitutional Amendment of 2023 reserves one-third of the seats in the Lok Sabha and the State Assemblies for:
+* women
+- farmers
+- senior citizens
+- economically weaker sections
+> It is called the Nari Shakti Vandan Adhiniyam.
+
 ## Economy and government schemes
 
-Q. The First Five-Year Plan of India (1951–56) gave the highest priority to:
-* agriculture and irrigation
-- heavy and basic industries
-- export of services
-- removal of poverty
-> Food shortage was the main problem after Partition. The Second Plan gave priority to heavy industries.
+Q. Suppose the Cash Reserve Ratio is 4% and a bank holds deposits of ₹500 crore. How much money must it keep with the Reserve Bank of India?
+* ₹20 crore
+- ₹4 crore
+- ₹125 crore
+- ₹480 crore
+> $500 \times \frac{4}{100} = 20$ crore. The bank gets no interest on this money. If the ratio is raised, banks can lend less.
+
+Q. The Reserve Bank tells all banks that they may lend only up to a fixed part of the value of the gold that a customer brings. What kind of tool of credit control is such a margin rule?
+* Qualitative (selective)
+- Quantitative (general)
+- Fiscal
+- Foreign exchange
+> A selective tool acts on loans for one purpose only. The repo rate, the CRR, the SLR and open market operations are quantitative tools, which act on all loans together.
+
+Q. Prices are rising fast, and the Reserve Bank sells government bonds in the open market. What follows from this step?
+* Money goes out of the banks and lending falls
+- Banks get more money and lend more freely
+- The Government has to lower the income tax
+- The prices of food are fixed by law
+> The buyers of the bonds pay the RBI, so less money is left in the market. When the RBI wants to help growth, it buys bonds and money flows into the market.
+
+Q. A commercial bank has more money than it can lend today and leaves it with the Reserve Bank for a short time against securities. Which rate of interest does it get?
+* Reverse repo rate
+- Repo rate
+- Base rate
+- Bank rate
+> Under the repo rate the RBI lends to the banks; under the reverse repo rate the banks lend to the RBI. Since 2022 there has also been the Standing Deposit Facility, for which no securities are needed.
+
+Q. In the middle of 1991 India had foreign exchange for only a few weeks of imports. What did it send abroad as a pledge to get a loan in foreign money?
+* Gold
+- Crude oil
+- Wheat
+- Diamonds
+> The gold was sent to London and to Switzerland. Soon after this crisis of the balance of payments the rupee was devalued, and the economic reforms began in July 1991.
+
+Q. The rupee is devalued against the dollar. What happens to the goods which India sells abroad?
+* They become cheaper for foreign buyers
+- They become costlier for foreign buyers
+- They cannot be sold in dollars any more
+- They are free of all duties in every country
+> A buyer then gets more rupees for each dollar, so exports can rise. At the same time imports such as crude oil become costlier in rupees.
+
+Q. Which rule was ended for almost all industries by the New Industrial Policy of July 1991?
+* The need of a licence from the Government
+- The payment of excise duty on goods
+- The safety inspection of boilers
+- The payment of wages by the month
+> Before 1991 a factory needed a licence to start, to grow or to make a new product ("licence raj"). Today only a few industries, such as defence goods, explosives and tobacco, need an industrial licence.
+
+Q. In 1999 the Government joined several programmes for self-employment in villages, such as IRDP, TRYSEM and DWCRA, into one. What was the new programme called?
+* Swarnajayanti Gram Swarozgar Yojana
+- Sampoorna Grameen Rozgar Yojana
+- Jawahar Gram Samridhi Yojana
+- Employment Assurance Scheme
+> SGSY helped families below the poverty line, mostly in self-help groups, with loans and subsidies. In 2011 it was changed into the National Rural Livelihoods Mission.
+
+Q. The Indira Awaas Yojana gave poor families in villages help for building a house. Under which name has this work been done since 2016?
+* Pradhan Mantri Awaas Yojana – Gramin
+- Pradhan Mantri Adarsh Gram Yojana
+- Deen Dayal Upadhyaya Gram Jyoti Yojana
+- Shyama Prasad Mukherji Rurban Mission
+> The house gets a minimum size of 25 square metres with a place for clean cooking. The money is paid directly to the bank account of the family.
+
+Q. Under the National Rural Health Mission of 2005 a trained woman of the village brings mothers and children in contact with the health centre. What is she called?
+* ASHA
+- Anganwadi helper
+- Krishi Sakhi
+- Bank Mitra
+> ASHA means Accredited Social Health Activist. There is about one for every 1,000 people. The Anganwadi centres belong to another programme, the ICDS of 1975.
+
+Q. After the Third Five-Year Plan India worked with three yearly plans from 1966 to 1969. What is this time called?
+* Plan holiday
+- Rolling plan
+- Hindu rate of growth
+- Twenty-Point Programme
+> The wars of 1962 and 1965 and two bad droughts had left no money for a new five-year plan. The Rolling Plan was tried by the Janata government from 1978 to 1980.
+
+Q. Under the Agreement on Agriculture of the WTO a country may spend money on research, disease control and training of farmers without a limit. In which "box" is such help placed?
+* Green Box
+- Amber Box
+- Blue Box
+- Red Box
+> Green Box help hardly disturbs trade. The Amber Box has help that changes prices, such as support prices and cheap inputs, and for it there are limits.
+
+Q. Before the sowing season the Government announces the Minimum Support Price for 22 crops. Which body advises it on these prices?
+* Commission for Agricultural Costs and Prices
+- Food Corporation of India
+- National Bank for Agriculture and Rural Development
+- Agricultural and Processed Food Products Export Development Authority
+> The commission looks at the cost of growing, the market prices and other facts; the Cabinet then decides. The Food Corporation of India buys wheat and rice at these prices.
+
+Q. An Indian company earns a profit from its factory in Kenya. In which of these figures of India is this profit counted?
+* In the GNP, but not in the GDP
+- In the GDP, but not in the GNP
+- In both the GDP and the GNP
+- In neither of them
+> GDP counts what is produced inside the borders of a country. GNP adds the income which its people and firms earn abroad and takes away what foreigners earn here.
+
+Q. The price of crude oil goes up in the world, and soon transport, food and factory goods become costlier in India. What is such a rise in prices called?
+* Cost-push inflation
+- Demand-pull inflation
+- Deflation
+- Stagnation
+> In cost-push inflation the cost of making goods rises. In demand-pull inflation people want to buy more than there is to buy. In deflation prices fall.
+
+Q. In one year a government spends ₹50 lakh crore. Without borrowing it receives only ₹35 lakh crore. How large is its fiscal deficit?
+* ₹15 lakh crore
+- ₹35 lakh crore
+- ₹85 lakh crore
+- ₹1.4 lakh crore
+> Fiscal deficit = total expenditure − total receipts without borrowings = 50 − 35 = 15. It shows how much the government has to borrow.
+
+Q. AMRUT was started in June 2015 for 500 cities. On which needs of the people in the cities does it put the most weight?
+* Water supply and sewerage
+- Metro trains and airports
+- Cinema halls and stadiums
+- Police stations and courts
+> AMRUT is the Atal Mission for Rejuvenation and Urban Transformation. AMRUT 2.0 of 2021 wants to make all cities safe in their water supply.
 
 Q. The Second Five-Year Plan, with its stress on heavy industries, was based on the model of:
 * P. C. Mahalanobis
@@ -274,13 +526,6 @@ Q. If the Reserve Bank of India raises the repo rate, which of the following is 
 - The supply of money in the market increases quickly
 - The government stops collecting taxes
 > Banks pay more to borrow from the RBI, so they charge more for loans. It is a step to control inflation.
-
-Q. The share of its total deposits that a bank must keep as cash with the Reserve Bank of India is called:
-* Cash Reserve Ratio
-- Statutory Liquidity Ratio
-- Bank Rate
-- Reverse Repo Rate
-> The Statutory Liquidity Ratio is the share that a bank keeps with itself as cash, gold or approved securities.
 
 Q. In which year was the Reserve Bank of India nationalised?
 * 1949
@@ -323,13 +568,6 @@ Q. Under PM-KISAN, an eligible farmer family gets how much income support every 
 - ₹10,000
 - ₹12,000
 > The money is paid in three equal instalments of ₹2,000 directly to the bank account.
-
-Q. Ayushman Bharat PM-JAY gives a health cover of up to how much per family per year?
-* ₹5 lakh
-- ₹1 lakh
-- ₹2 lakh
-- ₹10 lakh
-> It covers treatment in hospital and was launched in September 2018.
 
 Q. The Swachh Bharat Mission was launched on the birth anniversary of which leader in 2014?
 * Mahatma Gandhi
@@ -436,19 +674,47 @@ Q. Which Act replaced the Foreign Exchange Regulation Act (FERA), 1973?
 - RBI Act, 1934
 > The Foreign Exchange Management Act made rules for foreign exchange easier. It came into force in June 2000.
 
-Q. The Smart Cities Mission, launched in June 2015, selected how many cities for development?
-* 100
-- 50
-- 75
-- 500
-> AMRUT, which was launched on the same day, covered 500 cities.
-
 Q. The Antyodaya Anna Yojana (2000) provides foodgrains at very low prices to:
 * the poorest of the poor families
 - all government employees
 - all the students of colleges
 - all the families that pay income tax
 > Each such family gets 35 kg of foodgrains a month.
+
+Q. The Green Revolution of the 1960s in India raised the production of which crop the most?
+* Wheat
+- Cotton
+- Pulses
+- Jute
+> High-yielding seeds, fertilisers and irrigation were used first in Punjab, Haryana and western Uttar Pradesh.
+
+Q. The First Five-Year Plan of India (1951–56) gave the highest priority to:
+* agriculture and irrigation
+- heavy and basic industries
+- export of services
+- removal of poverty
+> Food shortage was the main problem after Partition. The Second Plan gave priority to heavy industries.
+
+Q. The share of its total deposits that a bank must keep as cash with the Reserve Bank of India is called:
+* Cash Reserve Ratio
+- Statutory Liquidity Ratio
+- Bank Rate
+- Reverse Repo Rate
+> The Statutory Liquidity Ratio is the share that a bank keeps with itself as cash, gold or approved securities.
+
+Q. Ayushman Bharat PM-JAY gives a health cover of up to how much per family per year?
+* ₹5 lakh
+- ₹1 lakh
+- ₹2 lakh
+- ₹10 lakh
+> It covers treatment in hospital and was launched in September 2018.
+
+Q. The Smart Cities Mission, launched in June 2015, selected how many cities for development?
+* 100
+- 50
+- 75
+- 500
+> AMRUT, which was launched on the same day, covered 500 cities.
 
 Q. Which body regulates the stock market in India?
 * SEBI
@@ -471,14 +737,56 @@ Q. Which scheme was restructured as the National Rural Livelihoods Mission in 20
 - Annapurna Yojana
 > The mission, now called DAY-NRLM, organises rural poor women into self-help groups.
 
-Q. The Green Revolution of the 1960s in India raised the production of which crop the most?
-* Wheat
-- Cotton
-- Pulses
-- Jute
-> High-yielding seeds, fertilisers and irrigation were used first in Punjab, Haryana and western Uttar Pradesh.
-
 ## Environment and sustainable development
+
+Q. Rain washes fertiliser from the fields into a village pond. The water turns green, and after some weeks the fish die. What is the direct cause of their death?
+* Too little oxygen in the water
+- Too much oxygen in the water
+- Too much salt from the fields
+- Poison made by the dead fish
+> Nitrates and phosphates let algae grow in masses. When the algae die, bacteria break them down and use up the oxygen of the water. The process is called eutrophication.
+
+Q. Wet rice fields, cattle and heaps of city waste give off the same greenhouse gas. It warms the air far more strongly than an equal mass of carbon dioxide. Which gas is it?
+* Methane
+- Ozone
+- Oxygen
+- Nitrogen
+> Methane is made by bacteria where there is no air. It is the second most important greenhouse gas made by human activity, after carbon dioxide.
+
+Q. In 1974 the men of a village in Garhwal had been called away when the tree cutters came. The women, led by Gaura Devi, put their arms around the trees. In which village did this happen?
+* Reni
+- Khejarli
+- Tilonia
+- Hiware Bazar
+> The event at Reni in the Chamoli district made the Chipko Movement famous. Sunderlal Bahuguna and Chandi Prasad Bhatt were its well-known leaders.
+
+Q. The 17 Sustainable Development Goals are to be reached by 2030. Which set of eight goals of the United Nations, for the years 2000 to 2015, came before them?
+* Millennium Development Goals
+- Agenda 21
+- Kyoto targets
+- Aichi targets
+> The older goals were meant mainly for poorer countries; the new ones are for all countries. Agenda 21 was the plan of the Earth Summit at Rio de Janeiro in 1992.
+
+Q. Small traces of DDT in the water of a lake are found again in large amounts in the birds that eat fish there. Why is the amount so high in the birds?
+* It increases at every step of the food chain
+- Birds drink much more water than fish do
+- Birds make this substance in their own bodies
+- It falls on the feathers of the birds with the rain
+> DDT is not broken down and stays in the fat of the body. So each animal collects all that was in its food. This is called biomagnification.
+
+Q. A company that sells drinks in plastic bottles has to see to it that the used bottles are collected and recycled. By which name is this duty known in the rules on waste?
+* Extended Producer Responsibility
+- Environmental Impact Assessment
+- Carbon credit trading
+- Corporate tax rebate
+> The rules for plastic waste, electronic waste, batteries and tyres contain this duty. An Environmental Impact Assessment is made before a large project is started.
+
+Q. The Intergovernmental Panel on Climate Change brings together the results of research from all over the world. Which two bodies founded it in 1988?
+* WMO and UNEP
+- WHO and FAO
+- UNESCO and ILO
+- World Bank and IMF
+> WMO is the World Meteorological Organization and UNEP the United Nations Environment Programme. The IPCC shared the Nobel Peace Prize of 2007 with Al Gore.
 
 Q. The Montreal Protocol of 1987 is an agreement for the protection of:
 * the ozone layer
@@ -486,13 +794,6 @@ Q. The Montreal Protocol of 1987 is an agreement for the protection of:
 - tigers
 - desert lands
 > Countries agreed to reduce the use of CFCs and other chemicals that destroy ozone.
-
-Q. The Ramsar Convention of 1971 deals with the conservation of:
-* wetlands
-- coral reefs only
-- mountain forests
-- endangered languages
-> It was signed at Ramsar in Iran. World Wetlands Day is observed on 2 February.
 
 Q. Under the Paris Agreement of 2015, countries agreed to keep the rise in the average temperature of the Earth well below:
 * 2 °C
@@ -521,13 +822,6 @@ Q. In 1730, Amrita Devi and other people of the Bishnoi community gave their liv
 - Deodar
 - Banyan
 > This happened at Khejarli village near Jodhpur in Rajasthan.
-
-Q. In which year was Project Tiger launched in India?
-* 1973
-- 1952
-- 1986
-- 2005
-> It began at Jim Corbett National Park. The National Tiger Conservation Authority now looks after it.
 
 Q. The best-known definition of sustainable development, meeting present needs without harming future generations, was given in 1987 by the:
 * Brundtland Report
@@ -571,16 +865,30 @@ Q. World Environment Day is observed on 5 June because on this day in 1972:
 - the first Earth Day was held
 > The theme and the host country of the day change every year.
 
-Q. The Environment (Protection) Act of 1986 was passed after which disaster?
-* Bhopal gas tragedy
-- Chernobyl accident
-- Latur earthquake
-- Odisha super cyclone
-> Poisonous methyl isocyanate gas leaked from a factory at Bhopal in December 1984.
-
 Q. Which of the following is a renewable source of energy?
 * Biogas
 - Coal
 - Petroleum
 - Natural gas
 > Biogas is made again and again from cow dung and plant waste. Fossil fuels take millions of years to form.
+
+Q. The Ramsar Convention of 1971 deals with the conservation of:
+* wetlands
+- coral reefs only
+- mountain forests
+- endangered languages
+> It was signed at Ramsar in Iran. World Wetlands Day is observed on 2 February.
+
+Q. In which year was Project Tiger launched in India?
+* 1973
+- 1952
+- 1986
+- 2005
+> It began at Jim Corbett National Park. The National Tiger Conservation Authority now looks after it.
+
+Q. The Environment (Protection) Act of 1986 was passed after which disaster?
+* Bhopal gas tragedy
+- Chernobyl accident
+- Latur earthquake
+- Odisha super cyclone
+> Poisonous methyl isocyanate gas leaked from a factory at Bhopal in December 1984.
