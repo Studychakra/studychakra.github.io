@@ -142,7 +142,7 @@ document.addEventListener('click', e => {
 });
 
 let tt;
-export function toast(msg) { let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = msg; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 2800); }
+export function toast(msg) { let t = $('.toast:not(.news)'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = msg; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 2800); }
 
 export function dialog(html, { cls = '', onclose, stay } = {}) {
   const d = document.createElement('dialog'); d.className = cls;
@@ -332,6 +332,12 @@ function frame() {
   catalog().then(on, on);      // first the page, then the copy for the next visit
   // A new version of the website has arrived on the device: show it at once, unless the student has already begun to use this page
   ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(k => addEventListener(k, () => { used = true; }, { once: true, passive: true, capture: true }));
-  sw.addEventListener('controllerchange', () => { if (had && !used && !document.body.classList.contains('play')) location.reload(); });
+  const calm = () => !used && !document.body.classList.contains('play');
+  sw.addEventListener('controllerchange', () => { if (had && calm()) location.reload(); });
+  // With a slow connection the page opens with the list of tests from the last visit. The new list came a little later.
+  sw.addEventListener('message', e => {
+    if (!e.data?.list || !LISTS.includes(document.body.dataset.page)) return; if (calm()) return location.reload();
+    const b = document.createElement('div'); b.className = 'toast news'; b.setAttribute('role', 'status'); b.innerHTML = '<span>New tests have arrived.</span><button type="button" data-reload>Show them</button>'; document.body.append(b); setTimeout(() => b.remove(), 20000);
+  }); sw.startMessages?.();
 }
 frame();

@@ -9,7 +9,7 @@ self.SITE = {
     'typing/fonts/anek-odia-latin.woff2': '8e7adf0fcc48',
     'typing/icons/icon.svg': '6a84071958e3',
     'typing/icons/icon-192.png': '2544d98bd248',
-    'assets/css/site.css': 'ccc5fc570965',
+    'assets/css/site.css': 'e7f76f3d3937',
     'assets/js/count.js': 'dedf5554fc24',
     'typing/js/app.js': '34c4327954d7',
     'typing/js/theme.js': 'e979b3094a9d',

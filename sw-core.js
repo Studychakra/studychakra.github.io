@@ -42,11 +42,15 @@
   }
   let slow = 0;      // after one answer that took too long, the next ones do not wait again for half a minute
   async function data(e, r, key) {
-    const d = await caches.open(DATA), old = await d.match(key);
-    const net = fetch(r).then(x => { if (x.ok && x.type === 'basic') e.waitUntil(d.put(key, x.clone()).catch(() => { })); return x; });
+    const d = await caches.open(DATA), old = await d.match(key), was = old && key.endsWith('/catalog.json') ? old.clone() : null, net = fetch(r); let late = false;
+    // The new copy is kept even when it comes too late for this page. If it is a new list of tests, the page is told.
+    e.waitUntil(net.then(async x => {
+      if (!x.ok || x.type !== 'basic') return; const a = x.clone(), b = late && was ? x.clone() : null; await d.put(key, a);
+      if (b && await b.text() !== await was.text()) (await self.clients.get(e.clientId))?.postMessage({ list: true });
+    }).catch(() => { }));
     if (!old) return net.catch(async () => (r.mode === 'navigate' && files['404.html'] && await program('404.html', r)) || Response.error());
     net.then(() => { slow = 0; }, () => { });
-    return Promise.race([net.then(x => x.status < 500 ? x : old, () => old), new Promise(ok => setTimeout(() => { slow = Date.now() + 3e4; ok(old); }, Date.now() < slow ? 0 : WAIT))]);
+    return Promise.race([net.then(x => x.status < 500 ? x : old, () => old), new Promise(ok => setTimeout(() => { late = true; slow = Date.now() + 3e4; ok(old); }, Date.now() < slow ? 0 : WAIT))]);
   }
   self.addEventListener('fetch', e => {
     const r = e.request, u = new URL(r.url), go = r.mode === 'navigate';

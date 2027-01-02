@@ -2,8 +2,8 @@
 
 Last update: 2 January 2027.
 
-## Asked on 2 January 2027: page stays at "Loading…" on the phone (ready on the work branch, not live yet)
-Cause: with a weak signal the page waited up to 3 seconds for each of five steps, one after the other (15 s), and after an update old and new scripts could mix, and then the page never opened. Now `sw-core.js` opens pages from the device, one complete version at a time; `assets/js/theme.js` repairs a stuck page or offers "Try again". After a change in a page, script or style: `node tools/stamp.mjs`.
+## Asked on 2 January 2027: page stays at "Loading…" on the phone (live)
+Cause: with a weak signal the page waited up to 3 seconds for each of five steps, one after the other (15 s), and after an update old and new scripts could mix, and then the page never opened. Now `sw-core.js` opens pages from the device, one complete version at a time; `assets/js/theme.js` repairs a stuck page or offers "Try again". A new list of tests that comes late is shown by the page itself (reload, or the bar "New tests have arrived"); "Thermodynamics" also leads to its topic-wise folder. After a change in a page, script or style: `node tools/stamp.mjs`.
 
 ## Asked on 2 January 2027: Thermodynamics by topic (live)
 "Short questions on all important topics, at least 35 to 50 for each topic, in a folder of its own, put it live directly." Done: group `thermo-topics` "Thermodynamics: topic-wise questions" in Engineering exams, 12 tests, 485 questions, 159 calculations checked by the builder.
