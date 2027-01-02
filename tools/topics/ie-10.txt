@@ -1,0 +1,445 @@
+## Quality control and reliability
+
+Q. A pump works for years without trouble at the place for which it was bought. Which definition of quality, given by Juran, does this fit best?
+* Fitness for use
+- Conformance to requirements
+- Zero loss to society
+- Zero defects at the first try
+> **Juran:** quality is fitness for use. The user, not the maker, decides if the product does its job.
+> **Crosby:** quality is conformance to requirements. He also stands for zero defects and for doing things right the first time.
+> **Taguchi:** he measures the lack of quality by the loss that a product causes to society after it has been shipped.
+> **Difference:** a pump may conform to its drawing and still be unfit, if the drawing was wrong for the job. So quality of design and quality of conformance are both needed.
+
+Q. A customer sends back a defective mixer, and the company repairs it free of charge under the guarantee. To which group of quality costs does this expense belong?
+* External failure cost
+- Internal failure cost
+- Appraisal cost
+- Prevention cost
+> **External failure:** the defect is found after the product has reached the customer. Repairs under guarantee, returns, complaints and the lost good name belong here.
+> **Internal failure:** the defect is found before delivery: scrap, rework, lost machine time.
+> **Appraisal:** the cost of finding defects: inspection, testing, gauges.
+> **Prevention:** the cost of avoiding defects: training, quality planning, better design.
+> **Rule:** the later a defect is found, the more it costs. Money spent on prevention usually lowers the sum of all four groups.
+
+Q. Which of these is an assignable cause of variation in turned shafts?
+* A worn cutting tool that makes the shafts larger and larger
+- Small differences in the hardness within one bar of steel
+- Small changes of the room temperature during the same shift
+- Small vibrations that are always present in every machine
+> **Assignable (special) cause:** it has a definite reason that can be found and removed, for example a worn tool, a wrong setting, a new operator or a wrong batch of material. It gives a pattern or points outside the control limits.
+> **Chance (common) causes:** many small influences that are always there. Each one has little effect, and together they give the natural spread of the process.
+> **Control chart:** its purpose is to tell these two apart.
+> **Under control:** only chance causes are at work. Then single parts should not make anybody change the setting.
+
+Q. An X̄ chart is made with samples of 4 parts. The mean of all samples is 80 mm, the average range is 5 mm and A₂ = 0.729. What is the lower control limit?
+* 76.36 mm
+- 83.65 mm
+- 75.00 mm
+- 79.27 mm
+> **Formula:** $LCL = \bar{\bar{X}} - A_2 \bar{R}$
+> **Step 1:** A₂ × R̄ = 0.729 × 5 = 3.645 mm.
+> **Step 2:** LCL = 80 − 3.645 = **76.36 mm** (rounded).
+> **Upper limit:** 80 + 3.645 = 83.65 mm.
+> **Where A₂ comes from:** it turns the average range into three standard deviations of the sample mean, and it depends only on the sample size.
+> **Typical mistake:** forgetting to multiply by the range gives 79.27. Taking away the whole range gives 75.
+= near(80 - 0.729 * 5, 76.355, 0.0005)
+
+Q. For samples of 5 parts the factors of the range chart are D₃ = 0 and D₄ = 2.114. The average range is 3 mm. What are the control limits of the R chart?
+* 0 mm and 6.34 mm
+- 3 mm and 6.34 mm
+- −0.34 mm and 6.34 mm
+- 0.89 mm and 5.11 mm
+> **Formulas:** UCL = D₄ × R̄ and LCL = D₃ × R̄.
+> **Step 1:** UCL = 2.114 × 3 = **6.34 mm**.
+> **Step 2:** LCL = 0 × 3 = **0 mm**.
+> **Why the lower limit is zero:** a range is the largest minus the smallest value, so it can never be negative. For small samples the calculated limit would fall below zero, so the tables give D₃ = 0.
+> **Use:** the R chart watches the spread, the X̄ chart the mean. The R chart is read first, because the limits of the X̄ chart depend on R̄.
+= near(2.114 * 3, 6.342, 0.001) and 0 * 3 == 0
+
+Q. In samples of 100 parts the average fraction defective is 0.10. What is the upper control limit of the p chart with 3-sigma limits?
+* 0.19
+- 0.13
+- 0.16
+- 0.40
+> **Formula:** $UCL = \bar{p} + 3 \sqrt{\frac{\bar{p}(1-\bar{p})}{n}}$
+> **Step 1:** p̄ (1 − p̄) = 0.10 × 0.90 = 0.09.
+> **Step 2:** 0.09 ÷ 100 = 0.0009, and its root is 0.03.
+> **Step 3:** UCL = 0.10 + 3 × 0.03 = **0.19**.
+> **Lower limit:** 0.10 − 0.09 = 0.01. If it came out below zero, zero would be taken.
+> **Typical mistakes:** 1 sigma gives 0.13 and 2 sigma gives 0.16.
+> **Basis:** the p chart rests on the binomial distribution, because each part is either good or bad.
+= near(0.10 + 3 * sqrt(0.10 * 0.90 / 100), 0.19)
+
+Q. Painted doors of equal size have 4 defects each on average. What are the 3-sigma control limits of the c chart?
+* 0 and 10
+- −2 and 10
+- 2 and 6
+- 0 and 16
+> **Formula:** $\bar{c} \pm 3 \sqrt{\bar{c}}$
+> **Step 1:** √4 = 2, and 3 × 2 = 6.
+> **Step 2:** UCL = 4 + 6 = **10**.
+> **Step 3:** LCL = 4 − 6 = −2. A number of defects cannot be negative, so the lower limit is **0**.
+> **Basis:** the c chart rests on the Poisson distribution, where the variance is equal to the mean. So no separate measure of spread is needed.
+> **Typical mistakes:** keeping −2 as a limit, or using 1 sigma (2 and 6).
+> **Condition:** every door must have the same size. Otherwise the u chart is used.
+= 4 + 3 * sqrt(4) == 10 and max(0, 4 - 3 * sqrt(4)) == 0
+
+Q. The flaws in rolls of cloth are counted, but the rolls have different lengths. Which control chart fits?
+* u chart
+- c chart
+- np chart
+- R chart
+> **u chart:** defects per unit, here flaws per metre. Dividing by the length makes rolls of different size comparable.
+> **c chart:** number of defects in a unit of constant size, for example in one car or in 10 m² of cloth.
+> **np chart:** number of defective pieces in samples of constant size. **p chart:** fraction defective, which also works if the sample size changes.
+> **R chart:** range of a measured value, so a chart for variables.
+> **Memory aid:** p and np count bad **pieces** (binomial), c and u count **defects** (Poisson). The pair np and c needs a constant size, the pair p and u does not.
+
+Q. The diameter of a part is normally distributed, and the process is centred. The tolerance limits lie exactly at mean ± 3σ. How many of 10,000 parts are expected outside the limits?
+* 27 parts
+- 455 parts
+- 3,173 parts
+- 3 parts
+> **Rule of the normal curve:** 99.73% of all values lie within ± 3σ of the mean.
+> **Step 1:** share outside = 100 − 99.73 = 0.27%.
+> **Step 2:** 0.0027 × 10,000 = **27 parts**, about half of them on each side.
+> **Other ranges:** within ± 1σ lie 68.27% (3,173 parts outside), within ± 2σ lie 95.45% (455 parts outside).
+> **Link to capability:** tolerance = 6σ means Cp = 1. This is only just capable, so most companies ask for at least 1.33.
+= near((1 - 0.9973) * 10000, 27)
+
+Q. The limits of a shaft are 19.94 mm and 20.06 mm. The process has a mean of 20.03 mm and a standard deviation of 0.01 mm. What is its Cpk?
+* 1.0
+- 2.0
+- 3.0
+- 0.5
+> **Formula:** Cpk = the smaller one of (USL − mean) ÷ 3σ and (mean − LSL) ÷ 3σ.
+> **Step 1:** upper side: (20.06 − 20.03) ÷ 0.03 = 1.0.
+> **Step 2:** lower side: (20.03 − 19.94) ÷ 0.03 = 3.0.
+> **Step 3:** the smaller one counts: Cpk = **1.0**.
+> **Compare:** Cp = 0.12 ÷ 0.06 = 2.0. It looks only at the spread and not at the position of the mean.
+> **Meaning:** the process could be excellent, but it is not centred. Moving the mean back to 20.00 mm would raise Cpk to 2.0.
+= near(min((20.06 - 20.03) / 0.03, (20.03 - 19.94) / 0.03), 1)
+
+Q. All points of an X̄ chart lie inside the control limits without any pattern, yet many parts are outside the tolerance. How can this be explained?
+* The process is stable, but its natural spread is too wide
+- The process is unstable, but its natural spread is narrow
+- The control limits were set by the designer of the part
+- The tolerance was calculated from the data of the process
+> **Two different things:** control limits come from the process itself (mean ± 3σ of the sample means). Tolerance limits come from the designer. They do not depend on each other.
+> **In control:** only chance causes act, so the process is predictable. This does not mean that its parts are good.
+> **Capable:** the natural spread 6σ must fit into the tolerance (Cp ≥ 1).
+> **What to do here:** looking for assignable causes is no use. A better machine, a better process, a centred mean or a wider tolerance is needed.
+> **Remember:** tolerance limits are never drawn into an X̄ chart, because this chart shows means and not single parts.
+
+Q. A process is running well, but by pure chance a point falls outside the control limits. The operator stops the machine and looks for a fault that does not exist. What kind of error is this?
+* Type I error, a false alarm
+- Type II error, a missed change
+- Systematic error of the gauge
+- Assignable cause of variation
+> **Type I error (α):** the process is good, but the chart says that it is bad. With 3-sigma limits this happens in about 0.27% of the points, so 3 times in 1,000.
+> **Type II error (β):** the process has changed, but the point still lies inside the limits, and nobody notices it.
+> **Balance:** narrower limits (2σ) find changes sooner but give more false alarms. Wider limits do the opposite. The 3-sigma limits are the usual compromise.
+> **In acceptance sampling** the same two errors are the producer's risk (type I) and the consumer's risk (type II).
+
+Q. A double sampling plan has: first sample 50 parts, accept with 1 or fewer defectives, reject with 4 or more; second sample 50 parts, accept if both samples together have 4 or fewer. The first sample has 2 defectives and the second has 3. What is done with the lot?
+* It is rejected, because 5 is more than 4
+- It is accepted, because 3 is less than 4
+- It is accepted, because 2 is less than 4
+- It is rejected, because 2 is more than 1
+> **Step 1, first sample:** 2 defectives lie between the accept number 1 and the reject number 4. No decision is possible, so a second sample is taken.
+> **Step 2, second sample:** the defectives of both samples are added: 2 + 3 = 5.
+> **Step 3:** 5 is more than 4, so the lot is **rejected**.
+> **Typical mistake:** comparing only the 3 defectives of the second sample with the limit.
+> **Advantage of double sampling:** very good and very bad lots are decided with the first small sample, so on average fewer parts are inspected than in a single plan with the same safety.
+= 1 < 2 < 4 and 2 + 3 > 4
+
+Q. In which sampling plan are the parts taken one after the other, with a decision to accept, reject or go on after each part?
+* Sequential sampling
+- Single sampling
+- Double sampling
+- Random sampling
+> **Sequential plan:** after each part the number of defectives is compared with two lines on a chart. Above the upper line the lot is rejected, below the lower line it is accepted, and between them the inspection goes on.
+> **Advantage:** for the same protection it needs the smallest number of inspected parts on average. This is useful when a test is dear or destroys the part.
+> **Disadvantage:** it is harder to manage, because the number of parts is not known before.
+> **Single plan:** one sample, one decision. **Double plan:** at most two samples.
+> **Random sampling** only says how the parts are picked: each one has the same chance.
+
+Q. In a single sampling plan, the sample size and the acceptance number are both doubled, and the lot is very large. What happens to the operating characteristic (OC) curve?
+* It becomes steeper and separates good and bad lots better
+- It becomes flatter and separates good and bad lots worse
+- It stays the same, because the ratio of both is the same
+- It becomes a horizontal line, so that all lots are accepted
+> **OC curve:** it shows the chance of accepting a lot against the fraction defective of the lot.
+> **Larger samples give more information.** With the ratio c ÷ n kept, the curve falls more steeply, so good lots are accepted more surely and bad lots rejected more surely.
+> **Ideal curve:** a step: every lot up to the agreed quality is accepted and every worse lot rejected. Only 100% inspection without errors comes to this.
+> **Wrong idea:** the same percentage does not mean the same protection. The size of the sample itself matters.
+> **Price:** more parts must be inspected.
+
+Q. Which pair belongs together in acceptance sampling?
+* Acceptable quality level (AQL) and producer's risk
+- Acceptable quality level (AQL) and consumer's risk
+- Lot tolerance per cent defective (LTPD) and producer's risk
+- Average outgoing quality (AOQ) and type I error
+> **AQL:** the quality that the buyer finds good enough. A lot of this quality should be accepted. The small chance that it is still rejected is the producer's risk α, often about 5%.
+> **LTPD:** a quality so poor that the buyer does not want it. The small chance that such a lot is accepted is the consumer's risk β, often about 10%.
+> **On the OC curve:** the point at AQL has the height 1 − α, the point at LTPD the height β.
+> **AOQ:** the average quality after the inspection, when rejected lots are sorted out completely. It is not an error.
+
+Q. Large lots arrive with 2% defective parts. A sampling plan accepts 90% of them. The rejected lots are checked completely, and all bad parts are replaced. What is the average outgoing quality (AOQ)?
+* 1.8% defective
+- 2.0% defective
+- 0.2% defective
+- 1.1% defective
+> **Formula for large lots:** AOQ ≈ Pa × p, with Pa = chance of acceptance and p = fraction defective.
+> **Step 1:** accepted lots: 90% of all, still with 2% bad parts.
+> **Step 2:** rejected lots: 10% of all, after sorting with 0% bad parts.
+> **Step 3:** average = 0.90 × 2% + 0.10 × 0% = **1.8% defective**.
+> **Shape of the curve:** for very good lots AOQ is small, because little is wrong. For very bad lots it is small again, because nearly all of them are sorted. The peak in between is called the AOQL (average outgoing quality limit).
+= near(0.90 * 2 + 0.10 * 0, 1.8)
+
+Q. In which case is sampling inspection necessary, because a 100% inspection is not possible?
+* When the test destroys the part, as with matches or fuses
+- When the parts are few, large and very costly to produce
+- When a single defective part may cost the lives of people
+- When the parts can be checked by an automatic instrument
+> **Destructive tests:** a match that has been lit, a fuse that has been blown or a bar that has been pulled apart cannot be sold any more. If all were tested, nothing would be left.
+> **100% inspection fits:** few and costly parts, parts on which lives depend, and parts that an automatic instrument checks quickly and cheaply.
+> **Not perfect either:** people who check thousands of equal parts become tired and overlook defects.
+> **Other reasons for sampling:** large lots, high cost of inspection and short time.
+> **Price of sampling:** there is always some risk of a wrong decision about the lot.
+
+Q. A team has tried a new setting on one machine. Now it compares the results with the goal. Which step of the PDCA cycle is this?
+* Check
+- Plan
+- Do
+- Act
+> **Plan:** look at the problem, find the cause and plan a change.
+> **Do:** try the change on a small scale, here on one machine.
+> **Check:** compare the results with the goal. This is the present step.
+> **Act:** if the change works, make it the standard everywhere. If not, begin again with what has been learnt.
+> **Names:** the cycle is also called the Deming wheel. Deming took the idea from Shewhart, who invented the control chart.
+> **Meaning of the circle:** it has no end. Each round starts from a better level, which is the heart of continuous improvement.
+
+Q. In a month a paint shop finds 120 scratches, 50 dents, 20 paint runs and 10 other defects. In a Pareto diagram, which share of all defects do the two largest groups have together?
+* 85%
+- 60%
+- 25%
+- 50%
+> **Step 1:** total = 120 + 50 + 20 + 10 = 200 defects.
+> **Step 2:** the two largest groups = 120 + 50 = 170.
+> **Step 3:** 170 ÷ 200 = 0.85 = **85%**.
+> **Pareto diagram:** bars in the order of falling height, with a line that adds up the percentages (here 60, 85, 95 and 100%).
+> **Use:** it separates the "vital few" causes from the "useful many". The team should work on scratches and dents first.
+> **Related method:** the ABC analysis of stores uses the same principle.
+= (120 + 50) / (120 + 50 + 20 + 10) == 0.85
+
+Q. What is a fishbone (Ishikawa) diagram used for?
+* To collect and order the possible causes of one problem
+- To show how often each measured value has been found
+- To show how a measured value changes in course of time
+- To find the relation between two measured quantities
+> **Form:** the problem is written at the head. The large bones are groups of causes, often man, machine, method and material. The small bones are the single causes.
+> **How it is made:** mostly by a group that collects ideas (brainstorming). After that, data must show which cause is the real one.
+> **How often a value occurs:** histogram.
+> **Change in time:** control chart or run chart.
+> **Relation between two quantities:** scatter diagram.
+> **Other name:** cause and effect diagram, after Kaoru Ishikawa of Japan.
+
+Q. Which of these is NOT one of the seven basic tools of quality control?
+* Gantt chart
+- Check sheet
+- Histogram
+- Scatter diagram
+> **The seven tools:** check sheet, histogram, Pareto diagram, cause and effect diagram, scatter diagram, control chart, and flow chart (some books name stratification in its place).
+> **Gantt chart:** it plans the dates of jobs. It belongs to production planning and not to quality control.
+> **Check sheet:** a prepared form for collecting data by making marks.
+> **Histogram:** bars that show the distribution of measured values.
+> **Scatter diagram:** points that show if two quantities are related.
+> **Why they are popular:** they are simple, and every worker can learn them in a short time.
+
+Q. A six sigma team counts the defects of the present process and checks if the gauges can be trusted. Which step of DMAIC is this?
+* Measure
+- Define
+- Analyse
+- Control
+> **Define:** the problem, the customer and the goal.
+> **Measure:** collect data on the present state and check the measuring system. This is the step in the question.
+> **Analyse:** find the real causes with the data.
+> **Improve:** try and introduce solutions.
+> **Control:** keep the gain with standards and control charts.
+> **Use:** DMAIC is for a process that already exists. For a new product or process other step plans are used (DMADV, design for six sigma).
+> **People:** the projects are led by trained "green belts" and "black belts".
+
+Q. In 500 circuit boards, each with 4 chances for a defect, 6 defects are found. How many defects per million opportunities (DPMO) is this?
+* 3,000
+- 12,000
+- 1,500
+- 3.4
+> **Formula:** $DPMO = \frac{\text{defects} \times 1,000,000}{\text{units} \times \text{chances per unit}}$
+> **Step 1:** opportunities = 500 × 4 = 2,000.
+> **Step 2:** 6 ÷ 2,000 = 0.003.
+> **Step 3:** 0.003 × 1,000,000 = **3,000 DPMO**.
+> **Compare:** the six sigma level is 3.4 DPMO, with a long-term shift of the mean by 1.5σ already counted. This process is still far away from it.
+> **Typical mistake:** dividing by the units only gives 12,000, the number of defects per million units.
+= near(6 * 1000000 / (500 * 4), 3000)
+
+Q. Which statement describes kaizen best?
+* Small steady improvements in which all employees take part
+- One large jump to a new technology, led by a few experts
+- A strict final inspection that sorts out all the bad parts
+- A yearly reward for the department with the fewest defects
+> **Kaizen:** Japanese for change for the better. Everybody, from the worker to the manager, improves the own work a little each day.
+> **Cost:** mostly small, because ideas are used and not large investments.
+> **Opposite:** innovation, a big and costly step by experts. Both are needed, and kaizen holds and widens the gain between two jumps.
+> **Inspection:** it sorts parts but does not improve the process.
+> **Tools of kaizen:** 5S, suggestion schemes, quality circles, the PDCA cycle and the removal of waste.
+
+Q. In the 5S system a shop paints the outline of each tool on a board, so that every tool has its fixed place. Which S is this?
+* Seiton, set in order
+- Seiri, sort out
+- Seiso, shine
+- Shitsuke, sustain
+> **Seiri (sort):** throw out what is not needed at the work place.
+> **Seiton (set in order):** a fixed and marked place for each thing that is left, so that it is found at once. This is the board with the outlines.
+> **Seiso (shine):** clean the place and the machines, and find leaks and loose parts while cleaning.
+> **Seiketsu (standardise):** fixed rules keep the first three steps alive.
+> **Shitsuke (sustain):** discipline, so that the rules become a habit.
+> **Gain:** less searching, fewer accidents, and faults are seen early.
+
+Q. Which of these is an example of poka-yoke?
+* A fixture with a pin, so that the part fits in only one way
+- An inspector who measures every tenth part with a gauge
+- A poster that asks all the workers to be more careful
+- A chart that shows the number of defects of each month
+> **Poka-yoke:** mistake-proofing. A simple device makes the mistake impossible or shows it at once. With the pin, a part cannot be put in the wrong way round.
+> **Inspection:** it finds the mistake only after it has been made.
+> **Poster:** it relies on attention, which fails sooner or later.
+> **Chart:** it reports what has already happened.
+> **Everyday examples:** a plug that fits in only one position, a press that runs only when both hands are on the buttons, a washing machine that does not start with an open door.
+> **Name linked with it:** Shigeo Shingo of Japan.
+
+Q. What is a quality circle?
+* A small voluntary group of workers that solves problems of its own area
+- A group of outside experts that checks the quality of a firm every year
+- A department that inspects all finished goods before they are delivered
+- A round chart that shows the share of each kind of defect in the output
+> **Quality circle:** about 6 to 12 people from the same work area meet regularly, of their own will, to find, study and solve problems of their work. They then propose the solutions to the management.
+> **Why it works:** the people who do a job know its troubles best, and they accept their own solutions more easily.
+> **Origin:** Japan in the 1960s, linked with the name of Kaoru Ishikawa.
+> **Outside experts once a year:** this is an audit.
+> **Inspection of finished goods:** quality control department.
+> **Round chart:** pie chart.
+
+Q. What does an ISO 9001 certificate of a company say?
+* Its quality management system meets the requirements of the standard
+- Each of its products has been tested and found to be without defects
+- Its products are better than those of companies without a certificate
+- Its environmental management system meets the needs of the standard
+> **ISO 9000 family:** standards for quality **management systems**. They ask for clear processes, responsibility, records, audits and steady improvement.
+> **ISO 9001:** the standard of this family that contains the requirements, so certificates are given for it.
+> **Not a product mark:** the certificate does not test any product. In India the ISI mark of the BIS stands for the conformity of a product.
+> **Environment:** this is ISO 14001.
+> **Who may use it:** companies of every size and kind, also service firms, because the standard says what must be managed and not how.
+
+Q. Who introduced the loss function, which says that any distance from the target value causes a loss, even inside the tolerance?
+* Genichi Taguchi
+- Philip Crosby
+- Joseph Juran
+- Walter Shewhart
+> **Taguchi loss function:** L = k (y − m)², where m is the target and y the real value. The loss grows with the square of the distance from the target.
+> **Old view:** every part inside the tolerance is equally good. Taguchi: a part just inside the limit is hardly better than one just outside.
+> **His other idea:** robust design, which makes a product insensitive to disturbances.
+> **Crosby:** zero defects, "quality is free".
+> **Juran:** quality trilogy of planning, control and improvement.
+> **Shewhart:** control charts. **Deming:** 14 points for management.
+
+Q. In the bathtub curve of a machine, which statement about the first period (early failures) is right?
+* The failure rate falls, as weak parts fail and are replaced
+- The failure rate rises, as the parts become worn and tired
+- The failure rate is constant, as failures come by chance
+- The failure rate is zero, as all of the parts are still new
+> **Early period (infant mortality):** faults of material, making and assembly show up soon. When they are removed, the failure rate falls.
+> **Useful life:** the failure rate is low and constant. Failures come by chance, and the exponential law holds.
+> **Wear-out period:** wear, fatigue and corrosion make the failure rate rise.
+> **What helps:** running in or "burn-in" before delivery in the first period, condition checks in the second, replacement in time in the third.
+> **Name:** the curve of failure rate against time looks like a cut through a bathtub.
+
+Q. A component has a constant failure rate of 0.002 per hour. What is its reliability for a mission of 100 hours?
+* 0.819
+- 0.200
+- 0.181
+- 0.998
+> **Formula:** $R(t) = e^{-\lambda t}$
+> **Step 1:** λt = 0.002 × 100 = 0.2.
+> **Step 2:** R = e^(−0.2) = **0.819**.
+> **Meaning:** about 82 of 100 such components work for the whole mission, and about 18 fail.
+> **Chance of failure:** 1 − 0.819 = 0.181.
+> **Mean time between failures:** 1 ÷ λ = 1 ÷ 0.002 = 500 hours.
+> **Typical mistake:** taking λt = 0.2 as the chance of failure. This is only a rough value for very small λt.
+= near(exp(-0.002 * 100), 0.819)
+
+Q. A machine has three parts in series with the reliabilities 0.90, 0.95 and 0.80. What is the reliability of the machine?
+* 0.684
+- 0.800
+- 0.883
+- 0.999
+> **Rule for series:** the system works only if every part works. So the reliabilities are multiplied.
+> **Step 1:** 0.90 × 0.95 = 0.855.
+> **Step 2:** 0.855 × 0.80 = **0.684**.
+> **Check:** a series system is always less reliable than its weakest part, and 0.684 is below 0.80.
+> **Typical mistakes:** taking the mean (0.883) or the weakest part (0.80). The value 0.999 is the result for a parallel system.
+> **Remember:** each extra part in series lowers the reliability. Simple machines with few parts fail less.
+= near(0.90 * 0.95 * 0.80, 0.684)
+
+Q. A control unit has the reliability 0.90. It is in series with two equal pumps in parallel, of which one is enough. Each pump has the reliability 0.80. What is the reliability of the whole system?
+* 0.864
+- 0.576
+- 0.720
+- 0.960
+> **Step 1, parallel part:** both pumps must fail before this part fails: 0.20 × 0.20 = 0.04.
+> **Step 2:** reliability of the pair = 1 − 0.04 = 0.96.
+> **Step 3, series:** 0.90 × 0.96 = **0.864**.
+> **Compare:** with a single pump the system would have only 0.90 × 0.80 = 0.72. If all three units were in series, it would be 0.576.
+> **Redundancy:** a second unit that is not needed in normal running but takes over in a failure. It raises the reliability without better parts.
+> **Order of work:** first reduce the parallel groups, then multiply in series.
+= near(0.90 * (1 - (1 - 0.80) ** 2), 0.864)
+
+Q. Ten motors run for 500 hours each, and every failed motor is repaired at once without loss of time. There are 4 failures in all. What is the mean time between failures (MTBF)?
+* 1,250 hours
+- 125 hours
+- 50 hours
+- 2,000 hours
+> **Formula:** MTBF = total running time ÷ number of failures.
+> **Step 1:** total running time = 10 × 500 = 5,000 motor hours.
+> **Step 2:** 5,000 ÷ 4 = **1,250 hours**.
+> **Failure rate:** λ = 1 ÷ MTBF = 0.0008 per hour.
+> **Typical mistake:** 500 ÷ 4 = 125 forgets that ten motors were running.
+> **Terms:** MTBF is used for things that are repaired. For things that are thrown away after a failure, such as a lamp, the word is MTTF, mean time to failure.
+= 10 * 500 / 4 == 1250
+
+Q. The failure rate of a device is constant. What is the chance that it runs without a failure for a time equal to its MTBF?
+* About 37%
+- About 50%
+- About 63%
+- About 90%
+> **Formula:** $R(t) = e^{-t/MTBF}$
+> **Step 1:** for t = MTBF the exponent is −1.
+> **Step 2:** R = e^(−1) = 0.368, so **about 37%**.
+> **Surprise:** most devices (about 63%) fail before the mean time is reached. A few that last very long pull the mean up.
+> **Typical mistake:** 50% would be right for a symmetrical distribution, where half of the values lie below the mean. The exponential distribution is not symmetrical.
+> **Time for 50%:** 0.693 × MTBF.
+= near(exp(-1), 0.368)
+
+Q. A machine should be available for 95% of the time. A repair takes 5 hours on average. Which MTBF is needed?
+* 95 hours
+- 100 hours
+- 19 hours
+- 475 hours
+> **Formula:** $A = \frac{MTBF}{MTBF + MTTR}$
+> **Step 1:** 0.95 = MTBF ÷ (MTBF + 5).
+> **Step 2:** 0.95 × MTBF + 4.75 = MTBF, so 0.05 × MTBF = 4.75.
+> **Step 3:** MTBF = 4.75 ÷ 0.05 = **95 hours**.
+> **Check:** 95 ÷ (95 + 5) = 0.95.
+> **Two ways to a higher availability:** fewer failures (larger MTBF by better design and maintenance) or faster repairs (smaller MTTR by spare parts at hand and easy access).
+> **Typical mistake:** 100 hours is the whole cycle of running and repair.
+= near(95 / (95 + 5), 0.95, 0.0001)

@@ -1,0 +1,427 @@
+## Crystal structure and defects
+
+Q. In which type of bond do free electrons move as a common cloud between positive ions?
+* Metallic bond
+- Ionic bond
+- Covalent bond
+- Van der Waals bond
+> **Right answer:** in a metal the outer electrons leave their atoms and form a common cloud. The attraction between this cloud and the positive ions is the metallic bond.
+> **What follows from it:** the free electrons carry current and heat, so metals are good conductors. The bond has no fixed direction, so layers of atoms can slide and metals are ductile.
+> **Ionic bond:** electrons pass from one atom to another, as in NaCl. **Covalent bond:** two atoms share electrons, as in diamond.
+> **Van der Waals bond:** only a weak attraction between molecules or layers, without any free electrons.
+> **Remember:** free electrons mean conduction, shine and ductility.
+
+Q. In a simple cubic cell the atoms touch along the edge. Which part of the cell volume do they fill?
+* About 52%
+- About 68%
+- About 74%
+- About 34%
+> **Given:** simple cubic cell, one atom per cell (8 corners × 1/8), atoms touch along the edge, so a = 2r.
+> **Formula:** $APF = \frac{\text{volume of atoms}}{\text{volume of cell}} = \frac{\frac{4}{3} \pi r^3}{(2r)^3}$
+> **Step 1:** the r³ cancels and $\frac{\pi}{6}$ is left.
+> **Step 2:** 3.1416 ÷ 6 = 0.524, so about **52%** is filled and 48% is empty.
+> **Remember:** 68% belongs to BCC and 74% to FCC and HCP. Simple cubic is so loosely packed that hardly any metal has it.
+= near(4 / 3 * pi / 2 ** 3, 0.5236)
+
+Q. The atoms of a BCC metal have a radius of 0.124 nm. What is the edge of the unit cell?
+* 0.286 nm
+- 0.248 nm
+- 0.351 nm
+- 0.215 nm
+> **Given:** BCC structure, atomic radius r = 0.124 nm. The atoms touch along the body diagonal.
+> **Formula:** body diagonal = $\sqrt{3} a = 4r$, so $a = \frac{4r}{\sqrt{3}}$
+> **Step 1:** 4 × 0.124 = 0.496 nm.
+> **Step 2:** 0.496 ÷ 1.732 = **0.286 nm**. This is the cell of iron at room temperature.
+> **Typical mistakes:** 0.351 nm comes from dividing by √2, which is the rule for FCC. 0.248 nm is 2r, the rule for simple cubic.
+> **Remember:** simple cubic a = 2r, BCC a = 4r/√3, FCC a = 4r/√2.
+= near(4 * 0.124 / sqrt(3), 0.286)
+
+Q. Aluminium is FCC and its lattice constant is 0.405 nm. What is the radius of its atoms?
+* 0.143 nm
+- 0.175 nm
+- 0.203 nm
+- 0.286 nm
+> **Given:** FCC structure, a = 0.405 nm. In FCC the atoms touch along the diagonal of a face.
+> **Formula:** face diagonal = $\sqrt{2} a = 4r$, so $r = \frac{\sqrt{2} a}{4}$
+> **Step 1:** 1.414 × 0.405 = 0.573 nm.
+> **Step 2:** 0.573 ÷ 4 = **0.143 nm**.
+> **Typical mistakes:** 0.203 nm is a/2 (simple cubic), 0.175 nm is √3a/4 (BCC), and 0.286 nm is the diameter of the atom and not its radius.
+= near(sqrt(2) * 0.405 / 4, 0.143)
+
+Q. Iron at room temperature is BCC with a = 0.2866 nm and an atomic mass of 55.85 g/mol. Avogadro's number is 6.022 × 10²³ per mol. Its density is about
+* 7.88 g/cm³
+- 3.94 g/cm³
+- 15.8 g/cm³
+- 8.93 g/cm³
+> **Given:** BCC, so n = 2 atoms per cell; M = 55.85 g/mol; a = 0.2866 nm = 2.866 × 10⁻⁸ cm.
+> **Formula:** $\rho = \frac{n M}{a^3 N_A}$
+> **Step 1:** mass of one cell = 2 × 55.85 ÷ (6.022 × 10²³) = 1.855 × 10⁻²² g.
+> **Step 2:** volume of one cell = (2.866 × 10⁻⁸)³ = 2.354 × 10⁻²³ cm³.
+> **Step 3:** 1.855 × 10⁻²² ÷ 2.354 × 10⁻²³ = **7.88 g/cm³**.
+> **Typical mistake:** with n = 1 you get 3.94 and with n = 4 (FCC) you get 15.8. First find the number of atoms per cell.
+= near(2 * 55.85 / (6.022e23 * (0.2866e-7) ** 3), 7.88)
+
+Q. What is the ratio c/a of an ideal hexagonal close-packed (HCP) cell made of round balls?
+* 1.633
+- 1.414
+- 1.732
+- 1.225
+> **Given:** ideal HCP cell. Each atom of the middle layer sits in the hollow between three atoms of the base, and all of them touch.
+> **Formula:** half the height of the cell is $\frac{c}{2} = a \sqrt{\frac{2}{3}}$, so $\frac{c}{a} = \sqrt{\frac{8}{3}}$
+> **Step 1:** 8 ÷ 3 = 2.667.
+> **Step 2:** the square root of 2.667 is **1.633**.
+> **Real metals:** magnesium is very near to this value, titanium is a little below it, zinc and cadmium are well above it (about 1.86 and 1.89).
+> **Remember:** an ideal HCP cell has the same packing factor as FCC, 0.74.
+= near(sqrt(8 / 3), 1.633)
+
+Q. In which group do all three metals have the FCC structure at room temperature?
+* Aluminium, nickel, silver
+- Chromium, tungsten, vanadium
+- Zinc, magnesium, titanium
+- Copper, iron, magnesium
+> **Right answer:** aluminium, nickel and silver are FCC. Copper, gold, lead and platinum belong to the same family.
+> **Chromium, tungsten, vanadium** are BCC, and so are molybdenum and iron at room temperature. These metals are strong but less ductile.
+> **Zinc, magnesium, titanium** are HCP, like cadmium and cobalt at room temperature.
+> **Copper, iron, magnesium** is a mixed group: FCC, BCC and HCP.
+> **Remember:** the soft metals that are easy to draw and press (gold, silver, copper, aluminium, lead) are FCC.
+
+Q. Which of these metals does NOT have a hexagonal close-packed structure at room temperature?
+* Molybdenum
+- Cadmium
+- Magnesium
+- Titanium
+> **Right answer:** molybdenum is BCC, like tungsten, chromium and vanadium. All of them are hard metals with a high melting point.
+> **Others:** cadmium, magnesium and titanium are HCP, and so are zinc and cobalt at room temperature.
+> **Titanium changes:** it is HCP (alpha) at room temperature and becomes BCC (beta) above about 882 °C.
+> **Effect on forming:** HCP metals have few slip systems, so magnesium and zinc are often formed warm and not cold.
+
+Q. Pure iron is heated slowly to 1,000 °C. Which form of iron is stable at this temperature?
+* Gamma iron with the FCC structure
+- Alpha iron with the BCC structure
+- Delta iron with the BCC structure
+- Beta iron with the HCP structure
+> **Right answer:** between about 910 °C and 1,394 °C iron is gamma iron, and its structure is FCC.
+> **Below about 910 °C:** alpha iron, BCC. It is magnetic up to the Curie temperature of about 768 °C.
+> **From about 1,394 °C to the melting point at 1,538 °C:** delta iron, again BCC.
+> **Beta iron** was an old name for the non-magnetic alpha iron between 768 °C and 910 °C. It is BCC too, so it is no real separate form.
+> **Remember:** order on heating: BCC, FCC, BCC. Gamma iron dissolves much more carbon, and the hardening of steel is based on this.
+
+Q. When pure iron is heated through 910 °C, its length suddenly becomes a little smaller. Why?
+* The atoms are packed more closely in FCC than in BCC
+- The atoms are packed more closely in BCC than in FCC
+- The iron loses its magnetism and the atoms move closer
+- The iron begins to melt at the grain boundaries and sinks
+> **Right answer:** at about 910 °C alpha iron (BCC) changes to gamma iron (FCC). FCC fills 74% of the space and BCC only 68%, so the same atoms need less room.
+> **On cooling** the opposite happens: the metal expands when FCC changes back to BCC.
+> **Why it matters:** the same kind of expansion occurs when austenite changes to martensite in quenching. It causes stress, distortion and cracks.
+> **Others:** magnetism is lost at about 768 °C and not at 910 °C. Iron melts only at 1,538 °C.
+
+Q. A plane cuts the x-axis at 2a, the y-axis at 3a and is parallel to the z-axis of a cubic crystal. Its Miller indices are
+* (3 2 0)
+- (2 3 0)
+- (2 3 1)
+- (3 2 1)
+> **Given:** the intercepts are 2, 3 and infinity (a parallel plane never cuts the axis).
+> **Step 1:** take the reciprocals: 1/2, 1/3 and 1/∞ = 0.
+> **Step 2:** multiply by the common denominator 6: 6/2 = 3, 6/3 = 2 and 0.
+> **Step 3:** write the numbers in round brackets without commas: **(3 2 0)**.
+> **Typical mistake:** (2 3 0) uses the intercepts themselves and forgets the reciprocals.
+> **Remember:** the index 0 always means that the plane is parallel to that axis.
+= (6 * 1 / 2, 6 * 1 / 3, 6 * 0) == (3, 2, 0)
+
+Q. What is the distance between neighbouring (2 2 0) planes of a cubic crystal with the lattice constant 0.40 nm?
+* 0.141 nm
+- 0.200 nm
+- 0.283 nm
+- 0.100 nm
+> **Given:** cubic crystal, a = 0.40 nm, planes h = 2, k = 2, l = 0.
+> **Formula:** $d = \frac{a}{\sqrt{h^2 + k^2 + l^2}}$
+> **Step 1:** 2² + 2² + 0² = 8, and √8 = 2.828.
+> **Step 2:** 0.40 ÷ 2.828 = **0.141 nm**.
+> **Typical mistakes:** 0.283 nm is the spacing for (1 1 0). 0.100 nm comes from adding the indices (4) without squares and root.
+> **Remember:** the larger the indices, the smaller the distance between the planes.
+= near(0.40 / sqrt(2 ** 2 + 2 ** 2 + 0 ** 2), 0.1414)
+
+Q. X-rays of wavelength 0.154 nm give a first-order peak at the diffraction angle 2θ = 44°. What is the spacing of the reflecting planes?
+* 0.206 nm
+- 0.111 nm
+- 0.411 nm
+- 0.083 nm
+> **Given:** λ = 0.154 nm, order n = 1, 2θ = 44°, so θ = 22°.
+> **Formula:** Bragg's law $n \lambda = 2 d \sin \theta$, so $d = \frac{n \lambda}{2 \sin \theta}$
+> **Step 1:** sin 22° = 0.3746, and 2 × 0.3746 = 0.749.
+> **Step 2:** 0.154 ÷ 0.749 = **0.206 nm**.
+> **Typical mistakes:** 0.111 nm comes from using 44° in place of 22°, and 0.411 nm from forgetting the 2 in the formula.
+> **Remember:** the instrument shows 2θ. Halve it before you use Bragg's law.
+= near(0.154 / (2 * sin(rad(44 / 2))), 0.2056)
+
+Q. Miller indices in curly brackets, for example {1 1 1}, stand for
+* a family of equivalent planes
+- a family of equivalent directions
+- one single plane of the crystal
+- one single direction in the crystal
+> **Right answer:** curly brackets mean all planes that are alike because of the symmetry of the crystal. In a cubic crystal {1 0 0} covers all the faces of the cube.
+> **Round brackets** (1 1 1) mean one single plane.
+> **Square brackets** [1 1 1] mean one single direction.
+> **Pointed brackets** with the same numbers mean a family of equivalent directions, for example all the edges of a cube.
+> **Use:** a slip system is given as a family of planes together with a family of directions.
+
+Q. In a cubic crystal, how does the direction [1 1 1] lie to the plane (1 1 1)?
+* It is perpendicular to the plane
+- It lies inside the plane
+- It is inclined at 45° to the plane
+- It is inclined at 60° to the plane
+> **Rule:** in a cubic crystal the direction [h k l] is always perpendicular to the plane (h k l) with the same indices.
+> **Example:** the plane (1 0 0) is a face of the cube, and the direction [1 0 0] is the edge that stands at a right angle to it.
+> **For this question:** the direction [1 1 1] is the body diagonal. It passes at 90° through the plane (1 1 1), which cuts all three axes at the same distance.
+> **Lying in the plane:** a direction lies in a plane only if hu + kv + lw = 0. Here 1 + 1 + 1 = 3, so it does not.
+> **Remember:** the rule holds in general only for cubic crystals.
+
+Q. Which plane of an FCC crystal has its atoms packed most closely?
+* (1 1 1)
+- (1 0 0)
+- (1 1 0)
+- (2 1 0)
+> **Right answer:** in the plane (1 1 1) of FCC each atom touches six neighbours of the same plane. No denser layer of equal balls is possible.
+> **Why it matters:** slip takes place on the most closely packed planes, because they are farthest apart and slide over each other most easily. So the slip planes of FCC metals are the {1 1 1} planes.
+> **Others:** in (1 0 0) an atom touches only four neighbours of the plane, in (1 1 0) only two, and (2 1 0) is packed more loosely still.
+> **BCC:** there the densest plane is (1 1 0), but it is less dense than (1 1 1) of FCC.
+
+Q. How does the equilibrium number of vacancies in a metal change when the temperature rises?
+* It increases exponentially
+- It decreases exponentially
+- It increases in a straight line
+- It stays the same up to melting
+> **Right answer:** the number of vacancies follows $n = N e^{-Q/kT}$, where N is the number of atom sites, Q the energy to form a vacancy, k Boltzmann's constant and T the absolute temperature.
+> **Meaning:** a small rise of T makes the exponent less negative, so n grows very fast. Near the melting point about one site in 10,000 is empty.
+> **Why it matters:** atoms diffuse by jumping into vacancies. So diffusion, creep, carburising and annealing all need a high temperature.
+> **Remember:** a vacancy is a point defect that is always present. No crystal above 0 K is without vacancies.
+
+Q. In an ionic crystal a positive ion and a negative ion are both missing from their places. This defect is called a
+* Schottky defect
+- Frenkel defect
+- stacking fault
+- self-interstitial defect
+> **Right answer:** a Schottky defect is a pair of vacancies, one of a cation and one of an anion. The crystal stays electrically neutral, and its density falls a little.
+> **Frenkel defect:** an ion leaves its place and sits in a gap between other ions. No ion is lost, so the density hardly changes.
+> **Stacking fault:** a wrong order of the atomic layers. This is a surface defect.
+> **Self-interstitial:** an extra atom of the same kind is squeezed into a gap. This is a point defect, but nothing is missing.
+> **Remember:** Schottky means missing, Frenkel means shifted.
+
+Q. An edge dislocation is best described as
+* an extra half-plane of atoms that ends inside the crystal
+- a single atom that is missing from its place in the lattice
+- a spiral ramp of atoms around a line in the crystal
+- a boundary where two grains of different direction meet
+> **Right answer:** in an edge dislocation one plane of atoms goes only halfway through the crystal. Its lower edge is the dislocation line.
+> **Stress around it:** the atoms beside the extra half-plane are pressed together, and those on the other side of the line are pulled apart.
+> **Spiral ramp:** this describes a screw dislocation. **Missing atom:** a vacancy, which is a point defect. **Boundary between grains:** a surface defect.
+> **Why it matters:** slip happens when dislocations move, one row of atoms at a time. So metals yield at a stress far below the theoretical strength of a perfect crystal.
+
+Q. Under a shear stress, a screw dislocation line moves
+* at a right angle to the direction of the shear stress
+- in the same direction as the shear stress itself
+- at 45° to the direction of the shear stress
+- only when an atom diffuses into the line
+> **Right answer:** the line of a screw dislocation lies parallel to the shear stress and to the Burgers vector, and it moves sideways, perpendicular to the stress.
+> **Edge dislocation for comparison:** its line lies perpendicular to the shear stress, and it moves in the direction of the stress.
+> **The result is the same:** in both cases the upper part of the crystal is shifted by one Burgers vector in the direction of the stress.
+> **Diffusion of atoms** is needed for the climb of an edge dislocation. A screw dislocation does not climb; it can change to another slip plane by cross slip.
+
+Q. In an FCC metal the Burgers vector is half of the face diagonal. What is its length for copper with a lattice constant of 0.3615 nm?
+* 0.256 nm
+- 0.181 nm
+- 0.313 nm
+- 0.511 nm
+> **Given:** a = 0.3615 nm, FCC, Burgers vector b = half of the face diagonal.
+> **Formula:** $b = \frac{\sqrt{2} a}{2} = \frac{a}{\sqrt{2}}$
+> **Step 1:** 0.3615 ÷ 1.414 = **0.256 nm**.
+> **Meaning:** this is the distance between two touching atoms. Slip always goes along the most closely packed direction, because the step is shortest there.
+> **Typical mistakes:** 0.511 nm is the full face diagonal, and 0.313 nm is half of the body diagonal, which is right for BCC.
+> **Remember:** the energy of a dislocation grows with b², so the shortest step is the easiest.
+= near(sqrt(2) * 0.3615 / 2, 0.2556)
+
+Q. An FCC crystal slips on four different {1 1 1} planes, and each plane has three slip directions. How many slip systems has it?
+* 12
+- 7
+- 24
+- 48
+> **Given:** 4 slip planes, 3 slip directions in each plane.
+> **Rule:** one slip system = one slip plane + one slip direction lying in it.
+> **Step 1:** number of systems = 4 × 3 = **12**.
+> **Meaning:** whatever the direction of the load, some of the 12 systems lie favourably. So FCC metals such as copper, aluminium and gold are very ductile.
+> **Others:** 7 comes from adding in place of multiplying. 48 is the number usually given for BCC, but its planes are packed less closely and slip needs a higher stress.
+= 4 * 3 == 12
+
+Q. Zinc and magnesium are much less ductile at room temperature than copper and aluminium. What is the main reason?
+* Their HCP structure has only a few slip systems
+- Their FCC structure has far too many slip systems
+- Their melting points are much higher than that of copper
+- Their grains contain no dislocations that could move
+> **Right answer:** HCP metals slip at room temperature mainly on the base plane, in 3 directions. That gives only 3 easy slip systems.
+> **Rule:** a polycrystalline metal needs at least 5 independent slip systems so that each grain can follow the change of shape of its neighbours.
+> **Copper and aluminium** are FCC with 12 slip systems, so they can be drawn and pressed cold.
+> **Others:** zinc (420 °C) and magnesium (650 °C) melt at a lower temperature than copper (1,083 °C). Dislocations exist in every normal metal.
+> **In practice:** magnesium is formed warm, above about 200 °C, because more slip systems become active then.
+
+Q. A single crystal is pulled with 80 MPa. The normal of the slip plane makes 60° and the slip direction 35° with the axis of the load. What is the resolved shear stress?
+* 32.8 MPa
+- 65.5 MPa
+- 56.7 MPa
+- 22.9 MPa
+> **Given:** σ = 80 MPa, φ = 60° (normal of the slip plane), λ = 35° (slip direction).
+> **Formula:** Schmid's law $\tau = \sigma \cos \phi \cos \lambda$
+> **Step 1:** cos 60° = 0.500 and cos 35° = 0.819.
+> **Step 2:** 80 × 0.500 × 0.819 = **32.8 MPa**.
+> **Meaning:** slip begins when this value reaches the critical resolved shear stress of the metal.
+> **Remember:** the product of the two cosines is never more than 0.5, reached when both angles are 45°. So a crystal is easiest to slip at 45°.
+= near(80 * cos(rad(60)) * cos(rad(35)), 32.8)
+
+Q. Which statement about twinning in a crystal is right?
+* One part of the crystal becomes a mirror image of the other part
+- One part of the crystal moves past the other by many atomic steps
+- One part of the crystal melts and solidifies again with new grains
+- One part of the crystal loses its atoms to the neighbouring grain
+> **Right answer:** in twinning every layer of atoms moves by a part of the atomic distance, in proportion to its distance from the twin plane. The moved part is then a mirror image of the other part.
+> **Slip is different:** a block moves by whole atomic distances, and the direction of the crystal stays the same on both sides.
+> **When it occurs:** mostly in HCP and BCC metals under shock loads or at low temperature. Twins also form in annealed brass and copper.
+> **Seen in the microscope:** slip shows thin lines, twins show broad bands.
+
+Q. The grain size number of a steel is 8 in the ASTM scale. How many grains are there in one square inch at a magnification of 100?
+* 128
+- 64
+- 256
+- 16
+> **Given:** ASTM grain size number n = 8, magnification 100.
+> **Formula:** $N = 2^{n-1}$, where N is the number of grains per square inch at a magnification of 100.
+> **Step 1:** n − 1 = 7.
+> **Step 2:** 2⁷ = **128 grains per square inch**.
+> **Typical mistakes:** 2⁸ = 256 forgets the −1, and 2 × 8 = 16 multiplies in place of taking the power.
+> **Remember:** a higher number means more and therefore finer grains. Numbers from 1 to 5 are usually called coarse, and from 5 to 8 and above fine.
+= 2 ** (8 - 1) == 128
+
+Q. The recrystallisation temperature of a metal is taken as 0.4 times its melting point on the absolute scale. Copper melts at 1,083 °C. It recrystallises at about
+* 269 °C
+- 433 °C
+- 542 °C
+- 160 °C
+> **Given:** melting point 1,083 °C, rule $T_{rc} = 0.4 T_m$ with both temperatures in kelvin.
+> **Step 1:** 1,083 + 273 = 1,356 K.
+> **Step 2:** 0.4 × 1,356 = 542 K.
+> **Step 3:** 542 − 273 = **269 °C**.
+> **Typical mistakes:** 433 °C comes from 0.4 × 1,083 without changing to kelvin, and 542 is the value in kelvin and not in °C.
+> **Use:** forming above this temperature is hot working, forming below it is cold working.
+= near(0.4 * (1083 + 273) - 273, 269)
+
+Q. A cold-worked metal is heated only to the recovery stage. What changes?
+* Internal stresses fall, but the strength stays nearly the same
+- New grains without strain form, and the strength falls strongly
+- The grains grow into each other, and the metal becomes coarse
+- The dislocation density rises, and the metal becomes harder
+> **Right answer:** during recovery some vacancies and dislocations vanish or arrange themselves better. Internal stresses go down and the electrical conductivity improves. The long, deformed grains remain.
+> **New strain-free grains** belong to the second stage, recrystallisation. Here hardness and strength fall quickly and ductility comes back.
+> **Coarse grains** belong to the third stage, grain growth.
+> **Rising dislocation density** is the effect of cold working itself and not of heating.
+> **Use:** the stress relieving of cold-formed brass and springs is a recovery treatment, because the strength shall be kept.
+
+Q. What is the right order of the stages when a cold-worked metal is heated more and more?
+* Recovery, recrystallisation, grain growth
+- Recrystallisation, recovery, grain growth
+- Grain growth, recovery, recrystallisation
+- Recovery, grain growth, recrystallisation
+> **First, recovery:** at a low temperature the internal stresses fall. The grains do not change yet.
+> **Second, recrystallisation:** new small grains without strain form and replace the deformed ones. Strength falls and ductility rises sharply.
+> **Third, grain growth:** if the metal stays hot, large grains swallow the small ones and the metal becomes coarse.
+> **Logic:** grain growth needs new grains that can grow, so it must come last. Recovery needs the least movement of atoms, so it comes first.
+> **In practice:** the annealing of cold-rolled sheet is stopped before grain growth, because coarse grains give a rough surface in pressing (orange peel).
+
+Q. How does a larger amount of cold work change the recrystallisation temperature of a metal?
+* It lowers the temperature
+- It raises the temperature
+- It has no effect on the temperature
+- It raises it in pure metals only
+> **Right answer:** cold work stores energy in the metal as dislocations. More stored energy means a stronger drive to form new grains, so they form at a lower temperature.
+> **Other factors:** a longer heating time and a higher purity also lower this temperature. Alloying elements raise it, because foreign atoms hold back the grain boundaries.
+> **Grain size:** heavier cold work also gives more nuclei, so the new grains are finer.
+> **Limit:** a small amount of cold work (often about 5% at least) is needed, otherwise no recrystallisation takes place.
+
+Q. The rolling of lead at room temperature is counted as hot working. Why?
+* Lead recrystallises below room temperature
+- Lead has a very high thermal conductivity
+- Lead becomes red hot while it is being rolled
+- Lead has no recrystallisation temperature at all
+> **Rule:** hot and cold working are not separated by a fixed temperature but by the recrystallisation temperature of the metal. Above it the working is hot, below it cold.
+> **For lead:** the melting point is only 327 °C = 600 K. About 0.4 × 600 K = 240 K, which is −33 °C. So lead recrystallises even at room temperature and does not harden when it is worked.
+> **Tin** behaves in the same way.
+> **Opposite example:** tungsten recrystallises only above about 1,200 °C, so drawing it at 1,000 °C is still cold working.
+
+Q. What is the driving force of grain growth when a metal is kept hot for a long time?
+* The total energy of the grain boundaries becomes smaller
+- The total number of atoms in the metal becomes larger
+- The stored energy of cold working becomes larger
+- The melting point of the metal becomes smaller
+> **Right answer:** atoms at a grain boundary are not in regular order and have extra energy. Fewer and larger grains mean less boundary area, so the metal goes to a state of lower energy.
+> **How it happens:** the boundaries move towards their centre of curvature. Large grains grow and small ones vanish.
+> **Stored energy of cold work** is the driving force of recrystallisation, and it is already used up when grain growth begins.
+> **How to stop it:** fine particles of aluminium nitride or of carbides of V, Nb and Ti pin the boundaries. Fine-grained steels are made in this way.
+
+Q. A rolled sheet is stronger along the rolling direction than across it. This dependence on direction is called
+* anisotropy
+- allotropy
+- isotropy
+- polymorphism
+> **Right answer:** anisotropy means that a property has different values in different directions. Rolling stretches the grains and inclusions and turns the crystals in a preferred direction (texture).
+> **Isotropy** is the opposite: the property is the same in all directions, as in a casting with fine grains in random directions.
+> **Allotropy and polymorphism:** one substance has different crystal structures at different temperatures or pressures, as iron with BCC and FCC.
+> **Effect in the shop:** anisotropy makes ears at the rim of deep-drawn cups. Parts are bent with the bend line across the rolling direction, because cracks appear less easily then.
+
+Q. Graphite is soft and is used as a lubricant because
+* its layers are held together only by weak van der Waals bonds
+- its atoms are held together only by weak ionic bonds everywhere
+- its atoms are bonded in a strong network in all three directions
+- its layers are kept apart by free water between the carbon atoms
+> **Right answer:** within a layer of graphite each carbon atom has strong covalent bonds to three neighbours. Between the layers there are only weak van der Waals forces, so the layers slide over each other easily.
+> **Diamond** is also carbon, but each atom has four strong covalent bonds in all directions. So it is the hardest natural material.
+> **Term:** graphite and diamond are allotropes: the same element with different crystal structures.
+> **Link to cast iron:** graphite flakes make grey cast iron self-lubricating and easy to machine.
+
+Q. Molten metal is cooled much faster, so that the undercooling is larger. The solid metal then has
+* many nuclei and fine grains
+- few nuclei and coarse grains
+- many nuclei and coarse grains
+- no nuclei and no grain boundaries
+> **Right answer:** undercooling is the amount by which the liquid is colder than its freezing point. A larger undercooling makes small crystals stable, so many nuclei form at once. They soon meet each other and the grains stay small.
+> **Slow cooling** gives few nuclei. Each one grows for a long time, so the grains are coarse.
+> **Example:** a casting from a metal mould has finer grains and is stronger than the same casting from a sand mould.
+> **Exception:** with extremely fast cooling (about a million degrees per second) some alloys have no time to form crystals and become metallic glass.
+
+Q. Heterogeneous nucleation needs much less undercooling than homogeneous nucleation because
+* nuclei form on surfaces that are already there
+- nuclei form freely in the middle of the clean liquid
+- the liquid has a higher freezing point when it is stirred
+- the liquid contains no impurities on which crystals form
+> **Right answer:** the mould wall, solid impurities and added particles offer a ready surface. A nucleus on it needs less new surface of its own, so the energy barrier is lower.
+> **Homogeneous nucleation** starts in the clean liquid without any help. It needs a very large undercooling (often more than 200 °C) and is hardly seen in practice.
+> **Use in the foundry:** particles are added on purpose, for example titanium and boron to aluminium or ferrosilicon to cast iron. This is called grain refining or inoculation.
+> **Result:** more nuclei, finer grains and a stronger casting.
+
+Q. After polishing and etching, grain boundaries look dark in the microscope. Why?
+* The acid attacks the boundaries faster than the grains
+- The acid leaves a layer of carbon on all the boundaries
+- The boundaries are made of a different metal than the grains
+- The boundaries reflect more light into the lens than the grains
+> **Right answer:** atoms at a grain boundary are in disorder and have a higher energy, so they dissolve more easily. The acid eats small grooves there. The sides of a groove send the light away from the lens, so it looks dark.
+> **Common etchant:** nital (nitric acid in alcohol) for steel and cast iron.
+> **Other effects of the boundaries:** at low temperature they stop dislocations and make the metal stronger. At high temperature they slide and make creep easier.
+> **So:** fine grains are good for strength in the cold, coarse grains for creep resistance in the heat.
+
+Q. Which of these is a volume defect of a metal?
+* A gas pore in a casting
+- A foreign atom in a lattice gap
+- A screw dislocation in a grain
+- A boundary between two twins
+> **Right answer:** a pore, a shrinkage cavity, a crack or a slag inclusion extends in all three directions. So it is a volume (three-dimensional) defect.
+> **Foreign atom in a gap:** interstitial impurity, a point defect (zero-dimensional).
+> **Screw dislocation:** a line defect (one-dimensional).
+> **Twin boundary:** a surface defect (two-dimensional), like a grain boundary and a stacking fault.
+> **Remember the order:** point, line, surface, volume = 0, 1, 2, 3 dimensions.

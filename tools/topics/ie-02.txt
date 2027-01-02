@@ -1,0 +1,409 @@
+## Work study and method study
+
+Q. Work study is the common name for which two techniques?
+* Method study and work measurement
+- Time study and job evaluation
+- Method study and cost accounting
+- Work sampling and merit rating
+> **Right answer:** method study finds a better way of doing a job. Work measurement finds the time that a qualified worker needs for it at a defined level of performance.
+> **Aim of both:** higher productivity, that is, more output from the same people, machines and material.
+> **Others:** time study and work sampling are only tools inside work measurement. Job evaluation and merit rating deal with wages and persons, and cost accounting deals with money.
+> **Remember:** method study asks "how should it be done?", work measurement asks "how long should it take?".
+
+Q. Why is method study normally done before work measurement?
+* A standard time has a meaning only for a fixed and improved method
+- Work measurement is not possible until the wages have been settled
+- Method study needs the standard time of the job as its first input
+- A stopwatch may not be used in a shop without a process chart
+> **Why:** the time of a job depends on the way it is done. If the time were set first and the method improved later, the measured time would be wrong and would have to be found again.
+> **Order:** improve the method, make it the standard, train the worker in it, and then measure the time.
+> **Exception in use:** a rough time study may come first when one wants to compare two methods or to find where time is lost.
+> **Others:** wages are settled with the help of the standard time, so they come later, and method study can start without any time values.
+
+Q. Many definitions of work study come from a book of the ILO in Geneva. What does ILO stand for?
+* International Labour Organization
+- International Logistics Organization
+- Indian Labour and Output Office
+- Institute of Layout and Operations
+> **Right answer:** the International Labour Organization was founded in 1919 and is now an agency of the United Nations. Its seat is in Geneva, and India is a founding member.
+> **Link with this subject:** its book "Introduction to Work Study" gives the widely used definitions, the steps of method study and the allowances in time study.
+> **Its main task:** rules for fair and safe working conditions in all countries, such as hours of work and the ban on child labour.
+> **Others:** the other three names are invented.
+
+Q. A cover is held by twelve different special screws, although four equal standard screws would be enough. Which part of the job time grows because of this?
+* Work content added by poor design of the product
+- Work content added by a poor working method
+- Ineffective time caused by the management
+- Ineffective time caused by the worker
+> **Why:** the extra work lies in the drawing itself. Even the best worker with the best method must fit twelve screws, so the product design has added work content.
+> **Poor method:** this would be extra work from a bad sequence, wrong tools or a bad layout, although the design is good.
+> **Ineffective time** is time in which no work is done: waiting for material or repairs (management) or coming late and idling (worker).
+> **Cure:** fewer and standard parts, easy assembly and correct quality standards, found by value analysis and design for assembly.
+
+Q. Work at a machine stops for an hour because the material has not been brought in time. How is this lost hour classed in work study?
+* Ineffective time due to shortcomings of management
+- Ineffective time within the control of the worker
+- Work content added by inefficient methods of work
+- Work content added by defects of the product design
+> **Why:** the worker is present and ready, but planning and supply have failed. Nothing is done in this hour, so it is ineffective time, and its cause lies with the management.
+> **More examples:** machine breakdown because of poor maintenance, no orders because of bad planning, accidents because of unsafe conditions.
+> **Worker's part:** absence, coming late, idling and careless work.
+> **Work content** is different: there some work is really being done, but more of it than is necessary.
+> **Remember:** ineffective time = no work, excess work content = unnecessary work.
+
+Q. The basic work content of a job is 12 minutes. Poor design adds 3 minutes and a poor method adds 5 minutes. Waiting due to the management takes 6 minutes and idling by the worker 4 minutes. What is the total work content, without the ineffective time?
+* 20 minutes
+- 30 minutes
+- 12 minutes
+- 22 minutes
+> **Given:** basic 12, design 3, method 5, management 6, worker 4 minutes.
+> **Rule:** total work content = basic work content + excess by design + excess by method. Waiting and idling are not work, so they belong to the ineffective time.
+> **Step 1:** 12 + 3 + 5 = **20 minutes** of work content.
+> **Step 2:** ineffective time = 6 + 4 = 10 minutes.
+> **Step 3:** total time of the job = 20 + 10 = 30 minutes.
+> **Remember:** 30 minutes is the time on the clock, 20 minutes is the work done, and only 12 minutes would be needed in the ideal case.
+= 12 + 3 + 5 == 20 and 20 + 6 + 4 == 30
+
+Q. Which is the right order of these steps of method study?
+* Select, record, examine, develop, install, maintain
+- Record, select, develop, examine, maintain, install
+- Select, examine, record, install, develop, maintain
+- Examine, record, select, develop, install, maintain
+> **The steps:** select the job, record all facts of the present method, examine them critically, develop a better method, install it, and maintain it by regular checks.
+> **Logic:** facts must be written down before they can be examined, and a new method can be developed only after the old one has been questioned.
+> **Fuller list:** many books add "evaluate" and "define" between develop and install.
+> **Remember:** the first letters give S, R, E, D, I, M: Select, Record, Examine, Develop, Install, Maintain.
+
+Q. What is the purpose of the last step, "maintain", in method study?
+* To check that the new method is really kept in use
+- To repair the machines that are used in the method
+- To record the present method on a process chart
+- To choose the next job for which a study will pay
+> **Why:** after some weeks workers and foremen easily fall back into old habits, or small changes creep in. Regular checks show this, and the standard practice is then corrected.
+> **Also:** if a change is an improvement, it is examined and taken into the standard method.
+> **Others:** repairing machines is maintenance in the technical sense, not this step. Recording is the second step, and choosing a job is the first step "select".
+> **Remember:** install brings the method in, maintain keeps it there.
+
+Q. In the questioning technique of method study, which question can lead to the complete removal of an activity?
+* What is achieved, and is it necessary at all?
+- Where is it done, and is there a better place?
+- When is it done, and is there a better time?
+- Who does it, and could another person do it?
+> **Rule:** the questions are asked in the order purpose, place, sequence, person, means. The purpose comes first, because an activity without a real purpose is simply dropped.
+> **What the others bring:** place, sequence and person lead to combining or rearranging activities. The last one, means ("how is it done?"), leads to simplifying them.
+> **Remember the four results:** eliminate, combine, rearrange, simplify.
+> **Example:** if a part is cleaned twice, asking "why?" may remove the first cleaning, and no time need be spent on making it faster.
+
+Q. In a flow process chart, how does a storage (triangle) differ from a delay (letter D)?
+* A stored item is kept and may be taken out only with permission
+- A stored item is moving, a delayed item is standing still
+- A stored item is being measured, a delayed item is machined
+- A stored item always waits for a shorter time than a delayed one
+> **Right answer:** storage means that an object is kept and protected on purpose, for example in the store room, and a slip or order is needed to take it out.
+> **Delay:** the object waits for a short time because the next step cannot start yet, for example parts in a box beside a machine. No permission is needed to go on.
+> **All five symbols:** circle = operation, square = inspection, arrow = transport, D = delay, triangle standing on its tip = storage.
+> **Others:** a moving item is a transport, and measuring is an inspection.
+
+Q. Which activities are shown in an outline process chart?
+* Operations and inspections only
+- Operations and transports only
+- Transports, delays and storages only
+- All five kinds of activities
+> **Right answer:** the outline (operation) process chart gives a quick overall view. It uses only the circle for operations and the square for inspections.
+> **Use:** it shows where the parts and materials enter the process and in which order the main work is done. It is often made when a product or a plant is being planned.
+> **Flow process chart:** it gives the details, with transport, delay and storage and with distances and times.
+> **Remember:** outline chart = 2 symbols, flow process chart = 5 symbols.
+
+Q. Which of these is NOT a usual type of flow process chart?
+* Cost type
+- Man type
+- Material type
+- Equipment type
+> **Why:** a flow process chart follows one subject through all its activities. This subject can be a worker, a material or part, or a piece of equipment. Costs are not followed by it.
+> **Man type:** records what the worker does and where the worker goes.
+> **Material type:** records what happens to the material: worked on, moved, checked, delayed, stored.
+> **Equipment type:** records how a machine, tool or truck is used.
+> **Rule:** one chart follows only one subject. Man and material should not be mixed in the same chart.
+
+Q. In a two-handed process chart, what does the triangle stand for, which means storage in other charts?
+* The hand holds a part
+- The hand is moving empty
+- The hand waits for the other one
+- The hand puts parts into a box
+> **Right answer:** a hand cannot store anything. So in the two-handed (left-hand right-hand) chart this symbol means "hold": the hand grips a part or tool while the other hand works on it.
+> **Others:** the movement of a hand is shown by the arrow. Waiting of a hand is a delay, and putting parts away is an operation (circle).
+> **Use of the chart:** it shows how evenly the work is shared. Much holding by one hand is a sign that a fixture or vice is missing.
+> **Remember:** a hand that only holds is a hand that does not work.
+
+Q. A worker unloads and loads a machine in 3 minutes. The machine then works alone for 6 minutes, and the worker waits. What part of the cycle does the worker really use?
+* 33.3%
+- 50%
+- 66.7%
+- 75%
+> **Given:** worker's time 3 minutes, automatic machine time 6 minutes.
+> **Step 1:** the machine cannot cut while it is being loaded, so cycle time = 3 + 6 = 9 minutes.
+> **Step 2:** use of the worker = working time ÷ cycle time = 3 ÷ 9 = 0.333.
+> **Answer:** **33.3%**. The worker waits for 6 of the 9 minutes, which is 66.7%.
+> **Typical mistake:** 3 ÷ 6 = 50% compares with the machine time and not with the cycle.
+> **What follows:** a man-machine chart shows this idle time at once. The worker could serve more machines.
+= near(3 / (3 + 6) * 100, 33.3)
+
+Q. Loading and unloading of an automatic machine takes 2 minutes, in which worker and machine are both busy. The worker then checks the part for 1 minute, and the machine runs alone for 7 minutes. How many such machines can one worker serve without idle time?
+* 3
+- 2
+- 4
+- 7
+> **Given:** common time a = 2 min, own work of the worker b = 1 min, automatic machine time t = 7 min.
+> **Formula:** $N = \frac{a + t}{a + b}$
+> **Step 1:** cycle of one machine = a + t = 2 + 7 = 9 minutes.
+> **Step 2:** work of the worker for one machine = a + b = 2 + 1 = 3 minutes.
+> **Step 3:** N = 9 ÷ 3 = **3 machines**.
+> **Meaning:** in 9 minutes the worker serves each of the three machines once, and no one waits. With 4 machines the machines would have to wait, with 2 the worker would.
+= (2 + 7) / (2 + 1) == 3
+
+Q. One worker runs two equal machines. Loading and unloading takes 2 minutes for each machine, and each machine then works alone for 6 minutes. How many pieces come from both machines together in one hour?
+* 15
+- 7.5
+- 20
+- 30
+> **Given:** loading 2 min, machining 6 min, two machines, one worker.
+> **Step 1:** cycle of one machine = 2 + 6 = 8 minutes.
+> **Step 2:** work of the worker in one cycle = 2 × 2 = 4 minutes. This is less than 8 minutes, so no machine has to wait.
+> **Step 3:** both machines together give 2 pieces in 8 minutes.
+> **Step 4:** pieces an hour = 2 × 60 ÷ 8 = **15 pieces**.
+> **Typical mistakes:** 7.5 is the output of one machine only. 20 forgets that the machine stands still during the loading.
+> **Also:** the worker is idle for 4 of 8 minutes, so a third and a fourth machine could be served.
+= 2 * 60 / max(2 + 6, 2 * 2) == 15
+
+Q. One worker serves four equal machines. Loading takes 2 minutes for each machine, and each machine then works alone for 4 minutes. How long does each machine wait for the worker in every cycle?
+* 2 minutes
+- 4 minutes
+- 6 minutes
+- 0 minutes
+> **Given:** loading 2 min, automatic time 4 min, four machines, one worker.
+> **Step 1:** one machine could repeat after 2 + 4 = 6 minutes.
+> **Step 2:** the worker needs 4 × 2 = 8 minutes to load all four machines once.
+> **Step 3:** the longer time decides the cycle, so the cycle is 8 minutes.
+> **Step 4:** waiting time of each machine = 8 − 6 = **2 minutes**.
+> **Remember:** too many machines for one worker means idle machines, too few means an idle worker. The balance is at (2 + 4) ÷ 2 = 3 machines.
+= max(4 * 2, 2 + 4) - (2 + 4) == 2
+
+Q. How does a flow diagram differ from a flow process chart?
+* It is drawn on a plan of the shop and shows the places and paths
+- It is a list of activities with symbols, times and distances
+- It is a bar chart that shows the planned dates of each job
+- It is a film record of the movements of both hands
+> **Right answer:** a flow diagram is a plan of the working area with the machines, on which the path of the man or the material is drawn as a line with the activity symbols.
+> **The chart** is the list with symbols, times and distances. The two are used together: the chart tells what happens, the diagram shows where it happens.
+> **Gain:** long ways, crossing paths and going back can be seen at once.
+> **Others:** a bar chart with dates is a Gantt chart, and a film of the hands belongs to micromotion study.
+
+Q. On a string diagram with a scale of 1 : 50 the thread used for the path of a worker is 3.5 m long. How far did the worker walk?
+* 175 m
+- 70 m
+- 17.5 m
+- 350 m
+> **Given:** length of thread 3.5 m, scale 1 : 50.
+> **Rule:** real distance = length on the plan × scale number.
+> **Step 1:** 3.5 × 50 = 175.
+> **Answer:** the worker walked **175 m**.
+> **How it is made:** pins are put at the machines on a scale plan, and a thread is led around the pins for every walk. At the end the thread is taken off and measured.
+> **Remember:** the plan of a string diagram must be to scale, or the length of the thread has no meaning.
+= near(3.5 * 50, 175)
+
+Q. So many movements take place between ten work places that a string diagram would be too crowded to read. Which recording method is the usual choice then?
+* Travel chart
+- SIMO chart
+- Outline process chart
+- Gantt chart
+> **Right answer:** a travel chart is a square table. Every place has one row and one column, and each movement is marked in the box "from this row to that column".
+> **Gain:** it is quicker to make than a string diagram with very many threads, and the totals show between which places the traffic is heavy.
+> **Others:** a SIMO chart records fine hand motions, an outline process chart shows only operations and inspections, and a Gantt chart shows work against time.
+> **Remember:** the string diagram shows the real path, the travel chart shows the number of moves.
+
+Q. For which job is micromotion study with a film worth its high cost?
+* A short job that is repeated many thousand times
+- A long repair job that is done once in a year
+- The movement of heavy castings between shops
+- The planning of a new building for a factory
+> **Why:** filming and analysing each picture takes much time and money. Only a job with a short cycle and a very large number of repeats can pay this back, because a saving of even a second counts each time.
+> **What is done:** the motions are filmed together with a clock, and the film is analysed picture by picture into therbligs.
+> **Others:** for movements between shops a flow diagram or string diagram is enough. For a rare repair job a simple process chart will do, and a new building is a matter of plant layout.
+> **Remember:** the finer the study, the more often the job must repeat.
+
+Q. A film for a micromotion study runs at 1,000 pictures a minute. One motion fills 18 pictures. How long does the motion last?
+* 1.08 s
+- 0.018 s
+- 1.80 s
+- 0.30 s
+> **Given:** 1,000 pictures per minute, 18 pictures for the motion.
+> **Step 1:** time of one picture = 1 ÷ 1,000 = 0.001 minute.
+> **Step 2:** time of the motion = 18 × 0.001 = 0.018 minute.
+> **Step 3:** in seconds: 0.018 × 60 = **1.08 s**.
+> **Typical mistake:** writing 0.018 s. The 0.018 is in minutes, not in seconds.
+> **Remember:** the exact camera speed is used as the clock. That is why a constant-speed camera is needed.
+= near(18 / 1000 * 60, 1.08)
+
+Q. The clock in Gilbreth's micromotion films is divided into winks. One wink is 1/2,000 minute. How long is a motion of 30 winks?
+* 0.9 s
+- 0.015 s
+- 1.8 s
+- 1.5 s
+> **Given:** 1 wink = 1 ÷ 2,000 minute = 0.0005 minute, motion = 30 winks.
+> **Step 1:** 30 × 0.0005 = 0.015 minute.
+> **Step 2:** 0.015 × 60 = **0.9 s**.
+> **Short way:** one wink is 60 ÷ 2,000 = 0.03 s, and 30 × 0.03 = 0.9 s.
+> **Typical mistake:** 0.015 is the time in minutes, not in seconds.
+> **Background:** the clock is called a microchronometer or wink counter. It is filmed together with the hands, so each picture shows its own time.
+= near(30 / 2000 * 60, 0.9)
+
+Q. Where does the word "therblig" come from?
+* From the name Gilbreth read backwards
+- From a Greek word for a small movement
+- From the town where the first study was made
+- From the first letters of seven hand motions
+> **Right answer:** Frank and Lillian Gilbreth divided all hand work into basic motions such as search, grasp, hold and use. They named the unit after themselves, spelled backwards with the letters t and h kept together.
+> **What a therblig is:** the smallest element of a motion used in micromotion study. Each one has a name, a symbol and a colour. There are 17 or 18 of them, depending on the list.
+> **Use:** they are the language of the SIMO chart.
+> **Do not mix up:** the Greek words ergon (work) and nomos (law) gave the word ergonomics.
+
+Q. Which of these therbligs is called ineffective, because it does not move the work forward?
+* Search
+- Grasp
+- Use
+- Assemble
+> **Why:** while the eyes or hands search for a part, nothing happens to the product. So search should be removed, for example by fixed places for tools and by bins for the parts.
+> **Ineffective therbligs:** search, select, position, hold, plan, rest and the delays.
+> **Effective therbligs:** reach (transport empty), move (transport loaded), grasp, use, assemble, disassemble, release and pre-position.
+> **Rule:** the ineffective ones are attacked first. The effective ones cannot always be removed, but they can be made shorter.
+> **Others:** grasp, use and assemble all bring the job nearer to its end.
+
+Q. An operator holds a part in the left hand during the whole cycle while the right hand files it. Which change removes the therblig "hold"?
+* Clamping the part in a vice or fixture
+- Giving the operator a second and larger file
+- Drawing the chart with a larger time scale
+- Painting the part in a brighter colour
+> **Why:** hold means that a hand grips a part without moving it. A vice, fixture or jig does this without getting tired, and both hands are then free for useful work.
+> **Motion economy says:** relieve the hands of all work that can be done better by a fixture or a foot-operated device.
+> **Others:** a larger file does not free the left hand. The time scale changes only the picture of the work, and a bright colour may shorten search but not hold.
+> **Remember:** the human hand is the most expensive vice in a workshop.
+
+Q. A SIMO chart gives the same kind of information as which other chart, but in much finer detail and on an exact time scale?
+* Two-handed process chart
+- Material type flow process chart
+- Outline process chart
+- Travel chart
+> **Why:** both charts put the work of the left hand and of the right hand side by side. The two-handed chart uses the symbols of the process chart. The SIMO chart (simultaneous motion cycle chart) uses therbligs with times read from a film.
+> **Others:** the material type chart follows a part through the shop, the outline chart shows only operations and inspections, and the travel chart counts movements between places.
+> **Use:** the SIMO chart is made for very short and often repeated jobs, because the film analysis is costly.
+> **Remember:** macro view = two-handed chart, micro view = SIMO chart.
+
+Q. A chronocyclegraph shows the path of a hand as a row of dots and not as a full line. What can be learned from the dots that a plain cyclegraph does not show?
+* The speed and the direction of the motion
+- The weight of the part in the hand
+- The number of workers at the bench
+- The name of each basic hand motion
+> **How it works:** a small lamp on the hand is photographed with a long exposure. In a cyclegraph the lamp burns all the time and gives a continuous line, which shows only the path.
+> **Chronocyclegraph:** the lamp is switched on and off at a fixed rate. It lights quickly and fades slowly, so every dot has the shape of a pear or drop.
+> **Reading it:** the pointed end shows the direction. Dots far apart mean a fast motion, dots close together a slow one.
+> **Others:** weight, number of workers and names of motions cannot be read from light marks.
+
+Q. Which of these is NOT in agreement with the principles of motion economy?
+* One hand should rest while the other hand is working
+- Both hands should begin and finish their motions together
+- The arms should move in opposite and symmetrical directions
+- Smooth curved motions are better than sudden zig-zag motions
+> **Why it is wrong:** the principle says that both hands should not be idle at the same time except in rest pauses, and that they should work together. A resting hand is wasted capacity.
+> **Why the others are right:** symmetrical motions balance the body, so they tire less. In a zig-zag motion the hand must be stopped and started at each corner, which costs time and force.
+> **Three groups of the principles:** use of the human body, arrangement of the work place, and design of tools and equipment.
+> **Remember:** use the lowest class of movement that can do the work.
+
+Q. Which area on a work bench is called the normal working area?
+* The area reached by the forearm with the upper arm hanging at the side
+- The area reached by the whole stretched arm turning about the shoulder
+- The area reached by the worker after one step away from the work bench
+- The area of the bench that is covered by parts, tools and drawings
+> **Right answer:** the elbow stays near the body, and only the forearm swings. The most often used parts and tools should lie in this area.
+> **Maximum working area:** this is the area reached with the stretched arm turning about the shoulder. Less used things may lie there. Nothing should lie outside it.
+> **Why it matters:** the forearm moves faster and with less effort than the whole arm, and the body need not bend.
+> **Remember:** elbow = normal area, shoulder = maximum area.
+
+Q. In the classes of hand movements, class 1 uses only the fingers. Which parts of the body move in class 3?
+* Fingers, wrist and forearm
+- Fingers and wrist only
+- Fingers, wrist, forearm and upper arm
+- Fingers, arm, shoulder and body
+> **The five classes:** class 1 = fingers (pivot: knuckles), class 2 = fingers and wrist, class 3 = fingers, wrist and forearm (pivot: elbow), class 4 = with the upper arm (pivot: shoulder), class 5 = with the shoulder and body.
+> **Rule of motion economy:** use the lowest class that can do the job well, because a higher class takes more time and effort.
+> **Example:** pressing a key is class 1. Reaching to a bin within the normal working area is class 3.
+> **Remember:** each higher class adds one more part of the body.
+
+Q. What is the basic idea of ergonomics?
+* To fit the job, the tools and the surroundings to the human being
+- To choose strong people who can bear any kind of working place
+- To measure the time of a job with a stopwatch and a rating
+- To pay a bonus when more than the normal output is reached
+> **Right answer:** ergonomics (human engineering) uses anatomy, physiology and psychology to design machines, seats, controls, light and climate so that people work safely, easily and well.
+> **Word:** from Greek ergon = work and nomos = law.
+> **Examples:** height of a bench, size and shape of handles, dials that are easy to read, limits for noise, heat and lifting.
+> **Others:** the stopwatch belongs to work measurement, the bonus to wage incentives. Choosing people to fit a bad work place is the opposite of ergonomics.
+> **Helper:** anthropometry, the measuring of the human body.
+
+Q. Which matching of a person and the main field of work is right?
+* F. W. Taylor: time study; F. B. Gilbreth: motion study
+- F. W. Taylor: motion study; F. B. Gilbreth: time study
+- F. W. Taylor: bar charts; F. B. Gilbreth: control charts
+- F. W. Taylor: inventory formula; F. B. Gilbreth: bar charts
+> **Taylor** divided jobs into elements and timed them with a stopwatch at the Midvale steel works. He is called the father of scientific management.
+> **Gilbreth** and his wife Lillian studied the motions themselves: bricklaying, therbligs, films, the cyclegraph and the process chart.
+> **Others:** the bar chart for planning belongs to Henry Gantt, control charts to Walter Shewhart, and the formula for the economic order quantity to F. W. Harris.
+> **Remember:** Taylor asked "how long?", Gilbreth asked "with which motions?".
+
+Q. In a month of 25 working days 20 workers make 12,000 pieces. Each worker works 8 hours a day. What is the labour productivity?
+* 3 pieces per man-hour
+- 24 pieces per man-hour
+- 60 pieces per man-hour
+- 75 pieces per man-hour
+> **Given:** output 12,000 pieces, 20 workers, 25 days, 8 hours a day.
+> **Formula:** labour productivity = output ÷ man-hours used.
+> **Step 1:** man-hours = 20 × 25 × 8 = 4,000.
+> **Step 2:** 12,000 ÷ 4,000 = **3 pieces per man-hour**.
+> **Typical mistakes:** 12,000 ÷ (20 × 25) = 24 is pieces per worker and day. 12,000 ÷ (25 × 8) = 60 forgets the number of workers.
+> **Remember:** labour productivity is a partial productivity, because only one input is counted.
+= 12000 / (20 * 25 * 8) == 3
+
+Q. In one month a firm makes goods worth ₹9,00,000. It uses labour for ₹2,00,000, material for ₹3,00,000 and energy and other inputs for ₹1,00,000. What is its total productivity?
+* 1.5
+- 4.5
+- 3.0
+- 0.67
+> **Given:** output ₹9,00,000. Inputs ₹2,00,000 + ₹3,00,000 + ₹1,00,000.
+> **Formula:** total productivity = value of the output ÷ value of all inputs.
+> **Step 1:** all inputs = ₹6,00,000.
+> **Step 2:** 9,00,000 ÷ 6,00,000 = **1.5**. So each rupee of input gives goods worth ₹1.50.
+> **Do not mix up:** 9 ÷ 2 = 4.5 is the labour productivity, and 9 ÷ 3 = 3.0 is the material productivity. These are partial productivities with one input each.
+> **Typical mistake:** 0.67 has input and output upside down.
+= near(900000 / (200000 + 300000 + 100000), 1.5)
+
+Q. A better method cuts the time of a job from 10 minutes to 8 minutes a piece. By how much does the output per hour rise?
+* 25%
+- 20%
+- 80%
+- 12.5%
+> **Given:** old time 10 min, new time 8 min a piece.
+> **Step 1:** old output = 60 ÷ 10 = 6 pieces an hour.
+> **Step 2:** new output = 60 ÷ 8 = 7.5 pieces an hour.
+> **Step 3:** rise = (7.5 − 6) ÷ 6 = 0.25 = **25%**.
+> **Typical mistake:** the time falls by 20% (2 of 10 minutes), but the output rises by more than that, because it goes with 1 ÷ time: 10 ÷ 8 = 1.25.
+> **Remember:** saving of time x gives a rise of output x ÷ (1 − x). Here 0.2 ÷ 0.8 = 0.25.
+= near((60/8 - 60/10) / (60/10) * 100, 25)
+
+Q. Which job in a factory should be chosen first for a method study?
+* A bottleneck operation that holds up the following work
+- An operation that will be stopped for good next week
+- A cheap operation that is done by hand once in a month
+- An operation that was improved by a study last month
+> **Why:** a bottleneck limits the output of the whole chain. An improvement there helps every operation after it, so the study pays back quickly.
+> **Other good choices:** jobs with much repetition, long movements of material, high scrap, much overtime or a heavy strain on the worker.
+> **Three points of view:** economic (does it pay?), technical (is the knowledge available?) and human (how will the workers react?).
+> **Others:** rare, cheap, soon ending or just improved jobs bring too small a saving for the cost of the study.

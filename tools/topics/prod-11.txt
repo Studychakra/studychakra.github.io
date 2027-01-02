@@ -1,0 +1,438 @@
+## Rolling, forging, extrusion and drawing
+
+Q. Lead is hammered at room temperature and does not become harder. Why is this called hot working?
+* Room temperature is above the recrystallisation temperature of lead
+- Room temperature is above the melting point of lead and its alloys
+- Lead has no grains, so that strain hardening can never occur in it
+- Hammering heats the lead to a red glow, as in forging of steel
+> **Rule:** the border between hot and cold working is the recrystallisation temperature of the metal, and not a fixed number of degrees.
+> **Lead:** it melts at 327 °C and recrystallises at or below room temperature. New strain-free grains form at once, so no hardening stays. Tin and zinc behave in a similar way.
+> **Compare:** tungsten recrystallises at about 1,200 °C. So working it at 1,000 °C is still cold working.
+> **Rule of thumb:** for pure metals recrystallisation begins at roughly 0.3 to 0.5 of the melting point in kelvin.
+
+Q. Which of these is an advantage of hot working over cold working?
+* Large changes of shape with low forces
+- Close tolerances and a bright surface
+- Higher strength through strain hardening
+- No scale and no loss of metal by oxidation
+> **Hot working:** the flow stress is low and the ductility is high. The structure recrystallises all the time, so very large deformation is possible without cracks. Pores of the casting are also closed.
+> **Cold working:** it gives close tolerances, a bright surface and higher strength, but it needs large forces, and the metal has to be annealed between the steps.
+> **Scale:** it forms at high temperature, so it is a drawback of hot working.
+> **In practice:** the metal is first hot worked to nearly the right size and then finished cold.
+
+Q. A metal follows σ = 500 ε^0.2 (in MPa, ε is the true strain). A bar is stretched evenly from 50 mm to 75 mm. What is its flow stress now?
+* 417 MPa
+- 348 MPa
+- 435 MPa
+- 203 MPa
+> **Given:** K = 500 MPa, n = 0.2, l₀ = 50 mm, l = 75 mm.
+> **Formula:** $\epsilon = \ln \frac{l}{l_0}$ and $\sigma = K \epsilon^{n}$
+> **Step 1:** ε = ln(75 ÷ 50) = ln 1.5 = 0.405.
+> **Step 2:** 0.405^0.2 = 0.835.
+> **Step 3:** σ = 500 × 0.835 = **417 MPa**.
+> **Typical mistakes:** 435 MPa puts in the engineering strain of 0.5. 348 MPa is the average flow stress K εⁿ ÷ (1 + n).
+> **Remember:** the flow stress grows with strain in cold working. In hot working it depends mainly on the strain rate.
+= near(500 * ln(75 / 50) ** 0.2, 417)
+
+Q. What pulls the strip into the gap between the rolls in flat rolling?
+* Friction between the rolls and the strip
+- Gravity acting on the heavy strip
+- Pressure of the lubricant in the gap
+- Elastic recovery of the rolls
+> **Forces at entry:** the roll presses on the strip with a radial force, which has a part that pushes the strip back. Friction has a part that pulls it in.
+> **Condition of bite:** the strip enters by itself only if μ is at least tan α, where α is the angle of bite.
+> **In practice:** the rolls for hot blooming mills are often ragged (grooved), so that they grip better.
+> **Too much friction:** it raises the roll force, the wear and the power needed. So cold rolling uses a lubricant and small drafts.
+> **Remember:** no friction, no rolling.
+
+Q. A slab is reduced by 5 mm in one pass between rolls of 600 mm diameter. What is the angle of bite?
+* 7.4°
+- 5.2°
+- 10.5°
+- 14.8°
+> **Given:** draft Δh = 5 mm, roll diameter D = 600 mm.
+> **Formula:** $\cos \alpha = 1 - \frac{\Delta h}{D}$
+> **Step 1:** Δh ÷ D = 5 ÷ 600 = 0.00833.
+> **Step 2:** cos α = 0.99167.
+> **Step 3:** α = **7.4°**.
+> **Check:** for small angles α = √(Δh ÷ R) = √(5 ÷ 300) = 0.129 rad = 7.4°.
+> **Typical mistakes:** 10.5° takes 300 mm as the diameter, and 5.2° takes 600 mm as the radius.
+> **Remember:** larger rolls give a smaller angle for the same draft.
+= near(1 - cos(rad(7.4)), 5 / 600)
+
+Q. Rolls of 200 mm radius must take a draft of 8 mm in one pass. What is the smallest coefficient of friction for which the strip is drawn in?
+* 0.20
+- 0.04
+- 0.14
+- 0.28
+> **Given:** R = 200 mm, Δh = 8 mm.
+> **Formula:** maximum draft = μ² R, so $\mu = \sqrt{\frac{\Delta h}{R}}$
+> **Step 1:** 8 ÷ 200 = 0.04.
+> **Step 2:** μ = √0.04 = **0.20**.
+> **Typical mistakes:** 0.04 forgets the square root. 0.14 divides by the diameter of 400 mm.
+> **Remember:** cold rolling has a low friction (about 0.1 or less), so only small drafts are possible. Hot rolling has a high friction and takes large drafts.
+= near(sqrt(8 / 200), 0.20)
+
+Q. A plate is rolled from 30 mm to 14 mm. The roll radius is 250 mm and the coefficient of friction is 0.12 in every pass. How many passes are needed at least?
+* 5
+- 4
+- 3
+- 9
+> **Given:** total reduction = 30 − 14 = 16 mm, R = 250 mm, μ = 0.12.
+> **Step 1:** largest draft in one pass = μ²R = 0.12² × 250 = 0.0144 × 250 = 3.6 mm.
+> **Step 2:** number of passes = 16 ÷ 3.6 = 4.44.
+> **Step 3:** passes are whole numbers, so **5 passes** are needed.
+> **Check:** four passes give only 14.4 mm, which is less than 16 mm.
+> **Typical mistake:** rounding 4.44 down to 4. Always round up in such a question.
+> **Remember:** with equal passes the draft would be 16 ÷ 5 = 3.2 mm.
+= 4 < (30 - 14) / (0.12 ** 2 * 250) <= 5
+
+Q. In which part of the roll gap does the strip move slower than the roll surface?
+* Between the entry and the neutral point
+- Between the neutral point and the exit
+- Only exactly at the neutral point
+- In the whole arc from entry to exit
+> **Reason:** the volume flow is the same everywhere. The strip gets thinner, so its speed rises steadily from entry to exit.
+> **Before the neutral point:** the strip is slower than the rolls. The friction pulls it forward (backward slip).
+> **After the neutral point:** the strip is faster than the rolls. The friction acts against the motion (forward slip).
+> **At the neutral point:** the two speeds are equal, and the roll pressure is highest here.
+> **Remember:** the speeds follow the order entry speed, roll speed, exit speed, from low to high.
+
+Q. A strip of 20 mm thickness enters the rolls at 0.84 m/s and leaves with a thickness of 16 mm. Its width stays the same, and the roll surface moves at 1.0 m/s. What is the forward slip?
+* 5%
+- 16%
+- 25%
+- 20%
+> **Given:** h₁ = 20 mm, v₁ = 0.84 m/s, h₂ = 16 mm, roll speed = 1.0 m/s.
+> **Step 1:** constant volume: h₁v₁ = h₂v₂, so v₂ = 20 × 0.84 ÷ 16 = 1.05 m/s.
+> **Step 2:** forward slip = (v₂ − v roll) ÷ v roll.
+> **Step 3:** (1.05 − 1.0) ÷ 1.0 = 0.05 = **5%**.
+> **Others:** 16% is the backward slip at the entry, (1.0 − 0.84) ÷ 1.0. 20% is the reduction of thickness. 25% is the rise of the strip speed from entry to exit.
+> **Remember:** if the neutral point moves to the exit, the forward slip becomes zero, and the rolls are about to slip.
+= near((20 * 0.84 / 16 - 1.0) / 1.0, 0.05)
+
+Q. A 200 mm wide strip is rolled with a draft of 4 mm. The roll radius is 250 mm and the average roll pressure is 150 MPa. What is the roll separating force?
+* 949 kN
+- 30 kN
+- 1,342 kN
+- 120 kN
+> **Given:** b = 200 mm, Δh = 4 mm, R = 250 mm, p = 150 N/mm².
+> **Formula:** contact length $L = \sqrt{R \Delta h}$ and F = p × b × L.
+> **Step 1:** L = √(250 × 4) = √1,000 = 31.6 mm.
+> **Step 2:** contact area = 200 × 31.6 = 6,325 mm².
+> **Step 3:** F = 150 × 6,325 = 948,700 N = **949 kN**.
+> **Typical mistakes:** 120 kN takes the draft of 4 mm as the contact length. 1,342 kN uses the diameter instead of the radius.
+> **Remember:** smaller rolls, smaller drafts and hotter metal reduce the force.
+= near(150 * 200 * sqrt(250 * 4) / 1000, 949)
+
+Q. The roll force is 1,000 kN, the contact length is 30 mm and the rolls turn at 50 rpm. The force acts in the middle of the contact length. What power do the two rolls need together?
+* 157 kW
+- 79 kW
+- 314 kW
+- 1,500 kW
+> **Given:** F = 1,000,000 N, L = 0.03 m, N = 50 rpm.
+> **Step 1:** torque on one roll = F × L/2 = 1,000,000 × 0.015 = 15,000 N·m.
+> **Step 2:** ω = 2π × 50 ÷ 60 = 5.236 rad/s.
+> **Step 3:** power of one roll = 15,000 × 5.236 = 78,500 W.
+> **Step 4:** two rolls: 2 × 78.5 = **157 kW**.
+> **Short form:** P = 2πNFL ÷ 60 with N in rpm.
+> **Typical mistake:** 79 kW is the power of only one roll. 314 kW takes the full contact length as the lever arm.
+= near(2 * 1e6 * 0.03 / 2 * 2 * pi * 50 / 60 / 1000, 157)
+
+Q. Why does a four-high rolling mill have two thin work rolls between two thick rolls?
+* Thin rolls need less force, and the thick rolls keep them from bending
+- Thin rolls give more friction, and the thick rolls pull the strip through
+- Thin rolls cool the strip, and the thick rolls heat it again for the next pass
+- Thin rolls roll the edges, and the thick rolls roll the middle of the strip
+> **Small work roll:** the contact length √(RΔh) is shorter, so the force and the power are lower, and thinner strip can be rolled.
+> **Problem:** a thin roll bends under the load. The strip would become thicker in the middle.
+> **Backing rolls:** the thick rolls support the work rolls along their whole length. They do not touch the strip.
+> **Cluster mill (Sendzimir):** it uses even smaller work rolls with several backing rolls, for very thin strip of hard metal, such as stainless steel.
+> **Remember:** two-high: simple and for hot work. Four-high and cluster: for cold strip.
+
+Q. What is the advantage of a three-high mill over a two-high mill that always turns in one direction?
+* The bar can go back through the mill without reversing the rolls
+- The bar is rolled on three sides at the same time in one pass
+- The bar is bent less, because two rolls press it from below
+- The bar becomes three times as long in each pass of the mill
+> **Arrangement:** three rolls lie one above the other and turn always in the same sense. The bar goes one way between the lower and the middle roll. It comes back between the middle and the upper roll.
+> **Gain:** no time is lost in carrying the bar back, and no motor has to be reversed.
+> **Need:** a lifting table brings the bar from the lower to the upper gap.
+> **Compare:** in a two-high reversing mill the rolls stop and turn the other way after each pass.
+> **Remember:** the work is still done by only two rolls at a time.
+
+Q. A cold rolled strip comes out with wavy edges, while its middle is flat. What is the usual cause?
+* The rolls bend, so the edges are rolled thinner and longer than the middle
+- The rolls are too thick in the middle, so the edges are not touched at all
+- The strip is too hot at the edges, so scale makes the edges wavy and rough
+- The strip is too wide for the mill, so the edges run over the roll necks
+> **Cause:** the rolls are held at their ends, and the force bends them apart in the middle. So the edges get more reduction and want to become longer than the middle. The longer edges buckle into waves.
+> **Cure:** the rolls are ground a little thicker in the middle. This is called camber. Backing rolls also help.
+> **Too much camber:** the middle becomes longer, and the strip shows buckles in its centre, or the edges crack.
+> **Remember:** the part that is stretched more has no room and becomes wavy.
+
+Q. Which statement about threads made by rolling is right?
+* They are stronger in fatigue than cut threads, because the grain flow is not cut
+- They are weaker in fatigue than cut threads, because the grain flow is cut through
+- They are made from a blank with the outside diameter of the finished thread
+- They are made in brittle metals such as cast iron, because no chips are formed
+> **Process:** the blank is rolled between hardened dies with the form of the thread. The metal is pushed from the roots into the crests, so there are no chips.
+> **Strength:** the grains follow the form of the thread. The roots are work hardened and have compressive residual stress, and the surface is smooth.
+> **Blank:** its diameter is close to the pitch diameter, which is smaller than the outside diameter, because the crests grow.
+> **Metals:** only ductile metals can be rolled. Cast iron would crack.
+> **Remember:** the process is fast and is used for bolts and screws in large numbers.
+
+Q. Why is a crankshaft forged and not machined from a solid bar?
+* The grain flow follows its shape, which gives strength and toughness
+- The grain flow is destroyed, which makes all its properties equal
+- The forged part needs no machining at its bearings afterwards
+- The forged part has a lower density and so a smaller weight
+> **Grain flow:** the fibres of the rolled bar bend with the metal and run along the webs and pins. Loads act along the fibres, so the part resists shock and fatigue well.
+> **Machining from a bar:** it cuts through the fibres. The cut ends at the surface are places where cracks start.
+> **Also:** less metal is lost as chips.
+> **Others:** bearing seats of a forging must still be turned and ground. The density of steel does not change by forging.
+> **Remember:** forging gives the best mechanical properties, casting the greatest freedom of shape.
+
+Q. Match the forging operation: metal is moved away from the middle of a bar in both directions by a tool with a rounded (convex) face.
+* Fullering
+- Edging
+- Upsetting
+- Swaging
+> **Fullering:** the convex die presses into the bar. The section becomes smaller there, and the metal flows outwards to the two sides.
+> **Edging:** the die is concave. It gathers metal from the two sides into one place, where the finished part needs more volume.
+> **Upsetting:** the length is made shorter and the section larger, for example for the head of a bolt.
+> **Swaging:** a bar is made round and thinner between dies with a half-round groove.
+> **Remember:** fullering pushes metal away, edging collects it.
+
+Q. What is drawing down (cogging) in smith forging?
+* The bar becomes longer and its cross-section smaller
+- The bar becomes shorter and its cross-section larger
+- The bar is bent around the horn of the anvil to a ring
+- The bar is pulled cold through the hole of a hard die
+> **Process:** the hot bar is struck again and again along its length, and it is turned by 90° between the blows. Each blow makes it thinner, and the metal moves mainly along the length.
+> **Opposite:** upsetting shortens the bar and makes it thicker.
+> **Others:** work on the horn of the anvil is bending. Pulling through a die is wire or bar drawing, which is another process in spite of the similar name.
+> **Example:** the point of a chisel is made by drawing down.
+> **Remember:** the volume stays the same, so length × area is constant.
+
+Q. What is an advantage of press forging over forging with a drop hammer?
+* The slow squeeze deforms a thick piece right to its centre
+- The slow squeeze keeps the work hotter during a longer contact
+- The repeated blows give a better filling of thin, deep corners
+- The short touch of the press keeps its dies cooler than a hammer
+> **Press:** the force acts slowly and steadily. The deformation goes deep into the section, so large forgings become sound in the core. One stroke is often enough for each impression.
+> **Hammer:** the energy comes as blows in a very short time. Much of it is used near the surface, and several blows are needed. Noise and shocks are strong.
+> **Die contact:** in a press the metal touches the die longer, so it cools more and the dies get hotter.
+> **Remember:** presses are rated by force (tonnes), drop hammers by energy or by the weight of the falling part.
+
+Q. A cylinder of 50 mm diameter and 60 mm height is upset to a height of 30 mm. The flow stress at the end is 100 MPa. What force is needed at the end, without friction?
+* 393 kN
+- 196 kN
+- 785 kN
+- 278 kN
+> **Given:** d₀ = 50 mm, h₀ = 60 mm, h = 30 mm, σ = 100 N/mm².
+> **Step 1:** first area = π/4 × 50² = 1,963 mm².
+> **Step 2:** constant volume: A = A₀ × h₀ ÷ h = 1,963 × 60 ÷ 30 = 3,927 mm².
+> **Step 3:** F = σ × A = 100 × 3,927 = 392,700 N = **393 kN**.
+> **Typical mistakes:** 196 kN uses the first area. 785 kN enlarges the diameter by 2 instead of the area.
+> **With friction:** the real force is higher, and the sides of the cylinder become barrel-shaped.
+= near(100 * pi / 4 * 50 ** 2 * 60 / 30 / 1000, 393)
+
+Q. The ram of a drop hammer has a mass of 1,000 kg and falls freely through 1.2 m. The blow makes the work 12 mm thinner. What is the average forging force, if all the energy of the fall goes into the work?
+* 981 kN
+- 11.8 kN
+- 98.1 kN
+- 1,962 kN
+> **Given:** m = 1,000 kg, h = 1.2 m, deformation s = 12 mm = 0.012 m, g = 9.81 m/s².
+> **Rule:** the energy of the fall equals the work of the average force: m g h = F × s.
+> **Step 1:** energy = 1,000 × 9.81 × 1.2 = 11,772 J.
+> **Step 2:** F = 11,772 ÷ 0.012 = 981,000 N = **981 kN**.
+> **Typical mistake:** 11.8 is the energy in kJ and not a force.
+> **Remember:** as the work gets thinner and colder, the same energy gives a smaller deformation and a larger force.
+= near(1000 * 9.81 * 1.2 / 0.012 / 1000, 981)
+
+Q. Fine internal cracks, called flakes, are found in a large steel forging. What is their cause?
+* Hydrogen in the steel and too rapid cooling after forging
+- Too much flash, which was trimmed off while it was hot
+- Dies that were shifted against each other by some mm
+- Too little metal in the die, so that corners stay empty
+> **Mechanism:** hot steel dissolves much hydrogen. When a thick forging cools quickly, the gas cannot leave. It gathers inside, builds up pressure and, together with cooling stresses, opens small cracks.
+> **Cure:** vacuum degassing of the liquid steel and very slow cooling of the forging, so that the hydrogen can diffuse out.
+> **Others:** shifted dies give a mismatch of the two halves. Too little metal gives an unfilled section. Trimming of the flash is a normal step.
+> **Remember:** flakes lie inside, so they are searched with ultrasonic testing.
+
+Q. A billet of 100 mm diameter is extruded to a round bar of 25 mm diameter. What is the extrusion ratio?
+* 16
+- 4
+- 0.94
+- 75
+> **Given:** d₀ = 100 mm, d = 25 mm.
+> **Formula:** extrusion ratio $R = \frac{A_0}{A_f} = (\frac{d_0}{d})^{2}$
+> **Step 1:** 100 ÷ 25 = 4.
+> **Step 2:** R = 4² = **16**.
+> **Meaning:** by constant volume the bar is 16 times as long as the billet from which it was made.
+> **Typical mistakes:** 4 is the ratio of the diameters. 0.94 is the reduction of area, 1 − 1/16.
+> **Remember:** the ratio can be very high in hot extrusion (about 40 for steel and more for aluminium), because the metal is under compression from all sides.
+= (100 / 25) ** 2 == 16
+
+Q. A billet of 100 mm diameter is extruded with a ratio of 16. The average flow stress is 50 MPa. What is the ideal extrusion force, without friction and redundant work?
+* 1,089 kN
+- 393 kN
+- 6,283 kN
+- 473 kN
+> **Given:** d₀ = 100 mm, R = 16, σ = 50 N/mm².
+> **Formula:** $F = A_0 \sigma \ln R$
+> **Step 1:** A₀ = π/4 × 100² = 7,854 mm².
+> **Step 2:** ln 16 = 2.773.
+> **Step 3:** ram pressure = 50 × 2.773 = 138.6 N/mm².
+> **Step 4:** F = 138.6 × 7,854 = 1,089,000 N = **1,089 kN**.
+> **Typical mistakes:** 393 kN leaves out the strain. 473 kN uses log to the base 10. 6,283 kN multiplies by 16 instead of ln 16.
+> **Remember:** the real force is clearly higher because of friction and extra shearing in the metal.
+= near(pi / 4 * 100 ** 2 * 50 * ln(16) / 1000, 1089)
+
+Q. In direct extrusion the ram force falls during the steady part of the stroke. Why?
+* The billet gets shorter, so its friction area on the container gets smaller
+- The billet gets colder, so that its resistance to flow becomes smaller
+- The die hole gets larger, so that the extrusion ratio becomes smaller
+- The ram gets faster, so that the metal has less time to become harder
+> **Direct extrusion:** the whole billet must slide along the container wall. The friction force is proportional to the length of billet that is left.
+> **Curve:** the force first rises to a peak when the billet fills the container, then it falls. At the very end it rises sharply, when only a thin disc is left.
+> **Indirect extrusion:** the billet does not slide in the container, so the force stays nearly constant and is lower.
+> **Others:** a colder billet would need more force. The die hole does not change.
+> **Remember:** the short rest of the billet, the butt, is cut off and not extruded.
+
+Q. In hydrostatic extrusion the billet
+* is surrounded by a fluid under pressure and does not touch the container wall
+- is pushed by a ram and slides along the whole length of the container wall
+- is hit by a fast punch and flows back through the gap around the punch
+- is pulled out of the die by grips that are fixed on a moving draw bench
+> **Principle:** the ram presses on a fluid, and the fluid presses the billet through the die.
+> **Gain:** there is no friction on the container wall, and the fluid also lubricates the die. So long billets and high extrusion ratios are possible. The high pressure all around even lets brittle metals flow without cracks.
+> **Drawback:** the seal at high pressure is difficult, and each billet must be prepared with a tapered end.
+> **Others:** sliding along the wall is direct extrusion. The fast punch is impact extrusion. Pulling is drawing.
+
+Q. Soft collapsible tubes, like those for toothpaste, and thin-walled cans are made from a small slug of metal by
+* impact extrusion
+- hydrostatic extrusion
+- centrifugal casting
+- rotary swaging
+> **Process:** a slug of aluminium, tin or lead lies in a shallow die. A punch hits it at high speed, and the metal shoots up through the thin gap around the punch.
+> **Features:** it is usually done cold, in one blow, with a very high output. The wall is very thin compared with its length.
+> **Type:** the metal flows against the motion of the punch, so it is mostly a backward extrusion.
+> **Others:** swaging reduces the diameter of bars and tubes by hammering. Centrifugal casting is for thick-walled pipes.
+> **Remember:** slug, one blow, thin tube with closed end.
+
+Q. Which lubricant is used in the hot extrusion of steel, where oil and graphite would burn or fail?
+* Molten glass
+- Soap powder
+- Molten lead
+- Mineral oil
+> **Process:** it is called the Ugine-Sejournet process. The hot billet is rolled over glass powder, and a pad of glass lies in front of the die.
+> **Action:** the glass melts at the touch of the steel (about 1,000 to 1,250 °C) and forms a thick, slippery film. It also keeps the heat in the billet and protects the die.
+> **Others:** soap is used for cold drawing of wire. Mineral oil burns at this temperature. Liquid lead gives poisonous vapour at this temperature.
+> **Remember:** hot aluminium is mostly extruded without any lubricant.
+
+Q. A hollow section with separate inner chambers is extruded from a solid aluminium billet. How do the walls close behind the bridge of the die?
+* The metal streams join again by pressure welding in the die
+- The metal streams are joined later with a filler in a furnace
+- The metal streams melt in the die and flow together as a liquid
+- The metal streams are pressed together by rolls behind the die
+> **Die:** a spider or porthole die holds a short mandrel on thin legs. The billet is split into several streams that flow around the legs.
+> **Joining:** behind the legs the clean hot surfaces meet under very high pressure and without air. So they weld in the solid state.
+> **Condition:** no lubricant may be used, because it would spoil the weld lines. Aluminium suits this process very well.
+> **Other way for tubes:** a hollow billet, or a billet that is first pierced, is extruded over a mandrel. Then there is no weld line.
+
+Q. A wire is drawn from 10 mm to 8 mm diameter in one pass. What is the reduction of area?
+* 36%
+- 20%
+- 64%
+- 56%
+> **Given:** d₀ = 10 mm, d₁ = 8 mm.
+> **Formula:** $r = 1 - (\frac{d_1}{d_0})^{2}$
+> **Step 1:** (8 ÷ 10)² = 0.64.
+> **Step 2:** r = 1 − 0.64 = 0.36 = **36%**.
+> **Typical mistakes:** 20% is the reduction of the diameter. 64% is the area that is left. 56% divides by the new area: 1 ÷ 0.64 − 1.
+> **Remember:** in practice one pass of wire drawing takes up to about 45% of the area, so thin wire needs many dies one after the other.
+= near(1 - (8 / 10) ** 2, 0.36)
+
+Q. A wire is drawn from 10 mm to 8 mm diameter. The average flow stress is 300 MPa. What is the ideal drawing force, without friction and redundant work?
+* 6.7 kN
+- 10.5 kN
+- 15.1 kN
+- 3.4 kN
+> **Given:** d₀ = 10 mm, d₁ = 8 mm, σ = 300 N/mm².
+> **Formula:** drawing stress $\sigma_d = \sigma \ln \frac{A_0}{A_1}$, and the force acts on the drawn wire: F = σd × A₁.
+> **Step 1:** A₀ ÷ A₁ = (10 ÷ 8)² = 1.5625, and ln 1.5625 = 0.446.
+> **Step 2:** σd = 300 × 0.446 = 133.9 N/mm².
+> **Step 3:** A₁ = π/4 × 8² = 50.27 mm².
+> **Step 4:** F = 133.9 × 50.27 = 6,730 N = **6.7 kN**.
+> **Typical mistakes:** 10.5 kN uses the area before the die. 3.4 kN takes ln(10/8) and so only half of the strain.
+= near(300 * ln((10 / 8) ** 2) * pi / 4 * 8 ** 2 / 1000, 6.73)
+
+Q. What is the largest possible reduction of area in one drawing pass for an ideal metal without strain hardening, friction and redundant work?
+* 63%
+- 37%
+- 50%
+- 100%
+> **Limit:** the drawing stress acts in the wire behind the die. It must not reach the yield stress of the drawn wire, otherwise the wire stretches or breaks there.
+> **Step 1:** σ × ln(A₀ ÷ A₁) = σ, so ln(A₀ ÷ A₁) = 1.
+> **Step 2:** A₀ ÷ A₁ = e = 2.718.
+> **Step 3:** reduction = 1 − 1 ÷ 2.718 = 0.632 = **63%**.
+> **In practice:** friction and extra shear raise the stress, so the real limit is much lower, below about 45 to 50%.
+> **Remember:** extrusion has no such limit, because there the metal is pushed and not pulled.
+= near(1 - exp(-1), 0.63)
+
+Q. Why is there a best value for the die angle in wire drawing?
+* A small angle gives much friction, a large one much redundant shearing
+- A small angle gives much shearing, a large one a long contact length
+- A small angle hardens the die, a large one makes the die too soft
+- A small angle heats the wire, a large one keeps the lubricant cold
+> **Small angle:** the cone is long, so the contact area and the friction work are large.
+> **Large angle:** the metal is bent sharply on entry and on exit. This extra shearing does not help to reduce the diameter, so it is called redundant work.
+> **Sum:** the two effects add up, and the drawing force has a minimum in between, usually at a half angle of several degrees (about 6 to 15°).
+> **Too large an angle:** it can also cause cracks in the centre of the wire.
+> **Remember:** the best angle becomes larger with more friction and with a larger reduction.
+
+Q. What must be done when a wire has become too hard after several drawing passes?
+* Anneal it, so that it gets its ductility back
+- Pickle it in acid, so that its core becomes soft
+- Quench it in water, so that new dislocations form
+- Coat it with lime, so that its strength is reduced
+> **Cause:** wire drawing is cold working. Each pass raises strength and hardness and lowers ductility. In the end the wire would break in the die.
+> **Annealing:** heating above the recrystallisation temperature forms new, strain-free grains, and the drawing can go on.
+> **Pickling:** acid only removes the scale from the surface.
+> **Lime or soap:** it holds the lubricant on the wire.
+> **Remember:** the usual order is: clean, point the end, coat with lubricant, draw, and anneal when needed.
+
+Q. Drawing a tube through a die without any mandrel or plug inside is called
+* tube sinking
+- tube piercing
+- tube swaging
+- tube upsetting
+> **Sinking:** the outside diameter becomes smaller. The wall is not supported, so its thickness is not controlled and the inside becomes a little rough.
+> **With a fixed or floating plug, or a moving mandrel:** the wall is pressed between the die and the tool. So the thickness and the inside surface become exact.
+> **Others:** piercing makes a hollow from a solid billet. Swaging reduces a tube by many quick hammer blows. Upsetting makes the end of a tube thicker.
+> **Remember:** seamless tubes are first pierced hot and then drawn cold to close tolerances.
+
+Q. Which high energy rate process uses a strong, short magnetic field to press a tube onto another part?
+* Electromagnetic forming
+- Explosive forming
+- Electrohydraulic forming
+- Hydrostatic extrusion
+> **Process:** a capacitor is discharged through a coil. The rapidly changing field induces eddy currents in the workpiece, and the two fields push each other away with great force.
+> **Condition:** the workpiece must conduct electricity well. Aluminium and copper tubes are typical.
+> **Use:** shrinking or bulging of tubes, fixing rings and fittings on shafts and cables.
+> **Explosive forming:** an explosive in water sends a shock wave that presses a large plate into a single die.
+> **Electrohydraulic forming:** a spark under water makes the shock wave.
+> **Remember:** in all these processes the energy comes in a very short time, and only one rigid die is needed.
+
+Q. In the Mannesmann mill a solid round billet becomes a hollow. What opens the cavity in its centre?
+* Tensile stresses in the core, set up as the skewed rolls squeeze and turn the billet
+- Compressive stresses in the core, set up as the two rolls pull the billet lengthwise
+- The pressure of a fluid that is pumped into the centre of the billet from one end
+- The heat of the rolls, which melts the core while the outer layer remains solid
+> **Arrangement:** two barrel-shaped rolls lie at a small angle to each other and turn in the same sense. So the hot billet turns about its own axis and also moves forward.
+> **Effect:** the billet is pressed on two opposite sides, and this line turns around it all the time. At right angles to the pressure, tension arises in the centre, and the metal begins to open there.
+> **Mandrel:** a pointed plug on a long bar stands in the centre. It enlarges the opening and smooths the inner wall.
+> **Product:** thick-walled seamless tubes, which are then rolled or drawn to size.
+> **Others:** no fluid is used, and the core does not melt.

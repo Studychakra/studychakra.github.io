@@ -1,0 +1,427 @@
+## Transformations and geometric modelling
+
+Q. Why are homogeneous coordinates used for transformations in computer graphics?
+* Translation can then also be written as a matrix multiplication
+- Rotation can then be carried out without sine and cosine
+- Each point then needs fewer numbers than before
+- The order of the transformations then no longer matters
+> **Problem:** with ordinary coordinates, scaling and rotation are matrix multiplications, but translation is an addition of a vector. The two cannot be joined into one matrix.
+> **Solution:** a point (x, y) is written as (x, y, 1). Now translation is a multiplication too.
+> **Benefit:** many steps (translate, rotate, scale) are multiplied once into a single matrix, and this matrix is used for all points of the object. This saves much calculation.
+> **Others:** sine and cosine are still needed, each point has one number more and not fewer, and the order of the steps still matters.
+
+Q. What is the size of the transformation matrix for points in three-dimensional space when homogeneous coordinates are used?
+* 4 × 4
+- 3 × 3
+- 3 × 4
+- 2 × 3
+> **Rule:** homogeneous coordinates add one number to the coordinates of a point. In space a point (x, y, z) becomes (x, y, z, 1).
+> **Result:** a point with four numbers is changed by a **4 × 4** matrix.
+> **Parts of the matrix:** the 3 × 3 part holds rotation, scaling, shear and reflection, and three more numbers hold the translation in x, y and z.
+> **Compare:** a 3 × 3 matrix is enough for homogeneous points in a plane.
+> **Use:** robots, CNC simulation and CAD programs all work with such 4 × 4 matrices.
+
+Q. A translation moves the point (5, −1) to (2, 4). Where does the same translation move the point (−3, 6)?
+* (−6, 11)
+- (0, 1)
+- (−6, 1)
+- (0, 11)
+> **Given:** (5, −1) goes to (2, 4).
+> **Step 1:** the translation in x is 2 − 5 = −3.
+> **Step 2:** the translation in y is 4 − (−1) = 5.
+> **Step 3:** the new point is (−3 − 3, 6 + 5) = **(−6, 11)**.
+> **Rule:** in a translation every point of the body moves by the same distance in the same direction, so size, shape and angles do not change.
+> **Typical mistake:** (0, 1) comes from taking the vector in the opposite direction.
+= (-3 + (2 - 5), 6 + (4 - (-1))) == (-6, 11)
+
+Q. The point (4, 6) is scaled about the origin with the factors 2 in x and 0.5 in y. What is the new point?
+* (8, 3)
+- (6, 6.5)
+- (2, 12)
+- (8, 12)
+> **Given:** x = 4, y = 6, scale factors sx = 2 and sy = 0.5.
+> **Formula:** x′ = sx × x and y′ = sy × y.
+> **Step 1:** x′ = 2 × 4 = 8.
+> **Step 2:** y′ = 0.5 × 6 = 3, so the new point is **(8, 3)**.
+> **Effect:** with unequal factors (differential scaling) the shape changes, for example a circle becomes an ellipse.
+> **Typical mistake:** (6, 6.5) comes from adding the factors instead of multiplying.
+= (4 * 2, 6 * 0.5) == (8, 3)
+
+Q. A rectangle is scaled uniformly with the factor 3. How does its area change?
+* It becomes 9 times as large
+- It becomes 3 times as large
+- It becomes 6 times as large
+- It becomes 27 times as large
+> **Given:** both sides are multiplied by 3.
+> **Step 1:** old area = a × b.
+> **Step 2:** new area = 3a × 3b = **9 × a × b**.
+> **Rule:** with the factor s all lengths grow with s, areas with s², volumes of solids with s³.
+> **Typical mistakes:** 3 is the factor of the lengths, and 27 = 3³ would be the factor of the volume of a solid.
+> **Example:** a drawing plotted in the scale 2 : 1 covers 4 times the area on the paper.
+= (3 * 5) * (3 * 4) / (5 * 4) == 9
+
+Q. The point (6, 5) is scaled with the factor 2 in both directions about the fixed point (2, 1). Where does it go?
+* (10, 9)
+- (12, 10)
+- (8, 8)
+- (14, 11)
+> **Rule:** the fixed point does not move. Only the distance from it is multiplied.
+> **Step 1:** distance from the fixed point: 6 − 2 = 4 in x and 5 − 1 = 4 in y.
+> **Step 2:** multiplied by 2: 8 and 8.
+> **Step 3:** added to the fixed point: 2 + 8 = 10 and 1 + 8 = 9, so the new point is **(10, 9)**.
+> **As matrices:** move the fixed point to the origin, scale, move it back.
+> **Typical mistake:** (12, 10) is the result for scaling about the origin.
+= (2 + 2 * (6 - 2), 1 + 2 * (5 - 1)) == (10, 9)
+
+Q. The point (4, 1) is turned by 90° counter-clockwise about the origin. What is its new position?
+* (−1, 4)
+- (1, −4)
+- (1, 4)
+- (−4, −1)
+> **Formula:** x′ = x cos θ − y sin θ and y′ = x sin θ + y cos θ.
+> **Given:** θ = +90° (counter-clockwise is positive), cos 90° = 0, sin 90° = 1.
+> **Step 1:** x′ = 4 × 0 − 1 × 1 = −1.
+> **Step 2:** y′ = 4 × 1 + 1 × 0 = 4, so the new point is **(−1, 4)**.
+> **Short rule:** 90° counter-clockwise changes (x, y) into (−y, x). 90° clockwise gives (y, −x), here (1, −4).
+> **Check:** the distance from the origin, √17, stays the same.
+= near(4 * cos(rad(90)) - 1 * sin(rad(90)), -1) and near(4 * sin(rad(90)) + 1 * cos(rad(90)), 4)
+
+Q. A point at (10, 4) is rotated by 30° counter-clockwise about the origin. What are its new coordinates?
+* (6.66, 8.46)
+- (10.66, −1.54)
+- (8.66, 2.00)
+- (8.46, 6.66)
+> **Given:** x = 10, y = 4, θ = 30°, cos 30° = 0.866, sin 30° = 0.5.
+> **Step 1:** x′ = 10 × 0.866 − 4 × 0.5 = 8.66 − 2 = 6.66.
+> **Step 2:** y′ = 10 × 0.5 + 4 × 0.866 = 5 + 3.46 = 8.46.
+> **Result:** the new point is **(6.66, 8.46)**.
+> **Check:** x² + y² is 116 before, and 6.66² + 8.46² is about 116 after the rotation.
+> **Typical mistake:** (10.66, −1.54) has the wrong signs and belongs to a clockwise rotation.
+= near(10 * cos(rad(30)) - 4 * sin(rad(30)), 6.66) and near(10 * sin(rad(30)) + 4 * cos(rad(30)), 8.46)
+
+Q. A point (7, 2) is reflected about the line y = x. What is the image point?
+* (2, 7)
+- (−7, 2)
+- (7, −2)
+- (−2, −7)
+> **Rule for y = x:** the two coordinates change places, so (x, y) becomes (y, x). Here (7, 2) becomes **(2, 7)**.
+> **About the X axis:** the sign of y changes, which gives (7, −2).
+> **About the Y axis:** the sign of x changes, which gives (−7, 2).
+> **About the line y = −x:** the coordinates change places and both signs change, which gives (−2, −7).
+> **Use:** in CAD the command "mirror" draws only half of a symmetrical part and makes the other half by reflection.
+
+Q. A shear in the x direction with the factor 2 is applied to the point (3, 4), with the X axis as the fixed line. What is the new point?
+* (11, 4)
+- (6, 4)
+- (3, 10)
+- (5, 4)
+> **Formula:** x′ = x + sh × y and y′ = y.
+> **Given:** sh = 2, x = 3, y = 4.
+> **Step 1:** x′ = 3 + 2 × 4 = 11.
+> **Step 2:** y′ = 4, so the new point is **(11, 4)**.
+> **Effect:** points move sideways, and the movement grows with their height above the X axis. A rectangle becomes a parallelogram with the same area.
+> **Typical mistakes:** (6, 4) is a scaling in x. (3, 10) is a shear in the y direction.
+= (3 + 2 * 4, 4) == (11, 4)
+
+Q. A plate must be rotated about the centre of one of its holes, which is not at the origin. What is the right sequence of basic transformations?
+* Move the hole centre to the origin, rotate, move it back
+- Rotate about the origin, then move the hole centre to the origin
+- Move the hole centre to the origin, scale, then rotate
+- Rotate about the origin twice by half of the angle
+> **Why:** the simple rotation matrix turns only about the origin. So the turning point is first brought to the origin.
+> **Step 1:** translate by (−a, −b), where (a, b) is the centre of the hole.
+> **Step 2:** rotate by the angle θ.
+> **Step 3:** translate back by (+a, +b). The centre of the hole is then again at its old place.
+> **Concatenation:** the three matrices are multiplied into one matrix, which is then applied to all points of the plate.
+> **Same idea:** scaling about a fixed point and reflection about an inclined line also start and end with such a helping movement.
+
+Q. The point (2, 3) is first translated by (1, 2) and then rotated by 90° counter-clockwise about the origin. Where does it end?
+* (−5, 3)
+- (−2, 4)
+- (5, −3)
+- (3, 5)
+> **Step 1:** translation: (2 + 1, 3 + 2) = (3, 5).
+> **Step 2:** rotation by 90° counter-clockwise changes (x, y) into (−y, x), so (3, 5) becomes **(−5, 3)**.
+> **Other order:** first the rotation gives (−3, 2), then the translation gives (−2, 4). The result is different.
+> **Rule:** in general, the order of transformations may not be changed, because matrix multiplication is not commutative.
+> **Typical mistake:** (5, −3) comes from a clockwise rotation.
+= (-(3 + 2), 2 + 1) == (-5, 3) and (-3 + 1, 2 + 2) == (-2, 4)
+
+Q. Which two operations can be done in either order and always give the same result?
+* Two rotations about the same centre
+- A rotation about the origin and a translation
+- A rotation and a scaling with unequal factors
+- A reflection about the X axis and a shift in y
+> **Why:** two rotations about one centre in a plane simply add up. First 20° and then 50° is the same as first 50° and then 20°: in both cases 70°.
+> **Also commutative:** two translations (they add up) and two scalings about the same point (they multiply).
+> **Rotation and translation:** if the body is moved first, it lies farther from the origin, and the rotation then swings it to another place.
+> **Reflection and shift in y:** y = 2 shifted by 3 and mirrored gives −5, but mirrored first and then shifted gives +1.
+
+Q. A point at (10, 0) is rotated about the origin first by 25° and then by 35°, both counter-clockwise. What is its final position?
+* (5.00, 8.66)
+- (8.66, 5.00)
+- (9.06, 4.23)
+- (8.19, 5.74)
+> **Rule:** successive rotations about the same centre add up.
+> **Step 1:** total angle = 25° + 35° = 60°.
+> **Step 2:** x = 10 × cos 60° = 10 × 0.5 = 5.00.
+> **Step 3:** y = 10 × sin 60° = 10 × 0.866 = 8.66, so the point is at **(5.00, 8.66)**.
+> **Others:** (9.06, 4.23) is the position after the first 25° only, and (8.19, 5.74) belongs to 35° only.
+> **Remember:** rotations add, scalings multiply.
+= near(10 * cos(rad(25 + 35)), 5) and near(10 * sin(rad(25 + 35)), 8.66)
+
+Q. Why are curves in CAD written in the parametric form x = x(u), y = y(u) and not as y = f(x)?
+* Closed curves and vertical tangents can be described without trouble
+- Parametric curves need no control points and no end conditions
+- The parameter u is always equal to the length of the curve in mm
+- Only parametric curves can be shown on a raster type of screen
+> **Problem of y = f(x):** it gives only one y for each x. A full circle has two, and a vertical tangent has an infinite slope.
+> **Parametric form:** x and y are both calculated from a third number u, usually from 0 to 1. So loops, closed curves and vertical tangents are no problem.
+> **More benefits:** the piece of curve is limited in a natural way by u = 0 and u = 1, and points are calculated simply by raising u in steps.
+> **Others:** u is in general not the length of the curve, and every kind of curve can be shown on a raster screen.
+
+Q. A line segment runs from A (2, 4) to B (10, 8). In parametric form, which point belongs to u = 0.25 (u = 0 at A, u = 1 at B)?
+* (4, 5)
+- (8, 7)
+- (6, 6)
+- (2.5, 2)
+> **Formula:** P(u) = A + u (B − A).
+> **Step 1:** B − A = (8, 4).
+> **Step 2:** 0.25 × (8, 4) = (2, 1).
+> **Step 3:** P = (2 + 2, 4 + 1) = **(4, 5)**.
+> **Others:** (6, 6) is the middle point with u = 0.5, and (8, 7) belongs to u = 0.75, as if the line started at B.
+> **Remember:** u is the part of the way from the start to the end.
+= (2 + 0.25 * (10 - 2), 4 + 0.25 * (8 - 4)) == (4, 5)
+
+Q. By what is a Hermite cubic curve defined?
+* Two end points and the tangent vectors at both ends
+- Four control points, of which two lie off the curve
+- Three points on the curve and the radius at the middle
+- Two end points and the centre of curvature of the curve
+> **Why four conditions:** a cubic $P(u) = a_3 u^3 + a_2 u^2 + a_1 u + a_0$ has four unknown coefficients. Two end points and two end tangents give exactly four conditions.
+> **Use:** pieces can be joined smoothly by giving the same tangent at the common point.
+> **Weak point:** for the designer a tangent vector is hard to imagine, because its length also changes the shape.
+> **Compare:** the cubic Bezier curve uses four control points. This makes the shape easier to control.
+
+Q. What is the degree of a Bezier curve with 5 control points?
+* 4
+- 5
+- 6
+- 3
+> **Rule:** a Bezier curve with n + 1 control points has the degree n.
+> **Step 1:** n + 1 = 5, so the degree is n = 5 − 1 = **4**.
+> **Examples:** 2 points give a straight line, 3 points a quadratic curve (parabola), 4 points a cubic curve.
+> **Drawback:** each new control point raises the degree, so the calculation becomes longer and the curve follows its control polygon less closely.
+> **B-spline:** here the degree can be chosen freely and does not depend on the number of control points.
+= 5 - 1 == 4
+
+Q. Which statement about a Bezier curve is right?
+* The whole curve lies inside the convex hull of its control points
+- The curve passes through all the control points one after the other
+- Moving one control point changes only the nearest part of the curve
+- The degree of the curve stays the same when control points are added
+> **Convex hull:** imagine a rubber band around all control points. The curve never leaves this area, because every point of it is a weighted mean of the control points with weights from 0 to 1.
+> **Use:** the hull gives a quick test whether two curves can meet at all.
+> **Passing through points:** the curve touches only the two end points. The others pull it like magnets.
+> **Global control:** moving one control point changes the whole curve.
+> **Degree:** it is the number of control points minus 1, so it grows with every new point.
+
+Q. A quadratic Bezier curve has the control points (0, 0), (4, 8) and (8, 0). Which point belongs to u = 0.5?
+* (4, 4)
+- (4, 8)
+- (4, 2.7)
+- (2, 4)
+> **Formula:** $P(u) = (1-u)^2 P_0 + 2u(1-u) P_1 + u^2 P_2$
+> **Step 1:** for u = 0.5 the weights are 0.25, 0.5 and 0.25 (sum 1).
+> **Step 2:** x = 0.25 × 0 + 0.5 × 4 + 0.25 × 8 = 4.
+> **Step 3:** y = 0.25 × 0 + 0.5 × 8 + 0.25 × 0 = 4, so the point is **(4, 4)**.
+> **Typical mistake:** (4, 8) is the middle control point. The curve is drawn towards it but does not pass through it.
+= (0.25 * 0 + 0.5 * 4 + 0.25 * 8, 0.25 * 0 + 0.5 * 8 + 0.25 * 0) == (4, 4)
+
+Q. The four control points of a cubic Bezier curve are (0, 0), (2, 6), (6, 6) and (8, 0). How high (y) is the curve at u = 0.5?
+* 4.5
+- 6.0
+- 3.0
+- 2.25
+> **Formula:** $P(u) = (1-u)^3 P_0 + 3u(1-u)^2 P_1 + 3u^2(1-u) P_2 + u^3 P_3$
+> **Step 1:** at u = 0.5 the weights are 1/8, 3/8, 3/8 and 1/8.
+> **Step 2:** y = 0 × 1/8 + 6 × 3/8 + 6 × 3/8 + 0 × 1/8.
+> **Step 3:** y = 2.25 + 2.25 = **4.5**.
+> **Others:** 6.0 is the height of the two middle control points. 3.0 is the plain mean of the four heights, which forgets the weights.
+> **Remember:** the weights 1, 3, 3, 1 (÷ 8) are quick to use for the middle of every cubic Bezier curve.
+= near((0 + 3 * 6 + 3 * 6 + 0) / 8, 4.5)
+
+Q. What is the direction of the tangent at the start of a Bezier curve?
+* Along the line from the first to the second control point
+- Along the line from the first to the last control point
+- Always along the positive X axis of the drawing
+- At right angles to the first side of the control polygon
+> **Rule:** at the start the curve touches the first side of the control polygon, and at the end it touches the last side.
+> **For a cubic curve:** the start tangent is P′(0) = 3 (P₁ − P₀), and the end tangent is P′(1) = 3 (P₃ − P₂).
+> **Use:** to join two Bezier curves smoothly, the last two control points of the first curve and the first two of the second curve must lie on one line.
+> **Others:** the line from the first to the last control point is only the chord of the curve.
+
+Q. What is the main advantage of a B-spline curve over a Bezier curve?
+* Local control of the shape by moving a single control point
+- It passes through all its control points without exception
+- It needs no knots, no weights and no control points at all
+- It can be made only from straight lines and circular arcs
+> **Why:** each control point of a B-spline acts only on a few neighbouring pieces of the curve. The rest keeps its shape when this point is moved.
+> **Bezier:** each control point acts on the whole curve, so a small repair at one place changes everything (global control).
+> **Second benefit:** the degree can be chosen independently of the number of control points.
+> **Others:** an ordinary B-spline also only comes near its control points, and it does need a knot vector.
+> **Example:** ship hulls and car bodies are corrected in one small region without touching the rest.
+
+Q. Why do CAD systems prefer NURBS to simple B-splines?
+* NURBS can represent circles and other conics exactly
+- NURBS always have the degree 1 and are easy to draw
+- NURBS can be used only for plane figures and not for surfaces
+- NURBS work without control points and need only the end points
+> **Name:** non-uniform rational B-spline. "Rational" means that each control point has a weight, and "non-uniform" means that the knots may have unequal spacing.
+> **Why it matters:** circles, ellipses and parabolas are very common in machine parts. Ordinary B-splines can only approximate a circle, while NURBS describe it exactly.
+> **Result:** one single mathematical form is enough for lines, conics and free-form curves and surfaces.
+> **Also:** IGES and STEP can carry NURBS, so free-form surfaces can be exchanged between systems.
+
+Q. Two curve pieces meet at a point with C1 continuity. What does this mean?
+* They have the same point and the same first derivative there
+- They have the same point there, but may form a sharp corner
+- They have the same length on both sides of the common point
+- They have the same curvature but do not touch each other
+> **C0:** only the position is the same. The curves touch but may form a corner.
+> **C1:** position and first derivative (tangent vector) are the same. The change from one piece to the next is smooth.
+> **C2:** the second derivative is also the same, so the curvature does not jump.
+> **Use:** a cam profile or a car body needs C2, because a jump of the curvature gives a jump of the acceleration or a visible break in the reflected light.
+> **Remember:** the number behind C says up to which derivative both pieces agree.
+
+Q. Which is a typical weak point of a wireframe model?
+* The same model can be understood as different solid shapes
+- The model needs more memory than a solid model of the part
+- The model can be built only from spheres, cones and cylinders
+- The model cannot show the corner points and edges of the part
+> **Why:** a wireframe stores only points, lines and curves. Nothing says where there is a face and where there is a hole, so the picture is ambiguous.
+> **Results:** hidden lines cannot be removed automatically, and volume and mass cannot be calculated.
+> **Strong points:** it is simple, quick and needs the least memory of the three kinds of models.
+> **Others:** spheres, cones and cylinders are primitives of CSG. Corner points and edges are exactly what a wireframe does show.
+
+Q. For which work is a surface model the usual choice, although it says nothing about the inside of the part?
+* Shape and milling paths of a car body panel
+- Mass and centre of gravity of a flywheel
+- Interference check of a gearbox assembly
+- Moment of inertia of a connecting rod
+> **Surface model:** it stores the faces of a part as a skin without thickness. That is enough for free-form shapes, shaded pictures and the calculation of tool paths.
+> **Why not the others:** mass, centre of gravity and moment of inertia need to know on which side of a face the material lies. This needs a solid model. A reliable check of interference also needs solids.
+> **Examples:** car bodies, aircraft wings, ship hulls, bottles and dies.
+> **Order of completeness:** wireframe, then surface, then solid model.
+
+Q. In constructive solid geometry (CSG), how is a block with a round through hole made?
+* Cylinder subtracted from the block
+- Union of a cylinder with the block
+- Intersection of cylinder and block
+- Cylinder swept along the block edge
+> **CSG:** solids are built from primitives (block, cylinder, cone, sphere, wedge, torus) with the Boolean operations union, difference and intersection.
+> **Difference:** block minus cylinder takes away the volume of the cylinder, so a hole is left.
+> **Union:** would join both bodies into one. If the cylinder lies completely inside the block, nothing would change.
+> **Intersection:** keeps only the common volume, that is the cylinder itself.
+> **Storage:** the history of the operations is kept as a binary tree (CSG tree) with the primitives as leaves.
+
+Q. A CSG model is the block 100 mm × 60 mm × 20 mm minus a through cylinder of 20 mm diameter with its axis along the 20 mm side. What is the volume of the part?
+* 113,717 mm³
+- 94,867 mm³
+- 118,743 mm³
+- 126,283 mm³
+> **Step 1:** volume of the block = 100 × 60 × 20 = 120,000 mm³.
+> **Step 2:** volume of the cylinder = π/4 × 20² × 20 = 314.16 × 20 = 6,283 mm³.
+> **Step 3:** difference = 120,000 − 6,283 = **113,717 mm³**.
+> **Typical mistakes:** 94,867 comes from using the diameter as the radius. 126,283 is the sum instead of the difference.
+> **Use:** solid modellers calculate volume, mass and centre of gravity in this way for every part (mass properties).
+= near(100 * 60 * 20 - pi / 4 * 20 ** 2 * 20, 113717)
+
+Q. What is stored in a boundary representation (B-rep) of a solid?
+* Faces, edges and vertices and how they are connected
+- Primitive bodies and the Boolean operations on them
+- A list of small cubes that are either full or empty
+- Only the corner points, without any faces or edges
+> **Right answer:** B-rep describes a solid by its skin. Geometry (surfaces, curves, points) and topology (which edge belongs to which face) are both stored.
+> **CSG:** this is the method that stores primitives and Boolean operations in a tree. It needs little memory, but the faces must be calculated before drawing.
+> **B-rep compared with CSG:** more memory, but quick display and easy access to single faces and edges, for example for a fillet or a tool path.
+> **Small cubes:** this is the voxel (cell) method.
+> **Practice:** many modellers use both methods together (hybrid).
+
+Q. A solid modeller checks a hexagonal prism without holes with Euler's formula. It has 8 faces and 12 vertices. How many edges must it have?
+* 18
+- 20
+- 16
+- 24
+> **Formula:** F − E + V = 2, for simple solids without holes.
+> **Given:** F = 8 (6 sides and 2 end faces), V = 12 (6 corners at each end).
+> **Step 1:** E = F + V − 2 = 8 + 12 − 2 = **18**.
+> **Check:** 6 edges at the top, 6 at the bottom and 6 upright edges make 18.
+> **Use:** B-rep programs use this rule to find out if a body is closed and complete.
+> **Another example:** a cube has 6 faces, 8 vertices and 12 edges: 6 − 12 + 8 = 2.
+= 8 + 12 - 2 == 6 + 6 + 6 == 18
+
+Q. With which modelling operation is a stepped V-belt pulley made most directly from a single sketch?
+* Rotational sweep of half the section about the axis
+- Linear sweep of the front view along the shaft axis
+- Union of a number of spheres of different diameters
+- Linear sweep of half the section in the axial direction
+> **Why:** a pulley has the same section in every plane through its axis. Half of this section, turned by 360° about the axis, gives the whole body (command "revolve").
+> **Linear sweep (extrude):** a flat profile is moved along a straight line. This gives parts with the same section everywhere, such as plates and rails, but not V-grooves around the rim.
+> **General sweep:** the profile moves along a curve, for example for a pipe bend or a spring.
+> **Remember:** turned parts: revolve. Plates and prisms: extrude.
+
+Q. What is typical of feature-based modelling?
+* The part is built from holes, slots, ribs and pockets with a technical meaning
+- The part is described by the coordinates of its corner points and edges only
+- The part is stored as a photograph with the main dimensions written on it
+- The part is made from free-form surfaces that have no thickness and no mass
+> **Feature:** a shape with a meaning for design or manufacture. A "through hole" knows its diameter, and it goes on to the other side even if the plate becomes thicker.
+> **Benefit:** the designer works with known technical terms, and process planning can read the features directly: a hole needs drilling, a slot needs milling.
+> **History tree:** the features are listed in the order in which they were made and can be changed later.
+> **Others:** corner points and edges alone are a wireframe model. Surfaces without thickness are a surface model.
+
+Q. In a parametric CAD model the hole distance is set as "half of the plate length". The plate length is changed from 120 mm to 150 mm. What happens?
+* The hole distance becomes 75 mm by itself
+- The hole distance stays at 60 mm as drawn
+- The model is deleted and must be drawn again
+- The plate length goes back to 120 mm by itself
+> **Idea:** in parametric modelling the dimensions drive the geometry. Sizes may be linked by formulas and by conditions such as parallel, tangent or concentric.
+> **Step 1:** old distance = 120 ÷ 2 = 60 mm.
+> **Step 2:** new distance = 150 ÷ 2 = **75 mm**, and the model is rebuilt at once.
+> **Benefit:** a whole family of parts (for example bolts of many sizes) comes from one model and a table of values.
+> **Also changed:** drawings and assemblies linked to the model are updated too.
+= 150 / 2 == 75
+
+Q. In the finite element method, what is the first thing done with the part after its geometry is ready?
+* It is divided into small elements joined at nodes
+- It is divided into layers of the same thickness
+- It is loaded in a testing machine until it breaks
+- It is replaced by a single spring of equal mass
+> **Basic idea:** a complicated body is divided into many small simple pieces (elements) that are connected at points (nodes). This step is called discretisation or meshing.
+> **Next steps:** material, supports and loads are entered, the stiffness equations of all elements are put together and solved for the displacements of the nodes. Strains and stresses follow from them.
+> **Accuracy:** a finer mesh usually gives a better result but needs more time. So the mesh is made fine only where the stress changes quickly, for example at holes and fillets.
+> **Others:** layers of the same thickness belong to 3D printing (slicing).
+
+Q. A bar element in a finite element model has the area 200 mm², the length 400 mm and the modulus of elasticity 200 GPa. What is its axial stiffness?
+* 100 kN/mm
+- 400 kN/mm
+- 10 kN/mm
+- 16 kN/mm
+> **Given:** A = 200 mm², L = 400 mm, E = 200 GPa = 200,000 N/mm².
+> **Formula:** $k = \frac{A E}{L}$
+> **Step 1:** A × E = 200 × 200,000 = 40,000,000 N.
+> **Step 2:** 40,000,000 ÷ 400 = 100,000 N/mm = **100 kN/mm**.
+> **Meaning:** a force of 100 kN makes this bar 1 mm longer.
+> **Use:** the stiffness matrix of a bar element contains this value with plus and minus signs. The matrices of all elements are added to the global matrix, and [K]{u} = {F} is solved.
+= near(200 * 200000 / 400 / 1000, 100)
+
+Q. In a finite element program, which work belongs to the post-processor?
+* Showing stress plots and the deformed shape
+- Entering the loads and supports of the part
+- Dividing the geometry into finite elements
+- Solving the equations for the displacements
+> **Three parts of the program:** pre-processor, solver and post-processor.
+> **Pre-processor:** geometry, material, mesh, supports and loads are entered here.
+> **Solver:** the stiffness matrix is built and the equations are solved for the unknown displacements.
+> **Post-processor:** the large number of results is shown as coloured stress plots, deformed shapes, graphs and tables, so that the engineer can judge them.
+> **Do not confuse:** in CAM the word post-processor means a program that changes tool path data into the code of a certain CNC machine.

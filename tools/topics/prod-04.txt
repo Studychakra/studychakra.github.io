@@ -1,0 +1,427 @@
+## Heat treatment of steel
+
+Q. A steel with 0.15% C is too soft and sticky for clean machining. Which treatment is usually chosen before machining?
+* Normalising
+- Full annealing
+- Spheroidising
+- Process annealing
+> **Right answer:** cooling in air gives finer pearlite and a slightly higher hardness than cooling in the furnace. So the chips of a low-carbon steel break better, the surface becomes cleaner, and no furnace time is needed for cooling.
+> **Full annealing and spheroidising** would make this steel even softer. The metal would stick to the tool edge (built-up edge).
+> **Process annealing** only softens cold-worked low-carbon steel between two forming steps.
+> **Rule:** low-carbon steel is machined best after normalising, medium-carbon steel after full annealing and high-carbon steel after spheroidising. The best hardness for machining is about 160 to 220 BHN.
+
+Q. A steel with 1.1% C shall be annealed. Why is it not cooled slowly from above the Acm line?
+* A brittle network of cementite would form at the grain boundaries
+- A soft network of ferrite would form at the grain boundaries
+- The steel would change into hard martensite in the whole section
+- The steel would begin to melt along the boundaries of the grains
+> **Right answer:** above Acm all the cementite is dissolved. On slow cooling it separates again at the boundaries of the austenite grains and surrounds them like a shell. Cracks run easily along this shell.
+> **Right way:** heat only to about 30 to 50 °C above A₁. Then a part of the cementite stays undissolved as small particles and no network forms.
+> **Steels below 0.8% C** are heated to 30 to 50 °C above A₃, because all the ferrite must be dissolved.
+> **Ferrite network:** occurs only in steels below the eutectoid composition. **Martensite:** needs quenching and not slow cooling.
+
+Q. Steel sheet with 0.1% C has become hard in cold rolling. It is softened for further rolling by heating to about 600 to 650 °C, below A₁. This treatment is called
+* process annealing
+- full annealing
+- normalising
+- spheroidising
+> **Right answer:** in process annealing the cold-worked ferrite recrystallises. New grains without strain form, and the sheet can be rolled or drawn again. No austenite forms, because the temperature stays below A₁ (727 °C).
+> **Full annealing:** heating above A₃ and slow cooling in the furnace. It costs more time and fuel and gives more scale.
+> **Normalising:** heating above A₃ and cooling in air.
+> **Spheroidising:** long heating near A₁ to turn the cementite of high-carbon steel into small balls.
+> **Use:** between the steps of wire drawing and deep drawing. In a protective gas it is called bright annealing.
+
+Q. Why is a high-carbon tool steel spheroidised before it is machined?
+* The cementite becomes small balls in soft ferrite
+- The cementite becomes a closed network in hard ferrite
+- The ferrite becomes martensite with fine hard needles
+- The pearlite becomes finer and its layers more numerous
+> **Right answer:** long heating close to A₁ lets the cementite plates draw together into round particles. The base is then soft, continuous ferrite, so the tool pushes the little balls aside and does not have to cut through hard plates.
+> **Result:** the lowest hardness and the best machinability that a high-carbon steel can have.
+> **Driving force:** balls have less surface than plates of the same volume, so the energy falls.
+> **Others:** a cementite network, martensite and fine pearlite would all make the steel harder to machine.
+> **Example:** ball bearing steel with 1% C and 1.5% Cr is machined in this state and hardened later.
+
+Q. What does a TTT diagram show?
+* The transformation of austenite at constant temperature with time
+- The transformation of austenite while it cools at a constant rate
+- The equilibrium between austenite and ferrite at every composition
+- The loss of hardness of martensite at every tempering temperature
+> **Right answer:** TTT means time, temperature, transformation. Small samples are quenched from austenite into baths of different temperatures and held there. The start and the end of the change are noted, with the time on a logarithmic scale.
+> **Shape:** the curves look like an S or a C. Their nose, at about 550 °C, is the place of the fastest change.
+> **Cooling at a constant rate:** this is shown by the CCT diagram (continuous cooling transformation). It fits practice better.
+> **Equilibrium for all compositions:** the iron–carbon diagram. A TTT diagram holds for one steel only.
+> **Other name:** isothermal transformation diagram or Bain's curve.
+
+Q. The critical cooling rate of a steel is the
+* slowest cooling rate that gives only martensite
+- fastest cooling rate that gives only martensite
+- slowest cooling rate that gives only pearlite
+- cooling rate at which the steel begins to crack
+> **Right answer:** the cooling curve must just pass the nose of the transformation curve without touching it. Then no pearlite forms, and the austenite changes into martensite below Ms.
+> **Any faster cooling** also gives martensite, but with more stress and danger of cracks. Any slower cooling gives at least some pearlite or bainite.
+> **Low critical rate** means high hardenability: oil or even air is fast enough.
+> **What lowers it:** more carbon up to the eutectoid content, alloying elements (Mn, Cr, Mo, Ni) and coarser austenite grains.
+> **Plain low-carbon steel** has such a high critical rate that it cannot be hardened in practice.
+
+Q. In the diagram of a steel, the nose lies at 550 °C and 0.8 s. The steel starts to cool from 727 °C at time zero. Estimate the cooling rate that just misses the nose.
+* About 221 °C/s
+- About 177 °C/s
+- About 142 °C/s
+- About 688 °C/s
+> **Given:** temperature at the start 727 °C, temperature of the nose 550 °C, time of the nose 0.8 s.
+> **Formula:** $v = \frac{T_1 - T_{nose}}{t_{nose}}$
+> **Step 1:** 727 − 550 = 177 °C.
+> **Step 2:** 177 ÷ 0.8 = **about 221 °C/s**.
+> **Typical mistakes:** 142 comes from multiplying by 0.8, and 688 from dividing 550 by 0.8.
+> **Meaning:** this is a simple estimate of the critical cooling rate. The thick centre of a part may cool much more slowly than that, so only the surface gets martensite.
+> **Alloy steels:** the nose lies at 10 s or more, so the rate falls below 20 °C/s and oil is enough.
+= near((727 - 550) / 0.8, 221)
+
+Q. Most alloying elements move the nose of the TTT curve to longer times. Which element moves it to shorter times and so reduces hardenability?
+* Cobalt
+- Chromium
+- Molybdenum
+- Manganese
+> **Right answer:** cobalt makes the change of austenite into pearlite faster, so the steel must be cooled faster to get martensite. It is the well-known exception.
+> **Chromium, molybdenum, manganese** and also nickel slow down the movement of carbon and of the boundaries. The nose moves to the right, and a slower quench is enough.
+> **Why cobalt is still used:** it keeps high speed steel hard at red heat (red hardness).
+> **Boron:** only about 0.002% of it raises the hardenability of low-carbon steel strongly.
+> **Carbide formers** such as Cr, Mo and V also give the curve a second nose, one for pearlite and one for bainite.
+
+Q. What is martensite in a hardened steel?
+* A supersaturated solution of carbon in a tetragonal iron lattice
+- A layered mixture of ferrite and cementite with fine plates
+- A compound of iron and carbon with 6.67% carbon in total
+- A solid solution of carbon in the face-centred cubic iron
+> **Right answer:** the quench is too fast for the carbon atoms to leave. They stay in the lattice and stretch it in one direction, so the cube becomes a body-centred tetragonal (BCT) cell.
+> **Why it is hard:** the strong distortion and the many dislocations or twins hardly allow any slip. So it is also brittle and must be tempered.
+> **Layered mixture:** pearlite. **Compound with 6.67% C:** cementite. **Solution in FCC iron:** austenite.
+> **How it forms:** the lattice flips over by shear with almost the speed of sound, without diffusion. So martensite has the same carbon content as the austenite from which it came.
+
+Q. On what does the hardness of martensite mainly depend?
+* On the carbon content of the steel
+- On the nickel content of the steel
+- On the size of the quenching tank
+- On the holding time below Mf
+> **Right answer:** carbon distorts the lattice. With 0.2% C martensite reaches about 45 HRC, with 0.4% C about 57 HRC and with 0.6% C and more about 65 HRC. Above that the curve is nearly flat.
+> **Alloying elements** such as nickel, chromium and molybdenum hardly change the highest hardness. They increase the depth to which the steel hardens.
+> **Time below Mf:** the change is complete there, so time adds nothing.
+> **So:** mild steel with 0.1% C cannot be made really hard by quenching, and it must first be carburised.
+> **Remember:** carbon decides how hard, alloying elements decide how deep.
+
+Q. The start of martensite is estimated with Ms (°C) = 539 − 423 C − 30.4 Mn − 12.1 Cr (contents in %). What is Ms for 0.4% C, 0.7% Mn and 1.0% Cr?
+* About 336 °C
+- About 370 °C
+- About 297 °C
+- About 203 °C
+> **Given:** C = 0.4%, Mn = 0.7%, Cr = 1.0%.
+> **Formula:** Ms = 539 − 423 C − 30.4 Mn − 12.1 Cr
+> **Step 1:** 423 × 0.4 = 169.2.
+> **Step 2:** 30.4 × 0.7 = 21.3.
+> **Step 3:** 12.1 × 1.0 = 12.1.
+> **Step 4:** 539 − 169.2 − 21.3 − 12.1 = **336 °C**.
+> **Typical mistake:** 370 °C counts only the carbon.
+> **Meaning:** carbon has by far the strongest effect. Nearly all alloying elements lower Ms (cobalt and aluminium are the exceptions). With about 0.6% C and more, Mf falls below room temperature.
+= near(539 - 423 * 0.4 - 30.4 * 0.7 - 12.1 * 1.0, 336.4)
+
+Q. A hardened gauge of high-carbon steel is cooled to −80 °C soon after quenching. What is the purpose?
+* To change the retained austenite into martensite
+- To change the martensite back into soft pearlite
+- To remove the carbon from the surface of the gauge
+- To make the grains of the gauge larger and softer
+> **Right answer:** in high-carbon steels the end of the martensite change (Mf) lies below room temperature. So some soft austenite remains after quenching. Cooling to −80 °C or lower lets the change go on.
+> **Why gauges:** retained austenite would change slowly during use. Martensite needs more room, so the gauge would grow by some micrometres and lose its accuracy.
+> **Also used for:** ball bearings, carburised gears and high speed steel.
+> **Order of work:** quench, sub-zero treatment without delay, then temper, because the new martensite is brittle.
+> **Cooling agents:** dry ice (about −78 °C) or liquid nitrogen (−196 °C).
+
+Q. A steel is quenched to a temperature between Ms and Mf and held there. How does the amount of martensite change during the holding?
+* It stays nearly the same as long as the temperature is constant
+- It rises steadily until the whole steel has become martensite
+- It falls steadily until the whole steel has become austenite
+- It changes into pearlite after a few seconds at this temperature
+> **Right answer:** martensite forms without diffusion. Its amount depends on how far the steel is cooled below Ms and not on time. Such a change is called athermal.
+> **To get more martensite** the temperature must fall further. At Mf the change is practically complete.
+> **Comparison:** pearlite and bainite form by diffusion. Their amount grows with time at a constant temperature.
+> **In the TTT diagram** this is shown by horizontal lines for Ms and Mf, while pearlite and bainite have curved lines.
+> **Side remark:** the austenite that remains may change slowly into bainite, but not into new martensite.
+
+Q. Bainite consists of
+* ferrite with very fine particles of cementite, not in layers
+- ferrite and cementite in alternate layers of equal thickness
+- carbon held by force in a body-centred tetragonal iron lattice
+- austenite and cementite in a fine mixture from the liquid state
+> **Right answer:** bainite forms below the nose of the TTT curve, between about 550 °C and Ms. The carbon moves only a short way, so the cementite separates as tiny particles and not as plates.
+> **Upper bainite** (near 400 to 550 °C) looks like feathers. **Lower bainite** (near 250 to 400 °C) looks like needles and is the tougher one.
+> **Layers of ferrite and cementite:** pearlite. **Carbon held by force:** martensite. **Austenite and cementite from the liquid:** ledeburite.
+> **Properties:** bainite is harder than pearlite and tougher than martensite tempered to the same hardness.
+
+Q. Which order of the structures of a eutectoid steel goes from the softest to the hardest?
+* Coarse pearlite, fine pearlite, bainite, martensite
+- Fine pearlite, coarse pearlite, martensite, bainite
+- Coarse pearlite, bainite, fine pearlite, martensite
+- Martensite, bainite, fine pearlite, coarse pearlite
+> **Rule:** the lower the temperature at which austenite changes, the finer and harder is the product.
+> **Coarse pearlite:** forms just below 727 °C, about 15 HRC or less. **Fine pearlite:** forms near the nose, about 30 to 40 HRC.
+> **Bainite:** forms between the nose and Ms, about 40 to 55 HRC.
+> **Martensite:** forms below Ms, about 65 HRC.
+> **Reason:** fine plates and particles have more boundaries, and these stop the dislocations. In martensite the trapped carbon adds its strong distortion.
+> **Opposite direction:** ductility falls in the same order as hardness rises.
+
+Q. Which of these still quenching media cools a steel fastest in the range of 650 to 550 °C?
+* Brine (10% salt in water)
+- Plain water at 20 °C
+- Mineral oil at 50 °C
+- Plain water at 80 °C
+> **Right answer:** the salt crystals burst on the hot surface and break the film of steam. So the liquid touches the steel earlier and more evenly than in plain water.
+> **Order of severity:** brine, cold water, oil, air, and the furnace is the slowest. The Grossmann number H of still water is taken as 1, still brine has about 2 and still oil about 0.3.
+> **Warm water** is much worse than cold water, because the steam film lasts longer.
+> **Choice:** use the mildest medium that still gives the hardness. Brine and water for plain carbon steels, oil for alloy steels, air for some tool steels.
+> **Drawback of brine:** it causes rust.
+
+Q. A hot part is moved up and down in the quenching water. What is the main reason?
+* The movement breaks the film of steam around the part
+- The movement lowers the boiling point of the water
+- The movement raises the carbon content of the surface
+- The movement keeps the part above the temperature Ms
+> **Right answer:** in the first stage of quenching a film of steam covers the hot metal. Steam conducts heat badly, so the cooling is slow. Movement tears the film off.
+> **Three stages:** 1. steam film (slow), 2. boiling with many bubbles (the fastest), 3. cooling by the liquid alone, below the boiling point (slow again).
+> **Further effect:** the cooling becomes more even. Places where bubbles stick stay soft. These are called soft spots.
+> **Other ways to shorten the first stage:** salt in the water, a spray or a strong flow.
+> **Warning:** faster cooling also means more distortion, so alloy steels are quenched in oil.
+
+Q. At about which temperature are hardened coil springs of carbon steel usually tempered?
+* 400 to 450 °C
+- 100 to 150 °C
+- 700 to 750 °C
+- 850 to 900 °C
+> **Right answer:** tempering near 400 to 450 °C gives the highest elastic limit together with enough toughness. This is what a spring needs.
+> **Low tempering, about 150 to 250 °C:** keeps nearly the full hardness. For cutting tools, gauges, ball bearings and carburised parts.
+> **High tempering, about 500 to 650 °C:** gives the best toughness with good strength. For shafts, connecting rods and bolts. Hardening with high tempering is also called toughening.
+> **700 °C and more:** the steel would become quite soft, and above 727 °C austenite forms again. That is no tempering any more.
+> **Remember:** a higher tempering temperature gives less hardness and more toughness.
+
+Q. Nickel–chromium steels can become brittle when they are tempered near 550 °C. How can this be avoided?
+* By cooling them quickly from the tempering temperature
+- By cooling them very slowly from the tempering temperature
+- By holding them for a very long time near 500 °C
+- By raising their content of phosphorus and antimony
+> **Right answer:** temper brittleness appears when such steels are held in the range of about 375 to 575 °C or cooled slowly through it. Fast cooling in oil or water leaves no time for it.
+> **Cause:** impurities such as phosphorus, antimony, tin and arsenic gather at the old austenite grain boundaries. So the steel breaks along them. More of these impurities makes it worse.
+> **Second remedy:** about 0.25 to 0.5% molybdenum in the steel.
+> **How it is noticed:** hardness and tensile strength stay the same, but the impact energy falls. So only the impact test shows it.
+
+Q. A bright hardened tool is tempered by watching the colour of its oxide film. Which colour shows the lowest temperature?
+* Pale straw
+- Purple
+- Brown
+- Dark blue
+> **Right answer:** pale straw appears first, at about 220 to 230 °C. The oxide film is still very thin. Tools that must stay very hard, such as scrapers and lathe tools, are stopped here.
+> **Order with rising temperature:** pale straw (about 220 to 230 °C), brown (about 255 °C), purple (about 275 °C), dark blue (about 300 °C).
+> **Use:** brown for drills and taps, purple for punches and axes, blue for springs and screwdrivers.
+> **Why colours appear:** the oxide film grows with temperature, and light waves reflected from its two faces interfere.
+> **Limit:** the colours hold for plain carbon steel and short heating.
+
+Q. In martempering a steel is quenched into a bath just above Ms and held there for a short time. Until when is it held?
+* Until surface and core have the same temperature
+- Until all the austenite has changed into bainite
+- Until all the austenite has changed into pearlite
+- Until the surface layer has taken up enough carbon
+> **Right answer:** the part waits just above Ms until its temperature is even. Then it is cooled in air through the martensite range. Surface and core change almost at the same time, so there is little stress, distortion and danger of cracks.
+> **Afterwards** it is tempered as usual, because the product is martensite.
+> **Holding too long** would give bainite. That is another process, austempering, which needs no tempering.
+> **Pearlite** would form only at a higher temperature, near 550 to 700 °C.
+> **Name:** marquenching is a better name, because the process is a way of quenching and not of tempering.
+
+Q. Which part is best suited for austempering?
+* A spring clip of 2 mm carbon steel strip
+- A forged shaft of 80 mm diameter in mild steel
+- A roll of 300 mm diameter in plain carbon steel
+- A thick bed plate of grey iron with 100 mm walls
+> **Right answer:** in austempering the whole section must cool past the nose of the TTT curve in a salt bath of about 250 to 400 °C. A salt bath cools more slowly than water, so plain carbon steel works only in thin sections, up to about 5 or 6 mm.
+> **Product:** bainite, which is hard and tough at the same time, with very little distortion and no quenching cracks.
+> **Thick parts:** the core would cool too slowly and change into pearlite.
+> **Mild steel:** its nose lies at such short times that it cannot be passed.
+> **Other products:** lock washers, clips, chain links, lawn mower blades.
+
+Q. What is patenting of steel wire?
+* Cooling from austenite in a lead bath near 500 °C to get fine pearlite
+- Cooling from austenite in iced water to get a hard martensite
+- Heating below A₁ for many hours to get round cementite particles
+- Heating in ammonia gas near 500 °C to get a hard nitride surface
+> **Right answer:** wire with about 0.4 to 1% C is heated to austenite and passed through molten lead (or a salt bath) at about 450 to 550 °C. The austenite changes there into very fine pearlite.
+> **Why:** fine pearlite can be drawn cold with very large reductions. The wire gets a tensile strength of 2,000 MPa and more.
+> **Use:** wire ropes, piano wire, springs, spokes, tyre cord.
+> **Martensite** would be too brittle for drawing. **Round cementite** is made by spheroidising. **A nitride surface** is made by nitriding.
+> **Remember:** patenting is always connected with wire.
+
+Q. What does the hardenability of a steel mean?
+* The depth to which it can be hardened by quenching
+- The highest hardness that its surface can reach
+- The wear resistance of its surface after grinding
+- The temperature at which it loses its hardness
+> **Right answer:** a steel with high hardenability gets martensite deep inside, even in a thick section or with a mild quench.
+> **Highest hardness** is a different property. It depends on the carbon content only.
+> **Example:** a plain steel with 0.8% C becomes very hard at the surface but only a few millimetres deep. An alloy steel with 0.4% C, Ni, Cr and Mo is a little less hard but hardens through a thick bar.
+> **Raised by:** Mn, Cr, Mo, Ni, B, carbon and coarse austenite grains. **Lowered by:** cobalt and fine grains.
+> **Keeping hardness when hot** is called red hardness or hot hardness.
+
+Q. How is the specimen cooled in the Jominy test?
+* By a jet of water against one end only
+- By dipping it completely into cold oil
+- By a jet of water around its middle
+- By still air on all sides in a closed box
+> **Right answer:** a round bar of 25 mm diameter and 100 mm length is heated to austenite. It is hung up, and water is sprayed against its lower end. So each point along the bar has another cooling rate.
+> **Measurement:** two flats are ground on the bar, and the hardness (HRC) is measured step by step from the quenched end.
+> **Result:** the curve falls quickly for a steel with low hardenability and stays high for one with high hardenability.
+> **Advantage:** one single specimen gives the effect of many cooling rates.
+> **Use:** the hardness inside a real shaft can be predicted from this curve.
+
+Q. Why is carburising done at about 900 to 950 °C?
+* Austenite dissolves far more carbon than ferrite does
+- Ferrite dissolves far more carbon than austenite does
+- Cementite melts and flows over the surface of the steel
+- Martensite forms and presses the carbon into the surface
+> **Right answer:** at this temperature the steel is austenite, which can dissolve more than 1% C. Ferrite can hold only about 0.02%, so below A₁ almost no carbon would enter. Diffusion is also fast at this high temperature.
+> **Steel:** low-carbon steel with about 0.1 to 0.25% C. The surface reaches about 0.8 to 1.0% C.
+> **After it:** quenching and low tempering. The surface becomes hard martensite, and the core stays tough.
+> **Kinds:** pack carburising (charcoal with barium carbonate), gas carburising (methane, propane) and liquid carburising (salt bath).
+> **Limit:** at still higher temperatures the grains grow too large.
+
+Q. Carburising for 2 hours gives a case depth of 0.5 mm. The depth grows with the square root of time. How long does 1.0 mm take at the same temperature?
+* 8 hours
+- 4 hours
+- 6 hours
+- 2.8 hours
+> **Given:** depth 0.5 mm after 2 h, wanted depth 1.0 mm, same temperature.
+> **Formula:** $x = k \sqrt{t}$, so $\frac{t_2}{t_1} = \left(\frac{x_2}{x_1}\right)^2$
+> **Step 1:** 1.0 ÷ 0.5 = 2.
+> **Step 2:** 2² = 4.
+> **Step 3:** 4 × 2 h = **8 hours**.
+> **Typical mistake:** 4 hours would be right only if the depth grew in a straight line with time.
+> **Reason:** the deeper the carbon has gone, the longer is the way for the next atoms, so the process becomes slower.
+> **In practice:** very deep cases are costly, so most case depths lie between 0.5 and 2 mm.
+= near(2 * (1.0 / 0.5) ** 2, 8)
+
+Q. What is the difference between cyaniding and carbonitriding?
+* Cyaniding uses a molten salt bath, carbonitriding uses a gas
+- Cyaniding adds only carbon, carbonitriding adds only nitrogen
+- Cyaniding needs no quenching, carbonitriding needs quenching
+- Cyaniding works at 500 °C, carbonitriding works at 1,150 °C
+> **Right answer:** both processes bring carbon and nitrogen into the surface together. Cyaniding uses molten sodium cyanide (NaCN) at about 800 to 870 °C. Carbonitriding uses a carburising gas mixed with ammonia.
+> **After both:** the parts are quenched, because the hard case is mainly martensite.
+> **Case depth:** thin in both, mostly less than about 0.75 mm.
+> **Advantage of cyaniding:** quick and cheap for many small parts such as screws and small gears.
+> **Danger:** cyanide salts are deadly poisons, so the gas process is preferred today.
+> **Nitrogen** lowers the critical cooling rate, so a milder quench is enough.
+
+Q. Steels for nitriding contain elements that form very hard nitrides. Which group is the right one?
+* Aluminium, chromium, molybdenum
+- Nickel, cobalt, copper
+- Sulphur, lead, phosphorus
+- Carbon, silicon, nickel
+> **Right answer:** aluminium, chromium, molybdenum and vanadium have a strong attraction for nitrogen. Their nitrides are very fine and hard, and the surface reaches about 900 to 1,100 HV.
+> **Typical steel:** "Nitralloy" with about 1% Al, 1 to 1.5% Cr and 0.2% Mo.
+> **Nickel, cobalt and copper** form no stable nitrides in steel. **Sulphur, lead and phosphorus** are used for free cutting steels.
+> **Plain carbon steel** is not suited: its iron nitrides are brittle and the layer flakes off.
+> **Advantage of nitriding:** low temperature, hence very little distortion. The part is hardened, tempered and finished before.
+> **Drawback:** the time is long, often 40 to 90 hours.
+
+Q. In induction hardening the heated depth is proportional to 1/√f. The frequency is raised from 10 kHz to 250 kHz. What happens to the depth?
+* It falls to one fifth
+- It falls to one twenty-fifth
+- It rises to five times
+- It falls to one half
+> **Given:** f₁ = 10 kHz, f₂ = 250 kHz, depth δ proportional to 1/√f.
+> **Formula:** $\frac{\delta_2}{\delta_1} = \sqrt{\frac{f_1}{f_2}}$
+> **Step 1:** 10 ÷ 250 = 0.04.
+> **Step 2:** √0.04 = 0.2, so the depth falls to **one fifth**.
+> **Reason:** a high-frequency current flows only in a thin layer near the surface. This is the skin effect.
+> **Use:** a high frequency for a thin hard layer on small parts, a low frequency (1 to 10 kHz) for a deep layer on large shafts.
+> **Typical mistake:** one twenty-fifth forgets the square root.
+= near(sqrt(10 / 250), 0.2)
+
+Q. Which steel is best suited for induction hardening without any change of its composition?
+* Plain steel with 0.45% C
+- Plain steel with 0.08% C
+- Plain steel with 0.15% C
+- Pure iron with 0.01% C
+> **Right answer:** induction and flame hardening only heat and quench the surface. No carbon is added, so the steel must already contain enough. About 0.35 to 0.55% C gives a surface of about 50 to 60 HRC.
+> **Low-carbon steels** (0.08 or 0.15% C) form hardly any hard martensite. They must be carburised first.
+> **Why not much more carbon:** above about 0.6% C the danger of cracks grows.
+> **Advantages:** it takes only seconds, little scale, little distortion, easy to automate.
+> **Typical parts:** crankshaft journals, axle shafts, gear teeth, machine slideways.
+> **Flame hardening** does the same with an oxy-acetylene flame. It suits large parts and single pieces.
+
+Q. What is the right order of the steps in the age hardening of duralumin?
+* Solution treatment, quenching, ageing
+- Quenching, ageing, solution treatment
+- Ageing, solution treatment, quenching
+- Solution treatment, ageing, quenching
+> **Step 1, solution treatment:** heating to about 500 °C until the copper is dissolved in the aluminium.
+> **Step 2, quenching in water:** the copper has no time to separate. A supersaturated solution forms, and it is still soft.
+> **Step 3, ageing:** at room temperature (natural, 4 to 5 days) or at about 150 to 200 °C (artificial, some hours) very fine zones and particles of CuAl₂ separate. They stop the dislocations, and the alloy becomes strong.
+> **Difference from steel:** steel is hardest directly after the quench, duralumin only after ageing.
+> **Too long or too hot** means overageing: the particles become coarse and the strength falls.
+
+Q. Duralumin rivets are often kept in a refrigerator after the solution treatment. Why?
+* The cold delays the ageing, so the rivets stay soft
+- The cold speeds up the ageing, so the rivets get hard
+- The cold shrinks the rivets, so they never expand again
+- The cold keeps water away, so the rivets cannot rust
+> **Right answer:** ageing needs the diffusion of copper atoms. At about −20 °C the diffusion is so slow that the rivets stay soft for days. They can then be closed easily without cracks.
+> **After riveting** they warm up, age at room temperature and reach their full strength inside the joint after 4 to 5 days.
+> **Without cooling** the rivets begin to harden within an hour or two. Then they crack when the head is formed, and the solution treatment must be repeated.
+> **Rust** is the oxide of iron, so aluminium alloys do not rust.
+> **Name:** they are known as ice-box rivets in aircraft work.
+
+Q. After heating in an open furnace, a tool has a soft skin although it was quenched correctly. What is the cause?
+* The surface has lost carbon to the furnace gases
+- The surface has taken up too much carbon from the gases
+- The surface has cooled faster than the core of the tool
+- The surface has changed completely into cementite
+> **Right answer:** oxygen, carbon dioxide and water vapour react with the carbon of the steel. This is called decarburisation. The skin has too little carbon to form hard martensite.
+> **Harm:** low wear resistance and a much lower fatigue strength, which is bad for springs and tools.
+> **How to avoid it:** protective gas, vacuum furnace, neutral salt bath, or packing in charcoal or cast iron chips. A machining allowance can be ground off later.
+> **Faster cooling of the surface** would make it harder and not softer.
+> **Other defects:** scale, cracks, distortion, soft spots from steam bubbles, and coarse grains from overheating.
+
+Q. A plate of 60 mm thickness is normalised. The shop rule is one hour of holding for every 25 mm of thickness. How long is it held at temperature?
+* 2.4 hours
+- 1.5 hours
+- 4.2 hours
+- 6.0 hours
+> **Given:** thickness 60 mm, rule 1 hour for 25 mm.
+> **Formula:** time = thickness ÷ 25.
+> **Step 1:** 60 ÷ 25 = **2.4 hours** (2 hours 24 minutes).
+> **Why holding is needed:** the core needs time to reach the furnace temperature, and the carbon must spread evenly in the new austenite.
+> **Too short:** the core keeps its old structure. **Too long:** the grains grow, and more scale and decarburisation form.
+> **Temperature:** about 40 to 60 °C above A₃, or above Acm for steels with much carbon. Then the plate cools in still air.
+= near(60 / 25, 2.4)
+
+Q. Tempering follows the parameter P = T (20 + log t) with T in kelvin and t in hours. Tempering at 600 °C for 1 hour shall be replaced by 10 hours. Which temperature gives the same hardness?
+* About 558 °C
+- About 571 °C
+- About 540 °C
+- About 644 °C
+> **Given:** T₁ = 600 + 273 = 873 K, t₁ = 1 h, t₂ = 10 h, the same P means the same hardness.
+> **Step 1:** P = 873 × (20 + log 1) = 873 × 20 = 17,460.
+> **Step 2:** for 10 h: 20 + log 10 = 21.
+> **Step 3:** T₂ = 17,460 ÷ 21 = 831 K.
+> **Step 4:** 831 − 273 = **about 558 °C**.
+> **Typical mistake:** 571 °C comes from 600 × 20 ÷ 21 with °C in place of kelvin.
+> **Meaning:** ten times the time replaces only about 40 °C. In tempering the temperature counts much more than the time.
+= near(873 * 20 / (20 + log10(10)) - 273, 558.4)
+
+Q. A welded steel frame is heated slowly to about 600 °C, held and cooled slowly. What changes in the steel?
+* The internal stresses fall, while the structure stays nearly the same
+- The whole structure changes to austenite and then to fine pearlite
+- The whole structure changes to martensite and is tempered later
+- The surface takes up carbon, while the core keeps its composition
+> **Right answer:** this is stress-relief annealing. At 600 °C the yield stress is low, so the locked-in stresses flow away by small plastic deformation and creep.
+> **No change of phase:** 600 °C is below A₁ (727 °C), so no austenite forms, and neither pearlite nor martensite can arise anew.
+> **Why slow cooling:** fast cooling would cause new stresses.
+> **Used for:** welded frames, pressure vessels, castings, and parts after heavy machining.
+> **Benefit:** less distortion during later machining and less danger of cracks.
+> **Carbon at the surface** is added by carburising, which needs more than 900 °C.

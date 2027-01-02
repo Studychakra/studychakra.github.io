@@ -1,0 +1,441 @@
+## Transportation, assignment and sequencing
+
+Q. When is a transportation problem said to be balanced?
+* When the total supply is equal to the total demand
+- When the number of plants is equal to the number of markets
+- When the cost of every route is the same for all plants
+- When every plant sends goods to every single market
+> **Rule:** balanced means Σ supply = Σ demand. Only the quantities at the edge of the table count, not the costs and not the number of rows.
+> **Why it matters:** the usual methods (north-west corner, least cost, Vogel, MODI) all need a balanced table, because every plant must be emptied and every market filled.
+> **If it is not balanced:** a dummy plant (row) or a dummy market (column) takes up the difference at zero cost.
+> **Do not mix up:** an equal number of rows and columns is the balance condition of the **assignment** problem. A transportation table may well be 3 × 5.
+
+Q. Three plants can send 70, 90 and 60 units. Three markets need 50, 80 and 55 units. What must be added to the table before it is solved?
+* A dummy market that takes 35 units at zero cost
+- A dummy plant that sends 35 units at zero cost
+- A dummy market that takes 90 units at zero cost
+- A dummy plant that sends 185 units at zero cost
+> **Given:** supplies 70, 90, 60 and demands 50, 80, 55.
+> **Step 1:** total supply = 70 + 90 + 60 = 220 units.
+> **Step 2:** total demand = 50 + 80 + 55 = 185 units.
+> **Step 3:** the supply is larger by 220 − 185 = 35 units. These units stay unsold in the plants.
+> **Answer:** a **dummy market (column) with a demand of 35 units** makes both totals 220. Its costs are zero, because nothing is really moved.
+> **Remember:** supply too large: dummy column. Demand too large: dummy row, and its units show which market goes short.
+= (70 + 90 + 60) - (50 + 80 + 55) == 35
+
+Q. Why are the cost entries of a dummy row or column normally taken as zero?
+* Because no goods are really made or moved on these routes
+- Because the goods on these routes are moved free by the seller
+- Because a zero cost makes the first solution free of degeneracy
+- Because the cost of these routes is paid by the other plants
+> **Reason:** the dummy plant or market exists only on paper. Units in a dummy column stay in the plant, and units in a dummy row are demand that is not met. Nothing travels, so nothing is paid.
+> **Exception:** if unsold stock costs storage money, or unmet demand costs a penalty, this cost is written in the dummy cells instead of zero.
+> **Wrong idea:** a dummy does not cure degeneracy. Degeneracy is about the number of filled cells, and it can occur with or without a dummy.
+> **Effect on the answer:** the dummy only makes the two totals equal. The cost found is still the cost of the real routes.
+
+Q. A transportation problem has m sources and n destinations. Its basic solution has m + n − 1 filled cells and not m + n. What is the reason?
+* One constraint follows from the others, as supply equals demand
+- One cell of the table is always kept empty for the dummy route
+- One unit is always lost in transport between source and market
+- One source is always left out when the first solution is made
+> **Count:** there are m supply equations and n demand equations, in all m + n.
+> **Why one less:** the sum of all supplies equals the sum of all demands. If m + n − 1 of the equations hold, the last one holds by itself. So only m + n − 1 equations are independent.
+> **Rule of linear programming:** the number of basic variables is equal to the number of independent constraints. Here the basic variables are the filled cells.
+> **Use:** always count the filled cells before the test for the optimum. With fewer than m + n − 1 of them, the values u and v cannot all be found.
+
+Q. When is a basic solution of a transportation problem called degenerate?
+* When fewer than m + n − 1 cells are filled
+- When more than m + n − 1 cells are filled
+- When the total supply is less than the demand
+- When two or more solutions have the same cost
+> **Definition:** degenerate means that the number of filled cells is smaller than m + n − 1, where m is the number of rows and n the number of columns.
+> **How it arises:** in the first solution it happens when a supply and a demand become zero at the same moment. In a later step it happens when two cells of the loop become empty together.
+> **Trouble:** some of the u and v values cannot be found, so the optimality test cannot be carried out.
+> **Others:** supply smaller than demand is an unbalanced problem. Two solutions of equal lowest cost are alternative optima.
+
+Q. A first solution of a problem with 4 plants and 5 warehouses fills only 7 cells. How many empty cells must be given a very small quantity ε before the test for the optimum?
+* 1 cell
+- 2 cells
+- 3 cells
+- 13 cells
+> **Given:** m = 4 rows, n = 5 columns, filled cells = 7.
+> **Step 1:** cells needed = m + n − 1 = 4 + 5 − 1 = 8.
+> **Step 2:** missing cells = 8 − 7 = 1, so ε is put in **1 cell**.
+> **Which cell:** an empty cell that forms no closed loop with the filled ones, best with a low cost.
+> **Meaning of ε:** it is so small that it does not change any supply, demand or cost. It is dropped at the end.
+> **Typical mistake:** taking m + n = 9 as the needed number, which gives 2 cells.
+= (4 + 5 - 1) - 7 == 1
+
+Q. Which statement about the north-west corner rule is right?
+* It does not look at the transport costs at all
+- It always begins with the cheapest cell of the table
+- It always gives the lowest possible transport cost
+- It uses the two lowest costs of each row and column
+> **Method:** fill the top left cell with the smaller of its supply and its demand. Then go one cell to the right if the demand is met, or one cell down if the supply is used up, until the bottom right cell is reached.
+> **Why the statement is right:** only supplies and demands are used. The costs are needed only at the end, to add up the total.
+> **Result:** it is quick and easy, but the first solution is often far from the optimum, so many improvement steps may follow.
+> **Others:** starting with the cheapest cell is the least cost method. The two lowest costs of each row and column are used in Vogel's method.
+
+Q. Plants S1 and S2 have 35 and 45 units. Markets D1, D2 and D3 need 20, 30 and 30 units. Costs per unit: S1 to D1 ₹6, D2 ₹3, D3 ₹8; S2 to D1 ₹4, D2 ₹7, D3 ₹5. What is the cost of the first solution by the least cost method?
+* ₹335
+- ₹330
+- ₹420
+- ₹365
+> **Method:** fill the cheapest cell that is still open, then the next cheapest, and so on.
+> **Step 1:** the cheapest is S1–D2 at ₹3: 30 units, cost 90. S1 has 5 units left.
+> **Step 2:** next is S2–D1 at ₹4: 20 units, cost 80. S2 has 25 units left.
+> **Step 3:** next is S2–D3 at ₹5: 25 units, cost 125. The last 5 units of D3 come from S1 at ₹8, cost 40.
+> **Answer:** 90 + 80 + 125 + 40 = **₹335**.
+> **Note:** the north-west corner rule gives ₹420 here. The true optimum is ₹330, so the least cost method is good but not always perfect.
+= 30 * 3 + 20 * 4 + 25 * 5 + 5 * 8 == 335
+
+Q. In Vogel's method, one row of the table has the costs ₹9, ₹4, ₹7 and ₹12. What is the penalty of this row?
+* ₹3
+- ₹8
+- ₹5
+- ₹4
+> **Definition:** the penalty of a row or column is the difference between its lowest and its second lowest cost.
+> **Step 1:** the lowest cost is ₹4 and the next one is ₹7.
+> **Step 2:** penalty = 7 − 4 = **₹3**.
+> **Meaning:** it is the extra price per unit if the cheapest cell of this row is missed and the next best one must be used.
+> **Typical mistakes:** highest minus lowest gives ₹8. The lowest cost itself (₹4) is not a penalty. The costs must be put in order of size first, because neighbours in the table are not always the two lowest.
+= 7 - min(9, 4, 7, 12) == 3
+
+Q. Costs per unit: plant P to X ₹3, to Y ₹4, to Z ₹9; plant Q to X ₹5, to Y ₹11, to Z ₹10. Which cell is filled first by Vogel's approximation method?
+* P to Y, cost ₹4
+- P to X, cost ₹3
+- Q to X, cost ₹5
+- P to Z, cost ₹9
+> **Step 1, rows:** P has 4 − 3 = 1. Q has 10 − 5 = 5.
+> **Step 2, columns:** X has 5 − 3 = 2. Y has 11 − 4 = 7. Z has 10 − 9 = 1.
+> **Step 3:** the largest penalty is 7, in column Y.
+> **Step 4:** in this column the cheapest cell is **P to Y at ₹4**, so it is filled first.
+> **Compare:** the least cost method would start with P to X at ₹3. Vogel's method sees that missing P–Y would cost ₹7 more per unit, so this cell is more urgent.
+= max(4 - 3, 10 - 5, 5 - 3, 11 - 4, 10 - 9) == 11 - 4
+
+Q. Plant A has 40 units and plant B has 30 units. Market X needs 25 units and market Y needs 45 units. Costs per unit: A to X ₹4, A to Y ₹6, B to X ₹3, B to Y ₹8. What is the lowest total cost?
+* ₹355
+- ₹430
+- ₹375
+- ₹400
+> **Set-up:** send x units from A to X. Then A to Y = 40 − x, B to X = 25 − x and B to Y = 5 + x.
+> **Cost:** 4x + 6(40 − x) + 3(25 − x) + 8(5 + x) = 355 + 3x.
+> **Step 1:** the cost rises with x, so the best choice is x = 0.
+> **Step 2:** A to Y 40 units = ₹240, B to X 25 units = ₹75, B to Y 5 units = ₹40.
+> **Answer:** 240 + 75 + 40 = **₹355**.
+> **Compare:** the north-west corner rule starts with 25 units on A to X and ends at ₹430. With only two plants and two markets there is a single unknown, so this short way always works.
+= min(4 * 0 + 6 * 40 + 3 * 25 + 8 * 5, 4 * 25 + 6 * 15 + 3 * 0 + 8 * 30) == 355
+
+Q. What are the stepping stone method and the MODI method used for?
+* To test a solution for the optimum and to improve it
+- To find the first basic solution of the cost table
+- To change an unbalanced table into a balanced one
+- To find the order of the jobs on two or more machines
+> **Two stages:** a transportation problem is solved in two stages. First a basic solution is made (north-west corner, least cost or Vogel). Then it is tested and improved.
+> **Stepping stone:** for every empty cell a closed loop is drawn and the change of the cost is found. This is slow for large tables.
+> **MODI (modified distribution):** it finds the value of every empty cell from the numbers u and v. Only one loop is drawn, for the cell with the best saving.
+> **Others:** a table is balanced with a dummy. The order of jobs on machines is found with Johnson's rule.
+
+Q. In the stepping stone method, the loop of the empty cell A–Y has the corners A–Y (₹5), A–X (₹9), B–X (₹4) and B–Y (₹6), in this order. What happens to the total cost for each unit that is moved into A–Y?
+* It falls by ₹6
+- It rises by ₹6
+- It falls by ₹4
+- It rises by ₹24
+> **Rule:** the signs around the loop are + and − in turn, beginning with + at the empty cell.
+> **Step 1:** + A–Y − A–X + B–X − B–Y.
+> **Step 2:** 5 − 9 + 4 − 6 = −6.
+> **Answer:** the net change is −₹6, so the cost **falls by ₹6 per unit** and the solution can be improved.
+> **Check of the idea:** each row and column gets one + and one −, so every supply and demand stays as it was.
+> **Remember:** in a problem of lowest cost, a negative value of an empty cell means that it should be filled.
+= 5 - 9 + 4 - 6 == -6
+
+Q. In a closed loop, the cells with a minus sign hold 15 and 20 units. The old cell with a plus sign holds 10 units. What is the largest quantity that can be moved into the empty cell?
+* 15 units
+- 10 units
+- 20 units
+- 35 units
+> **Rule:** the quantity is added at the plus cells and taken away at the minus cells. No cell may become negative.
+> **Step 1:** only the minus cells set a limit: 15 and 20 units.
+> **Step 2:** the smaller one is min(15, 20) = **15 units**.
+> **Result:** the new cell gets 15, the minus cells keep 0 and 5, the plus cell grows from 10 to 25. The cell with 0 leaves the solution, so the number of filled cells stays the same.
+> **Typical mistake:** taking 10, the smallest number of the whole loop. A plus cell only grows, so it sets no limit.
+> **Note:** if both minus cells held the same quantity, both would become empty and the new solution would be degenerate.
+= min(15, 20) == 15
+
+Q. In the MODI method the filled cells are (1, 1) with a cost of ₹5, (2, 1) with ₹9 and (2, 2) with ₹7. The empty cell (1, 2) has a cost of ₹6. Take u₁ = 0. What is the value c − (u + v) of the empty cell?
+* ₹3
+- −₹3
+- ₹6
+- ₹9
+> **Rule:** for every filled cell c = u + v.
+> **Step 1:** cell (1, 1): 5 = 0 + v₁, so v₁ = 5.
+> **Step 2:** cell (2, 1): 9 = u₂ + 5, so u₂ = 4.
+> **Step 3:** cell (2, 2): 7 = 4 + v₂, so v₂ = 3.
+> **Step 4:** empty cell (1, 2): 6 − (0 + 3) = **₹3**.
+> **Meaning:** using this cell would raise the cost by ₹3 per unit, so it stays empty. The loop gives the same: 6 − 5 + 9 − 7 = 3.
+= 6 - (0 + (7 - (9 - 5))) == 3
+
+Q. In a transportation problem of lowest cost, all empty cells have values c − (u + v) that are zero or positive, and exactly one of them is zero. What does this show?
+* The solution is optimal, and another optimal solution exists
+- The solution is optimal, and no other solution can equal it
+- The solution is not optimal and must be improved once more
+- The solution is degenerate and needs one more filled cell
+> **Test:** c − (u + v) is the change of the cost per unit moved into the empty cell. If no value is negative, no change can lower the cost, so the solution is optimal.
+> **The zero:** filling this cell changes the cost by 0 per unit. So another set of routes has the same lowest cost: an alternative optimum.
+> **If all values were positive:** the optimal solution would be the only one.
+> **If one value were negative:** the cost could still be lowered by filling that cell.
+> **Use:** an alternative optimum gives the manager freedom, for example when one route is closed for some days.
+
+Q. Which statement about the closed loop that is drawn to improve a transportation solution is NOT right?
+* It may move along a diagonal from one cell to another
+- It turns only at filled cells, apart from the empty cell
+- It has an even number of corners, at least four of them
+- It starts and ends at the empty cell that is being tested
+> **Rule of the loop:** it moves only along rows and columns, never along a diagonal. So the statement about the diagonal is wrong.
+> **Why:** a unit added in a row must be taken away in the same row, and the same holds for columns. Only horizontal and vertical steps keep all supplies and demands right.
+> **True facts:** the corners are filled cells, except the starting cell. The loop turns by 90° at each corner, so the number of corners is even: 4, 6, 8 and so on.
+> **Also true:** it may pass over cells without turning there. For each empty cell there is only one such loop.
+
+Q. Why can the assignment problem be seen as a special case of the transportation problem?
+* Every supply and every demand is equal to one unit
+- Every cost in the cost table is equal to one rupee
+- Every supply is larger than the demand of its column
+- Every cell of the table is filled in the best solution
+> **Assignment:** n workers get n jobs, one each. In the language of transport, each worker is a source with a supply of 1 and each job a destination with a demand of 1.
+> **Table:** it is square (n × n), and every quantity is either 0 or 1.
+> **Why not solve it as transport:** the solution has only n filled cells and not 2n − 1. So it is always degenerate, and the usual tests become clumsy. The Hungarian method is much quicker.
+> **Order of ideas:** assignment is a special case of transport, and transport is a special case of linear programming.
+
+Q. In how many different ways can 5 workers be given 5 jobs, one job to each worker?
+* 120 ways
+- 25 ways
+- 10 ways
+- 3,125 ways
+> **Formula:** number of ways = n!
+> **Step 1:** the first worker has 5 choices, the second 4, the third 3, the fourth 2 and the last one 1.
+> **Step 2:** 5 × 4 × 3 × 2 × 1 = **120 ways**.
+> **Why a method is needed:** n! grows very fast. For 10 workers there are already 3,628,800 ways, so trying all of them by hand is hopeless.
+> **Typical mistakes:** 5 × 5 = 25 is the number of cells. 5⁵ = 3,125 would allow one job to go to several workers.
+= 5 * 4 * 3 * 2 * 1 == 120
+
+Q. What is the first step of the Hungarian method for a square cost table?
+* Subtract the smallest cost of each row from all costs in that row
+- Subtract the largest cost of each row from all costs in that row
+- Divide all the costs of each row by the smallest cost of that row
+- Draw the smallest number of lines that covers all the large costs
+> **Step 1:** row reduction: the smallest cost of each row is taken from every cost of this row, so each row gets a zero.
+> **Step 2:** column reduction: the same is done for the columns.
+> **Step 3:** all zeros are covered with the smallest number of straight lines. If this number is n, the optimal assignment can be made on the zeros.
+> **Step 4:** if it is less than n, new zeros are made with the smallest uncovered number.
+> **Why it is allowed:** each row gives exactly one cost to the total. Taking a fixed amount from a whole row lowers every possible total by the same amount, so the best choice does not change.
+
+Q. In the Hungarian method for a 6 × 6 table, when can the optimal assignment be made?
+* When at least 6 lines are needed to cover all the zeros
+- When at least 6 zeros are found in the reduced table
+- When fewer than 6 lines are needed to cover all zeros
+- When every row and every column has exactly one zero
+> **Rule:** the optimum is reached when the smallest number of horizontal and vertical lines that covers all zeros is equal to n, here 6.
+> **Why:** then 6 zeros can be chosen so that no two of them are in the same row or column. Each worker gets a job at a reduced cost of zero, and nothing lower is possible.
+> **Trap:** counting zeros is not enough. Six zeros may all lie in two rows, and then two lines cover them.
+> **Exactly one zero in each row and column** is a lucky case, not a condition. Most tables have more zeros.
+> **If fewer lines are enough:** the table must be changed once more.
+
+Q. In the Hungarian method the zeros are covered by too few lines. The smallest uncovered number is 2. What is done next?
+* 2 is subtracted from uncovered numbers and added at line crossings
+- 2 is added to uncovered numbers and subtracted at line crossings
+- 2 is subtracted from all numbers of the table, covered or uncovered
+- 2 is subtracted from covered numbers and added to uncovered numbers
+> **Rule:** take the smallest uncovered number k. Subtract k from every uncovered number. Add k to every number where two lines cross. Leave the numbers under a single line as they are.
+> **Effect:** at least one new zero appears among the uncovered numbers, and no number becomes negative.
+> **Why it is allowed:** it is the same as subtracting k from each uncovered row and adding k to each covered column. Fixed amounts for whole rows and columns do not change the best assignment.
+> **Then:** the lines are drawn again, and the step is repeated until n lines are needed.
+
+Q. Three workers do three jobs, one each. Costs: P takes ₹7 for job X, ₹9 for Y, ₹12 for Z; Q takes ₹5, ₹8, ₹12; R takes ₹3, ₹8, ₹3. What is the lowest total cost?
+* ₹17
+- ₹15
+- ₹18
+- ₹24
+> **Step 1, rows:** subtract 7, 5 and 3. This leaves P: 0, 2, 5; Q: 0, 3, 7; R: 0, 5, 0.
+> **Step 2, columns:** the smallest numbers are 0, 2 and 0. This leaves P: 0, 0, 5; Q: 0, 1, 7; R: 0, 3, 0.
+> **Step 3:** Q has its only zero at X, so Q does X. P then takes Y and R takes Z.
+> **Step 4:** cost = 9 + 5 + 3 = **₹17**.
+> **Typical mistake:** adding the smallest cost of each row gives 7 + 5 + 3 = 15, but then P and Q would both do job X.
+> **Check:** the other five ways cost ₹18, ₹23, ₹24, ₹25 or ₹27.
+= min(7 + 8 + 3, 7 + 12 + 8, 9 + 5 + 3, 9 + 12 + 3, 12 + 5 + 8, 12 + 8 + 3) == 17
+
+Q. Three salesmen go to three towns, one each. The profits in thousand rupees are: A 20, 26, 22; B 18, 21, 25; C 24, 27, 23 for the towns 1, 2 and 3. What is the largest total profit?
+* ₹75,000
+- ₹78,000
+- ₹72,000
+- ₹67,000
+> **Method:** change the profits into losses. Subtract every number from the largest one, 27, and then solve for the lowest loss.
+> **Step 1, losses:** A: 7, 1, 5; B: 9, 6, 2; C: 3, 0, 4.
+> **Step 2, rows:** A: 6, 0, 4; B: 7, 4, 0; C: 3, 0, 4. **Columns:** subtract 3 in the first one: A: 3, 0, 4; B: 4, 4, 0; C: 0, 0, 4.
+> **Step 3:** A goes to town 2, B to town 3 and C to town 1.
+> **Step 4:** profit = 26 + 25 + 24 = 75, that is **₹75,000**.
+> **Trap:** the best number of each row gives 26 + 25 + 27 = 78, but A and C would then both go to town 2.
+= max(20 + 21 + 23, 20 + 25 + 27, 26 + 18 + 23, 26 + 25 + 24, 22 + 18 + 27, 22 + 21 + 24) == 75
+
+Q. Five jobs are waiting and only three machines are free. How is the table prepared for the Hungarian method?
+* Two dummy machines with zero costs are added
+- Two dummy jobs with zero costs are added
+- The two jobs with the highest cost are struck out
+- Two machines are written twice with double costs
+> **Need:** the Hungarian method works only with a square table, so 5 jobs need 5 machines.
+> **Step:** 5 − 3 = 2 dummy machines are added, with zero cost for every job. The table becomes 5 × 5.
+> **Meaning of the result:** the two jobs that fall on the dummy machines are not done now. They must wait.
+> **Others:** dummy jobs would be right for more machines than jobs. Then the machine with a dummy job stays idle.
+> **Why not strike out the dearest jobs:** it is not known beforehand which jobs should wait. The method finds this out, with the lowest total cost.
+= 5 - 3 == 2
+
+Q. A worker is not trained for a certain job. How is this prohibited cell treated in an assignment problem of lowest cost?
+* It is given a very high cost M
+- It is given a cost of zero
+- It is given the average cost of its row
+- It is given the lowest cost of its column
+> **Rule:** a prohibited cell gets a very large cost, written M or ∞. The method avoids it by itself, because any other choice is cheaper.
+> **During the steps:** M minus a small number is still M, so the cell never becomes a zero and is never chosen.
+> **Wrong choice:** a zero or a low cost would do the opposite and attract the assignment. Zero is the cost of dummy cells.
+> **In a problem of largest profit:** a prohibited cell gets a very large loss (−M).
+> **The same trick** is used in the transportation problem for a road that is closed.
+
+Q. How does the travelling salesman problem differ from the ordinary assignment problem?
+* The choices must form one single tour through all the cities
+- The salesman may visit each city as often as he likes to
+- The distances between the cities must all be equal in size
+- The table need not have as many rows as it has columns
+> **Common points:** both have a square table with one choice in each row and each column, and the lowest total is wanted.
+> **Extra condition:** the salesman starts in one city, visits every other city exactly once and comes back. Short closed circles such as A–B–A together with C–D–C are not allowed.
+> **Diagonal:** the cells from a city to itself get an infinite cost, so that they are never chosen.
+> **Way to solve:** first solve it as an assignment problem. If the answer is one complete tour, it is the optimum. If not, the small circles must be broken up, for example with branch and bound.
+> **Use on machines:** finding the order of products that gives the lowest total set-up cost.
+
+Q. Five jobs go first to machine 1 and then to machine 2. The times in hours are A: 5 and 2, B: 1 and 6, C: 9 and 7, D: 3 and 8, E: 10 and 4. Which order does Johnson's rule give?
+* B, D, C, E, A
+- B, A, D, E, C
+- A, E, C, D, B
+- D, C, B, E, A
+> **Rule:** look for the smallest time of all. If it is on machine 1, the job goes as early as possible. If it is on machine 2, the job goes as late as possible. Strike out the job and repeat.
+> **Step 1:** the smallest is 1 (B on machine 1): B is first.
+> **Step 2:** next 2 (A on machine 2): A is last.
+> **Step 3:** next 3 (D on machine 1): D is second. Next 4 (E on machine 2): E is fourth.
+> **Step 4:** C takes the place that is left. The order is **B, D, C, E, A**, with a total time of 30 hours.
+> **Typical mistake:** the reverse order, which puts jobs with a short time on machine 1 at the end. It takes 45 hours here.
+= 1 + 3 + 9 + 10 + max(5 + 2, 4 + 2) == 30
+
+Q. Jobs S, P, R and Q are done in this order, first on machine 1 and then on machine 2. The times in hours are S: 2 and 4, P: 4 and 7, R: 5 and 6, Q: 8 and 3. How long is machine 2 idle until the last job is finished?
+* 2 hours
+- 3 hours
+- 5 hours
+- 0 hours
+> **Step 1, machine 1:** S 0 to 2, P 2 to 6, R 6 to 11, Q 11 to 19.
+> **Step 2, machine 2:** S 2 to 6, P 6 to 13, R 13 to 19, Q 19 to 22.
+> **Step 3:** total time = 22 hours. Work on machine 2 = 4 + 7 + 6 + 3 = 20 hours.
+> **Answer:** idle time of machine 2 = 22 − 20 = **2 hours**. It is the wait for the first job.
+> **Machine 1:** it is idle for 22 − 19 = 3 hours at the end.
+> **Quick rule:** idle time = total time − sum of the working times of that machine.
+= 22 - (4 + 7 + 6 + 3) == 2 and max(max(max(2 + 4, 6) + 7, 11) + 6, 19) + 3 == 22
+
+Q. In Johnson's rule for two machines, the shortest of all remaining times is on machine 2. Where is this job placed?
+* In the last place that is still free
+- In the first place that is still free
+- In the middle of the whole order
+- In the place just after the longest job
+> **Rule:** shortest time on machine 1: the job goes to the front. Shortest time on machine 2: the job goes to the end.
+> **Reason at the front:** a job that is short on machine 1 passes quickly to machine 2, so machine 2 starts early.
+> **Reason at the end:** a job that is short on machine 2 keeps machine 2 busy for only a little time after machine 1 has finished, so the end comes soon.
+> **Aim:** the makespan, the time from the start of the first job to the end of the last one, becomes as small as possible.
+> **Tie:** if the shortest times of two jobs are equal, one on machine 1 and the other on machine 2, one job goes to the front and the other to the end.
+
+Q. Jobs pass through the machines M1, M2 and M3 in this order. When can Johnson's rule be used after changing the problem to two machines?
+* If the smallest time on M1 or M3 is at least the largest time on M2
+- If the smallest time on M2 is at least the largest time on M1 or M3
+- If the total time on M1 is exactly equal to the total time on M3
+- If the largest time on M1 or M3 is at most the smallest time on M2
+> **Condition:** min(M1) ≥ max(M2), or min(M3) ≥ max(M2). One of the two is enough. The middle machine must not be a bottleneck.
+> **Change to two machines:** machine G has the times M1 + M2, machine H has the times M2 + M3.
+> **Then:** Johnson's rule is applied to G and H as usual. The time of M2 is counted in both sums, but this is only for finding the order.
+> **Makespan:** it must be found with the three real machines, not with G and H.
+> **If the condition fails:** the order found this way need not be the best, and other methods such as branch and bound are needed.
+
+Q. Jobs A, B and C pass through machines M1, M2 and M3. The times in hours are A: 8, 3, 6; B: 7, 4, 9; C: 10, 2, 5. What is the shortest total time?
+* 32 hours
+- 38 hours
+- 33 hours
+- 25 hours
+> **Step 1, condition:** smallest time on M1 = 7, largest on M2 = 4. As 7 ≥ 4, the rule may be used.
+> **Step 2, two machines:** G = M1 + M2: A 11, B 11, C 12. H = M2 + M3: A 9, B 13, C 7.
+> **Step 3, order:** the smallest is C with 7 on H, so C is last. Then A with 9 on H goes before it. The order is B, A, C.
+> **Step 4, M1:** B 0 to 7, A 7 to 15, C 15 to 25. **M2:** B 7 to 11, A 15 to 18, C 25 to 27.
+> **Step 5, M3:** B 11 to 20, A 20 to 26, C 27 to 32. The total time is **32 hours**.
+> **Compare:** the order A, B, C needs 33 hours. 25 hours is only the work of M1.
+= max(max(7 + 4 + 9, 15 + 3) + 6, 25 + 2) + 5 == 32
+
+Q. Several jobs wait at one single machine, and the set-up times do not depend on the order. Which value is the same for every order of the jobs?
+* The total time until the last job is finished
+- The average time that the jobs spend in the shop
+- The number of jobs that are finished too late
+- The average number of jobs that are waiting
+> **Reason:** one machine must do all the jobs one after the other. Their sum is the same in any order, so the makespan of a single machine does not change.
+> **What does change:** the time at which each job is ready. With the short jobs first, most jobs leave early, so the mean flow time and the number of waiting jobs fall.
+> **Late jobs:** they depend on the order too, because each job has its own due date.
+> **Example:** jobs of 2 and 8 hours take 10 hours in any order. The mean flow time is (2 + 10) ÷ 2 = 6 hours or (8 + 10) ÷ 2 = 9 hours.
+> **With two machines** the makespan depends on the order, and there Johnson's rule helps.
+
+Q. Three jobs of 8, 2 and 5 hours reach one machine in this order. By how much does the mean flow time fall if the shortest job is done first (SPT) in place of first come, first served?
+* 3 hours
+- 8 hours
+- 9 hours
+- 5 hours
+> **Flow time:** the time from the start until the job is finished, with its waiting.
+> **Step 1, first come, first served:** the jobs end at 8, 10 and 15 hours. Mean = (8 + 10 + 15) ÷ 3 = 33 ÷ 3 = 11 hours.
+> **Step 2, SPT order 2, 5, 8:** the jobs end at 2, 7 and 15 hours. Mean = (2 + 7 + 15) ÷ 3 = 24 ÷ 3 = 8 hours.
+> **Step 3:** the fall is 11 − 8 = **3 hours**.
+> **Remember:** the last job ends at 15 hours in both cases. SPT lowers only the average, because short jobs do not wait behind long ones.
+= (8 + 10 + 15) / 3 - (2 + 7 + 15) / 3 == 3
+
+Q. What is a weak point of the SPT rule when new jobs keep coming in?
+* Long jobs may have to wait for a very long time
+- Short jobs have to wait behind all the long jobs
+- The average waiting time becomes the largest possible
+- The rule cannot be used without known due dates
+> **Rule:** SPT (shortest processing time) always takes the shortest job that is waiting.
+> **Strong point:** it gives the lowest mean flow time and the lowest average waiting time on one machine.
+> **Weak point:** a long job is pushed back again and again by new short jobs, and its customer waits. In practice such a job is given priority after a fixed waiting time.
+> **Others:** SPT needs only the processing times. Due dates are needed for EDD and for the critical ratio. Short jobs stuck behind long ones is the trouble of first come, first served.
+
+Q. Three jobs wait at one machine: K needs 5 days and is due on day 6, L needs 4 days and is due on day 12, M needs 6 days and is due on day 10. The EDD rule is used from day 0. How late is the job that is most behind its due date?
+* 3 days
+- 5 days
+- 1 day
+- 9 days
+> **Rule:** EDD (earliest due date) takes the jobs in the order of their due dates: K (6), M (10), L (12).
+> **Step 1:** K ends on day 5, one day early.
+> **Step 2:** M ends on day 5 + 6 = 11, due 10: 1 day late.
+> **Step 3:** L ends on day 11 + 4 = 15, due 12: 3 days late.
+> **Answer:** the largest lateness is **3 days**.
+> **Remember:** on one machine no other order gives a smaller largest lateness than EDD. In the order K, L, M, for example, M would be 5 days late.
+= max(5 - 6, 5 + 6 - 10, 5 + 6 + 4 - 12) == 3
+
+Q. Today is day 10. Job P is due on day 22 and needs 8 more days of work, Q is due on day 16 and needs 5, R is due on day 30 and needs 25, S is due on day 18 and needs 8. Which job comes first by the critical ratio rule?
+* Job R, with the ratio 0.8
+- Job Q, with the ratio 1.2
+- Job S, with the ratio 1.0
+- Job P, with the ratio 1.5
+> **Formula:** critical ratio = (due date − today) ÷ working days still needed.
+> **Step 1:** P: (22 − 10) ÷ 8 = 1.5. Q: (16 − 10) ÷ 5 = 1.2.
+> **Step 2:** R: (30 − 10) ÷ 25 = 0.8. S: (18 − 10) ÷ 8 = 1.0.
+> **Step 3:** the job with the smallest ratio is the most urgent: **job R**.
+> **Meaning:** below 1 the job is behind schedule, at 1 it is just on time, above 1 it has some time to spare.
+> **Compare:** the earliest due date rule would take Q first. The critical ratio sees that R has much more work left.
+= (30 - 10) / 25 == min((22 - 10) / 8, (16 - 10) / 5, (30 - 10) / 25, (18 - 10) / 8)
+
+Q. Which of these is NOT an assumption of Johnson's rule for n jobs on two machines?
+* The jobs with the earliest due date must be done first
+- Each machine can work on only one job at the same time
+- The processing times are known and do not depend on the order
+- All jobs are ready at the start and use the machines in the same order
+> **Aim of the rule:** it makes the makespan as short as possible. Due dates play no part in it, so the statement about them is not an assumption.
+> **Assumptions:** the times are known and fixed, all jobs are ready at time zero, each job goes first to machine 1 and then to machine 2, and a job that is started is finished without a break.
+> **Also assumed:** there is one machine of each kind, and there is room for parts that wait between the machines. The time to carry jobs between them is neglected.
+> **If due dates matter:** rules such as EDD or the critical ratio are used.

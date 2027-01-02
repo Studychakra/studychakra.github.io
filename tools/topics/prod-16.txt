@@ -1,0 +1,433 @@
+## Grinding, finishing, gear cutting, jigs and fixtures
+
+Q. Which common abrasive is the usual choice for grinding steels of high tensile strength?
+* Aluminium oxide
+- Silicon carbide
+- Quartz sand
+- Diamond
+> **Aluminium oxide:** it is a little softer than silicon carbide but tougher. Its grains bear the high force of strong steel and do not break up too early.
+> **Silicon carbide:** it is harder but more brittle, and it reacts with hot steel. It is used for cast iron, brass, aluminium, glass and cemented carbide.
+> **Diamond:** its carbon reacts with iron, and it is expensive. It is kept for carbide, glass, stone and ceramics.
+> **Quartz sand:** is too soft for modern grinding of steel.
+> **In the marking of a wheel:** A means aluminium oxide, C means silicon carbide.
+> **Remember:** A for materials with high tensile strength, C for materials with low tensile strength.
+
+Q. A grinding wheel carries the marking C 24 N 8 B. Which bond does it have?
+* Resinoid
+- Vitrified
+- Rubber
+- Shellac
+> **Reading the marking:** C: silicon carbide, 24: coarse grit, N: medium grade, 8: structure number, **B: resinoid bond** (from Bakelite).
+> **Other letters:** V vitrified, R rubber, E shellac (elastic), S silicate, M metal.
+> **Resinoid bond:** synthetic resin makes a strong, slightly elastic wheel. It can run at high speed and is used for rough cleaning of castings (snagging) and for cut-off wheels.
+> **Vitrified bond:** the most common bond, rigid and not affected by water or oil, but brittle.
+> **Remember:** the order is always abrasive, grit, grade, structure, bond.
+
+Q. What does a higher grit number of a grinding wheel mean?
+* Finer grains and a smoother surface
+- Coarser grains and faster metal removal
+- Harder bond and a longer wheel life
+- Wider spaces between the grains
+> **Meaning:** the number is the number of openings per inch of the sieve that sorts the grains. More openings per inch means smaller holes, and so smaller grains.
+> **Ranges:** 10 to 24 coarse, 30 to 60 medium, 80 to 180 fine, 220 to 600 very fine.
+> **Choice:** coarse grit for roughing and for soft ductile metals. Fine grit for finishing and for hard, brittle materials.
+> **Others:** the hardness of the bond is the grade (letter A to Z). The space between the grains is the structure number.
+> **Remember:** big number, small grain.
+
+Q. For which job is a grinding wheel with an open structure (high structure number) the better choice?
+* Soft ductile metal with a large area of contact
+- Hard brittle metal with a small area of contact
+- Finish grinding of a narrow and accurate form
+- Very light cuts with a small feed on hard steel
+> **Structure:** the number, usually 0 to 15, tells how far the grains stand from each other. 0 is dense, 15 is very open.
+> **Open structure:** the large pores give room for the long chips of ductile metal and carry coolant into the contact zone. So the wheel does not load and the work is not burnt.
+> **Dense structure:** more grains in the contact give a better finish and hold the form better. So it suits hard and brittle metals, form grinding and finish cuts.
+> **Remember:** much chip volume needs much space. Internal and surface grinding with a large contact area use more open wheels than external grinding.
+
+Q. Why is a wheel of soft grade used for grinding hard steel?
+* Blunt grains break out early and sharp grains take their place
+- The soft grains bend and so follow the shape of the hard steel
+- The soft bond cools the hard steel better than water does
+- The soft wheel has less weight and can run at twice the speed
+> **Grade:** it is the strength with which the bond holds the grains, not the hardness of the grains.
+> **Hard work:** the grains become blunt quickly. If the bond lets them go at the right time, new sharp grains appear. The wheel sharpens itself.
+> **Hard wheel on hard work:** the blunt grains stay in place, the wheel glazes, rubs and burns the surface.
+> **Soft work:** the grains stay sharp for a long time. So a harder grade is used, otherwise good grains would be lost.
+> **Remember:** hard work, soft wheel; soft work, hard wheel.
+
+Q. Which change makes a given grinding wheel act as if it were softer?
+* Raising the speed of the workpiece
+- Raising the speed of the wheel
+- Reducing the depth of cut
+- Using a finer feed of the workpiece
+> **Idea:** grains break out when the force on each grain becomes larger than the bond can hold. So every change that makes the chips of the single grains thicker lets the wheel act softer.
+> **Work speed up:** each grain must cut a thicker chip, the force on it rises, and the grain breaks out earlier.
+> **Wheel speed up:** more grains pass each second, each with a thinner chip. So the wheel acts harder and may glaze.
+> **Depth or feed down:** this also lowers the force per grain and lets the wheel act harder.
+> **Use:** if a wheel glazes, lower its speed or raise the work speed before changing the wheel.
+
+Q. How does a glazed grinding wheel differ from a loaded one?
+* Its grains are worn flat, while the pores of a loaded wheel are full of chips
+- Its pores are full of chips, while the grains of a loaded wheel are worn flat
+- Its bond has become soft, while the bond of a loaded wheel has become hard
+- Its shape is out of round, while a loaded wheel has cracks on its sides
+> **Glazing:** the grains become blunt and shiny, but the bond still holds them. The wheel rubs and burns. Causes: too hard a grade, too high a wheel speed, too fine a grit.
+> **Loading:** small pieces of soft metal stick between the grains, so the cutting points no longer stand out. Causes: soft ductile metal, too dense a structure, little coolant.
+> **Common remedy:** dressing with a diamond or star-wheel dresser opens a fresh, sharp surface.
+> **Lasting remedy:** for glazing a softer or coarser wheel. For loading a more open structure.
+> **Remember:** glazed: smooth and shiny. Loaded: you can see metal in the pores.
+
+Q. A new grinding wheel does not run concentric with its spindle. Which operation gives it the correct round shape?
+* Truing
+- Dressing
+- Glazing
+- Balancing
+> **Truing:** a diamond tool removes abrasive from the high spots until the face runs exactly round and has the wanted profile.
+> **Dressing:** its aim is sharpness. It removes blunt grains and chips from the pores. The same diamond tool is used, so both often happen together.
+> **Balancing:** moves small weights in the flange until the centre of mass lies on the axis. The shape of the wheel is not changed.
+> **Glazing:** is a fault, not an operation: the grains become smooth and shiny.
+> **Remember:** truing for shape, dressing for sharpness, balancing against vibration.
+
+Q. A wheel of 200 mm diameter and 25 mm width loses 0.05 mm of its radius while it removes 15,700 mm³ of steel. What is the grinding ratio?
+* 20
+- 40
+- 10
+- 0.05
+> **Given:** D = 200 mm, b = 25 mm, loss of radius δ = 0.05 mm, steel removed 15,700 mm³.
+> **Formula:** $G = \frac{\text{volume of work removed}}{\text{volume of wheel worn}}$
+> **Step 1:** wheel volume lost = π D b δ = 3.14 × 200 × 25 × 0.05 = 785 mm³.
+> **Step 2:** G = 15,700 ÷ 785 = **20**.
+> **Typical mistakes:** using the radius in place of the diameter gives 40. Turning the fraction upside down gives 0.05.
+> **Remember:** a high G means that the wheel wears slowly. It rises with the wheel speed and a good grinding fluid. A very high G can also be a sign of a glazed wheel.
+= near(15700 / (pi * 200 * 25 * 0.05), 20)
+
+Q. A vitrified wheel of 300 mm diameter is allowed to run at 33 m/s at most. What is the highest permitted spindle speed?
+* 2,100 rpm
+- 1,050 rpm
+- 4,200 rpm
+- 6,600 rpm
+> **Given:** V = 33 m/s, D = 300 mm = 0.3 m.
+> **Formula:** $N = \frac{60 V}{\pi D}$
+> **Step 1:** 60 × 33 = 1,980 m/min.
+> **Step 2:** π × 0.3 = 0.942 m for each turn.
+> **Step 3:** N = 1,980 ÷ 0.942 = 2,101, so about **2,100 rpm**.
+> **Typical mistakes:** the radius in place of the diameter gives 4,200 rpm, and leaving out π gives 6,600 rpm.
+> **Safety:** above the speed printed on the wheel the centrifugal stress can burst it. This is why a guard is always needed.
+> **Remember:** as the wheel wears, its surface speed falls at the same rpm, and it acts softer.
+= near(60 * 33 / (pi * 0.3), 2100)
+
+Q. In through-feed centreless grinding the regulating wheel has 300 mm diameter, turns at 30 rpm and is tilted by 3°. What is the axial feed of the work, without slip?
+* 1.48 m/min
+- 28.2 m/min
+- 0.74 m/min
+- 2.96 m/min
+> **Given:** D = 300 mm = 0.3 m, N = 30 rpm, α = 3°.
+> **Formula:** $v_f = \pi D N \sin\alpha$
+> **Step 1:** surface speed of the regulating wheel = 3.14 × 0.3 × 30 = 28.3 m/min.
+> **Step 2:** sin 3° = 0.0523.
+> **Step 3:** feed = 28.3 × 0.0523 = **1.48 m/min**.
+> **Others:** 28.2 m/min is about the other component (× cos 3°), which turns the work.
+> **Remember:** the tilt of the regulating wheel, about 1° to 8°, pushes the bar forward. Without the tilt the work would only rotate.
+= near(pi * 0.3 * 30 * sin(rad(3)), 1.48)
+
+Q. What is the task of the regulating wheel in centreless grinding?
+* To control the rotation and the feed of the workpiece
+- To remove most of the metal from the workpiece
+- To carry the weight of the workpiece from below
+- To dress the grinding wheel while it is cutting
+> **Three parts:** the grinding wheel cuts, the work rest blade carries the work from below, and the regulating wheel holds the work by friction.
+> **Regulating wheel:** it usually has a rubber bond and turns slowly. The work takes its slow surface speed, although the fast grinding wheel tries to spin it.
+> **Feed:** if the wheel is tilted by a few degrees, it also pushes the work along (through feed).
+> **Gain of the process:** no centre holes and no chuck are needed, and thin long bars are supported over their whole length. So output is high.
+> **Limit:** parts with keyways or flats and hollow parts that must be concentric with the bore are difficult.
+
+Q. Which workpiece cannot be held directly on the magnetic chuck of a surface grinder?
+* A flat plate of brass
+- A flat plate of mild steel
+- A flat plate of cast iron
+- A hardened block of carbon steel
+> **Rule:** the chuck holds only ferromagnetic materials, that is iron, most steels, cast iron, nickel and cobalt.
+> **Brass:** it is an alloy of copper and zinc and is not magnetic. It is held in a vice, with clamps or on a vacuum chuck.
+> **Trick:** steel blocks can be placed close around a non-magnetic part, so that they hold it in place.
+> **Also not magnetic:** aluminium, copper and austenitic stainless steel.
+> **Afterwards:** hardened steel keeps some magnetism, so it is passed through a demagnetiser. Otherwise fine chips stick to it.
+
+Q. What is "sparking out" at the end of a grinding operation?
+* Passes without further infeed until hardly any sparks appear
+- Passes with double infeed until the sparks become yellow
+- Starting the wheel in air before it touches the workpiece
+- Cleaning the wheel with a spark from a diamond dresser
+> **Reason:** during the cut the wheel, the spindle and the work bend elastically under the force. So the real depth of cut is smaller than the set infeed.
+> **Sparking out:** the infeed is stopped and the wheel makes a few more passes. The parts spring back, and the remaining layer is removed.
+> **Result:** correct size, better roundness and a smoother surface.
+> **Sign of the end:** the stream of sparks becomes weaker and nearly disappears.
+> **Others:** more infeed would raise the bending again. Running the wheel in air before use is a safety test for cracks.
+
+Q. Why is a grinding wheel tapped lightly with a wooden handle before it is mounted?
+* A clear ring shows that the wheel has no cracks
+- The blow drives blunt grains out of the surface
+- The sound shows how fine the grit of the wheel is
+- The blow seats the lead bush firmly in the wheel
+> **Ring test:** the wheel is hung up by its hole and tapped near the edge. A sound vitrified wheel rings clearly, a cracked one gives a dull sound.
+> **Why it matters:** at 30 m/s the centrifugal stress is high. A cracked wheel can burst and the pieces fly off like bullets.
+> **Limits:** wheels with a resin or rubber bond do not ring so clearly, and the wheel must be dry and clean.
+> **Further rules:** soft paper washers under the flanges, never force the wheel on the spindle, let it run one minute in air, and stand aside.
+> **Others:** neither the grit size nor the sharpness can be heard.
+
+Q. Why are the crossed fine scratches that honing leaves in an engine cylinder useful?
+* They hold lubricating oil for the piston rings
+- They make the cylinder wall harder than before
+- They guide the burnt gases out of the cylinder
+- They show the wear limit of the cylinder bore
+> **How they arise:** the honing stones turn and at the same time move to and fro in the bore. So each grain draws a helical line, and the lines of the two directions cross.
+> **Use:** the tiny grooves store oil. The rings then slide on an oil film, and a completely smooth wall would soon run dry.
+> **Other results of honing:** roundness, straightness and size are improved, usually by removing 0.02 to 0.2 mm.
+> **Limit:** the floating tool follows the bore, so a wrong position of the axis is not corrected.
+> **Remember:** slow speed, large area of contact, low temperature: honing does not burn the surface.
+
+Q. From which material is the lap for lapping hardened steel usually made?
+* Soft cast iron, so that the grains sit in the lap
+- Hardened steel, so that the lap does not wear
+- Cemented carbide, so that the lap cuts by itself
+- Glass-hard ceramic, so that the grains roll freely
+> **Rule:** the lap is softer than the work. The loose abrasive grains press into the soft surface of the lap and are held there, so they cut the harder work.
+> **Opposite case:** with a lap harder than the work the grains would sink into the work and cut the lap.
+> **Materials:** close-grained cast iron is the most common; copper, brass, lead and wood are also used.
+> **Process:** low pressure, changing direction of movement, abrasive in oil or paste. Only a few µm are removed.
+> **Uses:** slip gauges, valve seats, plug gauges, bearing balls and seal faces.
+
+Q. In which list do the processes stand in the order of falling surface roughness (rough to smooth)?
+* Drilling, turning, grinding, lapping
+- Turning, grinding, lapping, drilling
+- Lapping, grinding, turning, drilling
+- Grinding, drilling, lapping, turning
+> **Usual Ra values:** drilling about 1.6 to 6.3 µm, turning about 0.4 to 6.3 µm, grinding about 0.1 to 1.6 µm, lapping about 0.05 to 0.4 µm.
+> **Reason:** the thinner the chips and the smaller the grains, the lower are the marks that stay on the surface.
+> **Next to grinding:** honing lies between grinding and lapping. Superfinishing and lapping give the smoothest surfaces.
+> **Cost:** it rises steeply with each step. So a surface is never specified smoother than the job really needs.
+> **Remember:** a wrong order usually puts drilling, the roughest of the four, at a smooth place.
+
+Q. How does burnishing improve a metal surface?
+* A hard ball or roller presses the peaks flat without chips
+- Fine loose grains in oil cut off the peaks of the surface
+- A bath with electric current dissolves the peaks first
+- A cloth wheel with fine paste wipes off the peaks
+> **Burnishing:** a hardened, polished ball or roller moves over the surface under pressure. The peaks flow into the valleys, so no metal is removed.
+> **Extra gain:** the surface layer is work-hardened and gets compressive residual stress. So wear resistance and fatigue strength become better.
+> **Uses:** bores of hydraulic cylinders, shafts, fillets of crankshafts, gear teeth.
+> **Others:** loose grains in oil describe lapping, a bath with current describes electropolishing, and a cloth wheel with paste describes buffing.
+> **Remember:** burnishing is a cold working process, not a cutting process.
+
+Q. Thousands of small stampings have burrs on their edges. Which finishing process removes them most cheaply in one lot?
+* Barrel tumbling
+- Superfinishing
+- Honing
+- Hand lapping
+> **Tumbling:** the parts are put into a barrel with abrasive stones, water and a cleaning compound. When the barrel turns slowly, the mass slides and rubs, and burrs and sharp edges are removed.
+> **Gain:** no single part has to be held or set, so the cost for each part is very low. It also cleans and brightens the parts.
+> **Limit:** all the edges become a little rounded, and deep holes are not reached. Delicate parts can be bent.
+> **Others:** superfinishing, honing and lapping treat one surface of each part and serve accuracy, not the removal of burrs in bulk.
+> **Faster version:** vibratory finishing, where the container shakes.
+
+Q. How does buffing differ from polishing?
+* It uses a soft cloth wheel with very fine compound to give a bright lustre
+- It uses a wheel with coarse grains glued on to remove deep scratches
+- It uses a rigid vitrified wheel to give the part an accurate size
+- It uses a steel roller under pressure to harden the surface
+> **Polishing:** abrasive grains are glued to a flexible wheel or belt. It removes scratches and tool marks and comes first.
+> **Buffing:** the wheel is made of cloth, felt or leather, and fine compound such as rouge is pressed on from a stick. Hardly any metal is removed, but the surface shines like a mirror.
+> **Use:** before and after electroplating, on cutlery, taps, ornaments and car parts.
+> **Accuracy:** neither of the two improves size or shape.
+> **Others:** the rigid wheel belongs to grinding and the roller to burnishing.
+> **Remember:** polish first, buff last.
+
+Q. A surface grinder works with a table speed of 10 m/min, an infeed of 0.02 mm and a cross feed of 20 mm per stroke. What is the metal removal rate?
+* 4,000 mm³/min
+- 400 mm³/min
+- 200 mm³/min
+- 40,000 mm³/min
+> **Given:** table speed v = 10 m/min = 10,000 mm/min, infeed d = 0.02 mm, cross feed b = 20 mm.
+> **Formula:** MRR = v × d × b
+> **Step 1:** area of cut = 0.02 × 20 = 0.4 mm².
+> **Step 2:** 10,000 × 0.4 = **4,000 mm³/min**.
+> **Compare:** turning with 100 m/min, 0.3 mm feed and 2 mm depth removes 60,000 mm³/min, that is 15 times as much.
+> **Remember:** the speed of the **work** counts for the removal rate, not the speed of the wheel. The wheel speed decides how thin the single chips are.
+= near(10 * 1000 * 0.02 * 20, 4000)
+
+Q. A single-start hob turns at 100 rpm while it cuts a gear with 40 teeth. At which speed must the gear blank turn?
+* 2.5 rpm
+- 4,000 rpm
+- 40 rpm
+- 5 rpm
+> **Given:** hob with 1 start, hob speed 100 rpm, number of teeth 40.
+> **Idea:** the hob is like a worm. In one turn of a single-start hob the blank must move on by exactly one tooth.
+> **Formula:** $N_{gear} = N_{hob} \times \frac{\text{starts}}{\text{teeth}}$
+> **Step 1:** 100 × 1 ÷ 40 = **2.5 rpm**.
+> **Two-start hob:** the blank would turn twice as fast, at 5 rpm. The output rises, but the finish is a little poorer.
+> **Remember:** hobbing is continuous. There is no indexing and no idle return stroke, so it is the fastest common way to cut spur and helical gears.
+= near(100 * 1 / 40, 2.5)
+
+Q. An internal ring gear is to be produced by a generating process. Which method is suitable?
+* Gear shaping with a pinion cutter
+- Gear hobbing with a single-start hob
+- Gear planing with a rack cutter
+- Milling with an involute disc cutter
+> **Pinion cutter:** it looks like a gear with cutting edges. It moves up and down inside the ring, while cutter and blank turn slowly like a pair of gears in mesh.
+> **Why not a hob:** the hob with its spindle does not fit inside the ring, and its path would cut away other teeth.
+> **Why not a rack:** a straight rack cannot mesh with the teeth on the inside of a ring.
+> **Milling with a form cutter:** this is forming and not generating, as the shape of the tooth is copied from the cutter.
+> **More uses of shaping:** cluster gears and gears close to a shoulder, where a hob has no room to run out.
+
+Q. In form milling of gears a set of eight cutters is needed for each module. Why?
+* The tooth profile changes with the number of teeth
+- The tooth depth changes with the number of teeth
+- The pressure angle changes with the number of teeth
+- The cutter must have as many teeth as the gear
+> **Form cutter:** it cuts the gap between two teeth with its own shape. So the cutter must have exactly the shape of the gap.
+> **Problem:** for the same module, the involute of a small gear is strongly curved, while that of a large gear is almost straight. In theory each number of teeth needs its own cutter.
+> **Compromise:** eight cutters cover all numbers from 12 teeth to the rack. Each is exact only for the smallest number of its range, so the accuracy is limited.
+> **Others:** the depth (2.25 × module) and the pressure angle (20°) stay the same for all numbers of teeth.
+> **Generating:** in hobbing one hob cuts all numbers of teeth of the same module.
+
+Q. In which gear cutting process does a reciprocating cutter in the form of a rack generate the teeth?
+* Gear planing
+- Gear hobbing
+- Gear broaching
+- Gear shaving
+> **Principle:** a rack with straight sides can mesh with every involute gear of the same module. If the rack is a cutter and the blank rolls along it, the correct involute is generated.
+> **Movement:** the rack cutter moves to and fro across the face, like a shaping tool. After some teeth it must be set back, because its length is limited.
+> **Names:** the Sunderland and the Maag processes work in this way.
+> **Gain:** a rack cutter has straight edges, so it is simple to make and to grind exactly.
+> **Others:** the hob turns without reciprocation, the broach forms the gap in one stroke, and shaving only finishes teeth that are already cut.
+
+Q. The teeth of a gear have been distorted a little by hardening. Which process is suitable to correct them?
+* Gear grinding
+- Gear shaving
+- Gear hobbing
+- Gear shaping
+> **Grinding:** abrasive wheels can cut steel of about 60 HRC. So the errors from heat treatment are removed, and the best accuracy of the tooth form is reached.
+> **Shaving:** a cutter like a gear with fine grooves removes hair-like chips, but only from teeth that are still soft, up to about 40 HRC. So it is done before hardening.
+> **Hobbing and shaping:** these are used to cut the teeth from the blank before heat treatment.
+> **Small errors:** hardened pairs can also be lapped by running them together with abrasive paste.
+> **Remember:** shave the soft gear, grind the hard gear.
+
+Q. A spur gear with 30 teeth and 4 mm module has standard full-depth teeth. To which outside diameter is the blank turned?
+* 128 mm
+- 120 mm
+- 124 mm
+- 110 mm
+> **Given:** z = 30, m = 4 mm.
+> **Formula:** outside diameter = (z + 2) × m
+> **Step 1:** pitch diameter = z × m = 30 × 4 = 120 mm.
+> **Step 2:** the addendum is 1 × m = 4 mm on each side.
+> **Step 3:** outside diameter = 120 + 2 × 4 = **128 mm**.
+> **Others:** 124 mm adds the addendum only once. 110 mm is the root diameter: 120 − 2 × 1.25 × 4.
+> **Depth of cut:** the total depth is 2.25 × m = 9 mm.
+> **Remember:** a blank that is turned too small gives teeth that are too short.
+= (30 + 2) * 4 == 128
+
+Q. A block rests on three pins of the first plane. Two more pins touch its long side. Counting six degrees of freedom, what do these two pins take away?
+* One sliding and one turning movement
+- Two sliding movements
+- Two turning movements
+- Two sliding and one turning movement
+> **Six degrees of freedom:** three sliding movements along X, Y, Z and three turning movements about X, Y, Z.
+> **First plane, 3 pins:** they stop one sliding movement (up and down) and two turning movements (tilting).
+> **Second plane, 2 pins:** they stop sliding against this side and turning about the vertical axis, that is **one of each kind**.
+> **Third plane, 1 pin:** it stops the last sliding movement. Together 3 + 2 + 1 = 6.
+> **Another way of counting:** many jig books count each direction separately, which makes 12 movements. The six pins then stop nine of them, and the clamps stop the other three.
+> **Remember:** the largest face gets three pins, the longest side two.
+
+Q. A plate is located on two holes, one on a round pin and the other on a diamond pin. Why is the second pin diamond-shaped?
+* It allows for small differences in the distance of the holes
+- It cuts a small groove that fixes the plate in the jig
+- It carries the clamping force better than a round pin
+- It makes the plate fit only after it is turned over
+> **Problem:** the distance between the two holes varies a little from plate to plate. With two full round pins of close fit many plates would not go on at all.
+> **Solution:** the diamond pin touches the hole only at two opposite narrow lands. They stop the plate from turning about the round pin.
+> **Direction:** the relieved sides lie along the line that joins the two holes. So there is free space for the difference in distance.
+> **Round pin:** it stops the sliding movements in the plane.
+> **Remember:** round pin for the position, diamond pin against rotation.
+
+Q. A rough casting is supported in a fixture from below. Why are three fixed pins chosen and not four?
+* Three points always give firm support without rocking
+- Three points give twice the area of contact of four
+- Four points would take away only two movements
+- Four points cannot carry the weight of a casting
+> **Geometry:** three points define a plane. So the casting touches all the three pins, however uneven it is.
+> **Four fixed pins:** on a rough surface only three would touch at the same time. The part rocks and is bent or displaced when it is clamped.
+> **More support needed:** then an adjustable or spring-loaded support is used as the fourth point, which is set against the part and locked.
+> **Machined surfaces:** here flat pads or a plate can be used.
+> **Remember:** the three pins are placed as far apart as possible. An error at one pin then tilts the part less.
+
+Q. A strap clamp rests on a heel block at one end and on the work at the other. The bolt pulls with 6 kN. It is 60 mm from the heel and 30 mm from the work. What force presses on the work?
+* 4 kN
+- 2 kN
+- 6 kN
+- 12 kN
+> **Given:** bolt force F = 6 kN, distance bolt to heel a = 60 mm, bolt to work b = 30 mm.
+> **Rule:** the clamp is a beam. Take moments about the heel: W × (a + b) = F × a.
+> **Step 1:** 6 × 60 = 360 kN·mm.
+> **Step 2:** W = 360 ÷ 90 = **4 kN**.
+> **Check:** the heel carries the rest, 6 − 4 = 2 kN. This is also the answer if the two distances are mixed up.
+> **Practice:** the bolt is placed close to the work, so that most of its force goes to the work and not to the heel.
+> **Remember:** the clamp acts right above a support, otherwise the part is bent.
+= near(6 * 60 / (60 + 30), 4)
+
+Q. A hole must be drilled and then reamed in the same jig without moving the work. Which drill bush is used?
+* Slip renewable bush
+- Headless press-fit bush
+- Headed press-fit bush
+- Fixed liner bush alone
+> **Slip bush:** it sits with an easy fit in a hardened liner bush. After drilling it is turned a little, pulled out past its lock screw and replaced by one with the reamer diameter.
+> **Accuracy:** both bushes sit in the same liner, so the axis of the hole stays the same.
+> **Press-fit bushes:** these sit tightly in the jig plate. They are for small batches with one tool only, as they cannot be changed quickly.
+> **Liner:** alone its bore is too large to guide either of the tools.
+> **Material:** bushes are made from hardened tool steel, about 60 HRC or more, so that the drill does not wear them out.
+
+Q. Which type of jig suits a small part that needs holes drilled from several sides in one loading?
+* Box jig
+- Template jig
+- Plate jig
+- Channel jig
+> **Box (tumble) jig:** it surrounds the part on all sides, and the walls carry bushes. The whole box is turned over on its feet, so that each side comes under the drill.
+> **Gain:** the part is clamped only once, so the holes have exact positions to each other.
+> **Template jig:** a simple plate that is laid on the work, usually without a clamp, for a few parts.
+> **Plate jig:** a template with its own clamps, for holes from one side.
+> **Channel jig:** has a U-shaped section, for simple parts with holes from one or two sides.
+> **Remember:** chips must be able to fall out of a box jig, so the walls have large openings.
+
+Q. Why is grey cast iron often chosen for the body of a milling fixture?
+* It damps vibrations and is easy to cast to shape
+- It is the best material for the drill bushes too
+- It can be bent cold to the shape that is needed
+- It is lighter than aluminium of the same size
+> **Milling:** the teeth strike the work one after the other. The graphite flakes in the iron absorb these vibrations, so the finish and the life of the cutter improve.
+> **Casting:** ribs, slots and lugs of a complicated body can be cast in one piece. This pays when several fixtures are made.
+> **Alternative:** bodies welded or bolted from mild steel are ready sooner and resist shocks better.
+> **Wearing parts:** locating pins, pads and bushes are made from hardened steel, never from soft iron.
+> **Others:** grey iron is brittle, so it cannot be bent, and it is almost three times as heavy as aluminium.
+
+Q. What is the purpose of the setting block on a milling fixture?
+* To set the cutter in the right position to the work
+- To hold the workpiece down against the cutting force
+- To guide the cutter during the whole cut like a bush
+- To align the fixture with the slots of the table
+> **Setting block:** a hardened, ground block fixed to the fixture. A feeler gauge is placed on it, and the cutter is moved until it just touches the gauge. Then depth and side position are right.
+> **Why the feeler gauge:** the cutter must not touch the block itself, otherwise its teeth or the block are damaged.
+> **Alignment:** this is the work of the tenon (tongue) strips below the base, which fit into the T-slot of the table.
+> **Holding:** this is done by clamps.
+> **Remember:** a fixture locates and holds but does not guide the tool during the cut. The guiding bush belongs to a jig.
+
+Q. A jig costs ₹18,000 and saves ₹12 of labour on each part. From which number of parts on does the jig pay?
+* 1,500 parts
+- 150 parts
+- 2,160 parts
+- 1,200 parts
+> **Given:** cost of the jig ₹18,000, saving ₹12 per part.
+> **Formula:** number of parts at break-even = cost of the jig ÷ saving per part
+> **Step 1:** 18,000 ÷ 12 = **1,500 parts**.
+> **Meaning:** below this number marking out by hand is cheaper. Above it each further part brings a clear saving.
+> **Not counted here:** interest, maintenance of the jig, and the saving from fewer rejected parts and from using less skilled operators.
+> **Remember:** jigs and fixtures are for repeated work. They save marking out, measuring and setting, and they make the parts interchangeable.
+= 18000 / 12 == 1500

@@ -1,0 +1,429 @@
+## CNC part programming
+
+Q. What is a block in a CNC part program?
+* One line of words that the control carries out as one step
+- One letter with a number, such as X50 or F120
+- The complete list of commands for making one part
+- A group of holes that are drilled with the same tool
+> **Order of sizes:** characters form words, words form blocks, and blocks form the program.
+> **Word:** a letter (address) and a number, for example X50, G01 or S800.
+> **Block:** for example N30 G01 X50 Y20 F120. All words of this line belong to one step of the machining. The end of the line is marked by the end-of-block sign (often shown as a semicolon).
+> **Program:** all blocks together, from the first one to M30.
+> **Remember:** the control normally reads and carries out the program block by block, in the order in which the blocks are written.
+
+Q. In the block N30 G01 X60 Y25 F120 S900 M08 (metric, G94), what does F120 mean?
+* Feed of 120 mm/min along the path
+- Cutting speed of 120 m/min at the tool
+- Spindle speed of 120 revolutions/min
+- Feed of 120 mm for each revolution
+> **F word:** it gives the feed. With G94 its unit is mm per minute, so the cutter moves along the line with **120 mm/min**.
+> **Other words of the block:** N30 is the number of the block, G01 a straight cut, X60 Y25 the end point, S900 the spindle speed in rpm, and M08 switches the coolant on.
+> **With G95:** the number after F would be the feed in mm per revolution, and 120 would make no sense there.
+> **Remember:** F = feed, S = speed, T = tool, M = machine function.
+
+Q. What is the difference between G codes and M codes?
+* G codes prepare the kind of movement, M codes switch machine functions
+- G codes are for turning machines, M codes are for milling machines only
+- G codes give the numbers of the tools, M codes give their lengths
+- G codes are written by hand, M codes are written only by a computer
+> **G codes (preparatory functions):** they prepare the control for a certain way of working, for example straight line, arc, absolute dimensions or a drilling cycle.
+> **M codes (miscellaneous functions):** they switch something on or off, for example spindle, coolant, tool change, program stop.
+> **Both** kinds are used on lathes and milling machines, in manual and in computer-made programs.
+> **Tools:** numbers are given by the T word, lengths are stored in the offset memory and called by an H word.
+
+Q. Why must the code G00 not be used while the cutter is touching the workpiece?
+* The axes move at full rapid speed and the F word is ignored
+- The spindle is switched off as soon as G00 has been read
+- The tool moves only in the direction of the Z axis with G00
+- The coolant is switched off as soon as G00 has been read
+> **G00 = rapid traverse:** it is meant for quick positioning in the air. The speed is set by the machine builder, often 20 m/min or more.
+> **Danger:** in the material this speed would break the cutter and spoil the part.
+> **Second danger:** on many machines the path with G00 is not a straight line, because each axis runs at its own full speed until it arrives.
+> **Cutting movements:** G01, G02 and G03 move with the programmed feed F.
+> **Others:** spindle and coolant are switched by M codes, not by G00.
+
+Q. In the XY plane a cutter moves on a quarter circle from (50, 0) to (0, 50). The centre is the origin. Which code is needed?
+* G03
+- G02
+- G01
+- G41
+> **Step 1:** the start (50, 0) lies on the +X axis, that is at 0°. The end (0, 50) lies on the +Y axis, at 90°.
+> **Step 2:** the angle grows from 0° to 90°, so the movement is counter-clockwise (seen from +Z down on the plane).
+> **Rule:** G02 is clockwise, **G03 is counter-clockwise**.
+> **Block:** G03 X0 Y50 I−50 J0 F100 (in absolute dimensions).
+> **Others:** G01 would cut the straight chord between the two points. G41 is cutter compensation and not a kind of path.
+
+Q. An arc starts at (20, 30) and its centre is at (50, 10). What are I and J, if they are given as distances from the start to the centre?
+* I30 J−20
+- I−30 J20
+- I50 J10
+- I20 J30
+> **Rule:** I is the distance from the start of the arc to its centre in X, J the same in Y, each with its sign.
+> **Step 1:** I = 50 − 20 = **30**.
+> **Step 2:** J = 10 − 30 = **−20**.
+> **Check:** the radius is √(30² + 20²) = 36.06 mm.
+> **Typical mistakes:** I−30 J20 is measured from the centre to the start, in the wrong direction. I50 J10 are the absolute coordinates of the centre.
+> **Note:** in the usual Fanuc setting I and J are measured from the start of the arc, even when G90 is active.
+= (50 - 20, 10 - 30) == (30, -20)
+
+Q. The tool stands at (80, 40). The next block is G90 G02 X50 Y70 I−30 J0. What is the radius of the arc?
+* 30 mm
+- 42.4 mm
+- 50 mm
+- 60 mm
+> **Given:** start (80, 40), I = −30, J = 0 (from the start to the centre).
+> **Step 1:** centre = (80 − 30, 40 + 0) = (50, 40).
+> **Step 2:** radius = √(I² + J²) = √(900 + 0) = **30 mm**.
+> **Check at the end point:** from (50, 40) to (50, 70) is also 30 mm, so the end point lies on the circle.
+> **Typical mistake:** 42.4 mm is the straight distance (chord) between start and end.
+> **Note:** clockwise from 0° to 90° is the long way round, an arc of 270°.
+= sqrt((-30) ** 2 + 0) == 30 and sqrt((50 - 50) ** 2 + (70 - 40) ** 2) == 30
+
+Q. Why can a full circle not be programmed with the radius word R in one block, while I and J work?
+* Start and end are the same point, so the centre is not fixed by R
+- The word R is allowed only on lathes for taper turning
+- The radius of a full circle is always larger than the table
+- The words I and J give a larger feed than the word R
+> **Reason:** through one point you can draw endlessly many circles with the same radius. The control cannot know which one is meant.
+> **With I and J:** the centre is given directly, so a circle with the same start and end point is clear.
+> **Arcs with R:** two arcs with the same radius fit between two points, a short and a long one. Fanuc controls take the long one (more than 180°) when R has a minus sign.
+> **Remember:** R is handy for arcs up to 180°, I and J are needed for the full circle.
+
+Q. What is set by the code G17 on a milling machine?
+* The XY plane for circular interpolation
+- The ZX plane for circular interpolation
+- Input of all dimensions in inches
+- Cutter compensation to the left side
+> **Planes:** G17 = XY plane, G18 = ZX plane, G19 = YZ plane.
+> **Why a plane is needed:** an arc always lies in a plane. The control must know which two axes make the circle. Cutter radius compensation also works in this plane.
+> **Usual state:** on vertical milling machines G17 is normally active after switching on. On lathes it is the ZX plane.
+> **Others:** the change between inch and mm is made by G20 and G21, compensation to the left by G41.
+
+Q. On a Fanuc type milling control, G21 stands in the first block of a program. What does it mean?
+* All dimensions are in millimetres
+- All dimensions are in inches
+- All dimensions are from the last point
+- All movements are at rapid speed
+> **Rule:** G20 = inch input, **G21 = metric input (mm)**.
+> **Why it stands at the start:** the unit must be clear before the first dimension is read. With the wrong unit every length would be 25.4 times too large or too small.
+> **Others:** dimensions from the last point (incremental) are set by G91, rapid speed by G00.
+> **Example:** X10 means 10 mm after G21, but 10 inches = 254 mm after G20.
+
+Q. A cutter mills the upper edge of a plate from the outside and moves in the +X direction. Which code makes it stay on the right side of the line by its radius?
+* G41, compensation to the left of the path
+- G42, compensation to the right of the path
+- G43, compensation of the tool length
+- G40, compensation switched off
+> **Rule:** look from behind the tool in the direction of its movement. If the tool is left of the contour, use **G41**. If it is right of the contour, use G42.
+> **Here:** the plate lies below the line (−Y side), and the cutter must be above it (+Y side). Looking towards +X, the +Y side is on the left.
+> **Benefit:** the program contains the dimensions of the finished part. The radius of the cutter is stored in the offset memory, and after regrinding only this value is changed.
+> **Others:** G43 works in Z only. G40 cancels G41 and G42.
+
+Q. What does the code G40 do?
+* It cancels the cutter radius compensation
+- It cancels the canned cycle that is active
+- It cancels the offset of the tool length
+- It cancels the program and stops the spindle
+> **Right answer:** G41 and G42 stay active until **G40** is read. Then the centre of the cutter is again on the programmed path.
+> **When it is used:** after the contour is finished and the cutter has left the part, on a straight retracting movement.
+> **Typical mistake:** if G40 is forgotten, the next contour or hole is shifted by the radius of the cutter.
+> **Others:** a canned cycle is cancelled by G80, the length offset by G49, and the program is ended by M30.
+> **Group:** G40, G41 and G42 belong to one group, so only one of them is active at a time.
+
+Q. What is the use of the block G43 H05 on a milling machine?
+* It takes the length of tool 5 into account in Z
+- It turns the fifth axis of the machine to zero
+- It repeats the last five blocks of the program
+- It sets the fifth zero point on the workpiece
+> **G43:** tool length compensation in the plus direction. The word H05 tells the control to use the value in number 5 of the offset memory.
+> **Why it is needed:** a drill may be 120 mm long and a face mill 50 mm. Without compensation each tool would reach a different depth for the same Z value.
+> **Benefit:** the programmer writes Z as if all tools had the same length. The lengths are measured and stored when the machine is set up.
+> **Cancel:** G49.
+> **Do not confuse:** G41 and G42 correct the radius, G43 corrects the length.
+
+Q. The tool stands at X20 Y30. The next block is G91 G01 X15 Y−10 F100. Where does the tool stand after it?
+* X35 Y20
+- X15 Y−10
+- X5 Y40
+- X35 Y40
+> **G91:** incremental dimensions. The numbers are distances from the present position, with signs.
+> **Step 1:** X = 20 + 15 = 35.
+> **Step 2:** Y = 30 + (−10) = 20, so the tool stands at **X35 Y20**.
+> **With G90 instead:** the same numbers would be absolute, and the tool would go to X15 Y−10.
+> **Typical mistakes:** X5 Y40 has the signs changed, X35 Y40 overlooks the minus sign of Y.
+= (20 + 15, 30 + (-10)) == (35, 20)
+
+Q. A contour runs from A (10, 10) to B (60, 10) and then to C (60, 50). How is the movement from B to C written in incremental dimensions?
+* G91 G01 X0 Y40
+- G91 G01 X60 Y50
+- G90 G01 X0 Y40
+- G91 G01 X50 Y40
+> **Rule:** incremental value = new coordinate − old coordinate.
+> **Step 1:** X: 60 − 60 = 0.
+> **Step 2:** Y: 50 − 10 = 40, so the block is **G91 G01 X0 Y40**.
+> **Absolute form:** the same movement is G90 G01 X60 Y50.
+> **Typical mistakes:** G91 with X60 Y50 would move far past the point. G90 with X0 Y40 would go to the point (0, 40). X50 Y40 is the distance from A to C.
+= (60 - 60, 50 - 10) == (0, 40)
+
+Q. What is the main advantage of absolute dimensions (G90) over incremental dimensions (G91)?
+* A mistake in one position does not shift the following positions
+- The numbers in the program are always smaller and positive
+- The machine moves faster from one position to the next one
+- A group of holes can be repeated at another place without change
+> **Absolute:** every position is measured from the same zero point. If one value is wrong, only this one point is wrong.
+> **Incremental:** every position is measured from the last one. A mistake is carried along to all the points after it.
+> **Changes:** in an absolute program one point can be corrected without touching the others.
+> **Strong point of G91:** a pattern of holes or grooves can be repeated at another place, for example in a subprogram.
+> **Speed:** the movement is the same in both cases, because only the way of writing differs.
+
+Q. A bar is turned with G95 F0.2 at a spindle speed of 600 rpm. Which feed in mm/min is this?
+* 120 mm/min
+- 3,000 mm/min
+- 12 mm/min
+- 300 mm/min
+> **Given:** G95 means feed in mm per revolution: f = 0.2 mm/rev, N = 600 rpm.
+> **Formula:** feed per minute = f × N.
+> **Step 1:** 0.2 × 600 = **120 mm/min**.
+> **Same feed with G94:** F120.
+> **Typical mistake:** 3,000 comes from dividing 600 by 0.2.
+> **Use:** G95 is usual in turning, because the surface roughness depends on the feed per revolution. G94 is usual in milling.
+= near(0.2 * 600, 120)
+
+Q. A milling cutter with 4 teeth shall cut with 0.1 mm per tooth at 500 rpm. Which F word is needed with G94?
+* F200
+- F50
+- F400
+- F125
+> **Given:** z = 4 teeth, feed per tooth fz = 0.1 mm, N = 500 rpm.
+> **Formula:** $F = f_z \times z \times N$
+> **Step 1:** feed per revolution = 0.1 × 4 = 0.4 mm.
+> **Step 2:** feed per minute = 0.4 × 500 = 200 mm/min, so the word is **F200**.
+> **Typical mistake:** F50 forgets the number of teeth (0.1 × 500).
+> **Remember:** more teeth or more speed allow a higher table feed with the same load on each tooth.
+= near(0.1 * 4 * 500, 200)
+
+Q. On a CNC lathe the block G96 S150 is active (cutting speed in m/min). What is the spindle speed at a diameter of 50 mm?
+* 955 rpm
+- 150 rpm
+- 477 rpm
+- 3,000 rpm
+> **G96:** constant cutting speed. S150 means V = 150 m/min, not 150 rpm.
+> **Formula:** $N = \frac{1000 V}{\pi D}$ with D in mm.
+> **Step 1:** 1,000 × 150 = 150,000.
+> **Step 2:** π × 50 = 157.1.
+> **Step 3:** N = 150,000 ÷ 157.1 = **955 rpm**.
+> **Typical mistakes:** 3,000 rpm forgets π. 477 rpm comes from taking twice the diameter.
+> **Remember:** at half the diameter the control doubles the speed to 1,910 rpm.
+= near(1000 * 150 / (pi * 50), 955)
+
+Q. A disc is faced with G96 from the outside towards the centre. What happens to the spindle speed?
+* It rises until the set highest speed is reached
+- It falls until the spindle stops at the centre
+- It stays the same along the whole radius
+- It changes its direction when the centre is near
+> **Why:** the cutting speed is V = πDN ÷ 1,000. If V shall stay constant while D becomes smaller, N must grow.
+> **Limit:** at the centre D = 0 and N would become infinite. So a highest spindle speed is always set in the program.
+> **Benefit:** the surface finish and the load on the tool stay even over the whole face.
+> **With G97:** the spindle speed stays constant, and the cutting speed falls to zero at the centre.
+> **Safety:** too high a speed could throw the work out of the chuck.
+
+Q. Which code sets a constant spindle speed in rpm and cancels the constant cutting speed?
+* G97
+- G96
+- G95
+- G94
+> **G97:** the number after S is taken as revolutions per minute. The speed does not depend on the diameter.
+> **Use of G97:** drilling in the centre of the lathe and thread cutting. In both cases a changing spindle speed would be wrong.
+> **G96:** the number after S is the cutting speed, and the rpm changes with the diameter.
+> **G94 and G95:** they fix the unit of the feed: mm per minute and mm per revolution.
+> **Remember:** G94 and G95 for the feed, G96 and G97 for the speed.
+
+Q. A drill of 10 mm diameter shall work with a cutting speed of 25 m/min. Which S word (rpm) is right?
+* S796
+- S250
+- S2500
+- S398
+> **Given:** D = 10 mm, V = 25 m/min.
+> **Formula:** $N = \frac{1000 V}{\pi D}$
+> **Step 1:** 1,000 × 25 = 25,000.
+> **Step 2:** π × 10 = 31.42.
+> **Step 3:** N = 25,000 ÷ 31.42 = 796 rpm, so the word is **S796** (in practice rounded to S800).
+> **Typical mistake:** S2500 forgets to divide by π.
+> **Remember:** a small drill turns fast, a large drill turns slowly for the same cutting speed.
+= near(1000 * 25 / (pi * 10), 796)
+
+Q. A program contains M00. What happens, and how does the work go on?
+* The program stops and goes on when the start button is pressed
+- The program ends and goes back to its first block for a new part
+- The spindle turns slowly until the next tool has been changed
+- The axes return to zero and the program goes on without a stop
+> **M00 = program stop:** spindle, coolant and axes stop after this block. The operator can measure the part, remove chips or turn the work around.
+> **To continue:** the operator presses "cycle start", and the program goes on with the next block.
+> **M01:** the optional stop. It works only if the switch for it is on.
+> **M30:** ends the program and goes back to the beginning.
+> **Remember:** M00 is a pause, M30 is the end.
+
+Q. Which pair of M codes switches one and the same machine function on and off?
+* M08 and M09
+- M03 and M04
+- M00 and M30
+- M06 and M08
+> **Right answer:** M08 switches the coolant on, and **M09 switches it off**.
+> **M03 and M04:** both switch the spindle on, M03 clockwise and M04 counter-clockwise. The spindle is stopped by M05.
+> **M00 and M30:** program stop (pause) and end of the program.
+> **M06:** tool change. It has no "off" code.
+> **Usual order at the end of a tool:** coolant off (M09), spindle off (M05), go to the change position, M06 with the next tool.
+
+Q. At the end of a CNC program stands M30. What is the meaning of this code?
+* End of the program and return to its start
+- End of the cut and change to the next tool
+- Stop of the spindle only, axes go on moving
+- Jump to a subprogram with the number 30
+> **M30:** it ends the program, switches off spindle and coolant, and sets the program back to its first block. So the next part can be started at once.
+> **Origin:** in the time of punched tape it was called "end of tape" or "end of program and rewind".
+> **M02:** also ends the program, but in its original meaning without going back to the start.
+> **Others:** tool change is M06, spindle stop is M05, and a subprogram is called with M98 on Fanuc type controls.
+
+Q. Which statement about modal codes is right?
+* They stay active until another code of the same group replaces them
+- They act only in the block in which they have been written down
+- They must be written again in each block of the whole program
+- They can be used only for the tool change and the coolant supply
+> **Example:** after G01 X50 F120 the next block may simply be Y30. The control keeps G01 and F120 in mind.
+> **Group:** G00, G01, G02 and G03 belong to one group, so a new one replaces the old one. G90 and G91 form another group.
+> **Non-modal code:** G04 (dwell) acts only in its own block.
+> **Benefit:** the program becomes shorter and easier to read.
+> **Danger:** a forgotten modal code, for example G91, can send the tool to a wrong place.
+
+Q. What is the use of the dwell command G04 at the bottom of a groove or counterbore?
+* The tool waits for a short time and the surface becomes clean
+- The tool goes back at rapid speed and the chips are thrown out
+- The spindle changes its direction and the tool is screwed out
+- The control waits until the operator presses the start button
+> **Dwell:** the axes stand still for the programmed time while the spindle goes on turning.
+> **Why it helps:** the tool finishes one or two full turns at the final depth. So the bottom becomes flat and round and has no step from the feed.
+> **How long:** at 600 rpm one turn takes 60 ÷ 600 = 0.1 s, so a dwell of a few tenths of a second is enough.
+> **Others:** a stop until the button is pressed is M00. A change of the direction of the spindle is used in tapping.
+
+Q. What is the advantage of a canned (fixed) cycle such as G81?
+* Several movements for a hole are called by one single block
+- The hole is made in one movement without the return stroke
+- The diameter of the hole can be changed without a new drill
+- The tools for the holes are put in order by their lengths
+> **Without a cycle:** each hole needs several blocks: rapid to the position, rapid to just above the work, drill at the feed, rapid back.
+> **With G81:** one block contains X, Y, Z, R and F. For all following holes only the new X and Y values are written.
+> **Result:** shorter programs, fewer mistakes, quicker changes.
+> **Note:** the movements themselves are not fewer. Only the writing is shorter.
+> **Family:** G81 drilling, G82 drilling with dwell, G83 deep holes, G84 tapping, and G80 to cancel.
+
+Q. Holes of 8 mm diameter and 70 mm depth are drilled in steel. Which canned cycle should be chosen?
+* G83, peck drilling with repeated withdrawal
+- G81, plain drilling in a single stroke
+- G82, drilling with a dwell at the bottom
+- G84, tapping with reversal of the spindle
+> **Why:** the depth is almost 9 times the diameter. In such a deep hole the chips get stuck and the coolant does not reach the cutting edges.
+> **G83:** the drill goes in by a small depth Q, is drawn out to clear the chips, goes back and drills the next step.
+> **G81:** good for shallow holes, as a rule up to a depth of about 3 times the diameter.
+> **G82:** good for counterbores and blind holes with a clean bottom.
+> **G84:** cuts an internal thread and does not drill.
+
+Q. What does the spindle do in the tapping cycle G84 when the tap has reached its depth?
+* It reverses, and the tap is fed out of the hole
+- It stops, and the tap is pulled out at rapid speed
+- It turns faster, and the tap is lifted at once
+- It goes on in the same direction during the return
+> **Why:** the tap sits in its own thread like a screw in a nut. It can leave the hole only by turning backwards at the right feed.
+> **Feed:** during the whole cycle, feed per revolution = pitch of the thread. With a pitch of 1.5 mm and 200 rpm the feed is 1.5 × 200 = 300 mm/min.
+> **Pulling out without turning:** would tear out the thread or break the tap.
+> **Right-hand thread:** the spindle goes in clockwise and comes out counter-clockwise.
+
+Q. After drilling with G81 the tool moves to X0 Y0 and drills an unwanted hole there. Which code was forgotten?
+* G80, cancelling the canned cycle
+- G40, cancelling the cutter compensation
+- G90, absolute dimensions for the movement
+- G43, compensation of the tool length
+> **Why:** canned cycles are modal. As long as the cycle is active, every block with a new X or Y value makes another hole.
+> **Right way:** after the last hole write **G80**. Then X0 Y0 is again a simple movement.
+> **Note:** on most controls a code such as G00 or G01 also ends the cycle, but G80 is the clear and safe way.
+> **Others:** missing G40 shifts a contour by the radius. Missing G43 gives a wrong depth, but no extra hole.
+
+Q. In a drilling cycle the plane R is 2 mm above the work and the hole goes to Z−24. The feed is 130 mm/min. How long does the drill move with the cutting feed in one hole?
+* 12.0 s
+- 11.1 s
+- 10.2 s
+- 24.0 s
+> **Plane R:** the height at which rapid traverse ends and the feed begins. It lies a little above the surface, so that the drill does not hit the work at rapid speed.
+> **Step 1:** distance with feed = 24 + 2 = 26 mm.
+> **Step 2:** time = 26 ÷ 130 = 0.2 min.
+> **Step 3:** 0.2 × 60 = **12.0 s**.
+> **Typical mistake:** 11.1 s forgets the 2 mm above the surface.
+> **Remember:** a plane R much too high wastes time in every hole.
+= near((24 + 2) / 130 * 60, 12)
+
+Q. The workpiece zero is stored in G54 as X−350 Y−200 (machine coordinates). To which machine position does the spindle go for G54 G90 G00 X40 Y25?
+* X−310 Y−175
+- X−390 Y−225
+- X40 Y25
+- X310 Y175
+> **Machine zero:** a fixed point of the machine, set by the builder. **Workpiece zero:** a point on the part, chosen by the programmer.
+> **Zero offset:** the distance between the two is measured when setting up and stored under G54 (more such memories are G55 to G59).
+> **Step 1:** X = −350 + 40 = −310.
+> **Step 2:** Y = −200 + 25 = −175, so the spindle goes to **X−310 Y−175**.
+> **Benefit:** if the vice stands at another place, only the offset is changed and not the program.
+= (-350 + 40, -200 + 25) == (-310, -175)
+
+Q. Six holes lie evenly on a pitch circle of 100 mm diameter around X0 Y0. The first hole is on the +X axis. What are the coordinates of the next hole counter-clockwise?
+* X25 Y43.3
+- X43.3 Y25
+- X50 Y86.6
+- X25 Y50
+> **Given:** radius R = 100 ÷ 2 = 50 mm, angle between two holes = 360° ÷ 6 = 60°.
+> **Step 1:** X = 50 × cos 60° = 50 × 0.5 = 25 mm.
+> **Step 2:** Y = 50 × sin 60° = 50 × 0.866 = 43.3 mm, so the hole lies at **X25 Y43.3**.
+> **Typical mistakes:** X43.3 Y25 belongs to an angle of 30°. X50 Y86.6 uses the diameter instead of the radius.
+> **Check:** √(25² + 43.3²) = 50 mm.
+= near(50 * cos(rad(360 / 6)), 25) and near(50 * sin(rad(360 / 6)), 43.3)
+
+Q. A rectangular plate 80 mm × 50 mm is milled all round from the outside with a 16 mm end mill. No radius compensation is used. How long is the side of the centre path along the 80 mm edge (corner to corner)?
+* 96 mm
+- 88 mm
+- 64 mm
+- 112 mm
+> **Given:** edge 80 mm, cutter diameter 16 mm, so the radius is 8 mm.
+> **Why longer:** the centre of the cutter must stay 8 mm outside the plate on every side.
+> **Step 1:** add one radius at each end: 80 + 2 × 8 = **96 mm**.
+> **Other side:** 50 + 16 = 66 mm, so the centre path is a rectangle of 96 mm × 66 mm.
+> **Typical mistakes:** 88 mm adds only one radius. 64 mm would be the path inside a pocket of 80 mm.
+> **Easier:** with G41 or G42 the plate itself is programmed and the control calculates this path.
+= 80 + 2 * 16 / 2 == 96
+
+Q. In the APT language, to which kind of statement does "P1 = POINT/20, 30, 0" belong?
+* Geometry statement
+- Motion statement
+- Post-processor statement
+- Auxiliary statement
+> **APT:** Automatically Programmed Tool, the oldest important language for computer-assisted part programming.
+> **Geometry statements:** they define points, lines, circles and planes of the part, for example L1 = LINE/P1, P2.
+> **Motion statements:** they guide the tool along these elements, for example GOTO/P1 or GOLFT/L1.
+> **Post-processor statements:** they give feed, speed and coolant for the machine, for example FEDRAT/ or SPINDL/.
+> **Auxiliary statements:** they name the part, the cutter size and the tolerance, for example CUTTER/12.
+
+Q. In a contouring movement in APT the tool is guided by three surfaces. What does the check surface do?
+* It tells where the present movement has to stop
+- It guides the side of the cutter along the part
+- It supports the bottom of the cutter during the cut
+- It shows how rough the finished surface may be
+> **Part surface:** the bottom of the tool rides on it. It controls the depth and often is not a real face of the part.
+> **Drive surface:** the side of the cutter moves along it. It gives the shape of the contour.
+> **Check surface:** the tool moves until it reaches this surface. The modifiers TO, ON, PAST and TANTO tell exactly where it stops.
+> **Next step:** the check surface often becomes the drive surface of the next movement.
+
+Q. What is the use of a subprogram in CNC programming?
+* A repeated group of blocks is written once and called several times
+- A second machine is controlled from the same program in parallel
+- A broken tool is found by the control while the main program runs
+- A drawing of the finished part is made while the part is being cut
+> **Example:** a pocket with the same shape occurs at five places of a plate. Its blocks are written once as a subprogram, and the main program moves to each place and calls it.
+> **Benefit:** the program becomes shorter, and a change is made at one place only.
+> **Codes on Fanuc type controls:** M98 with the number of the subprogram calls it, and M99 at its end goes back to the main program.
+> **Tip:** the movements in the subprogram are often incremental (G91), so that they work at any place.

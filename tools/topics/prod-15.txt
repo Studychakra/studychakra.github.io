@@ -1,0 +1,445 @@
+## Lathe, drilling, shaping and milling
+
+Q. The height of the centres above the bed of a centre lathe is 200 mm. What is the largest diameter that can turn over the bed?
+* 400 mm
+- 200 mm
+- 100 mm
+- 800 mm
+> **Given:** height of centres h = 200 mm.
+> **Rule:** the work turns about the line of centres. Its radius can be at most the distance from this line down to the bed.
+> **Formula:** swing over bed = 2 × h
+> **Step 1:** 2 × 200 = **400 mm**.
+> **Note:** over the carriage the swing is smaller, because the cross slide stands higher than the bed. A gap in the bed near the headstock allows a larger short job.
+> **Remember:** the size of a lathe is given by the swing (or the height of centres) and the greatest length between centres.
+= 2 * 200 == 400
+
+Q. What is the usual included angle of the point of a lathe centre for general work?
+* 60°
+- 30°
+- 90°
+- 118°
+> **Use:** the cone of the centre fits into the centre hole, which is made with a combined centre drill of the same angle. Good contact is possible only if the two angles are equal.
+> **Heavy work:** for large and heavy jobs 75° or 90° is used, because a blunter point is stronger.
+> **Others:** 118° is the point angle of a standard twist drill for mild steel, and 30° is the angle between the cone surface and the axis of the centre, that is half the included angle.
+> **Shank:** the other end of the centre has a Morse taper, which holds it in the spindle or the tailstock by friction.
+> **Remember:** the small cylindrical hole in front of the cone keeps the tip of the centre free and stores grease.
+
+Q. A casting of irregular shape must be bored at a point that is not at its middle. Which lathe chuck is the most suitable?
+* Four-jaw independent chuck
+- Three-jaw self-centring chuck
+- Spring collet chuck
+- Drill chuck in the tailstock
+> **Reason:** each of the four jaws is moved by its own screw. So an uneven shape can be gripped firmly, and any point of it can be brought onto the axis of the spindle.
+> **Setting:** it takes time, because the point is set true with a scriber or a dial gauge. In return the result can be more accurate than with a self-centring chuck.
+> **Three-jaw chuck:** a scroll moves all the jaws together. It is quick, but fits only round and hexagonal work.
+> **Collet:** holds smooth bar of one size only. **Drill chuck:** holds tools with a straight shank, not castings.
+> **Remember:** very large irregular parts are bolted to a face plate.
+
+Q. Small screws are turned in large numbers from smooth round bar that is fed through the spindle. Which holding device is the best choice?
+* Collet chuck
+- Four-jaw independent chuck
+- Face plate with angle plate
+- Lathe dog with driving plate
+> **Collet:** a slit steel sleeve that is pressed together by a cone. It grips the bar all round in a moment, runs true and does not mark the surface.
+> **Mass production:** the bar is pushed forward to a stop after each part and is gripped again, often without stopping the spindle. So it is common on capstan and automatic lathes.
+> **Limit:** one collet fits only one size of bar, with a very small difference in diameter.
+> **Others:** the four-jaw chuck is slow to set. The face plate is for odd-shaped parts, and the lathe dog drives work that is held between centres.
+> **Remember:** smooth bar in quantity: collet.
+
+Q. How does a follower rest differ from a steady rest on a lathe?
+* It is fixed to the saddle and moves along with the tool
+- It is fixed to the bed and stays at one place
+- It is fixed to the tailstock and presses on the centre
+- It is fixed to the spindle and turns with the work
+> **Follower rest:** it has two jaws, opposite to and above the work, close to the tool. As it travels with the carriage, it supports the bar just where the cutting force pushes it away.
+> **Steady rest:** it has three jaws, is clamped to the bed and supports a long bar at one place, or the free end of a bar for facing and boring.
+> **When needed:** if the length is more than about 10 to 12 times the diameter, the bar bends and the turned part becomes thicker in the middle.
+> **Remember:** the follower follows the tool; the steady stays where it is clamped.
+
+Q. Why is the lead screw of a lathe not used for the ordinary feed in plain turning?
+* To keep its thread accurate for screw cutting
+- To keep the spindle from turning too fast
+- Because it can move the carriage only to the left
+- Because its thread is too fine for turning feeds
+> **Reason:** the pitch of every thread cut on the lathe is copied from the lead screw. If it were used for all turning work, its thread and the half nut would wear and the threads would become inaccurate.
+> **Feed rod:** a separate shaft with a keyway drives the carriage and the cross slide through gears in the apron for ordinary turning and facing.
+> **Others:** the lead screw can turn in both directions, and its pitch of about 6 mm is not fine. It has nothing to do with the spindle speed limit.
+> **Remember:** feed rod for turning, lead screw with half nut for threads. An interlock prevents engaging the two together.
+
+Q. A bar 400 mm long between centres gets a taper over 200 mm of its length, from 60 mm to 50 mm diameter. How far must the tailstock be set over?
+* 10 mm
+- 5 mm
+- 20 mm
+- 2.5 mm
+> **Given:** D = 60 mm, d = 50 mm, taper length l = 200 mm, total length L = 400 mm.
+> **Formula:** $S = \frac{L(D - d)}{2 l}$
+> **Step 1:** D − d = 10 mm.
+> **Step 2:** S = 400 × 10 ÷ (2 × 200) = 4,000 ÷ 400 = **10 mm**.
+> **Typical mistakes:** using only the taper length gives 5 mm, forgetting the 2 gives 20 mm.
+> **Why the total length counts:** the whole bar between the centres is turned about the headstock centre, not only the tapered part.
+> **Remember:** the method suits only long, small tapers, as the centres no longer fit well when the offset is large.
+= near(400 * (60 - 50) / (2 * 200), 10)
+
+Q. A taper from 50 mm to 30 mm diameter over a length of 50 mm is cut with the compound rest. To which angle is the rest set?
+* 11.3°
+- 21.8°
+- 22.6°
+- 5.7°
+> **Given:** D = 50 mm, d = 30 mm, l = 50 mm.
+> **Formula:** $\tan\alpha = \frac{D - d}{2 l}$, where α is half of the cone angle.
+> **Step 1:** D − d = 20 mm and 2 l = 100 mm.
+> **Step 2:** tan α = 20 ÷ 100 = 0.2.
+> **Step 3:** α = **11.3°**.
+> **Typical mistakes:** forgetting the 2 gives tan α = 0.4 and 21.8°. The full cone angle is 2 × 11.3 = 22.6°, but the rest is set to the half angle.
+> **Remember:** the tool moves along the side of the cone, and this side makes half the cone angle with the axis.
+= near(tan(rad(11.3)), (50 - 30) / (2 * 50))
+
+Q. What is an advantage of a taper turning attachment over setting the tailstock over?
+* The lathe centres stay in line and inside tapers can also be cut
+- No guide bar is needed and the tool is fed by hand at any angle
+- The full cone angle can be as large as 120° over a short length
+- The work can be held on a face plate without turning the spindle
+> **How it works:** a guide bar at the back of the lathe is set to half the taper angle. A block slides along it and moves the cross slide while the carriage travels.
+> **Gains:** the centres are not shifted, so the centre holes are not worn unevenly. Power feed can be used, long tapers are possible, and a boring tool can cut inside tapers.
+> **Limit:** the guide bar can be turned only by about 10 to 12°, so steep cones need the compound rest.
+> **Others:** the guide bar is the heart of the attachment, and without rotation of the work nothing is turned.
+> **Remember:** the tailstock method works only on the outside of work held between centres.
+
+Q. Which method of taper turning suits a chamfer-like cone only a few millimetres long in quantity production?
+* Form tool with a straight edge at the taper angle
+- Tailstock set over by a small amount
+- Taper turning attachment with a guide bar
+- Compound rest fed by hand for each part
+> **Form tool:** the whole cutting edge has the slope of the taper. It is simply fed straight into the work, so each cone takes only a few seconds.
+> **Limit:** the edge must be longer than the taper. On long tapers the wide chip gives a large force and chatter.
+> **Others:** setting the tailstock over is for long, slight tapers. The attachment suits long tapers up to about 10°. The compound rest makes short, steep tapers, but it is fed by hand and is slow.
+> **Remember:** length decides: very short: form tool; short and steep: compound rest; long and slight: tailstock or attachment.
+
+Q. A two-start thread of 1.5 mm pitch is cut on a lathe with a lead screw of 6 mm pitch. Which change gears (driver/driven) are right?
+* 40/80
+- 20/80
+- 80/40
+- 60/80
+> **Given:** pitch 1.5 mm, 2 starts, lead screw pitch 6 mm (single start).
+> **Formula:** $\frac{\text{driver}}{\text{driven}} = \frac{\text{lead of the work}}{\text{lead of the lead screw}}$
+> **Step 1:** lead of the work = starts × pitch = 2 × 1.5 = 3 mm.
+> **Step 2:** ratio = 3 ÷ 6 = 1/2.
+> **Step 3:** gears with the ratio 1/2: **40/80**.
+> **Typical mistakes:** taking the pitch in place of the lead gives 1.5 ÷ 6 = 20/80. Turning the ratio upside down gives 80/40.
+> **Remember:** the carriage must move by one lead, not by one pitch, in each turn of the work.
+= near(2 * 1.5 / 6, 40 / 80)
+
+Q. Why does the change gear set of a lathe with an inch lead screw contain a gear with 127 teeth?
+* To cut exact metric threads, since 1 inch is 127/5 mm
+- To cut multi-start threads, since 127 has many factors
+- To reverse the lead screw without changing its speed
+- To increase the spindle speed for very fine threads
+> **Calculation:** 1 inch = 25.4 mm = 127/5 mm. So the ratio for a metric pitch on an inch lead screw always contains the number 127.
+> **Example:** pitch p mm, lead screw with n threads per inch: driver/driven = p × n ÷ 25.4 = 5 p n ÷ 127. So the gear with 127 teeth is a driven gear.
+> **Prime number:** 127 cannot be split into smaller factors. So it cannot be replaced by two smaller gears.
+> **Others:** the direction is changed by an idler (tumbler) gear, and the spindle speed is set in the headstock.
+> **Remember:** 127 connects the inch and the millimetre.
+
+Q. A bar of 50 mm diameter is turned at 78.5 m/min with a feed of 0.2 mm/rev. How long do two passes over 150 mm take, without idle time?
+* 3.0 min
+- 1.5 min
+- 0.6 min
+- 6.0 min
+> **Given:** D = 50 mm, V = 78.5 m/min, f = 0.2 mm/rev, L = 150 mm, 2 passes.
+> **Formulas:** $N = \frac{1000 V}{\pi D}$ and $t = \frac{L}{f N}$ for each pass.
+> **Step 1:** N = 78,500 ÷ (3.14 × 50) = 500 rpm.
+> **Step 2:** feed speed = 0.2 × 500 = 100 mm/min.
+> **Step 3:** one pass = 150 ÷ 100 = 1.5 min.
+> **Step 4:** two passes = 2 × 1.5 = **3.0 min**.
+> **Typical mistake:** stopping after one pass gives 1.5 min.
+> **Remember:** in practice a few millimetres for approach and overrun are added to the length.
+= near(2 * 150 / (0.2 * 1000 * 78.5 / (pi * 50)), 3.0)
+
+Q. How does a capstan lathe differ from a turret lathe?
+* Its turret sits on a slide that moves on a clamped saddle
+- Its turret is fixed to the saddle, which moves on the bed
+- It has a tailstock in addition to the hexagonal turret
+- It is built for heavier bars and for larger cuts
+> **Capstan (ram type):** the saddle is clamped to the bed, and only the light slide with the turret moves forward. It is quick and easy to move, so it suits small, light work.
+> **Turret lathe (saddle type):** the turret sits directly on the saddle, and the whole saddle slides along the bed. It is stiffer and takes heavy bars and deep cuts.
+> **Common to the two:** a hexagonal turret with up to six tool stations stands in the place of the tailstock. The turret turns to the next tool on its return.
+> **Remember:** capstan: light and fast. Turret: heavy and rigid. They suit batches, as setting takes long but each part is then quick.
+
+Q. What happens when a turning tool is set slightly above the centre line of the work in external turning?
+* The effective rake becomes larger and the clearance smaller
+- The effective rake becomes smaller and the clearance larger
+- The effective rake and the clearance both become larger
+- The effective rake and the clearance both stay unchanged
+> **Geometry:** the working angles are measured from the radius through the cutting point. Above the centre this radius slopes, so the work surface leans towards the flank of the tool.
+> **Result:** the rake angle in action grows, and the clearance shrinks by the same amount. If the tool is set too high, the flank rubs.
+> **Below the centre:** the opposite happens. The clearance grows, the rake falls, and the work tends to climb over the tool.
+> **Rule:** set the tool at centre height. In facing a wrong height also leaves a small stump in the middle.
+> **Remember:** the sum of rake, lip and clearance angle stays 90°.
+
+Q. Which of these lathe operations produces its result by pressing and not by cutting chips?
+* Knurling
+- Grooving
+- Facing
+- Parting off
+> **Knurling:** hardened rollers with teeth are pressed into the turning work. The metal flows up between the teeth and forms a diamond or straight pattern for a good grip.
+> **Result:** no chip is removed, and the outside diameter even becomes a little larger.
+> **Conditions:** low speed, large pressure and plenty of oil.
+> **Others:** grooving cuts a narrow channel, facing makes the end flat, and parting off cuts the finished piece from the bar. All of them remove chips with a single point tool.
+> **Remember:** because of the swelling the bar is turned slightly smaller before knurling.
+
+Q. Which drill point angle is usually chosen for hard steel in place of the standard 118°?
+* About 135°
+- About 60°
+- About 90°
+- About 75°
+> **Reason:** a flatter point makes the cutting lips shorter and the chip thicker and narrower. The torque becomes smaller, and the corners of the lips are stronger.
+> **Price:** the axial thrust becomes larger, and the drill tends to wander at the start. So a split point or a centre mark helps.
+> **Small angles:** pointed drills of about 60° to 90° are used for soft materials such as wood, plastics and some soft non-ferrous metals.
+> **Lip clearance:** it is made smaller for hard metals and larger for soft ones, usually 8° to 15°.
+> **Remember:** the harder the metal, the larger the point angle.
+
+Q. What is the aim of thinning the web of a twist drill at its point?
+* To shorten the chisel edge and lower the thrust force
+- To lengthen the chisel edge and guide the drill better
+- To widen the flutes so that the drilled hole is larger
+- To reduce the friction of the margins in the hole
+> **Chisel edge:** it lies across the centre of the drill, where the cutting speed is almost zero and the rake is strongly negative. It does not cut but squeezes the metal away.
+> **Effect:** this edge alone causes about half or more of the axial thrust. When the web is ground thinner at the point, the edge is shorter and the drill goes in more easily.
+> **When needed:** the web gets thicker towards the shank for strength. So each regrinding makes the chisel edge longer.
+> **Others:** the hole size is given by the lips and margins, and the margins are not touched by web thinning.
+> **Remember:** a small pilot hole has the same effect for large drills.
+
+Q. The rough surface of a casting around a bolt hole is machined just enough to give a flat seat for the washer. What is this operation called?
+* Spot facing
+- Counterboring
+- Countersinking
+- Trepanning
+> **Spot facing:** a shallow flat ring, square to the hole axis, is cleaned around the hole. The bolt head or washer then sits evenly, and the bolt is not bent.
+> **Counterboring:** uses a similar tool but goes deeper, so that the whole head of a socket screw sinks into the part.
+> **Countersinking:** makes a conical mouth for a flat-head screw or removes the burr.
+> **Trepanning:** cuts a ring-shaped groove right through for a large hole, leaving a core that can be used again.
+> **Remember:** spot face: only a flat seat. Counterbore: a seat with depth.
+
+Q. A drilled hole is finished with a reamer. What does the reamer do to this hole?
+* It improves size and finish but follows the axis of the drilled hole
+- It corrects the position of a hole that was drilled off centre
+- It removes about 5 mm from the diameter in a single pass
+- It cuts at a higher speed than the drill did before
+> **Reamer:** a tool with many straight or helical edges that removes only a thin layer, usually 0.1 to 0.4 mm on the diameter.
+> **Why it follows the hole:** the reamer is guided by the walls of the existing hole. So a hole at the wrong place or with a slanting axis stays there.
+> **To correct the axis:** the hole is bored with a single point tool, whose path does not depend on the old hole.
+> **Speed:** about half to two thirds of the drilling speed, with a larger feed.
+> **Remember:** drill for the hole, bore for the position, ream for size and finish.
+
+Q. Which order of operations gives a hole with accurate position, accurate size and smooth finish?
+* Centre drilling, drilling, boring, reaming
+- Drilling, centre drilling, reaming, boring
+- Reaming, centre drilling, drilling, boring
+- Centre drilling, reaming, drilling, boring
+> **Centre drilling:** a short stiff drill marks the exact place, so the long twist drill does not wander.
+> **Drilling:** removes most of the metal, but the hole is a little oversize, rough and not perfectly straight.
+> **Boring:** a single point tool corrects the position and the straightness of the axis.
+> **Reaming:** takes off the last few tenths of a millimetre and gives the final size and finish. It must come last, as it cannot correct the position.
+> **Remember:** each step repairs the faults of the step before it. For still finer bores honing follows.
+
+Q. An M12 thread with a pitch of 1.75 mm is to be tapped. Which drill size is right according to the usual rule?
+* 10.25 mm
+- 12.00 mm
+- 8.50 mm
+- 11.10 mm
+> **Given:** major diameter D = 12 mm, pitch P = 1.75 mm.
+> **Rule:** tap drill diameter = D − P
+> **Step 1:** 12 − 1.75 = **10.25 mm** (in practice a 10.2 mm drill is taken).
+> **Meaning:** this leaves a thread depth of about 80% of the full height, which is strong enough and keeps the torque on the tap low.
+> **Typical mistakes:** a 12 mm hole leaves no metal for the thread. With 8.50 mm (two pitches subtracted) the tap would jam and break.
+> **Remember:** M10 × 1.5 needs 8.5 mm, M8 × 1.25 needs 6.75 mm (6.8 mm drill).
+= near(12 - 1.75, 10.25)
+
+Q. A 20 mm drill runs at 400 rpm with a feed of 0.2 mm/rev. The plate is 50 mm thick and 6 mm are added for the drill point. How long does the drilling take?
+* 42 s
+- 37.5 s
+- 84 s
+- 4.2 s
+> **Given:** N = 400 rpm, f = 0.2 mm/rev, thickness 50 mm, allowance for the point 6 mm.
+> **Formula:** $t = \frac{L}{f N}$, with L = thickness + point allowance.
+> **Step 1:** L = 50 + 6 = 56 mm.
+> **Step 2:** feed speed = 0.2 × 400 = 80 mm/min.
+> **Step 3:** t = 56 ÷ 80 = 0.7 min = **42 s**.
+> **Typical mistake:** without the allowance the result is 50 ÷ 80 = 0.625 min = 37.5 s. The hole would then not have its full diameter at the far side.
+> **Remember:** for a 118° point the allowance is about 0.3 × D, here 0.3 × 20 = 6 mm.
+= near((50 + 0.3 * 20) / (0.2 * 400) * 60, 42)
+
+Q. A blind hole must be threaded right down to the bottom by hand. Which tap of the set comes last?
+* Bottoming (plug) tap
+- Taper (first) tap
+- Second (intermediate) tap
+- Left-hand (reverse) tap
+> **Set of three:** the taper tap has a long chamfer over about 8 to 10 threads, so it starts easily and straight. The second tap has a shorter chamfer and cuts deeper.
+> **Last tap:** it has full threads almost to its end, with a chamfer of only 1 to 2 threads. So the thread reaches the bottom of the hole.
+> **Through holes:** the taper tap alone can be enough, because its chamfered part passes right through.
+> **Hand work:** turn the tap back about a quarter turn now and then to break the chip, and use oil for steel.
+> **Remember:** the hole is drilled a little deeper than the thread, so that the chips have room.
+
+Q. A shaper makes 40 double strokes per minute with a stroke of 300 mm. The return takes 2/3 of the time of the cutting stroke. What is the mean cutting speed?
+* 20 m/min
+- 12 m/min
+- 24 m/min
+- 30 m/min
+> **Given:** N = 40 per minute, L = 300 mm = 0.3 m, m = return time ÷ cutting time = 2/3.
+> **Formula:** $V = N L (1 + m)$
+> **Step 1:** time of one double stroke = 1/40 min.
+> **Step 2:** the cutting stroke takes 1 ÷ (1 + 2/3) = 3/5 of it, which is 0.015 min.
+> **Step 3:** V = 0.3 ÷ 0.015 = **20 m/min**.
+> **Typical mistakes:** N × L alone gives 12 m/min. Taking equal times for cutting and return gives 24 m/min.
+> **Remember:** the quick return saves idle time, so the mean speed of the return stroke is higher, here 30 m/min.
+= near(40 * 0.3 * (1 + 2 / 3), 20)
+
+Q. A plate 200 mm wide is shaped with a feed of 0.5 mm per double stroke at 40 double strokes per minute. How long does one pass over the plate take?
+* 10 min
+- 5 min
+- 2.5 min
+- 20 min
+> **Given:** width B = 200 mm, feed f = 0.5 mm per double stroke, N = 40 double strokes per minute.
+> **Formula:** $t = \frac{B}{f N}$
+> **Step 1:** number of double strokes = 200 ÷ 0.5 = 400.
+> **Step 2:** t = 400 ÷ 40 = **10 min**.
+> **Typical mistakes:** counting the return stroke as a cutting stroke too gives 5 min. But the shaper cuts only in the forward stroke, and the feed is given before each new one.
+> **Remember:** the width decides the number of strokes, while the length of the plate decides the time of one stroke.
+= near(200 / (0.5 * 40), 10)
+
+Q. What is a special advantage of a hydraulic shaper over a mechanical shaper with crank and slotted link?
+* The cutting speed is nearly constant over the whole stroke
+- The return stroke is slower than the cutting stroke
+- The stroke length is always exactly the same at the end
+- The machine needs no motor and no pump to move the ram
+> **Hydraulic drive:** a pump delivers a constant flow of oil to the cylinder. So the ram moves with almost constant speed, except at the ends of the stroke.
+> **Mechanical drive:** the speed of the ram changes all the time. It is zero at the ends and greatest near the middle.
+> **Further gains:** stepless change of speed and stroke, quiet running, and a relief valve that protects tool and machine against overload.
+> **Weak point:** the stopping point of the stroke varies a little, so work up to a shoulder is less exact than with a crank.
+> **Return stroke:** it is quick in both kinds, as the oil acts on the smaller area of the piston on the rod side.
+
+Q. Which statement about these machine tools is right?
+* In a slotter the ram with the tool moves up and down
+- In a planer the tool moves to and fro over fixed work
+- In a shaper the work moves to and fro under a fixed tool
+- In a slotter the work is moved up and down past the tool
+> **Slotter:** the ram moves vertically, and a round table can turn the work. So it cuts keyways in hubs, inside corners, and curved surfaces.
+> **Planer:** the heavy table with the work moves to and fro, and the tools stand still during the cut. Several tools can cut at the same time.
+> **Shaper:** the tool on the ram makes the cutting movement, and the table feeds the work sideways between two strokes.
+> **Remember:** small work: shaper (tool moves). Large work: planer (work moves). Upright cuts and inside forms: slotter.
+
+Q. A milling cutter with 8 teeth turns at 200 rpm. The feed per tooth is 0.1 mm. What is the table feed?
+* 160 mm/min
+- 20 mm/min
+- 80 mm/min
+- 1,600 mm/min
+> **Given:** feed per tooth fz = 0.1 mm, number of teeth z = 8, N = 200 rpm.
+> **Formula:** $f_m = f_z \times z \times N$
+> **Step 1:** feed per turn of the cutter = 0.1 × 8 = 0.8 mm.
+> **Step 2:** table feed = 0.8 × 200 = **160 mm/min**.
+> **Typical mistake:** forgetting the number of teeth gives only 20 mm/min.
+> **Why feed per tooth is used:** it decides the load on each cutting edge. Too much breaks the tooth, too little lets it rub.
+> **Remember:** three feeds belong together: per tooth, per revolution and per minute.
+= near(0.1 * 8 * 200, 160)
+
+Q. A block 300 mm long is slab milled with a cutter of 100 mm diameter at 10 mm depth of cut. The table feed is 110 mm/min. What is the time for one pass, including the approach?
+* 3.0 min
+- 2.7 min
+- 3.6 min
+- 2.5 min
+> **Given:** L = 300 mm, D = 100 mm, d = 10 mm, table feed 110 mm/min.
+> **Formula:** approach $A = \sqrt{d (D - d)}$ and $t = \frac{L + A}{f_m}$
+> **Step 1:** A = √(10 × 90) = √900 = 30 mm.
+> **Step 2:** travel = 300 + 30 = 330 mm.
+> **Step 3:** t = 330 ÷ 110 = **3.0 min**.
+> **Typical mistakes:** without the approach the time is 2.7 min. Adding the whole diameter of the cutter gives 3.6 min.
+> **Remember:** the cutter touches the work before its axis reaches the edge. So a large cutter with a deep cut needs a longer approach.
+= near((300 + sqrt(10 * (100 - 10))) / 110, 3.0)
+
+Q. For which job is up milling usually preferred to down milling?
+* Milling a casting with a hard, sandy skin
+- Finish milling of thin and flexible sheets
+- Milling on a machine with a backlash eliminator
+- Milling where the cutter has to press the work down
+> **Hard skin:** in up milling each tooth starts in the clean metal below and comes out through the scale. In down milling each tooth would hit the hard skin first and become blunt soon.
+> **Old machines:** up milling is also safe with play in the feed screw, because the cutting force acts against the feed.
+> **Weak points of up milling:** the tooth rubs before it bites, and the force tends to lift the work, so strong clamps are needed.
+> **Others:** thin sheets, a backlash eliminator and a force that presses the work down all speak for down milling.
+> **Remember:** down milling gives a better finish and longer tool life on clean metal and a rigid machine.
+
+Q. Several cutters of different diameters and widths sit side by side on one arbor and mill a complete profile in one pass. What is this called?
+* Gang milling
+- Straddle milling
+- Face milling
+- Climb milling
+> **Gang milling:** two or more cutters, often plain and side cutters of different sizes, work together. Flat surfaces, steps and slots are made in one pass.
+> **Gain:** it saves time in quantity production, and the distances between the surfaces are always the same. The setting of the arbor takes longer.
+> **Straddle milling:** two side cutters with a spacer between them mill only the two outer parallel sides, for example of a hexagon.
+> **Others:** in face milling the cutter axis is at right angles to the surface. Climb (down) milling tells only the direction of feed.
+> **Speed:** it is chosen for the cutter with the largest diameter.
+
+Q. A gear with 28 teeth is cut with simple indexing on a 40 : 1 dividing head. How far is the crank turned for each tooth?
+* 1 turn and 9 holes on the 21-hole circle
+- 1 turn and 3 holes on the 21-hole circle
+- 1 turn and 12 holes on the 21-hole circle
+- 2 turns and 9 holes on the 21-hole circle
+> **Given:** number of divisions N = 28, ratio of worm and wheel 40 : 1.
+> **Formula:** crank turns = 40 ÷ N
+> **Step 1:** 40 ÷ 28 = 1 12/28 = 1 3/7 turns.
+> **Step 2:** a hole circle that can be divided by 7 is needed, for example 21: 3/7 = 9/21.
+> **Step 3:** so **1 turn and 9 holes on the 21-hole circle**.
+> **Typical mistake:** 12 is the remainder of 40 ÷ 28. It belongs to 28ths of a turn and not to the 21-hole circle, where 12 holes would be 4/7 of a turn.
+> **Remember:** the sector arms are set to 9 spaces, so 10 holes lie between them.
+= near(1 + 9 / 21, 40 / 28)
+
+Q. Two slots on a shaft must be 24° apart. How many turns of the crank of a 40 : 1 dividing head are needed?
+* 2 turns and 12 holes on the 18-hole circle
+- 1 turn and 12 holes on the 18-hole circle
+- 2 turns and 6 holes on the 18-hole circle
+- 1 turn and 6 holes on the 18-hole circle
+> **Given:** angle 24°, ratio 40 : 1.
+> **Formula:** one turn of the crank turns the work by 360° ÷ 40 = 9°, so crank turns = angle ÷ 9°.
+> **Step 1:** 24 ÷ 9 = 2 6/9 = 2 2/3 turns.
+> **Step 2:** on a circle of 18 holes, 2/3 turn = 12 holes.
+> **Step 3:** so **2 turns and 12 holes on the 18-hole circle**.
+> **Check:** 2 turns give 18° and 12 of 18 holes give 6°, together 24°.
+> **Remember:** the number 9 is the key of angular indexing. On the 18-hole circle one hole is exactly half a degree.
+= near((2 + 12 / 18) * 9, 24)
+
+Q. For 61 divisions by differential indexing, 60 divisions are assumed on a 40 : 1 dividing head. What is the size of the gear ratio between the work spindle and the index plate?
+* 2/3
+- 3/2
+- 1/60
+- 40/61
+> **Given:** wanted N = 61, assumed A = 60.
+> **Formula:** $\text{ratio} = \frac{40 (A - N)}{A}$
+> **Step 1:** A − N = 60 − 61 = −1.
+> **Step 2:** ratio = 40 × (−1) ÷ 60 = −2/3, so its size is **2/3**, for example gears 32 and 48.
+> **Sign:** minus means that the index plate must turn against the crank, which is arranged with an idler gear.
+> **Crank movement:** 40 ÷ 60 = 2/3 turn for each division, for example 12 holes on the 18-hole circle.
+> **Remember:** the assumed number must be near the wanted one and must be possible with simple indexing.
+= near(abs(40 * (60 - 61) / 60), 2 / 3)
+
+Q. How is the required rotation produced in compound indexing?
+* By two separate movements on two hole circles of the same plate
+- By gears that connect the work spindle with the index plate
+- By turning the spindle directly with a plate of 24 holes
+- By one movement of the crank on a single circle of holes
+> **Method:** first the crank is turned in the usual way on one hole circle. Then the back pin is released, and the plate together with the crank is turned on a second circle, in the same or in the opposite direction.
+> **Result:** the movement of the work is the sum or the difference of the two. Example for 69 divisions: 21/23 − 11/33 = 40/69.
+> **Weak point:** errors are easily made, so differential indexing has replaced it.
+> **Others:** gears between spindle and plate belong to differential indexing, a plate of 24 holes to direct (rapid) indexing, and one movement to simple indexing.
+
+Q. A keyway 3 mm deep is broached. Each cutting tooth removes a layer of 0.05 mm. How many cutting teeth are needed?
+* 60
+- 15
+- 150
+- 30
+> **Given:** total depth h = 3 mm, rise per tooth 0.05 mm.
+> **Formula:** number of cutting teeth = h ÷ rise per tooth
+> **Step 1:** 3 ÷ 0.05 = **60**.
+> **In practice:** the last teeth of these are semi-finishing teeth with a smaller rise. Some finishing teeth without any rise are added, which only give the exact size.
+> **Length:** with a tooth spacing of, say, 10 mm the cutting part alone would be 600 mm long. This is why broaches are long and expensive.
+> **Use:** they pay only in quantity production, for keyways, splines and square holes. Roughing and finishing are done in one stroke.
+> **Remember:** the feed is built into the tool, the machine gives only the cutting movement.
+= near(3 / 0.05, 60)

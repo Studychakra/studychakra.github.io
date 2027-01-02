@@ -1,0 +1,427 @@
+## PERT and CPM
+
+Q. For which project is CPM a better choice than PERT?
+* A building of a known type whose activity times are well known
+- A new rocket motor whose tests have never been done before
+- A medical research project with a very uncertain time plan
+- A first prototype of an aircraft made of a new material
+> **Why:** CPM works with one fixed time for each activity, taken from experience. So it suits construction, overhaul and maintenance work that has been done in a similar way before.
+> **PERT:** it uses three time estimates and probability. It is meant for research and development, where nobody knows the times exactly, as in the other three projects.
+> **Further difference:** CPM also looks at the cost and at the crashing of activities, PERT mainly at the time.
+> **Remember:** CPM = deterministic and activity-oriented, PERT = probabilistic and event-oriented.
+
+Q. For which project was PERT developed in the years around 1958?
+* The Polaris missile programme of the US Navy
+- The maintenance of chemical plants at Du Pont
+- The moving assembly line of the Ford company
+- The just-in-time production of the Toyota company
+> **Right answer:** the US Navy had to coordinate thousands of firms and very uncertain development times for the Polaris submarine missile. PERT means Programme Evaluation and Review Technique.
+> **CPM:** the critical path method was developed at about the same time by Du Pont and Remington Rand for the building and shutdown of chemical plants, where the times were known.
+> **Others:** the moving assembly line came into use at Ford in 1913, and just-in-time production was developed at Toyota.
+> **Remember:** the origin explains the character: PERT for research, CPM for known work.
+
+Q. Which of these is an event and not an activity in a project network?
+* Foundation completed
+- Digging of the trench
+- Painting of the walls
+- Curing of the concrete
+> **Rule:** an event (node) is a point in time, the start or the finish of some work. It uses neither time nor resources.
+> **Activity:** it is a piece of work or a waiting time between two events, and it needs time. In an arrow diagram it is drawn as an arrow.
+> **Others:** digging, painting and curing go on for some days. Curing is an activity even though hardly anyone works, because it needs time.
+> **Help:** names of events often use "started" or "completed", names of activities use a form with "-ing".
+
+Q. Two activities P and Q both start at event 2 and both end at event 5. Why is a dummy activity added to an arrow network in this case?
+* So that each activity gets its own pair of event numbers
+- So that the time of the project becomes a little longer
+- So that the cost of both activities can be added together
+- So that the critical path goes through both activities
+> **Why:** an activity is named by its tail and head event. Without a dummy both would be called 2–5, and a computer or a reader could not tell them apart.
+> **How:** one of them ends at a new event 4, and a dummy (dashed arrow) goes from 4 to 5.
+> **Second use of dummies:** to show a dependence correctly, for example when C follows A and B, but D follows B only.
+> **Remember:** a dummy has zero duration and needs no resources, so it does not change the time or the cost of the project.
+
+Q. In a network the activities lead from event 3 to 5, from 5 to 7 and from 7 back to 3. What is this error called?
+* Looping
+- Dangling
+- Crashing
+- Merging
+> **Right answer:** the path goes round in a circle, so each of these activities would have to wait for itself. This is called looping or cycling, and the work could never start.
+> **Dangling:** an event other than the last one from which no activity goes on.
+> **Crashing:** shortening an activity at extra cost. It is not an error.
+> **Merging:** several activities end at one event (merge event), which is quite normal.
+> **How to avoid it:** number the events so that every arrow goes from a smaller to a larger number. Then a loop cannot occur.
+
+Q. The events of a network are numbered by Fulkerson's rule. What is true for every activity arrow after that?
+* The number at its head is larger than the number at its tail
+- The number at its head is exactly one more than at its tail
+- The number at its tail is equal to the duration in days
+- The number at its tail is larger than the number at its head
+> **The rule in steps:** the event with no incoming arrow gets number 1. Cross out (in thought) all arrows leaving it. The events that now have no incoming arrow get the next numbers, and so on to the last event.
+> **Result:** each arrow goes from a smaller to a larger number, so no loop can exist.
+> **Others:** the numbers need not follow one after the other. An activity 2–6 is allowed, and many planners leave gaps (10, 20, 30) for later changes. The numbers have nothing to do with the durations.
+
+Q. What is an advantage of an activity-on-node (AON) network over an activity-on-arrow (AOA) network?
+* Dependences can be shown without dummy activities
+- The durations of the activities are no longer needed
+- The critical path can be found without any calculation
+- The cost of each activity becomes lower than before
+> **Right answer:** in an AON network each box is an activity, and the arrows only show which activity follows which. So no dummy activities are needed to show the logic.
+> **AOA network:** the arrow is the activity and the circle is an event. Dummies are needed there for parallel activities and for some dependences.
+> **Others:** durations, forward pass and backward pass are needed in both kinds, and a way of drawing does not change any cost.
+> **Use:** most computer programs for project planning work with AON (precedence) networks. They may have one start box and one end box of zero time.
+
+Q. Activities of a project: A (3 days) and B (5 days) start at once; C (4 days) follows A; D (6 days) follows B; E (2 days) follows C and D; F (7 days) follows C. Which path is critical?
+* A, C, F
+- B, D, E
+- A, C, E
+- B, D, F
+> **Rule:** the critical path is the path with the longest total time from start to end.
+> **Path A, C, F:** 3 + 4 + 7 = 14 days.
+> **Path A, C, E:** 3 + 4 + 2 = 9 days.
+> **Path B, D, E:** 5 + 6 + 2 = 13 days.
+> **Answer:** **A, C, F** with 14 days is the longest path, so the project takes 14 days.
+> **Careful:** B, D, F is no path at all, because F follows only C. The path with the longest first activities need not be the critical one.
+= max(3 + 4 + 7, 3 + 4 + 2, 5 + 6 + 2) == 3 + 4 + 7
+
+Q. Activities of a project: A 4 days; B 6 days after A; C 5 days after A; D 3 days after B; E 7 days after C; F 2 days after D and E. What is the total float of activity B?
+* 3 days
+- 0 days
+- 6 days
+- 1 day
+> **Given:** two paths: A, B, D, F and A, C, E, F.
+> **Step 1:** A, B, D, F = 4 + 6 + 3 + 2 = 15 days.
+> **Step 2:** A, C, E, F = 4 + 5 + 7 + 2 = 18 days. This is the critical path.
+> **Step 3:** B lies only on the path of 15 days, so its total float = 18 − 15 = **3 days**.
+> **Check with dates:** earliest start of B = 4. Latest finish of B = 18 − 2 − 3 = 13, latest start = 13 − 6 = 7, and 7 − 4 = 3.
+> **Remember:** B and D share these 3 days. If B uses them, nothing is left for D.
+= max(4+6+3+2, 4+5+7+2) - (4+6+3+2) == 3
+
+Q. Activity K can start only when X, Y and Z are all finished. In the forward pass X ends on day 12, Y on day 9 and Z on day 14. What is the earliest start of K?
+* Day 14
+- Day 9
+- Day 12
+- Day 35
+> **Given:** earliest finish of the three activities before K: 12, 9 and 14.
+> **Rule of the forward pass:** where several activities meet, take the **largest** earliest finish, because K must wait for the last one.
+> **Step 1:** max(12, 9, 14) = 14.
+> **Answer:** K can start on **day 14** at the earliest.
+> **Typical mistakes:** taking the smallest value (that is the rule of the backward pass), or adding the days, although the three activities run side by side.
+> **Remember:** forward = maximum, backward = minimum.
+= max(12, 9, 14) == 14
+
+Q. Three activities start from event 6. They take 8, 7 and 15 days and lead to events with the latest times day 30, day 26 and day 35. What is the latest time of event 6?
+* Day 19
+- Day 22
+- Day 20
+- Day 26
+> **Given:** latest times of the next events 30, 26, 35 and durations 8, 7, 15.
+> **Rule of the backward pass:** latest time of an event = **smallest** value of (latest time of the next event − duration).
+> **Step 1:** 30 − 8 = 22.
+> **Step 2:** 26 − 7 = 19.
+> **Step 3:** 35 − 15 = 20.
+> **Step 4:** the smallest value is 19, so event 6 must be reached by **day 19**.
+> **Check:** if event 6 came on day 20, the activity of 7 days would end on day 27, one day after the allowed day 26.
+> **Remember:** backward = minimum.
+= min(30 - 8, 26 - 7, 35 - 15) == 19
+
+Q. An activity can start on day 6 at the earliest and takes 5 days. The event at its end has the earliest time day 15 and the latest time day 18. What is the free float of the activity?
+* 4 days
+- 7 days
+- 9 days
+- 3 days
+> **Given:** earliest start 6, duration 5, head event: earliest 15, latest 18.
+> **Formula:** free float = earliest time of the head event − earliest start − duration.
+> **Step 1:** 15 − 6 − 5 = **4 days**.
+> **Compare:** the total float uses the latest time of the head event: 18 − 6 − 5 = 7 days.
+> **Meaning:** the activity may be 4 days late without touching any later activity. Between 4 and 7 days late it disturbs the next activities, but not the end of the project.
+> **Remember:** total float − free float = slack of the head event, here 18 − 15 = 3 days.
+= 15 - 6 - 5 == 4 and 18 - 6 - 5 == 7
+
+Q. The tail event of an activity has the earliest time day 10 and the latest time day 12. The head event has the earliest time day 20 and the latest time day 24. The activity takes 6 days. What is its independent float?
+* 2 days
+- 4 days
+- 8 days
+- 6 days
+> **Given:** tail event 10 and 12, head event 20 and 24, duration 6.
+> **Formula:** independent float = earliest time of the head event − latest time of the tail event − duration.
+> **Step 1:** 20 − 12 − 6 = **2 days**.
+> **Compare:** total float = 24 − 10 − 6 = 8 days, and free float = 20 − 10 − 6 = 4 days.
+> **Meaning:** these 2 days are left even in the worst case: the activities before finish as late as possible, and the ones after start as early as possible.
+> **Remember:** if the result is negative, the independent float is taken as zero.
+= 20 - 12 - 6 == 2 and 20 - 10 - 6 == 4 and 24 - 10 - 6 == 8
+
+Q. Which order of the three floats of an activity is always right?
+* Total float ≥ free float ≥ independent float
+- Free float ≥ total float ≥ independent float
+- Independent float ≥ free float ≥ total float
+- Total float ≥ independent float ≥ free float
+> **Why:** free float = total float − slack of the head event. Independent float = free float − slack of the tail event. A slack is not negative in a normal plan, so each step can only make the float smaller.
+> **Total float:** the delay that does not delay the whole project.
+> **Free float:** the delay that does not delay the next activities.
+> **Independent float:** the spare time that is not influenced by others before or after.
+> **Special case:** on the critical path all three are zero, which also agrees with this order.
+
+Q. What is the difference between slack and float in a network?
+* Slack belongs to an event, float belongs to an activity
+- Slack belongs to an activity, float belongs to an event
+- Slack is measured in rupees, float is measured in days
+- Slack is used only in CPM, float is used only in PERT
+> **Slack of an event** = latest time − earliest time of this event. It shows how late the event may happen without delaying the project.
+> **Float of an activity** = spare time within which the activity can be moved or stretched. Total, free and independent float are its kinds.
+> **Units:** both are times, such as days or weeks.
+> **Use of the words:** slack is the usual word in PERT, which looks at events. Float is the usual word in CPM, which looks at activities.
+> **Remember:** events on the critical path have the smallest slack, usually zero.
+
+Q. An activity of a project has a total float of zero. What does this tell the planner?
+* A delay of this activity delays the whole project
+- This activity needs neither time nor any resources
+- This activity can be left out of the project plan
+- A delay of this activity will use up its free float
+> **Right answer:** zero total float means that the earliest and the latest dates are the same, so there is no spare time. Such an activity is critical, and it lies on the critical path.
+> **Others:** an activity without time and resources is a dummy. Critical activities cannot be left out. And when the total float is zero, the free float is zero too, so there is nothing to use up.
+> **Practice:** the project manager watches the critical activities first and sends extra people there.
+> **Remember:** a project can have more than one critical path.
+
+Q. A calculation with a fixed finishing date gives a negative total float for some activities. What does it mean?
+* The project cannot meet the date unless some work is shortened
+- The project will be finished earlier than the fixed date
+- The activities with this float are only dummy activities
+- The activities with this float can be delayed without harm
+> **Why:** a negative float appears when the date fixed for the end is earlier than the length of the critical path. The latest start of an activity then lies before its earliest start, which is impossible.
+> **What to do:** crash critical activities, do some work side by side, or agree on a later date.
+> **Positive float:** there is spare time. **Zero float:** the resources and time are just enough.
+> **Others:** a dummy has zero duration, which has nothing to do with a negative float. A delay would make the situation even worse.
+
+Q. A non-critical activity has a total float of 3 days. Because of a strike it takes 5 days longer than planned. Nothing else changes. By how much is the project delayed?
+* 2 days
+- 5 days
+- 3 days
+- 8 days
+> **Given:** total float 3 days, delay of the activity 5 days.
+> **Rule:** the float takes up the delay first. Only the rest delays the end of the project.
+> **Step 1:** 5 − 3 = **2 days**.
+> **Meaning:** after 3 days of delay the path of this activity is as long as the critical path. From then on it is critical itself, and each further day counts fully.
+> **Remember:** a non-critical path can become the critical one during the work. That is why the network must be updated regularly.
+> **For a critical activity** (float zero) all 5 days would go into the project time.
+= max(0, 5 - 3) == 2
+
+Q. What is the optimistic time of an activity in PERT?
+* The shortest time, if everything goes unusually well
+- The average time of many earlier projects of this kind
+- The time that occurs most often under normal conditions
+- The time that is reached after spending extra money
+> **Right answer:** the optimistic time is the least possible time, when no difficulty at all arises. The chance to do better than this is very small.
+> **Most likely time:** the time that would occur most often if the activity were repeated many times.
+> **Pessimistic time:** the longest time, if nearly everything goes wrong, but without disasters like an earthquake.
+> **Others:** the time after spending extra money is the crash time of CPM.
+> **Use:** expected time = (optimistic + 4 × most likely + pessimistic) ÷ 6.
+
+Q. The expected time of a PERT activity is 10 days. Its optimistic time is 6 days and its pessimistic time is 18 days. What is its most likely time?
+* 9 days
+- 10 days
+- 12 days
+- 8 days
+> **Given:** te = 10, to = 6, tp = 18 days.
+> **Formula:** $t_e = \frac{t_o + 4 t_m + t_p}{6}$
+> **Step 1:** 6 × 10 = 60 = 6 + 4 tm + 18.
+> **Step 2:** 4 tm = 60 − 24 = 36.
+> **Step 3:** tm = 36 ÷ 4 = **9 days**.
+> **Typical mistake:** 12 is the simple middle of 6 and 18. It has nothing to do with the most likely time.
+> **Remember:** the pessimistic time lies farther from tm than the optimistic time here, so the expected time is larger than the most likely one.
+= (6 + 4 * 9 + 18) / 6 == 10 and (6 * 10 - 6 - 18) / 4 == 9
+
+Q. The optimistic time of an activity is 5 days and its pessimistic time is 17 days. What is the variance of its time in PERT?
+* 4 days²
+- 2 days²
+- 12 days²
+- 144 days²
+> **Given:** to = 5 days, tp = 17 days.
+> **Formula:** $\sigma^2 = \left( \frac{t_p - t_o}{6} \right)^2$
+> **Step 1:** tp − to = 17 − 5 = 12 days.
+> **Step 2:** 12 ÷ 6 = 2 days. This is the standard deviation.
+> **Step 3:** variance = 2² = **4 days²**.
+> **Why 6:** the range from the optimistic to the pessimistic time is taken as six standard deviations (3 on each side).
+> **Typical mistake:** giving the standard deviation 2 as the variance. The most likely time is not needed for it.
+= ((17 - 5) / 6) ** 2 == 4
+
+Q. The critical path has three activities with these optimistic, most likely and pessimistic times in days: 2, 5, 8; then 3, 6, 15; then 4, 10, 16. What is the standard deviation of the project time?
+* 3 days
+- 5 days
+- 9 days
+- 1.7 days
+> **Rule:** the variances of the critical activities are added. The standard deviation is the square root of the sum.
+> **Step 1:** first activity: ((8 − 2) ÷ 6)² = 1² = 1.
+> **Step 2:** second activity: ((15 − 3) ÷ 6)² = 2² = 4.
+> **Step 3:** third activity: ((16 − 4) ÷ 6)² = 2² = 4.
+> **Step 4:** sum = 9, and √9 = **3 days**.
+> **Typical mistake:** adding the standard deviations 1 + 2 + 2 = 5. Only variances may be added. The number 9 is the variance and not the standard deviation.
+> **Expected project time:** 5 + 7 + 10 = 22 days.
+= sqrt(((8-2)/6)**2 + ((15-3)/6)**2 + ((16-4)/6)**2) == 3 and (2+20+8)/6 + (3+24+15)/6 + (4+40+16)/6 == 22
+
+Q. The critical path of a PERT network has an expected length of 50 weeks and a variance of 9 weeks². The chance of z ≤ 2 is 0.977. What is the chance that the project needs more than 56 weeks?
+* 2.3%
+- 97.7%
+- 4.6%
+- 25%
+> **Given:** expected time 50 weeks, variance 9, limit 56 weeks, P(z ≤ 2) = 0.977.
+> **Step 1:** standard deviation = √9 = 3 weeks.
+> **Step 2:** $z = \frac{T_s - T_e}{\sigma}$ = (56 − 50) ÷ 3 = 2.
+> **Step 3:** chance to finish within 56 weeks = 97.7%.
+> **Step 4:** chance to need more = 100 − 97.7 = **2.3%**.
+> **Typical mistakes:** dividing by the variance 9 instead of by the standard deviation 3, and giving 97.7% although the question asks for the delay.
+= near((56 - 50) / sqrt(9), 2) and near(100 - 97.7, 2.3)
+
+Q. A project has an expected time of 60 days and a standard deviation of 4 days. Which finishing date can be promised with a safety of 95% (z = 1.65)?
+* 66.6 days
+- 53.4 days
+- 61.65 days
+- 63.0 days
+> **Given:** Te = 60 days, σ = 4 days, z = 1.65.
+> **Formula:** $T_s = T_e + z \sigma$
+> **Step 1:** z × σ = 1.65 × 4 = 6.6 days.
+> **Step 2:** Ts = 60 + 6.6 = **66.6 days**.
+> **Meaning:** in 95 of 100 such projects the work would be finished within about 67 days.
+> **Typical mistakes:** 53.4 subtracts the safety (the chance would then be only 5%). 61.65 adds z itself and forgets to multiply by σ.
+> **Remember:** a date with a high safety always lies after the expected time.
+= near(60 + 1.65 * 4, 66.6)
+
+Q. What is the chance in PERT that a project is finished within its expected time?
+* 50%
+- 100%
+- 84%
+- 95%
+> **Why:** the project time is taken as normally distributed about the expected time Te. The normal curve is symmetrical, so half of its area lies before Te and half after it.
+> **With the formula:** z = (Ts − Te) ÷ σ = 0, and P(z ≤ 0) = 0.50.
+> **Others:** 84% belongs to z = 1, that is one standard deviation later. 95% belongs to z = 1.65. A certainty of 100% does not exist in this model.
+> **Remember:** a promise of the expected time to a customer is like tossing a coin. A safer date needs some standard deviations more.
+
+Q. In PERT each activity time follows a beta distribution. Which distribution is used for the total time of the project, and why?
+* Normal distribution, because many independent times are added
+- Poisson distribution, because the number of events is counted
+- Beta distribution, because its shape never changes by adding
+- Uniform distribution, because all finishing dates are equal
+> **Why:** by the central limit theorem the sum of many independent random times is nearly normally distributed, whatever the shape of the single distributions.
+> **Use:** so the table of the normal curve (z values) can be used for the chance of meeting a date.
+> **Mean and variance:** both are sums over the critical path: the sum of the expected times and the sum of the variances.
+> **Limits:** the approximation is better when the critical path has many activities. It also leaves out the danger that another path becomes longer.
+
+Q. Project cost must be kept low while the time is shortened. Which activity should be crashed first?
+* The critical activity with the lowest cost slope
+- The critical activity with the longest duration
+- The non-critical activity with the lowest cost slope
+- The activity that stands first in the network diagram
+> **Why:** only critical activities decide the length of the project, so money spent on a non-critical one is wasted. Among the critical ones the lowest cost slope gives the cheapest saving of one day.
+> **Cost slope** = (crash cost − normal cost) ÷ (normal time − crash time).
+> **Next step:** after each shortening the paths are checked again, because another path may have become critical.
+> **Others:** a long duration says nothing about the cost of a day saved, and the place in the diagram does not matter at all.
+
+Q. P, Q and R are critical activities, S is not. Normal and crash data: P 8 days ₹2,000, 5 days ₹3,500; Q 10 days ₹3,000, 6 days ₹4,200; R 6 days ₹1,500, 4 days ₹2,400; S 9 days ₹1,000, 7 days ₹1,200. Which activity is crashed first?
+* Activity Q
+- Activity P
+- Activity R
+- Activity S
+> **Formula:** $\text{cost slope} = \frac{\text{crash cost} - \text{normal cost}}{\text{normal time} - \text{crash time}}$
+> **P:** (3,500 − 2,000) ÷ (8 − 5) = ₹500 a day.
+> **Q:** (4,200 − 3,000) ÷ (10 − 6) = ₹300 a day.
+> **R:** (2,400 − 1,500) ÷ (6 − 4) = ₹450 a day.
+> **S:** (1,200 − 1,000) ÷ (9 − 7) = ₹100 a day, but S is not critical, so crashing it does not shorten the project.
+> **Answer:** among the critical activities **Q** has the lowest cost slope.
+> **Typical mistake:** taking S because it is the cheapest of all.
+= min((3500-2000)/(8-5), (4200-3000)/(10-6), (2400-1500)/(6-4)) == (4200-3000)/(10-6)
+
+Q. A project takes 20 days. Its indirect cost is ₹800 a day. Crashing costs ₹500 a day for the first 3 days, ₹700 a day for the next 2 days and ₹900 a day for 2 more days. What is the duration with the lowest total cost?
+* 15 days
+- 13 days
+- 17 days
+- 20 days
+> **Rule:** crash as long as one saved day costs less than the indirect cost of a day.
+> **Step 1:** first 3 days: 500 is less than 800, so each day saves ₹300.
+> **Step 2:** next 2 days: 700 is less than 800, so each day saves ₹100.
+> **Step 3:** last 2 days: 900 is more than 800, so each day would cost ₹100 extra. Stop here.
+> **Step 4:** optimum duration = 20 − 3 − 2 = **15 days**.
+> **Saving:** 3 × 300 + 2 × 100 = ₹1,100 compared with the normal plan.
+> **Remember:** the cheapest duration is usually neither the normal nor the shortest one.
+= 20 - 3 - 2 == 15 and 500 < 800 and 700 < 800 and 900 > 800 and 3*(800-500) + 2*(800-700) == 1100
+
+Q. A project has two separate critical paths of the same length. How can its duration be made shorter?
+* Both of the critical paths must be shortened together
+- Either of the two critical paths may be shortened alone
+- The longest of the non-critical paths must be shortened
+- The cheapest activity of the project must be left out
+> **Why:** the project lasts as long as its longest path. If only one of the two is shortened, the other still has the old length, and the project is not one day faster.
+> **Cheapest way:** look for an activity that lies on both paths, or crash one activity on each path. Compare the cost slope of the common activity with the sum of the two single slopes.
+> **Others:** a non-critical path does not decide the time, and an activity cannot simply be left out.
+> **Remember:** the more paths become critical, the dearer each further day of crashing is.
+
+Q. What is the crash time of an activity?
+* The least time to which it can be cut even with more resources
+- The time that it takes at the lowest possible direct cost
+- The time that is lost when an accident happens at the site
+- The time by which it can be late without delaying the project
+> **Right answer:** the crash point is the end of the time-cost curve. More men, overtime or better machines have been used, and spending still more money would bring no further saving of time.
+> **Normal point:** the other end: the time at the lowest direct cost, with normal staff and normal hours.
+> **Between them** the curve is usually taken as a straight line, and its slope is the cost slope in rupees per day.
+> **Others:** the time by which an activity can be late is its total float.
+> **Remember:** normal = cheapest, crash = fastest.
+
+Q. A manager shifts non-critical activities within their floats, so that the daily need of workers becomes more even. The finishing date stays the same. What is this called?
+* Resource smoothing
+- Crashing of the project
+- Updating of the network
+- Work breakdown structure
+> **Right answer:** in resource smoothing the project time is fixed. Only the floats are used to lower the peaks and to fill the valleys of the demand for men or machines.
+> **Resource levelling (the other case):** the number of workers or machines is limited. The work is planned within this limit, and the project may then take longer.
+> **Crashing:** it shortens the project at extra cost.
+> **Updating:** it puts the real progress into the network during the work.
+> **Remember:** smoothing = time fixed, levelling = resources fixed.
+
+Q. Only 10 fitters are available, but the plan needs 14 of them in some weeks. The work is planned again so that the need never goes above 10. What may be the result of this resource levelling?
+* The project may take longer than the critical path time
+- The project will always end earlier than it was planned
+- The number of activities in the network becomes smaller
+- The expected times of the activities become uncertain
+> **Why:** when the floats are not enough to bring the need down to the limit, even critical activities must wait for free workers. Then the finishing date moves.
+> **Basis:** in resource levelling the limit of the resource is fixed and the time is allowed to change. In resource smoothing it is the other way round.
+> **Others:** the activities themselves and their durations remain the same, only their starting dates are moved.
+> **Practice:** if the later date cannot be accepted, more fitters, overtime or a subcontractor are needed.
+
+Q. What is the main weakness of a simple Gantt (bar) chart for a big project?
+* It does not show clearly which activities depend on each other
+- It does not show at which date an activity starts and ends
+- It cannot be drawn on a time scale with days or weeks
+- It can be understood only by a specialist in mathematics
+> **Why:** each activity is a bar on a time scale, one under the other. If one bar is late, the chart does not tell which later bars must move, and the critical activities cannot be seen.
+> **Strong points:** it is easy to draw and to read, and it shows planned dates and progress very well. So it is still used together with a network.
+> **Others:** start and end dates and the time scale are just what a bar chart does show.
+> **Improvement:** the milestone chart added important points to the bars, and the network then added the dependences.
+
+Q. What did the milestone chart add to the simple bar chart?
+* Key events that mark important points within a long bar
+- Arrows and nodes that show all dependences of the work
+- Three time estimates and the chance of meeting a date
+- The direct and the indirect cost of each day of the work
+> **Right answer:** a long bar such as "make the machine" hides the progress inside it. Milestones such as "drawings approved" or "casting received" divide the bar, so the progress can be checked at clear points.
+> **Still missing:** the relation between milestones of different bars. This was solved by the networks PERT and CPM.
+> **Others:** arrows and nodes belong to a network, three time estimates to PERT, and the daily cost to the time-cost study of CPM.
+> **Remember the development:** bar chart, then milestone chart, then network.
+
+Q. What is a work breakdown structure (WBS)?
+* A division of the project into smaller and smaller parts
+- A list of all machines that have broken down in a year
+- A calculation of the shortest time of each single activity
+- A record of the accidents that happened on the building site
+> **Right answer:** the project is divided from the top down: project, main parts, sub-parts, and at the end work packages that are small enough to be planned, costed and given to one person or team.
+> **Use:** it makes sure that nothing is forgotten, and its lowest parts give the activities of the network.
+> **What it does not show:** the order of the work and the dates. They come later, from the network and the schedule.
+> **Example:** house: foundation, walls, roof, electric work; electric work: pipes, wires, switches, testing.
+
+Q. What is a merge event in a project network?
+* An event at which two or more activities end
+- An event from which two or more activities start
+- An event that lies outside of the critical path
+- An event that is joined only by dummy activities
+> **Right answer:** several arrows come into a merge event. It is reached only when the last of these activities is finished, so its earliest time is the largest of the earliest finishes.
+> **Burst event:** several arrows go out of it. Its latest time is the smallest value that comes back in the backward pass.
+> **Both at once:** an event can be a merge and a burst event at the same time.
+> **Others:** the place on or off the critical path and dummies do not decide the name.
+> **Example:** "engine ready" and "body ready" merge before "fit the engine into the body" can start.

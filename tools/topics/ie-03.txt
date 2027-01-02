@@ -1,0 +1,430 @@
+## Work measurement and wage incentives
+
+Q. For which purpose are standard times NOT used?
+* Fixing the tolerance of a machined hole
+- Planning the load of men and machines
+- Finding the labour cost of a product
+- Setting up a wage incentive plan
+> **Why:** a tolerance comes from the function of the part and from the accuracy of the machine. It has nothing to do with the time of the work.
+> **Real uses of standard times:** planning and delivery dates, number of men and machines needed, labour cost and price of a product, balancing of a line, comparison of two methods, and a fair base for incentive wages.
+> **Basis:** the standard time says how long a qualified worker needs for the job at a normal pace, including the allowances.
+> **Remember:** no plan, no cost estimate and no bonus can be made without knowing the time of the work.
+
+Q. Why is a job divided into elements before the stopwatch is started?
+* Each element can be timed and rated separately
+- The job then needs no allowance for fatigue
+- The worker does not know that time is measured
+- The standard time becomes longer and so safer
+> **Why:** a worker may be fast in one part of the job and slow in another, so one rating for the whole job would be wrong. Elements also show where time is lost.
+> **More gains:** hand work is separated from machine time, and the times of common elements can be stored and used again for other jobs (synthetic data).
+> **Rules for elements:** clear start and end points, as short as can still be timed well, and hand elements kept apart from machine elements.
+> **Others:** allowances are still needed, secret timing is against good practice, and the aim is a true time and not a longer one.
+
+Q. During a time study a worker drops a spanner and picks it up again. This event is not a necessary part of the job. What is such an element called?
+* Foreign element
+- Occasional element
+- Constant element
+- Governing element
+> **Right answer:** a foreign element is something seen during the study that turns out not to be a necessary part of the job. It is noted, but it is left out of the standard time.
+> **Occasional element:** it does not occur in every cycle, yet it is a useful part of the job, such as bringing a new box of parts after 50 pieces. Its time is shared among the pieces.
+> **Constant element:** its basic time is always the same, for example switching on a machine.
+> **Governing element:** it takes longer than the other elements that are done at the same time.
+
+Q. After every 50 pieces a worker needs 4 minutes to set the tool again. How is this kind of element classed in a time study?
+* Occasional element, shared among the 50 pieces
+- Foreign element, left out of the standard time
+- Repetitive element, added in full to every piece
+- Variable element, counted only for the last piece
+> **Why:** the element is useful and necessary, but it does not occur in each cycle. So it is an occasional element, and each piece must carry its share of the time.
+> **Share here:** 4 minutes ÷ 50 pieces = 0.08 minute for each piece.
+> **Others:** a foreign element is unnecessary and is left out. A repetitive element occurs in every cycle. A variable element changes its time with a property of the job, such as the length of a cut.
+> **Typical mistake:** forgetting such elements, which makes the standard time too short.
+
+Q. In a continuous (cumulative) stopwatch study the watch shows 0.12, 0.30, 0.55 and 0.63 minute at the ends of the four elements. What is the time of the third element?
+* 0.25 minute
+- 0.55 minute
+- 0.18 minute
+- 0.08 minute
+> **Given:** readings at the ends of the elements: 0.12, 0.30, 0.55 and 0.63 minute.
+> **Rule:** in the continuous method the watch is never set back. The time of an element = its reading − the reading before it.
+> **Step 1:** third element = 0.55 − 0.30 = **0.25 minute**.
+> **Check of all four:** 0.12, 0.18, 0.25 and 0.08 minute, and their sum is 0.63 minute.
+> **Compare:** in the fly-back method the hand returns to zero after each element, so each time is read directly. But a little time is lost at every return, and a forgotten event is not noticed.
+= near(0.55 - 0.30, 0.25)
+
+Q. Who is called a "qualified worker" in work measurement?
+* A person with the body, mind, skill and knowledge to do the job properly
+- The person who reaches the highest output of all workers in the department
+- Any person who has been employed in the factory for more than five years
+- A person who holds a university degree in the field of the work being done
+> **Right answer:** a qualified worker has the needed physical and mental abilities and has learned the skill and knowledge to do the job to good standards of safety, quantity and quality.
+> **Why it matters:** the standard time is defined for such a worker. A beginner would give times that are too long, and the fastest worker gives a time that others cannot reach.
+> **Best person for a time study:** a qualified worker with an average, steady speed, called a representative worker.
+> **Others:** years of service or a degree do not prove that someone can do this special job.
+
+Q. What does rating mean in a time study?
+* Judging the pace of the worker against a normal pace
+- Counting how often a worker makes a faulty product
+- Deciding how much a job is worth in comparison with others
+- Adding time for the rest and personal needs of the worker
+> **Right answer:** the observer compares the speed and effectiveness of the worker with the idea of a normal pace, which is taken as 100%. The observed time is then corrected.
+> **Formula:** normal time = observed time × rating ÷ 100.
+> **Example:** a fast worker rated 120% with 1.0 minute gives a normal time of 1.2 minutes, because a normal worker would need longer.
+> **Others:** the worth of a job is found by job evaluation, and the time for rest is an allowance, which comes after the rating.
+> **Remember:** fast worker = rating above 100 = normal time longer than the observed time.
+
+Q. The observed time of a job is 1.2 minutes and the worker is rated at 90%. The allowances are 12% of the normal time. What is the standard time?
+* 1.21 minutes
+- 1.08 minutes
+- 1.49 minutes
+- 1.34 minutes
+> **Given:** observed time 1.2 min, rating 90%, allowances 12% of the normal time.
+> **Formula:** normal time = observed time × rating. Standard time = normal time × (1 + allowance).
+> **Step 1:** normal time = 1.2 × 0.90 = 1.08 minutes.
+> **Step 2:** allowance = 1.08 × 0.12 = 0.13 minute.
+> **Step 3:** standard time = 1.08 + 0.13 = **1.21 minutes**.
+> **Typical mistakes:** 1.08 forgets the allowance. 1.34 (1.2 × 1.12) forgets the rating. 1.49 divides by 0.9 instead of multiplying.
+> **Remember:** a slow worker (rating below 100%) gives a normal time shorter than the observed one.
+= near(1.2 * 0.9 * 1.12, 1.21)
+
+Q. The normal time of a job is 1.8 minutes. The allowances are given as 10% of the total shift time, not of the normal time. What is the standard time?
+* 2.0 minutes
+- 1.98 minutes
+- 1.62 minutes
+- 1.89 minutes
+> **Given:** normal time 1.8 min, allowances 10% of the shift time.
+> **Idea:** only 90% of the shift is left for work, so the normal time is 90% of the standard time.
+> **Formula:** $\text{standard time} = \frac{\text{normal time}}{1 - \text{allowance}}$
+> **Step 1:** 1 − 0.10 = 0.90.
+> **Step 2:** 1.8 ÷ 0.90 = **2.0 minutes**.
+> **Compare:** if the 10% were taken from the normal time, the result would be 1.8 × 1.10 = 1.98 minutes.
+> **Remember:** read carefully what the percentage refers to: normal time means multiply, shift time means divide.
+= near(1.8 / (1 - 0.10), 2.0)
+
+Q. A worker with a rating of 120% needs 1 minute for a piece. The allowances are 25% of the normal time. How many pieces should be made in a shift of 8 hours at the standard time?
+* 320
+- 480
+- 400
+- 384
+> **Given:** observed time 1 min, rating 120%, allowances 25% of the normal time, shift 480 min.
+> **Step 1:** normal time = 1 × 1.20 = 1.20 minutes.
+> **Step 2:** standard time = 1.20 × 1.25 = 1.50 minutes.
+> **Step 3:** pieces in a shift = 480 ÷ 1.50 = **320 pieces**.
+> **Typical mistakes:** 480 uses the observed time, 400 uses the normal time without the allowances, and 384 uses the allowances without the rating.
+> **Remember:** observed time × rating = normal time, normal time + allowances = standard time. Only the last one is used for the plan of a shift.
+= 8 * 60 / (1 * 1.2 * 1.25) == 320
+
+Q. Which of these is NOT one of the four factors of the Westinghouse rating system?
+* Age of the worker
+- Skill
+- Effort
+- Consistency
+> **The four factors:** skill, effort, conditions and consistency. Each one has classes from excellent to poor with a small plus or minus value. The sum of the values is added to 1 and gives the rating factor.
+> **Skill** is how well the method is followed, **effort** is the will to work, **conditions** are light, heat and noise, and **consistency** is how equal the repeated times are.
+> **Why not age:** rating judges the performance that is seen, not the person. Age, sex or length of service do not enter.
+> **Another name:** the method is also called the levelling system.
+
+Q. In a Westinghouse rating a worker gets +0.06 for skill, +0.05 for effort, 0.00 for conditions and −0.01 for consistency. The observed time is 0.50 minute. What is the normal time?
+* 0.55 minute
+- 0.45 minute
+- 0.56 minute
+- 0.60 minute
+> **Given:** +0.06, +0.05, 0.00, −0.01, observed time 0.50 minute.
+> **Rule:** rating factor = 1 + sum of the four values. Normal time = observed time × rating factor.
+> **Step 1:** sum = 0.06 + 0.05 + 0 − 0.01 = 0.10.
+> **Step 2:** rating factor = 1 + 0.10 = 1.10.
+> **Step 3:** normal time = 0.50 × 1.10 = **0.55 minute**.
+> **Typical mistakes:** 0.56 adds the last value instead of subtracting it. 0.60 adds the sum 0.10 directly to the time. 0.45 takes the sum away from 1.
+> **Remember:** positive values mean better than average, so the normal time becomes longer.
+= near(0.5 * (1 + 0.06 + 0.05 + 0 - 0.01), 0.55)
+
+Q. In objective rating the observer first judges the pace of the worker alone. What is done in the second step?
+* A correction for the difficulty of the job is added
+- The time is compared with a table of basic motions
+- The worker is asked to judge the speed of the work
+- The highest and the lowest time readings are dropped
+> **Right answer:** objective rating was proposed by M. E. Mundel. Pace is compared with one standard pace for all jobs, and then a percentage is added for job difficulty.
+> **Difficulty factors:** part of the body used, foot pedals, use of both hands, coordination of eye and hand, care in handling, and weight or resistance.
+> **Gain:** the observer need not imagine a normal pace for every different job.
+> **Others:** comparing some elements with predetermined times is called synthetic rating. Dropping extreme readings is only a cleaning of the data.
+> **Formula:** normal time = observed time × pace rating × difficulty factor.
+
+Q. A few trial readings of an element have a mean of 0.50 minute and a standard deviation of 0.05 minute. The mean must be correct within ±5% with z = 2. How many readings are needed?
+* 16
+- 4
+- 8
+- 64
+> **Given:** mean x̄ = 0.50 min, σ = 0.05 min, allowed error 5% of the mean, z = 2.
+> **Formula:** $n = \left(\frac{z \sigma}{e}\right)^2$ with e = allowed error.
+> **Step 1:** e = 0.05 × 0.50 = 0.025 minute.
+> **Step 2:** z σ ÷ e = 2 × 0.05 ÷ 0.025 = 4.
+> **Step 3:** n = 4² = **16 readings**.
+> **Typical mistake:** forgetting the square gives 4.
+> **Remember:** n grows with the square. Half the allowed error needs four times as many readings, here 64.
+= near((2 * 0.05 / (0.05 * 0.50)) ** 2, 16)
+
+Q. One worker looks after several automatic machines. Sometimes two machines stop at the same time, and one has to wait. Which allowance covers the lost time?
+* Interference allowance
+- Personal needs allowance
+- Learner's allowance
+- Basic fatigue allowance
+> **Right answer:** when one machine must wait because the worker is busy with another one, this is machine interference. The worker loses output without own fault, so an interference allowance is given.
+> **Personal needs allowance:** for drinking water, washing and the toilet, often about 5% of the time.
+> **Fatigue allowance:** for getting back strength after physical and mental effort.
+> **Learner's allowance:** for beginners during the training.
+> **Remember:** interference grows with the number of machines that one worker serves.
+
+Q. Which two parts always belong to the relaxation allowance in a time study?
+* Personal needs and basic fatigue
+- Machine repair and waiting for material
+- Setting of the tools and final cleaning
+- Training of beginners and small orders
+> **Right answer:** the relaxation (rest) allowance gives every worker time for personal needs and for recovery from the basic fatigue of working. These two are constant parts for all jobs.
+> **Variable part:** more rest is added for standing, heavy loads, bad light, noise, heat and monotony.
+> **Others:** machine repair and waiting for material are delays, which are treated as contingencies or are removed. Setting of tools, training and small orders belong to special allowances.
+> **Remember:** rest is added after the rating, as a percentage of the normal (basic) time.
+
+Q. How are the data collected in work sampling?
+* By many short observations at random moments
+- By timing one worker without a break for a shift
+- By filming the hands and counting the pictures
+- By asking each worker to write down the times
+> **Right answer:** the observer walks through the shop at random times and notes at a glance whether each worker or machine is working or idle. The share of "working" notes is the share of working time.
+> **Basis:** the laws of probability. The more observations, the smaller the error.
+> **Why random:** fixed times could always hit the same event, for example the tea break, and give a false picture.
+> **Origin:** L. H. C. Tippett used it as the snap reading method in the British cotton industry, around 1930.
+> **Others:** timing without a break is a production study, and filming belongs to micromotion study.
+
+Q. What is an advantage of work sampling over a stopwatch time study?
+* One observer can study many workers or machines at once
+- It gives the exact time of each very short hand motion
+- It shows every detail of the method used by the worker
+- It is the cheapest way for one worker at one machine
+> **Why:** an observer needs only a glance at each work place on a round, so a whole department can be covered. No stopwatch and no long training are needed, and the study can be interrupted without harm.
+> **Also:** the workers are not watched for a long time, so they behave more normally.
+> **Limits:** it does not split the work into fine elements, it says little about the method, and it is not economic for a single worker or for a very short repeated cycle. For these a time study or PMTS is better.
+> **Remember:** work sampling answers "what share of the time?", a time study answers "how long?".
+
+Q. In a work sampling study a machine seems to be idle for 20% of the time. How many observations are needed for an accuracy of ±4% (absolute) with z = 2?
+* 400
+- 100
+- 500
+- 1,600
+> **Given:** p = 0.20, absolute error e = 0.04, z = 2.
+> **Formula:** $n = \frac{z^2 p (1 - p)}{e^2}$
+> **Step 1:** p (1 − p) = 0.20 × 0.80 = 0.16.
+> **Step 2:** z² × 0.16 = 4 × 0.16 = 0.64.
+> **Step 3:** e² = 0.04² = 0.0016.
+> **Step 4:** n = 0.64 ÷ 0.0016 = **400 observations**.
+> **Typical mistakes:** 100 forgets the square of z (4). 500 forgets the factor (1 − p).
+> **Remember:** for half the error four times as many observations are needed, which would be 1,600 here.
+= near(2**2 * 0.2 * 0.8 / 0.04**2, 400)
+
+Q. Work sampling shows that a worker was busy for 75% of an 8 hour shift, with an average rating of 110%. The worker made 330 pieces. The allowances are 10% of the normal time. What is the standard time of one piece?
+* 1.32 minutes
+- 1.20 minutes
+- 1.09 minutes
+- 1.76 minutes
+> **Given:** shift 480 min, working share 75%, rating 110%, 330 pieces, allowances 10%.
+> **Step 1:** working time = 480 × 0.75 = 360 minutes.
+> **Step 2:** normal time for all pieces = 360 × 1.10 = 396 minutes.
+> **Step 3:** normal time of one piece = 396 ÷ 330 = 1.20 minutes.
+> **Step 4:** standard time = 1.20 × 1.10 = **1.32 minutes**.
+> **Typical mistakes:** 1.76 takes the whole shift as working time. 1.09 (360 ÷ 330) forgets rating and allowances.
+> **Remember:** work sampling can give a standard time without a stopwatch, if the pieces are counted.
+= near(480 * 0.75 * 1.1 / 330 * 1.1, 1.32)
+
+Q. Why is no rating by the observer needed when a predetermined motion time system (PMTS) is used?
+* The times in its tables already belong to a normal performance
+- The systems are used only for work that is done by machines
+- The worker studied is always the fastest one in the factory
+- The allowances in its tables are large enough to replace it
+> **Why:** the times of the basic motions were found from very many films of different workers and were levelled to normal performance. So the sum of the table values is directly the normal time.
+> **Big gain:** the time of a job can be found before the job exists, only from the planned motions.
+> **Still needed:** allowances for rest and delays must be added, because the tables do not contain them.
+> **Examples of PMTS:** MTM, Work Factor, MOST and BMT.
+> **Others:** such systems are made for hand work, not for machine times.
+
+Q. The motions of a small assembly add up to 500 TMU in the MTM tables. With 1 TMU = 0.00001 hour, how many seconds does it take?
+* 18 s
+- 30 s
+- 5 s
+- 0.3 s
+> **Given:** 500 TMU, 1 TMU = 0.00001 hour.
+> **Step 1:** 1 TMU = 0.00001 × 3,600 s = 0.036 s.
+> **Step 2:** 500 × 0.036 = **18 s**.
+> **Check in minutes:** 1 TMU = 0.0006 minute, so 500 × 0.0006 = 0.3 minute, and 0.3 × 60 = 18 s.
+> **Typical mistake:** 0.3 is the time in minutes and not in seconds.
+> **Names:** MTM means methods-time measurement, TMU means time measurement unit. The small unit avoids long decimal numbers, because a hand motion lasts only parts of a second.
+= near(500 * 0.00001 * 3600, 18)
+
+Q. Which is a variable that makes a motion slower in the Work Factor system?
+* Weight or resistance that has to be overcome
+- Years that the worker has been in the company
+- Hourly wage that is paid to the worker
+- Number of pieces that are ordered
+> **Right answer:** the time of a motion in the Work Factor system depends on the body member used, the distance moved, the weight or resistance, and the manual control needed (stop, steering, care, change of direction).
+> **Work factor:** each such difficulty counts as one "work factor" and adds time to the basic motion, which is made without any difficulty.
+> **Unit:** the detailed tables use a unit of 0.0001 minute.
+> **Others:** service years, wage and order size do not change the time that a normal hand needs for a motion.
+> **Family:** like MTM it is a predetermined motion time system.
+
+Q. What is meant by synthetic data in work measurement?
+* Element times from earlier time studies, added up for a new job
+- Times that are guessed by the foreman without any earlier records
+- Times that are read from a film which runs at a very high speed
+- Times of chemical reactions in the production of plastics
+> **Right answer:** many jobs share the same elements, such as "load the chuck" or "start the machine". Their normal times are collected in tables or formulas, and the time of a new job is put together from them.
+> **Gain:** no new stopwatch study is needed, the time is known before the job starts, and the results are consistent.
+> **Difference from PMTS:** synthetic data are times of whole elements of the own works, while PMTS gives times of very small basic motions for use anywhere.
+> **Others:** a guess by the foreman is rough estimating, and films are used in micromotion study.
+
+Q. A repair shop has many jobs that are never quite the same, and element times are known for only a part of the work. Which method of work measurement fits best?
+* Analytical estimating
+- Stopwatch time study
+- MTM from basic motions
+- Micromotion film study
+> **Right answer:** in analytical estimating the job is divided into elements. For some of them synthetic data are used, and the others are estimated by a person with much experience of this work.
+> **Why here:** for a single job, a stopwatch study, MTM tables or a film analysis would cost more than the job itself.
+> **Typical use:** maintenance, repair, tool room work and other long jobs that are not repeated.
+> **Weak point:** the accuracy depends on the experience of the estimator, so it is lower than with the other methods.
+> **Remember:** much repetition = exact method, little repetition = estimating.
+
+Q. What is the difference between job evaluation and merit rating?
+* Job evaluation judges the job, merit rating judges the person
+- Job evaluation judges the person, merit rating judges the job
+- Job evaluation finds the time, merit rating finds the method
+- Job evaluation fixes the bonus, merit rating fixes the output
+> **Job evaluation:** finds the relative worth of a job from its demands: skill, effort, responsibility and working conditions. It is the base for a fair wage structure. It is done without looking at who holds the job.
+> **Merit rating:** judges how well a certain employee does the work: quality, output, attendance, initiative. It is used for promotion, extra pay and training.
+> **Others:** the time is found by work measurement and the method by method study.
+> **Remember the order:** first the job gets a grade (job evaluation), then the person gets a place within this grade (merit rating).
+
+Q. Which two methods of job evaluation are called non-quantitative, because they give no points?
+* Ranking and grading (classification)
+- Ranking and the point rating method
+- Point rating and factor comparison
+- Grading and the factor comparison method
+> **Ranking:** all jobs are put in order from the highest to the lowest as a whole. It is quick, but it does not show how large the difference between two jobs is.
+> **Grading (classification):** grades are described first, and each job is then put into the grade that fits.
+> **Quantitative methods:** point rating gives points for each factor such as skill and responsibility and adds them. Factor comparison compares key jobs factor by factor in terms of money.
+> **Remember:** the two simple methods look at the job as a whole, the two analytical methods divide it into factors.
+
+Q. For which work is a time wage (day wage) more suitable than a piece rate?
+* Fine work in which quality counts more than quantity
+- Work with one simple product that is easy to count
+- Work in which speed depends only on the worker
+- Work with a known standard time and steady orders
+> **Why:** a piece rate pushes the worker to hurry. In tool making, inspection, research or repair this would spoil the quality, so payment by the hour or day is better.
+> **Also suitable:** work whose output cannot be measured, or whose speed is set by a machine.
+> **Others:** easily counted output, speed in the hand of the worker, and known standard times are just the conditions for piece rates or incentive plans.
+> **Weak point of the time wage:** good and slow workers get the same pay, so there is little reason to work faster.
+
+Q. The standard time of a job is 12 hours and the wage rate is ₹40 an hour. A worker finishes it in 9 hours under the Halsey plan with a 50% share. How much does the worker earn per hour really worked?
+* ₹46.67
+- ₹53.33
+- ₹50.00
+- ₹43.33
+> **Given:** S = 12 h, T = 9 h, R = ₹40, share 50%.
+> **Formula:** earnings = T R + 0.5 (S − T) R.
+> **Step 1:** time wage = 9 × 40 = ₹360.
+> **Step 2:** bonus = 0.5 × (12 − 9) × 40 = ₹60.
+> **Step 3:** earnings = 360 + 60 = ₹420.
+> **Step 4:** per hour = 420 ÷ 9 = **₹46.67**.
+> **Compare:** ₹53.33 would result if the worker got the whole saving (piece rate). ₹50.00 is the result of the Rowan plan for the same job.
+> **Remember:** the Halsey plan guarantees the time wage and shares the saved time.
+= near((9*40 + 0.5*(12 - 9)*40) / 9, 46.67)
+
+Q. A job has a standard time of 15 hours, and the wage rate is ₹50 an hour. A worker needs 12 hours. What is the bonus under the Rowan plan?
+* ₹120
+- ₹75
+- ₹150
+- ₹600
+> **Given:** S = 15 h, T = 12 h, R = ₹50.
+> **Formula:** $\text{bonus} = \frac{S - T}{S} \times T R$
+> **Step 1:** time saved = 15 − 12 = 3 h, and 3 ÷ 15 = 0.20.
+> **Step 2:** time wage = 12 × 50 = ₹600.
+> **Step 3:** bonus = 0.20 × 600 = **₹120**.
+> **Total earnings:** 600 + 120 = ₹720.
+> **Compare:** the Halsey plan with 50% gives 0.5 × 3 × 50 = ₹75. ₹150 is the value of the whole saved time.
+> **Remember:** in the Rowan plan the bonus is the same percentage of the time wage as the time saved is of the standard time.
+= near((15 - 12) / 15 * 12 * 50, 120)
+
+Q. A job has a standard time of 10 hours. For which actual time do the Halsey plan (50% share) and the Rowan plan give the same bonus?
+* 5 hours
+- 8 hours
+- 7.5 hours
+- 2.5 hours
+> **Given:** S = 10 h, wage rate R is the same in both plans.
+> **Halsey bonus:** 0.5 (S − T) R. **Rowan bonus:** (S − T) ÷ S × T R.
+> **Step 1:** put them equal: 0.5 = T ÷ S.
+> **Step 2:** T = 0.5 × 10 = **5 hours**.
+> **Check:** Halsey: 0.5 × 5 = 2.5 hours' pay. Rowan: 5 ÷ 10 × 5 = 2.5 hours' pay.
+> **Remember:** when less than half of the standard time is saved, the Rowan plan pays more. When more than half is saved, the Halsey plan pays more.
+= 0.5 * (10 - 5) == (10 - 5) / 10 * 5 and 0.5 * (10 - 8) != (10 - 8) / 10 * 8
+
+Q. Which statement about the Rowan plan is right?
+* The worker can never earn twice the hourly rate
+- The worker gets no wage if the job takes too long
+- The bonus is always half of the time that is saved
+- The bonus grows without limit as the time gets shorter
+> **Why:** earnings = T R + (S − T) ÷ S × T R. For one hour of work this is R (1 + (S − T) ÷ S). The fraction (S − T) ÷ S is always less than 1, so the hourly earnings stay below 2 R.
+> **Purpose:** the limit protects the employer if a standard time was set much too long by mistake.
+> **Others:** the time wage is guaranteed, so a slow worker is still paid. Half of the saved time is the rule of the Halsey plan.
+> **Weak point:** a very efficient worker has little reason to become faster still, and the formula is harder to understand.
+
+Q. In Taylor's differential piece rate the normal rate is ₹5 a piece and the daily task is 100 pieces. Below the task 80% of this rate is paid, at or above the task 120%. What does a worker get for 110 pieces?
+* ₹660
+- ₹550
+- ₹440
+- ₹600
+> **Given:** rate ₹5, task 100 pieces, 80% below the task, 120% at or above it, output 110 pieces.
+> **Step 1:** 110 is above 100, so the high rate applies: 5 × 1.20 = ₹6 a piece.
+> **Step 2:** earnings = 110 × 6 = **₹660**.
+> **Typical mistakes:** ₹550 uses the normal rate and ₹440 the low rate. ₹600 pays only the 100 pieces of the task, but the high rate counts for all pieces.
+> **See the jump:** 99 pieces bring only 99 × 4 = ₹396, while 100 pieces bring 100 × 6 = ₹600. So the plan is hard on a worker who just misses the task.
+= near(110 * 5 * 1.2, 660)
+
+Q. What is the main weak point of Taylor's differential piece rate from the view of a slow worker?
+* There is no guaranteed time wage, and the lower rate is paid
+- There is a bonus only when the whole group reaches the task
+- There is the same daily wage for slow and for fast workers
+- There is a fixed upper limit for the earnings of one day
+> **Why:** the plan has two piece rates. A worker below the task is paid by the low rate for all pieces, and no minimum day wage protects a beginner or a slow worker. So the plan punishes slow work twice: fewer pieces and a lower rate.
+> **Good point:** it strongly attracts very efficient workers.
+> **Improved plans:** Merrick used three rates to soften the jump, and Gantt added a guaranteed day wage.
+> **Others:** a group bonus belongs to plans like Scanlon or Priestman, and equal pay for slow and fast is the plain time wage.
+
+Q. What does a worker get under the Gantt task and bonus plan when the task is not reached?
+* The guaranteed time wage without any bonus
+- The low piece rate for the pieces that are made
+- Half of the bonus and no guaranteed time wage
+- No payment at all until the task is completed
+> **Right answer:** Gantt combined the time wage with a task. Below the task the worker gets the normal time wage. At the task a bonus (for example 20% of the time wage) is added, and for output above it a high piece rate is paid.
+> **Compare with Taylor:** there a worker below the task gets only the low piece rate without any guarantee.
+> **Effect:** beginners feel safe, and good workers still have a strong reason to reach the task.
+> **Remember:** the same Henry Gantt is known for the bar chart used in planning.
+
+Q. In the Emerson efficiency plan a worker gets a bonus that rises with the efficiency. At about which efficiency does this bonus begin?
+* 67%
+- 100%
+- 50%
+- 85%
+> **Right answer:** the plan pays a guaranteed time wage, and a small bonus starts already at 66⅔% efficiency. It rises step by step and reaches about 20% of the wage at 100% efficiency.
+> **Idea:** even a worker below the full standard sees a reward for each small improvement, so the plan suits beginners and average workers.
+> **Compare:** in the Gantt plan the bonus starts only when the full task (100%) is reached. In the Halsey plan it starts as soon as less than the standard time is used.
+> **Efficiency here:** standard time ÷ actual time × 100.
+
+Q. In the Bedaux plan one point (B) is one minute of standard work. A worker earns 600 points in a shift of 480 minutes. The wage is ₹60 an hour, and 75% of the value of the extra points goes to the worker. What does the worker get?
+* ₹570
+- ₹600
+- ₹540
+- ₹480
+> **Given:** 600 points, 480 minutes worked, ₹60 an hour = ₹1 a minute, share 75%.
+> **Step 1:** time wage = 480 × 1 = ₹480.
+> **Step 2:** extra points = 600 − 480 = 120.
+> **Step 3:** bonus = 0.75 × 120 × 1 = ₹90.
+> **Step 4:** total = 480 + 90 = **₹570**.
+> **Compare:** ₹600 would give all of the extra points to the worker, ₹540 only half of them (as in the Halsey plan).
+> **Remember:** in the original plan the other 25% goes to the foremen and indirect workers. One B already contains work and rest.
+= near(480 * 1 + 0.75 * (600 - 480) * 1, 570)

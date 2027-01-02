@@ -1,0 +1,438 @@
+## Mechanical properties, strengthening and failure
+
+Q. A steel bar (E = 200 GPa) and an aluminium bar (E = 70 GPa) have the same size and carry the same pull within the elastic range. How much more does the aluminium bar stretch?
+* About 2.9 times as much
+- About 1.7 times as much
+- About 8.2 times as much
+- Exactly as much as the steel bar
+> **Given:** same force F, length L and area A; E of steel 200 GPa, E of aluminium 70 GPa.
+> **Formula:** $\delta = \frac{F L}{A E}$, so with the same F, L and A the stretch is proportional to 1/E.
+> **Step 1:** ratio = 200 ÷ 70 = 2.86, so **about 2.9 times**.
+> **Meaning:** E is the measure of stiffness. It depends on the bonds between the atoms and hardly changes with heat treatment or small amounts of alloying elements.
+> **Typical mistakes:** 1.7 is the square root of the ratio and 8.2 is its square.
+> **Remember:** a stronger steel is not a stiffer steel. All steels have nearly the same E.
+= near(200 / 70, 2.857)
+
+Q. A spring steel yields at 300 MPa and has E = 200 GPa. What is its modulus of resilience?
+* 0.225 MJ/m³
+- 0.450 MJ/m³
+- 0.113 MJ/m³
+- 2.250 MJ/m³
+> **Given:** yield stress σ = 300 MPa, E = 200 GPa = 200,000 MPa.
+> **Formula:** $U_r = \frac{\sigma^2}{2E}$, the area of the triangle under the elastic line.
+> **Step 1:** 300² = 90,000.
+> **Step 2:** 2 × 200,000 = 400,000.
+> **Step 3:** 90,000 ÷ 400,000 = 0.225 N·mm per mm³ = **0.225 MJ/m³**.
+> **Typical mistake:** 0.450 comes from forgetting the 2 in the formula.
+> **Remember:** resilience grows with the square of the yield stress. So springs are made of steel with a high yield stress.
+= near(300 ** 2 / (2 * 200000), 0.225)
+
+Q. A high-carbon steel has a higher tensile strength than mild steel, but its toughness is lower. Why?
+* It breaks after a much smaller elongation
+- It has a much smaller modulus of elasticity
+- It has a much smaller yield stress than mild steel
+- It can be stretched much further after the yield point
+> **Right answer:** toughness is the energy per volume up to fracture, the whole area under the stress–strain curve. It needs strength and elongation together.
+> **High-carbon steel:** the curve is high but short, so its area is small. **Mild steel:** the curve is lower but very long (more than 20% elongation), so its area is large.
+> **Modulus of elasticity:** it is about 200 GPa for both steels, so it cannot be the reason.
+> **Difference from resilience:** resilience is only the area up to the elastic limit. A high-carbon steel has a high resilience but a low toughness.
+
+Q. Lead is very malleable but not very ductile. What does this mean?
+* It is easy to roll into thin sheet but hard to draw into fine wire
+- It is easy to draw into fine wire but hard to roll into thin sheet
+- It returns to its first shape after rolling but not after drawing
+- It breaks at once under the hammer but stretches well in tension
+> **Malleability** is plastic deformation under compression: hammering, rolling, pressing into sheet.
+> **Ductility** is plastic deformation under tension: drawing into wire.
+> **For lead:** it is soft, so it flows easily under rollers. But it is so weak in tension that a thin wire tears in the die.
+> **Gold** is the most malleable and also the most ductile metal: it gives leaf about 0.1 μm thick and very fine wire.
+> **Returning to the first shape** is elasticity, and breaking at once under the hammer is brittleness.
+
+Q. In a tensile test the engineering stress is 400 MPa at an engineering strain of 0.20, before necking. What is the true stress?
+* 480 MPa
+- 320 MPa
+- 333 MPa
+- 420 MPa
+> **Given:** engineering stress s = 400 MPa, engineering strain e = 0.20, the bar is still uniform.
+> **Formula:** the volume is constant, so $\sigma = s (1 + e)$
+> **Step 1:** 1 + 0.20 = 1.20.
+> **Step 2:** 400 × 1.20 = **480 MPa**.
+> **Why it is larger:** the true stress uses the actual area, and this area becomes smaller when the bar is stretched.
+> **Typical mistake:** 333 MPa comes from dividing by 1.20. In compression the true stress is the smaller one, because there e is negative.
+> **Limit:** the formula holds only until necking begins.
+= near(400 * (1 + 0.20), 480)
+
+Q. A bar is stretched evenly from 50 mm to 65 mm. What is its true strain?
+* 0.262
+- 0.300
+- 0.231
+- 0.114
+> **Given:** first length 50 mm, final length 65 mm.
+> **Formula:** $\epsilon = \ln \frac{L}{L_0}$
+> **Step 1:** 65 ÷ 50 = 1.30.
+> **Step 2:** ln 1.30 = **0.262**.
+> **Comparison:** the engineering strain is 15 ÷ 50 = 0.300. It is always larger than the true strain in tension.
+> **Typical mistakes:** 0.114 comes from log to the base 10, and 0.231 from dividing 15 by the final length 65.
+> **Remember:** true strains of several steps can simply be added, engineering strains cannot. That is why true strain is used in metal forming.
+= near(ln(65 / 50), 0.262)
+
+Q. A metal follows the law σ = K εⁿ with n = 0.22. Up to which engineering strain does a tensile bar stretch evenly, before a neck forms?
+* About 24.6%
+- About 22.0%
+- About 19.7%
+- About 44.0%
+> **Given:** strain hardening exponent n = 0.22.
+> **Rule:** necking begins when the true strain is equal to n. So the true uniform strain is 0.22.
+> **Formula:** engineering strain $e = e^{\epsilon} - 1$, where the e on the right is the number 2.718.
+> **Step 1:** 2.718 to the power 0.22 = 1.246.
+> **Step 2:** 1.246 − 1 = 0.246 = **24.6%**.
+> **Typical mistake:** 22% is the true strain. It still has to be changed into engineering strain.
+> **Remember:** a large n means a large even stretch, so sheet with a high n is good for stretch forming.
+= near(exp(0.22) - 1, 0.246)
+
+Q. Two sheet steels have the same strength, but sheet P has a larger strain hardening exponent n than sheet Q. What is right for P?
+* It spreads the strain better and thins less in one place
+- It forms a neck earlier and tears at a smaller stretch
+- It does not become harder at all when it is deformed
+- It springs back fully to its first shape after pressing
+> **Right answer:** when one spot of sheet P becomes thinner, it also hardens strongly there. So the next part of the sheet begins to stretch, and the strain is spread over a large area.
+> **Rule:** in the law $\sigma = K \epsilon^n$ the neck starts at a true strain equal to n. A larger n means a later neck.
+> **Values:** n is about 0.1 to 0.5 for most metals. It is large for annealed copper, brass and austenitic stainless steel and small for cold-rolled sheet.
+> **No hardening at all** means n = 0, the ideal plastic material. **Full spring back** would be n = 1, a fully elastic material.
+
+Q. In the second stage of a creep curve the strain rate is nearly constant. Why?
+* Strain hardening and recovery balance each other
+- Strain hardening is much stronger than recovery
+- The section becomes smaller and the stress rises quickly
+- The metal stays fully elastic during the whole stage
+> **Right answer:** the metal hardens because it is deformed, and at the same time the heat softens it by recovery. When both are equally strong, the rate stays constant. This lowest rate is used in design.
+> **First stage (primary creep):** hardening is stronger than recovery, so the rate falls.
+> **Third stage (tertiary creep):** voids, cracks at the grain boundaries and necking raise the real stress, so the rate rises until fracture.
+> **Elastic behaviour:** the sudden strain on loading is partly elastic, but creep itself is permanent deformation.
+
+Q. In a creep test the strain is 0.004 after 500 hours and 0.010 after 1,500 hours, in the steady stage. What is the steady creep rate?
+* 6.0 × 10⁻⁶ per hour
+- 8.0 × 10⁻⁶ per hour
+- 6.7 × 10⁻⁶ per hour
+- 1.0 × 10⁻⁵ per hour
+> **Given:** strain 0.004 at 500 h and 0.010 at 1,500 h, straight part of the creep curve.
+> **Formula:** $\dot{\epsilon} = \frac{\epsilon_2 - \epsilon_1}{t_2 - t_1}$, the slope of the straight part.
+> **Step 1:** 0.010 − 0.004 = 0.006.
+> **Step 2:** 1,500 − 500 = 1,000 h.
+> **Step 3:** 0.006 ÷ 1,000 = **6.0 × 10⁻⁶ per hour**.
+> **Typical mistake:** 0.010 ÷ 1,500 = 6.7 × 10⁻⁶ also counts the sudden first strain and the first stage, which do not belong to the steady rate.
+= near((0.010 - 0.004) / (1500 - 500), 6.0e-6)
+
+Q. Why are some gas turbine blades cast as a single crystal?
+* They have no grain boundaries that could slide at high temperature
+- They have many grain boundaries that stop the creep at high temperature
+- They melt at twice the temperature of a blade with many fine grains
+- They become lighter, because a single crystal has a much lower density
+> **Right answer:** at high temperature the grain boundaries are the weak places. Grains slide along them, and voids form there. Without boundaries the blade creeps much more slowly.
+> **Cold and hot are opposite:** at low temperature fine grains make a metal stronger. At creep temperature coarse grains, or no boundaries at all, are better.
+> **In between:** blades with long grains along their length (directional solidification) also have few boundaries across the load.
+> **Others:** density and melting point hardly depend on the grain size.
+> **Material:** nickel-based superalloys with fine precipitates are used for such blades.
+
+Q. A broken shaft shows a smooth area with curved lines like those on a shell and a small rough area. How did it break?
+* By fatigue, from a crack that grew slowly
+- By one sudden blow on a brittle material
+- By slow creep at a very high temperature
+- By one large overload of a ductile metal
+> **Right answer:** the curved lines are called beach marks. They show where the crack front stood at different times, while the load changed again and again.
+> **Smooth area:** the two faces of the crack rubbed on each other for a long time. **Rough area:** the rest of the section was too small and broke suddenly.
+> **Starting point:** the beach marks run around the place where the crack began, mostly a keyway, a sharp corner or a scratch on the surface.
+> **Others:** a brittle break is bright and granular all over, a ductile overload gives a cup and cone, and creep gives many cracks at the grain boundaries.
+
+Q. How does shot peening raise the fatigue strength of a spring?
+* It leaves compressive stress in the surface layer
+- It leaves tensile stress in the surface layer
+- It removes the carbon from the surface layer
+- It makes the whole section of the spring softer
+> **Right answer:** the small steel balls stretch the thin surface layer, and the core underneath holds it back. So the surface stays under compression.
+> **Why it helps:** fatigue cracks start mostly at the surface and open only under tension. The compressive stress must first be overcome, so a crack begins later.
+> **Other ways:** surface rolling, carburising, nitriding, a polished surface and large fillet radii.
+> **What does harm:** tensile residual stress (for example from grinding burns or some platings) and loss of carbon at the surface (decarburisation). Both lower the fatigue strength.
+
+Q. The stress in a part changes between +200 MPa and −50 MPa. What is the stress amplitude?
+* 125 MPa
+- 75 MPa
+- 150 MPa
+- 250 MPa
+> **Given:** largest stress +200 MPa, smallest stress −50 MPa (compression).
+> **Formula:** $\sigma_a = \frac{\sigma_{max} - \sigma_{min}}{2}$
+> **Step 1:** 200 − (−50) = 250 MPa. This is the stress range.
+> **Step 2:** 250 ÷ 2 = **125 MPa**.
+> **Mean stress:** (200 − 50) ÷ 2 = 75 MPa. This is a different quantity.
+> **Typical mistakes:** 150 loses the sign of −50 on subtracting, and 250 is the full range.
+> **Remember:** in a fully reversed cycle the mean stress is zero. A tensile mean stress lowers the fatigue strength.
+= near((200 - (-50)) / 2, 125)
+
+Q. In a Brinell test a 10 mm ball is pressed with 3,000 kgf and leaves an impression of 4 mm diameter. What is the hardness number?
+* About 229
+- About 239
+- About 38
+- About 115
+> **Given:** ball D = 10 mm, load P = 3,000 kgf, diameter of the impression d = 4 mm.
+> **Formula:** $BHN = \frac{2P}{\pi D (D - \sqrt{D^2 - d^2})}$
+> **Step 1:** 10² − 4² = 84 and √84 = 9.165.
+> **Step 2:** 10 − 9.165 = 0.835.
+> **Step 3:** 3.1416 × 10 × 0.835 = 26.2.
+> **Step 4:** 6,000 ÷ 26.2 = **about 229**.
+> **Typical mistake:** 239 comes from dividing the load by the flat circle (12.57 mm²). Brinell uses the curved surface of the impression.
+> **Remember:** 115 comes from forgetting the 2 in the formula.
+= near(2 * 3000 / (pi * 10 * (10 - sqrt(10 ** 2 - 4 ** 2))), 229)
+
+Q. A plain steel has a Brinell hardness of 200. Its tensile strength is roughly
+* 690 MPa
+- 200 MPa
+- 1,380 MPa
+- 345 MPa
+> **Given:** hardness 200 BHN, plain carbon or low-alloy steel.
+> **Rule of thumb:** tensile strength in MPa ≈ 3.45 × BHN.
+> **Step 1:** 3.45 × 200 = **690 MPa**.
+> **Why it works:** both tests measure the resistance to plastic flow, so they rise together.
+> **Use:** the strength of a finished part can be estimated from a small dent, without cutting a test bar.
+> **Limit:** the factor is for steel. Cast iron, brass and aluminium have other factors.
+> **Remember:** in old units the rule is strength in kgf/mm² ≈ 0.35 × BHN.
+= near(3.45 * 200, 690)
+
+Q. A Vickers test with a load of 30 kgf gives an impression with a mean diagonal of 0.5 mm. What is the Vickers hardness?
+* About 222
+- About 111
+- About 120
+- About 445
+> **Given:** load P = 30 kgf, mean diagonal d = 0.5 mm.
+> **Formula:** $HV = \frac{1.854 P}{d^2}$
+> **Step 1:** d² = 0.5² = 0.25 mm².
+> **Step 2:** 1.854 × 30 = 55.6.
+> **Step 3:** 55.6 ÷ 0.25 = **about 222**.
+> **Where 1.854 comes from:** it is 2 × sin 68°, because the faces of the pyramid enclose 136°.
+> **Typical mistakes:** 111 comes from forgetting the square of d, and 120 from leaving out the factor 1.854.
+> **Remember:** the Vickers number hardly depends on the load, because the shape of the dent is always similar.
+= near(2 * sin(rad(68)) * 30 / 0.5 ** 2, 222.5)
+
+Q. Which indenter and total load belong to the Rockwell B scale?
+* 1/16 inch steel ball, 100 kgf
+- 1/16 inch steel ball, 150 kgf
+- 120° diamond cone, 150 kgf
+- 120° diamond cone, 60 kgf
+> **Right answer:** the B scale uses a small ball of 1/16 inch (about 1.6 mm) and a total load of 100 kgf. It is for softer metals such as mild steel, brass and aluminium alloys.
+> **C scale:** diamond cone of 120° with 150 kgf, for hardened steel. **A scale:** diamond cone with 60 kgf, for cemented carbides and thin hard layers.
+> **Minor load:** in all three scales 10 kgf are applied first, and they are part of the total load.
+> **Remember:** B for ball, C for cone.
+
+Q. Why is a minor load of 10 kgf applied first in the Rockwell test?
+* To seat the indenter and remove the effect of a rough surface
+- To harden the surface before the real measurement is taken
+- To find the diameter of the impression before the main load
+- To keep the test piece from breaking under the main load
+> **Right answer:** the minor load presses the indenter through small scratches, dust and play in the machine. The dial is then set to zero, so only the extra depth from the major load is measured.
+> **Result:** the surface needs little preparation and the test is quick, so Rockwell is the usual test in the workshop.
+> **What is measured:** the depth that remains after the major load is removed, while the minor load still acts. No diameter is measured.
+> **Comparison:** in the Brinell and Vickers tests the size of the impression is measured with a microscope, so these tests take longer.
+
+Q. In the Mohs scale of hardness, corundum has the number
+* 9
+- 7
+- 8
+- 6
+> **Right answer:** corundum (aluminium oxide, Al₂O₃) has the number 9. Only diamond, with 10, is harder on this scale.
+> **The scale:** talc 1, gypsum 2, calcite 3, fluorite 4, apatite 5, orthoclase (feldspar) 6, quartz 7, topaz 8, corundum 9, diamond 10.
+> **Rule:** a mineral with a higher number scratches every mineral with a lower number. So it is a scratch test.
+> **Limit:** the steps are not equal. Diamond is several times harder than corundum, although the numbers differ only by 1.
+> **Use:** corundum is the base of aluminium oxide grinding wheels.
+
+Q. Why is the Knoop indenter well suited for thin hard layers and glass?
+* It makes a long and very shallow impression
+- It makes a deep and round impression
+- It uses a heavy load of several thousand kgf
+- It measures the height of a rebound only
+> **Right answer:** the Knoop indenter is a diamond pyramid with a long and a short diagonal, in the ratio of about 7 to 1. The long diagonal is easy to measure although the dent is very shallow.
+> **Why it helps:** the indenter does not press through a thin layer into the metal below, and brittle materials do not crack so easily.
+> **Load:** usually less than 1 kgf, so it is a microhardness test. The Vickers test with a small load is the other one.
+> **Deep round impression with a heavy load:** Brinell. **Height of a rebound:** Shore scleroscope.
+
+Q. Why is a Brinell test with a steel ball not used on a hardened steel file?
+* The ball itself would flatten and give a wrong reading
+- The file would melt under the load of the steel ball
+- The impression would be too large to be measured
+- The ball would stick to the file by its magnetism
+> **Right answer:** an indenter must be much harder than the test piece. A hard steel ball becomes flat on material above about 450 BHN, and a carbide ball is used only up to about 650 BHN.
+> **Right choice for a file:** Rockwell C or Vickers, because their indenters are of diamond.
+> **Size of the impression:** on a hard material it would be very small and not too large.
+> **Where Brinell is best:** castings and forgings with a coarse or uneven structure, because the large impression gives an average value over many grains.
+
+Q. Which instrument is normally used to measure the hardness of rubber and soft plastics?
+* Shore durometer
+- Vickers tester
+- Rockwell C tester
+- Brinell tester
+> **Right answer:** the durometer presses a small spring-loaded pin into the material and shows how deep it goes, on a scale from 0 to 100. Shore A is for rubber and soft plastics, Shore D for harder plastics.
+> **Why not the others:** Vickers, Rockwell C and Brinell measure a permanent dent in metal. In rubber the dent disappears when the load is taken away.
+> **Do not mix up:** the Shore scleroscope is another instrument. It measures the rebound of a small hammer, mostly on metals.
+> **Example:** the tread of a car tyre has about 60 to 70 Shore A.
+
+Q. The hammer of an impact tester has a mass of 20 kg. It falls from a height of 1.5 m and rises to 0.9 m after breaking the specimen. Which energy did the specimen absorb? (g = 9.81 m/s²)
+* 118 J
+- 294 J
+- 177 J
+- 471 J
+> **Given:** m = 20 kg, height before h₁ = 1.5 m, height after h₂ = 0.9 m.
+> **Formula:** $E = m g (h_1 - h_2)$
+> **Step 1:** 1.5 − 0.9 = 0.6 m.
+> **Step 2:** 20 × 9.81 = 196.2 N.
+> **Step 3:** 196.2 × 0.6 = 117.7 J, so **about 118 J**.
+> **Typical mistakes:** 294 J is the energy at the start and 177 J is the energy that remained in the hammer.
+> **Remember:** a small rise after the blow means a tough material, a large rise means a brittle one.
+= near(20 * 9.81 * (1.5 - 0.9), 117.7)
+
+Q. Which material is suited for a tank for liquid nitrogen at −196 °C?
+* Austenitic stainless steel
+- Plain low-carbon steel
+- Ferritic stainless steel
+- High-carbon tool steel
+> **Right answer:** austenitic stainless steel has the FCC structure. FCC metals have no sharp change from tough to brittle, so they stay tough even at −196 °C. Aluminium and copper behave in the same way.
+> **Others:** plain low-carbon and ferritic stainless steels are BCC. Below their transition temperature they break like glass, with very little energy.
+> **High-carbon tool steel** is brittle even at room temperature.
+> **Nickel:** steel with 9% nickel can also be used at this temperature, because nickel lowers the transition temperature strongly.
+> **Remember:** BCC metals have a transition temperature, FCC metals do not.
+
+Q. Which change lowers the ductile-to-brittle transition temperature of a steel?
+* Making the grains finer
+- Raising the carbon content
+- Cutting a sharper notch
+- Applying the load faster
+> **Right answer:** fine grains make the path of a crack longer, because it must change direction at every boundary. So the steel stays tough down to a lower temperature.
+> **More carbon** raises the transition temperature, and so does phosphorus. **Manganese and nickel** lower it.
+> **Sharper notch:** the stress at its root acts in three directions, so the metal cannot flow and breaks in a brittle way at a higher temperature.
+> **Faster loading:** there is less time for dislocations to move, so the transition temperature rises. This is why impact tests are used.
+> **History:** welded ships of the 1940s broke in cold water for these reasons.
+
+Q. A glass plate (E = 70 GPa, surface energy 0.30 J/m²) has an inner crack of half-length 2 μm. Which stress makes the crack grow according to Griffith?
+* About 82 MPa
+- About 58 MPa
+- About 145 MPa
+- About 116 MPa
+> **Given:** E = 70 × 10⁹ N/m², γ = 0.30 J/m², a = 2 × 10⁻⁶ m (half the length of the inner crack).
+> **Formula:** $\sigma = \sqrt{\frac{2 E \gamma}{\pi a}}$
+> **Step 1:** 2 × 70 × 10⁹ × 0.30 = 4.2 × 10¹⁰.
+> **Step 2:** π × 2 × 10⁻⁶ = 6.28 × 10⁻⁶.
+> **Step 3:** 4.2 × 10¹⁰ ÷ 6.28 × 10⁻⁶ = 6.68 × 10¹⁵, and the square root is 81.8 × 10⁶ N/m² = **about 82 MPa**.
+> **Meaning:** a crack grows when the elastic energy set free is at least equal to the energy of the new surfaces.
+> **Remember:** a crack four times as long halves the strength. The theory is for brittle materials.
+= near(sqrt(2 * 70e9 * 0.30 / (pi * 2e-6)) / 1e6, 81.8)
+
+Q. The fracture surface of a metal shows many small dimples in the electron microscope. What kind of fracture was it?
+* Ductile fracture by growth of small voids
+- Brittle fracture by cleavage of the grains
+- Fatigue fracture by slow growth of a crack
+- Brittle fracture along the grain boundaries
+> **Right answer:** in a ductile fracture small voids form at inclusions, grow and join each other. Each half of a broken void is seen as a dimple.
+> **Cleavage:** the crack runs through the grains along certain crystal planes. The surface has flat, shiny facets.
+> **Fatigue:** the electron microscope shows fine parallel lines, called striations.
+> **Fracture along the grain boundaries:** the surface looks like rock candy, because the shape of the grains can be seen.
+> **Remember:** a ductile fracture gives a warning by deformation and needs much energy. A brittle one is sudden.
+
+Q. A metal follows the Hall–Petch law with σ₀ = 70 MPa and k = 0.74 MPa·√m. What is its yield stress if the grain diameter is 25 μm?
+* 218 MPa
+- 148 MPa
+- 78 MPa
+- 366 MPa
+> **Given:** σ₀ = 70 MPa, k = 0.74 MPa·√m, d = 25 μm = 25 × 10⁻⁶ m.
+> **Formula:** $\sigma_y = \sigma_0 + \frac{k}{\sqrt{d}}$
+> **Step 1:** √(25 × 10⁻⁶) = 5 × 10⁻³ √m.
+> **Step 2:** 0.74 ÷ 0.005 = 148 MPa.
+> **Step 3:** 70 + 148 = **218 MPa**.
+> **Meaning:** grain boundaries stop dislocations. Smaller grains mean more boundaries and a higher yield stress.
+> **Typical mistakes:** 148 MPa forgets σ₀. The grain diameter must be changed into metres, otherwise the units do not fit.
+= near(70 + 0.74 / sqrt(25e-6), 218)
+
+Q. Brass with 30% zinc is stronger than pure copper, even when both are annealed. Which mechanism is at work?
+* Solid solution strengthening
+- Strengthening by precipitation
+- Strengthening by cold working
+- Dispersion strengthening
+> **Right answer:** the zinc atoms take places in the copper lattice. They are larger than the copper atoms, so they distort the lattice, and this stress field holds back the dislocations.
+> **Precipitation** needs a second phase in fine particles. Brass with 30% zinc has only one phase (alpha), so there is none.
+> **Cold working** is excluded, because both metals are annealed.
+> **Dispersion** means fine foreign particles such as oxides that do not dissolve in the metal.
+> **Remember:** the strengthening grows with the amount of solute and with the difference in atomic size. Interstitial atoms such as carbon in iron work even more strongly.
+
+Q. Which strengthening method raises the strength and the toughness of a steel at the same time?
+* Refining the grains
+- Cold working the steel
+- Quenching without tempering
+- Raising the carbon content
+> **Right answer:** grain boundaries stop dislocations, so the yield stress rises. They also turn a running crack aside, so more energy is needed to break the steel.
+> **Cold working** raises strength and hardness but uses up ductility and toughness.
+> **Quenching without tempering** gives hard but brittle martensite.
+> **More carbon** gives more strength, but it lowers ductility and toughness and makes welding difficult.
+> **How it is done:** normalising, controlled rolling, and small additions of Nb, V, Ti or Al that keep the grains small.
+> **Remember:** grain refinement is the exception to the rule that more strength costs toughness.
+
+Q. Dispersion strengthening with fine oxide particles works better at high temperature than precipitation hardening. Why?
+* The oxide particles do not dissolve or grow coarse easily
+- The oxide particles melt and fill the gaps between the grains
+- The oxide particles become a solid solution in the hot metal
+- The oxide particles turn into dislocations when they are heated
+> **Right answer:** precipitates in an age-hardened alloy become coarse or dissolve when the alloy gets hot, and the strength is lost. Stable oxides stay fine, so they keep stopping the dislocations.
+> **Examples:** nickel with about 2% thoria (TD nickel) and sintered aluminium powder with aluminium oxide.
+> **How it is made:** mostly by powder metallurgy, because the oxide cannot be dissolved and precipitated again.
+> **How particles strengthen:** dislocations must cut through them or bow out between them. Many small particles at a small distance work best.
+
+Q. A wire is drawn cold from 5 mm to 4 mm diameter. How large is the cold work in per cent?
+* 36%
+- 20%
+- 64%
+- 56%
+> **Given:** diameter before d₀ = 5 mm, after d = 4 mm.
+> **Formula:** $CW = \frac{A_0 - A}{A_0} \times 100 = \left(1 - \frac{d^2}{d_0^2}\right) \times 100$
+> **Step 1:** 4² ÷ 5² = 16 ÷ 25 = 0.64.
+> **Step 2:** 1 − 0.64 = 0.36, so the cold work is **36%**.
+> **Typical mistakes:** 20% compares the diameters and not the areas. 64% is the area that is left. 56% divides by the new area.
+> **Effect:** with more cold work, hardness, yield stress and tensile strength rise, and the elongation falls. The yield stress rises faster than the tensile strength.
+= near((1 - 4 ** 2 / 5 ** 2) * 100, 36)
+
+Q. Beds of machine tools are often made of grey cast iron and not of steel, because it
+* turns vibrations into heat very well
+- has a much higher tensile strength than steel
+- has a much higher modulus of elasticity than steel
+- can be bent cold into any shape without cracks
+> **Right answer:** grey cast iron has a high damping capacity. Its soft graphite flakes take up the energy of the vibration by internal friction and change it into heat. So there is less chatter and a better surface.
+> **Comparison:** the damping of grey iron is several times that of steel.
+> **Others:** its tensile strength is lower than that of steel, its modulus is about 100 GPa against 200 GPa, and it is brittle, so it cannot be bent cold.
+> **More advantages:** it is cheap, easy to cast, strong in compression, and the graphite helps the slideways to run well.
+
+Q. Small cracks that are open to the surface of an aluminium casting shall be found at low cost. Which test fits best?
+* Dye penetrant test
+- Magnetic particle test
+- Radiographic test
+- Izod impact test
+> **Right answer:** a coloured liquid creeps into the open crack by capillary action. The surface is wiped clean, and a white developer draws the liquid out again, so the crack shows as a coloured line.
+> **Magnetic particle test:** works only on ferromagnetic metals (iron, steel, nickel, cobalt), so not on aluminium.
+> **Radiography:** good for pores and cavities inside, but costly, and fine surface cracks are easily missed.
+> **Izod test:** this is a destructive test for toughness and finds no cracks.
+> **Limit of the penetrant test:** it finds only defects that are open to the surface.
+
+Q. A material is usually called brittle in engineering when its elongation in the tensile test is less than about
+* 5%
+- 20%
+- 35%
+- 50%
+> **Right answer:** the usual limit is about 5% elongation at fracture. Below it the part breaks almost without warning.
+> **Examples of brittle materials:** grey cast iron (below 1%), glass, concrete, hardened steel without tempering.
+> **Examples of ductile materials:** mild steel with about 25% or more, annealed copper and brass with about 45 to 60%.
+> **In design:** for brittle materials the ultimate strength and a large factor of safety are used, because there is no yield point. For ductile materials the yield stress is used.
+> **Remember:** brittle is not the same as weak. Hardened steel is brittle but very strong.
+
+Q. The third stage of a creep test ends with fracture. What makes the strain rate rise in this stage?
+* Voids and necking reduce the area that carries the load
+- Strain hardening becomes stronger than the softening by heat
+- The load is raised step by step until the specimen breaks
+- New and finer grains make the metal stiffer at the end
+> **Right answer:** small voids and cracks form at the grain boundaries, and a neck may develop. The same load acts on a smaller area, so the real stress rises and the creep becomes faster and faster.
+> **Strain hardening stronger than softening:** this describes the first stage, where the rate falls.
+> **Load raised step by step:** this is not a creep test. In a creep test the load and the temperature are kept constant.
+> **Time to fracture** under a given stress and temperature is called the rupture life.
+> **In design:** parts must stay in the second stage during their whole life.

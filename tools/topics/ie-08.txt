@@ -1,0 +1,441 @@
+## Queuing theory
+
+Q. A bank clerk can serve more customers in an hour than arrive on average. Why does a queue still form from time to time?
+* Because arrivals and service times are random, not regular
+- Because the average service rate is never reached by a clerk
+- Because the number of customers in the town is unlimited
+- Because a queue forms whenever there is only one counter
+> **Reason:** the averages say nothing about a single minute. Sometimes three customers come together, sometimes one customer needs very long. At such moments a queue grows, and the lost idle time before it cannot be used again.
+> **Proof by contrast:** if customers came exactly every 6 minutes and each took exactly 5 minutes, nobody would ever wait, even with one counter.
+> **Consequence:** the average length of the queue depends on two things: how busy the server is and how large the variation is.
+> **Remember:** a server that is free on average 20% of the time can still have a queue.
+
+Q. One fitter looks after 6 machines and repairs them when they break down. Why is the calling population here treated as finite?
+* Each machine under repair lowers the rate of new breakdowns
+- Each machine needs the same fixed time for its own repair
+- Only one machine can be repaired by the fitter at a time
+- The fitter can choose which machine is repaired first
+> **Calling population:** the group from which the customers come. Here the customers are the 6 machines.
+> **Finite case:** if 2 machines are already down, only 4 can still fail. So the arrival rate depends on the number already in the system.
+> **Infinite case:** for a shop in a city, ten people inside do not change the number who may still come. The arrival rate stays constant, and the simple formulas hold.
+> **Others:** a fixed repair time, a single server and the order of service are about the service side and not about the population.
+
+Q. The arrivals at a counter follow a Poisson distribution. Which distribution does the time between two arrivals follow?
+* Exponential distribution
+- Normal distribution
+- Uniform distribution
+- Binomial distribution
+> **Rule:** Poisson describes the **number** of arrivals in a given time. The **time** between two arrivals is then exponential. Both are two views of the same process.
+> **Mean values:** with a rate of λ arrivals per hour, the mean time between arrivals is 1 ÷ λ hours. For λ = 12 per hour this is 5 minutes.
+> **Kind of variable:** the Poisson distribution is discrete (0, 1, 2 ... arrivals). The exponential distribution is continuous (any time above zero).
+> **In Kendall's notation** this case gets the letter M, for Markov or memoryless.
+
+Q. Trucks reach a weighbridge at random (Poisson) at a rate of 12 in an hour. What is the probability that no truck comes in the next 5 minutes?
+* 0.368
+- 0.632
+- 0.135
+- 0.083
+> **Given:** λ = 12 per hour, t = 5 minutes = 1/12 hour.
+> **Step 1:** expected arrivals in 5 minutes: λt = 12 × 1/12 = 1.
+> **Formula:** $P(n) = \frac{(\lambda t)^n e^{-\lambda t}}{n!}$
+> **Step 2:** for n = 0 this is P(0) = e^(−λt) = e^(−1) = **0.368**.
+> **Chance of at least one truck:** 1 − 0.368 = 0.632.
+> **Remember:** even when one truck is expected, there is more than a one in three chance that none comes. This shows how irregular random arrivals are.
+= near(exp(-12 * 5 / 60), 0.368)
+
+Q. The service times at a counter are exponential with a mean of 4 minutes. A customer has already been served for 3 minutes. How long will the service still last on average?
+* 4 minutes
+- 1 minute
+- 3 minutes
+- 7 minutes
+> **Property:** the exponential distribution has no memory. What has already passed does not change the chances for the future.
+> **Here:** the expected remaining time is again the full mean, **4 minutes**, whether the customer has been served for 1, 3 or 10 minutes.
+> **Typical mistake:** 4 − 3 = 1 minute. This would be right only for a constant service time of exactly 4 minutes.
+> **In symbols:** P(T > s + t, given T > s) = P(T > t).
+> **Why it is used:** the state of the system is then fully given by the number of customers in it, and this makes the formulas of the M/M/1 model so simple.
+
+Q. What does the notation M/M/2 stand for?
+* Random (Poisson) arrivals, exponential service times and two servers
+- Random (Poisson) arrivals, constant service times and two servers
+- Two lines of arrivals, exponential service times and one server
+- Mean arrival rate, mean service rate and two places for waiting
+> **Kendall notation:** the first letter is the arrival pattern, the second the service pattern, and the number gives the servers that work side by side.
+> **M:** Markov, which means Poisson arrivals or exponential service times.
+> **Here:** M for the arrivals, M for the service, 2 servers.
+> **Other letters:** D is a constant (deterministic) time, G a general distribution, E an Erlang distribution.
+> **Longer form:** further places tell the greatest number in the system, the size of the population and the queue discipline. If they are missing, no limits and first come, first served are meant.
+
+Q. In the queue model M/D/1, what does the letter D tell about the system?
+* The service time is constant
+- The arrivals come in double groups
+- The queue has a limited length
+- The discipline is last in, first out
+> **Place of the letter:** the second place of Kendall's notation describes the service times.
+> **D means deterministic:** each customer needs exactly the same time. Examples are an automatic car wash or a machine that works with a fixed cycle.
+> **Rest of the model:** M stands for Poisson arrivals, 1 for a single server.
+> **Result:** with the same λ and μ, the queue is only half as long as in M/M/1, because the variation of the service has gone.
+> **Others:** the length limit and the discipline are given in extra places after the number of servers.
+
+Q. Steel plates are piled up in a store, and the crane always takes the plate on top. Which queue discipline is this?
+* Last in, first out (LIFO)
+- First in, first out (FIFO)
+- Service in random order (SIRO)
+- Shortest processing time (SPT)
+> **Why:** the plate that came last lies on top of the pile, and it is used first. The oldest plate at the bottom waits longest.
+> **FIFO:** the first to come is the first to be served, as at a ticket counter. It is felt to be fair, so it is the normal rule for people.
+> **SIRO:** the next one is picked by chance, no matter who came first.
+> **SPT:** the one with the shortest job goes first, which is a priority rule.
+> **Remember:** for M/M/1, the average waiting time is the same under FIFO, LIFO and SIRO. Only the spread of the waiting times changes.
+
+Q. Which queue discipline is meant by SIRO?
+* The next customer is picked by chance from those waiting
+- The next customer is the one who has waited the longest
+- The next customer is the one who came in as the last one
+- The next customer is the one with the most important job
+> **Meaning:** SIRO is short for service in random order. Every waiting customer has the same chance to be next, whatever the time of arrival.
+> **Example:** people who crowd at the door of a bus without a line, or a worker who takes any part out of a box.
+> **Others:** longest wait first is FIFO (first in, first out). The last arrival first is LIFO. The most important job first is a priority discipline.
+> **Point to note:** the discipline decides who waits. It does not change the capacity of the server.
+
+Q. In a hospital, the doctor stops treating a patient with a light cold as soon as an accident case comes in. Which discipline is this?
+* Pre-emptive priority
+- Non pre-emptive priority
+- First come, first served
+- Service in random order
+> **Priority discipline:** customers belong to classes, and a higher class goes before a lower one.
+> **Pre-emptive:** the service that is going on is broken off at once when a customer of a higher class arrives. This is the case here.
+> **Non pre-emptive:** the more important customer goes to the head of the queue, but the service that has begun is first completed.
+> **In a factory:** a breakdown of the main machine stops all other repairs (pre-emptive). An urgent order that is taken as the next job after the present one is non pre-emptive.
+
+Q. A customer comes to a petrol pump, sees a long line of vehicles and drives on without joining it. What is this behaviour called?
+* Balking
+- Reneging
+- Jockeying
+- Pre-empting
+> **Balking:** the customer does not join the queue at all, because it looks too long or there is no place to wait.
+> **Reneging:** the customer joins the queue, waits for some time and then leaves without being served.
+> **Jockeying:** the customer changes from one queue to another in the hope of being served sooner.
+> **Memory aid:** balking happens **before** joining, reneging **after** joining, jockeying **between** the queues.
+> **Loss:** balking and reneging are lost sales, and this is a part of the cost of waiting.
+
+Q. A caller on a help line waits for six minutes, loses patience and ends the call before anyone answers. What is this called in queuing theory?
+* Reneging
+- Balking
+- Jockeying
+- Queue jumping
+> **Why:** the caller had already joined the queue and left it before the service. This is reneging.
+> **Balking** would be a caller who hears the number of people waiting and ends the call at once, without joining.
+> **Jockeying** needs at least two queues, between which a customer moves.
+> **Effect on the model:** the simple M/M/1 formulas assume a patient customer, who joins any queue and stays until served. If many customers renege, the real queue is shorter than the formulas say, but sales are lost.
+
+Q. In which kind of service place can jockeying be seen?
+* In a shop with several counters, each with its own line
+- In a shop with one counter and one single line of people
+- In a bank where one common line feeds all the counters
+- In a clinic where each patient has a fixed token number
+> **Jockeying:** a waiting customer leaves one line and joins another one that seems to move faster.
+> **What it needs:** at least two parallel lines and the freedom to change. Separate lines at the counters of a supermarket or at toll booths are the usual example.
+> **Why not in the other places:** with one single line, a common line or token numbers there is nothing to change to.
+> **Use of a common line:** nobody is stuck behind a slow customer, the order of arrival is kept, and the average wait is shorter than with separate lines.
+
+Q. What is meant by the steady state of a queuing system?
+* The probabilities of its states no longer change with time
+- The number of customers in the system stays always the same
+- The customers arrive one by one at exactly equal intervals
+- The server is busy all the time without any idle periods
+> **Steady state:** some time after the start, the chance of finding n customers becomes independent of the time and of the starting condition. The number itself still goes up and down.
+> **Transient state:** just after the start, for example when a shop opens, the probabilities still change with time.
+> **Condition:** with unlimited room, a steady state is reached only if customers arrive more slowly than they can be served.
+> **Formulas:** Ls, Lq, Ws and Wq of the usual models are valid only for the steady state.
+> **If the server were always busy,** the traffic intensity would be 1, and the queue would grow without end.
+
+Q. In an M/M/1 queue with unlimited room, the arrival rate is equal to the service rate. What follows from this?
+* The queue grows without limit and no steady state is reached
+- The queue stays at one customer and the server is always busy
+- The queue disappears because service keeps up with the arrivals
+- The queue settles at half of the number of customers in an hour
+> **Traffic intensity:** ρ = λ ÷ μ. With λ = μ it is 1.
+> **Formula:** $L_s = \frac{\rho}{1-\rho}$. For ρ = 1 the denominator is zero, so the average number has no limit.
+> **In words:** every idle moment of the server is lost for good. A server without spare capacity can never work off the crowd that came by chance.
+> **Condition:** ρ must be smaller than 1 for M/M/1 with unlimited room.
+> **Exception:** if the number of places is limited, customers are turned away and a steady state is reached even for ρ ≥ 1.
+
+Q. A clerk gets 18 customers in an hour and needs 2.5 minutes for each on average (M/M/1). For how many hours of an 8-hour shift is the clerk free?
+* 2 hours
+- 6 hours
+- 3 hours
+- 1 hour
+> **Given:** λ = 18 per hour, mean service time 2.5 minutes.
+> **Step 1:** service rate μ = 60 ÷ 2.5 = 24 per hour.
+> **Step 2:** traffic intensity ρ = λ ÷ μ = 18 ÷ 24 = 0.75. This is the share of time in which the clerk is busy.
+> **Step 3:** chance that nobody is there: P₀ = 1 − ρ = 0.25.
+> **Step 4:** free time = 0.25 × 8 = **2 hours**.
+> **Typical mistake:** 6 hours is the busy time. Always bring λ and μ to the same unit of time first.
+= (1 - 18 / (60 / 2.5)) * 8 == 2
+
+Q. Workers reach a tool crib at a rate of 12 in an hour. The attendant can serve 15 in an hour (M/M/1). How many workers are waiting in the queue on average, without the one being served?
+* 3.2
+- 4.0
+- 0.8
+- 2.4
+> **Formula:** $L_q = \frac{\lambda^2}{\mu(\mu-\lambda)}$
+> **Step 1:** λ² = 12 × 12 = 144.
+> **Step 2:** μ(μ − λ) = 15 × (15 − 12) = 45.
+> **Step 3:** Lq = 144 ÷ 45 = **3.2 workers**.
+> **Check:** ρ = 12 ÷ 15 = 0.8 and Ls = 0.8 ÷ 0.2 = 4. Then Lq = Ls − ρ = 4 − 0.8 = 3.2.
+> **Typical mistake:** 4.0 is the number in the system. It includes the worker at the counter, and the question asks for the queue only.
+= near(12 ** 2 / (15 * (15 - 12)), 3.2)
+
+Q. Cars come to a washing bay at 24 in an hour (M/M/1). The time from arrival to departure should be 5 minutes on average. Which service rate is needed?
+* 36 cars per hour
+- 29 cars per hour
+- 12 cars per hour
+- 48 cars per hour
+> **Formula:** $W_s = \frac{1}{\mu-\lambda}$
+> **Step 1:** Ws = 5 minutes = 5/60 = 1/12 hour.
+> **Step 2:** μ − λ = 1 ÷ Ws = 12 per hour.
+> **Step 3:** μ = 24 + 12 = **36 cars per hour**, which is 1 minute 40 seconds for a car.
+> **Meaning:** of the 5 minutes, 1.67 minutes are washing and 3.33 minutes are waiting.
+> **Typical mistake:** taking a service time of 5 minutes, that is 12 cars per hour. Then cars would arrive faster than they are washed, and the line would never end.
+= near(1 / (36 - 24) * 60, 5)
+
+Q. In an M/M/1 queue, 6 customers arrive and 10 can be served in an hour. What is the probability of finding exactly 2 customers in the system?
+* 0.144
+- 0.360
+- 0.216
+- 0.400
+> **Given:** ρ = λ ÷ μ = 6 ÷ 10 = 0.6.
+> **Formula:** $P_n = (1-\rho) \rho^n$
+> **Step 1:** P₀ = 1 − 0.6 = 0.4.
+> **Step 2:** ρ² = 0.6 × 0.6 = 0.36.
+> **Step 3:** P₂ = 0.4 × 0.36 = **0.144**.
+> **Others:** 0.36 is the chance of at least 2 customers, 0.216 = ρ³ that of more than 2, and 0.4 that of an empty system.
+> **Remember:** the most likely single state of an M/M/1 queue is always the empty one, because each further customer multiplies the chance by ρ, which is below 1.
+= near((1 - 6 / 10) * (6 / 10) ** 2, 0.144)
+
+Q. The traffic intensity of an M/M/1 queue is 0.8. What is the probability that more than 2 customers are in the system?
+* 0.512
+- 0.640
+- 0.488
+- 0.128
+> **Rule:** the chance of n or more customers is ρⁿ. More than 2 means 3 or more, so the power is 3.
+> **Step 1:** P(n > 2) = ρ³ = 0.8 × 0.8 × 0.8.
+> **Step 2:** the result is **0.512**.
+> **Check:** P₀ + P₁ + P₂ = 0.2 + 0.16 + 0.128 = 0.488, and 1 − 0.488 = 0.512.
+> **Typical mistake:** ρ² = 0.64 is the chance of 2 or more customers. Read carefully whether the number itself is included.
+> **Use:** this shows how many waiting places are needed so that customers seldom have to stand outside.
+= near(1 - (0.2 + 0.2 * 0.8 + 0.2 * 0.8 ** 2), 0.512)
+
+Q. In an M/M/1 queue, 15 customers arrive and 20 can be served in an hour. What is the probability that a customer waits in the queue for more than 12 minutes?
+* 0.276
+- 0.368
+- 0.750
+- 0.092
+> **Given:** λ = 15 and μ = 20 per hour, t = 12 minutes = 0.2 hour.
+> **Formula:** $P(W_q > t) = \rho e^{-(\mu-\lambda) t}$
+> **Step 1:** ρ = 15 ÷ 20 = 0.75.
+> **Step 2:** (μ − λ) t = 5 × 0.2 = 1, and e^(−1) = 0.368.
+> **Step 3:** 0.75 × 0.368 = **0.276**.
+> **Difference:** without the factor ρ, 0.368 is the chance that the whole time in the system (waiting and service) is longer than 12 minutes.
+> **Check:** for t = 0 the formula gives ρ = 0.75, the chance that a customer has to wait at all.
+= near(15 / 20 * exp(-(20 - 15) * 12 / 60), 0.276)
+
+Q. A shop gets 20 customers in an hour. Each one spends 15 minutes in the shop on average. How many customers are in the shop on average?
+* 5
+- 3
+- 80
+- 1.33
+> **Little's law:** $L = \lambda W$. The average number in a system is equal to the arrival rate times the average time spent in it.
+> **Step 1:** W = 15 minutes = 0.25 hour.
+> **Step 2:** L = 20 × 0.25 = **5 customers**.
+> **Where it holds:** for every queuing system in a steady state, whatever the arrival pattern, the service times or the number of servers.
+> **For the queue only:** Lq = λ × Wq.
+> **Use in a factory:** stock in process = output rate × lead time. Less stock in process means a shorter lead time.
+= 20 * 15 / 60 == 5
+
+Q. In an M/M/1 queue, by how much is the average number in the system larger than the average number in the queue?
+* By the traffic intensity ρ
+- By exactly one customer
+- By the service rate μ
+- By the arrival rate λ
+> **Formula:** Ls − Lq = λ ÷ μ = ρ.
+> **Why not one:** the customer at the counter is counted in the system but not in the queue. But the counter is not always busy. It holds 1 customer for the share ρ of the time and none for the rest, so the average is ρ.
+> **Example:** λ = 9 and μ = 12 per hour: ρ = 0.75, Ls = 3 and Lq = 2.25.
+> **For the times:** Ws − Wq = 1 ÷ μ, the mean service time. Every customer spends this time at the counter.
+
+Q. The traffic intensity of an M/M/1 queue rises from 0.8 to 0.9. What happens to the average number of customers in the system?
+* It rises from 4 to 9
+- It rises from 0.8 to 0.9
+- It rises from 4 to 4.5
+- It rises from 5 to 10
+> **Formula:** $L_s = \frac{\rho}{1-\rho}$
+> **Step 1:** for ρ = 0.8: 0.8 ÷ 0.2 = 4.
+> **Step 2:** for ρ = 0.9: 0.9 ÷ 0.1 = 9.
+> **Meaning:** only 12.5% more load makes the number of customers more than double. Close to full use of the server, the queue grows very fast.
+> **For managers:** a server who is busy nearly all the time looks efficient, but the customers pay for it with long waiting. Some idle time of the server is the price of short queues.
+> **Typical mistake:** 5 and 10 come from 1 ÷ (1 − ρ), which is the average length of a queue that is not empty.
+= near(0.8 / (1 - 0.8), 4) and near(0.9 / (1 - 0.9), 9)
+
+Q. An M/M/1 system has room for only 3 customers, with the one being served. The ratio λ ÷ μ is 0.5. What is the probability that the system is empty?
+* 0.533
+- 0.500
+- 0.467
+- 0.067
+> **Formula:** $P_0 = \frac{1-\rho}{1-\rho^{N+1}}$ with N = 3, the largest number in the system.
+> **Step 1:** 1 − ρ = 0.5.
+> **Step 2:** ρ⁴ = 0.0625, so 1 − ρ⁴ = 0.9375.
+> **Step 3:** P₀ = 0.5 ÷ 0.9375 = **0.533**.
+> **Check:** the four states have the weights 1, 0.5, 0.25 and 0.125, in all 1.875. Then 1 ÷ 1.875 = 0.533.
+> **Others:** 0.5 belongs to unlimited room. 0.067 is P₃, the chance that the system is full and a customer is turned away.
+= near((1 - 0.5) / (1 - 0.5 ** 4), 0.533)
+
+Q. A workshop has room for 4 vehicles, with the one under repair. Vehicles come at 20 in an hour and the repair rate is also 20 in an hour (M/M/1 with limited places). How many vehicles are turned away in an hour on average?
+* 4
+- 5
+- 0
+- 16
+> **Case ρ = 1:** with λ = μ all possible states 0, 1, 2, 3 and 4 are equally likely.
+> **Step 1:** number of states = N + 1 = 5, so each has the probability 1 ÷ 5 = 0.2.
+> **Step 2:** the system is full in the state 4, so P₄ = 0.2.
+> **Step 3:** vehicles turned away = λ × P₄ = 20 × 0.2 = **4 per hour**.
+> **Vehicles that really enter:** 20 − 4 = 16 per hour. This effective arrival rate must be used in Little's law for limited places.
+> **Typical mistake:** dividing by 4, the number of places, and forgetting the empty state.
+= near(20 * 1 / (4 + 1), 4)
+
+Q. Why can an M/M/1 system with a limited number of places reach a steady state even when customers come faster than they can be served?
+* Customers who find all the places full are turned away
+- The server works faster whenever the places are all full
+- Customers wait outside until a place becomes free again
+- The arrival rate of the population falls to zero by itself
+> **Reason:** the number in the system can never be larger than N. Arrivals at a full system are lost, so the number of customers that really enter is never more than the server can handle.
+> **Unlimited room:** there ρ < 1 is needed, because every arrival stays and the queue would grow for ever.
+> **Effective arrival rate:** λ(1 − P_N), where P_N is the chance that the system is full.
+> **Example:** a small clinic with 10 chairs, or a telephone exchange with a fixed number of lines.
+> **Others:** the service rate stays the same. If customers waited outside, the room would not be limited at all.
+
+Q. Customers come to a service centre at 12 in an hour. Two clerks work side by side, and each can serve 10 in an hour (M/M/2). For what share of the time is each clerk busy on average?
+* 60%
+- 120%
+- 83%
+- 40%
+> **Formula:** $\rho = \frac{\lambda}{c \mu}$ with c = number of servers.
+> **Step 1:** capacity of both clerks = 2 × 10 = 20 customers per hour.
+> **Step 2:** ρ = 12 ÷ 20 = 0.6 = **60%**.
+> **Condition for a steady state:** λ must be smaller than c × μ. Here 12 < 20, so the system is stable, though one clerk alone (12 > 10) could not manage.
+> **Typical mistake:** λ ÷ μ = 1.2 is not the busy share of one clerk. It is the average number of clerks at work, 1.2 out of 2.
+= near(12 / (2 * 10), 0.6)
+
+Q. A bank has three equally fast clerks. Which arrangement gives the shortest average waiting time?
+* One common line that feeds all three clerks
+- Three separate lines without changing between them
+- One line for each clerk with equal numbers of arrivals
+- Three separate lines, each customer picking one by chance
+> **Reason:** with a common line, no clerk is idle while somebody is waiting. The next customer goes to whichever clerk becomes free.
+> **Separate lines:** one clerk may have nothing to do while three people stand in front of another one. This idle time is lost.
+> **Even equal arrivals do not help:** the service times still vary, so the lines become unequal by chance.
+> **Further gain:** one slow customer does not hold up those behind, and the service keeps to the order of arrival.
+> **Seen at:** banks with token numbers, airport check-in with one winding line.
+
+Q. Parts come at random (Poisson) to an automatic machine at 15 in an hour. Each part needs exactly 3 minutes. What is the average waiting time in the queue?
+* 4.5 minutes
+- 9 minutes
+- 12 minutes
+- 3 minutes
+> **Model:** constant service time, one server, so M/D/1.
+> **Formula:** $W_q = \frac{\lambda}{2 \mu (\mu-\lambda)}$
+> **Step 1:** μ = 60 ÷ 3 = 20 per hour.
+> **Step 2:** Wq = 15 ÷ (2 × 20 × 5) = 15 ÷ 200 = 0.075 hour.
+> **Step 3:** 0.075 × 60 = **4.5 minutes**.
+> **Compare:** with exponential service times (M/M/1) the wait would be twice as long, 9 minutes. The time in the system here is 4.5 + 3 = 7.5 minutes.
+> **Remember:** a constant service time halves the queue without making the server faster.
+= near(15 / (2 * 20 * (20 - 15)) * 60, 4.5)
+
+Q. Two machines have the same arrival rate and the same average service time. On machine A the service times vary a lot, on machine B hardly at all. Which statement is right?
+* The average queue at machine A is longer than at B
+- The average queue at machine B is longer than at A
+- Both queues are equal, as the averages are the same
+- Both queues are zero, if the averages are the same
+> **Rule (Pollaczek and Khintchine):** for random arrivals at one server, the average queue grows with the variance of the service times, even if their mean stays the same.
+> **Why:** one very long job blocks all those behind it. A very short job cannot make up for this, since the server then stands idle.
+> **Two known cases:** exponential times (M/M/1) have a large variance. Constant times (M/D/1) have none, and the queue is half as long.
+> **In practice:** standard methods, jigs and trained workers shorten queues because they make the times regular.
+
+Q. More counters are opened at a railway station. What happens to the two costs that are compared in queuing theory?
+* The service cost rises and the waiting cost falls
+- The service cost falls and the waiting cost rises
+- The service cost and the waiting cost both rise
+- The service cost and the waiting cost both fall
+> **Service cost:** wages, machines and space. It rises with each counter.
+> **Waiting cost:** lost time of workers, lost sales, annoyed customers. It falls as the queue becomes shorter.
+> **Aim:** the best number of servers is where the **sum** of the two costs is lowest, not where the queue is zero.
+> **Shape of the curve:** the total cost is first high because of long waiting, falls to a lowest point and rises again because of idle servers.
+> **Practical side:** the waiting cost of outside customers is hard to measure. For a company's own workers and machines it can be calculated well.
+
+Q. Machines break down at 4 in an hour, and an idle machine costs ₹80 per hour. Mechanic A repairs 6 in an hour for ₹120 per hour. Mechanic B repairs 10 in an hour for ₹200 per hour (M/M/1). Which choice is cheaper in total?
+* Mechanic B, at about ₹253 per hour
+- Mechanic A, at about ₹280 per hour
+- Mechanic A, at about ₹120 per hour
+- Mechanic B, at about ₹200 per hour
+> **Formula:** machines out of work on average: $L_s = \frac{\lambda}{\mu-\lambda}$
+> **Step 1, A:** Ls = 4 ÷ (6 − 4) = 2 machines. Cost of idle machines = 2 × 80 = ₹160. Total = 120 + 160 = ₹280 per hour.
+> **Step 2, B:** Ls = 4 ÷ (10 − 4) = 0.667 machine. Cost of idle machines = 0.667 × 80 = ₹53. Total = 200 + 53 = ₹253 per hour.
+> **Answer:** **mechanic B** is cheaper by about ₹27 per hour, although the wage is higher.
+> **Typical mistake:** comparing the wages only. The cost of waiting must be added, and it covers the machines in the queue and the one under repair.
+= near(min(120 + 80 * 4 / (6 - 4), 200 + 80 * 4 / (10 - 4)), 253.3)
+
+Q. Workers go to a tool store at 9 in an hour, and the clerk serves 12 in an hour (M/M/1). A worker's time costs ₹100 per hour. What does the time spent at the store cost in a day of 8 hours?
+* ₹2,400
+- ₹1,800
+- ₹600
+- ₹7,200
+> **What counts:** a worker does not produce while waiting and while being served, so the number in the **system** is needed.
+> **Step 1:** Ls = λ ÷ (μ − λ) = 9 ÷ (12 − 9) = 3 workers.
+> **Step 2:** cost per hour = 3 × 100 = ₹300.
+> **Step 3:** cost per day = 300 × 8 = **₹2,400**.
+> **Typical mistake:** using only the queue, Lq = 2.25, which gives ₹1,800.
+> **Use:** this loss is compared with the wage of a second clerk. If the second clerk saves more than the wage, it pays to employ one.
+= 9 / (12 - 9) * 100 * 8 == 2400
+
+Q. In a garage, each car passes one washing place, then one oiling place and then one polishing place, one after the other. What is this service system called?
+* Single channel, multi-phase
+- Multi-channel, single phase
+- Single channel, single phase
+- Multi-channel, multi-phase
+> **Channel:** the number of servers that do the same work side by side. Here there is one of each, so a single channel.
+> **Phase:** the number of steps one after the other that each customer must go through. Here there are three, so it is multi-phase.
+> **Multi-channel, single phase:** several ticket counters, and the customer needs only one of them.
+> **Single channel, single phase:** one doctor in a small clinic.
+> **Multi-channel, multi-phase:** a large hospital with several clerks for registration and after them several doctors.
+
+Q. Which of these problems is solved with queuing theory?
+* How many toll booths should be open at a certain hour
+- How many units of each product give the highest profit
+- How many units should be bought with each single order
+- How many workers should be given to each of several jobs
+> **Mark of a queuing problem:** customers come at random to a place of service, and a balance between waiting and idle servers is wanted. Cars at toll booths fit this exactly.
+> **Other uses:** counters in banks, lines of a telephone exchange, landing of aircraft, unloading docks, repair crews, tool stores, hospital beds.
+> **Product mix:** linear programming.
+> **Order size:** inventory control (EOQ).
+> **Workers to jobs:** assignment problem, Hungarian method.
+
+Q. Who laid the basis of queuing theory with studies on telephone traffic?
+* A. K. Erlang
+- H. L. Gantt
+- F. W. Taylor
+- G. B. Dantzig
+> **History:** Erlang was a Danish engineer and mathematician at the telephone company of Copenhagen. At the beginning of the 20th century he studied how many lines are needed when calls come at random.
+> **His name today:** the Erlang distribution and the unit of telephone traffic, the erlang, remind us of him.
+> **Gantt:** the bar chart for planning.
+> **Taylor:** scientific management and time study.
+> **Dantzig:** the simplex method of linear programming.
+
+Q. Ships wait outside a harbour because all berths are taken. What are the "customers" and the "servers" in this queuing system?
+* The ships are the customers and the berths are the servers
+- The berths are the customers and the ships are the servers
+- The ships are the customers and the sea is the server
+- The goods are the customers and the ships are the servers
+> **Customer:** whoever or whatever comes and needs a service. It need not be a person: a ship, a broken machine, a phone call or a letter can be a customer.
+> **Server:** the place or person that gives the service, here the berth with its cranes.
+> **Number of servers:** harbours have several berths side by side, so this is a multi-channel system.
+> **Other examples:** aircraft and runways, broken machines and mechanics, parts and a machine tool, patients and doctors.
+> **First step of every task:** name the customer and the server, then find λ and μ in the same unit of time.

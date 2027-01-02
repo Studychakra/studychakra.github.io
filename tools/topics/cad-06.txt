@@ -1,0 +1,400 @@
+## CAM, process planning and group technology
+
+Q. Uses of the computer in manufacturing are divided into direct and indirect ones. Which of these is a direct use of CAM?
+* Monitoring and control of a running process
+- Computer-assisted writing of NC programs
+- Computer-aided process planning of new parts
+- Planning of material needs for the next month
+> **Direct use:** the computer is connected with the machine or process, reads its data (monitoring) and may also act on it (control).
+> **Indirect use (manufacturing support):** the computer helps to prepare and manage the production but has no connection to the process itself. Examples are NC programming, process planning, work standards, material requirements planning and shop schedules.
+> **Test question:** does a cable go from the computer to the process? If yes, the use is direct.
+> **Definition of CAM:** the use of computers to plan, manage and control manufacturing, by direct or indirect connection.
+
+Q. What is the difference between computer process monitoring and computer process control?
+* Monitoring only collects data, control also acts on the process
+- Monitoring acts on the process, control only collects the data
+- Monitoring needs no sensors, control needs sensors everywhere
+- Monitoring is used only in offices, control only in laboratories
+> **Monitoring:** the computer watches the process and records for example temperature, speed and number of parts. The decision stays with a person. The data flows in one direction only, from process to computer.
+> **Control:** the computer compares the data with the wanted values and sends commands to motors, valves or heaters. The data flows in both directions.
+> **Sensors:** both need them.
+> **Example:** a screen that shows the oven temperature is monitoring. A computer that also changes the gas supply is control.
+
+Q. Which department's work does process planning connect with manufacturing?
+* Product design
+- Sales and advertising
+- Wages and accounts
+- Repair of machines
+> **Why:** design says what the part looks like (shape, dimensions, tolerances, material). Process planning decides how it is made: processes, their order, machines, tools, cutting data and times.
+> **So:** process planning is called the bridge between design and manufacturing, and CAPP is the link between CAD and CAM.
+> **Result of the work:** the route sheet (process plan) and operation sheets for the workshop.
+> **Others:** sales, wages and repair use some of this data (for example the standard times) but do not give the input for it.
+
+Q. Which document lists the operations of a part in their order, with the machines and the tooling for each?
+* Route sheet
+- Bill of materials
+- Inspection report
+- Purchase order
+> **Route sheet (process plan, operation list):** it shows the way of the part through the workshop: operation number, description, machine, tools and fixtures, setting time and time per piece.
+> **Bill of materials:** lists the parts and materials of a product with their quantities, not the operations.
+> **Inspection report:** shows measured values after the work.
+> **Purchase order:** asks a supplier to deliver material.
+> **Use:** the route sheet is also the input for loading, scheduling, cost calculation and production flow analysis.
+
+Q. On what idea is the variant (retrieval) type of CAPP based?
+* Similar parts have similar plans, so a stored standard plan is changed
+- Every plan is made new by decision logic without any stored plan
+- All parts of a factory are made with one single common process plan
+- The plan is found by trying all possible machines one after another
+> **How it works:** the new part gets a group technology code. The computer finds the part family with this code and shows its standard plan. The planner then changes it for the new part.
+> **Before it can be used:** parts must be coded, families formed and a standard plan stored for each family.
+> **Strong points:** simple, quick to install and good when many parts resemble each other.
+> **Weak point:** an experienced planner is still needed for the changes, and a part outside all the families has no plan.
+> **Decision logic:** this belongs to the generative type.
+
+Q. What is typical of a generative CAPP system?
+* It makes a new plan from the part data by means of decision rules
+- It calls a finished plan from the file and prints it without change
+- It needs a part family and its standard plan for every new workpiece
+- It works only if the same part has already been made once before
+> **Idea:** the system holds knowledge about processes, machines, tools and materials, and rules for choosing between them. From the description of the part it builds the plan step by step, with no standard plan.
+> **Example of a rule:** if a hole has the tolerance H7, then drill and ream.
+> **Logic used:** decision trees, decision tables, formulas and expert systems.
+> **Strong point:** new kinds of parts can be planned, and little human help is needed.
+> **Weak point:** it is hard to develop, so real systems often mix both types (semi-generative).
+
+Q. Which statement compares variant and generative CAPP correctly?
+* Variant needs part families first, generative needs technical rules first
+- Variant needs an expert system, generative needs only a filing cabinet
+- Variant works without any human help, generative needs a skilled planner
+- Variant suits parts of new kinds, generative suits only repeated parts
+> **Variant:** the preparation consists of coding the parts, forming families and writing standard plans. Later each plan is edited by a planner.
+> **Generative:** the preparation consists of collecting process knowledge and writing it as rules and formulas. Later the plan is made automatically.
+> **Human help:** the variant type depends more on the experience of the planner, not less.
+> **New kinds of parts:** they are the strong side of the generative type, because it does not need a similar older part.
+> **Remember:** variant = search and change, generative = think and create.
+
+Q. How is the knowledge "if the surface roughness is below 1.6 µm, then grind after turning" best stored in a generative CAPP system?
+* In a decision table or decision tree
+- In the bill of materials of the product
+- In the frame buffer of the graphics card
+- In the offset memory of a CNC machine
+> **Decision table:** conditions stand in the upper part (tolerance, roughness, hardness), actions in the lower part (drill, ream, grind). Each column is one rule.
+> **Decision tree:** the same rules as a tree. At each branch one condition is asked, and the ends of the branches are the chosen processes.
+> **Use:** the computer follows the rules in the same way each time, so the plans are uniform.
+> **Others:** the bill of materials lists parts, the frame buffer stores the picture of the screen, and the offset memory holds lengths and radii of tools.
+
+Q. Which is NOT a benefit of computer-aided process planning?
+* No need for data about machines and tools
+- Plans for similar parts become uniform
+- Less time is needed to write one plan
+- Standard times and costs are more exact
+> **Why:** CAPP works only with a good and up-to-date data base of machines, tools, materials, cutting data and times. Collecting and caring for this data is the largest part of the effort.
+> **Uniform plans:** two planners often write different plans for the same part. With CAPP the same logic or the same standard plan is used.
+> **Time:** calling and changing a plan is much quicker than writing it by hand.
+> **More benefits:** better readable route sheets, easier training of new planners, and a direct link to NC programming and cost calculation.
+
+Q. A planner needs 5 hours for a process plan by hand and 1.25 hours with CAPP. The firm makes 600 plans a year, and one hour costs ₹400. How much money is saved in a year?
+* ₹900,000
+- ₹300,000
+- ₹1,200,000
+- ₹225,000
+> **Step 1:** time saved on one plan = 5 − 1.25 = 3.75 h.
+> **Step 2:** time saved in a year = 600 × 3.75 = 2,250 h.
+> **Step 3:** money saved = 2,250 × 400 = **₹900,000**.
+> **Typical mistakes:** ₹300,000 is the cost that remains with CAPP (600 × 1.25 × 400). ₹1,200,000 is the whole cost of planning by hand.
+> **Complete view:** the yearly cost of software, data upkeep and training must be taken off this saving.
+= 600 * (5 - 1.25) * 400 == 900000
+
+Q. What is the basic idea of group technology?
+* Similar parts are brought together, and their similarity is used in design and production
+- Similar machines are brought together, and each group of them does one kind of operation
+- Workers of the same age are brought together, and each group gets its own target
+- All products are brought together in one large batch, and they are sold as a set
+> **Meaning:** among the thousands of parts of a factory many resemble each other in shape or in the way they are made. They are formed into part families.
+> **Use in design:** before a new part is drawn, the designer looks for a similar existing one.
+> **Use in production:** a family is made in a cell with the same machines, tools and settings, so small batches gain some of the benefits of mass production.
+> **Others:** similar machines standing together are a process (functional) layout. Group technology replaces it with cells.
+
+Q. Which of these is a manufacturing attribute and not a design attribute of a part?
+* Sequence of operations
+- Basic external shape
+- Length-to-diameter ratio
+- Kind of material
+> **Design attributes:** what the finished part is: external and internal shape, main dimensions and their ratio, material, tolerances, surface finish, function.
+> **Manufacturing attributes:** how the part is made: main processes, **sequence of operations**, machine tools, cutting tools, fixtures, production time, batch size.
+> **Overlap:** tolerance and surface finish influence both, so some lists name them in both groups.
+> **Use:** design retrieval needs a code with design attributes, process planning needs one with manufacturing attributes. Mixed systems contain both.
+
+Q. Two round flanges have the same shape and size. One is a brass prototype with coarse tolerances, the other a hardened steel part with ground faces in large batches. How are they grouped?
+* Same design family, but different manufacturing families
+- Same manufacturing family, but different design families
+- Same family for design and also for manufacturing
+- No family at all, because the materials are different
+> **Design family:** shape and size are alike. A designer who searches for a flange should find both.
+> **Manufacturing family:** the ways of making them are different. The steel part needs hardening, grinding and tooling for large batches, the brass part only simple turning.
+> **Opposite case:** parts of very different shape can belong to one manufacturing family if they need the same machines and the same processes.
+> **Lesson:** before forming families, you must decide what they are for.
+
+Q. Which statement is right about visual inspection as a method of forming part families?
+* It is the simplest and cheapest method, but the least accurate one
+- It needs a code of many digits for each of the parts
+- It uses the route sheets and does not look at the parts
+- It is the most exact method, but the most expensive one
+> **How it works:** experienced people look at the parts or at their photographs and drawings and put similar ones together.
+> **Strong point:** quick and cheap, no software and no code.
+> **Weak point:** the result depends on the person, and it becomes difficult with thousands of parts.
+> **Other two methods:** classification and coding is the method with a code of many digits. It takes the most time but is widely used. Production flow analysis uses the route sheets.
+
+Q. From which document does production flow analysis (PFA) take the information for forming families?
+* From the route sheets of the parts
+- From the detail drawings of the parts
+- From the sales orders of the customers
+- From the attendance list of the workers
+> **Idea of PFA (J. L. Burbidge):** parts that go through the same machines belong together, even if they look different.
+> **Steps:** collect the route sheets, sort the parts with equal routings into packs, draw the PFA chart (parts against machines), and rearrange rows and columns until groups appear.
+> **Result:** part families and machine groups are found at the same time.
+> **Weak point:** the existing route sheets are accepted as they are, even when they are old or not the best ones.
+> **Drawings:** they are the basis of classification and coding.
+
+Q. What is the main weakness of production flow analysis?
+* It takes over the existing routings, even if they are not good
+- It can be used only for parts that have the same outer shape
+- It needs a new drawing for each part before the work can start
+- It finds the families but gives no information about the machines
+> **Why:** PFA asks only through which machines a part goes today. If a planner once chose an unsuitable machine, this mistake goes into the new cells too.
+> **Remedy:** the routings should be checked and made uniform before or during the analysis.
+> **Shape:** it plays no role at all in PFA. Parts of different shape can come into the same family.
+> **Strong point:** no coding system is needed, and the machine groups for the cells come out together with the families.
+
+Q. In which kind of group technology code does the meaning of a digit depend on the digits before it?
+* Monocode (hierarchical code)
+- Polycode (chain type code)
+- Bar code (code of lines)
+- Parity code (code of checks)
+> **Monocode:** it is built like a tree. The first digit divides all parts into main groups, the next digit divides each group further, and so on. The digit 3 in the second place can mean different things in different main groups.
+> **Strong point:** much information in few digits.
+> **Weak point:** the code is hard to build up and to extend.
+> **Polycode:** each place has a fixed meaning that does not depend on the others, for example the third digit is always the material.
+> **Bar code:** only makes a number readable for a scanner.
+
+Q. What is the main strong point of a polycode (chain type code)?
+* Each digit has a fixed meaning, so parts with one feature are found easily
+- Each digit opens a new branch, so the code is much shorter than others
+- Each digit is a check digit, so reading errors are always noticed at once
+- Each digit gives the price of one operation, so the cost is known at once
+> **Example:** if the fourth digit always means the material and 2 means brass, then all brass parts are found by looking for a 2 in the fourth place.
+> **Easy to use:** it can be built up, extended and searched by a computer without much trouble.
+> **Weak point:** for the same amount of information the code becomes longer than a monocode.
+> **Practice:** most industrial systems, such as Opitz, mix both types (hybrid code): a few digits depend on each other, the others are independent.
+
+Q. A code has 3 digits, and each digit can be 0 to 9. In a monocode every digit refines the one before it. In a polycode each digit stands alone. How many features can the two codes describe?
+* Monocode 1,110, polycode 30
+- Monocode 30, polycode 1,110
+- Monocode 1,000, polycode 1,000
+- Monocode 999, polycode 27
+> **Monocode:** the first digit gives 10 features. Each of them has 10 branches, which gives 100, and each of these again 10, which gives 1,000.
+> **Step 1:** 10 + 100 + 1,000 = **1,110**.
+> **Polycode:** each of the 3 digits gives 10 independent features.
+> **Step 2:** 10 + 10 + 10 = **30**.
+> **Lesson:** the monocode holds much more information with the same number of digits. The polycode is longer but clearer.
+> **Remember:** monocode: add powers of ten. Polycode: 10 × number of digits.
+= (10 + 10 ** 2 + 10 ** 3, 10 * 3) == (1110, 30)
+
+Q. In the Opitz code 12345 6789 ABCD, what do the first five digits describe?
+* The form: shape and machined features of the part
+- The production: kind and order of the operations
+- The supplement: size, material and accuracy of the part
+- The storage: shelf and row of the finished part
+> **Form code (digits 1 to 5):** part class, external shape, internal shape, plane surfaces, and holes, teeth and other features. It is the primary design information.
+> **Supplementary code (digits 6 to 9):** dimensions, material, original shape of the raw material and accuracy. It is useful also for manufacturing.
+> **Secondary code (A to D):** kind and sequence of the operations. Each firm can fix it for itself.
+> **Origin:** the system was developed by H. Opitz at the Technical University of Aachen in Germany.
+
+Q. In the Opitz system the first digit of a rotational part is 0 for L/D up to 0.5, 1 for L/D between 0.5 and 3, and 2 for L/D of 3 and more. A turned pin is 100 mm long and has 40 mm diameter. Which first digit does it get?
+* 1
+- 0
+- 2
+- 4
+> **Given:** L = 100 mm, D = 40 mm.
+> **Step 1:** L/D = 100 ÷ 40 = 2.5.
+> **Step 2:** 2.5 lies between 0.5 and 3, so the first digit is **1**.
+> **Meaning of the classes:** 0 stands for discs, 1 for short turned parts, 2 for shafts.
+> **Typical mistake:** taking D/L = 0.4 leads to the class 0.
+> **Other first digits:** non-rotational parts (flat, long, cubic) have the digits 6 to 8.
+= 0.5 < 100 / 40 < 3
+
+Q. Which pair of coding system and place of origin is right?
+* MICLASS: TNO in the Netherlands
+- Opitz: Brigham Young University in the USA
+- DCLASS: Technical University of Aachen
+- MICLASS: University of Tokyo in Japan
+> **MICLASS:** Metal Institute Classification System, from the research organisation TNO in the Netherlands. The code has 12 to 30 digits. The first 12 are the same for all users, and the others can be fixed by each firm.
+> **Opitz:** from the Technical University of Aachen in Germany, 9 digits and 4 additional letters.
+> **DCLASS:** from Brigham Young University in the USA.
+> **Use of MICLASS:** the user answers questions of the computer about the part, and the program builds the code from the answers.
+
+Q. What is a composite part in group technology?
+* An imagined part that has all the features of a part family
+- A part that is made from fibres and resin in several layers
+- A part that is welded from several smaller single parts
+- The part of the family that is made in the largest number
+> **Meaning:** the features of all members of a family (steps, bore, thread, keyway) are put together in one imaginary part.
+> **Use:** the machine cell is designed so that it can make the composite part. Then it can make each member of the family, by simply leaving out the operations that are not needed.
+> **Same idea in CAPP:** the standard plan of a family contains all operations for the composite part.
+> **Do not confuse:** parts made of fibres and resin consist of composite material. That is a different subject.
+
+Q. A workshop changes from a process (functional) layout to machine cells. Which result can be expected?
+* Shorter ways and less work in progress
+- Longer ways but better use of each machine
+- More setting time for each single batch
+- More stores between two following operations
+> **Process layout:** all lathes stand together, all milling machines together. Parts travel long ways and wait before every group.
+> **Cell:** the different machines for one part family stand close together. The part goes directly from machine to machine.
+> **Results:** shorter handling ways and waiting times, less work in progress, shorter lead time, less setting, clear responsibility for quality.
+> **Weak point of cells:** some machines are used less than in a functional layout, and work must be balanced between the cells.
+
+Q. Why are machine cells often laid out in the shape of a U?
+* One worker can look after several machines with short ways
+- The machines need less electrical power in this position
+- The parts can move only backwards and never forwards
+- Each machine gets its own worker and its own store
+> **Why:** in a U the worker stands inside and has all machines around. While one machine is cutting, the worker serves another one.
+> **Start and end side by side:** the same person can bring in a new blank when a finished part leaves, so the work in progress stays constant.
+> **Flexible staff:** with low demand one worker runs the whole cell, with high demand two or three share it.
+> **Talking and helping** are easier than along a straight line.
+> **Condition:** workers must be trained on several machines.
+
+Q. In rank order clustering (ROC) the columns of a row with 4 parts have the weights 8, 4, 2 and 1. The row of a machine is 1 0 1 1. What is the value of this row?
+* 11
+- 13
+- 3
+- 14
+> **Rule:** each row is read as a binary number. The weights from left to right are 2³, 2², 2¹ and 2⁰.
+> **Step 1:** 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1.
+> **Step 2:** 8 + 0 + 2 + 1 = **11**.
+> **Typical mistakes:** 13 belongs to the row 1 1 0 1, which is the same row read from right to left. 3 only counts the ones.
+> **Next step of ROC:** the rows are put in the order of falling values. Then the same is done with the columns, until nothing changes any more.
+= 1 * 8 + 0 * 4 + 1 * 2 + 1 * 1 == 11
+
+Q. What is the result of a successful rank order clustering of the machine-part matrix?
+* Blocks of ones along the diagonal, each block being one cell
+- A single row of ones, which shows the best machine of all
+- A matrix with equal numbers of ones in all rows and columns
+- A list of parts in the order of their prices and delivery dates
+> **Matrix:** rows are machines, columns are parts (or the other way round). A 1 means that the part needs this machine.
+> **After sorting:** machines and parts that belong together stand next to each other. Each block on the diagonal gives a machine cell and its part family.
+> **Method:** it was proposed by J. R. King. It needs only binary numbers and sorting.
+> **Ones outside the blocks:** these are exceptional elements. The part must leave its cell, or the machine must be bought twice.
+
+Q. After cells have been formed, one part still needs a machine that stands in another cell. Which of these is a usual way to solve this problem?
+* Plan the part again so that a machine of its own cell can do the work
+- Take away all the machines of the other cell and sell them at once
+- Make all the parts of both cells in one and the same large batch
+- Give the part a new code number without any change of its routing
+> **Name:** such a part is an exceptional part, and the machine is a bottleneck machine, because it is needed by more than one cell.
+> **Usual ways:** change the process plan or the design of the part, buy a second machine of this type, allow transport between the two cells, or give the operation to another firm.
+> **Goal:** cells should be as independent as possible, because transport between cells brings back waiting time and planning work.
+> **Others:** a new code number alone changes nothing in the workshop.
+
+Q. Which is usually the greatest difficulty when a running factory introduces group technology?
+* Finding the part families among thousands of parts and moving the machines
+- Finding enough steel, because parts in families need more raw material
+- Teaching the customers how to read the new code on the finished products
+- Keeping the longer setting times that are caused by similar parts in a cell
+> **Two big tasks:** many thousands of drawings must be looked through and coded, which takes much time. Then the machines must be moved into cells, which costs money and stops the production for a while.
+> **Third hurdle:** people are used to the old order and must learn to run several machines.
+> **Setting time:** in a cell it becomes shorter and not longer, because similar parts use the same fixtures and tools.
+> **Material and customers:** the need for raw material does not grow, and the code is only for use inside the firm.
+
+Q. A batch has 20 parts, and each part needs 6 minutes of machining. In a cell for a part family the setting time falls from 40 to 10 minutes per batch. What is the time per part (setting included) after the change?
+* 6.5 minutes
+- 8.0 minutes
+- 16.0 minutes
+- 6.0 minutes
+> **Formula:** time per part = machining time + setting time ÷ batch size.
+> **Before:** 6 + 40 ÷ 20 = 6 + 2 = 8.0 minutes.
+> **After:** 6 + 10 ÷ 20 = 6 + 0.5 = **6.5 minutes**.
+> **Gain:** 1.5 minutes per part, about 19%.
+> **Typical mistake:** 16.0 adds the whole setting time of 10 minutes to each part.
+> **Remember:** the smaller the batch, the more a short setting time helps. This is why cells are good for small and medium batches.
+= near(6 + 10 / 20, 6.5)
+
+Q. How does a coordinate measuring machine (CMM) basically inspect a workpiece?
+* A probe touches points, and the computer calculates sizes from their coordinates
+- A go and a no-go gauge are pushed into each hole by a small hydraulic cylinder
+- A dial gauge compares the part with a master part, and the worker reads the error
+- A sharp stylus scratches the surface, and the width of the scratch is measured
+> **Principle:** the probe can move in X, Y and Z. At each touch the three coordinates are stored.
+> **Calculation:** three points give a circle with its centre and diameter, three points also give a plane. Distances, angles, roundness and position follow from them.
+> **Benefit:** complicated parts are measured in one clamping, with a program and with results that go directly to the quality data base.
+> **Others:** go and no-go gauges only say good or bad. Comparing with a master is the work of a comparator. The scratch belongs to a hardness test.
+
+Q. A coordinate measuring machine finds the centres of two holes at (20, 30) and (80, 110) mm. What is the distance between the holes?
+* 100 mm
+- 140 mm
+- 70 mm
+- 80 mm
+> **Formula:** $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$
+> **Step 1:** Δx = 80 − 20 = 60 mm.
+> **Step 2:** Δy = 110 − 30 = 80 mm.
+> **Step 3:** d = √(3,600 + 6,400) = √10,000 = **100 mm**.
+> **Typical mistakes:** 140 mm adds the two differences, 80 mm takes only the Y direction.
+> **Remember:** the triangle 3 : 4 : 5 occurs often in such questions: 60, 80, 100.
+= near(sqrt((80 - 20) ** 2 + (110 - 30) ** 2), 100)
+
+Q. A probe with a ball of 4 mm diameter touches the left and the right wall of a bore (on its diameter). The centre of the ball is at X = 10.00 mm and X = 56.00 mm. What is the diameter of the bore?
+* 50.00 mm
+- 46.00 mm
+- 42.00 mm
+- 48.00 mm
+> **Why a correction:** the machine knows only the centre of the ball. The wall lies one ball radius further out.
+> **Step 1:** distance of the two centres = 56.00 − 10.00 = 46.00 mm.
+> **Step 2:** on each side one radius (2 mm) is added: 46.00 + 2 + 2 = **50.00 mm**.
+> **Outside diameter:** for a shaft the ball touches from outside, so the ball diameter must be taken away.
+> **Typical mistakes:** 42.00 mm subtracts the ball, 48.00 mm corrects only one side.
+> **Remember:** hole: plus the ball diameter. Shaft: minus the ball diameter.
+= near(56.00 - 10.00 + 2 * 4 / 2, 50.00)
+
+Q. A flat face is finished with a ball nose cutter of 5 mm radius. The distance between neighbouring passes is 1 mm. About how high are the ridges (scallops) that remain?
+* 0.025 mm
+- 0.100 mm
+- 0.250 mm
+- 0.005 mm
+> **Formula:** $h \approx \frac{s^2}{8R}$, with the step-over s and the cutter radius R.
+> **Step 1:** s² = 1 × 1 = 1 mm².
+> **Step 2:** 8R = 8 × 5 = 40 mm.
+> **Step 3:** h = 1 ÷ 40 = **0.025 mm**.
+> **Typical mistake:** 0.100 mm uses 2R instead of 8R.
+> **Remember:** half the step-over gives only a quarter of the height, but doubles the cutting time. A larger cutter radius also makes the surface smoother.
+= near(5 - sqrt(5 ** 2 - 0.5 ** 2), 0.025)
+
+Q. A pocket is milled with a zigzag tool path and not with passes in one direction only. Which statement is right?
+* Less time is lost in the air, but up and down milling alternate
+- More time is lost in the air, but the cutter needs no feed
+- Each pass is down milling, so the surface is the same everywhere
+- The cutter is lifted after each pass and returns at rapid speed
+> **Zigzag (two-way) path:** the cutter goes forward in one pass and backward in the next. It stays in the work nearly all the time.
+> **Price:** in one direction it is up milling, in the other down milling. The force and the surface change from pass to pass.
+> **One-way path:** the cutter is lifted, returns quickly and cuts always in the same direction. The surface is uniform, but time is lost.
+> **Third kind:** paths parallel to the contour (offset path) keep the same direction of milling along the walls of the pocket.
+
+Q. Why does a firm with one CAM system and three different CNC controls need three post-processors?
+* Each control needs its own form of codes from the neutral tool path
+- Each control needs its own geometric model of the same workpiece
+- Each control can read only programs that were written by hand
+- Each control needs its own cutting tools made of another material
+> **CAM system:** it calculates the path of the tool centre, in neutral form, as cutter location (CL) data. This data does not depend on the machine.
+> **Post-processor:** it translates the CL data into the words, formats and limits of one certain control, for example the way in which arcs and cycles are written.
+> **Result:** one model and one tool path are enough, and only the last step is different.
+> **If a new machine is bought:** only a new post-processor is needed, and the older parts can be made on it too.
+
+Q. Before the first real cut, a CAM user runs a simulation of the tool path on the screen. What is the main reason?
+* To find collisions, gouges and uncut places without any damage
+- To make the cutting edge harder before it touches the workpiece
+- To measure the real size of the finished workpiece with a probe
+- To replace the post-processor, so that no G-code is necessary
+> **Simulation (verification):** the program shows how the tool takes away material from the blank, together with holder, clamps and table.
+> **What it shows:** collisions of the holder with the work, places where the tool cuts too deep (gouging), material that is left over, and the machining time.
+> **Benefit:** a crash on the real machine can cost a spindle and days of standstill. A mistake on the screen costs nothing.
+> **Limits:** deflection, wear and vibration usually do not appear in it, so the first part is still checked by measuring.

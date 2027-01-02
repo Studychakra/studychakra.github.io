@@ -1,0 +1,442 @@
+## Tool life, tool materials and cutting fluids
+
+Q. Where does flank wear appear on a turning tool, and what mainly causes it?
+* On the relief face, by rubbing against the machined surface
+- On the rake face, by rubbing against the underside of the chip
+- On the relief face, by pressure from the curled chip
+- On the shank, by rubbing against the clamping screws
+> **Place:** the flank (relief face) is the side of the tool that faces the new surface. Behind the edge a flat band, called the wear land, grows slowly.
+> **Cause:** the work surface springs back a little and rubs on the flank. Hard particles in the metal act like an abrasive.
+> **Effect:** the cutting force and the heat increase, the finish becomes poor and the diameter of the work grows, because the edge moves back.
+> **Compare:** wear by the sliding chip is crater wear, and it lies on the rake face.
+> **Remember:** the life of a tool is normally judged by the width of the flank wear land, because this can be measured easily.
+
+Q. Which average width of a regular flank wear land is the usual tool life limit in the ISO test for turning tools?
+* 0.3 mm
+- 0.003 mm
+- 0.03 mm
+- 3 mm
+> **Rule:** in the ISO tool life test a carbide or HSS turning tool is taken as worn out when the average flank wear land VB reaches 0.3 mm, if the wear is regular.
+> **Irregular wear:** if the land is uneven or chipped, a maximum width of 0.6 mm is used instead.
+> **Others:** 0.003 mm and 0.03 mm are reached almost at once in the first minutes of cutting. With 3 mm the tool would have broken or burned long before.
+> **Other signs of the end of life:** poor finish, a change of size, a sudden rise of the force, or a crater of a certain depth.
+> **Remember:** finish cuts use a smaller limit than roughing cuts.
+
+Q. The flank wear of a tool is plotted against cutting time. When should the tool be changed?
+* Near the end of the steady wear stage
+- At the end of the initial wear stage
+- In the middle of the rapid wear stage
+- As soon as any wear land can be seen
+> **Stage 1:** initial (break-in) wear. The sharp edge is rounded quickly and a small land appears.
+> **Stage 2:** steady wear. The land grows slowly and at a constant rate. This is the useful life of the tool.
+> **Stage 3:** rapid wear. The land is now so wide that friction makes the tool very hot, and it fails within a short time.
+> **Decision:** the tool is changed before stage 3 begins. Then no work is spoiled, and only little metal has to be ground away when it is sharpened again.
+> **Remember:** the slope of the middle stage becomes steeper when the cutting speed is raised.
+
+Q. Small cracks at right angles to the cutting edge appear on the carbide teeth of a milling cutter. What is the usual cause?
+* Repeated heating and cooling of the edge
+- Steady rubbing of hard particles on the flank
+- Diffusion of tool atoms into the hot chip
+- Too much cobalt binder in the carbide
+> **What happens:** in milling each tooth is hot while it cuts and cools down while it runs in air. The surface expands and shrinks again in every turn of the cutter.
+> **Result:** the changing thermal stress makes fine cracks across the edge, often called comb cracks. Small pieces then break out between them.
+> **Worse with:** high speed and a coolant jet that reaches the teeth only now and then, because this makes the thermal shock larger.
+> **Others:** rubbing of hard particles gives flank wear, diffusion gives a crater. More cobalt makes the carbide tougher, not more likely to crack.
+> **Remedy:** tougher grade, lower speed, and dry cutting or a steady rich flow of fluid.
+
+Q. What is added to plain tungsten carbide with cobalt so that the tool resists cratering when it cuts steel?
+* Titanium carbide and tantalum carbide
+- Iron carbide and manganese carbide
+- Aluminium powder and copper powder
+- Graphite powder and silicon powder
+> **Problem:** hot steel chips dissolve tungsten carbide. Atoms of the tool diffuse into the chip, and a crater forms on the rake face.
+> **Solution:** titanium carbide (TiC) is much more stable against steel and lowers this diffusion and the friction. Tantalum carbide (TaC) improves the hot hardness.
+> **Price:** these mixed grades are less tough than plain WC with cobalt.
+> **Use:** the mixed grades are for steel with long chips. Plain WC with cobalt is for cast iron and non-ferrous metals, where abrasion is the main problem.
+> **Remember:** cobalt is only the binder that holds the hard grains together.
+
+Q. A tool lasts 64 minutes at 50 m/min and 8 minutes at 100 m/min. What is the exponent n in Taylor's equation?
+* 0.33
+- 3.00
+- 0.50
+- 0.13
+> **Given:** V₁ = 50 m/min, T₁ = 64 min, V₂ = 100 m/min, T₂ = 8 min.
+> **Formula:** from $V_1 T_1^{n} = V_2 T_2^{n}$ follows $n = \frac{\ln(V_2/V_1)}{\ln(T_1/T_2)}$
+> **Step 1:** V₂ ÷ V₁ = 2 and T₁ ÷ T₂ = 8.
+> **Step 2:** n = ln 2 ÷ ln 8 = 0.693 ÷ 2.079 = **0.33**.
+> **Check without logarithms:** 8 = 2³, so 2 = 8 to the power 1/3.
+> **Typical mistake:** turning the fraction upside down gives 3.
+> **Remember:** n is always less than 1. About 0.1 to 0.15 for HSS, 0.2 to 0.3 for carbide, and higher for ceramic tools.
+= near(ln(100 / 50) / ln(64 / 8), 1 / 3)
+
+Q. For a carbide tool n = 0.25 in Taylor's equation. The cutting speed is reduced to half. How does the tool life change?
+* It becomes 16 times as long
+- It becomes 2 times as long
+- It becomes 4 times as long
+- It becomes 8 times as long
+> **Given:** n = 0.25, V₂ = V₁ ÷ 2.
+> **Formula:** $\frac{T_2}{T_1} = (\frac{V_1}{V_2})^{1/n}$
+> **Step 1:** 1 ÷ n = 1 ÷ 0.25 = 4.
+> **Step 2:** T₂ ÷ T₁ = 2⁴ = **16**.
+> **Typical mistake:** reading V and T as simply inverse gives 2 times. This would be right only for n = 1.
+> **Remember:** the exponent 1/n explains why speed has such a strong effect on tool life. With n = 0.5 the same change would give 4 times the life, with n = 0.125 as much as 256 times.
+= near(2 ** (1 / 0.25), 16)
+
+Q. What does the constant C in Taylor's equation VTⁿ = C mean?
+* The cutting speed that gives a tool life of one minute
+- The tool life at a cutting speed of one metre per minute
+- The number of pieces that can be made with one sharpening
+- The greatest flank wear that is allowed on the tool
+> **Proof:** put T = 1 min into V × Tⁿ = C. Since 1 to any power is 1, the equation becomes V = C.
+> **Unit:** C is therefore given in m/min, when T is in minutes.
+> **It depends on:** the tool material, the work material, the feed, the depth of cut, the cutting fluid and the wear limit that is used.
+> **Exponent n:** it depends mainly on the tool material.
+> **Remember:** a large C means that the combination of tool and work allows high cutting speed. On a log–log plot the equation is a straight line with the slope −n.
+
+Q. Taylor's equation for a tool is VT^0.2 = 100, with V in m/min and T in min. Which cutting speed gives a tool life of 32 minutes?
+* 50 m/min
+- 200 m/min
+- 84 m/min
+- 16 m/min
+> **Given:** n = 0.2, C = 100, T = 32 min.
+> **Formula:** $V = \frac{C}{T^{n}}$
+> **Step 1:** 32 to the power 0.2 is the fifth root of 32. Since 2⁵ = 32, it is 2.
+> **Step 2:** V = 100 ÷ 2 = **50 m/min**.
+> **Typical mistake:** multiplying by 2 in place of dividing gives 200 m/min. But a longer life than 1 minute always needs a speed below C.
+> **Remember:** 0.2 is the fifth root, 0.25 the fourth root and 0.5 the square root. Examination numbers are often chosen so that the root comes out whole.
+= near(100 / 32 ** 0.2, 50)
+
+Q. An HSS tool has n = 0.125. The operator raises the cutting speed by 20%. By about how much does the tool life fall?
+* By 77%
+- By 20%
+- By 40%
+- By 17%
+> **Given:** n = 0.125, V₂ = 1.2 V₁.
+> **Formula:** $\frac{T_2}{T_1} = (\frac{V_1}{V_2})^{1/n}$
+> **Step 1:** 1 ÷ n = 8.
+> **Step 2:** T₂ ÷ T₁ = (1 ÷ 1.2)⁸ = 0.8333⁸ = 0.233.
+> **Step 3:** the fall is 1 − 0.233 = 0.767, so about **77%**.
+> **Meaning:** a small gain in speed costs more than three quarters of the tool life, when n is small.
+> **Remember:** the smaller the exponent n, the more sensitive the tool is to speed. Carbide and ceramic tools have a larger n, so they bear a rise of the speed much better than HSS.
+= near(100 * (1 - 1.2 ** (-1 / 0.125)), 76.7)
+
+Q. More metal must be removed each minute, with the smallest possible loss of tool life. Which value should be increased first?
+* The depth of cut
+- The cutting speed
+- The feed per revolution
+- The rake angle
+> **Rule:** the metal removal rate is V × f × d, so each of the three raises it in the same proportion. But they do not harm the tool in the same way.
+> **Order of harm:** the cutting speed is worst, then comes the feed, and the depth of cut has the least effect.
+> **Reason:** a deeper cut uses a longer part of the edge, so the load and the heat for each millimetre of edge hardly change. A higher speed makes the edge itself hotter.
+> **Limits:** the depth is limited by the stock to be removed, by the power of the machine and by chatter.
+> **Remember:** choose the largest depth first, then the largest feed that the finish allows, and the speed last.
+
+Q. For a certain tool the extended Taylor equation is VT^0.25 f^0.5 = C. The feed is doubled at the same cutting speed. What happens to the tool life?
+* It falls to 1/4 of the old value
+- It falls to 1/2 of the old value
+- It falls to 1/16 of the old value
+- It falls to 7/10 of the old value
+> **Given:** n = 0.25 for the life T, 0.5 for the feed f. V and C are constant.
+> **Formula:** $T^{0.25} \propto \frac{1}{f^{0.5}}$, so $T \propto \frac{1}{f^{0.5/0.25}} = \frac{1}{f^{2}}$
+> **Step 1:** the feed becomes 2 times as large.
+> **Step 2:** T₂ ÷ T₁ = 1 ÷ 2² = **1/4**.
+> **Compare with speed:** doubling the speed would change the life by 1 ÷ 2⁴ = 1/16, so the speed is much more harmful.
+> **Typical mistake:** 7/10 is 1 ÷ 2^0.5; here the power 1/0.25 on T has been forgotten.
+= near(2 ** (-0.5 / 0.25), 1 / 4)
+
+Q. For the same tool life a new steel can be turned at 45 m/min and the standard free-cutting steel at 60 m/min. What is the machinability index of the new steel?
+* 75%
+- 133%
+- 25%
+- 60%
+> **Given:** speed for the test metal Vt = 45 m/min, speed for the standard steel Vs = 60 m/min, both for the same tool life.
+> **Formula:** $I = \frac{V_t}{V_s} \times 100$
+> **Step 1:** 45 ÷ 60 = 0.75.
+> **Step 2:** I = 0.75 × 100 = **75%**.
+> **Typical mistake:** turning the ratio upside down gives 133%, which would mean that the new steel is easier to cut than the standard.
+> **Remember:** the free-cutting steel has the index 100%. Most brasses and aluminium alloys have an index above 100%, stainless steels are far below it.
+= near(45 / 60 * 100, 75)
+
+Q. Which of these is NOT a sign that a metal has good machinability?
+* High cutting energy for each cubic millimetre
+- Long tool life at a high cutting speed
+- Smooth surface after the cut
+- Short chips that are easy to remove
+> **Meaning:** machinability tells how easily a metal can be cut. It is judged by tool life, cutting force or power, surface finish and the kind of chip.
+> **Right answer:** a high specific cutting energy means large forces, much heat and a large motor. This is a sign of **poor** machinability.
+> **Others:** long tool life, a smooth surface and short chips are just the features that are wanted.
+> **How it is improved:** lead, sulphur or phosphorus is added to steel, or the steel is heat treated to a suitable hardness.
+> **Remember:** very soft metals can also cut badly, because they stick to the tool.
+
+Q. The time to change a tool is 2 min and n = 0.2. Which tool life gives the greatest production rate?
+* 8 min
+- 10 min
+- 0.4 min
+- 20 min
+> **Given:** tool changing time Tc = 2 min, n = 0.2.
+> **Formula:** $T_{opt} = (\frac{1}{n} - 1) T_c$
+> **Step 1:** 1 ÷ 0.2 = 5, and 5 − 1 = 4.
+> **Step 2:** T = 4 × 2 = **8 min**.
+> **Typical mistake:** forgetting the −1 gives 10 min.
+> **Why an optimum exists:** a high speed shortens the cutting time, but the tool must be changed more often. At this life the sum of both times is smallest.
+> **Remember:** the costs do not appear in this formula. Only the time counts when production is to be a maximum.
+= near((1 / 0.2 - 1) * 2, 8)
+
+Q. Changing a tool takes 3 min, one sharp edge costs ₹40, and the machine with operator costs ₹10 per minute. With n = 0.25, which tool life gives the lowest cost per piece?
+* 21 min
+- 9 min
+- 28 min
+- 12 min
+> **Given:** Tc = 3 min, tool cost per edge Ct = ₹40, machine and operator rate Cm = ₹10/min, n = 0.25.
+> **Formula:** $T = (\frac{1}{n} - 1)(T_c + \frac{C_t}{C_m})$
+> **Step 1:** 1 ÷ 0.25 − 1 = 3.
+> **Step 2:** ₹40 ÷ ₹10 per min = 4 min. This is the tool cost expressed as time.
+> **Step 3:** T = 3 × (3 + 4) = **21 min**.
+> **Compare:** leaving out the tool cost gives 3 × 3 = 9 min, the life for the greatest production.
+> **Remember:** the life for least cost is longer than the life for greatest production, so the speed for least cost is lower.
+= near((1 / 0.25 - 1) * (3 + 40 / 10), 21)
+
+Q. How do the cutting speed for least cost and the cutting speed for greatest production compare?
+* The speed for least cost is lower
+- The speed for least cost is higher
+- The two speeds are always equal
+- Either can be higher, it depends on the feed
+> **Least cost:** here the price of the tool edge counts as well as the time. So a longer tool life, and a lower speed, is best.
+> **Greatest production:** only the time counts, the price of worn tools is ignored. So the speed is pushed up further.
+> **Between the two:** this region is called the high efficiency range (Hi-E range). A shop that works there gets a good output at a reasonable cost.
+> **Others:** the speeds would be equal only if a new edge cost nothing. The feed does not change the order.
+> **Remember:** below the speed for least cost the shop loses in both ways: higher cost and less output.
+
+Q. Which list shows the tool materials in the order of rising hot hardness?
+* Carbon steel, high speed steel, cemented carbide, ceramic
+- High speed steel, carbon steel, ceramic, cemented carbide
+- Ceramic, cemented carbide, high speed steel, carbon steel
+- Carbon steel, cemented carbide, high speed steel, ceramic
+> **Hot hardness:** it is the ability to stay hard at the high temperature of the cutting edge. It decides how fast a tool may cut.
+> **Carbon steel:** softens above about 200 to 250 °C.
+> **High speed steel:** keeps its hardness up to about 600 °C.
+> **Cemented carbide:** works up to about 900 to 1,000 °C. **Ceramic:** works even above this.
+> **Opposite order:** toughness falls in the same direction. Carbon steel and HSS bear shocks well, ceramic breaks easily.
+> **Remember:** cast alloys (stellite) lie between HSS and carbide. Cubic boron nitride and diamond are harder still.
+
+Q. Up to about which temperature does high speed steel keep enough hardness for cutting?
+* 600 °C
+- 200 °C
+- 1,000 °C
+- 1,400 °C
+> **Reason:** tungsten, molybdenum, chromium and vanadium form hard carbides in the steel. They do not soften until about 600 °C, the so-called red heat.
+> **Others:** about 200 °C is the limit of plain carbon tool steel. About 1,000 °C is reached by cemented carbide. At 1,400 °C steel is close to melting.
+> **Effect:** HSS could cut about twice or three times as fast as carbon steel, and so it got its name.
+> **Uses:** drills, taps, reamers, milling cutters, broaches and gear hobs, where a tough and complicated tool is needed.
+> **Remember:** cobalt is added to HSS to raise its red hardness further.
+
+Q. What does the figure 4 stand for in 18-4-1 high speed steel?
+* 4% chromium
+- 4% vanadium
+- 4% cobalt
+- 4% molybdenum
+> **Reading the name:** 18% tungsten, **4% chromium**, 1% vanadium, with about 0.7% carbon and the rest iron.
+> **Tungsten:** forms hard carbides and gives red hardness.
+> **Chromium:** makes the steel harden deeply when it is cooled from high temperature.
+> **Vanadium:** forms very hard carbides and raises the resistance to wear.
+> **Molybdenum type:** in the M series, for example 6% Mo, 6% W, 4% Cr and 2% V, molybdenum replaces a part of the tungsten. About 1% Mo does the work of 2% W.
+> **Remember:** the order is W, Cr, V.
+
+Q. Which tool material is cast to shape and consists mainly of cobalt, chromium and tungsten?
+* Stellite
+- High speed steel
+- Cemented carbide
+- Cermet
+> **Stellite:** a cast alloy of about 40 to 50% cobalt with chromium, tungsten and some carbon. It contains almost no iron, so it cannot be hardened by heat treatment.
+> **Making:** it is hard as cast. So it is cast to shape and finished only by grinding.
+> **Place in the order:** its hot hardness is better than that of HSS but lower than that of carbide. It is more brittle than HSS.
+> **Others:** HSS is a steel and is heat treated. Carbide and cermet are made from powder by pressing and sintering.
+> **Remember:** today it is used more as a hard facing on valves and dies than as a cutting tool.
+
+Q. The cobalt content of a tungsten carbide tool is raised from 4% to 12%. How do its properties change?
+* It becomes tougher but less hard
+- It becomes harder but less tough
+- It becomes harder and also tougher
+- It becomes softer and also more brittle
+> **Structure:** hard grains of tungsten carbide are held together by a ductile film of cobalt.
+> **More cobalt:** there is more of the ductile binder, so the tool bears shocks and bending better. But there are fewer hard grains, so hardness and wear resistance fall.
+> **Use:** grades with much cobalt are for roughing and interrupted cuts, and for dies and mining tools. Grades with little cobalt are for light finish cuts at high speed.
+> **Others:** hardness and toughness cannot usually be raised together by the binder alone. Only a finer grain size can improve both to some extent.
+> **Remember:** the usual range for cutting tools is about 3 to 12% cobalt.
+
+Q. Which ISO group of carbide tools is meant for grey cast iron and non-ferrous metals, which give short chips?
+* K group
+- P group
+- M group
+- S group
+> **K group (red):** plain tungsten carbide with cobalt. It has high resistance to abrasion and is used for cast iron, brass and other metals with short chips.
+> **P group (blue):** contains much titanium and tantalum carbide. It resists cratering and is used for steel, which gives long chips.
+> **M group (yellow):** lies between the two and is used for stainless steel and other difficult ductile metals.
+> **S group:** a newer group for heat resistant superalloys and titanium.
+> **Remember:** P for plain steels with long chips, K for cast iron (in German: kurz, short).
+
+Q. In the ISO P group of carbide tools, how does grade P40 differ from grade P10?
+* P40 is tougher and is used for roughing
+- P40 is harder and is used for finishing
+- P40 is harder and is used for higher speed
+- P40 is made for cast iron and P10 for steel
+> **Rule:** the letter gives the work material. The number gives the balance between hardness and toughness.
+> **Small number (P01, P10):** hard and resistant to wear, but brittle. It is used for finishing at high speed with a small feed and without shocks.
+> **Large number (P40, P50):** more cobalt, so tough but less hard. It is used for roughing with a large feed, low speed and interrupted cuts.
+> **Others:** both grades belong to the P group, so both are for steel. Cast iron belongs to the K group.
+> **Remember:** the number rises with toughness and falls with hardness and speed.
+
+Q. Diamond is the hardest tool material. Why is it still not used to turn plain carbon steel at high speed?
+* Its carbon reacts with hot iron and it wears quickly
+- Its hardness is lower than that of hot steel chips
+- Its heat conductivity is too low for dry cutting
+- Its surface is too rough for steel chips to slide on
+> **Reason:** diamond is pure carbon. At the high temperature of steel cutting the carbon dissolves and diffuses into the iron, and above about 700 °C diamond also changes towards graphite.
+> **Good uses:** aluminium with much silicon, copper, brass, plastics, glass fibre and other abrasive non-ferrous materials. It gives a mirror-like finish.
+> **Others:** diamond conducts heat better than any metal, its friction is very low, and nothing in the chip is harder.
+> **For hard steel:** cubic boron nitride is used, because it does not react with iron.
+> **Remember:** diamond for non-ferrous, CBN for ferrous metals.
+
+Q. Hardened steel rollers of 60 HRC are to be finish turned at high speed. Which tool material suits best?
+* Cubic boron nitride
+- Single crystal diamond
+- High speed steel
+- Cast cobalt alloy
+> **Why CBN:** it is the hardest material after diamond, keeps this hardness up to more than 1,000 °C, and does not react with iron. So hard turning with CBN can often replace grinding.
+> **Diamond:** is harder, but its carbon goes into the hot iron and the tool wears away fast.
+> **HSS and cast cobalt alloy:** they are hardly harder than the work itself (about 60 to 65 HRC) and soften at the temperature that hard turning produces.
+> **Other use of CBN:** grinding wheels for tool steel and hardened parts.
+> **Remember:** a tool must be much harder than the work at the temperature of cutting, not only at room temperature.
+
+Q. Why are aluminium oxide (ceramic) tools mostly used without cutting fluid, or only with a steady flood?
+* Sudden local cooling can crack them
+- They absorb water and lose their hardness
+- They react with oil and form a soft layer
+- They need a built-up edge to protect the tip
+> **Property:** ceramics are very hard and keep their hardness at high temperature, but they are brittle and bear thermal shock badly.
+> **Danger:** when drops of fluid hit the hot tip now and then, the surface shrinks suddenly and cracks. Dry cutting or a steady rich flow avoids this.
+> **Heat is no problem:** they can work above 1,000 °C, so cooling is not really needed.
+> **Conditions:** high speed, small feed, rigid machine, negative rake, no interrupted cuts.
+> **Others:** the oxide does not absorb water or react with oil, and its tip is not protected by a built-up edge.
+
+Q. Titanium nitride is put on HSS drills by physical vapour deposition (PVD) and not by chemical vapour deposition (CVD). Why?
+* PVD works at a temperature that does not soften the steel
+- PVD gives a coating about one hundred times as thick
+- PVD needs no vacuum chamber and can be done in air
+- PVD melts the surface so that the coating mixes with the steel
+> **Temperature:** CVD needs about 900 to 1,000 °C. Hardened high speed steel would lose its temper there. PVD works at about 200 to 500 °C, below the tempering temperature of HSS.
+> **CVD:** is used for carbide inserts, which can bear the high temperature. Its coatings stick very well.
+> **Others:** both methods give thin layers of a few µm. PVD does need a vacuum chamber, and the surface is not melted.
+> **Gain from the coating:** less friction, less crater and flank wear, higher speed. TiN is easily known by its gold colour.
+
+Q. What is a cermet cutting tool made of?
+* Titanium carbide or nitride with a nickel binder
+- Tungsten carbide grains with a resin binder
+- Pure aluminium oxide without any metal binder
+- High speed steel powder with a graphite binder
+> **Name:** cer(amic) + met(al). Hard ceramic grains, mainly titanium carbide, titanium nitride or carbonitride, are bound by a metal, mostly nickel with molybdenum.
+> **Properties:** harder when hot and more resistant to cratering than ordinary carbide, but less tough. They react little with steel, so the finish is good.
+> **Use:** finish cuts on steel and cast iron at high speed and small feed.
+> **Others:** pure aluminium oxide is a plain ceramic. Tungsten carbide for tools is bound with cobalt, and resin is a bond for grinding wheels.
+> **Remember:** in the wide sense WC with cobalt is also ceramic plus metal, but the name cermet is kept for the titanium based type.
+
+Q. Many shops turn steel with a flood of emulsion but switch it off for parts of grey cast iron. What is the reason?
+* Its graphite lubricates, and fluid turns the dust into a sticky paste
+- Its chips are long and would carry the fluid away from the tool
+- Its high strength needs a red hot tool, which fluid would cool
+- Its surface is softened by every kind of oil used for cutting
+> **Graphite:** the flakes act as a solid lubricant between chip and tool, so friction is already low.
+> **Chips:** they are small pieces and fine dust. With fluid they form a paste that wears the slides of the machine and blocks the pipes.
+> **If cooling is needed:** a jet of compressed air is used, and it also blows the dust away into an extractor.
+> **Others:** long chips belong to ductile steel. No tool should run red hot on purpose, and oil does not soften cast iron.
+> **Remember:** dry for cast iron, soluble oil for steel, kerosene for aluminium.
+
+Q. Which cutting fluid suits slow and heavy work such as broaching or tapping of steel best?
+* Neat oil with sulphur or chlorine additives
+- Plain water without any additives
+- Water with a small share of soda
+- Compressed air at room temperature
+> **What counts at low speed:** there is little heat but very high pressure and much sliding. So lubrication is more important than cooling.
+> **Additives:** sulphur, chlorine and phosphorus react with the hot metal. They form a thin film that shears easily and keeps the chip from welding to the tool (extreme pressure additives).
+> **High speed:** there the cooling counts more, so a soluble oil in water (emulsion) is the best choice, because water takes up much more heat than oil.
+> **Others:** plain water cools well but causes rust and lubricates badly. Air hardly lubricates at all.
+> **Remember:** low speed: oil. High speed: emulsion.
+
+Q. Which cutting fluid is traditionally used for machining aluminium?
+* Kerosene
+- Strong soda solution
+- Sulphuric acid in water
+- Plain tap water
+> **Why kerosene:** it is thin, wets the metal well and washes the soft chips out of the flutes. So the chips do not weld to the tool, and no built-up edge spoils the surface.
+> **Soda solution:** aluminium is attacked by strong alkalis, so the surface becomes dark and rough.
+> **Others:** an acid attacks work and machine, and plain water makes the slides of the machine rust and lubricates poorly.
+> **Steel for comparison:** soluble oil for general work, sulphurised oil for heavy cuts.
+> **Remember:** a tool for aluminium also needs a large rake angle and polished flutes, because the metal is sticky.
+
+Q. Which of these is NOT an aim of using a cutting fluid?
+* To raise the hardness of the tool material
+- To wash the chips away from the cutting zone
+- To lower the friction between chip and tool
+- To protect the fresh surface against rust
+> **Right answer:** the fluid cannot change the hardness of the tool material. It only keeps the tool cooler, so that the tool loses less of the hardness it already has.
+> **Main aims:** to carry heat away from tool, chip and work, and to reduce friction at the rake face and at the flank.
+> **Further aims:** to flush the chips away, which matters most in drilling and grinding, and to prevent rust on the work and the machine.
+> **Good fluid:** high specific heat, good wetting, high flash point, no smell, harmless to the skin and stable in use.
+> **Remember:** cooling matters most at high speed, lubrication at low speed.
+
+Q. A bar is turned with a feed of 0.2 mm/rev and a tool nose radius of 0.8 mm. What is the ideal peak-to-valley height of the surface?
+* 6.25 µm
+- 12.5 µm
+- 50 µm
+- 25 µm
+> **Given:** f = 0.2 mm/rev, R = 0.8 mm.
+> **Formula:** $h_{max} = \frac{f^{2}}{8R}$
+> **Step 1:** f² = 0.2 × 0.2 = 0.04 mm².
+> **Step 2:** 8 R = 8 × 0.8 = 6.4 mm.
+> **Step 3:** h = 0.04 ÷ 6.4 = 0.00625 mm = **6.25 µm**.
+> **Typical mistake:** 50 µm comes from leaving out the 8.
+> **Remember:** this is the ideal height from the geometry alone. The real surface is rougher, because of built-up edge, vibration and tool wear. The ideal Ra value is about a quarter of h.
+= near(0.2 ** 2 / (8 * 0.8) * 1000, 6.25)
+
+Q. In finish turning the feed is reduced to half and the nose radius is doubled. What happens to the ideal peak-to-valley height?
+* It becomes 1/8 of the old height
+- It becomes 1/4 of the old height
+- It becomes 1/2 of the old height
+- It becomes 1/16 of the old height
+> **Formula:** $h = \frac{f^{2}}{8R}$, so the height grows with the square of the feed and falls with the radius.
+> **Step 1:** half the feed gives the factor (1/2)² = 1/4.
+> **Step 2:** twice the radius gives the factor 1/2.
+> **Step 3:** together 1/4 × 1/2 = **1/8**.
+> **Meaning:** to get a smoother surface, reducing the feed works better than a larger radius. But a smaller feed also takes more time.
+> **Limit:** a very large radius raises the radial force and may cause chatter.
+> **Remember:** in this ideal formula the cutting speed does not appear. In practice a higher speed also improves the finish, because the built-up edge disappears.
+= near(0.5 ** 2 / 2, 1 / 8)
+
+Q. A sharp tool without nose radius has a side cutting edge angle of 30° and an end cutting edge angle of 10°. The feed is 0.2 mm/rev. What is the peak-to-valley height?
+* 32 µm
+- 54 µm
+- 115 µm
+- 10 µm
+> **Given:** f = 0.2 mm/rev, Cs = 30°, Ce = 10°, R = 0.
+> **Formula:** $h = \frac{f}{\tan C_s + \cot C_e}$
+> **Step 1:** tan 30° = 0.577 and cot 10° = 5.671.
+> **Step 2:** the sum is 6.248.
+> **Step 3:** h = 0.2 ÷ 6.248 = 0.032 mm = **32 µm**.
+> **Meaning:** the small end cutting edge angle has the greater influence. The smaller it is, the lower are the ridges.
+> **Compare:** with a nose radius of 0.8 mm the same feed would give only 6.25 µm. So finishing tools always have a rounded nose.
+> **Remember:** tan for the side angle, cot for the end angle.
+= near(0.2 / (tan(rad(30)) + 1 / tan(rad(10))) * 1000, 32)
+
+Q. A carbide tool follows VT^0.25 = 160 (V in m/min, T in min). Each part needs 4 min of cutting at 80 m/min. How many parts can be made with one sharp edge?
+* 4 parts
+- 2 parts
+- 8 parts
+- 16 parts
+> **Given:** n = 0.25, C = 160, V = 80 m/min, cutting time per part 4 min.
+> **Formula:** $T = (\frac{C}{V})^{1/n}$
+> **Step 1:** C ÷ V = 160 ÷ 80 = 2.
+> **Step 2:** 1 ÷ n = 4, so T = 2⁴ = 16 min.
+> **Step 3:** parts per edge = 16 ÷ 4 = **4 parts**.
+> **Typical mistake:** giving the 16 minutes of tool life as the number of parts.
+> **Remember:** only the time in which the tool really cuts counts for the tool life. Loading, measuring and the return of the slide do not wear the edge.
+= near((160 / 80) ** (1 / 0.25) / 4, 4)

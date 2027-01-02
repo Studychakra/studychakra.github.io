@@ -1,0 +1,416 @@
+## Drives, feedback and tooling of CNC machines
+
+Q. A stepper motor makes 48 steps in one revolution. What is its step angle?
+* 7.5°
+- 3.75°
+- 15°
+- 4.8°
+> **Given:** 48 steps in one full turn of 360°.
+> **Formula:** step angle = 360° ÷ number of steps per revolution.
+> **Step 1:** 360 ÷ 48 = **7.5°**.
+> **Meaning:** each electrical pulse turns the shaft by exactly 7.5°.
+> **Compare:** the very common motor with 1.8° makes 200 steps per turn. Half stepping (by the drive circuit) halves the angle.
+> **Remember:** the smaller the step angle, the finer the position of the table.
+= 360 / 48 == 7.5
+
+Q. A stepper motor with a step angle of 1.8° is coupled directly to a lead screw of 6 mm pitch (single start). How many pulses move the table by 90 mm?
+* 3,000
+- 540
+- 1,500
+- 5,400
+> **Step 1:** steps per revolution = 360 ÷ 1.8 = 200.
+> **Step 2:** revolutions of the screw = 90 ÷ 6 = 15.
+> **Step 3:** pulses = 15 × 200 = **3,000**.
+> **Check with the step length:** one pulse moves the table by 6 ÷ 200 = 0.03 mm, and 90 ÷ 0.03 = 3,000.
+> **Typical mistake:** 540 comes from multiplying 90 by 6 instead of dividing.
+> **Remember:** number of pulses gives the distance, frequency of pulses gives the speed.
+= near(90 / 6 * 360 / 1.8, 3000)
+
+Q. A stepper motor has 200 steps per revolution. It drives a screw of 4 mm pitch through a gear pair that halves the speed. What is the basic length unit (BLU)?
+* 0.01 mm
+- 0.02 mm
+- 0.04 mm
+- 0.005 mm
+> **BLU:** the movement of the table for one pulse. It is the smallest step that can be programmed.
+> **Step 1:** the motor must turn twice for one turn of the screw, so one turn of the screw needs 2 × 200 = 400 pulses.
+> **Step 2:** one turn of the screw moves the table by 4 mm.
+> **Step 3:** BLU = 4 ÷ 400 = **0.01 mm**.
+> **Typical mistakes:** 0.02 mm forgets the gear pair. 0.04 mm multiplies by 2 instead of dividing.
+> **Remember:** a speed reduction between motor and screw makes the BLU finer, but the table slower.
+= near(4 / (2 * 200), 0.01)
+
+Q. The basic length unit of a CNC axis is 0.01 mm. Which pulse frequency is needed for a feed of 300 mm/min?
+* 500 pulses per second
+- 30,000 pulses per second
+- 50 pulses per second
+- 3,000 pulses per second
+> **Step 1:** feed in mm per second = 300 ÷ 60 = 5 mm/s.
+> **Step 2:** each pulse gives 0.01 mm, so 5 ÷ 0.01 = **500 pulses per second** (500 Hz).
+> **Typical mistake:** 30,000 is the number of pulses per minute, because the change from minutes to seconds was forgotten.
+> **Formula:** $f = \frac{F}{60 \times BLU}$ with F in mm/min.
+> **Remember:** a finer BLU needs a higher pulse frequency for the same feed. This limits the top speed of stepper drives.
+= near(300 / 60 / 0.01, 500)
+
+Q. A stepper motor with a step angle of 1.8° gets 1,000 pulses per second. At what speed does it turn?
+* 300 rpm
+- 5 rpm
+- 1,800 rpm
+- 555 rpm
+> **Given:** 1,000 pulses per second, step angle 1.8°.
+> **Step 1:** steps per revolution = 360 ÷ 1.8 = 200.
+> **Step 2:** revolutions per second = 1,000 ÷ 200 = 5.
+> **Step 3:** revolutions per minute = 5 × 60 = **300 rpm**.
+> **Typical mistake:** 5 is the speed in revolutions per second.
+> **Remember:** the speed of a stepper motor follows the pulse frequency and, within its load limit, not the load.
+= near(1000 / (360 / 1.8) * 60, 300)
+
+Q. Which is a typical weak point of a stepper motor as an axis drive?
+* It can lose steps under overload without the control noticing
+- It turns only when a tachogenerator is fixed to its shaft
+- It needs a feedback device to be able to hold a position
+- It can be used only with direct voltage above 1,000 volts
+> **Why:** in an open loop the control only counts the pulses it sends out. If the load is too high or the speed is changed too quickly, the rotor cannot follow. The position is then wrong, and the error stays.
+> **Second weak point:** the torque falls quickly at high speed.
+> **Strong points:** simple, cheap, no measuring device necessary, high holding torque at rest.
+> **Use:** small CNC machines, plotters, 3D printers.
+> **Large machines:** use servo motors with feedback.
+
+Q. Why have brushless AC servo motors replaced DC servo motors with brushes on most CNC machines?
+* They have no brushes and commutator that wear and need service
+- They work without any electronic amplifier or measuring device
+- They turn always at the speed of the mains, whatever the load
+- They move the table directly without a ball screw and bearings
+> **DC motor with brushes:** the current goes to the rotor through carbon brushes and a commutator. They wear, make sparks at high speed and must be changed.
+> **AC (brushless) motor:** the winding sits in the stator, so the heat is led away easily. The rotor carries permanent magnets. Maintenance is low, and high speed and acceleration are possible.
+> **Others:** these motors do need an amplifier (drive) and a measuring device for the rotor position. A motor that moves the table without a screw is a linear motor.
+> **Speed:** it is set by the drive and can be changed from zero to the maximum.
+
+Q. An axis servo motor runs at 1,500 rpm. A belt drive with the ratio 2 : 1 turns the ball screw (lead 10 mm) at half the speed. How fast does the table move?
+* 7.5 m/min
+- 15 m/min
+- 30 m/min
+- 0.75 m/min
+> **Step 1:** speed of the screw = 1,500 ÷ 2 = 750 rpm.
+> **Step 2:** the table moves 10 mm for each turn: 750 × 10 = 7,500 mm/min.
+> **Step 3:** 7,500 mm/min = **7.5 m/min**.
+> **Typical mistakes:** 15 m/min forgets the belt drive. 30 m/min multiplies by 2 instead of dividing.
+> **Formula:** table speed = lead × speed of the screw.
+= near(1500 / 2 * 10 / 1000, 7.5)
+
+Q. What is the main advantage of a recirculating ball screw over an ordinary trapezoidal lead screw?
+* Rolling friction, so an efficiency of about 90%
+- Self-locking, so no brake is needed on a vertical axis
+- Lower price, because no hardened parts are needed
+- Larger contact area, so it damps vibrations better
+> **Why:** hardened steel balls roll between the grooves of screw and nut. Sliding friction is replaced by rolling friction.
+> **Numbers:** ball screws reach roughly 90% efficiency, ordinary screws with sliding friction often less than half of that.
+> **Results:** smaller motors, little wear, little heat, smooth movement without stick-slip, and no backlash when the nut is preloaded.
+> **Others:** because of the low friction a ball screw is not self-locking. It is also dearer and damps vibrations less than a sliding screw.
+
+Q. The vertical axis of a CNC machine with a ball screw gets a motor with a brake. Why?
+* The low friction would let the spindle head drop without power
+- The ball screw turns only in one direction without a brake
+- The brake keeps the balls at equal distances in the nut
+- The brake measures the position when the power comes back
+> **Why:** a ball screw is not self-locking. Its efficiency is so high that the weight of the head can turn the screw backwards when the motor has no current.
+> **Brake:** it closes by spring force as soon as the power fails, and it holds the axis. It protects the operator, the tool and the work.
+> **Help:** a counterweight or a hydraulic cylinder often carries a part of the weight.
+> **Compare:** an ordinary trapezoidal screw with a small lead angle holds the load by its friction.
+
+Q. In a ball screw, what is the task of the return tube on the nut?
+* It brings the balls back from the end to the start of the nut
+- It carries the used coolant back to the tank of the machine
+- It presses two halves of the nut apart to remove the backlash
+- It leads the grease from the outside to the bearings of the motor
+> **Why:** when the screw turns, the balls roll along the groove towards one end of the nut. Without a return path they would fall out.
+> **Recirculation:** the tube (or a deflector inside the nut) picks up the balls and leads them back, so that the same balls are used again and again. This explains the name "recirculating ball screw".
+> **Backlash:** it is removed by preloading, for example with two nuts and a spacer between them, or with slightly larger balls.
+
+Q. What is the purpose of preloading the double nut of a ball screw?
+* To remove the backlash and make the drive stiffer
+- To make the screw turn faster with the same motor
+- To lock the table at the end of the program
+- To lower the friction to zero at high speed
+> **How:** two nuts are pressed apart (or together) by a spacer. The balls of one nut touch the left side of the groove, the balls of the other nut the right side.
+> **Result:** there is no free play, so the table follows at once when the direction changes. Also the elastic deflection under load becomes smaller.
+> **Price:** a little more friction, heat and wear. Therefore the preload must not be too high.
+> **Lowest friction:** is found without preload, but then there is play.
+
+Q. Two milled semicircles of a hole do not fit together exactly where the X axis changes its direction. Which fault of the machine is the most likely cause?
+* Backlash between screw and nut
+- Too much coolant on the workpiece
+- Wrong number of teeth on the cutter
+- Missing parity bit in the program
+> **Backlash:** the free play between screw and nut. After a change of direction the screw first turns without moving the table.
+> **Why on a circle:** in a full circle each axis changes its direction twice, at the quadrant points. Small steps appear exactly there.
+> **Remedy:** preloaded ball screws, and backlash compensation in the control, which adds the measured play at every change of direction.
+> **Measuring:** with a dial gauge: move the table in one direction, then back, and compare command and movement.
+
+Q. The backlash of an axis is measured as 0.04 mm. The BLU is 0.01 mm. How many extra pulses must the control add when the axis changes its direction?
+* 4
+- 25
+- 40
+- 2
+> **Idea of backlash compensation:** after a change of direction the screw must first take up the free play. Only then does the table move.
+> **Given:** play 0.04 mm, movement for one pulse 0.01 mm.
+> **Step 1:** extra pulses = 0.04 ÷ 0.01 = **4**.
+> **Typical mistake:** 25 is 1 ÷ 0.04 and has no meaning here.
+> **Limit:** the value is stored once. When the screw wears, the play grows and must be measured again. A preloaded nut is the better solution.
+= near(0.04 / 0.01, 4)
+
+Q. Why do many CNC machines have linear guideways with rolling elements and not plain sliding ways?
+* Very low friction without stick-slip, so small steps are exact
+- Much better damping of vibrations in very heavy roughing cuts
+- They need no cover against chips and no lubrication at all
+- They are made of soft cast iron that can be scraped by hand
+> **Stick-slip:** on plain ways the friction at rest is higher than during motion. At very small feeds the table sticks, then jumps.
+> **Rolling guideways:** balls or rollers between hardened rails keep the friction low and almost the same at all speeds. Small steps and high rapid speeds are possible.
+> **Weak points:** less damping than wide sliding ways, and sensitive to dirt. Covers and a little lubrication are necessary.
+> **Other way:** sliding ways coated with PTFE also reduce stick-slip, and they damp vibrations better.
+
+Q. An incremental encoder with 500 pulses per revolution sits on a screw of 5 mm pitch. How many pulses come back to the control when the table moves 80 mm?
+* 8,000
+- 2,500
+- 40,000
+- 16,000
+> **Step 1:** revolutions of the screw = 80 ÷ 5 = 16.
+> **Step 2:** pulses = 16 × 500 = **8,000**.
+> **Resolution:** one pulse means 5 ÷ 500 = 0.01 mm, and 80 ÷ 0.01 = 8,000, which confirms the result.
+> **Typical mistake:** 40,000 is 80 × 500, where the pitch was forgotten.
+> **Use in closed loop:** the control counts these pulses and compares them with the commanded position until the difference is zero.
+= near(80 / 5 * 500, 8000)
+
+Q. An encoder disc has 2,500 lines. The control counts all rising and falling edges of its two tracks A and B. The screw has a lead of 10 mm. Which movement belongs to one count?
+* 1 µm
+- 4 µm
+- 2 µm
+- 10 µm
+> **Why four:** each line gives one rising and one falling edge on track A and the same on track B. That makes 4 counts per line.
+> **Step 1:** counts per revolution = 2,500 × 4 = 10,000.
+> **Step 2:** movement per count = 10 mm ÷ 10,000 = 0.001 mm = **1 µm**.
+> **Typical mistake:** 4 µm counts only the lines: 10 ÷ 2,500 = 0.004 mm.
+> **Remember:** the two tracks are shifted by a quarter of a division (90° electrical). This makes the fourfold counting possible.
+= near(10 / (2500 * 4) * 1000, 1)
+
+Q. An absolute encoder has 10 tracks (10 bits). Which is the smallest angle that it can tell apart?
+* 0.35°
+- 36°
+- 3.6°
+- 0.70°
+> **Rule:** n tracks give $2^{n}$ different code words for one turn.
+> **Step 1:** $2^{10}$ = 1,024 positions.
+> **Step 2:** smallest angle = 360° ÷ 1,024 = **0.35°**.
+> **Typical mistakes:** 36° comes from 360 ÷ 10, and 0.70° from using 9 tracks (512 positions).
+> **Remember:** each additional track halves the angle. With 12 tracks it is already 0.088°.
+= near(360 / 2 ** 10, 0.3516)
+
+Q. What can an absolute encoder do that an incremental encoder cannot?
+* Give the true position at once after the power returns
+- Show the direction in which the shaft is turning
+- Measure the turning angle without touching the scale
+- Send its signals to the control by an electrical cable
+> **Absolute encoder:** every position has its own code word on the disc. So the control knows the position immediately after switching on, without any movement.
+> **Incremental encoder:** it gives only pulses that are counted from a reference point. When the power fails, the count is lost, and the axes must first go to the reference point again.
+> **Direction:** an incremental encoder shows it as well, with two tracks shifted by 90°.
+> **Others:** optical encoders of both kinds work without contact and send electrical signals.
+
+Q. Why does the disc of an absolute encoder usually carry the Gray code and not the plain binary code?
+* Only one bit changes from one position to the next
+- It needs only one single track for all the positions
+- It can be read without any light source or sensor
+- It gives ten times more positions for the same tracks
+> **Problem with plain binary:** from 7 (0111) to 8 (1000) four bits change. They never change at exactly the same moment, so for a short time a completely wrong number could be read.
+> **Gray code:** neighbouring numbers differ in one bit only. The reading error is then at most one position.
+> **Others:** the number of tracks and of positions is the same for both codes, and both need a sensor for each track.
+> **Evaluation:** the control changes the Gray code back into a normal number.
+
+Q. An incremental encoder has two tracks A and B, shifted by a quarter of a division. What is the main purpose of the second track?
+* To find out the direction of rotation
+- To supply the lamp with electric current
+- To measure the temperature of the shaft
+- To take over when the first track is worn
+> **How it works:** when the shaft turns one way, signal A rises before signal B. When it turns the other way, B rises before A. The control sees from this order whether to count up or down.
+> **Additional benefit:** by counting the edges of both tracks the resolution becomes four times as fine.
+> **Third track:** a single line (zero or reference mark) gives one pulse per turn and is used for the reference position.
+> **Wear:** optical tracks are read without contact and do not wear.
+
+Q. A resolver on the shaft of a servo motor gives two alternating voltages. What do they depend on?
+* The sine and the cosine of the shaft angle
+- The number of slots on a glass disc
+- The square of the speed of the motor shaft
+- The pressure on a piezoelectric crystal
+> **Construction:** a resolver is a small rotating transformer. The rotor winding is fed with alternating current, and two stator windings stand at 90° to each other.
+> **Signals:** one stator voltage follows sin θ, the other cos θ. From their ratio the control calculates the angle θ.
+> **Kind of signal:** analog and absolute within one turn. Encoders are digital.
+> **Strong points:** very robust against heat, oil and vibration, as it has no glass disc and no electronics inside.
+
+Q. By which principle does an Inductosyn measure the position of a machine table?
+* Inductive coupling between a scale and a slider with flat windings
+- Interruption of a light beam by the lines of a turning glass disc
+- Change of the electric resistance along a wire under tension
+- Pressure difference of air between a nozzle and a flat plate
+> **Construction:** the long scale on the machine bed carries a flat winding of hairpin shape with a pitch of usually 2 mm. The short slider on the table carries two such windings, shifted by a quarter of the pitch.
+> **Principle:** like an unrolled resolver. The voltage changes as sine and cosine of the position within one pitch.
+> **Benefit:** it measures the table directly, without contact and wear, and oil does not disturb it.
+> **Others:** the light beam belongs to encoders, the resistance to potentiometers, and the nozzle to pneumatic gauges.
+
+Q. In linear scales with glass gratings, what is used to make very small movements easy to count?
+* Moiré fringes between two gratings
+- The echo of an ultrasonic pulse
+- The weight of a small moving mass
+- The colour of the reflected lamp light
+> **How it works:** a short grating lies over the long scale grating, slightly inclined or with a shifted pitch. Their lines together form broad dark and bright bands, the moiré fringes.
+> **Magnification:** when the table moves by one line pitch (for example 0.02 mm), the broad band moves by its full width. Photocells can count it easily.
+> **Use:** linear scales directly on the table of closed loop CNC machines and digital read-outs.
+> **Care:** glass scales must be protected from chips, oil mist and shocks.
+
+Q. What does a tachogenerator on an axis motor report to the control?
+* The speed, as a voltage proportional to the rpm
+- The position, as a number of pulses from the zero
+- The torque, as a pressure in the oil line
+- The temperature, as a change of the resistance
+> **Principle:** it is a small generator. Its voltage grows in proportion to the speed, and its sign shows the direction.
+> **Use:** in the speed loop of a servo drive. The speed loop lies inside the position loop and makes the axis quick and stable.
+> **Position:** this is measured by an encoder, resolver or scale.
+> **Today:** the speed is often calculated from the encoder signal, so a separate tachogenerator is not always necessary.
+> **Example:** a generator with 20 V per 1,000 rpm gives 30 V at 1,500 rpm.
+
+Q. An axis is sent five times to 50.00 mm. It stops at 50.10, 50.10, 50.11, 50.10 and 50.11 mm. Which statement is right?
+* The repeatability is good, but the accuracy is poor
+- The accuracy is good, but the repeatability is poor
+- Both the accuracy and the repeatability are good
+- Both the accuracy and the repeatability are poor
+> **Repeatability:** how close together the results of the same command lie. Here they differ by only 0.01 mm, which is good.
+> **Accuracy:** how close the result is to the commanded value. Here the mean is about 50.104 mm, so the error is about 0.10 mm, which is poor.
+> **Practice:** a constant error can be corrected, for example by an offset in the control. Scatter cannot be corrected in this way.
+> **Third term:** resolution is the smallest step that the axis can carry out.
+= near((50.10 + 50.10 + 50.11 + 50.10 + 50.11) / 5 - 50, 0.104) and near(50.11 - 50.10, 0.01)
+
+Q. The control stores the position of an axis with a 16-bit word. The travel is 500 mm. What control resolution does the memory allow?
+* 0.0076 mm
+- 0.031 mm
+- 0.0010 mm
+- 0.0153 mm
+> **Formula:** $CR = \frac{L}{2^B - 1}$, where B is the number of bits and L the travel.
+> **Step 1:** $2^{16} - 1$ = 65,535 intervals.
+> **Step 2:** CR = 500 ÷ 65,535 = **0.0076 mm**.
+> **Typical mistakes:** 0.031 mm comes from dividing by 16 × 1,000. 0.0153 mm belongs to 15 bits.
+> **Real resolution:** it is the larger of this value and the step of the mechanical drive (for example pitch ÷ steps per turn). The coarser one decides.
+= near(500 / (2 ** 16 - 1), 0.00763)
+
+Q. An axis has the control resolution 0.01 mm. Its mechanical errors are normally distributed with σ = 0.003 mm. What is its accuracy, taken as half the resolution plus three standard deviations?
+* 0.014 mm
+- 0.009 mm
+- 0.019 mm
+- 0.013 mm
+> **Formula:** accuracy = $\frac{CR}{2} + 3\sigma$ (worst case: the target lies exactly between two control points).
+> **Step 1:** CR ÷ 2 = 0.01 ÷ 2 = 0.005 mm.
+> **Step 2:** 3σ = 3 × 0.003 = 0.009 mm.
+> **Step 3:** accuracy = 0.005 + 0.009 = **0.014 mm**.
+> **Repeatability:** it is ±3σ = ±0.009 mm, without the part that comes from the resolution.
+> **Typical mistake:** 0.019 mm takes the full resolution and not half of it.
+= near(0.01 / 2 + 3 * 0.003, 0.014)
+
+Q. A machining centre needs room for 90 tools. Which tool magazine is the usual choice?
+* Chain magazine
+- Six-station turret head
+- Small disc magazine
+- Square tool post
+> **Chain magazine:** the tool pockets are links of a chain that runs over sprockets. The chain can be long and laid in loops, so that many tools find room in a small space.
+> **Disc (drum) magazine:** simple and quick, but the diameter grows with the number of tools. It is usual up to about 30 tools.
+> **Turret head:** holds only a few tools, usually 6 to 12, and changes by turning. It is typical of CNC lathes and drilling machines.
+> **Square tool post:** belongs to the ordinary centre lathe and holds 4 tools.
+
+Q. Why does an automatic tool changer with a double-ended arm change tools very quickly?
+* The old and the new tool are gripped and exchanged in one swing
+- The spindle goes on turning at full speed during the exchange
+- The new tool is measured while it is being put into the spindle
+- The spindle carries two cutting tools at the same time in the cut
+> **Sequence:** while the old tool is still cutting, the magazine brings the next tool to the waiting position. Then the arm grips both tools, pulls them out, turns by 180° and pushes them in.
+> **Time:** a change takes only a few seconds from chip to chip. The search for the next tool costs no machine time.
+> **Without an arm:** the spindle must first put the old tool into the magazine, wait for its turning and then fetch the new tool.
+> **Spindle:** it is stopped and held at a fixed angle during the change.
+
+Q. Tool holders of milling machines have a steep 7 : 24 taper and not a slim Morse taper. Why?
+* The steep taper does not stick and is released easily
+- The steep taper holds itself without any drawbar
+- The steep taper makes the cutting edge much harder
+- The steep taper needs no cleaning before the change
+> **7 : 24:** the diameter grows by 7 mm on 24 mm of length. The angle is so large that friction cannot hold the taper, so it comes loose at once when the drawbar lets go.
+> **Morse taper (about 1 : 20):** it is self-holding. That is good for drills in a tailstock, but the tool must be driven out with a drift.
+> **How it is held:** springs pull the holder into the spindle by a pull stud, and a hydraulic cylinder releases it.
+> **Torque:** it is carried by driving keys and not by the taper alone.
+> **Care:** a chip between the cones gives run-out, so the cones are blown clean with air.
+
+Q. What is meant by qualified tooling on CNC lathes?
+* Tools whose cutting edge has a closely tolerated distance from fixed reference faces
+- Tools whose quality has been certified by an independent inspection laboratory
+- Tools that are sharpened by the operator and then set by trial cuts on a test bar
+- Tools that can be used only by operators who have passed a special examination
+> **Qualified tool:** the distances from the tip of the insert to the back and the side of the holder are kept within very small limits, for example ±0.08 mm.
+> **Benefit:** when an insert or a holder is changed, the tip is again almost at the same place. Long setting work and trial cuts are not needed. A small offset corrects the rest.
+> **Preset tooling:** here the lengths are not fixed by the maker. They are measured or set on a presetting device outside the machine, and the values are entered as offsets.
+> **Aim of both:** the expensive machine does not stand still for setting.
+
+Q. What is the idea of modular tooling for machining centres?
+* Many different tools are put together from a few standard parts
+- Each tool is forged from one piece for a single operation
+- All the operations are done with one and the same cutter
+- Worn tools are thrown away together with their holders
+> **Modules:** a basic holder with the spindle taper, extensions and reducers, and adapters with the cutting heads (drill, boring bar, milling cutter).
+> **Benefit:** with a small stock, tools of many lengths and diameters can be built. Less money lies in the tool store.
+> **Short changing time:** only the cutting head is changed, and the basic holder can stay in the spindle.
+> **Condition:** the joints between the modules must be stiff and repeat the position exactly. Each additional joint makes the tool a little weaker.
+
+Q. A part is cut for 12 minutes. Loading and unloading take 4 minutes with the machine standing. With an automatic pallet changer the work is loaded outside, and each pallet change takes 0.8 minutes. How many parts are made in 8 hours with the pallet changer?
+* 37
+- 30
+- 40
+- 28
+> **Without pallets:** the cycle is 12 + 4 = 16 min, so 480 ÷ 16 = 30 parts in a shift.
+> **With pallets:** loading happens at the same time as cutting. Only the pallet change is lost time.
+> **Step 1:** cycle = 12 + 0.8 = 12.8 min.
+> **Step 2:** 480 ÷ 12.8 = 37.5, so **37 complete parts**.
+> **Gain:** 7 more parts per shift without cutting any faster.
+> **Typical mistake:** 40 is 480 ÷ 12 and forgets the time for the pallet change.
+= 37 <= 480 / (12 + 0.8) < 38
+
+Q. What does an adaptive control system do on a milling machine?
+* It changes feed or speed during the cut according to measured values
+- It changes the program when the drawing of the part has been revised
+- It changes the cutting tool after a fixed number of finished parts
+- It changes the clamping of the work when a new batch is started
+> **Idea:** the normal control follows the program without knowing what happens in the cut. Adaptive control measures, for example, spindle torque, cutting force, motor current or vibration.
+> **Reaction:** with a deeper cut or a harder spot the feed is reduced. In an air gap it is raised.
+> **Kinds:** ACC keeps a measured value within a given limit (constraint), ACO searches for the best result, for example the lowest cost (optimisation).
+> **Benefit:** higher metal removal, fewer broken tools, less attention by the operator.
+
+Q. In which case does adaptive control bring the greatest benefit?
+* Castings with changing depth of cut and hard spots
+- Bars with equal diameter and equal hardness everywhere
+- Positioning of the table for very small drilled holes
+- Parts that are turned at constant depth and low force
+> **Why:** without adaptive control the programmer must choose the feed for the worst place, and it is too low for the rest of the part. Adaptive control always uses the feed that is allowed at the moment.
+> **Sources of change:** uneven depth and width of cut, hardness that differs in the material, tool wear, and gaps without material.
+> **Others:** if depth and hardness stay the same, the best feed can be fixed beforehand in the program, so there is little to gain. Positioning without cutting has no cutting force to control.
+
+Q. A touch trigger probe is placed in the spindle of a machining centre. What is its typical use?
+* Finding the position of the workpiece and measuring finished holes
+- Measuring the cutting force while a hole is being drilled in the work
+- Sharpening the worn edges of the tools without taking them out
+- Cleaning the chips from the workpiece before the next operation
+> **How it works:** the stylus touches a face of the work and sends a signal. The control stores the position of the axes at this moment.
+> **Before cutting:** the zero point and the inclination of the part are found automatically, so exact aligning by hand is not needed.
+> **After cutting:** diameters and distances are checked while the part is still clamped. The tool offsets can be corrected at once.
+> **Limit:** the spindle does not cut while the probe measures, so a little machine time is used.
+> **Cutting force:** is measured with a dynamometer.
+
+Q. What is in-process gauging, for example in cylindrical grinding?
+* The size is measured during the cut, and the feed stops at the right size
+- The size is measured in a separate room after the whole batch is finished
+- The size is calculated from the program and is not measured at any time
+- The size is checked by the customer when the parts have been delivered
+> **Example:** two fingers of a gauge touch the shaft while it is being ground. Near the final size the control changes to fine feed, and at the exact size the wheel goes back.
+> **Benefit:** wheel wear and heating do not harm the size. Scrap is avoided, as an error is found before it is made.
+> **Post-process gauging:** the part is measured after the cut. An error can be corrected only for the next parts.
+> **Separate room:** this is off-line inspection, which gives the information latest of all.

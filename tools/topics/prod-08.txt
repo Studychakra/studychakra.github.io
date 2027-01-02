@@ -1,0 +1,406 @@
+## Casting: gating, solidification and special methods
+
+Q. Why is a pouring basin placed on top of the sprue?
+* It calms the metal stream and holds back slag before the sprue
+- It stores liquid metal that feeds the casting during freezing
+- It speeds up the metal so that the mould fills with a strong jet
+- It cools the metal below its melting point before it enters
+> **Work:** the metal from the ladle first falls into the basin, so the jet does not hit and wash the sand of the sprue.
+> **Slag:** the basin is kept full during pouring. Slag and dirt are lighter than the metal, so they float on top and do not go down.
+> **Others:** feeding during freezing is the job of the riser. A strong jet would only bring turbulence and sand erosion. Cooling would cause a misrun.
+> **Remember:** order of flow: basin, sprue, sprue well, runner, ingate, mould cavity.
+
+Q. What is the work of the sprue well at the foot of the sprue?
+* It takes up the energy of the falling metal and turns it smoothly into the runner
+- It supplies liquid metal to the thickest section while the casting is freezing
+- It lets the air of the mould escape upwards when the cavity is being filled
+- It cools the metal quickly, so that freezing starts at the bottom of the mould
+> **Situation:** the metal reaches its highest speed at the bottom of the sprue, and there it must turn by 90° into the runner.
+> **Well:** a small pool, wider and deeper than the sprue end. It slows the metal down and protects the sand from erosion.
+> **Others:** feeding is done by the riser, air leaves through vents and open risers, and quick local cooling is done by a chill.
+> **Remember:** without the well the jet washes sand away, and this sand is later found as inclusions in the casting.
+
+Q. In a pressurised gating system the flow is controlled at the
+* ingates, which have the smallest total area
+- sprue top, which has the smallest total area
+- runner, which has the largest total area
+- riser neck, which has the smallest total area
+> **Example of a ratio:** 1 : 0.75 : 0.5 (sprue : runner : ingates). The area becomes smaller towards the mould.
+> **Effect:** the ingates act as the choke, a back pressure builds up, and the whole system stays full of metal. So little air is drawn in and the yield is good.
+> **Drawback:** the metal enters the cavity at high speed. Turbulence and oxidation can follow, so this system is not liked for aluminium and magnesium.
+> **Opposite:** an unpressurised system, such as 1 : 2 : 4, has its choke at the base of the sprue.
+
+Q. Which statement about top gating and bottom gating is right?
+* Bottom gating fills the mould quietly, but leaves the coldest metal at the top near the riser
+- Bottom gating splashes the metal, but leaves the hottest metal at the top near the riser
+- Top gating fills the mould quietly, but leaves the coldest metal at the top near the riser
+- Top gating needs a longer filling time, because the pressure head drops while it is filling
+> **Bottom gate:** the metal rises slowly from below, so there is little splashing and erosion. But it cools on the way up, so the metal near the riser is the coldest. This is bad for directional solidification.
+> **Top gate:** the hot metal arrives last at the top, which is good for feeding. But the falling stream splashes and can damage the sand.
+> **Filling time:** in a bottom gate the rising metal reduces the effective head, so bottom gating takes longer.
+> **Remember:** parting line gating is the usual compromise between these two.
+
+Q. Metal stands 200 mm above the base of a sprue. What is the ideal speed of the metal at the base of the sprue? (g = 9.81 m/s²)
+* 1.98 m/s
+- 3.92 m/s
+- 1.40 m/s
+- 62.6 m/s
+> **Given:** head h = 200 mm = 0.2 m.
+> **Formula:** from Bernoulli's equation (Torricelli's law), $v = \sqrt{2 g h}$.
+> **Step 1:** 2 × 9.81 × 0.2 = 3.924 m²/s².
+> **Step 2:** v = √3.924 = **1.98 m/s**.
+> **Typical mistakes:** 3.92 forgets the square root. 1.40 forgets the 2. 62.6 puts in the head in millimetres.
+> **Remember:** the speed does not depend on the density of the metal. Friction makes the real speed a little lower.
+= near(sqrt(2 * 9.81 * 0.2), 1.98)
+
+Q. A top-gated mould of 6,000 cm³ is filled through a choke of 3 cm² with a constant metal head of 20 cm. How long does the filling take? (g = 981 cm/s², no losses)
+* 10.1 s
+- 20.2 s
+- 14.3 s
+- 5.1 s
+> **Given:** V = 6,000 cm³, choke area A = 3 cm², h = 20 cm.
+> **Formula:** $t = \frac{V}{A \sqrt{2 g h}}$
+> **Step 1:** speed = √(2 × 981 × 20) = √39,240 = 198 cm/s.
+> **Step 2:** volume flow = 3 × 198 = 594 cm³/s.
+> **Step 3:** t = 6,000 ÷ 594 = **10.1 s**.
+> **Remember:** with a top gate the head stays constant, so this simple formula is enough. 14.3 s comes from forgetting the 2 under the root.
+= near(6000 / (3 * sqrt(2 * 981 * 20)), 10.1)
+
+Q. A bottom-gated mould is 16 cm high. The metal level in the basin stays 25 cm above the gate. The area of the mould is 100 times the gate area. What is the filling time? (g = 981 cm/s²)
+* 9.0 s
+- 7.2 s
+- 4.5 s
+- 18.1 s
+> **Given:** total head H = 25 cm, mould height h = 16 cm, A ÷ a = 100.
+> **Formula:** $t = \frac{2 A}{a \sqrt{2 g}} (\sqrt{H} - \sqrt{H - h})$
+> **Step 1:** √(2g) = √1,962 = 44.3.
+> **Step 2:** √25 − √(25 − 16) = 5 − 3 = 2.
+> **Step 3:** t = 2 × 100 ÷ 44.3 × 2 = **9.0 s**.
+> **Compare:** with a top gate and the full head of 25 cm the time would be only 7.2 s. The bottom gate is slower, because the head falls while the metal rises in the mould.
+= near(2 * 100 / sqrt(2 * 981) * (sqrt(25) - sqrt(25 - 16)), 9.03)
+
+Q. The metal in the basin is 50 mm deep above the top of the sprue. The sprue base lies 200 mm below the metal surface and has an area of 300 mm². Which top area just avoids aspiration?
+* 600 mm²
+- 1,200 mm²
+- 150 mm²
+- 75 mm²
+> **Given:** head at the top h₁ = 50 mm, head at the base h₂ = 200 mm, base area A₂ = 300 mm².
+> **Rule:** the flow is the same everywhere, A₁v₁ = A₂v₂, and v = √(2gh). So $\frac{A_1}{A_2} = \sqrt{\frac{h_2}{h_1}}$.
+> **Step 1:** h₂ ÷ h₁ = 200 ÷ 50 = 4, and √4 = 2.
+> **Step 2:** A₁ = 2 × 300 = **600 mm²**.
+> **Typical mistake:** 1,200 mm² forgets the square root. The smaller values make the sprue narrower at the top, which is the wrong way round.
+> **Remember:** a falling stream becomes thinner, and the sprue follows this shape.
+= 300 * sqrt(200 / 50) == 600
+
+Q. A gating system has the ratio 1 : 2 : 4 (sprue : runner : ingates). The choke area of the sprue is 200 mm², and there are 4 equal ingates. What is the area of each ingate?
+* 200 mm²
+- 800 mm²
+- 400 mm²
+- 50 mm²
+> **Given:** ratio 1 : 2 : 4, sprue area = 200 mm², 4 ingates.
+> **Rule:** the numbers of a gating ratio are total areas. The last number is for all ingates together.
+> **Step 1:** total ingate area = 4 × 200 = 800 mm².
+> **Step 2:** area of one ingate = 800 ÷ 4 = **200 mm²**.
+> **Others:** 800 mm² is the total of all ingates and 400 mm² is the area of the runner.
+> **Remember:** the area grows towards the mould, so this is an unpressurised system with slow, quiet entry. It suits aluminium.
+= 4 * 200 / 4 == 200
+
+Q. What is the modulus (volume ÷ cooling surface) of a cube with sides of 60 mm?
+* 10 mm
+- 20 mm
+- 30 mm
+- 6 mm
+> **Given:** side a = 60 mm, all six faces give off heat.
+> **Formula:** $M = \frac{V}{A} = \frac{a^{3}}{6 a^{2}} = \frac{a}{6}$
+> **Step 1:** V = 60³ = 216,000 mm³.
+> **Step 2:** A = 6 × 60² = 21,600 mm².
+> **Step 3:** M = 216,000 ÷ 21,600 = **10 mm**.
+> **Remember:** a sphere of diameter d and a cylinder with height = diameter also have M = d/6. The larger the modulus, the longer the metal stays liquid.
+= 60 ** 3 / (6 * 60 ** 2) == 10
+
+Q. A cube and a sphere have the same volume and are cast in the same metal and sand. By Chvorinov's rule the sphere freezes later than the cube. How many times longer does it take?
+* 1.54 times
+- 1.24 times
+- 2.00 times
+- 1.91 times
+> **Rule:** $t = k (\frac{V}{A})^{2}$. With equal volume the time depends only on the surface: t sphere ÷ t cube = (A cube ÷ A sphere)².
+> **Step 1:** take V = 1. The cube has a = 1 and A = 6.
+> **Step 2:** the sphere has r = (3 ÷ 4π)^(1/3) = 0.620 and A = 4πr² = 4.836.
+> **Step 3:** ratio = (6 ÷ 4.836)² = 1.241² = **1.54**.
+> **Typical mistake:** 1.24 is the ratio of the surfaces without the square.
+> **Remember:** the sphere has the smallest surface for its volume, so it stays liquid longest. As a riser it is ideal, but it is difficult to mould.
+= near((6 / (4 * pi * (3 / (4 * pi)) ** (2 / 3))) ** 2, 1.54)
+
+Q. A casting has a modulus of 10 mm. The side riser should have a modulus 1.2 times as large. It is a cylinder with height equal to diameter, cooled on all faces. What is its diameter?
+* 72 mm
+- 60 mm
+- 48 mm
+- 12 mm
+> **Given:** casting modulus = 10 mm, riser modulus = 1.2 × 10 = 12 mm, riser height = d.
+> **Formula:** $M = \frac{\pi d^{3}/4}{\pi d^{2} + 2 \pi d^{2}/4} = \frac{d}{6}$
+> **Step 1:** d = 6 × M = 6 × 12 = **72 mm**.
+> **Check:** the riser must freeze after the casting, so its modulus has to be larger.
+> **Typical mistakes:** 60 mm forgets the factor 1.2, so riser and casting would freeze together. 12 mm is the modulus itself. 48 mm uses M = d/4, which counts only the curved surface.
+= near(6 * 1.2 * 10, 72) and near((pi / 4 * 72 ** 3) / (pi * 72 ** 2 + 2 * pi / 4 * 72 ** 2), 12)
+
+Q. In a sand mould the frozen skin of a casting is 12 mm thick after 4 minutes. Its thickness grows with the square root of time. How thick is it after 9 minutes?
+* 18 mm
+- 27 mm
+- 15 mm
+- 61 mm
+> **Rule:** the thickness of the solid skin follows $s \propto \sqrt{t}$, because the heat must flow through layers that get hotter and thicker.
+> **Step 1:** ratio of the square roots: √9 ÷ √4 = 3 ÷ 2 = 1.5.
+> **Step 2:** s = 12 × 1.5 = **18 mm**.
+> **Typical mistakes:** 27 mm takes the growth as proportional to time. 61 mm uses the square of the time.
+> **Remember:** this is the same law as Chvorinov's rule: time grows with the square of the thickness.
+= 12 * sqrt(9) / sqrt(4) == 18
+
+Q. Freezing should start at the part that is farthest from the riser and end in the riser itself. What is this called?
+* Directional solidification
+- Aspiration of the metal
+- Constitutional supercooling
+- Equiaxed grain growth
+> **Why wanted:** each part that freezes is fed with liquid from its neighbour, which is still hot. The last shrinkage stays in the riser, which is cut off later.
+> **How it is obtained:** risers at the thick sections, chills at the far ends, and sections that grow thicker towards the riser.
+> **Others:** aspiration is the sucking in of air through the sand. Supercooling and equiaxed growth describe how crystals form inside the metal.
+> **Remember:** when a thick part lies far from the riser with a thin part between them, the thin part freezes first and a cavity stays in the thick part.
+
+Q. How does the freezing of a pure metal differ from that of most alloys?
+* It freezes at one temperature with a smooth front moving inwards
+- It freezes over a range of temperature with a wide mushy zone
+- It freezes at one temperature, but begins in the middle of the mould
+- It freezes over a range of temperature without forming any skin
+> **Pure metal:** the temperature stays constant until all the metal is solid. First a thin skin forms at the mould wall, then a sharp front moves towards the centre.
+> **Alloy:** freezing begins at the liquidus and ends at the solidus. Between them solid dendrites and liquid exist together in a mushy zone.
+> **Effect:** a long freezing range makes feeding difficult, and small shrinkage pores stay spread between the dendrites.
+> **Remember:** a eutectic alloy also freezes at one temperature, so it casts well, like a pure metal.
+
+Q. Why does grey cast iron need only a small riser, or sometimes none?
+* Graphite forms during freezing and its expansion makes up for the shrinkage
+- The liquid iron is so light that gravity cannot pull it out of a riser
+- It freezes so quickly that there is no time for a shrinkage cavity to form
+- Its solid contraction is larger than that of steel and presses the pores shut
+> **Rule:** the density of graphite is much lower than that of iron. When the carbon separates as graphite, the volume grows.
+> **Result:** this growth cancels most of the contraction from liquid to solid. In some grades the metal even expands a little.
+> **Compare:** white iron and steel form no graphite while freezing, so they shrink strongly and need large risers.
+> **Others:** grey iron is a heavy metal, and its solid contraction (about 1%) is lower than that of steel (about 2%).
+
+Q. What is a blind riser?
+* A riser fully closed inside the sand of the mould
+- A riser open to the air at the top of the cope
+- A riser that is closed by the cold metal too early
+- A riser from which no metal flows to the casting
+> **Blind riser:** it does not reach the top of the cope, so sand surrounds it on all sides. It loses less heat and can be made smaller than an open riser.
+> **Air pressure:** a small permeable core is often put into it, so that the atmosphere can press the liquid metal into the casting.
+> **Open riser:** it is easy to mould, shows when the mould is full and lets the air out. But it loses heat to the surroundings.
+> **Remember:** a riser that closes too early is a fault of design, not a type of riser.
+
+Q. What is meant by fluidity of a molten metal, and how is it tested?
+* Ability to fill thin sections; length of flow in a spiral mould
+- Ability to dissolve gases; number of pores in a cut section
+- Ability to contract evenly; length of a test bar after cooling
+- Ability to resist flow; time of flow through a heated nozzle
+> **Meaning:** in the foundry, fluidity tells how far the metal runs and how well it fills the mould before it freezes.
+> **Spiral test:** the metal is poured into a long, narrow spiral channel in sand. The length that is filled is the measure.
+> **What raises it:** more superheat, a short freezing range, low viscosity and low surface tension.
+> **Others:** resistance to flow is viscosity, which is the opposite idea.
+> **Remember:** poor fluidity leads to misruns and cold shuts.
+
+Q. 40 kg of metal is poured into a mould. The gates, runners and risers that are cut off weigh 10 kg. What is the casting yield?
+* 75%
+- 25%
+- 80%
+- 133%
+> **Given:** metal poured = 40 kg, metal cut off = 10 kg.
+> **Formula:** yield (%) = weight of the finished casting ÷ weight of the metal poured × 100.
+> **Step 1:** casting = 40 − 10 = 30 kg.
+> **Step 2:** yield = 30 ÷ 40 × 100 = **75%**.
+> **Typical mistakes:** 25% is the share of the waste. 133% turns the fraction upside down. 80% comes from 40 ÷ 50.
+> **Remember:** grey iron has a high yield because its risers are small. Steel needs large risers, so its yield is lower.
+= (40 - 10) / 40 * 100 == 75
+
+Q. Compared with sand casting, gravity die (permanent mould) casting of the same aluminium alloy gives
+* finer grains and better strength
+- coarser grains and lower strength
+- finer grains but a rougher surface
+- coarser grains but a closer tolerance
+> **Why:** the metal mould takes the heat away much faster than sand does. Fast cooling gives many nuclei and fine grains, so strength and hardness rise.
+> **Surface:** the smooth metal wall gives a better finish and closer tolerances than sand.
+> **Limits:** the mould is costly, so large numbers are needed. It does not yield, so very complicated shapes and metals with a high melting point are difficult.
+> **Remember:** the metal enters only by its own weight. In pressure die casting it is forced in.
+
+Q. In cold chamber die casting the metal is
+* melted in a separate furnace and ladled into the shot chamber for each shot
+- melted in the machine itself and pushed in by a plunger that stays in the bath
+- poured cold as a powder and melted inside the closed die by an electric current
+- poured slowly by gravity into an open die without the use of any pressure
+> **Working:** a measured amount of liquid metal is put into the unheated shot cylinder. A ram then pushes it into the die at high pressure.
+> **Use:** aluminium, magnesium and copper alloys, which have higher melting points.
+> **Hot chamber machine:** its plunger and gooseneck stay in the liquid metal. It works faster, but only for zinc, lead and tin alloys and the like.
+> **Remember:** in the cold chamber machine the contact with the hot metal is short, so the parts of the machine last.
+
+Q. Why are ordinary pressure die castings usually not heat treated or welded?
+* The trapped gas in them expands on heating and forms blisters
+- The fine grains of the skin melt far below the melting point
+- The steel of the die has mixed with the surface of the casting
+- The residual wax in the pores burns and makes the surface black
+> **Cause:** the metal shoots into the die in a fraction of a second. Air cannot leave completely, so small pores with gas under pressure stay in the casting.
+> **Effect:** when the part is heated, the metal becomes soft and the gas pushes up blisters on the surface.
+> **Cure:** vacuum die casting, in which the air is pumped out of the die first, or squeeze casting.
+> **Others:** wax belongs to investment casting. Fine grains do not lower the melting point.
+
+Q. Metal is poured into a metal mould, and after a short time the liquid inside is poured out again. A thin hollow shell remains. This process is
+* slush casting
+- squeeze casting
+- investment casting
+- centrifugal casting
+> **Idea:** freezing starts at the mould wall. When the skin is thick enough, the mould is turned over and the rest of the liquid flows out.
+> **Product:** hollow ornaments, toys, statues and lamp bases, usually of zinc, lead or tin alloys. No core is needed.
+> **Limit:** the outside is good, but the inside is rough and the wall thickness is not exact. So it is not used for loaded parts.
+> **Others:** squeeze casting presses the freezing metal, investment casting uses a wax pattern, centrifugal casting turns the mould.
+
+Q. In squeeze casting the metal
+* freezes under high pressure between the two halves of a die
+- flows into a rotating mould and is pressed to its outer wall
+- is sucked into a ceramic shell from a bath below the mould
+- is poured into a mould of sand that is squeezed by a plate
+> **Process:** a measured amount of liquid metal is put into the lower die. The upper die closes and keeps a high pressure until the metal is solid.
+> **Gain:** the pressure closes gas and shrinkage pores and brings the metal into close contact with the die. So the grains are fine and the strength comes near to that of a forging.
+> **Name:** it is also called liquid metal forging, because it joins casting and forging.
+> **Others:** a rotating mould belongs to centrifugal casting. Squeezing sand is a way of making the mould.
+
+Q. In true centrifugal casting of a pipe, slag and other light impurities collect
+* at the inner surface, where they can be machined off
+- at the outer surface, where they can be machined off
+- in the middle of the wall, where they cannot be removed
+- at the two ends only, where the metal freezes last of all
+> **Rule:** the turning mould throws the heavy clean metal outwards with great force. Lighter slag, oxides and gas are pushed towards the axis.
+> **Result:** the outer part of the wall is dense and fine-grained. The inner layer is less clean, so the bore is often machined.
+> **No core, no riser:** the hole forms by rotation, and the force feeds the metal.
+> **Remember:** the force grows with radius and with the square of the speed.
+
+Q. A pipe is cast in a horizontal mould that turns at 750 rpm. What is the G factor (centrifugal force ÷ weight) at a radius of 100 mm? (g = 9.81 m/s²)
+* 63
+- 126
+- 31
+- 617
+> **Given:** N = 750 rpm, R = 0.1 m.
+> **Formula:** $GF = \frac{\omega^{2} R}{g}$ with $\omega = \frac{2 \pi N}{60}$
+> **Step 1:** ω = 2 × π × 750 ÷ 60 = 78.5 rad/s.
+> **Step 2:** ω²R = 78.5² × 0.1 = 617 m/s².
+> **Step 3:** GF = 617 ÷ 9.81 = **63**.
+> **Typical mistake:** 126 puts in the diameter of 0.2 m instead of the radius. 617 forgets to divide by g.
+> **Remember:** if the factor is too low, the metal rains down from the top of the mould instead of sticking to the wall.
+= near((2 * pi * 750 / 60) ** 2 * 0.1 / 9.81, 63)
+
+Q. What is the usual product of continuous casting in a steel plant?
+* Long billets, blooms and slabs for rolling
+- Hollow statues and thin-walled ornaments
+- Turbine blades with very close tolerances
+- Engine blocks with many internal passages
+> **Process:** liquid steel flows from a tundish into an open-ended, water-cooled copper mould. A solid skin forms, and rolls pull the strand out without a stop. Water sprays freeze the centre, and the strand is cut to length.
+> **Gain:** no ingot moulds, no reheating for blooming, higher yield and even quality.
+> **Others:** ornaments are slush cast, turbine blades are investment cast, engine blocks are sand or die cast.
+> **Remember:** the section stays the same along the whole length, as in extrusion.
+
+Q. Why are iron and steel not cast in plaster moulds?
+* Gypsum breaks down at their pouring temperature and gives off gases
+- Plaster conducts heat so fast that the metal freezes in the sprue
+- Plaster is too rough for the smooth surface that iron castings need
+- Gypsum contains carbon, which would make the steel hard and brittle
+> **Plaster mould:** it is made of gypsum (calcium sulphate) with additions such as talc and silica. It gives a very smooth surface and fine details.
+> **Limit:** above roughly 1,200 °C the gypsum decomposes, and the sulphur in it reacts with iron. So only aluminium, magnesium, zinc and copper alloys are cast in it.
+> **Heat:** plaster is a poor conductor, so the metal stays liquid long and can fill thin walls.
+> **Drawback:** it has low permeability, so the mould must be dried carefully.
+
+Q. Which statement about investment casting is NOT right?
+* The wax pattern can be used again and again for many moulds
+- The mould is made in one piece, without any parting line
+- Metals with a high melting point can be cast by this process
+- Close tolerances and a smooth surface are obtained with it
+> **Wax pattern:** it is melted out of the ceramic shell before pouring. So every casting needs a new wax pattern, although the metal die for the wax is used many times.
+> **Right statements:** the ceramic slurry covers the whole pattern, so there is no parting line and no flash. The ceramic stands the heat of steel and nickel alloys. The fine slurry gives a good finish.
+> **Limits:** it is a slow and costly process, mostly for small parts.
+> **Remember:** pattern and mould are both lost after one casting.
+
+Q. Limestone is charged into the cupola together with coke and pig iron. What does it do?
+* It works as a flux and turns ash and dirt into a fluid slag
+- It works as a fuel and burns with the air from the tuyeres
+- It works as a deoxidiser and takes the carbon out of the iron
+- It works as a lining and protects the shell from the heat
+> **Reaction:** limestone (CaCO₃) breaks down to lime (CaO). The lime joins with silica, coke ash and rust to form a slag with a low melting point.
+> **Why useful:** the slag is lighter than the iron, floats on it and is taken out through the slag hole, which is above the tap hole.
+> **Others:** the fuel is coke. The lining is made of firebricks.
+> **Remember:** the charge is put in as layers of coke, metal and flux.
+
+Q. In which zone of the cupola does carbon dioxide take up carbon from the hot coke and change to carbon monoxide?
+* Reducing zone
+- Combustion zone
+- Preheating zone
+- Crucible zone
+> **Reaction:** CO₂ + C gives 2CO. It takes in heat, so the temperature falls here. The gas is no longer oxidising, so the iron is protected.
+> **Combustion zone:** it lies below, next to the tuyeres. There the coke burns with the air, C + O₂ gives CO₂, and the heat is produced.
+> **Preheating zone (stack):** the rising hot gas warms the fresh charge.
+> **Crucible zone (well):** it is the bottom part, where the liquid iron collects.
+> **Remember:** the melting zone is the layer just above the coke bed, where the metal becomes liquid.
+
+Q. Which melting furnace stirs the metal by itself through eddy currents and does not bring fuel or its ash into the metal?
+* Coreless induction furnace
+- Cupola furnace
+- Oil-fired crucible furnace
+- Coke-fired pit furnace
+> **Working:** alternating current in a water-cooled copper coil induces strong eddy currents in the metal. They heat the charge and also move the liquid, so the mixture becomes even.
+> **Clean melting:** there is no flame, no coke and no electrode, so no carbon, sulphur or ash is picked up. Alloy steels and special alloys can be melted.
+> **Others:** in a cupola the iron touches the coke. In the crucible and pit furnaces the heat comes from a burning fuel outside the pot, and there is no electric stirring.
+> **Remember:** the cupola is mainly for grey cast iron.
+
+Q. An aluminium casting shows many tiny, round holes spread under its surface. They come from hydrogen that was dissolved in the liquid metal. This defect is called
+* pin holes
+- cold shuts
+- hot tears
+- rat tails
+> **Cause:** liquid aluminium dissolves much hydrogen from moisture, and the solid can hold only very little. During freezing the gas is set free as many small bubbles.
+> **Cure:** dry tools and fluxes, no overheating, and degassing of the melt with argon, nitrogen or chlorine.
+> **Others:** a cold shut is a seam of two cold streams. A hot tear is a crack. A rat tail is a shallow line on the surface.
+> **Remember:** blow holes are larger and usually come from the moisture of the mould. Pin holes come from gas in the metal.
+
+Q. The upper and the lower half of a casting do not match at the parting line. What is the most likely cause?
+* Worn box pins, or core and pattern halves not aligned
+- Metal poured at a temperature that was far too low
+- Moulding sand with too little permeability and much water
+- Riser with a smaller modulus than the thickest section
+> **Defect:** it is called a shift or mismatch. The cope has moved sideways against the drag.
+> **Cure:** repair the pins and bushes of the boxes, check the dowels of the split pattern and clamp the boxes before pouring.
+> **Others:** low temperature gives a misrun or a cold shut. Wet, dense sand gives blow holes. A small riser gives a shrinkage cavity.
+> **Remember:** a shift is a fault of moulding, and it has nothing to do with the metal.
+
+Q. The mould surface breaks up under the heat, and metal runs behind the loose sand layer. The casting then has a rough, flat patch of extra metal. This is a
+* scab
+- misrun
+- shift
+- blow hole
+> **Cause:** silica expands strongly when it is heated. If the sand has too many fines, is rammed too hard or has too little cushion material, the surface layer buckles and comes off.
+> **Related defect:** a rat tail is a milder form. The surface only buckles and leaves a shallow line in the casting.
+> **Cure:** coarser sand with less fines, wood flour in the sand, and softer, more even ramming.
+> **Others:** a misrun is an unfilled part, a shift is a mismatch of the halves, a blow hole is a cavity filled with gas.
+
+Q. Which change helps against misruns in a thin-walled casting?
+* Raise the pouring temperature
+- Lower the pouring temperature
+- Reduce the area of the ingates
+- Ram the sand harder and wetter
+> **Misrun:** the metal freezes before it has filled the whole cavity, so a part of the casting is missing. Thin walls lose heat fastest.
+> **Cure:** more superheat gives a longer time in the liquid state and better fluidity. Larger ingates, quicker pouring and good vents also help.
+> **Others:** colder metal and smaller gates make it worse. Hard, wet sand holds gas back, and its back pressure slows the filling.
+> **Limit:** too high a temperature causes more gas, more shrinkage and sand burnt on the casting.
+
+Q. Which test finds shrinkage cavities deep inside a thick steel casting without cutting it?
+* Radiography
+- Dye penetrant test
+- Magnetic particle test
+- Visual inspection
+> **Radiography:** X-rays or gamma rays pass through the casting. A cavity absorbs less, so more rays reach the film there and it shows as a dark spot.
+> **Dye penetrant:** it shows only cracks that are open to the surface.
+> **Magnetic particles:** they show defects at the surface or just below it, and only in ferromagnetic metals.
+> **Visual inspection:** it finds misruns, shifts and rough patches on the outside only.
+> **Remember:** ultrasonic testing also finds inner defects, but coarse grains of a casting scatter the sound.

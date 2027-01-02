@@ -1,0 +1,422 @@
+## Gas and arc welding
+
+Q. Which of these is a fusion welding process that needs no pressure on the joint?
+* Submerged arc welding
+- Resistance spot welding
+- Forge welding
+- Friction welding
+> **Fusion without pressure:** the edges and the filler melt, mix and freeze together. All arc processes and oxy-acetylene gas welding belong here.
+> **Spot welding:** the metal melts locally, but the electrodes must press the sheets together.
+> **Forge welding:** the parts are heated until they are soft and then joined by hammer blows.
+> **Friction welding:** rubbing makes the faces hot and plastic, and an axial force joins them in the solid state.
+> **Remember:** arc and gas: heat alone. Resistance, forge and friction: heat and pressure.
+
+Q. An oxy-acetylene flame shows three zones: an inner cone, a whitish feather and an outer envelope. Which flame is it?
+* Carburising flame
+- Neutral flame
+- Oxidising flame
+- Cutting flame
+> **Sign:** the feather is acetylene that has not yet burnt. It appears only when there is more acetylene than oxygen.
+> **Effect:** free carbon goes into hot steel and can make the weld hard and brittle. So this flame is not for mild steel.
+> **Use:** hard facing and work in which the surface must not be oxidised.
+> **Others:** the neutral flame has only two zones, a rounded inner cone and the envelope. The oxidising flame has a short, pointed cone and makes a hissing sound.
+> **Remember:** feather = excess acetylene.
+
+Q. In which order does the temperature of the oxy-acetylene flame rise?
+* Carburising, neutral, oxidising
+- Oxidising, neutral, carburising
+- Neutral, carburising, oxidising
+- Carburising, oxidising, neutral
+> **Values:** carburising about 3,000 °C, neutral about 3,200 °C, oxidising about 3,400 to 3,500 °C.
+> **Why:** more oxygen burns the acetylene faster and more completely near the tip of the cone, so more heat is set free in a small space.
+> **Caution:** the hottest flame is not the best flame for steel. The extra oxygen burns iron and carbon and makes the weld brittle and porous.
+> **Use:** neutral for mild steel, stainless steel and cast iron, oxidising for brass.
+
+Q. How is acetylene gas produced for welding?
+* By the action of water on calcium carbide
+- By the action of water on calcium carbonate
+- By burning coke in a limited supply of air
+- By passing an electric current through water
+> **Reaction:** CaC₂ + 2H₂O gives C₂H₂ + Ca(OH)₂. Much heat is set free, so plenty of water is used in the generator.
+> **Waste:** the slaked lime, Ca(OH)₂, stays as a white sludge.
+> **Others:** calcium carbonate is limestone and gives no acetylene with water. Coke with little air gives producer gas (CO and N₂). Electrolysis of water gives hydrogen and oxygen.
+> **Remember:** carbide, and not carbonate. Carbide drums must be kept dry, because even damp air sets acetylene free.
+
+Q. Why does an acetylene cylinder contain a porous mass soaked with acetone?
+* Pure acetylene can explode when it is compressed as a free gas
+- Pure acetylene is too heavy to rise out of an empty cylinder
+- Acetone raises the flame temperature when it burns with the gas
+- Acetone keeps the steel wall of the cylinder from getting rusty
+> **Danger:** free acetylene is unstable. Above about 1 bar gauge pressure it can break up into carbon and hydrogen with an explosion.
+> **Solution:** acetone dissolves many times its own volume of acetylene. The porous filling holds the acetone and leaves no large free space. So the gas can be stored safely at about 15 bar.
+> **Rule in use:** keep the cylinder upright, otherwise acetone flows out with the gas.
+> **Name:** this is why it is sold as dissolved acetylene.
+> **Remember:** oxygen needs no such help. It is stored as a compressed gas at a much higher pressure.
+
+Q. In India, which colours show the oxygen and the acetylene cylinder?
+* Oxygen black, acetylene maroon
+- Oxygen maroon, acetylene black
+- Oxygen blue, acetylene yellow
+- Oxygen green, acetylene white
+> **Rule:** the colour tells the gas at a glance, so that a wrong connection is avoided.
+> **Second safety:** the valve threads are different. Oxygen fittings have right-hand threads, and acetylene fittings have left-hand threads. So the regulators cannot be exchanged.
+> **Hoses:** the oxygen hose is usually black or blue, the acetylene hose is red.
+> **Caution:** never use oil or grease on oxygen fittings, because they can catch fire in pure oxygen.
+> **Remember:** acetylene: maroon and left-hand thread.
+
+Q. An oxygen cylinder holds 40 litres at 150 bar. The torch uses 600 litres of free oxygen (at 1 bar) per hour. How long does the full cylinder last at constant temperature?
+* 10 hours
+- 15 hours
+- 4 hours
+- 6 hours
+> **Given:** V = 40 litres, p = 150 bar, use = 600 litres per hour at 1 bar.
+> **Rule:** at constant temperature pV stays the same (Boyle's law), so free volume = p × V ÷ 1 bar.
+> **Step 1:** free oxygen = 150 × 40 = 6,000 litres.
+> **Step 2:** time = 6,000 ÷ 600 = **10 hours**.
+> **Remember:** the pressure gauge of an oxygen cylinder shows how much gas is left. At 75 bar half of it has been used. This is not true for acetylene, which is dissolved in acetone.
+= 150 * 40 / 1 / 600 == 10
+
+Q. Which statement about the leftward (forehand) technique of gas welding is right?
+* It suits thin plates, and the flame points away from the finished weld
+- It suits thick plates, and the flame points at the finished weld
+- It suits thin plates, and the filler rod follows behind the torch
+- It suits thick plates, and no filler rod is needed in the joint
+> **Leftward:** the welder starts at the right end and moves to the left. The filler rod goes ahead of the torch, and the flame preheats the plate that is not yet welded.
+> **Limit:** it is used up to about 5 mm thickness. For thicker plates wide V edges would be needed, and it becomes slow.
+> **Rightward (backhand):** the torch moves ahead and the rod follows. The flame points at the finished weld, which cools slowly. It is quicker and uses less gas on thick plates.
+> **Remember:** leftward: thin. Rightward: thick.
+
+Q. Why can mild steel be cut easily with an oxy-acetylene cutting torch?
+* Iron burns in pure oxygen, and its oxide melts below the melting point of steel
+- Iron melts in the flame, and its oxide has a far higher melting point than steel
+- Oxygen cools the steel quickly, so that it becomes brittle and breaks along a line
+- Acetylene forms iron carbide, which turns into a gas and is blown out of the cut
+> **Step 1:** the preheating flame brings the steel to red heat, about 870 to 900 °C.
+> **Step 2:** a jet of pure oxygen burns the iron. This gives much heat, so the cut goes on by itself.
+> **Step 3:** the liquid oxide slag is blown out of the kerf before the metal beside it melts.
+> **Bad for gas cutting:** stainless steel and aluminium form oxides with a very high melting point, and cast iron melts before it burns.
+> **Remember:** gas cutting is mainly a chemical process. It burns the iron and does not just melt it.
+
+Q. What is an electric welding arc?
+* A flow of current through a gap filled with ionised gas
+- A flow of current through a solid contact of high resistance
+- A flow of hot gas from the burning of the electrode coating
+- A flow of light from the electrode without any electric current
+> **How it starts:** the electrode touches the work for a moment and is drawn back a few millimetres. Electrons leave the hot cathode, hit gas atoms and split them into ions and electrons.
+> **Result:** the gap becomes a plasma that conducts current. It gives heat of several thousand degrees and strong light.
+> **Others:** heat from a solid contact is resistance welding. The coating only protects the arc and keeps it stable.
+> **Remember:** electrons move from the cathode (−) to the anode (+). With DC the anode becomes hotter.
+
+Q. Compared with a DC set, an AC welding transformer
+* costs less, needs little care and causes little arc blow
+- costs more, but allows a free choice of the polarity
+- costs less, and works best with bare wire electrodes
+- costs more, but is much better for very thin sheets
+> **Transformer:** it has no moving parts, so it is cheap, quiet and efficient. The field changes its direction all the time, so arc blow is small.
+> **Limits of AC:** the current passes through zero many times a second. The electrode coating must keep the arc stable, so bare wire burns badly with AC.
+> **DC:** polarity can be chosen, the arc is steady, and thin sheets and all electrodes can be welded. But a generator or rectifier costs more.
+> **Remember:** polarity has a meaning only with DC.
+
+Q. Why is AC normally used for TIG welding of aluminium?
+* One half cycle breaks the oxide film, the other gives penetration and cools the tungsten
+- One half cycle melts the tungsten, the other carries it as a filler into the weld pool
+- Aluminium does not conduct direct current because it is always covered with an oxide film
+- Argon turns into ions only with alternating current and stays an insulator with direct current
+> **Problem:** aluminium oxide melts at about 2,050 °C, but the metal melts at 660 °C. The film floats on the pool and stops a sound weld.
+> **Electrode positive:** the arc breaks up and removes the film (cleaning action), but the tungsten gets too hot.
+> **Electrode negative:** the work gets more heat and the electrode cools, but no cleaning takes place.
+> **AC:** it joins the two effects in turn.
+> **Remember:** the tungsten is not a filler. For steel and stainless steel TIG uses DC with the electrode negative.
+
+Q. Which connection is normally used in MIG/MAG welding with a solid wire?
+* DC with the electrode positive
+- DC with the electrode negative
+- AC from a transformer
+- AC with a high frequency unit
+> **Why:** with the wire positive the arc is steady, the drops pass smoothly, there is little spatter and the penetration is good.
+> **Electrode negative:** the drops become large and irregular and the arc is unstable, so it is rarely used with solid wire.
+> **AC:** the arc would go out at each zero of the current, because a bare wire has no coating to keep it alive.
+> **Name:** this connection is also called reverse polarity (DCRP or DCEP).
+> **Remember:** TIG on steel: electrode negative. MIG: electrode positive.
+
+Q. What does a duty cycle of 60%, based on a period of 10 minutes, mean for a welding machine?
+* It can give its rated current for 6 minutes out of every 10
+- It can give 60% of its rated current for the full 10 minutes
+- It turns 60% of the electric power into heat in the arc
+- It must be switched off for 6 minutes out of every 10
+> **Definition:** duty cycle = arc time ÷ total time of the test period × 100.
+> **Reason:** the windings become hot while the arc burns. In the remaining 4 minutes they cool down.
+> **More current:** the heat grows with the square of the current, so a higher current allows only a shorter arc time.
+> **Others:** power into heat is the efficiency of the machine, and not its duty cycle.
+> **Remember:** manual welding needs a low duty cycle because the electrode is changed often. Automatic welding needs nearly 100%.
+
+Q. A welding set is rated at 300 A with a duty cycle of 60%. Which current can it give without a break (100% duty cycle)?
+* 232 A
+- 180 A
+- 387 A
+- 300 A
+> **Given:** I₁ = 300 A, D₁ = 60%, D₂ = 100%.
+> **Rule:** the heating of the windings must stay the same, so I² × D is constant: $I_2 = I_1 \sqrt{\frac{D_1}{D_2}}$
+> **Step 1:** D₁ ÷ D₂ = 0.6, and √0.6 = 0.775.
+> **Step 2:** I₂ = 300 × 0.775 = **232 A**.
+> **Typical mistakes:** 180 A multiplies by 0.6 without the square root. 387 A divides by it, which would overheat the machine.
+> **Remember:** longer arc time means less current.
+= near(300 * sqrt(0.6), 232)
+
+Q. Why is the open circuit voltage of a manual arc welding set higher than the voltage while the arc burns?
+* A higher voltage is needed to start the arc than to keep it burning
+- A higher voltage is needed to keep the arc burning than to start it
+- The cables lose no voltage as long as the welding current is flowing
+- The electrode coating acts as a second source and lowers the voltage
+> **Starting:** the cold air gap does not conduct. A voltage of about 50 to 100 V helps to ionise it.
+> **Burning:** the hot ionised gas conducts well, so about 20 to 35 V is enough.
+> **Limit:** for the safety of the welder the open circuit voltage is not made higher than needed.
+> **Others:** a cable does lose voltage while current flows, and the coating is no source of electricity.
+> **Remember:** open circuit voltage is measured when the set is on but no welding is done.
+
+Q. Which power source suits manual arc welding, in which the length of the arc changes with the hand of the welder?
+* Drooping (constant current) characteristic
+- Flat (constant voltage) characteristic
+- Rising voltage characteristic
+- Constant resistance characteristic
+> **Drooping curve:** the voltage falls steeply when the current grows. So a change of arc length changes the voltage, but the current stays nearly the same.
+> **Result:** the heat and the melting rate remain even, although the hand is never quite steady. The short circuit current is also limited.
+> **Flat curve:** it is used for MIG welding. The wire feed is constant there, and a shorter arc gives a large rise of current. This melts the wire faster and corrects the arc length by itself.
+> **Remember:** stick and TIG: drooping. MIG: flat.
+
+Q. A power source has a straight-line characteristic with 80 V on open circuit and 800 A on short circuit. What current flows when the arc voltage is 30 V?
+* 500 A
+- 300 A
+- 375 A
+- 400 A
+> **Given:** V₀ = 80 V, Is = 800 A, V = 30 V.
+> **Formula:** straight line: $V = V_0 - \frac{V_0}{I_s} I$, so $I = I_s (1 - \frac{V}{V_0})$
+> **Step 1:** V ÷ V₀ = 30 ÷ 80 = 0.375.
+> **Step 2:** I = 800 × (1 − 0.375) = 800 × 0.625 = **500 A**.
+> **Check:** 80 − 0.1 × 500 = 30 V.
+> **Typical mistake:** 300 A is 800 × 0.375. It forgets that the current is zero, and not full, at the open circuit voltage.
+= 800 * (1 - 30 / 80) == 500
+
+Q. A welding source has the straight-line characteristic from 80 V (open circuit) to 600 A (short circuit). What is the largest arc power it can give?
+* 12 kW
+- 48 kW
+- 24 kW
+- 6 kW
+> **Given:** V₀ = 80 V, Is = 600 A.
+> **Rule:** P = V × I with V = V₀(1 − I/Is). The derivative is zero at I = Is/2, and there V = V₀/2.
+> **Step 1:** V = 80 ÷ 2 = 40 V and I = 600 ÷ 2 = 300 A.
+> **Step 2:** P = 40 × 300 = 12,000 W = **12 kW**.
+> **Short form:** $P_{max} = \frac{V_0 I_s}{4}$
+> **Typical mistake:** 48 kW multiplies open circuit voltage and short circuit current, but these two never occur together.
+= 80 * 600 / 4 / 1000 == 12
+
+Q. The arc voltage is V = 20 + 4L (L in mm) and the source gives V = 80 − 0.1 I (I in A). Which current flows with an arc length of 5 mm?
+* 400 A
+- 600 A
+- 200 A
+- 800 A
+> **Given:** arc: V = 20 + 4L, source: V = 80 − 0.1 I, L = 5 mm.
+> **Rule:** in a steady arc the voltage of the source and the voltage of the arc are equal.
+> **Step 1:** arc voltage = 20 + 4 × 5 = 40 V.
+> **Step 2:** 40 = 80 − 0.1 I, so 0.1 I = 40.
+> **Step 3:** I = 40 ÷ 0.1 = **400 A**.
+> **Typical mistakes:** 600 A leaves out the term 4L. 800 A is the short circuit current.
+> **Remember:** a longer arc needs more voltage, so with this source the current becomes smaller.
+= near((80 - (20 + 4 * 5)) / 0.1, 400)
+
+Q. An arc works at 25 V and 200 A. The heat input calculated from the full arc power must be 1,000 J/mm. What welding speed is needed?
+* 300 mm/min
+- 5 mm/min
+- 200 mm/min
+- 600 mm/min
+> **Given:** V = 25 V, I = 200 A, heat input H = 1,000 J/mm.
+> **Formula:** $H = \frac{V I}{v}$, so $v = \frac{V I}{H}$
+> **Step 1:** arc power = 25 × 200 = 5,000 W = 5,000 J/s.
+> **Step 2:** v = 5,000 ÷ 1,000 = 5 mm/s.
+> **Step 3:** 5 × 60 = **300 mm/min**.
+> **Typical mistake:** 5 is the speed in mm per second and not per minute.
+> **Remember:** a higher speed gives less heat to each millimetre, so the heat affected zone becomes narrower.
+= 25 * 200 / 1000 * 60 == 300
+
+Q. An arc of 5 kW works with a heat transfer efficiency of 80%. The weld has a cross-section of 20 mm² and a speed of 5 mm/s. Melting 1 mm³ needs 10 J. What is the melting efficiency?
+* 25%
+- 20%
+- 80%
+- 40%
+> **Given:** P = 5,000 W, heat transfer efficiency = 0.8, area = 20 mm², speed = 5 mm/s, energy = 10 J/mm³.
+> **Rule:** melting efficiency = heat really used for melting ÷ heat that reaches the work.
+> **Step 1:** melted volume = 20 × 5 = 100 mm³/s, which needs 100 × 10 = 1,000 W.
+> **Step 2:** heat that reaches the work = 0.8 × 5,000 = 4,000 W.
+> **Step 3:** melting efficiency = 1,000 ÷ 4,000 = 0.25 = **25%**.
+> **Typical mistake:** 20% divides by the full arc power. That is the product of both efficiencies.
+= 20 * 5 * 10 / (0.8 * 5000) == 0.25
+
+Q. An arc at 25 V and 300 A has a heat transfer efficiency of 0.8 and a melting efficiency of 0.4. Melting needs 10 J/mm³, and the weld area is 30 mm². What is the welding speed?
+* 8 mm/s
+- 20 mm/s
+- 25 mm/s
+- 10 mm/s
+> **Given:** V = 25 V, I = 300 A, efficiencies 0.8 and 0.4, u = 10 J/mm³, A = 30 mm².
+> **Formula:** useful heat = η₁ η₂ V I = u × A × v.
+> **Step 1:** arc power = 25 × 300 = 7,500 W.
+> **Step 2:** heat for melting = 0.8 × 0.4 × 7,500 = 2,400 W.
+> **Step 3:** v = 2,400 ÷ (10 × 30) = **8 mm/s**.
+> **Typical mistakes:** 20 mm/s leaves out the melting efficiency, and 25 mm/s leaves out both efficiencies.
+> **Remember:** the heat that does not melt metal flows into the plates and widens the heat affected zone.
+= near(0.8 * 0.4 * 25 * 300 / (10 * 30), 8)
+
+Q. In MIG welding a wire of 1.2 mm diameter is fed at 6 m/min, and the torch moves at 0.3 m/min. What is the area of the deposited bead, without spatter loss?
+* 22.6 mm²
+- 90.5 mm²
+- 11.3 mm²
+- 24.0 mm²
+> **Given:** d = 1.2 mm, wire feed = 6 m/min, welding speed = 0.3 m/min.
+> **Rule:** the volume stays the same: wire area × wire feed = bead area × welding speed.
+> **Step 1:** wire area = π/4 × 1.2² = 1.131 mm².
+> **Step 2:** ratio of speeds = 6 ÷ 0.3 = 20.
+> **Step 3:** bead area = 1.131 × 20 = **22.6 mm²**.
+> **Typical mistakes:** 24.0 takes 1.2 as the area. 90.5 forgets to divide by 4 in the area of a circle.
+> **Remember:** more wire feed, which in MIG also means more current, or a slower torch gives a bigger bead.
+= near(pi / 4 * 1.2 ** 2 * 6 / 0.3, 22.6)
+
+Q. The arc takes 250 A at 24 V. The welding set has an efficiency of 60%. How much electric energy does it draw from the mains in 30 minutes of arc time?
+* 5 kWh
+- 3 kWh
+- 10 kWh
+- 1.8 kWh
+> **Given:** I = 250 A, V = 24 V, efficiency = 0.6, time = 0.5 h.
+> **Step 1:** arc power = 250 × 24 = 6,000 W = 6 kW.
+> **Step 2:** input power = 6 ÷ 0.6 = 10 kW.
+> **Step 3:** energy = 10 × 0.5 = **5 kWh**.
+> **Typical mistakes:** 3 kWh forgets the losses of the set. 1.8 kWh multiplies by the efficiency instead of dividing. 10 is the power in kW.
+> **Remember:** input is always larger than output, so divide by the efficiency.
+= near(250 * 24 / 0.6 * 0.5 / 1000, 5)
+
+Q. Which of these is NOT a function of the coating of a stick electrode?
+* It carries most of the welding current to the arc
+- It forms a gas shield that keeps the air away
+- It forms a slag that lets the weld cool slowly
+- It adds alloying elements to the weld metal
+> **Current:** it flows through the metal core wire. The coating is an insulator when it is cold.
+> **Gas shield:** cellulose and carbonates in the coating burn or break down and give gases that keep oxygen and nitrogen away.
+> **Slag:** it covers the hot bead, takes up impurities and slows down the cooling.
+> **Alloying:** ferro-manganese, ferro-silicon and others clean the metal and replace lost elements.
+> **More work:** easily ionised materials, such as potassium compounds, keep the arc stable, which is most important with AC.
+
+Q. In the AWS electrode number E7018, what does 70 mean?
+* Smallest tensile strength of the weld metal, 70,000 psi
+- Smallest yield strength of the weld metal, 70 MPa
+- Highest welding current that is allowed, 70 A
+- Share of iron powder in the electrode coating, 70%
+> **E:** electrode for arc welding.
+> **70:** the tensile strength of the deposited metal is at least 70,000 psi (70 ksi), which is about 480 MPa.
+> **1:** it can be used in all positions (2 would mean only flat and horizontal fillet).
+> **8 (read together with the 1):** type of coating and current, here a low-hydrogen coating with iron powder, for AC or DC with the electrode positive.
+> **Remember:** in E6013 the smallest strength is 60,000 psi. The number of amperes is never part of the code.
+
+Q. Which electrode coating is chosen for steels that crack easily because of hydrogen?
+* Basic (low-hydrogen) coating
+- Cellulosic coating
+- Rutile coating
+- Acid coating
+> **Basic coating:** it contains calcium carbonate and fluorspar and hardly any water or organic matter. So very little hydrogen gets into the weld.
+> **Care:** these electrodes must be dried in an oven before use, because the coating takes up moisture from the air.
+> **Cellulosic:** it makes much gas and a deep, strong arc, but it brings the most hydrogen.
+> **Rutile:** it contains titanium dioxide, gives an easy arc and a smooth bead and is used for general work.
+> **Remember:** thick, high-strength or high-carbon steel: low-hydrogen electrodes.
+
+Q. What happens when the arc in manual welding is kept too long?
+* More spatter, poor shielding and shallow penetration
+- Less spatter, good shielding and deep penetration
+- The electrode sticks to the work and the arc goes out
+- The bead becomes very narrow with a high crown
+> **Why:** a long arc spreads its heat over a wide area and wanders. The drops have a long way through the air, take up oxygen and nitrogen and fly to the side.
+> **Signs:** a flat, wide, uneven bead, and pores in the weld.
+> **Too short an arc:** the electrode can freeze to the work, and the bead becomes narrow and high.
+> **Rule of thumb:** the arc length is about equal to the diameter of the core wire.
+> **Remember:** a longer arc raises the voltage and lowers the current a little.
+
+Q. What causes arc blow in direct current welding?
+* An uneven magnetic field around the arc
+- A strong gas stream from the electrode coating
+- A wrong voltage between the two mains phases
+- A weak spot in the core wire of the electrode
+> **Cause:** the current in the electrode, the arc and the plate makes a magnetic field. Near the end of a plate or near the earth clamp the field lines are crowded on one side, and they push the arc away.
+> **Effect:** the arc burns sideways, with spatter and poor fusion.
+> **Remedies:** use AC, a shorter arc or a lower current, move the earth clamp, or wrap the cable around the work.
+> **Why AC helps:** the field changes its direction many times a second, and eddy currents in the plate weaken it.
+
+Q. Why are small amounts of thorium or cerium oxide added to tungsten electrodes for TIG welding?
+* To let electrons leave the electrode more easily
+- To let the electrode melt and fill the joint
+- To let the electrode work without shielding gas
+- To let the electrode be drawn with a flux core
+> **Effect:** the oxide lowers the work function of the tungsten, so electrons are set free at a lower temperature.
+> **Result:** the arc starts easily and burns steadily. The tip stays cooler, lasts longer and carries more current.
+> **Gas is still needed:** hot tungsten burns quickly in air, so argon or helium must protect it.
+> **Filler:** when filler is needed, a separate rod is put into the pool, because the tungsten must not melt.
+> **Remember:** tungsten is used because it has the highest melting point of all metals, about 3,400 °C.
+
+Q. In submerged arc welding the operator needs no dark face shield. Why?
+* The arc burns hidden under a layer of loose flux
+- The arc burns at a very low current of a few amperes
+- The arc burns in a closed chamber without any air
+- The arc burns only inside the hollow electrode wire
+> **Process:** a bare wire is fed into the joint under a heap of granular flux. The flux covers arc and pool, so there is no glare, no spatter and hardly any fumes.
+> **Heat:** the flux also keeps the heat in. So high currents, several hundred to more than a thousand amperes, give deep penetration and a high deposition rate.
+> **Use:** long straight seams of ships, pressure vessels and large pipes. The flux that did not melt is collected and used again.
+> **Others:** an arc inside a hollow wire does not exist. A tubular wire filled with flux is used in flux cored welding.
+
+Q. What gives the heat in electroslag welding once the process has become steady?
+* The resistance of the molten slag to the current
+- An open arc between the wire and the plate edges
+- The burning of the slag with a stream of oxygen
+- The friction between the slag and the copper shoes
+> **Start:** an arc melts the flux. Then the liquid slag puts the arc out and carries the current itself. Its electric resistance keeps it at about 1,700 °C or more.
+> **Joint:** the plates stand upright with a gap between them. The pool rises and is held by water-cooled copper shoes.
+> **Use:** very thick plates in one pass, in the vertical position, without special edge preparation.
+> **Drawback:** slow heating and cooling give coarse grains and a wide heat affected zone.
+> **Remember:** electroslag works with slag resistance, and electrogas welding works with a true arc.
+
+Q. What is special about plasma arc welding compared with TIG welding?
+* The arc is forced through a narrow nozzle and becomes thin and very hot
+- The arc is spread by a wide gas cup and becomes short and much cooler
+- The arc burns between two wires and melts them as filler for the joint
+- The arc burns under a flux, and the plate itself carries no current at all
+> **Principle:** the tungsten electrode sits inside a water-cooled copper nozzle. The narrow hole squeezes the arc, so its energy density and gas speed rise greatly.
+> **Keyhole:** the jet can pass right through the plate, and the liquid metal closes behind it. So deep, narrow welds are made in one pass.
+> **Two kinds:** with a transferred arc the work is part of the circuit. With a non-transferred arc the current flows between electrode and nozzle, which is used for spraying and for materials that do not conduct.
+> **Remember:** two gas streams are used, one for the plasma and one for shielding.
+
+Q. Flux cored arc welding uses as its electrode
+* a continuous tubular wire filled with flux
+- a short solid stick coated with flux
+- a continuous solid wire without any flux
+- a pointed tungsten rod with flux paste
+> **Wire:** the flux is inside the tube, so the wire can be bent and fed from a coil. A coated stick cannot be fed like this, because its coating would break.
+> **Self-shielded type:** the flux alone gives the gas and the slag. So it works well outdoors, where wind would blow a gas shield away.
+> **Gas-shielded type:** CO₂ or a mixture of argon and CO₂ protects the arc as well.
+> **Others:** the coated stick belongs to manual arc welding, the solid wire to MIG/MAG or submerged arc, and tungsten to TIG.
+> **Remember:** slag has to be chipped off after welding, unlike in MIG.
+
+Q. Carbon dioxide is a cheap shielding gas for MAG welding of mild steel. Why is it not used for aluminium?
+* It breaks up in the arc and its oxygen attacks the aluminium
+- It is lighter than air and leaves the weld pool at once
+- It turns into a liquid in the arc and floods the joint
+- It conducts no current, so that no arc can burn in it
+> **In the arc:** CO₂ breaks up into CO and oxygen. So the gas is active and not inert.
+> **Steel:** the wire contains silicon and manganese, which bind the oxygen. The weld stays sound.
+> **Aluminium:** it has a very strong liking for oxygen, and a thick oxide film would form at once. So pure argon or helium is used.
+> **Density:** CO₂ and argon are both heavier than air and cover the pool well in the flat position.
+> **Names:** MIG uses an inert gas, MAG an active gas.
+
+Q. Two thick plates can be joined with a single V or a double V groove. What is the advantage of the double V?
+* Less weld metal and less angular distortion
+- Less edge preparation and work from one side only
+- More weld metal and a wider heat affected zone
+- No need for a root gap or for cleaning the root
+> **Weld metal:** for the same groove angle two small V grooves have about half the area of one deep V. So time, filler and heat are saved.
+> **Distortion:** the runs are laid in turn on the two sides. The shrinkage of one side balances that of the other, so the plates stay flat.
+> **Drawback:** the plates must be reached from both sides or turned over, and the edges need more preparation.
+> **Use by thickness:** square edges for thin plates, single V for medium plates, double V or U for thick plates.
+> **Remember:** the single V pulls the plates up towards its wide side.

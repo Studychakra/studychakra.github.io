@@ -1,0 +1,410 @@
+## Casting: patterns, sand and moulds
+
+Q. What is the main drawback of wood as a pattern material?
+* It absorbs moisture, then warps and changes its size
+- It is too heavy to be lifted out of the mould
+- It cannot be cut or joined with simple workshop tools
+- It reacts with the silica grains of the moulding sand
+> **Why:** wood takes up moisture from the damp moulding sand. It swells, warps and loses its true size, so the later castings become wrong.
+> **Also weak in:** wear. The sand slowly rubs off its surface, so a wooden pattern lasts only for a small number of moulds.
+> **Its good points:** it is light, cheap, easy to shape and easy to join. So the other three statements are opposite to the facts.
+> **In practice:** the wood is well seasoned and painted with shellac to keep the water out. For large numbers a metal pattern is used.
+
+Q. Which material is used for a pattern that stays in the sand and turns into gas when the metal is poured?
+* Expanded polystyrene
+- Plaster of Paris
+- Epoxy resin with glass fibre
+- Seasoned mahogany
+> **Process:** this is the full mould or lost foam process. The foam pattern is not taken out. The hot metal burns and vaporises it and fills its place.
+> **Gain:** no draft, no parting line, no loose pieces and often no cores are needed, because nothing has to be withdrawn.
+> **Others:** plaster, epoxy and mahogany patterns are all pulled out of the mould before pouring and used again.
+> **Remember:** foam vaporises, wax is melted out before pouring, wood and metal are withdrawn.
+
+Q. Which pattern has its two halves fixed on the opposite sides of one metal or wooden plate?
+* Match plate pattern
+- Loose piece pattern
+- Follow board pattern
+- Skeleton pattern
+> **How it works:** one side of the plate forms the cope half of the cavity and the other side forms the drag half. The runner and gates are often fixed on the same plate.
+> **Use:** small castings in large numbers by machine moulding, because both halves are made quickly and they match well.
+> **Others:** a loose piece pattern has parts that are taken out separately. A follow board only supports a weak pattern. A skeleton pattern is a frame of ribs.
+> **Remember:** match plate = one plate, two sides, quick moulding.
+
+Q. The rough frame of ribs, filled with sand and levelled with a strickle, is used for a few very large castings. It is called a
+* skeleton pattern
+- segmental pattern
+- gated pattern
+- cope and drag pattern
+> **Idea:** for a big casting such as a large pipe or a turbine casing a full wooden pattern would cost too much wood. So only ribs are made.
+> **Working:** the spaces between the ribs are filled with sand or clay, and the extra is removed with a strickle board to get the outline.
+> **Others:** a segmental pattern is a part of a ring that is turned around a centre. A gated pattern joins several small patterns to one runner. A cope and drag pattern has two halves on two separate plates.
+> **Remember:** skeleton = few and very large castings, little wood.
+
+Q. A large bell-shaped casting, symmetrical about its axis, is to be made only once. Which pattern is the cheapest choice?
+* Sweep pattern
+- Match plate pattern
+- Gated pattern
+- Split pattern
+> **Sweep:** it is only a flat board with the profile of the casting. It turns around a vertical spindle and cuts the shape of the mould in the sand.
+> **Why cheap:** no full three-dimensional pattern is needed, so there is a great saving in wood and labour for a large symmetrical job.
+> **Others:** match plate and gated patterns pay only for many small castings. A split pattern of that size would be a full solid shape and would cost much more.
+> **Example:** bells, large kettles, wheels and rims made in green sand or loam.
+
+Q. A casting has a boss on its side, above the parting line level, so a one-piece pattern cannot be withdrawn. Which pattern solves this?
+* Loose piece pattern
+- Sweep pattern
+- Gated pattern
+- Follow board pattern
+> **Problem:** the projecting boss would tear the sand when the pattern is lifted. Such a shape is called an undercut.
+> **Solution:** the boss is a separate piece held by a pin or a dovetail. The main pattern is drawn out first. The loose piece stays in the sand and is then taken out sideways through the empty space.
+> **Others:** a sweep makes round shapes, a gated pattern makes several castings in one box, a follow board supports thin patterns.
+> **Drawback:** moulding becomes slower and the loose piece can shift.
+
+Q. A cast iron part must be 500 mm long after cooling. The shrinkage allowance is 10 mm per metre. What should be the length of the pattern?
+* 505 mm
+- 510 mm
+- 495 mm
+- 500.5 mm
+> **Given:** length of the casting = 500 mm, allowance = 10 mm per metre = 10 ÷ 1,000 = 0.01.
+> **Rule:** the metal becomes shorter on cooling, so the pattern is made longer: pattern length = casting length × (1 + allowance).
+> **Step 1:** extra length = 500 × 0.01 = 5 mm.
+> **Step 2:** pattern length = 500 + 5 = **505 mm**.
+> **Typical mistake:** 510 mm adds the allowance of a full metre to half a metre, and 495 mm subtracts it.
+= 500 * (1 + 10 / 1000) == 505
+
+Q. A wooden master pattern is used to cast an aluminium pattern, which then makes cast iron parts 200 mm long. Allowances are 13 mm/m for aluminium and 10 mm/m for cast iron. How long is the master pattern?
+* 204.6 mm
+- 202.0 mm
+- 202.6 mm
+- 223.0 mm
+> **Rule:** the metal shrinks twice, first when the aluminium pattern is cast and then when the iron part is cast. So the master pattern needs a double shrinkage allowance.
+> **Step 1:** aluminium pattern = 200 × (1 + 0.010) = 202.0 mm.
+> **Step 2:** wooden master = 202.0 × (1 + 0.013) = **204.6 mm**.
+> **Short way:** add the allowances: 13 + 10 = 23 mm/m, and 200 × 0.023 = 4.6 mm.
+> **Typical mistake:** 202.0 mm has only the iron allowance and 202.6 mm only the aluminium allowance.
+= near(200 * 1.010 * 1.013, 204.6) and abs(200 * 1.010 * 1.013 - 204.6) < 0.1
+
+Q. The finished length of a casting is 300 mm. Both ends need 3 mm for machining, and the shrinkage allowance is 1%. What is the pattern length?
+* 309.06 mm
+- 306.00 mm
+- 303.00 mm
+- 306.03 mm
+> **Given:** finished length = 300 mm, machining allowance = 3 mm on each end, shrinkage = 1% = 0.01.
+> **Step 1:** rough casting = 300 + 2 × 3 = 306 mm.
+> **Step 2:** pattern = 306 × (1 + 0.01) = 306 + 3.06 = **309.06 mm**.
+> **Order:** first add the machining allowance, then the shrinkage, because the whole rough casting shrinks, with its extra metal.
+> **Typical mistake:** 306.03 mm adds the 3 mm on one end only.
+= near((300 + 2 * 3) * 1.01, 309.06) and abs((300 + 2 * 3) * 1.01 - 309.06) < 0.001
+
+Q. A pattern is 120 mm high and has a draft of 1° on its vertical faces. How much wider is it at the parting line than at its other end, counting both sides? (tan 1° = 0.01746)
+* 4.2 mm
+- 2.1 mm
+- 1.2 mm
+- 8.4 mm
+> **Given:** height h = 120 mm, draft angle = 1° on each side.
+> **Formula:** taper on one side = h × tan(draft angle).
+> **Step 1:** one side = 120 × 0.01746 = 2.095 mm.
+> **Step 2:** both sides = 2 × 2.095 = **4.2 mm**.
+> **Remember:** the pattern is widest at the parting surface, so that it comes free of the sand as soon as it is lifted. 2.1 mm is the taper of one side only.
+= near(2 * 120 * tan(rad(1)), 4.2)
+
+Q. Why do the inner faces of a pattern (holes and pockets) get more draft than its outer faces?
+* The metal or sand inside a pocket is gripped and tears more easily on withdrawal
+- The inner faces are always machined after casting and the outer faces are not
+- The inner faces cool faster than the outer faces after the metal has been poured
+- The inner faces receive less facing sand and so need a greater shrinkage allowance
+> **Reason:** sand that stands inside a hole of the pattern is a thin body held only at its bottom. When the pattern is lifted, rubbing on all sides can break it off. More taper frees it at once.
+> **Outer faces:** there the sand is supported by the large mass in the moulding box, so a small draft is enough.
+> **Others:** machining, cooling and facing sand have nothing to do with pulling out the pattern.
+> **Remember:** draft is only for easy withdrawal. It grows when the face is inner, deep or moulded by hand.
+
+Q. The legs of a U-shaped casting tend to open outwards while cooling. The pattern is therefore made with its legs bent slightly inwards. This is the
+* distortion allowance
+- draft allowance
+- shaking allowance
+- machining allowance
+> **Cause:** different parts of the casting cool and contract at different rates, or the mould holds one part back. So U, V, T and L shapes and long thin plates lose their form.
+> **Cure:** the pattern is given an equal distortion in the opposite direction. After cooling the casting comes out straight. It is also called camber allowance.
+> **Others:** draft helps to lift the pattern, shaking corrects the cavity that grows by rapping, machining gives extra metal to be cut off.
+> **Remember:** a simple thick block needs no distortion allowance.
+
+Q. The shrinkage allowance on a pattern makes up for which part of the total contraction of the metal?
+* Contraction of the solid metal down to room temperature
+- Contraction of the liquid metal before freezing begins
+- Contraction while the metal changes from liquid to solid
+- Contraction of the sand of the mould during its drying
+> **Three stages:** liquid shrinkage, solidification shrinkage and solid shrinkage.
+> **Riser:** the first two happen while liquid metal is still there, so the riser feeds them.
+> **Pattern:** after freezing no liquid can flow in, and the whole casting gets smaller. Only a larger pattern can correct this solid contraction.
+> **Remember:** volume loss of the liquid: riser. Change of size of the solid: pattern allowance.
+
+Q. Which of these metals needs the largest shrinkage allowance on the pattern?
+* Cast steel
+- Grey cast iron
+- Brass
+- Aluminium alloy
+> **Values:** cast steel about 20 mm per metre, brass and aluminium alloys roughly 13 to 16 mm per metre, grey cast iron about 10 mm per metre.
+> **Why grey iron is lowest:** graphite separates during freezing and takes up more space, so it cancels a part of the contraction.
+> **Why steel is high:** it freezes at a high temperature, so it cools through a long range in the solid state, and no graphite forms.
+> **Remember:** the order is steel, then brass and aluminium, then grey cast iron. Patternmakers therefore keep a different shrink rule for each metal.
+
+Q. What does a core print on a pattern do?
+* It forms a seat in the mould in which the core rests
+- It forms the hollow part of the casting by itself
+- It marks the place where the riser has to be cut
+- It gives extra metal that is later cut off by machining
+> **Meaning:** a core print is an extra projection on the pattern. It leaves a recess in the sand, and the end of the core is placed in this recess.
+> **Work:** it fixes the position of the core and carries its weight, and it also takes the upward push of the liquid metal.
+> **Others:** the hollow itself is formed by the core, not by the print. Extra metal for cutting is the machining allowance.
+> **Remember:** the core print is on the pattern, but it does not appear on the casting, because the core fills that space.
+
+Q. Which constituent gives moulding sand its ability to stand the heat of the molten metal?
+* Silica (SiO₂)
+- Clay
+- Water
+- Coal dust
+> **Silica:** it makes up most of the sand, about 80 to 90%. Its melting point is about 1,700 °C, so the grains do not fuse when iron or steel is poured.
+> **Clay:** it is the binder. Together with water it gives strength and plasticity.
+> **Water:** it activates the clay and turns into steam at pouring, so it adds nothing to heat resistance.
+> **Coal dust:** it is an additive that burns to give a better casting surface.
+> **Remember:** silica for refractoriness, clay for bond, water for activating the clay.
+
+Q. Why is powdered coal (sea coal) added to green sand for iron castings?
+* It forms a gas film that keeps the iron from sticking to the sand grains
+- It raises the melting point of the silica grains next to the metal
+- It acts as the main binder, so that no clay is needed in the mixture
+- It absorbs the moisture of the sand, so that no steam can be formed
+> **Action:** the hot iron burns the coal dust and a thin layer of reducing gas and carbon forms between the metal and the sand.
+> **Result:** the iron does not wet or penetrate the sand, so the surface is clean and sand does not burn on.
+> **Others:** the melting point of silica does not change. The binder is clay. Coal dust does not remove the water.
+> **Limit:** too much coal dust gives too much gas and can itself cause blow holes.
+
+Q. A mould does not yield when the casting contracts after freezing. Which sand property is missing, and what is the result?
+* Collapsibility; the casting may crack (hot tear)
+- Flowability; the casting may become oversize
+- Adhesiveness; the casting may get a cold shut
+- Permeability; the casting may get a shifted half
+> **Collapsibility:** it is the ability of the sand to break down after the metal has become solid. Then the casting is free to contract.
+> **If it is poor:** the hard mould or core holds the hot, weak metal back. Tensile stress arises and a hot tear opens.
+> **Others:** flowability is the ease with which sand fills all corners under ramming. Adhesiveness makes sand stick to the box. Permeability lets gas pass out. A shifted half comes from wrong box pins.
+> **Remember:** it is most needed in cores, because the casting shrinks tightly around them. Wood flour in the sand burns out and improves it.
+
+Q. Which property of moulding sand makes it cling to the walls of the moulding box, so that the sand does not fall out when the box is lifted?
+* Adhesiveness
+- Cohesiveness
+- Flowability
+- Permeability
+> **Adhesiveness:** sand particles stick to another body, such as the wall of the box. So the cope can be lifted and turned with its sand.
+> **Cohesiveness:** sand particles stick to each other. This is the strength of the sand itself.
+> **Flowability:** the sand moves like a fluid under ramming and fills every corner around the pattern.
+> **Permeability:** gas and steam pass through the sand.
+> **Remember:** adhesion is between two different bodies, cohesion is inside the same body.
+
+Q. Which kind of sand gives the highest permeability, with the same ramming and the same clay?
+* Coarse, rounded grains of nearly the same size
+- Fine, rounded grains of nearly the same size
+- Angular grains of many different sizes
+- Coarse grains mixed with much silica flour
+> **Rule:** gas escapes through the spaces between the grains. Large and equal grains leave large open spaces.
+> **Rounded grains:** they do not lock into each other, so the channels stay open.
+> **Others:** fine grains leave very narrow channels. In a mixture of sizes the small grains fill the gaps between the large ones. Silica flour does the same.
+> **The price:** coarse sand gives a rough casting surface. So fine sand is used for small castings with good finish and coarse sand for large castings.
+
+Q. In the standard permeability test 2,000 cm³ of air passes through the 5.08 cm high specimen of area 20.27 cm² in 1.5 minutes. The air pressure is 5 g/cm². What is the permeability number?
+* 66.8
+- 100.3
+- 150.4
+- 13.2
+> **Given:** V = 2,000 cm³, H = 5.08 cm, A = 20.27 cm², p = 5 g/cm², T = 1.5 min.
+> **Formula:** $P = \frac{V H}{p A T}$
+> **Step 1:** V × H = 2,000 × 5.08 = 10,160.
+> **Step 2:** p × A × T = 5 × 20.27 × 1.5 = 152.0.
+> **Step 3:** P = 10,160 ÷ 152.0 = **66.8**.
+> **Short form:** for the standard specimen P = 501.28 ÷ (p × T), with T in minutes. 100.3 comes from forgetting the time.
+= near(2000 * 5.08 / (5 * 20.27 * 1.5), 66.8)
+
+Q. A sieve test of 50 g of sand gives: 10 g on the sieve with factor 30, 20 g with factor 40, 15 g with factor 50 and 5 g with factor 70. What is the AFS grain fineness number?
+* 44
+- 48
+- 55
+- 40
+> **Formula:** $GFN = \frac{\sum W_i S_i}{\sum W_i}$, where W is the sand left on a sieve and S is the factor of that sieve.
+> **Step 1:** products: 10 × 30 = 300, 20 × 40 = 800, 15 × 50 = 750, 5 × 70 = 350.
+> **Step 2:** their sum = 2,200.
+> **Step 3:** GFN = 2,200 ÷ 50 = **44**.
+> **Meaning:** a higher number means finer sand.
+> **Typical mistake:** the plain mean of the four factors, 190 ÷ 4 = 47.5, forgets the weights.
+= (10 * 30 + 20 * 40 + 15 * 50 + 5 * 70) / (10 + 20 + 15 + 5) == 44
+
+Q. A dried sand sample of 50 g is stirred in water with caustic soda, and the dirty water is drained off several times. The dried grains then weigh 44 g. The clay content is
+* 12%
+- 6%
+- 13.6%
+- 88%
+> **Principle:** the fine clay stays floating in the water and is drained off. The heavy sand grains settle and remain.
+> **Step 1:** clay removed = 50 − 44 = 6 g.
+> **Step 2:** clay content = 6 ÷ 50 × 100 = **12%**.
+> **Typical mistakes:** 6 is the weight in grams. 13.6% divides by the washed sand of 44 g. 88% is the share of the grains.
+> **Remember:** the caustic soda (sodium hydroxide) helps to loosen the clay from the grains.
+= (50 - 44) / 50 * 100 == 12
+
+Q. How is the standard AFS specimen for testing the strength and permeability of sand made?
+* By three blows of a standard falling weight on sand in a tube
+- By pressing the sand once in a hydraulic press for a minute
+- By shaking the sand in a set of sieves for fifteen minutes
+- By baking the sand in an iron core box at high temperature
+> **Method:** a weighed amount of sand is put in a steel tube. The weight of the sand rammer falls on it three times.
+> **Size:** the specimen is a cylinder of 50.8 mm diameter and 50.8 mm height (2 inch × 2 inch).
+> **Why a standard:** strength and permeability depend strongly on ramming. Only equally rammed specimens can be compared.
+> **Others:** shaking in sieves is the fineness test. Baking is for cores.
+> **Remember:** three blows, and height equal to diameter.
+
+Q. What is the main difference between a skin-dried mould and a dry sand mould?
+* Only a thin layer at the cavity is dried, not the whole mould
+- Only the cope is dried, while the drag is left without any clay
+- The whole mould is dried in an oven for a much longer time
+- The mould is filled with dry sand that contains no clay or binder
+> **Skin-dried:** the surface of the cavity is dried to a depth of about 10 to 25 mm with a torch or a heater. The sand behind it stays green.
+> **Dry sand mould:** the whole mould is baked in an oven. It is stronger and gives little steam, but it costs time and fuel.
+> **Caution:** a skin-dried mould must be poured soon, because moisture from the green sand moves back to the surface.
+> **Remember:** skin drying lies between green sand and dry sand in cost and in quality.
+
+Q. Loam moulding is done with
+* a clay-rich paste on a brickwork base, shaped with a sweep or strickle
+- fine dry sand and a resin that hardens on a heated metal pattern
+- sand and sodium silicate that is hardened with carbon dioxide gas
+- coarse sand without clay, held together by a vacuum behind plastic film
+> **Loam:** it is a mixture of sand with much clay (up to about half) and water, as soft as plaster. It is laid on bricks and iron plates.
+> **Shaping:** a sweep or skeleton pattern gives the form, and then the mould is dried slowly. So no costly full pattern is needed.
+> **Use:** large round castings such as bells, big cylinders and pans.
+> **Others:** resin on a hot pattern is shell moulding, sodium silicate with gas is the CO₂ process, and vacuum with film is the V-process.
+
+Q. In the CO₂ moulding process the sand is bonded because
+* carbon dioxide reacts with sodium silicate and forms silica gel
+- carbon dioxide burns the clay and turns it into a hard brick
+- carbon dioxide freezes the water and holds the grains as ice
+- carbon dioxide melts the resin and then lets it set on cooling
+> **Mixture:** clean dry silica sand with a few percent of sodium silicate (water glass).
+> **Reaction:** the gas is blown through the rammed sand for some seconds. Sodium carbonate and a stiff silica gel are formed: Na₂O·SiO₂ + CO₂ gives Na₂CO₃ + SiO₂. The gel binds the grains.
+> **Gain:** the mould or core is hard at once, and no baking is needed.
+> **Drawback:** the sand collapses poorly after pouring and is difficult to use again.
+
+Q. The sand mixture for shell moulding consists of
+* fine dry silica sand and a thermosetting phenolic resin
+- coarse silica sand, bentonite and about 5% of water
+- zircon sand and molten wax mixed in equal parts
+- river sand, sodium silicate and powdered coal
+> **Mixture:** fine, clean, dry sand with a few percent of phenol formaldehyde resin. No water and no clay are used.
+> **Action:** the mixture falls on a metal pattern heated to roughly 200 to 300 °C. The resin near the pattern melts and then sets hard for ever, so a thin shell forms.
+> **Why fine sand:** it gives a smooth surface and good accuracy.
+> **Others:** bentonite with water is green sand. Sodium silicate belongs to the CO₂ process. Wax belongs to investment casting.
+
+Q. What is parting sand used for?
+* To keep the sand of the cope from sticking to that of the drag
+- To fill the main part of the moulding box behind the facing sand
+- To form a strong layer in direct contact with the molten metal
+- To fill the space between the core and the chaplets that hold it
+> **Parting sand:** dry, clean sand without clay, sprinkled on the parting surface and on the pattern. It has no bond, so the two halves come apart cleanly.
+> **Backing sand:** old sand that fills the box behind the facing layer.
+> **Facing sand:** fresh, strong sand next to the pattern. It meets the liquid metal, so it needs high refractoriness and strength.
+> **Remember:** the work of parting sand is to separate, so it must not contain any binder.
+
+Q. Why is baked oil sand preferred for cores?
+* It is strong before pouring, but loses its bond after the hot metal burns the oil
+- It stays moist for a long time, so that the core can be bent into the right shape
+- It contains much clay, so that the core remains hard after the casting has cooled
+- It melts at the pouring temperature, so that the core flows out with the slag
+> **Before pouring:** linseed or other core oil hardens in the oven. The core gets high dry strength and can be handled and placed.
+> **After pouring:** the heat burns the oil binder. The core crumbles, lets the casting contract and is easily shaken out.
+> **Clay:** core sand is kept almost free of clay, because clay reduces permeability and collapsibility.
+> **Remember:** a core is surrounded by metal on nearly all sides. So it needs more strength, permeability, refractoriness and collapsibility than the mould.
+
+Q. A chaplet remains inside the casting. Of which material should it therefore be made?
+* A metal similar to that of the casting
+- Lead, because it melts at once in the liquid metal
+- Hard baked clay with a glazed surface
+- Silica sand bonded with core oil
+> **Work:** a chaplet is a small metal support between the core and the mould wall. It is used when the core prints alone cannot hold the core.
+> **Why a similar metal:** the liquid metal must melt its surface and fuse with it, so that no weak or leaking place is left.
+> **Others:** lead would melt before the casting is solid, and the core would move. Clay and sand would stay as foreign bodies in the wall.
+> **Remember:** chaplets must be clean, dry and free from rust, otherwise blow holes form around them.
+
+Q. A horizontal cylindrical core, 100 mm in diameter and 400 mm long, is fully surrounded by liquid iron (7,200 kg/m³). The density of the core is 1,650 kg/m³. What is the net upward force on it?
+* 171 N
+- 222 N
+- 51 N
+- 1,710 N
+> **Given:** d = 0.1 m, L = 0.4 m, ρ of iron = 7,200 kg/m³, ρ of the core = 1,650 kg/m³, g = 9.81 m/s².
+> **Formula:** net force = V × (ρ metal − ρ core) × g.
+> **Step 1:** V = π/4 × 0.1² × 0.4 = 0.00314 m³.
+> **Step 2:** difference of densities = 7,200 − 1,650 = 5,550 kg/m³.
+> **Step 3:** F = 0.00314 × 5,550 × 9.81 = **171 N**.
+> **Typical mistake:** 222 N is the buoyancy without subtracting the weight of the core, which is 51 N.
+= near(pi / 4 * 0.1 ** 2 * 0.4 * (7200 - 1650) * 9.81, 171)
+
+Q. The flat top of a mould cavity measures 0.5 m × 0.4 m. It lies 0.2 m below the metal level in the pouring basin. The metal has a density of 7,000 kg/m³. With what force does the metal lift the cope?
+* 2.75 kN
+- 1.37 kN
+- 13.7 kN
+- 0.28 kN
+> **Given:** area A = 0.5 × 0.4 = 0.2 m², head h = 0.2 m, ρ = 7,000 kg/m³.
+> **Formula:** the liquid presses up with p = ρgh, so F = ρ g h A.
+> **Step 1:** p = 7,000 × 9.81 × 0.2 = 13,734 N/m².
+> **Step 2:** F = 13,734 × 0.2 = 2,747 N = **2.75 kN**.
+> **Use:** the cope must be heavier than this force, or it is clamped or loaded with weights. Otherwise the metal runs out at the parting line.
+> **Typical mistake:** 13.7 is the pressure in kPa and not the force.
+= near(7000 * 9.81 * 0.2 * 0.5 * 0.4 / 1000, 2.75)
+
+Q. Liquid metal pushes a cope up with 2,650 N. The cope with its sand has a mass of 120 kg. Which extra mass must at least be put on the cope? (g = 9.81 m/s²)
+* 150 kg
+- 270 kg
+- 390 kg
+- 120 kg
+> **Given:** lifting force = 2,650 N, mass of the cope = 120 kg.
+> **Step 1:** mass that balances the lifting force = 2,650 ÷ 9.81 = 270 kg.
+> **Step 2:** extra mass = 270 − 120 = **150 kg**.
+> **Meaning:** this is the bare minimum for balance. In practice more weight or clamps are used for safety.
+> **Typical mistakes:** 270 kg forgets that the cope itself already presses down. 390 kg adds its mass instead of subtracting it.
+= near(2650 / 9.81 - 120, 150)
+
+Q. What is the cheek in a three-part mould?
+* The box between the cope and the drag
+- The lowest box, which stands on the floor
+- The plate on which the pattern is placed
+- The opening through which the metal enters
+> **Boxes:** the top box is the cope, the bottom box is the drag, and any box between them is a cheek.
+> **When needed:** some shapes, such as a pulley with a groove in the rim, cannot be withdrawn with only one parting surface. A cheek gives two parting surfaces.
+> **Others:** the lowest box is the drag. The plate below the pattern is the moulding board. The metal enters through the pouring basin and the sprue.
+> **Remember:** most moulds have only a cope and a drag. Each extra box costs time.
+
+Q. Match the work with the hand tool: making small holes through the rammed sand, so that gases can escape.
+* Vent wire
+- Swab
+- Trowel
+- Gagger
+> **Vent wire:** a thin steel rod with a pointed end. It is pushed into the rammed sand to increase the escape of gas and steam.
+> **Swab:** a small hemp brush that wets the sand around the edge of the pattern before it is withdrawn.
+> **Trowel:** a flat blade for smoothing and repairing the surface of the mould.
+> **Gagger:** a bent iron rod placed in the cope to hold hanging sand.
+> **Remember:** the vents end a little above the pattern and do not touch it, otherwise metal would run into them.
+
+Q. In which way does jolt ramming differ from squeeze ramming?
+* Jolting packs the sand hardest near the pattern, squeezing hardest near the squeeze plate
+- Jolting packs the sand hardest near the top, squeezing gives hard sand near the pattern only
+- Jolting presses the sand slowly with a plate, squeezing throws it with a turning impeller
+- Jolting is used for very shallow boxes, squeezing is used only for very deep boxes
+> **Jolt machine:** the table with the box is lifted and dropped again and again. The weight of the sand above packs the lower layers, which lie next to the pattern. The top stays soft.
+> **Squeeze machine:** a plate presses on the sand. The pressure falls with depth because of friction, so the layer near the plate is the hardest.
+> **Use:** jolting suits deep boxes and squeezing suits shallow ones. The jolt-squeeze machine joins both and gives more even hardness.
+> **Others:** throwing with an impeller is the sand slinger.
+
+Q. Which moulding machine fills the box and rams the sand at the same time, and so suits large moulds?
+* Sand slinger
+- Jolt machine
+- Squeeze machine
+- Stripping plate machine
+> **Sand slinger:** a fast turning impeller cuts off small lumps of sand and throws them into the box at high speed. The impact packs the sand evenly, layer by layer.
+> **Use:** large and medium moulds, where ramming by hand would take very long.
+> **Jolt and squeeze machines:** the box is first filled with sand and rammed after that.
+> **Stripping plate machine:** it is a way to draw the pattern out of the mould, not a way to ram.
+> **Remember:** the slinger head moves over the box. It does not press or drop the box.

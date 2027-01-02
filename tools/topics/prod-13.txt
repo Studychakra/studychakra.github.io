@@ -1,0 +1,431 @@
+## Metal cutting: tool angles, chips and forces
+
+Q. A single point tool is marked 10-12-7-5-8-20-2 in the ASA system. What is its end cutting edge angle?
+* 8°
+- 20°
+- 7°
+- 12°
+> **Order in ASA:** back rake, side rake, end relief, side relief, end cutting edge angle, side cutting edge angle, nose radius.
+> **Reading this tool:** back rake 10°, side rake 12°, end relief 7°, side relief 5°, end cutting edge angle **8°**, side cutting edge angle 20°, nose radius 2.
+> **Job of this angle:** it keeps the end (trailing) edge away from the finished surface, so that the tool does not rub there.
+> **Remember:** the groups come in pairs: two rakes, two reliefs, two cutting edge angles, and the nose radius at the very end. Each pair begins with the back or end angle, the side angle follows.
+
+Q. In the orthogonal rake system (ORS) of tool designation, which angle is written first?
+* Inclination angle
+- Back rake angle
+- Side relief angle
+- End cutting edge angle
+> **Order in ORS:** inclination angle, orthogonal rake, side relief, end relief, end cutting edge angle, approach (principal cutting edge) angle, nose radius.
+> **Meaning:** the inclination angle is the slope of the main cutting edge itself. When it is zero, the cutting is orthogonal; otherwise it is oblique.
+> **Others:** the back rake angle is the first figure of the ASA signature, not of ORS. The relief angles and the end cutting edge angle come later in both systems.
+> **Remember:** ASA measures the angles in planes along the axes of the machine; ORS measures the main rake in a plane at right angles to the cutting edge.
+
+Q. A turning tool has a side cutting edge angle of 15°. How large is its principal cutting edge angle, measured from the direction of feed?
+* 75°
+- 15°
+- 105°
+- 165°
+> **Given:** side cutting edge angle Cs = 15°, measured from the long side of the tool shank, which stands at right angles to the feed.
+> **Rule:** the principal cutting edge angle φ is measured from the feed direction, so the two angles together make a right angle: φ + Cs = 90°.
+> **Step 1:** φ = 90° − 15° = **75°**.
+> **Typical mistake:** taking both angles as the same angle. They describe the same edge, but one is measured from the shank and the other from the feed line.
+> **Use:** the uncut chip thickness is f sin φ, which is the same as f cos Cs.
+= 90 - 15 == 75
+
+Q. What is the usual effect of making the nose radius of a turning tool somewhat larger?
+* Smoother surface and a stronger tool point
+- Rougher surface and a stronger tool point
+- Smoother surface and a much weaker tool point
+- Lower radial force and much less vibration
+> **Finish:** the feed marks left on the work have a height of about f²/(8R). A larger radius R makes these marks lower, so the surface is smoother.
+> **Strength:** a rounded nose has more metal behind it and spreads the heat over a longer edge, so the tool lives longer than one with a sharp point.
+> **Limit:** the radial force grows with the nose radius. If the radius is too large, a slender job bends and chatters, and the finish becomes bad again.
+> **Remember:** a small radius for thin, springy work; a larger radius for finish cuts on stiff work.
+
+Q. Why are cemented carbide tools often given a negative rake angle for heavy or interrupted cuts?
+* The edge is stronger and is loaded mainly in compression
+- The cutting force and the power needed become smaller
+- The chip slides more easily and the shear angle is larger
+- The carbide becomes tougher when its rake face is inclined
+> **Reason:** carbide is very hard and strong in compression, but it is brittle and weak in tension and bending. A negative rake gives a thick wedge and presses the edge into the tool body.
+> **Price:** the shear angle becomes smaller, so the cutting force, the power and the heat increase. The machine must be rigid and powerful.
+> **Others:** lower force and easier chip flow are the gains of a positive rake. The toughness of the material itself does not change with the angle.
+> **Remember:** HSS is tough, so it usually works with positive rake; carbide and ceramics often use zero or negative rake.
+
+Q. For which of these work materials is a tool with about zero rake angle commonly recommended?
+* Brass
+- Aluminium
+- Mild steel
+- Copper
+> **Why brass:** brass gives small broken chips with little friction on the rake face, so no positive rake is needed. With a large positive rake the tool tends to dig into the soft metal.
+> **Others:** aluminium and copper are soft and sticky. They need a large positive rake so that the chip flows off easily and does not weld to the tool. Mild steel takes a moderate positive rake.
+> **Rule:** soft and ductile metal: large rake. Hard or brittle metal: small, zero or even negative rake.
+> **Remember:** zero rake is also used on thread chasers and form tools, because the profile then stays true after regrinding.
+
+Q. With the same feed and depth of cut, the side cutting edge angle of a turning tool is increased from 0° to 30°. What happens to the uncut chip?
+* It becomes thinner and wider
+- It becomes thicker and narrower
+- It becomes thinner and narrower
+- It keeps its thickness and its width
+> **Formulas:** with side cutting edge angle Cs, chip thickness t = f cos Cs and chip width b = d ÷ cos Cs.
+> **Values:** at 30°, cos Cs = 0.866, so t falls to 0.866 f and b grows to 1.155 d.
+> **Area:** the cut area t × b stays f × d, because one factor shrinks exactly as the other grows.
+> **Effect:** the load and the heat are spread over a longer part of the edge, so the tool lives longer. But the radial force increases, and a slender job may chatter.
+> **Remember:** the larger the side cutting edge angle, the thinner the chip.
+
+Q. Which of these operations comes closest to orthogonal cutting?
+* Facing the end of a thin tube with a straight edge that lies square to the cutting speed
+- Turning a long bar with a main cutting edge that is inclined to the cutting speed
+- Drilling a hole in a steel plate with a standard twist drill of 118° point angle
+- Milling a flat surface with a plain milling cutter that has helical teeth
+> **Condition:** in orthogonal cutting the edge stands at 90° to the cutting velocity and is wider than the cut. The chip flows straight up the tool face, and only two force components act.
+> **Thin tube:** the whole wall is cut by a straight edge, the speed is almost the same over the thin wall, and there is no side flow. That is why laboratories use this set-up.
+> **Others:** an inclined edge, the lips of a drill and helical milling teeth all meet the work at a slant, so they cut obliquely with three force components.
+> **Remember:** most real operations are oblique; the orthogonal case is used for analysis because it is two-dimensional.
+
+Q. Which statement about oblique cutting is right?
+* The chip flows off at an angle to the normal of the cutting edge
+- The cutting edge stands at 90° to the direction of the cutting speed
+- The cutting force has only two components at right angles to each other
+- The chip coils in a tight flat spiral like the spring of a watch
+> **Oblique cutting:** the cutting edge is inclined to the cutting velocity. So the chip slides sideways over the rake face, at the chip flow angle from the normal of the edge.
+> **Forces:** there are three components at right angles to each other, because a sideways force joins the cutting force and the thrust force.
+> **Others:** the edge at 90° to the speed, only two force components and the flat spiral chip all belong to orthogonal cutting. In oblique cutting the chip leaves as a long helix.
+> **Remember:** Stabler's rule says that the chip flow angle is about equal to the inclination angle.
+
+Q. Which set of conditions is most favourable for a continuous chip without a built-up edge?
+* Ductile metal, high speed, large rake, small feed
+- Brittle metal, high speed, large rake, small feed
+- Ductile metal, low speed, small rake, large feed
+- Brittle metal, low speed, small rake, large feed
+> **Ductile metal:** it can shear steadily along the shear plane without cracking, so the chip stays in one piece.
+> **High speed:** the chip has too little time to weld itself to the tool, and the hot, soft layer at the rake face lowers the friction.
+> **Large rake and small feed:** the chip is thin and is bent less, so it does not break.
+> **Others:** a brittle metal such as cast iron cracks into discontinuous chips. Ductile metal at low speed with a small rake and a large feed gives a built-up edge or broken chips.
+> **Remember:** a good finish goes with the continuous chip, but a chip breaker is then needed.
+
+Q. What is the job of the chip breaker on a tool that turns mild steel at high speed?
+* To curl the long chip so sharply that it breaks into short pieces
+- To cut the long chip away from the work with a second cutting edge
+- To cool the long chip with fluid until it becomes brittle and falls
+- To guide the long chip in one piece away from the tool post
+> **Problem:** mild steel at high speed gives a long ribbon of hot, sharp chip. It winds round the work and the tool, hurts the operator and scratches the surface.
+> **Solution:** a small step or groove ground behind the edge, or a clamped plate, bends the chip into a tight curl. The extra strain breaks it into short pieces that are easy to remove.
+> **Others:** the breaker does not cut and it does not cool. Guiding the chip off in one piece is just what has to be avoided.
+> **Remember:** chip breakers are needed for ductile metals. Cast iron and most brasses break up by themselves.
+
+Q. Which change helps most to get rid of a built-up edge while turning mild steel?
+* Raising the cutting speed and using a good lubricant
+- Lowering the cutting speed and using a smaller rake
+- Raising the feed and the depth of cut together
+- Lowering the cutting speed and cutting without fluid
+> **Cause:** pressure and friction at the rake face weld small pieces of the work metal to the tool point, mainly at low and medium cutting speed.
+> **Higher speed:** the chip becomes hotter and softer at the tool face, so the welded layer cannot hold and is swept away.
+> **Lubricant and larger rake:** both reduce the friction and pressure between chip and tool, so less metal sticks.
+> **Others:** low speed, small rake, thick chips and dry cutting all make the welding stronger.
+> **Remember:** a built-up edge breaks off again and again. Its pieces stay on the work and give a rough surface.
+
+Q. Of what does the built-up edge on a cutting tool consist?
+* Strongly work-hardened layers of the work metal
+- Softened layers of the cutting tool metal
+- Dried residues of the cutting fluid
+- Loose oxide scale from the surface of the bar
+> **How it forms:** under high pressure and friction a thin layer of the chip sticks to the rake face near the edge. Further layers follow on top of it.
+> **Hardness:** these layers are strained so much that they become far harder than the original work metal. So the lump can cut in place of the real edge for a short time.
+> **Effect:** it grows, becomes unstable and breaks off, partly with the chip and partly into the finished surface. This gives poor finish and a changing size.
+> **Others:** tool metal, dried coolant and scale play no part in building it.
+> **Remember:** it changes the effective rake angle, usually making it larger for a time.
+
+Q. The uncut chip thickness is 0.30 mm and the chip that leaves the tool is 0.75 mm thick. What is the chip reduction coefficient?
+* 2.5
+- 0.4
+- 1.05
+- 0.45
+> **Given:** uncut thickness t = 0.30 mm, chip thickness tc = 0.75 mm.
+> **Formula:** the chip reduction coefficient is the inverse of the chip thickness ratio: $\xi = \frac{t_c}{t} = \frac{1}{r}$
+> **Step 1:** ξ = 0.75 ÷ 0.30 = **2.5**.
+> **Check:** the chip thickness ratio is r = 0.30 ÷ 0.75 = 0.4, and 1 ÷ 0.4 = 2.5.
+> **Remember:** the chip is normally thicker than the uncut layer, so the reduction coefficient is more than 1 and the chip thickness ratio is less than 1. 0.4 is the ratio, not the coefficient.
+= near(0.75 / 0.30, 2.5)
+
+Q. In orthogonal cutting the chip thickness ratio is 0.4 and the rake angle is 15°. What is the shear angle?
+* 23.3°
+- 21.1°
+- 19.3°
+- 27.6°
+> **Given:** r = 0.4, α = 15°, so sin α = 0.2588 and cos α = 0.9659.
+> **Formula:** $\tan\phi = \frac{r\cos\alpha}{1 - r\sin\alpha}$
+> **Step 1:** numerator: 0.4 × 0.9659 = 0.3864.
+> **Step 2:** denominator: 1 − 0.4 × 0.2588 = 0.8965.
+> **Step 3:** tan φ = 0.3864 ÷ 0.8965 = 0.431, so φ = **23.3°**.
+> **Typical mistakes:** a plus sign in the denominator gives 19.3°, and leaving the denominator out gives 21.1°.
+> **Remember:** for zero rake the formula becomes simply tan φ = r.
+= near(tan(rad(23.3)), 0.4 * cos(rad(15)) / (1 - 0.4 * sin(rad(15))))
+
+Q. The shear angle in an orthogonal cut is 30° and the rake angle is 10°. What is the shear strain in the chip?
+* 2.10
+- 1.37
+- 2.57
+- 0.94
+> **Given:** φ = 30°, α = 10°.
+> **Formula:** $\gamma = \cot\phi + \tan(\phi - \alpha)$
+> **Step 1:** cot 30° = 1.732.
+> **Step 2:** tan(30° − 10°) = tan 20° = 0.364.
+> **Step 3:** γ = 1.732 + 0.364 = **2.10** (about 210%).
+> **Typical mistakes:** subtracting the two terms gives 1.37. Using tan(φ + α) gives 2.57.
+> **Remember:** strains of 2 and more are normal in cutting. They are far larger than in a tensile test, and they become smaller when the rake angle grows.
+= near(1 / tan(rad(30)) + tan(rad(20)), 2.10)
+
+Q. A steel bar is cut at 60 m/min with a chip thickness ratio of 0.4. How fast does the chip move over the rake face?
+* 24 m/min
+- 150 m/min
+- 60 m/min
+- 36 m/min
+> **Given:** cutting speed V = 60 m/min, chip thickness ratio r = 0.4.
+> **Idea:** the same volume of metal passes each second before and after the shear plane. The width does not change, so V × t = Vc × tc.
+> **Formula:** $V_c = V\frac{t}{t_c} = V r$
+> **Step 1:** Vc = 60 × 0.4 = **24 m/min**.
+> **Typical mistake:** dividing by r gives 150 m/min, which would mean a chip thinner than the uncut layer.
+> **Remember:** the chip is thicker than the uncut layer, so it always leaves more slowly than the cutting speed.
+= near(60 * 0.4, 24)
+
+Q. In an orthogonal cut the speed is 90 m/min, the rake angle 10° and the shear angle 30°. What is the velocity of shear along the shear plane?
+* 94.3 m/min
+- 85.9 m/min
+- 47.9 m/min
+- 88.6 m/min
+> **Given:** V = 90 m/min, α = 10°, φ = 30°, so φ − α = 20°.
+> **Formula:** from the triangle of velocities: $V_s = \frac{V\cos\alpha}{\cos(\phi - \alpha)}$
+> **Step 1:** 90 × cos 10° = 90 × 0.9848 = 88.63.
+> **Step 2:** 88.63 ÷ cos 20° = 88.63 ÷ 0.9397 = **94.3 m/min**.
+> **Chip velocity for comparison:** V sin φ ÷ cos(φ − α) = 45 ÷ 0.9397 = 47.9 m/min. This is a different side of the triangle.
+> **Remember:** the cutting velocity is the vector sum of the chip velocity and the shear velocity, and the shear velocity is often close to V.
+= near(90 * cos(rad(10)) / cos(rad(20)), 94.3)
+
+Q. What does the diameter of Merchant's force circle represent?
+* The resultant force between tool and chip
+- The normal force on the rake face of the tool
+- The friction force along the rake face
+- The shear force along the shear plane
+> **Idea:** the chip is in balance under two equal and opposite resultants, one from the tool face and one from the shear plane. Merchant drew this resultant R as the diameter of a circle.
+> **Why a circle:** an angle in a semicircle is 90°. So every pair of components at right angles to each other meets on the circle.
+> **Three pairs:** cutting force and thrust force; friction force and normal force on the rake face; shear force and normal force on the shear plane.
+> **Others:** each of the other forces named is only one chord of the circle, so it is smaller than R.
+> **Remember:** R² = Fc² + Ft².
+
+Q. Which of these is NOT an assumption of Merchant's analysis of cutting forces?
+* A stable built-up edge sits on the tool tip
+- The tool is sharp and its flank does not rub
+- The chip is continuous and flows without side spread
+- The metal shears along one thin plane from the edge
+> **Right answer:** Merchant assumed a continuous chip **without** a built-up edge. A built-up edge would change the true rake angle all the time, so the force diagram would not hold.
+> **Real assumptions:** a perfectly sharp tool with no contact at the flank, orthogonal cutting, no side flow (plane strain), constant speed, and shear on a thin plane that starts at the cutting edge.
+> **Use:** with these conditions the forces on the rake face and on the shear plane can be found from just two measured forces.
+> **Remember:** the two forces that a dynamometer gives are the cutting force Fc and the thrust force Ft.
+
+Q. In orthogonal cutting with a rake angle of 10° the cutting force is 1,200 N and the thrust force is 600 N. What is the coefficient of friction on the rake face?
+* 0.74
+- 0.50
+- 0.30
+- 1.35
+> **Given:** Fc = 1,200 N, Ft = 600 N, α = 10°, tan α = 0.1763.
+> **Formula:** $\mu = \frac{F_c\tan\alpha + F_t}{F_c - F_t\tan\alpha}$
+> **Step 1:** numerator: 1,200 × 0.1763 + 600 = 811.6 N.
+> **Step 2:** denominator: 1,200 − 600 × 0.1763 = 1,094.2 N.
+> **Step 3:** μ = 811.6 ÷ 1,094.2 = **0.74**.
+> **Typical mistake:** Ft ÷ Fc = 0.50 is right only for a zero rake angle.
+> **Remember:** the friction angle is β = arctan μ, here about 36.6°. Values of μ above 0.5 are common in cutting, because the contact pressure is so high.
+= near((1200 * tan(rad(10)) + 600) / (1200 - 600 * tan(rad(10))), 0.742)
+
+Q. The cutting force is 900 N, the thrust force is 400 N and the shear angle is 30°. What is the shear force on the shear plane?
+* 579 N
+- 979 N
+- 796 N
+- 104 N
+> **Given:** Fc = 900 N, Ft = 400 N, φ = 30°.
+> **Formula:** $F_s = F_c\cos\phi - F_t\sin\phi$
+> **Step 1:** 900 × cos 30° = 900 × 0.866 = 779.4 N.
+> **Step 2:** 400 × sin 30° = 200 N.
+> **Step 3:** Fs = 779.4 − 200 = **579 N**.
+> **Others:** the normal force on the shear plane is Fc sin φ + Ft cos φ = 450 + 346 = 796 N. Adding the two terms of the shear force gives 979 N, a sign mistake.
+> **Remember:** the thrust force pushes against the sliding direction on the shear plane, so its part is subtracted.
+= near(900 * cos(rad(30)) - 400 * sin(rad(30)), 579)
+
+Q. In an orthogonal cut the shear force is 600 N, the width of cut 3 mm, the uncut chip thickness 0.2 mm and the shear angle 30°. What is the mean shear stress on the shear plane?
+* 500 N/mm²
+- 1,000 N/mm²
+- 866 N/mm²
+- 250 N/mm²
+> **Given:** Fs = 600 N, b = 3 mm, t = 0.2 mm, φ = 30°.
+> **Formula:** the shear plane is inclined, so its area is $A_s = \frac{b t}{\sin\phi}$ and the stress is $\tau = \frac{F_s}{A_s}$
+> **Step 1:** b × t = 3 × 0.2 = 0.6 mm².
+> **Step 2:** As = 0.6 ÷ sin 30° = 0.6 ÷ 0.5 = 1.2 mm².
+> **Step 3:** τ = 600 ÷ 1.2 = **500 N/mm²**.
+> **Typical mistake:** dividing by 0.6 mm² (the area of the uncut chip) gives 1,000 N/mm².
+> **Remember:** a larger shear angle means a smaller shear plane and so a smaller shear force.
+= near(600 * sin(rad(30)) / (3 * 0.2), 500)
+
+Q. The coefficient of friction between chip and tool is 0.5 and the rake angle is 12°. Which shear angle follows from the Ernst–Merchant theory?
+* 37.7°
+- 25.7°
+- 52.3°
+- 64.3°
+> **Given:** μ = 0.5, α = 12°.
+> **Formula:** $\phi = 45\degree + \frac{\alpha}{2} - \frac{\beta}{2}$, where tan β = μ.
+> **Step 1:** friction angle β = arctan 0.5 = 26.6°.
+> **Step 2:** φ = 45° + 6° − 13.3° = **37.7°**.
+> **Typical mistakes:** wrong signs. With both halves subtracted the result is 25.7°, with both added it is 64.3°.
+> **Remember:** more rake raises the shear angle, more friction lowers it. So a lubricant, which lowers β, also gives a thinner chip and a smaller force.
+= near(tan(rad(2 * (45 + 6 - 37.7))), 0.5)
+
+Q. On which idea did Ernst and Merchant base their formula for the shear angle?
+* The shear plane takes the angle that needs the least cutting energy
+- The shear plane takes the angle at which the chip is hottest
+- The shear plane is always parallel to the rake face of the tool
+- The shear plane always makes an angle of 45° with the cutting speed
+> **Idea:** the cutting force is written as a function of the shear angle φ. Its smallest value, and so the smallest power, is found by setting the derivative with respect to φ to zero.
+> **Result:** 2φ + β − α = 90°, where β is the friction angle and α the rake angle.
+> **Condition:** the shear stress of the metal on the shear plane is taken as constant.
+> **Others:** 45° comes out only in the special case where the friction angle equals the rake angle. The plane is never parallel to the rake face.
+> **Remember:** measured angles are usually smaller than this theory says, but the trend is right.
+
+Q. The cutting force in a turning operation is 1,500 N at a speed of 120 m/min. The machine has an efficiency of 80%. What motor power is needed?
+* 3.75 kW
+- 3.00 kW
+- 2.40 kW
+- 3.60 kW
+> **Given:** Fc = 1,500 N, V = 120 m/min = 2 m/s, η = 0.8.
+> **Formula:** $P_{cut} = F_c V$ and $P_{motor} = \frac{P_{cut}}{\eta}$
+> **Step 1:** P at the tool = 1,500 × 2 = 3,000 W = 3.0 kW.
+> **Step 2:** motor power = 3.0 ÷ 0.8 = **3.75 kW**.
+> **Typical mistakes:** multiplying by 0.8 gives 2.40 kW, and adding 20% gives 3.60 kW. The motor must supply more than the tool needs, and the loss is 20% of the motor power.
+> **Remember:** change m/min into m/s first, by dividing by 60.
+= near(1500 * 120 / 60 / 0.8 / 1000, 3.75)
+
+Q. A bar is turned with a feed of 0.25 mm/rev and a depth of cut of 2 mm. The cutting force is 1,000 N. What is the specific cutting energy?
+* 2.0 J/mm³
+- 0.5 J/mm³
+- 4.0 J/mm³
+- 8.0 J/mm³
+> **Given:** f = 0.25 mm, d = 2 mm, Fc = 1,000 N.
+> **Formula:** $u = \frac{F_c V}{V f d} = \frac{F_c}{f d}$, because the speed cancels.
+> **Step 1:** area of cut = 0.25 × 2 = 0.5 mm².
+> **Step 2:** u = 1,000 ÷ 0.5 = 2,000 N/mm².
+> **Step 3:** 1 N/mm² = 1 N·mm/mm³ = 0.001 J/mm³, so u = **2.0 J/mm³**.
+> **Typical mistake:** 4.0 J/mm³ comes from dividing by the feed alone, without the depth of cut.
+> **Remember:** it tells how much energy is needed to remove one cubic millimetre, and it is higher for strong metals and for thin chips.
+= near(1000 / (0.25 * 2) / 1000, 2.0)
+
+Q. Find the metal removal rate in turning for a cutting speed of 100 m/min, a feed of 0.3 mm/rev and a depth of cut of 2.5 mm.
+* 75 cm³/min
+- 30 cm³/min
+- 250 cm³/min
+- 7.5 cm³/min
+> **Given:** V = 100 m/min = 100,000 mm/min, f = 0.3 mm, d = 2.5 mm.
+> **Formula:** MRR = V × f × d
+> **Step 1:** area of cut = 0.3 × 2.5 = 0.75 mm².
+> **Step 2:** 100,000 × 0.75 = 75,000 mm³/min.
+> **Step 3:** 1 cm³ = 1,000 mm³, so the rate is **75 cm³/min**.
+> **Others:** 30 cm³/min leaves out the depth of cut, 250 cm³/min leaves out the feed.
+> **Remember:** with V in m/min and f and d in mm, the product V × f × d is directly in cm³/min.
+= near(100 * 1000 * 0.3 * 2.5 / 1000, 75)
+
+Q. A tool with a side cutting edge angle of 30° turns with a feed of 0.4 mm/rev. What is the uncut chip thickness?
+* 0.35 mm
+- 0.20 mm
+- 0.40 mm
+- 0.46 mm
+> **Given:** feed f = 0.4 mm/rev, side cutting edge angle Cs = 30°.
+> **Formula:** the chip thickness is measured at right angles to the cutting edge: t = f cos Cs.
+> **Step 1:** cos 30° = 0.866.
+> **Step 2:** t = 0.4 × 0.866 = 0.346 mm, so about **0.35 mm**.
+> **Others:** 0.40 mm would be right for a side cutting edge angle of 0°. 0.20 mm comes from using sin 30°, and 0.46 mm from dividing by cos 30°.
+> **Remember:** if the principal cutting edge angle φ from the feed direction is given, here 60°, use t = f sin φ. Both forms give the same value.
+= near(0.4 * cos(rad(30)), 0.346)
+
+Q. When steel is turned with carbide at a high cutting speed, where does the largest part of the heat go?
+* Into the chip
+- Into the workpiece
+- Into the cutting tool
+- Into the tool holder
+> **Reason:** at high speed the chip leaves so quickly that the heat has no time to flow back into the work. Most of it, usually given as about 70 to 80%, is carried away by the chip.
+> **Rest:** the smaller parts go into the tool and the work. The tool gets little heat, but it receives it all the time on a tiny area, so its tip becomes very hot.
+> **Low speed:** then a larger share of the heat flows into the workpiece.
+> **Compare:** in grinding the chips are so small that most of the heat enters the work. That is why burning is a problem there.
+
+Q. With a sharp tool, in which region is the largest share of the cutting heat produced?
+* In the primary shear zone, where the chip is formed
+- In the contact zone between chip and rake face
+- In the contact zone between flank and machined surface
+- In the free part of the chip, where it curls and breaks
+> **Primary zone:** here the metal is sheared by strains of 2 and more. Almost all of this plastic work turns into heat, which is the largest share of the total.
+> **Secondary zone:** friction and further shear at the rake face give the next largest share. This heat is produced right at the tool, so it decides the tool temperature.
+> **Third zone:** rubbing of the flank on the new surface gives only little heat as long as the tool is sharp. It grows when flank wear develops.
+> **Remember:** largest amount of heat in the shear zone, but highest temperature on the rake face.
+
+Q. Where on a cutting tool is the temperature usually the highest?
+* On the rake face, a short distance behind the cutting edge
+- On the flank face, at the lower end of the tool shank
+- Exactly at the point where the chip leaves the rake face
+- On the end relief face, far away from the nose radius
+> **Reason:** the chip is already hot from shearing when it reaches the tool. While it slides along the rake face, friction heats it further, so the temperature rises for a short distance from the edge.
+> **Further on:** the contact pressure falls and the chip lifts off, so the temperature falls again towards the end of the contact.
+> **Proof in practice:** the crater is deepest at just this place, a little behind the edge, because diffusion is fastest where it is hottest.
+> **Remember:** the cutting edge itself is somewhat cooler than the crater region.
+
+Q. In plain turning with constant depth of cut, which component of the cutting force does no work?
+* The radial component
+- The tangential component
+- The axial (feed) component
+- The resultant of all components
+> **Rule:** work needs a movement in the direction of the force.
+> **Radial force:** it pushes the tool away from the work at right angles to the axis. The tool does not move in this direction during the cut, so its work is zero. But it bends slender bars and so spoils the size.
+> **Tangential force:** it acts along the cutting speed. It is the largest component and takes almost all of the power.
+> **Axial force:** it acts along the feed. The feed speed is very small, so its power is only about 1% or less.
+> **Remember:** for the cutting power use the tangential force times the cutting speed.
+
+Q. What is the main danger when the clearance (relief) angle of a tool is made much larger than necessary?
+* The cutting edge becomes weak and chips off
+- The flank rubs on the work and becomes hot
+- The chip can no longer slide on the rake face
+- The cutting force becomes several times larger
+> **Geometry:** rake angle + lip (wedge) angle + clearance angle = 90°. A larger clearance takes metal away from the wedge that carries the cutting load.
+> **Result:** a thin wedge is weak, and it also conducts the heat away badly. So the edge chips or wears quickly.
+> **Other extreme:** with too small a clearance the flank rubs on the machined surface. This gives heat, flank wear and a poor finish.
+> **Usual values:** about 5° to 12°, smaller for hard work and for brittle carbide, larger for soft work.
+> **Remember:** the clearance angle is always positive; only the rake can be zero or negative.
+
+Q. A tool has a rake angle of 12° and a clearance angle of 8° in the same plane. What is its lip (wedge) angle?
+* 70°
+- 78°
+- 82°
+- 110°
+> **Given:** rake angle α = 12°, clearance angle γ = 8°.
+> **Rule:** in one plane the three angles fill a right angle: rake + lip + clearance = 90°.
+> **Step 1:** lip angle = 90° − 12° − 8° = **70°**.
+> **Others:** 78° forgets the clearance angle, and 82° forgets the rake angle. 110° comes from adding both to 90°.
+> **Negative rake:** with a rake of −5° and the same clearance the lip angle would be 87°, a much stronger wedge.
+> **Remember:** a larger lip angle means a stronger edge and better heat flow, but also a larger cutting force.
+= 90 - 12 - 8 == 70
+
+Q. In which kind of tool dynamometer do quartz crystals give an electric charge in proportion to the cutting force?
+* Piezoelectric dynamometer
+- Strain gauge dynamometer
+- Hydraulic dynamometer
+- Spring and dial gauge dynamometer
+> **Principle:** when a quartz crystal is pressed, charges appear on its faces. The charge is in proportion to the force, and an amplifier turns it into a voltage.
+> **Advantage:** the crystals are very stiff, so the instrument hardly bends and can follow fast changing forces, for example in milling.
+> **Strain gauge type:** here the force bends a ring or a beam, and the change of resistance of the gauges in a bridge circuit is measured.
+> **Others:** hydraulic types measure the pressure of oil in a closed chamber; spring types measure a small deflection with a dial gauge.
+> **Remember:** a dynamometer must be stiff and sensitive at the same time.
+
+Q. What happens to the specific cutting energy when the feed is made very small, for example in finish cuts and grinding?
+* It increases, because thin chips need more energy per unit volume
+- It decreases, because thin chips need less energy per unit volume
+- It stays the same, because it depends only on the metal that is cut
+- It becomes zero, because the shear plane disappears in thin chips
+> **Size effect:** the energy for each mm³ rises strongly when the uncut chip becomes thinner. This has been measured in turning, milling and grinding.
+> **Reasons:** the rounding of the edge is then large compared with the chip, so there is more rubbing and ploughing. Tiny pieces of metal also contain fewer defects, so they are stronger.
+> **Typical case:** grinding needs many times more energy per mm³ than turning of the same steel.
+> **Note:** the total cutting force still falls with a smaller feed, only the energy per unit volume rises.
+> **Remember:** to save energy, remove the metal with thick chips and keep thin chips for finishing.

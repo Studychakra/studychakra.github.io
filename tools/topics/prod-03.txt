@@ -1,0 +1,442 @@
+## Phase diagrams and the iron–carbon diagram
+
+Q. A glass contains water, pieces of ice and a layer of oil. How many phases are there in the glass, without the air above it?
+* 3
+- 1
+- 2
+- 4
+> **Rule:** a phase is a part of a system that is uniform in structure and composition and has a clear boundary to the other parts.
+> **Counting:** liquid water is one phase, ice is the second and oil is the third. So there are **3 phases**.
+> **Many pieces, one phase:** all the pieces of ice together count as one phase, because they are alike.
+> **Water and ice** have the same composition but a different structure, so they are two phases.
+> **Oil and water** are both liquid but do not mix, so they are two phases.
+> **In alloys:** pearlite has two phases, ferrite and cementite.
+
+Q. A brass of copper and zinc shows two kinds of grains, alpha and beta. What are the components of this alloy?
+* Copper and zinc
+- Alpha and beta
+- Copper and alpha
+- Zinc and beta
+> **Right answer:** components are the pure elements or compounds from which the alloy is made. Here they are copper and zinc.
+> **Alpha and beta** are the phases, that is, the uniform parts that are found in the structure.
+> **Why the difference matters:** in the phase rule F = C − P + 2 the letter C means the number of components and P the number of phases. Here C = 2 and P = 2.
+> **Iron–carbon diagram:** the components are iron and carbon (or iron and Fe₃C). Ferrite, austenite and cementite are phases.
+> **Remember:** the number of components is fixed when the alloy is melted. The number of phases changes with the temperature.
+
+Q. Ice, water and steam are in equilibrium at the triple point. What is the number of degrees of freedom by Gibbs' phase rule?
+* 0
+- 1
+- 2
+- 3
+> **Given:** one component (H₂O), so C = 1; three phases, so P = 3.
+> **Formula:** Gibbs' phase rule $F = C - P + 2$
+> **Step 1:** F = 1 − 3 + 2 = **0**.
+> **Meaning:** neither the temperature nor the pressure can be changed without losing one of the phases. So the triple point is a fixed point (0.01 °C and about 0.006 bar).
+> **Comparison:** on the boiling line P = 2 and F = 1. If the pressure is chosen, the boiling temperature is fixed. For water vapour alone P = 1 and F = 2.
+= 1 - 3 + 2 == 0
+
+Q. A copper–nickel alloy at constant pressure consists of liquid and solid solution in equilibrium. How many degrees of freedom has it?
+* 1
+- 0
+- 2
+- 3
+> **Given:** two components (copper and nickel), C = 2; two phases (liquid and solid), P = 2; the pressure is constant.
+> **Formula:** condensed phase rule $F = C - P + 1$. The number is 1 and not 2, because the pressure is no longer a free variable.
+> **Step 1:** F = 2 − 2 + 1 = **1**.
+> **Meaning:** if the temperature is chosen, the compositions of the liquid and of the solid are fixed. They are read at the liquidus and at the solidus.
+> **Comparison:** at a eutectic point three phases meet, so F = 2 − 3 + 1 = 0. Temperature and compositions are all fixed there.
+= 2 - 2 + 1 == 1
+
+Q. According to the Hume-Rothery rules, a wide substitutional solid solution needs atoms whose radii differ by less than about
+* 15%
+- 1%
+- 40%
+- 60%
+> **Right answer:** if the sizes differ by more than about 15%, the lattice is distorted so strongly that only little of the second metal can dissolve.
+> **The other rules:** the two metals should have the same crystal structure, nearly the same electronegativity and the same valency.
+> **Why electronegativity:** if it differs a lot, the metals form a compound and not a solid solution.
+> **Example:** copper and nickel fulfil all the rules and dissolve in each other in every ratio.
+> **Interstitial solution:** here the rule is different. The dissolved atom must be very small (radius less than about 0.59 of the radius of the metal atom), such as C, N, H and B.
+
+Q. Copper and nickel dissolve in each other in the solid state in every ratio. What is the main reason?
+* Both are FCC and their atoms have nearly the same size
+- Both are BCC and their atoms have very different sizes
+- Nickel atoms are so small that they sit in gaps of copper
+- Copper and nickel form one compound with a fixed formula
+> **Right answer:** both metals have the FCC structure, and the atomic radii are 0.128 nm and 0.125 nm, a difference of only about 2.5%. So one atom can replace the other anywhere.
+> **Name of the system:** such a diagram is called isomorphous. It has only the liquid, a zone of liquid plus solid, and one solid solution.
+> **Small atoms in gaps** form an interstitial solution, such as carbon in iron. Nickel is far too large for this.
+> **A compound** would have a fixed ratio of atoms and its own melting point.
+> **Other isomorphous pairs:** silver and gold, antimony and bismuth.
+
+Q. How does the cooling curve of a copper–nickel alloy differ from the curve of pure copper?
+* It has a sloping part between two bends, without a horizontal line
+- It has one horizontal line at the average of both melting points
+- It has two horizontal lines at the melting points of both metals
+- It falls smoothly without any bend until room temperature is reached
+> **Right answer:** a solid solution freezes over a range of temperatures. At the liquidus the first crystals form and the cooling becomes slower. At the solidus the last liquid is gone and the cooling becomes faster again. So there are two bends.
+> **Pure copper:** it freezes at one temperature (1,083 °C). The latent heat keeps the temperature constant, so the curve has a horizontal line.
+> **Phase rule:** pure metal with two phases: F = 1 − 2 + 1 = 0, constant temperature. Alloy with two phases: F = 2 − 2 + 1 = 1, so the temperature can fall.
+> **Use:** the bends of many cooling curves give the liquidus and solidus of the diagram.
+
+Q. On cooling, one solid phase changes at a fixed temperature into two other solid phases. This is a
+* eutectoid reaction
+- eutectic reaction
+- peritectic reaction
+- peritectoid reaction
+> **Right answer:** eutectoid means that one solid becomes two new solids. In steel, austenite becomes ferrite and cementite (pearlite) at 727 °C.
+> **Eutectic:** one liquid becomes two solids.
+> **Peritectic:** a liquid and a solid together become one new solid.
+> **Peritectoid:** two solids together become one new solid.
+> **Remember:** the ending "-ic" means that a liquid takes part, the ending "-oid" means that only solids take part. "Eutect-" means one phase splits into two, "peritect-" means two phases join into one.
+
+Q. Which reaction of the iron–carbon diagram takes place at about 1,495 °C?
+* Peritectic: liquid and delta iron form austenite
+- Eutectic: liquid forms austenite and cementite
+- Eutectoid: austenite forms ferrite and cementite
+- Peritectoid: ferrite and cementite form austenite
+> **Right answer:** at 1,495 °C liquid with about 0.5% C reacts with delta ferrite (about 0.1% C) and forms austenite with about 0.17% C. Two phases join into one, so the reaction is peritectic.
+> **Eutectic reaction:** at 1,147 °C and 4.3% C. The product is ledeburite.
+> **Eutectoid reaction:** at 727 °C. The product is pearlite.
+> **Peritectoid reaction:** there is none in the iron–carbon diagram.
+> **Remember the three horizontal lines from the top:** 1,495, 1,147 and 727 °C = peritectic, eutectic, eutectoid.
+
+Q. Which reaction is peritectoid on cooling?
+* Two solid phases form one new solid phase
+- One solid phase forms two new solid phases
+- One liquid phase forms two new solid phases
+- One liquid and one solid form a new solid
+> **Right answer:** peritectoid means that two solids react and give one new solid. An example is found in the copper–aluminium system. It is slow, because atoms must move through solid metal.
+> **One solid into two solids:** eutectoid, as in pearlite.
+> **One liquid into two solids:** eutectic, as in the lead–tin solders.
+> **Liquid and solid into one solid:** peritectic, as in iron at 1,495 °C.
+> **Common to all four:** three phases are in equilibrium, so a binary alloy at constant pressure has F = 2 − 3 + 1 = 0. Each reaction takes place at one fixed temperature.
+
+Q. A copper–nickel alloy with 40% Ni is at a temperature where the liquid has 32% Ni and the solid 45% Ni. How much of the alloy is solid?
+* 61.5%
+- 38.5%
+- 40.0%
+- 71.1%
+> **Given:** alloy C₀ = 40% Ni, liquid C_L = 32% Ni, solid C_S = 45% Ni.
+> **Formula:** lever rule $W_S = \frac{C_0 - C_L}{C_S - C_L}$
+> **Step 1:** 40 − 32 = 8 (the arm on the side of the liquid).
+> **Step 2:** 45 − 32 = 13 (the whole lever).
+> **Step 3:** 8 ÷ 13 = 0.615 = **61.5% solid**. The rest, 38.5%, is liquid.
+> **Typical mistake:** taking the arm on the same side gives 38.5%. For each phase use the arm on the opposite side.
+> **Check:** the alloy (40%) lies nearer to the solid (45%), so there must be more solid than liquid.
+= near((40 - 32) / (45 - 32), 0.615)
+
+Q. A lead–tin alloy with 40% Sn is cooled slowly to the eutectic temperature. The eutectic has 61.9% Sn and the lead-rich alpha phase 18.3% Sn. How much eutectic does the alloy contain?
+* About 50%
+- About 65%
+- About 35%
+- About 78%
+> **Given:** alloy 40% Sn, alpha phase 18.3% Sn, eutectic 61.9% Sn.
+> **Formula:** $W_E = \frac{40 - 18.3}{61.9 - 18.3}$. The arm of the lever lies on the side of alpha, opposite to the eutectic.
+> **Step 1:** 40 − 18.3 = 21.7.
+> **Step 2:** 61.9 − 18.3 = 43.6.
+> **Step 3:** 21.7 ÷ 43.6 = 0.498, so **about 50%**. The other half consists of primary alpha crystals that formed before.
+> **Typical mistake:** 40 ÷ 61.9 = 65% forgets that the alpha phase also contains tin.
+> **Remember:** the liquid that is left at the eutectic temperature always has the eutectic composition.
+= near((40 - 18.3) / (61.9 - 18.3), 0.498)
+
+Q. In a two-phase field a horizontal tie line is drawn at the given temperature. What do its two ends show?
+* The compositions of the two phases
+- The amounts of the two phases
+- The melting points of the two metals
+- The grain sizes of the two phases
+> **Right answer:** the line ends at the borders of the two-phase field. Each end, read down on the axis, gives the composition of the phase on that side.
+> **Amounts** are found from the lengths of the two arms with the lever rule, and not from the ends directly.
+> **Why horizontal:** both phases are in equilibrium, so they have the same temperature.
+> **Melting points** of the pure metals lie at the left and the right edge of the diagram.
+> **Grain size** cannot be read from a phase diagram at all. It depends on the cooling rate and on nucleation.
+
+Q. Crystals of a cast copper–nickel alloy are rich in nickel at the centre and rich in copper at the edge. What is the cause?
+* Cooling was too fast for diffusion in the solid
+- Cooling was too slow for diffusion in the solid
+- The two metals do not mix in the liquid state
+- The alloy was heated above its melting point again
+> **Right answer:** this defect is called coring. The first crystals are rich in nickel, the metal with the higher melting point. Later layers contain more copper. With fast cooling the atoms have no time to even this out.
+> **Slow cooling** gives the atoms time to diffuse, so the crystals become uniform.
+> **Mixing in the liquid:** copper and nickel mix completely, so this is no cause.
+> **Remedy:** homogenising annealing, that is, long heating just below the solidus.
+> **Harm:** the copper-rich edges melt first, so the part may fall to pieces when it is heated for hot working (hot shortness).
+
+Q. Alloys of eutectic composition are well liked for castings. What is the reason?
+* They freeze at one temperature, the lowest of the system
+- They freeze over the widest temperature range of the system
+- They have the highest melting point of all the compositions
+- They consist of one single phase without any boundaries
+> **Right answer:** the eutectic alloy has the lowest melting point, so less heat is needed and the mould suffers less. It also freezes like a pure metal at a constant temperature, so it stays thin and flows well into narrow parts.
+> **A wide freezing range** is a disadvantage. A network of crystals blocks the flow, and small pores form.
+> **Structure:** a eutectic has two phases in a fine mixture, often in thin layers.
+> **Examples:** cast iron near 4.3% C, aluminium with about 12% silicon, and soft solder with about 62% tin.
+
+Q. At which temperature does the last liquid of an iron–carbon alloy with 4.3% C become solid?
+* 1,147 °C
+- 727 °C
+- 1,495 °C
+- 1,538 °C
+> **Right answer:** 4.3% C is the eutectic composition. The whole liquid freezes at the eutectic temperature of 1,147 °C and forms austenite and cementite (ledeburite).
+> **1,538 °C** is the melting point of pure iron. Carbon lowers the melting point by almost 400 °C, so cast iron melts much more easily than steel.
+> **1,495 °C** is the temperature of the peritectic reaction at low carbon contents.
+> **727 °C** is the eutectoid temperature. Here the metal has been solid for a long time.
+> **Use:** the low melting point and the good flow are the reasons why most cast irons have about 2.5 to 4% carbon.
+
+Q. Which constituent of a steel is the softest and the most ductile?
+* Ferrite
+- Pearlite
+- Cementite
+- Martensite
+> **Right answer:** ferrite is almost pure iron with a BCC lattice. At room temperature it holds less than 0.01% carbon. Its hardness is only about 80 to 100 BHN, and its elongation is about 40%.
+> **Pearlite:** layers of ferrite and cementite, about 200 BHN, strong and fairly tough.
+> **Cementite:** a compound, very hard (about 800 BHN or more) and brittle.
+> **Martensite:** the hard product of quenching.
+> **Use of the fact:** a steel for deep drawing must have very little carbon, so that it consists almost only of ferrite.
+> **Remember:** more carbon means less ferrite, more strength and less ductility.
+
+Q. What kind of substance is cementite (Fe₃C)?
+* An interstitial compound of iron and carbon
+- An interstitial solid solution of carbon in iron
+- A substitutional solid solution of carbon in iron
+- A fine mixture of two solid phases in layers
+> **Right answer:** cementite has a fixed formula with 3 iron atoms for each carbon atom and its own orthorhombic crystal lattice. Therefore it is a compound and not a solution.
+> **Interstitial solid solutions** of carbon in iron are ferrite (BCC) and austenite (FCC). Their carbon content can vary.
+> **Substitutional solution:** carbon atoms are much too small to take the place of iron atoms. Nickel, chromium and manganese dissolve in iron in this way.
+> **Mixture in layers:** this describes pearlite.
+> **Properties of cementite:** very hard, brittle, weak in tension, and magnetic below about 210 °C.
+
+Q. FCC austenite is packed more closely than BCC ferrite, but it dissolves about 100 times more carbon. Why?
+* Its single gaps between the atoms are larger
+- Its number of gaps between the atoms is smaller
+- Its iron atoms are smaller than those of ferrite
+- Its carbon atoms take the places of iron atoms
+> **Right answer:** FCC has less empty space in total (26% against 32%), but this space is collected in fewer and larger gaps. The largest gap of FCC iron has a radius of about 0.05 nm, that of BCC iron only about 0.036 nm.
+> **Carbon atom:** its radius is about 0.07 nm, so it must push the iron atoms apart. In ferrite this distortion is much larger.
+> **Values:** austenite dissolves up to about 2% C, ferrite only about 0.02%.
+> **Why it matters:** in quenching, the carbon dissolved in austenite cannot leave in time. It stays trapped and makes martensite hard.
+
+Q. A steel with 0.3% C is cooled slowly. Take 0.8% C for pearlite and 0.02% C for ferrite. How much pearlite does it contain?
+* 36%
+- 64%
+- 46%
+- 28%
+> **Given:** steel 0.3% C, ferrite 0.02% C, pearlite 0.8% C.
+> **Formula:** lever rule $W_P = \frac{C_0 - 0.02}{0.8 - 0.02}$
+> **Step 1:** 0.3 − 0.02 = 0.28.
+> **Step 2:** 0.8 − 0.02 = 0.78.
+> **Step 3:** 0.28 ÷ 0.78 = 0.359, so about **36% pearlite**. The other 64% is ferrite that formed before the eutectoid reaction.
+> **Quick estimate:** 0.3 ÷ 0.8 = 37.5%, if the little carbon in the ferrite is neglected.
+> **Typical mistake:** exchanging the arms of the lever gives 64%.
+= near((0.3 - 0.02) / (0.8 - 0.02), 0.359)
+
+Q. The microscope shows that a slowly cooled steel has 25% pearlite and 75% ferrite. Pearlite has 0.8% C, and the carbon in ferrite is neglected. What is the carbon content of the steel?
+* 0.20%
+- 0.25%
+- 0.60%
+- 0.32%
+> **Given:** share of pearlite 25%, carbon in pearlite 0.8%, carbon in ferrite ≈ 0.
+> **Formula:** carbon content = share of pearlite × 0.8%.
+> **Step 1:** 0.25 × 0.8 = **0.20%**. This is a mild steel.
+> **Typical mistakes:** 0.60% uses the share of ferrite, and 0.32% comes from dividing 0.25 by 0.8.
+> **Use:** the carbon content of an annealed steel can be estimated in this way from a micrograph.
+> **Limit:** it works only for slowly cooled steels below the eutectoid composition. After fast cooling there is more pearlite than the diagram shows.
+= near(0.25 * 0.8, 0.20)
+
+Q. Pearlite has 0.8% C, its ferrite 0.02% C and its cementite 6.67% C. What is the share of cementite in pearlite?
+* About 12%
+- About 50%
+- About 25%
+- About 88%
+> **Given:** pearlite 0.8% C, ferrite 0.02% C, cementite 6.67% C.
+> **Formula:** $W_{cem} = \frac{0.8 - 0.02}{6.67 - 0.02}$
+> **Step 1:** 0.8 − 0.02 = 0.78.
+> **Step 2:** 6.67 − 0.02 = 6.65.
+> **Step 3:** 0.78 ÷ 6.65 = 0.117, so **about 12%**. The other 88% is ferrite.
+> **In the picture:** the ferrite layers are therefore about 7 times as thick as the cementite layers.
+> **Effect:** ferrite makes pearlite tough and cementite makes it strong. Thin layers (fine pearlite) give a higher strength than thick ones.
+= near((0.8 - 0.02) / (6.67 - 0.02), 0.117)
+
+Q. A white cast iron has 3.0% C. Just below 1,147 °C it consists of austenite with 2.1% C and ledeburite with 4.3% C. How much ledeburite is there?
+* About 41%
+- About 59%
+- About 70%
+- About 21%
+> **Given:** alloy 3.0% C, austenite 2.1% C, ledeburite 4.3% C.
+> **Formula:** lever rule $W_L = \frac{3.0 - 2.1}{4.3 - 2.1}$
+> **Step 1:** 3.0 − 2.1 = 0.9.
+> **Step 2:** 4.3 − 2.1 = 2.2.
+> **Step 3:** 0.9 ÷ 2.2 = 0.409, so **about 41%**. The other 59% are primary crystals of austenite.
+> **Typical mistake:** 3.0 ÷ 4.3 = 70% forgets that the austenite also contains carbon.
+> **Name:** cast irons with less than 4.3% C are hypoeutectic, those with more are hypereutectic.
+= near((3.0 - 2.1) / (4.3 - 2.1), 0.409)
+
+Q. A steel with 0.5% C is cooled slowly to just below 727 °C. Take 0.02% C for ferrite and 6.67% C for cementite. What is the total share of cementite?
+* About 7%
+- About 62%
+- About 14%
+- About 3%
+> **Given:** steel 0.5% C, ferrite 0.02% C, cementite 6.67% C. All the cementite counts, also the one inside the pearlite.
+> **Formula:** $W_{cem} = \frac{C_0 - 0.02}{6.67 - 0.02}$
+> **Step 1:** 0.5 − 0.02 = 0.48.
+> **Step 2:** 6.67 − 0.02 = 6.65.
+> **Step 3:** 0.48 ÷ 6.65 = 0.072, so **about 7%**.
+> **Typical mistake:** 62% is the share of pearlite (0.48 ÷ 0.78). Pearlite is a mixture, cementite is a phase.
+> **Remember:** for phases the lever goes from ferrite to cementite. For constituents it goes from ferrite to pearlite.
+= near((0.5 - 0.02) / (6.67 - 0.02), 0.072)
+
+Q. What begins in a steel with 0.3% C when it cools slowly through the line A₃?
+* Ferrite separates from the austenite
+- Cementite separates from the austenite
+- Austenite changes completely into pearlite
+- Austenite separates from the liquid steel
+> **Right answer:** A₃ is the upper critical line of steels below the eutectoid composition. Under it austenite is no longer stable alone, and ferrite forms, mostly at the grain boundaries of the austenite.
+> **Cementite** separates at the line Acm, which belongs to steels above the eutectoid composition.
+> **Pearlite** forms only at A₁, at 727 °C, from the austenite that is left.
+> **Austenite from liquid** forms near 1,500 °C.
+> **Course of the line:** A₃ falls from about 910 °C for pure iron to 727 °C at the eutectoid point. So a steel with more carbon needs a lower hardening temperature.
+
+Q. A steel with 1.2% C cools slowly from the austenite region. Which phase separates first?
+* Cementite, mostly along the grain boundaries
+- Ferrite, mostly along the grain boundaries
+- Pearlite, in layers through the whole grains
+- Graphite, in long flakes through the grains
+> **Right answer:** the steel is hypereutectoid. When it crosses the line Acm, austenite can no longer hold all the carbon. The excess separates as cementite at the grain boundaries.
+> **Later:** at 727 °C the remaining austenite with the eutectoid composition changes into pearlite. So the final structure is pearlite inside a network of cementite.
+> **Effect:** the network makes the steel brittle. It is broken up by normalising and spheroidising.
+> **Ferrite first** occurs in steels below the eutectoid composition.
+> **Graphite flakes** are typical of grey cast iron and not of steel.
+
+Q. What happens to pure iron at the Curie temperature of about 768 °C?
+* It loses its ferromagnetism but keeps its BCC lattice
+- It loses its ferromagnetism and changes to the FCC lattice
+- It becomes ferromagnetic and changes to the HCP lattice
+- It begins to melt at the boundaries between the grains
+> **Right answer:** above 768 °C the elementary magnets lose their common order, so iron is only weakly attracted by a magnet. The crystal lattice stays BCC.
+> **Change of the lattice:** BCC changes to FCC only at about 910 °C (A₃).
+> **Name in the diagram:** the magnetic change is called A₂. It is no change of phase, and its line is often left out.
+> **Use in the shop:** a steel that no longer sticks to a magnet is near its hardening temperature.
+> **Others:** nickel has its Curie temperature at about 358 °C and cobalt at about 1,120 °C.
+
+Q. Why is the critical temperature Ar₁ of a steel on cooling lower than Ac₁ on heating?
+* The change needs time and starts late in both directions
+- The steel has lost part of its carbon during the heating
+- The latent heat is taken from the steel during the cooling
+- The thermometer always reads too low when a steel cools
+> **Right answer:** atoms must move for the change, and this takes time. On heating the change starts a little above the equilibrium temperature, and on cooling a little below it. The gap is called thermal hysteresis.
+> **Letters:** c comes from the French word "chauffage" (heating), r from "refroidissement" (cooling), and e stands for equilibrium.
+> **Effect of the rate:** the faster the heating or cooling, the larger the gap. With very slow changes both meet at 727 °C.
+> **Latent heat:** on cooling, heat is set free. Near Ar₁ a cooling steel even glows more brightly for a moment (recalescence).
+
+Q. Which difference between steel and cast iron can be read from the iron–carbon diagram?
+* Steel becomes fully austenitic when heated, cast iron does not
+- Cast iron becomes fully austenitic when heated, steel does not
+- Steel contains a eutectic mixture, cast iron contains none
+- Steel begins to melt at a lower temperature than cast iron
+> **Right answer:** the border lies at about 2% carbon, the largest amount that austenite can dissolve. A steel can be heated until all its carbon is dissolved in soft austenite. So it can be forged and rolled.
+> **Cast iron** has more carbon than austenite can take. A hard eutectic with cementite or graphite always remains, so it cannot be forged.
+> **Eutectic:** it is found in cast iron and not in steel.
+> **Melting:** cast iron begins to melt at about 1,150 °C. Steel melts at a higher temperature, so it is harder to cast.
+
+Q. What is the structure of a slowly cooled plain carbon steel with about 0.8% C?
+* Pearlite only
+- Ferrite only
+- Ferrite and pearlite in equal parts
+- Pearlite in a network of cementite
+> **Right answer:** 0.8% C is about the eutectoid composition. All the austenite changes into pearlite at 727 °C, so nothing separates before.
+> **Ferrite only:** nearly pure iron with less than about 0.02% C.
+> **Ferrite and pearlite in equal parts:** a steel with about 0.4% C.
+> **Pearlite in a network of cementite:** steels with clearly more carbon, for example 1.2%.
+> **Properties:** slowly cooled eutectoid steel has a tensile strength of about 800 MPa or a little more. Rails and strong wires have nearly this composition.
+> **Remember:** hypoeutectoid means below, hypereutectoid means above the eutectoid carbon content.
+
+Q. A steel with 0.20% C is held between A₁ and A₃. The ferrite has 0.02% C and the austenite 0.60% C. What share of the steel is austenite?
+* 31%
+- 69%
+- 33%
+- 23%
+> **Given:** steel 0.20% C, ferrite 0.02% C, austenite 0.60% C at this temperature.
+> **Formula:** $W_A = \frac{0.20 - 0.02}{0.60 - 0.02}$
+> **Step 1:** 0.20 − 0.02 = 0.18.
+> **Step 2:** 0.60 − 0.02 = 0.58.
+> **Step 3:** 0.18 ÷ 0.58 = 0.310, so **31% austenite** and 69% ferrite.
+> **Typical mistake:** 0.20 ÷ 0.60 = 33% forgets the carbon in the ferrite.
+> **Use:** a steel that is quenched from here has hard martensite islands in soft ferrite. Dual-phase steels for car bodies are made in this way.
+= near((0.20 - 0.02) / (0.60 - 0.02), 0.310)
+
+Q. An iron–carbon melt with 5% C cools down. Which solid forms first in the metastable iron–cementite system?
+* Cementite
+- Austenite
+- Ferrite
+- Pearlite
+> **Right answer:** 5% C is more than the eutectic composition of 4.3%, so the alloy is hypereutectic. The excess carbon separates first, in the form of long needles or plates of primary cementite.
+> **Then:** the liquid becomes poorer in carbon until it has 4.3% C. At 1,147 °C it freezes as ledeburite.
+> **Austenite** forms first in alloys between about 0.5% and 4.3% C.
+> **Ferrite and pearlite** form from austenite in the solid state and not from such a melt.
+> **In practice:** a slowly cooled iron with much silicon follows the stable system and gives graphite in place of cementite.
+
+Q. Why is the iron–cementite diagram called metastable?
+* Cementite can break up into iron and graphite in the long run
+- Cementite melts at once when it is heated above 727 °C
+- Cementite changes its carbon content with the temperature
+- Cementite dissolves in ferrite completely at room temperature
+> **Right answer:** the truly stable form of free carbon in iron is graphite. Cementite is only a state that lasts very long, because its decay is extremely slow in normal steels.
+> **When it does decay:** during long heating or with much silicon. Malleable cast iron is made in this way from white cast iron.
+> **Two diagrams:** iron–cementite (metastable) for steels and white cast iron, iron–graphite (stable) for grey cast iron. The lines lie very close to each other.
+> **Others:** cementite has a fixed carbon content, and ferrite dissolves almost none of it.
+
+Q. A steel has 0.8% carbon by weight. What is the carbon content in atomic per cent? (Atomic masses: Fe 55.85, C 12.01)
+* 3.6%
+- 0.8%
+- 0.17%
+- 17.2%
+> **Given:** 100 g of steel contains 0.8 g carbon and 99.2 g iron.
+> **Formula:** $x_C = \frac{m_C / M_C}{m_C / M_C + m_{Fe} / M_{Fe}}$
+> **Step 1:** moles of carbon = 0.8 ÷ 12.01 = 0.0666.
+> **Step 2:** moles of iron = 99.2 ÷ 55.85 = 1.776.
+> **Step 3:** 0.0666 ÷ (0.0666 + 1.776) = 0.0361 = **3.6%**.
+> **Meaning:** carbon atoms are light, so a small weight means many atoms. About every 28th atom of this steel is a carbon atom.
+> **Typical mistake:** 0.17% comes from multiplying by the ratio of the masses the wrong way round.
+= near((0.8 / 12.01) / (0.8 / 12.01 + 99.2 / 55.85), 0.0361)
+
+Q. Which structure of steel cannot be found in the iron–carbon equilibrium diagram?
+* Martensite
+- Austenite
+- Ferrite
+- Pearlite
+> **Right answer:** the diagram holds for very slow cooling, when the atoms have time to reach equilibrium. Martensite forms only by fast quenching, when the carbon is trapped. So it is not an equilibrium structure.
+> **Where martensite is shown:** in the TTT and CCT diagrams, which also have time as an axis. Bainite is found there too.
+> **Austenite, ferrite and cementite** are the phases of the diagram, and pearlite is the eutectoid mixture of ferrite and cementite.
+> **Remember:** the equilibrium diagram shows temperature and composition, but it says nothing about time, the shape of the grains or the hardness.
+
+Q. Which line of a phase diagram shows how much of a second metal a solid can dissolve at each temperature?
+* Solvus line
+- Liquidus line
+- Solidus line
+- Eutectic line
+> **Right answer:** the solvus is the limit of solubility in the solid state. Most solids dissolve less when they cool, so a second phase separates when the alloy crosses this line.
+> **Liquidus:** above it everything is liquid. **Solidus:** below it everything is solid. **Eutectic line:** the horizontal line at which the liquid changes into two solids.
+> **Use:** precipitation hardening needs a falling solvus. Duralumin is heated above it, quenched and then aged.
+> **In the iron–carbon diagram:** Acm is a solvus line. It shows how much carbon austenite can hold.
+
+Q. Why must the forging temperature of a steel stay clearly below the solidus line?
+* The grain boundaries would begin to melt and the steel would be spoiled
+- The steel would change into ferrite and could not be forged any more
+- The steel would lose its magnetism and could not be held in the tongs
+- The cementite network would return and make the steel too hard to forge
+> **Right answer:** the grain boundaries contain more impurities and melt first. Air enters there and forms oxides. The steel is then "burnt": it falls to pieces under the hammer, and only melting it again can help.
+> **Overheating** is less serious. It is heating far above A₃, which makes the grains coarse. Normalising can repair it.
+> **Ferrite** forms at low temperature and not near the solidus.
+> **Magnetism** is lost at about 770 °C already and does not matter for forging.
+> **Range in practice:** forging starts about 100 to 200 °C below the solidus. High-carbon steels start at a lower temperature than mild steel.
+
+Q. Which of these elements dissolves interstitially in iron, that is, in the gaps between the iron atoms?
+* Nitrogen
+- Nickel
+- Chromium
+- Manganese
+> **Right answer:** the nitrogen atom is much smaller than the iron atom, so it fits into the gaps of the lattice. Carbon, hydrogen and boron also dissolve in this way or mainly in this way.
+> **Nickel, chromium, manganese** have nearly the same size as iron (about 0.125 to 0.13 nm). They take the place of iron atoms and form substitutional solutions.
+> **Effect:** small atoms in gaps distort the lattice strongly and raise the hardness a lot, even in small amounts.
+> **Use:** nitriding and carburising work because small atoms diffuse quickly through the iron lattice.
+> **Side effect:** nitrogen in mild steel can cause strain ageing and brittleness.
