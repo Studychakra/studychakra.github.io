@@ -888,7 +888,7 @@ Q. A follower moves with uniform velocity during its rise. What is its accelerat
 - Equal to g
 > The velocity changes suddenly. So the corners are rounded, or another motion is chosen.
 
-Q. Which motion gives the smallest largest acceleration for the same lift and time?
+Q. For the same lift and time, which follower motion has the lowest peak of acceleration?
 * Uniform acceleration and retardation (parabolic)
 - Simple harmonic motion
 - Cycloidal motion

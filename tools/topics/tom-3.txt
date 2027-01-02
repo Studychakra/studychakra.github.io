@@ -1,0 +1,1086 @@
+## Flywheel and turning moment
+
+Q. The function of a flywheel is to
+* even out the speed changes within one cycle
+- keep the mean speed constant when the load changes
+- raise the power of the engine
+- control the fuel supply
+> It stores energy when there is too much and gives it back when there is too little.
+
+Q. What does a governor do that a flywheel cannot?
+* It adapts the fuel supply to the load
+- It stores energy during the power stroke
+- It lowers the speed changes within one cycle
+- It balances the crankshaft
+> The flywheel acts inside every cycle, the governor only when the load and so the mean speed change.
+
+Q. The energy stored in a turning flywheel is
+* $\frac{1}{2} I \omega^2$
+- $I \omega$
+- $\frac{1}{2} I \omega$
+- $I \omega^2$
+> I is the mass moment of inertia in kg·m².
+
+Q. A flywheel has I = 20 kg·m² and turns at 30 rad/s. What energy does it store?
+* 9 kJ
+- 18 kJ
+- 0.6 kJ
+- 0.3 kJ
+> ½ × 20 × 900 = 9,000 J.
+= .5 * 20 * 900 == 9000
+
+Q. The coefficient of fluctuation of speed is
+* $\frac{N_1 - N_2}{N}$
+- $\frac{N_1 + N_2}{2N}$
+- $\frac{N}{N_1 - N_2}$
+- $\frac{N_1}{N_2}$
+> N₁ is the largest, N₂ the smallest and N the mean speed.
+
+Q. The largest speed of a flywheel is 306 rpm and the smallest 294 rpm. What is the coefficient of fluctuation of speed?
+* 0.04
+- 0.02
+- 0.12
+- 0.96
+> Mean speed 300 rpm, and 12 ÷ 300 = 0.04.
+= near((306 - 294) / 300, .04)
+
+Q. The coefficient of steadiness is
+* the inverse of the coefficient of fluctuation of speed
+- the same as the coefficient of fluctuation of speed
+- the ratio of largest to smallest energy
+- the square of the mean speed
+> With a fluctuation of 0.02 it is 50.
+= near(1 / .02, 50)
+
+Q. The fluctuation of energy of a flywheel is
+* $I \omega^2 C_s$
+- $\frac{1}{2} I \omega^2 C_s$
+- $I \omega C_s$
+- $\frac{I \omega^2}{C_s}$
+> $C_s$ is the coefficient of fluctuation of speed. It is the same as $2 E C_s$, with E as the mean energy.
+
+Q. A flywheel with I = 50 kg·m² turns at a mean speed of 20 rad/s, and the coefficient of fluctuation of speed is 0.05. What is the fluctuation of energy?
+* 1,000 J
+- 500 J
+- 50 J
+- 2,000 J
+> 50 × 400 × 0.05 = 1,000 J.
+= near(50 * 400 * .05, 1000)
+
+Q. An engine has an energy fluctuation of 2,000 J at 40 rad/s. The speed fluctuation must not exceed 0.02. Which moment of inertia is needed?
+* 62.5 kg·m²
+- 125 kg·m²
+- 31.3 kg·m²
+- 2.5 kg·m²
+> I = 2,000 ÷ (1,600 × 0.02) = 62.5.
+= near(2000 / (1600 * .02), 62.5)
+
+Q. The coefficient of fluctuation of energy is the ratio of
+* the largest fluctuation of energy to the work done per cycle
+- the largest energy to the smallest energy of the flywheel
+- the work done per cycle to the heat supplied
+- the mean torque to the largest torque
+> It depends on the kind of engine and the number of cylinders.
+
+Q. The area under the turning moment diagram of one cycle gives
+* the work done per cycle
+- the mean speed
+- the power of the engine
+- the energy of the flywheel
+> Torque × angle = work. Divided by the angle of the cycle it gives the mean torque.
+
+Q. The cycle of a single-cylinder four-stroke engine in the turning moment diagram covers
+* 720°
+- 360°
+- 180°
+- 540°
+> Only one of its four strokes gives work, so the torque changes very much.
+
+Q. Where is the speed of the flywheel the largest?
+* Where the torque curve crosses the mean torque line from above to below
+- Where the torque is the largest
+- Where the torque is zero
+- Where the torque curve crosses the mean line from below to above
+> As long as the torque is larger than the mean, the flywheel gets faster.
+
+Q. Which engine needs the heaviest flywheel for the same power and speed?
+* Single-cylinder four-stroke engine
+- Six-cylinder four-stroke engine
+- Four-cylinder four-stroke engine
+- Steam turbine
+> It has only one power stroke in two turns.
+
+Q. An engine does 3,000 J of work in each cycle of 720°. What is the mean torque?
+* 239 N·m
+- 477 N·m
+- 955 N·m
+- 4.2 N·m
+> 3,000 ÷ 4π = 239 N·m.
+= near(3000 / (4 * pi), 238.7)
+
+Q. The excess areas of a turning moment diagram above and below the mean line are in order +400, −500, +300 and −200 J. What is the largest fluctuation of energy?
+* 500 J
+- 400 J
+- 300 J
+- 1,400 J
+> Energies: E, E + 400, E − 100, E + 200, E. So 400 − (−100) = 500 J.
+= 400 - (400 - 500) == 500
+
+Q. For the same mass and outer size, a rim type flywheel is better than a solid disc because
+* its mass is farther from the axis, so its moment of inertia is larger
+- it is always cheaper to cast and to machine
+- its stress is zero
+- it turns faster
+> I = mk², and for a thin rim the radius of gyration k is nearly the mean radius.
+
+Q. The moment of inertia of a solid disc of mass m and radius r about its axis is
+* $\frac{1}{2} m r^2$
+- $m r^2$
+- $\frac{2}{5} m r^2$
+- $\frac{1}{4} m r^2$
+> For a thin rim it is mr², twice as much.
+
+Q. The hoop stress in the rim of a flywheel due to its rotation is
+* $\rho v^2$
+- $\frac{1}{2} \rho v^2$
+- $\rho v$
+- $\frac{v^2}{\rho}$
+> ρ is the density and v the speed of the rim. So the safe rim speed of cast iron is only about 25 to 30 m/s.
+
+Q. A cast iron rim (density 7,200 kg/m³) has a speed of 25 m/s. What is its hoop stress?
+* 4.5 MPa
+- 9 MPa
+- 0.18 MPa
+- 2.25 MPa
+> 7,200 × 625 = 4.5 × 10⁶ Pa.
+= near(7200 * 625, 4.5e6)
+
+Q. Why does a punching machine have a flywheel?
+* A small motor can then give the large energy for a short punch
+- The punch must turn
+- The motor must run slower after each punch
+- The sheet must be cooled
+> The motor works all the time, and the flywheel gives its energy only during the punch.
+
+Q. A punching press needs 6,000 J for a hole. The punch takes one fifth of the cycle, and the motor supplies energy evenly. How much must the flywheel give?
+* 4,800 J
+- 1,200 J
+- 6,000 J
+- 3,000 J
+> The motor gives only one fifth, 1,200 J, during the punch.
+= 6000 * (1 - 1 / 5) == 4800
+
+Q. A punching press needs 6,000 J for each hole and makes 20 holes per minute. What is the power of the motor without loss?
+* 2 kW
+- 6 kW
+- 20 kW
+- 0.3 kW
+> 6,000 × 20 ÷ 60 = 2,000 W.
+= 6000 * 20 / 60 == 2000
+
+Q. The mean speed of a flywheel is doubled. With the same fluctuation of energy and inertia, the coefficient of fluctuation of speed becomes
+* one quarter
+- half
+- double
+- four times
+> $C_s = \frac{\Delta E}{I \omega^2}$. So a flywheel is placed on the faster shaft.
+= 1 / 2 ** 2 == .25
+
+Q. The speed of a flywheel falls from 20 to 18 rad/s while it gives 760 J. What is its moment of inertia?
+* 20 kg·m²
+- 10 kg·m²
+- 40 kg·m²
+- 380 kg·m²
+> ½I (400 − 324) = 760, so I = 760 ÷ 38.
+= 760 / (.5 * (400 - 324)) == 20
+
+Q. A flywheel of 10 kg·m² must reach 50 rad/s in 5 s from rest. What torque is needed?
+* 100 N·m
+- 500 N·m
+- 250 N·m
+- 2,500 N·m
+> α = 50 ÷ 5 = 10 rad/s², and 10 × 10 = 100.
+= 10 * 50 / 5 == 100
+
+Q. The turning moment on a crank of a steam engine is zero
+* at both dead centres
+- in the middle of the stroke
+- only at the inner dead centre
+- at no position
+> There the line of the connecting rod goes through the centre of the crankshaft.
+
+Q. Crank effort is the component of the force in the connecting rod that is
+* at a right angle to the crank
+- along the crank
+- along the cylinder axis
+- at a right angle to the cylinder axis
+> The component along the crank loads only the bearings of the crankshaft.
+
+Q. In a petrol engine, the thrust of the piston on the cylinder wall is caused by
+* the slant of the connecting rod
+- the weight of the piston
+- the spring of the valves
+- the friction of the rings
+> It is $F \tan \varphi$, with φ as the angle of the rod to the cylinder axis.
+
+Q. The speed of an engine with a flywheel still changes a little in every cycle because
+* the flywheel can take up energy only by changing its speed
+- the governor moves all the time
+- the flywheel has no mass
+- the load is always changing
+> A larger moment of inertia makes the change smaller, but never zero.
+
+Q. Typical values for the coefficient of fluctuation of speed are
+* 0.2 for punching machines and 0.003 for generators
+- 0.003 for punching machines and 0.2 for generators
+- 1 for both
+- 5 for pumps and 10 for generators
+> Generators need a very even speed to keep the voltage and frequency steady.
+
+Q. The flywheel of a car is also used to
+* carry the starter ring gear and the clutch
+- drive the camshaft directly
+- cool the engine oil
+- measure the speed of the car
+> The pinion of the starter motor meshes with its ring gear.
+
+Q. A disc of 40 kg has a radius of 0.5 m. What is its moment of inertia about its axis?
+* 5 kg·m²
+- 10 kg·m²
+- 20 kg·m²
+- 2.5 kg·m²
+> ½ × 40 × 0.25 = 5.
+= .5 * 40 * .25 == 5
+
+Q. A rim type flywheel of 200 kg has a radius of gyration of 0.5 m. What is its moment of inertia?
+* 50 kg·m²
+- 100 kg·m²
+- 25 kg·m²
+- 400 kg·m²
+> mk² = 200 × 0.25.
+= 200 * .25 == 50
+
+Q. Two flywheels have the same mass and speed, but the second has twice the radius of gyration. It stores
+* 4 times the energy
+- twice the energy
+- the same energy
+- half the energy
+> The energy is proportional to k².
+= 2 ** 2 == 4
+
+## Governors
+
+Q. In which governor do the balls work against a spring?
+* Hartnell governor
+- Watt governor
+- Porter governor
+- Proell governor
+> The other three are loaded by weight.
+
+Q. The height of a Watt governor is (ω = angular speed of the spindle)
+* $\frac{g}{\omega^2}$
+- $\frac{\omega^2}{g}$
+- $\frac{g}{\omega}$
+- $g \omega^2$
+> In metres it is about $\frac{895}{N^2}$. It does not depend on the mass of the balls.
+
+Q. What is the height of a Watt governor at 60 rpm?
+* 0.25 m
+- 0.50 m
+- 14.9 m
+- 0.06 m
+> 895 ÷ 3,600 = 0.25 m.
+= near(895 / 3600, .2486)
+
+Q. Why is the Watt governor suitable only for low speeds?
+* At high speed its height changes very little with the speed
+- Its balls become too heavy
+- Its spring breaks
+- Its friction becomes zero
+> The height falls with 1/N². Above about 60 to 80 rpm the movement of the sleeve is too small.
+
+Q. What does a Porter governor have that a Watt governor does not have?
+* A heavy central load on the sleeve
+- A spring on the sleeve
+- Balls on an extension of the lower links
+- An inertia arm
+> The load raises the working speed and the force of the sleeve.
+
+Q. A Porter governor (equal arms with pivots on the axis) has balls of 5 kg each and a sleeve load of 20 kg. Compared with a Watt governor at the same speed, its height is
+* 5 times as large
+- 4 times as large
+- equal
+- one fifth
+> $h = \frac{m + M}{m} \cdot \frac{g}{\omega^2}$, and (5 + 20) ÷ 5 = 5.
+= (5 + 20) / 5 == 5
+
+Q. The same Porter governor (balls 5 kg, load 20 kg) turns at 150 rpm. What is its height?
+* 0.199 m
+- 0.040 m
+- 0.398 m
+- 0.995 m
+> 895 ÷ 22,500 × 5 = 0.199 m.
+= near(895 / 22500 * 5, .1989)
+
+Q. In a Proell governor, the balls are fixed
+* to an extension of the lower links
+- to the sleeve
+- to the upper links at their middle
+- to a bell crank lever
+> So it needs less ball mass than a Porter governor for the same speed.
+
+Q. The bell crank levers of a Hartnell governor have at their ends
+* a ball on one arm and a roller that lifts the sleeve on the other
+- two balls of different mass on the two arms
+- a spring on one arm and a weight on the other
+- a brake block on one arm and a ball on the other
+> The spring presses the sleeve down from above.
+
+Q. A governor is called isochronous when
+* its equilibrium speed is the same for all radii of the balls
+- it turns at the speed of the engine
+- it has no moving parts
+- its sleeve cannot move
+> The range of speed is then zero.
+
+Q. Which governor can be made isochronous, at least in theory?
+* Hartnell governor
+- Watt governor
+- Porter governor
+- Porter governor with a heavy sleeve
+> Weight-loaded governors cannot, because their height must change with the speed.
+
+Q. Hunting of a governor means that
+* the sleeve moves up and down all the time around the mean position
+- the sleeve sticks at its lowest position
+- the balls stop turning
+- the governor is too slow to react
+> A governor that is too sensitive hunts.
+
+Q. A governor is sensitive if
+* a small change of speed causes a large movement of the sleeve
+- a large change of speed causes a small movement of the sleeve
+- its friction is large
+- its balls are very heavy
+> Sensitiveness is often given as $\frac{N_2 - N_1}{N}$, where a smaller value means a more sensitive governor.
+
+Q. A governor is stable if, with a larger radius of the balls,
+* the equilibrium speed rises
+- the equilibrium speed falls
+- the equilibrium speed stays the same
+- the sleeve does not move
+> For every speed there is then only one radius.
+
+Q. The effort of a governor is
+* the mean force that acts on the sleeve for a given change of speed
+- the force that lifts one ball
+- the torque that turns the spindle
+- the weight of the sleeve
+> The change of speed is usually taken as 1%.
+
+Q. The power of a governor is the product of
+* effort and lift of the sleeve
+- torque and speed of the spindle
+- weight of the balls and their radius
+- effort and speed of the sleeve
+> It is the work done at the sleeve for a given percentage change of speed.
+
+Q. A governor has a mean effort of 20 N and a sleeve lift of 15 mm. What is its power?
+* 0.3 N·m
+- 3 N·m
+- 300 N·m
+- 1.33 N·m
+> 20 × 0.015 = 0.3 N·m.
+= near(20 * .015, .3)
+
+Q. The controlling force of a governor is
+* the inward force that balances the centrifugal force of the balls
+- the outward force of the spring on the sleeve
+- the force that moves the throttle valve
+- the friction at the sleeve
+> In a Hartnell governor it comes from the spring, in a Porter governor from the weights.
+
+Q. The controlling force curve of a spring-loaded governor is F = ar. This governor is
+* isochronous
+- stable
+- unstable
+- always hunting because of its large friction
+> The centrifugal force is also proportional to r, so they balance at only one speed.
+
+Q. The controlling force of a spring-loaded governor is F = ar − b with b > 0. The governor is
+* stable
+- unstable
+- isochronous
+- without effort
+> With a larger radius the speed for balance becomes higher. F = ar + b is unstable.
+
+Q. How can a stable Hartnell governor (F = ar − b) be made isochronous?
+* By tightening the spring more at the start
+- By loosening the spring
+- By taking off the balls
+- By making the sleeve heavier and the spring softer
+> The line then moves up until it goes through the origin.
+
+Q. What is the effect of friction at the sleeve?
+* The governor becomes insensitive in a small range of speed
+- The governor becomes isochronous
+- The governor reacts faster
+- The height of the governor becomes zero
+> The speed must change a little before the sleeve starts to move.
+
+Q. The smallest and the largest speed of a governor are 290 and 310 rpm. What is its range of speed?
+* 20 rpm
+- 300 rpm
+- 600 rpm
+- 10 rpm
+> Without friction it is the difference between both equilibrium speeds.
+= 310 - 290 == 20
+
+Q. The same governor works between 290 and 310 rpm. What is its sensitiveness as the ratio of the range to the mean speed?
+* 6.7%
+- 3.3%
+- 20%
+- 93%
+> 20 ÷ 300 = 0.067.
+= near(20 / 300, .0667)
+
+Q. The sleeve of a governor moves up. What happens to the fuel supply of the engine?
+* It is reduced
+- It is raised
+- It stays the same
+- It is always shut off at once
+> The sleeve rises when the speed is too high, so after the load has become smaller.
+
+Q. The load on an engine suddenly becomes smaller. What happens first?
+* The speed rises and the balls move outward
+- The speed falls and the balls move inward
+- The sleeve moves down
+- The balls stop
+> Then the sleeve closes the throttle a little, until the speed is in balance again.
+
+Q. An inertia governor reacts mainly to
+* the angular acceleration of the spindle
+- the temperature of the engine
+- the weight of the sleeve
+- the pressure of the steam
+> It works faster than a centrifugal governor, but it is hard to balance.
+
+Q. Which governor was used in old gramophones?
+* Pickering governor
+- Porter governor
+- Proell governor
+- Watt governor
+> Three leaf springs with a small weight each are bent outward and press a disc on a brake.
+
+Q. Quality governing of a diesel engine means that
+* the amount of fuel changes while the air stays nearly the same
+- the amount of the mixture changes at a constant ratio
+- some power strokes are left out
+- the compression ratio changes
+> Petrol engines use quantity governing. Leaving out explosions is called hit-and-miss governing.
+
+Q. Each ball of a Hartnell governor has 2 kg and turns at a radius of 0.1 m with 30 rad/s. What is the centrifugal force of a ball?
+* 180 N
+- 60 N
+- 6 N
+- 1,800 N
+> mrω² = 2 × 0.1 × 900.
+= near(2 * .1 * 900, 180)
+
+Q. In a Hartnell governor with equal arms, the centrifugal force of a ball rises by 450 N while the radius grows by 15 mm. What is the stiffness of the spring?
+* 60 N/mm
+- 30 N/mm
+- 15 N/mm
+- 120 N/mm
+> The sleeve force is twice the ball force, and the lift is equal to the change of radius: 900 ÷ 15.
+= 2 * 450 / 15 == 60
+
+Q. The spring of a Hartnell governor is replaced by a stiffer one. The governor becomes
+* less sensitive
+- more sensitive
+- isochronous
+- a Porter governor
+> The same change of speed moves the sleeve less.
+
+Q. The mean speed of a governor is 200 rpm, and friction at the sleeve allows speeds from 198 to 202 rpm at the same radius. The coefficient of insensitiveness is
+* 0.02
+- 0.01
+- 0.04
+- 2
+> (202 − 198) ÷ 200 = 0.02.
+= near(4 / 200, .02)
+
+Q. The height of a governor is measured from the
+* plane of the balls to the point where the arms meet the axis
+- sleeve to the top of the spindle
+- centre of one ball to the centre of the other
+- sleeve to the plane of the balls
+> If the arms are pivoted away from the axis, their lines are extended until they meet it.
+
+Q. The speed of a Watt governor rises by 10%. Its height becomes about
+* 83% of the old height
+- 90% of the old height
+- 110% of the old height
+- 121% of the old height
+> 1 ÷ 1.1² = 0.826.
+= near(1 / 1.21, .826)
+
+Q. Modern steam turbines are usually governed by
+* an electro-hydraulic system with speed sensors
+- a Watt governor that moves the valve by hand
+- a flywheel without any valve
+- a Pickering governor
+> The sensor measures the speed, and oil pressure moves the heavy steam valves.
+
+## Balancing and gyroscopic couple
+
+Q. Why are rotating parts balanced?
+* To avoid dynamic forces on the bearings and vibration
+- To raise their speed
+- To make them lighter
+- To lower their temperature
+> The force of an unbalanced mass grows with the square of the speed.
+
+Q. The centrifugal force of an unbalanced mass m at the radius r is
+* $m r \omega^2$
+- $m r \omega$
+- $\frac{m \omega^2}{r}$
+- $\frac{1}{2} m r \omega^2$
+> At twice the speed the force is four times as large.
+
+Q. An unbalanced mass of 10 g sits at a radius of 0.1 m of a rotor that turns at 6,000 rpm. What force acts on the rotor?
+* 395 N
+- 0.63 N
+- 39.5 N
+- 3,950 N
+> ω = 628 rad/s: 0.01 × 0.1 × 628² = 395 N, the weight of about 40 kg.
+= near(.01 * .1 * (200 * pi) ** 2, 394.8)
+
+Q. A rotor is statically balanced when
+* its centre of mass lies on the axis of rotation
+- it can turn at any speed without couples
+- its mass is zero
+- its bearings carry no load at all
+> Put on level rails, it then stays at rest in every position.
+
+Q. For full dynamic balance of a shaft with several masses,
+* the sum of the forces and the sum of the couples must be zero
+- only the sum of the forces must be zero
+- only the sum of the couples must be zero
+- all masses must be equal
+> Otherwise a couple shakes the bearings, even if the shaft is statically balanced.
+
+Q. A mass of 4 kg at a radius of 100 mm is balanced in the same plane by a mass at 200 mm. How large must this mass be?
+* 2 kg
+- 4 kg
+- 8 kg
+- 1 kg
+> m × r must be equal: 4 × 100 = 2 × 200.
+= 4 * 100 / 200 == 2
+
+Q. A single unbalanced mass is balanced in other planes. How many balancing planes are needed at least?
+* Two
+- One
+- Three
+- Four
+> One mass in another plane would leave a couple.
+
+Q. Two masses of 3 kg and 4 kg sit on a disc at the same radius of 100 mm and at a right angle to each other. Which mass balances both at 100 mm?
+* 5 kg
+- 7 kg
+- 1 kg
+- 3.5 kg
+> Vector sum: √(9 + 16) = 5, in the opposite direction.
+= sqrt(3 ** 2 + 4 ** 2) == 5
+
+Q. Two equal masses sit on a shaft at 180° to each other in two different planes. The shaft is
+* statically balanced but dynamically unbalanced
+- balanced in every way
+- statically unbalanced
+- dynamically balanced but statically unbalanced
+> The forces cancel, but they form a couple.
+
+Q. Car wheels are balanced by
+* small weights on both sides of the rim
+- a higher tyre pressure
+- a heavier axle
+- filling the tyre with water
+> Two planes are needed for dynamic balance.
+
+Q. The primary unbalanced force of a reciprocating engine is
+* $m r \omega^2 \cos \theta$
+- $m r \omega^2 \frac{\cos 2\theta}{n}$
+- $m r \omega \sin \theta$
+- $m r \omega^2 \tan \theta$
+> The second formula is the secondary force, with n as the ratio of rod length to crank radius.
+
+Q. How often does the secondary force of an engine reach its largest value compared with the primary force?
+* Twice as often
+- Half as often
+- Equally often
+- Four times as often
+> It contains cos 2θ and so has twice the frequency.
+
+Q. The reciprocating mass of an engine is 2 kg, the crank radius 50 mm and ω = 100 rad/s. What is the largest primary force?
+* 1,000 N
+- 10 N
+- 500 N
+- 2,000 N
+> 2 × 0.05 × 10,000 = 1,000 N.
+= near(2 * .05 * 10000, 1000)
+
+Q. In the same engine (largest primary force 1,000 N), the connecting rod is 4 times as long as the crank. What is the largest secondary force?
+* 250 N
+- 4,000 N
+- 1,000 N
+- 62.5 N
+> 1,000 ÷ 4.
+= 1000 / 4 == 250
+
+Q. Why is the reciprocating mass of a single-cylinder engine balanced only partly by a rotating mass?
+* Full balance would only turn the unbalanced force by 90°
+- The crankshaft would become too light
+- Full balance would need a longer piston
+- The secondary force would become zero
+> The rotating mass has a component at a right angle to the stroke. So often about half to two thirds is balanced.
+
+Q. In a locomotive, the hammer blow is caused by
+* the vertical component of the mass that balances the reciprocating parts
+- the steam pressure on the piston
+- the weight of the coupling rod
+- the brakes on the wheels
+> At high speed it could lift the wheel from the rail.
+
+Q. The variation of the tractive force of a locomotive comes from
+* the unbalanced part of the primary force along the line of stroke
+- the weight of the train
+- the hammer blow
+- the friction in the bearings of the axles
+> Hammer blow acts up and down, the tractive force along the rail.
+
+Q. The swaying couple of a two-cylinder locomotive acts because
+* the cylinder lines are at a distance from the middle of the engine
+- the wheels are not round
+- the track is not straight
+- the boiler is too heavy
+> The unbalanced forces of both cylinders turn the engine to the left and right.
+
+Q. In a four-cylinder in-line four-stroke engine with the usual crankshaft,
+* the primary forces are balanced, the secondary forces are not
+- the secondary forces are balanced, the primary forces are not
+- all forces are balanced
+- no force is balanced
+> The cranks are at 0°, 180°, 180° and 0°. Large engines of this kind often have two balancer shafts.
+
+Q. Which of these in-line four-stroke engines is the best balanced?
+* Six-cylinder engine
+- Single-cylinder engine
+- Three-cylinder engine
+- Two-cylinder engine with cranks at 180°
+> Its primary and secondary forces and couples are all balanced.
+
+Q. In a three-cylinder in-line engine with cranks at 120°, the unbalanced parts are
+* the couples
+- the primary forces
+- the secondary forces
+- both primary and secondary forces
+> The forces cancel, but the engine tries to rock end to end.
+
+Q. The method of direct and reverse cranks is used for
+* radial and V-engines
+- belt drives
+- governors
+- flywheels of punching machines
+> The reciprocating mass is replaced by two halves that turn in opposite directions.
+
+Q. The gyroscopic couple is (I = moment of inertia, ω = spin, ω_p = precession)
+* I ω ω_p
+- I ω² ω_p
+- I ω ÷ ω_p
+- ½ I ω²
+> It appears when the axis of a spinning body is turned.
+
+Q. A rotor with I = 10 kg·m² spins at 100 rad/s, and its axis turns with 0.2 rad/s. What is the gyroscopic couple?
+* 200 N·m
+- 20 N·m
+- 5,000 N·m
+- 1,000 N·m
+> 10 × 100 × 0.2 = 200.
+= near(10 * 100 * .2, 200)
+
+Q. The axes of spin, precession and couple of a gyroscope are
+* at right angles to each other
+- all parallel
+- two parallel and one at a right angle
+- at 45° to each other
+> So a push on the axis makes it move sideways.
+
+Q. The propeller of an aeroplane turns clockwise, seen from behind. The plane turns left. What does the gyroscopic effect do?
+* It lifts the nose and lowers the tail
+- It lowers the nose and lifts the tail
+- It rolls the plane to the left
+- It has no effect
+> In a right turn the nose is pressed down.
+
+Q. The turbine rotor of a ship lies along the ship. During which movement is there no gyroscopic effect?
+* Rolling
+- Pitching
+- Turning to the left
+- Turning to the right
+> The axis of rolling is parallel to the axis of the rotor, so the rotor axis keeps its direction.
+
+Q. The bow of a ship rises by pitching. Its rotor turns clockwise, seen from the stern. The gyroscopic effect turns the ship
+* to the right (starboard)
+- to the left (port)
+- upside down
+- not at all
+> When the bow goes down, the ship is turned to the left.
+
+Q. A car goes through a curve. The gyroscopic effect of its wheels
+* adds to the load on the outer wheels
+- adds to the load on the inner wheels
+- loads only the front wheels
+- lifts the whole car evenly
+> It acts in the same sense as the centrifugal force, so both try to tip the car outward.
+
+Q. Why does a motorcyclist lean inward in a curve?
+* To balance the centrifugal and the gyroscopic couple
+- To make the wheel base longer
+- To raise the friction of the tyres to infinity
+- To make the speed smaller
+> The couple of the weight then acts against the other two couples.
+
+Q. A wheel spins at 50 rad/s with I = 2 kg·m². A couple of 20 N·m turns its axis. What is the angular velocity of precession?
+* 0.2 rad/s
+- 5 rad/s
+- 0.4 rad/s
+- 2,000 rad/s
+> 20 ÷ (2 × 50) = 0.2.
+= near(20 / (2 * 50), .2)
+
+Q. A car drives at 20 m/s through a curve with a radius of 100 m. What is the angular velocity of precession of its wheels?
+* 0.2 rad/s
+- 5 rad/s
+- 2,000 rad/s
+- 0.05 rad/s
+> v ÷ R = 20 ÷ 100.
+= near(20 / 100, .2)
+
+Q. Where is the gyroscope used?
+* In the gyrocompass and for the control of ships and aircraft
+- In the lathe for cutting threads
+- In the boiler for measuring pressure
+- In the screw jack for lifting
+> Its axis keeps its direction in space. Modern phones have tiny sensors for the same purpose.
+
+Q. A disc is balanced with 20 g at a radius of 150 mm. Which mass does the same at 100 mm?
+* 30 g
+- 13 g
+- 20 g
+- 45 g
+> 20 × 150 ÷ 100 = 30.
+= 20 * 150 / 100 == 30
+
+Q. The speed of an unbalanced rotor is raised from 1,000 to 3,000 rpm. The force on its bearings due to the unbalance becomes
+* 9 times as large
+- 3 times as large
+- 6 times as large
+- the same
+> It is proportional to ω².
+= 3 ** 2 == 9
+
+## Vibrations and whirling
+
+Q. The natural frequency of a mass m on a spring of stiffness k is
+* $\frac{1}{2\pi} \sqrt{\frac{k}{m}}$
+- $\frac{1}{2\pi} \sqrt{\frac{m}{k}}$
+- $2\pi \sqrt{\frac{k}{m}}$
+- $\frac{1}{2\pi} \cdot \frac{k}{m}$
+> A stiffer spring raises it, a larger mass lowers it.
+
+Q. A mass of 2 kg hangs on a spring of 800 N/m. What is its natural circular frequency?
+* 20 rad/s
+- 400 rad/s
+- 40 rad/s
+- 3.2 rad/s
+> √(800 ÷ 2) = 20. In hertz it is 20 ÷ 2π = 3.2.
+= sqrt(800 / 2) == 20
+
+Q. A mass bends its support by 10 mm with its weight. What is the natural frequency of its vertical vibration?
+* 5 Hz
+- 0.5 Hz
+- 31 Hz
+- 10 Hz
+> $f = \frac{1}{2\pi} \sqrt{\frac{g}{\delta}}$ = √(9.81 ÷ 0.01) ÷ 6.28 = 5 Hz.
+= near(sqrt(9.81 / .01) / (2 * pi), 4.985)
+
+Q. The mass on a spring is made 4 times as large. The natural frequency becomes
+* half
+- one quarter
+- double
+- 4 times as large
+> It falls with the square root of the mass.
+= 1 / sqrt(4) == .5
+
+Q. Two springs of 300 N/m and 600 N/m work in parallel. What is the total stiffness?
+* 900 N/m
+- 200 N/m
+- 450 N/m
+- 300 N/m
+> In parallel the stiffnesses are added.
+= 300 + 600 == 900
+
+Q. Two springs of 300 N/m and 600 N/m work in series. What is the total stiffness?
+* 200 N/m
+- 900 N/m
+- 450 N/m
+- 300 N/m
+> 300 × 600 ÷ 900 = 200.
+= 300 * 600 / 900 == 200
+
+Q. A spring is cut into two equal halves. The stiffness of each half is
+* double
+- half
+- the same
+- one quarter
+> Half the number of coils gives half the deflection under the same load.
+
+Q. Vibrations of a shaft in which the particles move parallel to its axis are called
+* longitudinal
+- transverse
+- torsional
+- forced
+> In transverse vibrations they move at a right angle to the axis, and in torsional ones on circles around it.
+
+Q. Resonance happens when
+* the frequency of the force is equal to the natural frequency
+- the damping is very large
+- the force is constant
+- the mass is zero
+> Without damping the amplitude would grow without limit.
+
+Q. Why do soldiers not march in step over a bridge?
+* Their steps could match the natural frequency of the bridge
+- The bridge would become heavier
+- The bridge would become too stiff
+- The noise would be too loud
+> In 1831 the Broughton suspension bridge in England broke in this way.
+
+Q. The critical damping coefficient of a system with the mass m and the stiffness k is
+* $2 \sqrt{k m}$
+- $\sqrt{k m}$
+- $2 \sqrt{\frac{k}{m}}$
+- $\frac{k}{2m}$
+> It is the same as $2 m \omega_n$.
+
+Q. A system has m = 4 kg and k = 100 N/m. What is its critical damping coefficient?
+* 40 N·s/m
+- 20 N·s/m
+- 10 N·s/m
+- 400 N·s/m
+> 2 × √(100 × 4) = 40.
+= 2 * sqrt(400) == 40
+
+Q. The damping ratio is 1. The system
+* comes back to rest in the shortest time without swinging
+- swings with constant amplitude
+- swings with falling amplitude
+- moves away from rest for ever
+> This is critical damping. The recoil of a gun is damped in this way.
+
+Q. A system with a damping ratio of more than 1
+* returns slowly to its rest position without swinging
+- swings faster than without damping
+- has infinite amplitude at resonance
+- has no mass
+> It is overdamped, as in a door closer.
+
+Q. The frequency of damped vibration is, compared with that without damping,
+* a little smaller
+- a little larger
+- exactly equal
+- twice as large
+> $\omega_d = \omega_n \sqrt{1 - \zeta^2}$
+
+Q. An undamped system has ω_n = 50 rad/s. With a damping ratio of 0.6, what is its damped circular frequency?
+* 40 rad/s
+- 30 rad/s
+- 50 rad/s
+- 20 rad/s
+> 50 × √(1 − 0.36) = 50 × 0.8.
+= near(50 * sqrt(1 - .36), 40)
+
+Q. Logarithmic decrement is the natural logarithm of
+* the ratio of two amplitudes that follow each other
+- the ratio of mass to stiffness
+- the natural frequency
+- the damping force
+> For small damping it is nearly $2 \pi \zeta$.
+
+Q. Two amplitudes that follow each other are 20 mm and 10 mm. What is the logarithmic decrement?
+* 0.693
+- 2
+- 0.5
+- 0.301
+> ln 2 = 0.693.
+= near(ln(2), .693)
+
+Q. With viscous damping, the damping force is proportional to
+* the velocity
+- the displacement
+- the acceleration
+- the weight
+> In dry (Coulomb) friction the force is constant, and the amplitude falls by the same amount in every cycle.
+
+Q. At resonance, the magnification factor of a system with viscous damping is
+* $\frac{1}{2\zeta}$
+- $2 \zeta$
+- $\frac{1}{\zeta^2}$
+- $\zeta$
+> With ζ = 0.05 the amplitude is 10 times the static deflection.
+= near(1 / (2 * .05), 10)
+
+Q. At which frequency ratio ω/ω_n is the transmissibility equal to 1 for every damping?
+* √2
+- 1
+- 2
+- 0.5
+> It is also 1 at the ratio 0. Above √2 less force reaches the foundation than acts on the machine.
+
+Q. For good vibration isolation of a machine, the ratio ω/ω_n should be
+* much larger than √2
+- equal to 1
+- smaller than 1
+- exactly √2
+> So soft springs are used, which give a low natural frequency.
+
+Q. In the range where a mount isolates well (ω/ω_n > √2), more damping
+* raises the force that is passed on
+- lowers the force that is passed on
+- has no effect
+- makes the natural frequency zero
+> But some damping is needed, because the machine must run through resonance at the start.
+
+Q. The whirling (critical) speed of a shaft is the speed at which
+* the shaft bends out strongly because it is in resonance
+- the shaft melts
+- the bearings carry no load
+- the torque is zero
+> It is equal to the natural frequency of its transverse vibration.
+
+Q. The whirling speed of a shaft does NOT depend on
+* the eccentricity of the disc
+- the diameter of the shaft
+- the distance between the bearings
+- the mass of the disc
+> The eccentricity only changes how far the shaft bends.
+
+Q. The static deflection of a shaft under its disc is 1 mm. What is the critical speed?
+* 946 rpm
+- 99 rpm
+- 2,990 rpm
+- 60 rpm
+> ω = √(9.81 ÷ 0.001) = 99 rad/s, and 99 × 60 ÷ 2π = 946 rpm.
+= near(sqrt(9810) * 60 / (2 * pi), 945.8)
+
+Q. A turbine shaft runs far above its critical speed. Then the disc turns nearly about
+* its centre of mass
+- its geometric centre
+- the edge of the disc
+- a point at infinity
+> The shaft bends by the eccentricity to the other side and runs quietly. Such shafts are called flexible.
+
+Q. Why should the speed be raised quickly through the critical speed?
+* So that the amplitude has no time to become large
+- So that the shaft gets cold
+- So that the natural frequency rises
+- So that the bearings get more oil
+> Large turbines pass it at every start and stop.
+
+Q. The stiffness of a cantilever of length l for a load at its free end is
+* $\frac{3EI}{l^3}$
+- $\frac{48EI}{l^3}$
+- $\frac{EI}{l^3}$
+- $\frac{3EI}{l^2}$
+> The second one belongs to a simply supported beam with the load in the middle.
+
+Q. The length of a cantilever with a mass at its end is made 4 times as large. The natural frequency becomes
+* 1/8
+- 1/4
+- 1/16
+- 1/64
+> The stiffness falls to 1/64, and the square root of this is 1/8.
+= sqrt(1 / 64) == 1 / 8
+
+Q. Dunkerley's formula is used to find the natural frequency of
+* a shaft with several loads
+- a single mass on a spring
+- a pendulum
+- a gas in a pipe
+> $\frac{1}{f^2} = \frac{1}{f_1^2} + \frac{1}{f_2^2} + \ldots$ It gives a value that is a little too low.
+
+Q. A shaft with two discs has, for each disc alone, natural frequencies of 30 Hz and 40 Hz. What does Dunkerley's formula give for both?
+* 24 Hz
+- 35 Hz
+- 50 Hz
+- 70 Hz
+> 30 × 40 ÷ √(30² + 40²) = 1,200 ÷ 50 = 24.
+= 30 * 40 / sqrt(900 + 1600) == 24
+
+Q. The natural circular frequency of torsional vibration of one rotor is (q = torsional stiffness, I = moment of inertia)
+* $\sqrt{\frac{q}{I}}$
+- $\sqrt{\frac{I}{q}}$
+- $\frac{q}{I}$
+- $\sqrt{q I}$
+> The torsional stiffness of a shaft is $\frac{GJ}{l}$.
+
+Q. A shaft with two rotors vibrates torsionally. How many nodes are there?
+* One
+- Two
+- None
+- Three
+> Both rotors swing in opposite directions. The node lies nearer to the rotor with the larger moment of inertia.
+
+Q. In a shaft with three rotors, the largest number of nodes of torsional vibration is
+* 2
+- 3
+- 1
+- 4
+> There are two natural frequencies: one with one node and one with two nodes.
+= 3 - 1 == 2
+
+Q. Two rotors with I₁ = 3 kg·m² and I₂ = 1 kg·m² are 1 m apart on a uniform shaft. How far is the node from the larger rotor?
+* 0.25 m
+- 0.75 m
+- 0.50 m
+- 0.33 m
+> I₁ l₁ = I₂ l₂ and l₁ + l₂ = 1 m, so l₁ = 0.25 m.
+= 3 * .25 == 1 * .75
+
+Q. The mass of the spring itself is taken into account by adding to the hanging mass
+* one third of the spring's mass
+- half of the spring's mass
+- the whole mass of the spring
+- one quarter of the spring's mass
+> This follows from the kinetic energy of all its coils (Rayleigh).
+
+Q. Rayleigh's method for natural frequencies is based on
+* the largest kinetic energy being equal to the largest potential energy
+- the sum of all forces being zero at every moment
+- the damping force being equal to the spring force
+- the temperature being constant
+> It gives a value that is a little too high or exact.
+
+Q. An accelerometer should have, compared with the measured vibration,
+* a high natural frequency
+- a low natural frequency
+- the same natural frequency
+- no mass
+> A vibrometer, which measures the displacement, needs a low natural frequency.
+
+Q. A tuned vibration absorber is
+* a small mass on a spring that takes over the vibration of the machine
+- a heavy block of concrete without any spring
+- a brake that holds the shaft
+- a second motor that turns the other way
+> Its own natural frequency is equal to the frequency of the disturbing force.
