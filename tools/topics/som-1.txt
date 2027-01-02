@@ -1,0 +1,1028 @@
+## Simple stress and strain
+
+Q. Stress is defined as
+* internal resisting force ÷ area
+- force × area
+- change of length ÷ length
+- force ÷ volume
+> Its SI unit is the pascal. In design, N/mm² (MPa) is used most.
+
+Q. Strain has the unit
+* none, it is a pure number
+- N/mm²
+- mm
+- N
+> It is a change of length divided by a length. Small strains are often given in microstrain, 10⁻⁶.
+
+Q. Hooke's law says that, within the limit of proportionality,
+* stress is proportional to strain
+- stress is proportional to area
+- strain is proportional to length
+- force is proportional to temperature
+> The constant ratio is Young's modulus E.
+
+Q. A rod of 100 mm² carries a tensile load of 20 kN. What is the stress?
+* 200 N/mm²
+- 20 N/mm²
+- 2,000 N/mm²
+- 0.2 N/mm²
+> 20,000 ÷ 100 = 200 N/mm² = 200 MPa.
+= 20000 / 100 == 200
+
+Q. What is the elongation of a bar under an axial load P?
+* $\frac{P L}{A E}$
+- $\frac{P A}{L E}$
+- $\frac{P E}{A L}$
+- $\frac{A E}{P L}$
+> The product AE is called the axial rigidity.
+
+Q. A steel rod 2 m long with an area of 200 mm² carries 40 kN. What is its elongation? (E = 200 GPa)
+* 2 mm
+- 1 mm
+- 4 mm
+- 0.2 mm
+> 40,000 × 2,000 ÷ (200 × 200,000) = 2 mm.
+= near(40000 * 2000 / (200 * 200000), 2)
+
+Q. A wire stretches by 1 mm. Another wire of the same material has twice the length and twice the diameter. How much does it stretch under the same load?
+* 0.5 mm
+- 1 mm
+- 2 mm
+- 0.25 mm
+> $\delta \propto \frac{L}{d^2}$, and 2 ÷ 4 = 0.5.
+= 2 / 4 == .5
+
+Q. A 2 m long bar becomes 1 mm longer. What is the strain?
+* 0.0005
+- 0.002
+- 0.5
+- 0.005
+> 1 ÷ 2,000 = 5 × 10⁻⁴.
+= near(1 / 2000, .0005)
+
+Q. What is Young's modulus of mild steel?
+* About 200 GPa
+- About 70 GPa
+- About 100 GPa
+- About 20 GPa
+> Aluminium has about 70 GPa, copper about 120 GPa and concrete about 25 GPa.
+
+Q. Two bars of the same size, one of steel and one of aluminium, carry the same load. Which one stretches more?
+* The aluminium bar, about 3 times as much
+- The steel bar, about 3 times as much
+- Both the same
+- The aluminium bar, about 10 times as much
+> The elongation is proportional to $\frac{1}{E}$, and 200 ÷ 70 = 2.9.
+= near(200 / 70, 2.857)
+
+Q. In which material is the elastic deformation the largest for the same stress?
+* Rubber
+- Steel
+- Glass
+- Copper
+> Rubber has the smallest E. In mechanics steel is called more elastic than rubber, because it resists more.
+
+Q. A bar hangs from the ceiling and is stretched by its own weight only. Its elongation is
+* $\frac{\rho g L^2}{2E}$
+- $\frac{\rho g L^2}{E}$
+- $\frac{\rho g L}{2E}$
+- $\frac{\rho g L^3}{2E}$
+> It is half of the elongation that the same weight would cause at the lower end. The area does not matter.
+
+Q. The length of a hanging bar is doubled. Its elongation under its own weight becomes
+* 4 times
+- 2 times
+- 8 times
+- the same
+> It is proportional to L².
+
+Q. A conical bar hangs with its base at the top. Compared with a prismatic bar of the same length and material, its elongation under its own weight is
+* one-third
+- one-half
+- the same
+- three times
+> For the cone it is $\frac{\rho g L^2}{6E}$.
+= near((1 / 6) / (1 / 2), 1 / 3)
+
+Q. The elongation of a round bar that tapers from $d_1$ to $d_2$ under a load P is
+* $\frac{4 P L}{\pi E d_1 d_2}$
+- $\frac{4 P L}{\pi E (d_1 + d_2)}$
+- $\frac{2 P L}{\pi E d_1 d_2}$
+- $\frac{4 P L}{\pi E (d_1^2 - d_2^2)}$
+> With $d_1 = d_2$ it becomes the formula of a uniform bar.
+
+Q. A bar has a larger and a smaller section in line. Under an axial load, the stress is larger
+* in the smaller section
+- in the larger section
+- equally in both
+- only at the ends
+> The force is the same in both, and the stress is force ÷ area.
+
+Q. In a bar with several sections in series, the total elongation is
+* the sum of the elongations of all parts
+- the elongation of the longest part
+- the mean of all elongations
+- the product of all elongations
+> Each part is calculated with its own force, length, area and E.
+
+Q. What is the stress in a punch of 20 mm diameter that carries 62.8 kN?
+* 200 N/mm²
+- 100 N/mm²
+- 50 N/mm²
+- 400 N/mm²
+> The area is 314 mm², and 62,800 ÷ 314 = 200.
+= near(62800 / (pi * 100), 200)
+
+Q. What force is needed to punch a hole of 20 mm diameter in a plate 10 mm thick? (shear strength 350 N/mm²)
+* 220 kN
+- 110 kN
+- 70 kN
+- 440 kN
+> Sheared area = πdt = 628 mm², and 628 × 350 = 220 kN.
+= near(pi * 20 * 10 * 350 / 1000, 219.9)
+
+Q. A rivet in double shear can carry, compared with single shear,
+* twice the load
+- the same load
+- half the load
+- four times the load
+> Two sections resist the load.
+
+Q. A pin of 10 mm diameter in double shear carries 15.7 kN. What is the shear stress?
+* 100 N/mm²
+- 200 N/mm²
+- 50 N/mm²
+- 400 N/mm²
+> 15,700 ÷ (2 × 78.5) = 100 N/mm².
+= near(15700 / (2 * pi * 25), 100)
+
+Q. The factor of safety of a ductile material is the ratio of
+* yield stress to working stress
+- working stress to yield stress
+- ultimate load to area
+- strain to stress
+> For brittle materials the ultimate stress is used, because they have no yield point.
+
+Q. The yield stress is 250 MPa and the factor of safety 2.5. What is the allowable stress?
+* 100 MPa
+- 625 MPa
+- 250 MPa
+- 50 MPa
+> 250 ÷ 2.5 = 100 MPa.
+= 250 / 2.5 == 100
+
+Q. A load that is put on suddenly causes, compared with the same load put on slowly,
+* twice the stress
+- the same stress
+- half the stress
+- four times the stress
+> If it falls from a height, the stress is still larger.
+
+Q. A bar of uniform strength has
+* the same stress in every section
+- the same area in every section
+- the same force in every section
+- the same strain energy in every section
+> A hanging bar of this kind gets wider to the top, as each section also carries the weight below it.
+
+Q. Saint-Venant's principle says that the stress is nearly uniform
+* at some distance from the point where the load acts
+- at the point where the load acts
+- only at the surface
+- only in short bars
+> The distance is about the width of the bar.
+
+Q. A hole in a plate under tension raises the stress at its edge. This is called
+* stress concentration
+- stress relief
+- creep
+- strain hardening
+> At a small round hole in a wide plate the stress is 3 times the mean stress. Rounded corners make it smaller.
+
+Q. The principle of superposition can be used when
+* the material follows Hooke's law and the deformations are small
+- the material has yielded
+- the loads are very large
+- the body moves fast
+> The effect of several loads together is then the sum of their single effects.
+
+Q. Equal and opposite forces act on two faces of a block, parallel to the faces. They cause
+* shear stress
+- tensile stress
+- bearing stress only
+- compressive stress
+> Scissors and punches work with shear. Rivets, bolts and keys are often loaded in shear.
+
+Q. Shear strain is measured as
+* an angle in radians
+- a length in mm
+- a force in N
+- an area in mm²
+> It is the change of a right angle of the element.
+
+Q. In a steel bar under tension, the stress is 100 MPa. What is the strain? (E = 200 GPa)
+* 5 × 10⁻⁴
+- 5 × 10⁻³
+- 2 × 10⁻³
+- 2 × 10⁻⁴
+> 100 ÷ 200,000 = 0.0005.
+= near(100 / 200000, 5e-4)
+
+Q. A hollow tube and a solid rod of the same material and length have the same area. Under the same tensile load, they stretch
+* by the same amount
+- the tube more than the rod
+- the rod more than the tube
+- the tube by half as much
+> In tension only the area counts. In bending, torsion and buckling the tube is better.
+
+Q. A rope of 50 mm² may carry at most 80 N/mm². What is the largest mass that it can hold? (g = 10 m/s²)
+* 400 kg
+- 4,000 kg
+- 40 kg
+- 160 kg
+> 80 × 50 = 4,000 N, and 4,000 ÷ 10 = 400 kg.
+= 80 * 50 / 10 == 400
+
+Q. Stress is a quantity of which kind?
+* Tensor
+- Scalar
+- Vector
+- Number without unit
+> It needs a size, a direction and the plane on which it acts.
+
+Q. The lift cable of a cabin has the largest tension when the cabin
+* speeds up while going up
+- speeds up while going down
+- moves at constant speed
+- stands still
+> T = m(g + a). When it speeds up downward, T = m(g − a).
+
+Q. A square rod of 10 mm side is pulled with 30 kN. Will it yield if the yield stress is 250 MPa?
+* Yes, the stress is 300 MPa
+- No, the stress is 30 MPa
+- No, the stress is 200 MPa
+- Yes, the stress is 3,000 MPa
+> 30,000 ÷ 100 = 300 N/mm², which is more than 250.
+= 30000 / 100 == 300
+
+## Elastic constants and volumetric strain
+
+Q. Poisson's ratio is
+* lateral strain ÷ longitudinal strain
+- longitudinal strain ÷ lateral strain
+- stress ÷ strain
+- lateral stress ÷ longitudinal stress
+> A bar that is pulled gets longer and thinner. The ratio is taken as a positive number.
+
+Q. What is Poisson's ratio of steel?
+* About 0.3
+- About 0.5
+- About 0.1
+- About 1.0
+> Most metals have 0.25 to 0.35. Cork has nearly zero, so it can be pushed into a bottle easily.
+
+Q. Which material has a Poisson's ratio of nearly 0.5?
+* Rubber
+- Cork
+- Cast iron
+- Concrete
+> Its volume hardly changes when it is stretched. Concrete has about 0.15 to 0.2.
+
+Q. What are the limits of Poisson's ratio for an isotropic material in theory?
+* −1 and 0.5
+- 0 and 1
+- −0.5 and 0.5
+- 0 and 2
+> E, G and K must all be positive, and that gives these limits.
+
+Q. The relation between E, G and Poisson's ratio μ is
+* $E = 2G(1 + \mu)$
+- $E = 2G(1 - \mu)$
+- $E = 3G(1 - 2\mu)$
+- $E = G(1 + 2\mu)$
+> With μ = 0.25, G is 0.4 E.
+= near(1 / (2 * 1.25), .4)
+
+Q. The relation between E, the bulk modulus K and Poisson's ratio μ is
+* $E = 3K(1 - 2\mu)$
+- $E = 3K(1 + 2\mu)$
+- $E = 2K(1 + \mu)$
+- $E = K(1 - 3\mu)$
+> With μ = 0.5, K is infinite. Such a material cannot be compressed.
+
+Q. The relation between E, G and K is
+* $E = \frac{9KG}{3K + G}$
+- $E = \frac{9KG}{K + 3G}$
+- $E = \frac{3KG}{9K + G}$
+- $E = \frac{KG}{K + G}$
+> It can also be written as $\frac{9}{E} = \frac{3}{G} + \frac{1}{K}$.
+
+Q. How many independent elastic constants does an isotropic material have?
+* 2
+- 3
+- 9
+- 21
+> When two are known, the others follow. An orthotropic material such as wood has 9, and a fully anisotropic one has 21.
+
+Q. E = 200 GPa and μ = 0.25. What is the modulus of rigidity?
+* 80 GPa
+- 100 GPa
+- 160 GPa
+- 50 GPa
+> G = 200 ÷ (2 × 1.25) = 80 GPa.
+= near(200 / 2.5, 80)
+
+Q. E = 210 GPa and μ = 0.3. What is the bulk modulus?
+* 175 GPa
+- 70 GPa
+- 81 GPa
+- 525 GPa
+> K = 210 ÷ (3 × 0.4) = 175 GPa.
+= near(210 / (3 * .4), 175)
+
+Q. E = 200 GPa and G = 80 GPa. What is Poisson's ratio?
+* 0.25
+- 0.40
+- 0.30
+- 2.5
+> μ = 200 ÷ 160 − 1 = 0.25.
+= near(200 / 160 - 1, .25)
+
+Q. The modulus of rigidity is the ratio of
+* shear stress to shear strain
+- tensile stress to tensile strain
+- pressure to volumetric strain
+- lateral strain to longitudinal strain
+> It is also called the shear modulus. Steel has about 80 GPa.
+
+Q. The bulk modulus is the ratio of
+* equal stress on all sides to volumetric strain
+- shear stress to shear strain
+- tensile stress to lateral strain
+- force to change of length
+> It tells how hard it is to compress a body, as deep in the sea.
+
+Q. The volumetric strain of a bar under an axial stress σ is
+* $\frac{\sigma}{E}(1 - 2\mu)$
+- $\frac{\sigma}{E}(1 + 2\mu)$
+- $\frac{\sigma}{E}$
+- $\frac{3\sigma}{E}$
+> Longitudinal strain minus two lateral strains. A bar that is pulled gets a little larger in volume.
+
+Q. A cube is under an equal stress σ on all sides. Its volumetric strain is
+* $\frac{3\sigma}{E}(1 - 2\mu)$
+- $\frac{\sigma}{E}(1 - 2\mu)$
+- $\frac{3\sigma}{E}(1 + \mu)$
+- $\frac{\sigma}{3E}$
+> It is the sum of the three equal strains.
+
+Q. The strain in the direction x under the stresses σₓ and σ_y is
+* $\frac{1}{E}(\sigma_x - \mu \sigma_y)$
+- $\frac{1}{E}(\sigma_x + \mu \sigma_y)$
+- $\frac{1}{E}(\mu \sigma_x - \sigma_y)$
+- $\frac{1}{E}(\sigma_x - \sigma_y)$
+> A pull in the direction y makes the body thinner in the direction x.
+
+Q. A bar with μ = 0.3 has a longitudinal strain of 0.001. What is its lateral strain?
+* −0.0003
+- −0.001
+- 0.0003
+- −0.0033
+> The minus sign means that it gets thinner.
+= near(.3 * .001, .0003)
+
+Q. A rod of 20 mm diameter is pulled so that its longitudinal strain is 0.002. By how much does its diameter shrink? (μ = 0.3)
+* 0.012 mm
+- 0.04 mm
+- 0.12 mm
+- 0.006 mm
+> 20 × 0.3 × 0.002 = 0.012 mm.
+= near(20 * .3 * .002, .012)
+
+Q. The volumetric strain of a cylinder with longitudinal strain $e_l$ and diametral strain $e_d$ is
+* $e_l + 2 e_d$
+- $2 e_l + e_d$
+- $e_l + e_d$
+- $3 e_d$
+> $V = \frac{\pi}{4} d^2 L$, so the diameter counts twice. For a sphere it is $3 e_d$.
+
+Q. The volumetric strain of a sphere with the diametral strain $e_d$ is
+* $3 e_d$
+- $2 e_d$
+- $e_d$
+- $\frac{e_d}{3}$
+> $V = \frac{\pi}{6} d^3$.
+
+Q. The volumetric strain of a body is equal to
+* the sum of the strains in three directions at right angles
+- the product of the three strains
+- the largest of the three strains
+- the mean of the three strains
+> This holds for small strains.
+
+Q. For a material with μ = 0, E is equal to
+* 2G
+- G
+- 3G
+- G/2
+> E = 2G(1 + 0). Also E = 3K in this case.
+
+Q. A material whose properties are the same in all directions is called
+* isotropic
+- orthotropic
+- homogeneous
+- anisotropic
+> Homogeneous means the same at all points. Wood is not isotropic: it is stronger along its grain.
+
+Q. A bar is pulled, but its sides are held so that it cannot get thinner. Compared with a free bar, its elongation is
+* smaller
+- larger
+- the same
+- zero
+> The side stresses act against the elongation. The bar behaves as if it were stiffer.
+
+Q. In plane stress, which stress is zero?
+* The stress at a right angle to the plane
+- The shear stress in the plane
+- Both normal stresses in the plane
+- All stresses
+> Thin plates and thin shells are examples. In plane strain the strain at a right angle to the plane is zero, as in a long dam.
+
+Q. Rubber under pressure in a closed steel box
+* is almost impossible to compress
+- is compressed easily
+- turns into a liquid
+- breaks at once
+> With μ near 0.5 it can only flow to the side, and here the box holds it.
+
+Q. Which constant is the largest for steel?
+* Young's modulus (200 GPa)
+- Modulus of rigidity (80 GPa)
+- Bulk modulus (160 GPa)
+- All three are equal
+> K becomes larger than E only when μ is more than 1/3.
+= near(200 / (3 * (1 - 2 / 3)), 200)
+
+Q. For which Poisson's ratio is K equal to E?
+* 1/3
+- 1/4
+- 1/2
+- 0
+> E = 3K(1 − 2μ) with E = K gives μ = 1/3. Aluminium comes close to it.
+
+Q. A steel block under water at great depth has equal pressure on all sides. Its shape
+* stays the same, only its volume gets smaller
+- changes, but its volume stays the same
+- becomes round
+- stays the same, and so does its volume
+> There is no shear stress in it, so its angles do not change.
+
+Q. A rectangular block is loaded by pure shear. Its volume
+* does not change
+- gets larger
+- gets smaller
+- becomes zero
+> Pure shear is equal to a pull and an equal push at 45°. Their volume strains cancel.
+
+Q. A square of side a is in pure shear τ. The linear strain of its diagonal is
+* $\frac{\tau}{2G}$
+- $\frac{\tau}{G}$
+- $\frac{2\tau}{G}$
+- $\frac{\tau}{E}$
+> It is half of the shear strain. This relation is used to prove E = 2G(1 + μ).
+
+Q. The shear stress in a block is 40 MPa and G = 80 GPa. What is the shear strain?
+* 5 × 10⁻⁴ rad
+- 2 × 10⁻³ rad
+- 5 × 10⁻³ rad
+- 3.2 × 10⁻³ rad
+> 40 ÷ 80,000 = 0.0005.
+= near(40 / 80000, 5e-4)
+
+Q. A pressure of 160 MPa acts on all sides of a steel ball. K = 160 GPa. By what part does its volume shrink?
+* 0.1%
+- 1%
+- 10%
+- 0.01%
+> 160 ÷ 160,000 = 0.001.
+= near(160 / 160000, .001)
+
+Q. Complementary shear stresses on planes at a right angle to each other are
+* equal in size
+- in the ratio of the areas
+- always zero
+- in the ratio 2 : 1
+> Otherwise the element would turn. They point both towards or both away from the common edge.
+
+Q. Two thin plates are pulled in both directions by the same stress σ. The strain in each direction is
+* $\frac{\sigma}{E}(1 - \mu)$
+- $\frac{\sigma}{E}(1 + \mu)$
+- $\frac{2\sigma}{E}$
+- $\frac{\sigma}{E}(1 - 2\mu)$
+> The wall of a balloon is stretched in this way.
+
+## Temperature stress, compound bars and strain energy
+
+Q. A bar is free to expand and is heated. The stress in it is
+* zero
+- $E \alpha \Delta T$
+- equal to the yield stress
+- $\frac{\alpha \Delta T}{E}$
+> A stress comes up only when something stops the expansion.
+
+Q. A bar is held firmly at both ends and is heated. The stress in it is
+* compressive, $E \alpha \Delta T$
+- tensile, $E \alpha \Delta T$
+- compressive, $\frac{\alpha \Delta T}{E}$
+- zero
+> It does not depend on the length or the area of the bar.
+
+Q. A steel rail is held at both ends and is heated by 50 °C. What is the stress? (E = 200 GPa, α = 12 × 10⁻⁶ per °C)
+* 120 MPa compression
+- 120 MPa tension
+- 60 MPa compression
+- 240 MPa compression
+> 200,000 × 12 × 10⁻⁶ × 50 = 120 N/mm².
+= near(200000 * 12e-6 * 50, 120)
+
+Q. Why are small gaps left between rails or in bridges?
+* To let the steel expand in summer
+- To save steel
+- To make the joint stronger
+- To let water flow away
+> Long welded rails have no gaps: they are laid at a middle temperature and held firmly by the sleepers.
+
+Q. How much does a 10 m long steel rail expand when it gets 30 °C warmer? (α = 12 × 10⁻⁶ per °C)
+* 3.6 mm
+- 0.36 mm
+- 36 mm
+- 1.2 mm
+> 10,000 × 12 × 10⁻⁶ × 30 = 3.6 mm.
+= near(10000 * 12e-6 * 30, 3.6)
+
+Q. The supports of a heated bar give way by the distance a. The stress is
+* $\frac{(\alpha L \Delta T - a) E}{L}$
+- $\frac{(\alpha L \Delta T + a) E}{L}$
+- $\alpha E \Delta T$
+- $\frac{a E}{L}$
+> Only the part of the expansion that is stopped causes stress.
+
+Q. A bolt of steel in a tube of copper is fixed by nuts, and both are heated. Copper expands more. The stresses are
+* tension in the steel, compression in the copper
+- compression in the steel, tension in the copper
+- tension in both
+- compression in both
+> Steel holds the copper back, and the copper stretches the steel. On cooling it is the other way round.
+
+Q. Two strips of different metals are joined and heated. This bimetal strip
+* bends towards the metal that expands less
+- bends towards the metal that expands more
+- stays straight
+- breaks
+> Thermostats and the flashers of old cars work in this way.
+
+Q. In a compound bar with an axial load, both materials have the same
+* strain
+- stress
+- load
+- modulus of elasticity
+> They are joined and change their length together. So the stresses are in the ratio of their E values.
+
+Q. In a reinforced concrete column, E of steel is 15 times that of concrete. The stress in the concrete is 5 MPa. What is the stress in the steel?
+* 75 MPa
+- 5 MPa
+- 0.33 MPa
+- 20 MPa
+> Same strain, so the stress is 15 times as large.
+= 15 * 5 == 75
+
+Q. The ratio of the modulus of elasticity of steel to that of concrete is called
+* modular ratio
+- Poisson's ratio
+- slenderness ratio
+- stiffness ratio
+> The steel area is replaced by an equal concrete area with this factor.
+
+Q. A composite bar carries a load P. The load taken by material 1 is
+* $\frac{P A_1 E_1}{A_1 E_1 + A_2 E_2}$
+- $\frac{P A_1}{A_1 + A_2}$
+- $\frac{P E_1}{E_1 + E_2}$
+- $\frac{P A_2 E_2}{A_1 E_1 + A_2 E_2}$
+> Each part takes a share in proportion to its AE.
+
+Q. Steel (E = 200 GPa) and brass (E = 100 GPa) bars of the same area are joined side by side and carry 30 kN. What does the steel carry?
+* 20 kN
+- 15 kN
+- 10 kN
+- 30 kN
+> The shares are as 200 : 100.
+= near(30 * 200 / 300, 20)
+
+Q. The energy stored in a body when it is strained within the elastic limit is called
+* strain energy (resilience)
+- kinetic energy
+- toughness
+- heat energy
+> A watch spring and a bow store energy in this way.
+
+Q. The strain energy of a bar under a slowly growing load P with the elongation δ is
+* $\frac{1}{2} P \delta$
+- $P \delta$
+- $2 P \delta$
+- $\frac{1}{4} P \delta$
+> It is the area below the line of load against elongation.
+
+Q. The strain energy per unit volume under a tensile stress σ is
+* $\frac{\sigma^2}{2E}$
+- $\frac{\sigma}{2E}$
+- $\frac{\sigma^2}{E}$
+- $\frac{2E}{\sigma^2}$
+> For a shear stress it is $\frac{\tau^2}{2G}$.
+
+Q. Proof resilience is the largest strain energy that a body can store
+* without a permanent change of shape
+- before it breaks
+- at room temperature
+- in one second
+> Divided by the volume it is the modulus of resilience.
+
+Q. What is the modulus of resilience of a steel with a yield stress of 400 MPa and E = 200 GPa?
+* 0.4 N·mm/mm³
+- 0.8 N·mm/mm³
+- 2 N·mm/mm³
+- 4 N·mm/mm³
+> 400² ÷ (2 × 200,000) = 0.4.
+= near(400 ** 2 / 400000, .4)
+
+Q. The modulus of toughness is the area of the stress–strain diagram up to
+* fracture
+- the limit of proportionality
+- the yield point
+- the ultimate stress
+> It is the energy per volume that a material can take before it breaks. Ductile materials are tough.
+
+Q. The stress in a bar becomes twice as large. Its strain energy becomes
+* 4 times
+- 2 times
+- 8 times
+- half
+> It grows with the square of the stress.
+
+Q. A load falls from the height h on a bar. The impact factor is (δ = static elongation)
+* $1 + \sqrt{1 + \frac{2h}{\delta}}$
+- $1 + \sqrt{\frac{h}{\delta}}$
+- $\sqrt{1 + \frac{2h}{\delta}}$
+- $2 + \frac{h}{\delta}$
+> With h = 0 the factor is 2, which is the case of a load put on suddenly.
+
+Q. A load at rest stretches a bar by 1 mm. It now falls from 4 mm. By how many times is the stress larger?
+* 4
+- 2
+- 5
+- 8
+> $1 + \sqrt{1 + 2 \times 4} = 1 + 3 = 4$.
+= near(1 + sqrt(1 + 8), 4)
+
+Q. The strain energy of a beam in bending is
+* $\int \frac{M^2}{2EI}\,dx$
+- $\int \frac{M}{2EI}\,dx$
+- $\int \frac{M^2}{EI}\,dx$
+- $\int \frac{M}{EI}\,dx$
+> Castigliano's theorem uses it to find deflections.
+
+Q. Castigliano's first theorem gives the deflection under a load as
+* the partial derivative of the strain energy with respect to the load
+- the strain energy divided by the length
+- the product of the load and the strain energy
+- the second derivative of the bending moment
+> $\delta = \frac{\partial U}{\partial P}$. For a moment it gives the slope.
+
+Q. A load of 10 kN stretches a bar slowly by 2 mm. What strain energy is stored?
+* 10 J
+- 20 J
+- 5 J
+- 100 J
+> 0.5 × 10,000 N × 0.002 m = 10 J.
+= near(.5 * 10000 * .002, 10)
+
+Q. Which bolt takes a shock load best?
+* A bolt with a shank turned down to the core diameter
+- A short thick bolt
+- A bolt of cast iron
+- A bolt with a sharp notch
+> A longer and more even stretch stores more energy. So the peak force is smaller.
+
+Q. The strain energy of a solid shaft in torsion per unit volume is
+* $\frac{\tau^2}{4G}$
+- $\frac{\tau^2}{2G}$
+- $\frac{\tau^2}{G}$
+- $\frac{\tau^2}{8G}$
+> τ is the largest shear stress at the surface. The inner parts carry less, so the mean is half of $\frac{\tau^2}{2G}$.
+
+Q. A bar between two fixed supports is cooled. It gets
+* tensile stress
+- compressive stress
+- shear stress
+- no stress
+> It wants to get shorter, and the supports hold it. Steel wires between poles get tight in winter.
+
+Q. A copper bar and a steel bar of the same size are held between fixed ends and heated by the same amount. αE is 17 × 10⁻⁶ × 120 GPa for copper and 12 × 10⁻⁶ × 200 GPa for steel. Which stress is larger?
+* That of the steel bar
+- That of the copper bar
+- Both are equal
+- Both are zero
+> For each °C: copper 2.04 MPa, steel 2.4 MPa.
+= near(17e-6 * 120000, 2.04) and near(12e-6 * 200000, 2.4)
+
+Q. Why can steel bars be used inside concrete in hot and cold weather?
+* Both expand by nearly the same amount
+- Both have the same strength
+- Both have the same modulus of elasticity
+- Concrete does not expand at all
+> α is about 10 to 12 × 10⁻⁶ per °C for both. So the bond between them does not break.
+
+Q. A bar that tapers is held at both ends and heated. The largest stress is
+* at the smaller end
+- at the larger end
+- in the middle
+- the same everywhere
+> The force is the same in every section, so the smallest section has the largest stress.
+
+Q. A steel tyre with an inner diameter a little smaller than the wheel is heated and put on the wheel. After cooling, the tyre has
+* hoop tension
+- hoop compression
+- no stress
+- only shear stress
+> It grips the wheel tightly. Old cart wheels and railway wheels were made like this.
+
+Q. A steel tyre of 999 mm inner diameter is to be shrunk on a wheel of 1,000 mm. What is the hoop stress about? (E = 200 GPa, rigid wheel)
+* 200 MPa
+- 100 MPa
+- 400 MPa
+- 20 MPa
+> Strain = 1 ÷ 999 = 0.001, and 0.001 × 200,000 = 200 MPa.
+= near(1 / 999 * 200000, 200)
+
+Q. Two bars of the same material and load have the same length, but one has twice the area. The strain energy of the thicker bar is
+* half of that of the thinner bar
+- twice that of the thinner bar
+- equal to that of the thinner bar
+- four times that of the thinner bar
+> $U = \frac{P^2 L}{2AE}$. The thicker bar stretches less.
+
+Q. Maxwell's reciprocal theorem for an elastic structure says that the deflection at A due to a load at B is
+* equal to the deflection at B due to the same load at A
+- twice the deflection at B due to the same load at A
+- always zero
+- equal to the load at A
+> It saves work when influence lines are drawn.
+
+## Mechanical properties and testing of materials
+
+Q. A material that can be drawn into thin wires is called
+* ductile
+- malleable
+- brittle
+- hard
+> Gold, silver and copper are very ductile. Malleable means that it can be beaten into thin sheets.
+
+Q. A material that breaks with hardly any deformation is called
+* brittle
+- ductile
+- tough
+- plastic
+> Glass, cast iron and concrete are brittle. Usually a strain of less than 5% at fracture is taken as the limit.
+
+Q. The ability of a material to take energy before it breaks is called
+* toughness
+- hardness
+- stiffness
+- resilience
+> It is measured by the Izod and Charpy impact tests. Railway couplings and hammers need it.
+
+Q. The ability of a material to resist scratching and wear is called
+* hardness
+- toughness
+- ductility
+- elasticity
+> Diamond is the hardest natural material.
+
+Q. The ability of a material to resist deformation is called
+* stiffness
+- strength
+- hardness
+- toughness
+> It depends on E. Strength tells when a material fails, and stiffness how much it bends before that.
+
+Q. Slow deformation under a constant load at a high temperature is called
+* creep
+- fatigue
+- impact
+- resilience
+> Turbine blades and boiler tubes must resist it. It gets important above about 40% of the melting temperature in kelvin.
+
+Q. Failure of a material under a load that changes again and again is called
+* fatigue
+- creep
+- buckling
+- yielding
+> It can happen far below the ultimate stress. It begins at a small crack, often at a sharp corner.
+
+Q. The stress that a steel can take for any number of load cycles is called
+* endurance limit
+- yield stress
+- proof stress
+- ultimate stress
+> For steel it is about half of the ultimate strength, in a rotating bending test with about 10⁷ cycles. Aluminium has no clear limit.
+
+Q. Which diagram shows the results of a fatigue test?
+* S–N curve
+- P–V diagram
+- Stress–strain diagram
+- Mohr's circle
+> S is the stress and N the number of cycles until failure.
+
+Q. Which is the correct order of points on the stress–strain diagram of mild steel?
+* Limit of proportionality, elastic limit, yield point, ultimate stress, fracture
+- Elastic limit, limit of proportionality, ultimate stress, yield point, fracture
+- Yield point, elastic limit, limit of proportionality, fracture, ultimate stress
+- Limit of proportionality, yield point, elastic limit, ultimate stress, fracture
+> After the ultimate stress the bar forms a neck and then breaks.
+
+Q. In the region of yielding, mild steel
+* stretches with hardly any rise of the load
+- breaks suddenly
+- follows Hooke's law
+- becomes shorter
+> The stretch here is about 10 to 20 times the elastic strain. An upper and a lower yield point can be seen.
+
+Q. In a tensile test, the nominal (engineering) stress at fracture of mild steel is smaller than the ultimate stress because
+* it is calculated with the first area, while the neck gets thinner
+- the steel gets softer by heat
+- the load is taken away
+- the bar gets longer and heavier
+> The true stress, with the real area of the neck, grows until fracture.
+
+Q. The fracture of a ductile bar in tension has the form of
+* a cup and a cone
+- a flat plane at a right angle to the axis
+- a spiral at 45°
+- many small pieces
+> Brittle cast iron breaks in tension on a flat plane.
+
+Q. A mild steel shaft is twisted until it breaks. The break is
+* flat, at a right angle to the axis
+- a spiral at 45°
+- a cup and a cone
+- along the axis
+> Ductile materials fail by shear, and the largest shear stress is in this plane.
+
+Q. A piece of chalk or cast iron that is twisted breaks
+* along a spiral at 45°
+- at a right angle to the axis
+- along the axis
+- in a cup and a cone
+> Brittle materials are weak in tension, and the largest tension acts at 45° to the axis.
+
+Q. A cast iron cylinder in a compression test breaks
+* along a slanting plane
+- at a right angle to the axis
+- by getting a barrel shape without a crack
+- along a spiral
+> The break comes from shear. A ductile cylinder only becomes barrel-shaped.
+
+Q. Cast iron is much stronger in
+* compression than in tension
+- tension than in compression
+- shear than in compression
+- bending than in compression
+> About 3 to 4 times. So it is used for machine beds and columns.
+
+Q. The proof stress is used for materials that
+* have no clear yield point
+- have a clear yield point
+- are brittle
+- are liquid
+> Usually 0.2% proof stress is given: the stress that leaves a permanent strain of 0.002. Aluminium is an example.
+
+Q. Percentage elongation is a measure of
+* ductility
+- hardness
+- stiffness
+- strength
+> The reduction of area at the neck is another measure.
+
+Q. A test bar with a gauge length of 50 mm has 62 mm after fracture. What is the percentage elongation?
+* 24%
+- 12%
+- 19.4%
+- 62%
+> 12 ÷ 50 = 0.24.
+= near(12 / 50, .24)
+
+Q. The diameter of a test bar falls from 10 mm to 7 mm at the neck. What is the reduction of area?
+* 51%
+- 30%
+- 49%
+- 70%
+> 1 − (7 ÷ 10)² = 0.51.
+= near(1 - .49, .51)
+
+Q. The Brinell hardness test uses
+* a hard ball
+- a diamond cone
+- a diamond pyramid
+- a falling hammer
+> Load ÷ curved area of the dent gives the BHN. The ball has 10 mm, and for steel the load is 3,000 kgf.
+
+Q. The Vickers hardness test uses
+* a diamond pyramid with a square base
+- a steel ball of 10 mm
+- a diamond cone of 120°
+- a hammer with a diamond tip
+> The angle between its faces is 136°. It is good for thin and very hard parts.
+
+Q. In the Rockwell C test, hardness is found from
+* the depth of the dent by a diamond cone
+- the area of the dent by a ball
+- the height of a rebound
+- the width of a scratch
+> It is read directly on a dial. The B scale uses a small ball for softer metals.
+
+Q. Which hardness test measures the height to which a small hammer jumps back?
+* Shore scleroscope
+- Brinell
+- Vickers
+- Rockwell
+> The Mohs scale compares scratches, from talc (1) to diamond (10).
+
+Q. In the Charpy impact test, the specimen is placed as
+* a simply supported beam
+- a cantilever
+- a column
+- a tie rod
+> In the Izod test it stands upright as a cantilever, with the notch towards the hammer.
+
+Q. In the Izod impact test, the specimen is held as
+* a vertical cantilever
+- a horizontal beam on two supports
+- a hanging bar
+- a fixed beam
+> Both tests measure the energy from the height that the pendulum still reaches after the break.
+
+Q. Some steels become brittle when it is very cold. This change is shown by
+* the impact test at different temperatures
+- the hardness test
+- the creep test
+- the torsion test
+> It is called ductile to brittle transition. Welded ships broke in cold sea water in the 1940s for this reason.
+
+Q. When a metal is stretched beyond yield at room temperature, it gets
+* harder and stronger but less ductile
+- softer and weaker
+- harder and more ductile
+- lighter
+> This is strain hardening (work hardening). Annealing makes the metal soft again.
+
+Q. A bar is loaded beyond yield in tension and then yields earlier in compression. This is
+* the Bauschinger effect
+- the Poisson effect
+- the Joule effect
+- hysteresis of temperature
+> It matters when sheets are bent to and fro.
+
+Q. An ideal material that is rigid until it yields and then flows at constant stress is called
+* rigid, perfectly plastic
+- linear elastic
+- elastic, strain hardening
+- viscous
+> It is a simple model that is used for forming of metals.
+
+Q. Why are tensile test bars made thinner in the middle?
+* So that they break inside the gauge length
+- To save material
+- So that they can be cooled better
+- To make them stronger
+> The thick ends are held by the grips. Round corners avoid a stress concentration.
+
+Q. For a standard round test bar, the gauge length is (A = area of the section)
+* $5.65 \sqrt{A}$
+- $5.65 A$
+- $2 \sqrt{A}$
+- $10 A$
+> This is equal to 5 times the diameter.
+= near(5.65 * sqrt(pi / 4), 5)
+
+Q. Which machine is used for tensile, compression and bending tests?
+* Universal testing machine
+- Izod machine
+- Lathe
+- Rockwell tester
+> It is called UTM for short.
+
+Q. Which test finds cracks inside a weld without damage to it?
+* Ultrasonic test
+- Tensile test
+- Impact test
+- Bend test
+> Radiography with X-rays is another one. The dye penetrant test shows cracks at the surface only.
