@@ -4,8 +4,9 @@ Last update: 2 January 2027.
 
 ## Asked on 2 January 2027: weekly current affairs and an Odisha folder (in work)
 The owner said yes to: new questions in the current affairs folder **every week until the exam**, and a folder "Current affairs and Odisha GK" in the Odisha exams section, topic-wise and chapter-wise, also with new questions every week. These additions may go live without a new question, but only after every fact is cross-checked ("थोड़ा ज़्यादा चेक कीजिएगा, क्रॉस चेक करके फिर लाइव कर दीजिएगा").
-Plan: one file for each week, `tools/current-affairs/weekly/YYYY-MM-DD.txt`; the topic name decides the folder; the builder only adds at the end of a test, so old numbers stay. How to do it: `tools/current-affairs/README.md` (to be written).
-Next step: 1. first file `weekly/2027-01-02.txt` (Odisha news of November and December 2026, new Odisha GK). 2. folder in the Odisha section (old Odisha GK and current affairs tests shown there by chapter too). 3. check, live. 4. scheduled task every Saturday.
+One file for each week, `tools/current-affairs/weekly/YYYY-MM-DD.txt`; the topic name decides the folder; the builder only adds at the end of a test, so old numbers stay. How to do it: `tools/current-affairs/README.md`.
+- Done: first week `weekly/2027-01-02.txt` (40 Odisha news questions from November 2026 to 2 January 2027, 46 on Odisha GK), group `odisha-ca` in the section `odisha`, 47 older tests are shown there too (`SHOWN` in `build.py`; in the catalog `also` and `topicIn`, read by `inGroup`, `inSection`, `topicIn` in `core.js`).
+- Next step: every Saturday the scheduled task adds a week. Next one: 9 January 2027, with the first questions on India for January to June 2027.
 
 ## Asked on 2 January 2027: formula cards (live, `b2c0937`)
 "All formulas should be well written, signify every term, colour coded cards." Done: every formula has a list of its symbols with meaning and unit, and a card in the colour of its subject.

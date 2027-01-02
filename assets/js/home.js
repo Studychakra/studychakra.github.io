@@ -1,4 +1,4 @@
-import { $, $$, catalog, store, url, icon, esc, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup } from './core.js';
+import { $, $$, catalog, store, url, icon, esc, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup, inSection } from './core.js';
 import { wheel, gear } from './wheel.js';
 import { formulaCard } from './formula-card.js';
 
@@ -36,7 +36,7 @@ function paintDoors(c) {
     return;
   }
   $('#doors').innerHTML = c.sections.map((x, i) => {
-    const n = c.tests.filter(q => q.section === x.id).length, m = c.materials.filter(q => q.section === x.id).length;
+    const n = c.tests.filter(q => inSection(q, x.id)).length, m = c.materials.filter(q => q.section === x.id).length;
     return `<a class="door" data-tone="${x.tone}" href="${x.page || url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.slice(0, 5).map(g => `<li>${esc(g.name)}</li>`).join('')}${x.groups.length > 5 ? `<li>and ${x.groups.length - 5} more</li>` : ''}</ul><p style="margin:16px 0 0"><b>${esc(x.holds || '') || [n && plural(n, 'mock test'), m && plural(m, 'PDF')].filter(Boolean).join(' and ') || 'Content is being added'}</b></p></a>`;
   }).join('');
 }

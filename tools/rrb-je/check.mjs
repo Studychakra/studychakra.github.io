@@ -1,4 +1,4 @@
-// Reads the RRB JE CBT 1 and the current affairs tests in the way the website reads them: formulas, tables, options and the catalog.
+// Reads the RRB JE CBT 1, the current affairs and the Odisha GK tests in the way the website reads them: formulas, tables, options and the catalog.
 // node tools/rrb-je/check.mjs
 import { readFileSync, existsSync } from 'node:fs';
 import { rich, plain, formulaProblems } from '../../assets/js/math.js';
@@ -6,9 +6,18 @@ import { sections } from './sections.mjs';
 
 const root = new URL('../../', import.meta.url), read = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
 const cat = read('content/catalog.json'), bad = [], say = (...a) => bad.push(a.join(' '));
-const mine = cat.tests.filter(t => ['rrb-je-cbt1', 'current-affairs'].includes(t.group)), ids = new Set();
+const mine = cat.tests.filter(t => ['rrb-je-cbt1', 'current-affairs', 'odisha-ca'].includes(t.group)), ids = new Set();
 let n = 0, tables = 0;
 for (const t of cat.tests) { if (ids.has(t.id)) say(t.id, 'is in the catalog twice'); ids.add(t.id); }
+// every other folder in which a test is shown must exist, and so must the topic under which it stands there
+for (const t of cat.tests) {
+  for (const a of t.also || []) {
+    const [s, g] = a.includes('/') ? a.split('/') : [t.section, a], group = cat.sections.find(x => x.id === s)?.groups.find(x => x.id === g);
+    if (!group) say(t.id, 'is shown in a folder that does not exist:', a);
+    else if (t.topicIn?.[g] && !group.topics.includes(t.topicIn[g])) say(t.id, 'topic is not in the folder', a + ':', t.topicIn[g]);
+  }
+  for (const g of Object.keys(t.topicIn || {})) if (!t.also?.some(a => a === g || a.endsWith('/' + g))) say(t.id, 'has a topic for a folder in which it is not shown:', g);
+}
 for (const t of mine) {
   if (!existsSync(new URL(t.file, root))) { say(t.id, 'has no file'); continue; }
   const { questions: Q } = read(t.file); n += Q.length;

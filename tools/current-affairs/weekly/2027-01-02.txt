@@ -4,7 +4,7 @@ Q. On 9 November 2026 the Odisha Cabinet changed a rule of the Odisha Civil Serv
 * Try as many times as they like until the upper age limit
 - Try only four times, whatever their age
 - Take the exam without any upper age limit
-- Skip the main exam after two interviews
+- Go straight to the interview after two failed attempts
 > The limit on the number of attempts was removed. The age limit stays, so a candidate can sit for the exam until that age. The Odisha Public Service Commission (OPSC) holds the OCS exam.
 
 Q. In November 2026 the Odisha Cabinet reorganised the cadre of Panchayat Executive Officers (PEOs), which has 3,294 posts. At which level does a PEO work?
@@ -17,7 +17,7 @@ Q. In November 2026 the Odisha Cabinet reorganised the cadre of Panchayat Execut
 Q. The Odisha Bovine Breeding (Regulation) Bill, 2026, was approved by the Cabinet on 9 November 2026. What will the new authority under this Bill watch over?
 * The quality of breeding services for cows and buffaloes
 - The price of milk sold in the towns
-- The transport of cattle on national highways
+- The transport of cattle by road and rail to other states
 - The export of meat and leather from the ports
 > The Odisha Bovine Breeding Regulatory Authority is to register and check breeding services, so that farmers get better animals and more milk. "Bovine" means cows and buffaloes.
 
@@ -40,7 +40,7 @@ Q. On 29 December 2026 the President attended the 13th convocation of Biju Patna
 - Burla
 - Bhubaneswar
 - Koraput
-> BPUT in Rourkela is the technical university to which the engineering colleges of Odisha belong. Burla has VSSUT, and Koraput has the Central University of Odisha.
+> BPUT in Rourkela is the technical university to which most engineering colleges of Odisha belong. Burla has VSSUT, and Koraput has the Central University of Odisha.
 
 ## Odisha news: schemes and economy
 
@@ -49,12 +49,12 @@ Q. What will students get under the "Odisha Shikshanet" scheme, which the Cabine
 - Free laptops after Class 12
 - A free bus pass up to the college
 - Free coaching for the civil services exam
-> The scheme runs for three years, from 2026–27 to 2028–29, and takes free Wi-Fi to more than 750 institutions. A trial had already been made in 130 of them.
+> The scheme runs for three years, from 2026–27 to 2028–29, and takes free Wi-Fi to more than 750 institutions. The first phase had already covered 130 colleges. Each student gets up to 1 GB a day.
 
 Q. The Odisha Urban Drinking Water Policy, approved on 18 December 2026, wants "non-revenue water" to fall below 15 per cent. What is non-revenue water?
 * Water that is supplied but never billed, because of leaks or theft
 - Water that is given free of cost to fire engines only
-- Rain water that flows into the sea
+- Rain water that flows through the drains of a city into the sea
 - Water that factories clean and use again
 > When pipes leak or meters are missing, the water board earns nothing for the water it has cleaned. The policy for 2026 to 2036 also wants a meter on every connection and supply for 24 hours.
 
@@ -207,7 +207,7 @@ Q. The Odisha Masters, a badminton tournament of the BWF World Tour, was held ag
 - Rourkela
 - Sambalpur
 - Puri
-> Players from Malaysia won four of the five titles. In the men's singles Eogene Ewe beat Pranay Shettigar of India in the final. The tournament has been held in Cuttack since 2022.
+> Players from Malaysia won four of the five titles. In the men's singles Eogene Ewe beat Pranay Shettigar of India in the final. For the first time no Indian player won a title there.
 
 ## Odisha news: art, culture and heritage
 
@@ -222,7 +222,7 @@ Q. People float small paper and banana-stem boats on the morning of Kartika Purn
 * The sea voyages of Odia traders to Bali, Java and Sumatra
 - The victory of Ashoka in the Kalinga War
 - The building of the Hirakud Dam
-- The arrival of Sri Chaitanya in Puri
+- The journey of Sri Chaitanya from Bengal to the temple of Puri
 > The old sea traders of Kalinga were called Sadhabas. They left with the winter wind, which blows from the north-east. The custom of floating boats is called Boita Bandana.
 
 Q. The 16th International Sand Art Festival was held in December 2026 together with the Konark Festival. On which beach?
@@ -324,8 +324,8 @@ Q. Which village in Balasore district became the main place of the Salt Satyagra
 * Inchudi
 - Eram
 - Bhuban
-- Lunia
-> Inchudi was called the second Dandi. Gopabandhu Choudhury and Harekrushna Mahtab were among the leaders, and Rama Devi and Malati Choudhury brought many women into the movement. Eram is known for the firing of 1942.
+- Khairadihi
+> Inchudi was called the second Dandi. Gopabandhu Choudhury and Harekrushna Mahtab were among the leaders, and Rama Devi and Malati Choudhury brought many women into the movement. Eram is known for the police firing of 1942.
 
 Q. In October 1938 a boy of 12 refused to take the police across the Brahmani in his boat and was shot dead. Who was he?
 * Baji Rout
@@ -361,8 +361,8 @@ Q. In September 2000 a new opening to the sea was cut for the Chilika lagoon nea
 * To bring back sea water and let the silt flow out
 - To make a harbour for large ships
 - To take water for the city of Puri
-- To dry a part of the lagoon for farming
-> The old mouth was being closed by sand, and the water had become too sweet for the fish and crabs. After the new opening the fish came back, and in 2002 Chilika left the Montreux Record of threatened wetlands.
+- To dry a part of the lagoon for farming and new villages
+> Sand was closing the old mouth, and the water was losing its salt, which the fish and crabs need. After the new opening the fish came back, and in 2002 Chilika left the Montreux Record of threatened wetlands.
 
 Q. The Hirakud project makes electricity in two power houses. One is at Burla. Where is the other one?
 * Chiplima
@@ -399,7 +399,7 @@ Q. Since 1975 Odisha has saved an animal through the "Baula" project at Dangamal
 - The Odia name for the fishing cat
 - A kind of mangrove tree
 - A boat of the forest guards
-> There were only about 95 of these crocodiles in the river mouths in 1975. Eggs were collected, and the young ones were set free when they were large enough. Today there are about 1,800.
+> There were only about 95 of these crocodiles in the river mouths in 1975. Eggs were collected, and the young ones were set free when they were large enough. The census of January 2026 counted 1,858.
 
 Q. Which Ramsar wetland of Odisha is a reservoir behind a dam?
 * Hirakud

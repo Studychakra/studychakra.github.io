@@ -51,8 +51,11 @@ export async function questionsByKeys(c, keys) {
   }
   return { list: out, gone };
 }
-// A test may be listed under more exams than its own: also: ['osssc', 'ossc']
-export const inGroup = (x, s, g) => x.section === s && (x.group === g || !!x.also?.includes(g));
+// A test may be listed under more exams than its own: also: ['osssc', 'ossc'], or in a group of another section: also: ['odisha/odisha-ca'].
+// In such a group it can stand under another topic: topicIn: { 'odisha-ca': 'Odisha GK: history' }
+export const inGroup = (x, s, g) => x.section === s && x.group === g || !!x.also?.some(a => a === `${s}/${g}` || a === g && x.section === s);
+export const inSection = (x, s) => x.section === s || !!x.also?.some(a => a.startsWith(s + '/'));
+export const topicIn = (x, g) => x.topicIn?.[g] || x.topic || '';
 export const groupName = (c, s, g) => c.sec[s]?.groups.find(x => x.id === g)?.name || '';
 export const whereName = (c, x) => [groupName(c, x.section, x.group) || c.sec[x.section]?.name, x.topic].filter(Boolean).join(', ');
 
@@ -66,7 +69,7 @@ export const fieldName = x => x.exam || x.name;
 export const hasTyping = x => !x || x.groups.some(g => g.links?.some(l => /^typing\//.test(l.url)));
 export function mine(c) {
   const f = field(c); if (!f) return c; const ok = id => id === f.id || !!c.sec[id]?.page;
-  return { ...c, whole: c, field: f, sections: c.sections.filter(x => ok(x.id)), tests: c.tests.filter(x => ok(x.section)), materials: c.materials.filter(x => ok(x.section)), formulas: formulasFor(c, c.formulas || []) };
+  return { ...c, whole: c, field: f, sections: c.sections.filter(x => ok(x.id)), tests: c.tests.filter(x => ok(x.section) || inSection(x, f.id)), materials: c.materials.filter(x => ok(x.section)), formulas: formulasFor(c, c.formulas || []) };
 }
 // A formula belongs to another field when its subject is one of the subjects there
 export function formulasFor(c, items) { const f = field(c); if (!f) return items; const names = x => x.groups.map(g => g.name), own = names(f), other = fields(c.whole || c).filter(x => x !== f).flatMap(names); return items.filter(x => own.includes(x.g) || !other.includes(x.g)); }
@@ -200,7 +203,7 @@ function accountBox(c) {
 
 // The first thing after the login. With "must" it stays until something is chosen; later it opens from "Change"
 async function chooseField(c, must) {
-  const { wheel, gear } = await import('./wheel.js'), now = store.state().prefs.field || '', n = x => c.tests.filter(t => t.section === x.id).length;
+  const { wheel, gear } = await import('./wheel.js'), now = store.state().prefs.field || '', n = x => c.tests.filter(t => inSection(t, x.id)).length;
   const card = (x, i) => `<button type="button" class="door" data-tone="${x.tone}" data-pick="${esc(x.id)}"${x.id === now ? ' aria-current="true"' : ''}><span class="bg" aria-hidden="true">${hasTyping(x) || i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><b>${esc(fieldName(x))}</b><span>${esc(x.examFor || x.blurb || '')}</span><i>${x.id === now ? 'You see this now' : n(x) ? plural(n(x), 'mock test') : 'Content is being added'}</i></button>`;
   const d = dialog(`<h2>Which exam are you preparing for?</h2><p lang="or">ଆପଣ କେଉଁ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତି କରୁଛନ୍ତି?</p><div class="doors picks-x">${[...fields(c)].sort((a, b) => n(b) - n(a)).map(card).join('')}</div><p>Only the tests and notes for this exam are then shown. The English course stays open for everyone. You can change your choice at any time.</p><button type="button" class="btn line" data-pick="all">${now === 'all' ? 'Keep showing all exams' : 'Show all exams'}</button>`, { stay: must, cls: 'pick-d' });
   d.addEventListener('click', async e => {
