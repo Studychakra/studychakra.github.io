@@ -85,6 +85,9 @@ main { min-height: 62vh; display: block; padding: 26px 0 56px }
 
 /* Tones: each education category has its own colour */
 [data-tone=blue] { --tone: var(--blue); --tone-s: var(--blue-s); --solid: #2338c4 } [data-tone=red] { --tone: var(--red); --tone-s: var(--red-s); --solid: #c42a1b } [data-tone=leaf] { --tone: var(--leaf); --tone-s: var(--leaf-s); --solid: #0b7650 } [data-tone=plum] { --tone: var(--plum); --tone-s: var(--plum-s); --solid: #8c1d68 } [data-tone=teal] { --tone: var(--teal); --tone-s: var(--teal-s); --solid: #0a6f83 }
+/* more colours, for the subjects of the formulas */
+[data-tone=violet] { --tone: #5f2fae; --tone-s: #ede7fb; --solid: #5f2fae } [data-tone=rust] { --tone: #a34108; --tone-s: #fcebdf; --solid: #a34108 } [data-tone=sky] { --tone: #1a5f9e; --tone-s: #e1eefa; --solid: #1a5f9e } [data-tone=slate] { --tone: #46506e; --tone-s: #e9ebf3; --solid: #46506e } [data-tone=olive] { --tone: #4f6310; --tone-s: #edf2da; --solid: #4f6310 } [data-tone=ochre] { --tone: #7c5600; --tone-s: #fbf0d3; --solid: #7c5600 } [data-tone=brown] { --tone: #6f3f2c; --tone-s: #f5e9e3; --solid: #6f3f2c } [data-tone=rose] { --tone: #b01f59; --tone-s: #fce5ee; --solid: #b01f59 }
+[data-theme=dark] [data-tone=violet] { --tone: #c3a8ff; --tone-s: #352465 } [data-theme=dark] [data-tone=rust] { --tone: #ffac7d; --tone-s: #4a2a33 } [data-theme=dark] [data-tone=sky] { --tone: #86c3fb; --tone-s: #1b3a63 } [data-theme=dark] [data-tone=slate] { --tone: #b9c3e4; --tone-s: #2c3059 } [data-theme=dark] [data-tone=olive] { --tone: #bfd568; --tone-s: #2f3a35 } [data-theme=dark] [data-tone=ochre] { --tone: #eec25a; --tone-s: #40363a } [data-theme=dark] [data-tone=brown] { --tone: #e3b29c; --tone-s: #3f2b40 } [data-theme=dark] [data-tone=rose] { --tone: #ff9dc0; --tone-s: #4a2048 }
 
 /* Lists of study material and tests */
 .items { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 28px }
@@ -126,7 +129,6 @@ main { min-height: 62vh; display: block; padding: 26px 0 56px }
 .mine { background: var(--tone-s); border-bottom: 2px solid var(--line) } .mine .wrap { display: flex; align-items: center; justify-content: space-between; gap: 2px 14px; min-height: 46px; font-size: calc(16.5px * var(--step)) } .mine :is(b, .linkish) { color: var(--tone) } .mine .linkish { min-height: 44px; flex: none; font-weight: 600 }
 .picks-x { margin: 16px 0 18px } .pick-d .door { width: 100%; border: 0; font: inherit; text-align: left; cursor: pointer; padding: 20px 20px 17px } .pick-d .door b { display: block; font-size: calc(clamp(23px, 6vw, 28px) * var(--step)); font-weight: 780; font-stretch: 110%; line-height: 1.15 } .pick-d .door > span:not(.bg) { display: block; margin: 7px 0 12px; max-width: 34ch } .pick-d .door i { font-style: normal; font-weight: 680 } .pick-d .door[aria-current] { box-shadow: 0 0 0 4px var(--haldi) } .pick-d .door:disabled { opacity: .7 }
 .in-folds { isolation: isolate }
-.fcard { border: 2px solid var(--line); background: var(--card); border-radius: var(--r); padding: 20px } .fcard .math-block, .fbig { font-size: calc(25px * var(--step)); margin: 14px 0; overflow-x: auto; padding: 4px 0 }
 .duo { display: grid; gap: 26px }
 
 /* Section page */
@@ -174,6 +176,7 @@ dialog { border: 0; border-radius: 20px; background: var(--card); color: var(--i
 .mix { display: flex; height: 18px; border-radius: 9px; overflow: hidden; background: #ffffff2e; gap: 2px } .mix i { display: block } .mix .c { background: #39b98a } .mix .w { background: #ff7a68 } .mixkey { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 10px } .mixkey i { display: inline-block; width: 13px; height: 13px; border-radius: 4px; margin-right: 7px }
 .bars { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none } .bars .lbl { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 5px } .bars .lbl span:last-child { font-weight: 650; white-space: nowrap; flex: none } .bars .trk { height: 12px; border-radius: 6px; background: var(--sunk); overflow: hidden } .bars .trk i { display: block; height: 100%; background: var(--tone, var(--blue)); border-radius: 0 6px 6px 0 }
 .rev { padding: 22px 0; border-bottom: 2px solid var(--line) } .rev .qtext { font-size: calc(18.5px * var(--step)); margin-bottom: 14px } .rev .opt { min-height: 48px; font-size: calc(17px * var(--step)); padding: 7px 12px } .rev .opt .k { width: 30px; height: 30px; font-size: 14px } .rev .opt { grid-template-columns: 30px 1fr auto }
+@media (max-width: 480px) { .opt, .rev .opt { grid-template-columns: auto minmax(0, 1fr) } .opt em { grid-column: 2 } .opt em:empty { display: none } }   /* "Correct answer" below the option, so that it never covers a formula */
 
 /* Progress */
 .heat { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 1fr); gap: 4px; max-width: 560px } .heat i { aspect-ratio: 1; border-radius: 4px; background: var(--sunk); box-shadow: inset 0 0 0 1px var(--line) } .heat .l1 { background: #cbd2fa; box-shadow: none } .heat .l2 { background: #8c9bee; box-shadow: none } .heat .l3 { background: #4f63dc; box-shadow: none } .heat .l4 { background: #2338c4; box-shadow: none } .heat .fut { visibility: hidden } .heat .now { outline: 2px solid var(--ink); outline-offset: 1px }
@@ -187,7 +190,18 @@ dialog { border: 0; border-radius: 20px; background: var(--card); color: var(--i
 .reader { background: #3a3860; min-height: 100dvh; padding-bottom: 86px } .reader .page { background: #fff; margin: 12px auto; position: relative; box-shadow: 0 2px 10px #0006 } .reader canvas { display: block; width: 100%; height: 100% } .reader .pages { overflow-x: auto; padding: 0 8px } .reader .msg { color: #fff; padding: 60px 20px; text-align: center; max-width: 520px; margin: auto } .reader .msg a { color: #ffd76a }
 
 /* Formula page */
-.formulas { display: grid; gap: 14px } .formulas .fcard { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-content: start } .formulas .fbig { grid-column: 1 / -1; font-size: calc(22px * var(--step)) } .formulas p { grid-column: 1 / -1; margin: 0; color: var(--ink2) }
+.formulas { display: grid; gap: 18px; align-items: start } .fset { margin-top: 30px } .fset > h2 { color: var(--tone); margin-bottom: 12px } .fset > h2 small { font-size: .62em; font-weight: 650; color: var(--ink2); margin-left: 4px }
+.fcard { background: linear-gradient(var(--solid) 30px, var(--card) 30px) border-box; border: 2px solid var(--solid); border-radius: var(--r); overflow: hidden }
+.fcard header { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--solid); color: #fff; padding: 5px 4px 5px 16px } .fcard h3 { padding: 11px 0 4px } .fcard h3 small { display: block; font-size: .78em; font-weight: 500; line-height: 1.35; margin-top: 2px }
+.fcard .icon-btn, .fcard .icon-btn[aria-pressed=true] { color: #fff } .fcard .icon-btn:hover { background: #ffffff2e } .fcard .icon-btn:focus-visible { outline-color: #ffc629 }
+.fbig { background: var(--tone-s); padding: 18px 16px; text-align: center; font-size: calc(23px * var(--step)); overflow-x: auto } .fbig .side { display: inline-block } .fbig .part { display: inline-block; margin: 4px .45em } .fbig .math { display: inline-block; font-size: 1em }
+.fbig.words { font-size: calc(18px * var(--step)); font-weight: 600; line-height: 1.45 } .fbig.words p { margin: 0 } .fbig.words .terms { width: auto; margin: 0 auto } .fbig.words .terms td { font-weight: 400 } .fbig.words :is(th, td) { border: 0 }
+.terms { width: 100%; border-collapse: collapse; text-align: left } .terms :is(th, td) { padding: 8px 0; vertical-align: baseline; border-top: 1px solid var(--line); line-height: 1.35 } .terms tr:first-child :is(th, td) { border-top: 0 }
+.terms th { color: var(--tone); font-weight: 650; padding: 8px 10px 8px 16px; min-width: 62px; width: 1% } .terms th.long { min-width: 128px } .terms th .math { font-size: 1.2em } .terms td:nth-child(2)::before { content: "= "; color: var(--ink2) } .terms td:nth-child(2) { padding-left: .74em; text-indent: -.74em; overflow-wrap: anywhere } .terms .math { text-indent: 0 } .terms td:last-child { padding-right: 16px }
+.terms td:nth-child(3) { text-align: right; color: var(--ink2); padding-left: 10px; font-size: .92em; max-width: 110px }
+.fcard .fnote { margin: 0; padding: 12px 16px 14px; border-top: 2px solid var(--tone-s); color: var(--ink2) } .formulas.one { max-width: 620px } .formulas.one .btn { justify-self: start }
+.deck-row { position: sticky; bottom: calc(66px + env(safe-area-inset-bottom)); background: var(--paper); padding: 10px 0; margin-top: 6px }
+.flip[data-tone] { border-color: var(--solid); background: var(--tone-s) } .fsub { color: var(--tone); font-weight: 650 } .own-view .terms { margin: 8px 0 }
 .flip { min-height: 290px; display: grid; place-items: center; text-align: center; align-content: center; gap: 14px; width: 100%; border: 2px solid var(--line); border-radius: 20px; background: var(--card); padding: 26px 18px; cursor: pointer } .flip h3 { font-size: calc(25px * var(--step)) }
 /* Long formulas and rules in words move to a new line between their parts */
 .fbig .m-txt { white-space: pre-wrap } .fbig .m-frac .m-txt { white-space: pre } .fbig .m-quad { display: inline; white-space: normal; word-spacing: .9em }
@@ -205,7 +219,7 @@ dialog { border: 0; border-radius: 20px; background: var(--card); color: var(--i
   .result { grid-template-columns: auto 1fr; align-items: center; gap: 36px; padding: 32px }
 }
 @media (min-width: 960px) {
-  body { padding-bottom: 0 } .tabs { display: none } .top .wrap { height: 70px; gap: 6px } .brand { font-size: 23px; margin-right: 18px } .brand .wheel { width: 42px; height: 42px }
+  body { padding-bottom: 0 } .tabs { display: none } .deck-row { bottom: 0 } .top .wrap { height: 70px; gap: 6px } .brand { font-size: 23px; margin-right: 18px } .brand .wheel { width: 42px; height: 42px }
   .top nav { display: flex; gap: 2px; margin-right: auto } .top nav a { color: var(--ink); text-decoration: none; padding: 10px 11px; border-radius: 10px; font-weight: 600; font-size: 16.5px; white-space: nowrap; position: relative } .top nav a:hover { background: var(--sunk) } .top nav a[aria-current] { background: var(--blue-s); color: var(--blue) } .top nav .dot { position: static; display: inline-grid; margin-left: 6px; vertical-align: 1px }
   main { padding: 40px 0 80px } .sec-top { margin-top: -40px; padding: 44px 0 40px }
   .hero .wrap { grid-template-columns: 1fr 1.02fr; align-items: center; padding: 0; min-height: 520px; gap: 20px } .hero-text { padding: 56px 0 } .train { width: 620px; margin: -10px -90px -60px 0; justify-self: end } .hero-tip { right: 32px; bottom: 22px }
@@ -218,6 +232,12 @@ dialog { border: 0; border-radius: 20px; background: var(--card); color: var(--i
 
 /* a formula that the paper prints as a small picture */
 .inl{display:inline-block;max-width:100%;height:auto;vertical-align:middle;background:#fff;border-radius:3px;padding:2px 3px}
+
+/* a small table inside a question or an explanation: lines |a|b| in the text. ".cut": a wide one in pieces, which a computer shows as one table */
+.qtab{display:block;max-width:100%;overflow-x:auto;margin:12px 0}.qtab table,.ex .qtab table{width:auto;max-width:none;border-collapse:collapse;margin:0;font-size:.92em}
+.qtab :is(th,td),.ex .qtab :is(th,td){border:1px solid var(--line);padding:6px 12px;text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}.qtab th{background:var(--sunk);font-weight:600}.ex .qtab :is(th,td){border-color:#aaa}
+@media (min-width:720px){.qtab.cut{display:flex}.qtab.cut table+table{margin-left:-1px}.qtab.cut table+table th{display:none}}
+@media (max-width:719px){.qtab.cut table+table{margin-top:8px}.qtab.cut :is(th,td),.ex .qtab.cut :is(th,td){padding:6px 2px;min-width:1.8em}.qtab.cut th{font-size:.84em;padding:6px 5px;min-width:0}}
 
 /* tables on study pages: they scroll sideways on a phone */
 .prose.wide{max-width:none}.prose.wide>p,.prose.wide>ul,.prose.wide>ol{max-width:72ch}

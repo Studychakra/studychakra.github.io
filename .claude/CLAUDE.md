@@ -16,3 +16,4 @@ The usage limit or the session can end at any moment. So:
 ## Going live
 - Push to `main` only after the owner says yes for that change.
 - When tests in `content/tests/` change, raise `version` in `content/catalog.json`.
+- When a page, script or style changes (any file listed in `sw.js` or `typing/sw.js`), run `node tools/stamp.mjs` before the commit. Without it, phones keep the old version.

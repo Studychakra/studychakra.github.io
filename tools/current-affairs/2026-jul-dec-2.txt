@@ -1,0 +1,397 @@
+## Space, science and technology
+
+Q. On 18 July 2026 a rocket built by a private Indian company went from Sriharikota into an orbit round the Earth for the first time. What is the name of this rocket?
+* Vikram-1
+- Agnibaan
+- SSLV-D3
+- Vikram-S
+> Vikram-1 was built by Skyroot Aerospace of Hyderabad. Vikram-S of the same company flew in November 2022, but it only went up to space and came down again; it did not reach an orbit.
+
+Q. The first flight of Vikram-1 in July 2026 was called Mission Aagaman. After which scientist is the Vikram series of rockets named?
+* Vikram Sarabhai
+- Homi Bhabha
+- Satish Dhawan
+- A. P. J. Abdul Kalam
+> Dr Vikram Sarabhai is called the father of the Indian space programme. The space centre at Thiruvananthapuram and the lander of Chandrayaan-3 also carry his name.
+
+Q. EOS-05, launched by GSLV-F17 on 4 September 2026, is the first Indian imaging satellite meant for a geosynchronous orbit. How long does a satellite in such an orbit take to go once round the Earth?
+* About 24 hours
+- About 90 minutes
+- About 12 hours
+- About 27 days
+> At a height of about 36,000 km the satellite goes round in the same time in which the Earth turns once. So it can watch the same region all the time. Satellites near the Earth need about 90 minutes, and the Moon about 27 days.
+
+Q. NVS-03, launched on 30 October 2026, belongs to India's own satellite system NavIC. For what is this system used?
+* To find position and time
+- To forecast rain
+- To study the Sun
+- To send television programmes
+> NavIC stands for Navigation with Indian Constellation. It works like the American GPS and covers India and about 1,500 km around it.
+
+Q. NVS-03 carries an atomic clock made in India. Why does a navigation satellite need such an exact clock?
+* Distance is found from the time taken by its signal
+- It has to turn its solar panels to the Sun every second
+- Its camera works only at fixed hours
+- Its fuel burns at a fixed rate
+> The receiver multiplies the travel time of the radio signal by the speed of light. An error of only one millionth of a second means an error of about 300 m. The clock of NVS-03 uses rubidium.
+
+Q. Both GSLV flights of 2026 used the Indian cryogenic engine in the upper stage. Which fuel and oxidiser does this engine burn?
+* Liquid hydrogen and liquid oxygen
+- Kerosene and air from outside
+- Solid powder and liquid nitrogen
+- Liquid methane and hydrogen peroxide
+> Hydrogen is kept at about −253 °C and oxygen at about −183 °C. This pair gives a high thrust for every kilogram of fuel.
+
+Q. Vyommitra is to fly in the first Gaganyaan test flight without a crew. What is Vyommitra?
+* A robot in the form of a woman
+- A parachute for the landing
+- A space suit made in India
+- A small telescope for the Moon
+> Vyommitra is a half-humanoid of ISRO. She will watch the cabin and work its switches before people are sent. Gaganyaan is to take Indians to an orbit about 400 km high.
+
+Q. ISRO is building a second launch centre, meant mainly for small rockets, on the coast of Tamil Nadu. At which place?
+* Kulasekarapattinam
+- Thumba
+- Mahabalipuram
+- Rameswaram
+> Kulasekarapattinam is in the Thoothukudi district. From there a rocket can fly straight to the south over the sea without going round Sri Lanka. Thumba in Kerala is the old station for sounding rockets.
+
+Q. India's first hydrogen train was flagged off on 17 July 2026 and runs on the 89 km line between Jind and Sonipat. In which state is this line?
+* Haryana
+- Punjab
+- Uttar Pradesh
+- Rajasthan
+> The train has 10 coaches and runs at up to 75 km/h at present. The line is in the Northern Railway zone.
+
+Q. A hydrogen train has no smoke at the place where it runs. What comes out when hydrogen combines with oxygen in its fuel cells?
+* Water vapour
+- Carbon monoxide
+- Nitrogen dioxide
+- Methane
+> In a fuel cell hydrogen and oxygen form water and give electric current, which drives the motors: $2H_2 + O_2 \to 2H_2O$.
+
+Q. Kavach, which was fitted on more main lines during 2026, was developed in India for the railways. What does it do?
+* It stops a train if the driver misses a red signal
+- It sells tickets for reserved seats by mobile phone
+- It cleans the track of leaves and dust
+- It counts the passengers in every coach
+> Kavach is the automatic train protection system of Indian Railways, developed by the RDSO with Indian companies. It applies the brakes by itself and can prevent a collision.
+
+Q. The Union Cabinet approved the second phase of the India Semiconductor Mission with ₹1,27,500 crore in 2026. Which element is used most for making chips?
+* Silicon
+- Copper
+- Carbon
+- Aluminium
+> Silicon is a semiconductor and is obtained from sand (silicon dioxide). The mission works under the Ministry of Electronics and Information Technology.
+
+Q. The chip plant of Micron, one of the first plants to start production under the India Semiconductor Mission, is at Sanand. In which state is Sanand?
+* Gujarat
+- Assam
+- Karnataka
+- Uttar Pradesh
+> Sanand is near Ahmedabad. Tata is building a chip plant at Dholera in Gujarat and another for packing chips at Jagiroad in Assam.
+
+Q. India's first own vaccine against bird flu (H5N1) was launched on 20 November 2026 at the animal disease institute of ICAR. In which city is this institute?
+* Bhopal
+- Hyderabad
+- Pune
+- Bareilly
+> The National Institute of High Security Animal Diseases is at Bhopal. The vaccine is for chickens and contains a killed virus. The Agriculture Minister Shivraj Singh Chouhan launched it.
+
+Q. The bird flu vaccine launched at Bhopal in 2026 is an "inactivated" vaccine. What does such a vaccine contain?
+* Germs that have been killed
+- Living germs in full strength
+- Ready-made antibodies from a horse
+- An antibiotic medicine
+> The dead germs cannot cause the disease, but the body learns to make antibodies against them. An antibiotic does not act on a virus.
+
+Q. In November 2026 a new laboratory of biosafety level 4 was announced for Bhopal. What kind of germs is handled in a laboratory of this level?
+* The most dangerous ones
+- Only those of plants
+- Those used for making curd
+- Those that have been killed
+> There are four levels, and level 4 is the highest. It is for germs that cause deadly diseases without a sure cure, such as the Ebola and Nipah viruses. The BSL-4 laboratory at the National Institute of Virology, Pune, was the first in India.
+
+Q. Supercomputers named PARAM are being set up in India under the National Supercomputing Mission. Which organisation developed the PARAM series?
+* C-DAC
+- ISRO
+- BHEL
+- NTPC
+> The Centre for Development of Advanced Computing, Pune, made the first PARAM in 1991 under Vijay Bhatkar. The mission is run by the Department of Science and Technology and the Ministry of Electronics and IT.
+
+Q. Henri Kagan and Kenso Soai won the Nobel Prize in Chemistry in 2026 for work on molecules that are mirror images of each other. To which pair can such molecules be compared?
+* The left hand and the right hand
+- A lock and the key that opens it
+- Two coins of the same value
+- Ice and water
+> This property is called chirality. The two forms have the same atoms but cannot be laid exactly on each other, just like our hands. In a medicine often only one of the two forms works well.
+
+Q. Optogenetics, for which the Nobel Prize in Medicine was given in 2026, switches nerve cells on and off with light. The proteins used for it, which react to light, came first from which organisms?
+* Algae and other microbes
+- Snakes of the desert
+- Mushrooms and other moulds
+- Insects that bite
+> Such proteins let tiny green algae swim towards light. When their gene is put into a nerve cell, the cell can be controlled with flashes of light.
+
+Q. In August 2021 the satellite EOS-03 was lost because one stage of its rocket did not fire. Its work is to be done by EOS-05, launched in 2026. What is this work?
+* Watching the land and the weather from space
+- Carrying astronauts and food to a space station
+- Studying the surface of Mars
+- Giving internet to ships
+> EOS stands for Earth Observation Satellite. EOS-05 weighs 2,367 kg and can take pictures of the same large region again and again, which helps during floods and cyclones.
+
+## New from the IITs
+
+Q. In December 2026 IIT Madras reported diamonds made in the laboratory in which single carbon atoms are replaced on purpose. For which new field are such diamonds useful?
+* Quantum sensing
+- Nuclear fission
+- Coal washing
+- Solar cooking
+> The India Centre for Lab Grown Diamond at IIT Madras makes them. A nitrogen atom next to an empty place in the crystal works as a quantum bit that can measure very weak magnetic fields.
+
+Q. The useful "defect" in the quantum diamonds of IIT Madras is called an NV centre. What do the letters N and V stand for?
+* Nitrogen and vacancy
+- Neon and vanadium
+- Neutron and voltmeter
+- Nanometre and velocity
+> In an NV centre one carbon atom is replaced by nitrogen and the place next to it is empty (a vacancy). It is controlled with microwaves and read with laser light.
+
+Q. The ePlane Company, which began at IIT Madras, showed the e200X in full size at Chennai in July 2026. What can this electric aircraft do?
+* Rise and land straight up and down
+- Fly faster than sound over cities
+- Dive below the sea like a submarine
+- Stay in the air for a whole month
+> Such a machine is called an eVTOL: electric vertical take-off and landing. It needs no runway and is planned first as an air ambulance and later as an air taxi.
+
+Q. Researchers of which institute, together with the University of Illinois, reported in September 2026 a photonic crystal that lets the camera of a mobile phone find tiny amounts of a substance?
+* IIT Kharagpur
+- IIT Bhubaneswar
+- IIT Gandhinagar
+- IIT Jodhpur
+> The crystal makes the weak light of marked molecules (fluorescence) much brighter, so that a phone camera can see it. This could make medical tests cheaper.
+
+Q. IIT Kharagpur observed its 75th Foundation Day on 18 August 2026. The first classes of this oldest IIT were held in a building that had been used by the British as:
+* a detention camp
+- a railway station
+- a gun factory
+- a hospital
+> The building is the old Hijli Detention Camp, where freedom fighters were kept. Two of them were shot dead there in 1931. Maulana Abul Kalam Azad opened the institute in 1951.
+
+Q. IIT Guwahati and IIT Kharagpur reported in October 2026 a small device that sees, remembers and works on a picture in one place and needs very little energy. What was the model for it?
+* The human brain
+- The honeycomb
+- The wing of a bird
+- The spider's web
+> In an ordinary camera system the sensor, the memory and the processor are separate, and moving the data costs energy. The new device works like a synapse, the joint between two nerve cells. Such electronics is called neuromorphic.
+
+Q. A low-cost membrane that makes salt water drinkable with the heat of the Sun was reported from IIT Kanpur in November 2026. What is the removal of salt from sea water called?
+* Desalination
+- Distortion
+- Chlorination
+- Sedimentation
+> In the laboratory the membrane removed more than 99.5% of the salt. Chlorination kills germs, and sedimentation lets solid particles settle; neither removes salt.
+
+Q. IIT Kanpur has a patent for trenches filled with bamboo beside roads, railway lines and factories. Against what do these trenches protect the buildings nearby?
+* Vibrations of the ground
+- Floods after heavy rain
+- Lightning
+- Noise of aircraft at night
+> The hollow bamboo poles reflect and weaken the waves that travel in the soil. Bamboo is cheap, light and grows again quickly.
+
+Q. In October 2025 IIT Kanpur carried out trials of cloud seeding over Delhi. Which chemical is mostly used for cloud seeding?
+* Silver iodide
+- Sodium hydroxide
+- Calcium carbonate
+- Ammonium nitrate
+> Crystals of silver iodide resemble ice crystals, so the water of a cloud collects on them and falls as rain. It works only when enough moist clouds are present.
+
+Q. "Shatakshi", shown by IIT Kanpur in February 2026, finds, follows and stops a certain kind of danger. Which one?
+* Drones of an enemy
+- Forest fires in the hills
+- Oil spills at sea
+- Earthquakes
+> Shatakshi is an anti-drone system. Such systems find a drone with radar and cameras and then block its radio signals or bring it down.
+
+Q. A test reported by IIT Bombay in October 2026 needs one drop of blood, a glass slide and a ruler: the drop spreads on the slide and the length of the smear is measured. Which two conditions can it show?
+* Severe anaemia and sickle cell disease
+- Diabetes and high blood pressure
+- Tuberculosis of the lungs and asthma
+- Goitre and rickets
+> The number and the shape of the red cells change the way in which blood spreads. In sickle cell disease the red cells become stiff and take the shape of a sickle. The disease is common in the tribal areas of central India.
+
+Q. IIT Bombay and an institute of the ICMR reported a "placenta-on-chip" in July 2026. Which natural function does this small device copy?
+* Exchange between the mother and the unborn child
+- Filtering of blood in the kidney
+- Pumping of blood by the heart
+- Breaking down of food in the stomach and the intestine
+> Through the placenta the child gets food and oxygen and gives away wastes. With the chip one can test which medicines pass over to the child, with fewer tests on animals.
+
+Q. DhruvaPro is a chip developed at IIT Bombay and brought to the market by the company MumbaiSemi. From what does it receive signals?
+* Navigation satellites such as NavIC and GPS
+- Radio stations on medium and short wave bands
+- The engine of a car
+- The black box of an aircraft
+> DhruvaPro is the radio part of a navigation receiver. It works with NavIC of India, GPS of the USA, Galileo of Europe and BeiDou of China.
+
+Q. BharatGen, a project led by IIT Bombay with help from the Government of India, is building which of these?
+* AI models for Indian languages
+- An electric car for races
+- Wheat that needs little water
+- A large telescope in Ladakh
+> BharatGen works on text, speech and pictures in the languages of India. It is supported by the Department of Science and Technology.
+
+Q. IIT Madras opened the first campus of an IIT outside India in 2023. Where is it?
+* Zanzibar, Tanzania
+- Dubai, UAE
+- Colombo, Sri Lanka
+- Nairobi, Kenya
+> The campus is at Zanzibar, an island of Tanzania. IIT Delhi has a campus at Abu Dhabi in the UAE.
+
+Q. IIT Madras said in September 2026 that it would start an "AI Studio" with its Wadhwani School of Data Science and AI. What is its purpose?
+* To turn research into new companies
+- To make cartoon films for television
+- To repair old computers
+- To teach school children to type
+> The studio helps researchers and founders from outside to build start-ups in the field of artificial intelligence, with money from investors.
+
+## Summits and agreements
+
+Q. India handed over the chair of BRICS after the New Delhi summit of September 2026. Which country holds the chair in 2027?
+* China
+- Brazil
+- South Africa
+- Indonesia
+> The 19th BRICS Summit is to be held in China. Brazil had the chair in 2025 and India in 2026. The Indian theme was "Building for Resilience, Innovation, Cooperation and Sustainability".
+
+Q. In January 2025 BRICS got its first member from Southeast Asia. Which country is it?
+* Indonesia
+- Malaysia
+- Vietnam
+- Thailand
+> With Indonesia BRICS has eleven full members: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, the UAE, Saudi Arabia and Indonesia. Malaysia, Vietnam and Thailand are partner countries.
+
+Q. The summit of the Shanghai Cooperation Organisation on 31 August and 1 September 2026 took place at Bishkek. This city is the capital of:
+* Kyrgyzstan
+- Kazakhstan
+- Tajikistan
+- Uzbekistan
+> The leaders adopted the Bishkek Declaration. Astana is the capital of Kazakhstan, Dushanbe of Tajikistan and Tashkent of Uzbekistan.
+
+Q. Kyrgyzstan gave the chair of the Shanghai Cooperation Organisation to another member on 1 September 2026. Which country holds it for 2026–27?
+* Pakistan
+- India
+- Iran
+- Belarus
+> The next summit is to be held in Pakistan in 2027. India had the chair in 2022–23. India and Pakistan both became full members in 2017.
+
+Q. The G20 summit of December 2026 near Miami ended with the Doral Declaration. Which country took over the presidency of the G20 for 2027?
+* United Kingdom
+- Brazil
+- South Africa
+- Japan
+> The summit of 2027 is to be held at Manchester. The presidency was with India in 2023, Brazil in 2024, South Africa in 2025 and the USA in 2026.
+
+Q. The USA did not invite one member of the G20 to the summit which it held near Miami in December 2026. This country had led the group in the year before. Which one is it?
+* South Africa
+- Saudi Arabia
+- Türkiye
+- Argentina
+> South Africa held the summit of Johannesburg in November 2025, the first on African soil. The G20 has 19 countries, the European Union and, since the New Delhi summit of 2023, the African Union.
+
+Q. The climate conference COP31 ended at Antalya in November 2026 without a common closing decision. In which country will COP32 be held in 2027?
+* Ethiopia
+- Brazil
+- Australia
+- Azerbaijan
+> COP32 is planned for November 2027 at Addis Ababa. COP29 was held at Baku (Azerbaijan) in 2024 and COP30 at Belém (Brazil) in 2025.
+
+Q. India and the European Union signed their free trade agreement on 16 December 2026 in the presence of Prime Minister Narendra Modi. In which city?
+* Brussels
+- Paris
+- New Delhi
+- Geneva
+> The talks had been completed in New Delhi on 27 January 2026. The agreement was signed by Piyush Goyal for India and Maroš Šefčovič for the EU.
+
+Q. The trade agreement signed by India and the European Union in December 2026 was not in force at once. Whose consent was still needed on the European side?
+* European Parliament
+- International Court of Justice
+- World Bank
+- NATO
+> Trade agreements of the EU need the consent of the European Parliament. The agreement was expected to start in 2027.
+
+Q. What is the main aim of a free trade agreement such as the one between India and the European Union?
+* To lower customs duties between the partners
+- To use one common currency
+- To have one common army
+- To stop all trade of the partners with other countries
+> Lower duties make the goods of each partner cheaper in the other market. Indian textiles, leather goods and gems are expected to gain from it.
+
+Q. The leaders of the Commonwealth met in Antigua and Barbuda from 1 to 4 November 2026. In which sea does this country lie?
+* Caribbean Sea
+- Mediterranean Sea
+- Baltic Sea
+- Red Sea
+> Antigua and Barbuda is an island state of the West Indies. The meeting of the Commonwealth leaders, called CHOGM, takes place every two years; the one before was held in Samoa in 2024.
+
+Q. The leaders of APEC met at Shenzhen in China in November 2026. Which of these countries is NOT a member of APEC?
+* India
+- Japan
+- Australia
+- Chile
+> APEC (Asia-Pacific Economic Cooperation) has 21 members around the Pacific Ocean. India asked for membership in 1991 but has not been admitted so far.
+
+Q. Which country held the chair of ASEAN in 2026 and was the host of the summits at Cebu in May and at Manila in November?
+* The Philippines
+- Malaysia
+- Singapore
+- Brunei Darussalam
+> ASEAN was founded at Bangkok in 1967 and has its secretariat at Jakarta. Malaysia had the chair in 2025, when Timor-Leste became the 11th member.
+
+Q. The Security Council could not agree on a new UN Secretary-General in 2026. How many permanent members of the Council can stop a name with their veto?
+* Five
+- Three
+- Ten
+- Fifteen
+> China, France, Russia, the United Kingdom and the United States are permanent members. The Council has 15 members in all; ten of them are elected for two years.
+
+Q. The World Heritage Committee of UNESCO met in July 2026 and added Sarnath to its list. In which country did this 48th session take place?
+* South Korea
+- Saudi Arabia
+- India
+- France
+> The session was held at Busan. With Sarnath India has 45 World Heritage Sites. The headquarters of UNESCO is in Paris.
+
+Q. Which of these pairs of a meeting of 2026 and its place is NOT correct?
+* SCO – Astana
+- BRICS – New Delhi
+- G7 – Évian-les-Bains
+- APEC – Shenzhen
+> The SCO summit of 2026 was held at Bishkek in Kyrgyzstan. Astana was the host in 2024.
+
+Q. Where is the secretariat of the Shanghai Cooperation Organisation, which was founded in 2001?
+* Beijing
+- Shanghai
+- Moscow
+- Tashkent
+> The secretariat is in Beijing, and the anti-terror centre of the SCO (RATS) is at Tashkent. The organisation got its name from the city in which it was founded.
+
+Q. The climate conferences of the United Nations, such as COP31 of November 2026, are held every year. Under which agreement of 1992 do the countries meet?
+* UNFCCC
+- Ramsar Convention
+- CITES
+- Montreal Protocol
+> The UN Framework Convention on Climate Change was opened for signature at the Earth Summit of Rio de Janeiro in 1992. The Ramsar Convention is about wetlands and CITES about trade in wild plants and animals.
+
+Q. An agreement that lowers the duties between India and the United Kingdom came into force on 15 July 2026. By which short name is it known?
+* CETA
+- SAFTA
+- RCEP
+- EFTA
+> CETA stands for Comprehensive Economic and Trade Agreement. It was signed in London on 24 July 2025. SAFTA is the free trade area of South Asia, and India left the talks on RCEP in 2019.
+
+Q. The free trade agreement between India and New Zealand was signed at New Delhi in April 2026 and came into force on 20 October 2026. What is the capital of New Zealand?
+* Wellington
+- Auckland
+- Canberra
+- Christchurch
+> Wellington lies on the North Island, at the Cook Strait. Auckland is the largest city. Canberra is the capital of Australia.

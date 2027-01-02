@@ -1,5 +1,6 @@
-import { $, $$, catalog, store, url, icon, esc, rich, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, markBtn, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup } from './core.js';
+import { $, $$, catalog, store, url, icon, esc, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup, inSection } from './core.js';
 import { wheel, gear } from './wheel.js';
+import { formulaCard } from './formula-card.js';
 
 const s = store.state(), t = store.today();
 const lit = () => Math.min(8, Math.floor((store.state().days[t]?.q || 0) / store.state().goal * 8));
@@ -35,7 +36,7 @@ function paintDoors(c) {
     return;
   }
   $('#doors').innerHTML = c.sections.map((x, i) => {
-    const n = c.tests.filter(q => q.section === x.id).length, m = c.materials.filter(q => q.section === x.id).length;
+    const n = c.tests.filter(q => inSection(q, x.id)).length, m = c.materials.filter(q => q.section === x.id).length;
     return `<a class="door" data-tone="${x.tone}" href="${x.page || url('section.html', { s: x.id })}"><span class="bg">${i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><h3>${esc(x.name)}</h3><p>${esc(x.blurb || '')}</p><ul>${x.groups.slice(0, 5).map(g => `<li>${esc(g.name)}</li>`).join('')}${x.groups.length > 5 ? `<li>and ${x.groups.length - 5} more</li>` : ''}</ul><p style="margin:16px 0 0"><b>${esc(x.holds || '') || [n && plural(n, 'mock test'), m && plural(m, 'PDF')].filter(Boolean).join(' and ') || 'Content is being added'}</b></p></a>`;
   }).join('');
 }
@@ -61,7 +62,7 @@ async function paintFormula(c) {
     const items = formulasFor(c, (await (await fetch('content/formulas.json')).json()).items);
     if (!items.length) return $('#fod').parentElement.remove();
     const f = items[Math.floor(store.fromKey(t) / 864e5) % items.length];
-    $('#fod').innerHTML = `<div class="row between"><h3>${esc(f.t)}</h3>${markBtn('f', f.id, f.t)}</div>${rich(`$$${f.f}$$`)}<p class="mute">${rich(f.n)}</p><a href="formulas.html">All formulas and flash cards</a>`;
+    $('#fod').innerHTML = `${formulaCard(f, true)}<a class="btn line" href="formulas.html">All formulas and flash cards</a>`;
   } catch { $('#fod').innerHTML = '<p>Formulas could not be loaded.</p>'; }
 }
 

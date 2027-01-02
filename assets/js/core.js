@@ -26,7 +26,7 @@ export const icon = (n, c = '') => `<svg class="i ${c}" viewBox="0 0 24 24" aria
 // ---------- content ----------
 let cat;
 export function catalog() {
-  return cat ||= fetch('content/catalog.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(prep).then(addLocked);
+  return cat ||= (self.scList || Promise.reject()).catch(() => fetch('content/catalog.json', { cache: 'no-cache' })).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(prep).then(addLocked);
 }
 export function prep(c) {
   c.materials ||= []; c.tests ||= []; c.sections ||= []; c.site ||= {};
@@ -51,8 +51,11 @@ export async function questionsByKeys(c, keys) {
   }
   return { list: out, gone };
 }
-// A test may be listed under more exams than its own: also: ['osssc', 'ossc']
-export const inGroup = (x, s, g) => x.section === s && (x.group === g || !!x.also?.includes(g));
+// A test may be listed under more exams than its own: also: ['osssc', 'ossc'], or in a group of another section: also: ['odisha/odisha-ca'].
+// In such a group it can stand under another topic: topicIn: { 'odisha-ca': 'Odisha GK: history' }
+export const inGroup = (x, s, g) => x.section === s && x.group === g || !!x.also?.some(a => a === `${s}/${g}` || a === g && x.section === s);
+export const inSection = (x, s) => x.section === s || !!x.also?.some(a => a.startsWith(s + '/'));
+export const topicIn = (x, g) => x.topicIn?.[g] || x.topic || '';
 export const groupName = (c, s, g) => c.sec[s]?.groups.find(x => x.id === g)?.name || '';
 export const whereName = (c, x) => [groupName(c, x.section, x.group) || c.sec[x.section]?.name, x.topic].filter(Boolean).join(', ');
 
@@ -66,7 +69,7 @@ export const fieldName = x => x.exam || x.name;
 export const hasTyping = x => !x || x.groups.some(g => g.links?.some(l => /^typing\//.test(l.url)));
 export function mine(c) {
   const f = field(c); if (!f) return c; const ok = id => id === f.id || !!c.sec[id]?.page;
-  return { ...c, whole: c, field: f, sections: c.sections.filter(x => ok(x.id)), tests: c.tests.filter(x => ok(x.section)), materials: c.materials.filter(x => ok(x.section)), formulas: formulasFor(c, c.formulas || []) };
+  return { ...c, whole: c, field: f, sections: c.sections.filter(x => ok(x.id)), tests: c.tests.filter(x => ok(x.section) || inSection(x, f.id)), materials: c.materials.filter(x => ok(x.section)), formulas: formulasFor(c, c.formulas || []) };
 }
 // A formula belongs to another field when its subject is one of the subjects there
 export function formulasFor(c, items) { const f = field(c); if (!f) return items; const names = x => x.groups.map(g => g.name), own = names(f), other = fields(c.whole || c).filter(x => x !== f).flatMap(names); return items.filter(x => own.includes(x.g) || !other.includes(x.g)); }
@@ -200,7 +203,7 @@ function accountBox(c) {
 
 // The first thing after the login. With "must" it stays until something is chosen; later it opens from "Change"
 async function chooseField(c, must) {
-  const { wheel, gear } = await import('./wheel.js'), now = store.state().prefs.field || '', n = x => c.tests.filter(t => t.section === x.id).length;
+  const { wheel, gear } = await import('./wheel.js'), now = store.state().prefs.field || '', n = x => c.tests.filter(t => inSection(t, x.id)).length;
   const card = (x, i) => `<button type="button" class="door" data-tone="${x.tone}" data-pick="${esc(x.id)}"${x.id === now ? ' aria-current="true"' : ''}><span class="bg" aria-hidden="true">${hasTyping(x) || i % 2 ? wheel(8) : gear(18, { holes: 5 })}</span><b>${esc(fieldName(x))}</b><span>${esc(x.examFor || x.blurb || '')}</span><i>${x.id === now ? 'You see this now' : n(x) ? plural(n(x), 'mock test') : 'Content is being added'}</i></button>`;
   const d = dialog(`<h2>Which exam are you preparing for?</h2><p lang="or">ଆପଣ କେଉଁ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତି କରୁଛନ୍ତି?</p><div class="doors picks-x">${[...fields(c)].sort((a, b) => n(b) - n(a)).map(card).join('')}</div><p>Only the tests and notes for this exam are then shown. The English course stays open for everyone. You can change your choice at any time.</p><button type="button" class="btn line" data-pick="all">${now === 'all' ? 'Keep showing all exams' : 'Show all exams'}</button>`, { stay: must, cls: 'pick-d' });
   d.addEventListener('click', async e => {
@@ -291,7 +294,7 @@ export function searchBox() {
     if (!words.length) { res.innerHTML = '<p class="mute">Type a subject, topic, exam or title.</p>'; return; }
     try {
       const c = await catalog(), v = wide ? c : mine(c), f = [...(await F).items, ...c.formulas], hit = s => words.every(w => s.toLowerCase().includes(w));
-      const inC = l => l.filter(t => hit(hay(c, t))), T = inC(v.tests), M = inC(v.materials), Q = (wide ? f : formulasFor(c, f)).filter(x => hit(`${x.t} ${x.g} ${x.n}`)).slice(0, 8), more = v === c ? 0 : inC(c.tests).length + inC(c.materials).length - T.length - M.length;
+      const inC = l => l.filter(t => hit(hay(c, t))), T = inC(v.tests), M = inC(v.materials), Q = (wide ? f : formulasFor(c, f)).filter(x => hit(`${x.t} ${x.g} ${x.n} ${(x.s || []).map(r => r[1]).join(' ')}`)).slice(0, 8), more = v === c ? 0 : inC(c.tests).length + inC(c.materials).length - T.length - M.length;
       const typing = typingFor(words), english = lessonsFor(words, (await EN).levels);
       res.innerHTML = english + (typing ? `<h3 style="margin-top:14px">Typing test</h3>${typing}` : '') + (T.length + M.length + Q.length || typing || english ? '' : `<p>Nothing ${v.field ? `for ${esc(fieldName(v.field))} ` : ''}matches “${esc(inp.value)}”. Try a shorter word.</p>`) +
         (T.length ? `<h3 style="margin-top:14px">Mock tests</h3><ul class="items">${T.slice(0, 15).map(t => testItem(c, t)).join('')}</ul>` : '') + (M.length ? `<h3 style="margin-top:18px">Study material</h3><ul class="items">${M.slice(0, 15).map(m => materialItem(c, m)).join('')}</ul>` : '') +
@@ -324,6 +327,11 @@ function frame() {
     if (!c.owner || hasKey(c.owner)) $('.foot ul')?.insertAdjacentHTML('beforeend', '<li><a href="admin.html" rel="nofollow">Owner desk</a></li>');   // only on the owner's devices
   }).catch(() => { });
   const secure = location.protocol === 'https:' || params.has('sw');
-  if ('serviceWorker' in navigator && secure && document.body.dataset.page !== 'admin') navigator.serviceWorker.register('sw.js').catch(() => { });
+  if (!('serviceWorker' in navigator) || !secure || document.body.dataset.page === 'admin') return;
+  const sw = navigator.serviceWorker, had = sw.controller, on = () => sw.register('sw.js').catch(() => { }); let used = false;
+  catalog().then(on, on);      // first the page, then the copy for the next visit
+  // A new version of the website has arrived on the device: show it at once, unless the student has already begun to use this page
+  ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(k => addEventListener(k, () => { used = true; }, { once: true, passive: true, capture: true }));
+  sw.addEventListener('controllerchange', () => { if (had && !used && !document.body.classList.contains('play')) location.reload(); });
 }
 frame();

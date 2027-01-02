@@ -1,6 +1,28 @@
 # Progress
 
-Last update: 1 January 2027, 21:50 (India). Everything that the owner asked for is done and live.
+Last update: 2 January 2027.
+
+## Asked on 2 January 2027: page stays at "Loading…" on the phone (ready on the work branch, not live yet)
+Cause: with a weak signal the page waited up to 3 seconds for each of five steps, one after the other (15 s), and after an update old and new scripts could mix, and then the page never opened. Now `sw-core.js` opens pages from the device, one complete version at a time; `assets/js/theme.js` repairs a stuck page or offers "Try again". After a change in a page, script or style: `node tools/stamp.mjs`.
+
+## Asked on 2 January 2027: Thermodynamics by topic (live)
+"Short questions on all important topics, at least 35 to 50 for each topic, in a folder of its own, put it live directly." Done: group `thermo-topics` "Thermodynamics: topic-wise questions" in Engineering exams, 12 tests, 485 questions, 159 calculations checked by the builder.
+- Source `tools/topics/thermo-1.txt` to `-4.txt`, builder `tools/topics/build.py` (its first lines explain how to add questions or another subject). Check: `node tools/rrb-je/check.mjs`.
+- Then the owner said "Yes go ahead" for other subjects in the same way, one after the other, each live when it is checked: 1. Fluid Mechanics and Hydraulic Machines (`fluid-*.txt`), 2. Strength of Materials (`som-*.txt`), 3. Heat Transfer (`heat-*.txt`).
+- Next step: write the files, add a line for each subject in `SUBJECTS` of `tools/topics/build.py`, build, check, live. See which files exist already.
+
+## Asked on 2 January 2027: weekly current affairs and an Odisha folder (live)
+The owner said yes to: new questions in the current affairs folder **every week until the exam**, and a folder "Current affairs and Odisha GK" in the Odisha exams section, topic-wise and chapter-wise, also with new questions every week. These additions may go live without a new question, but only after every fact is cross-checked ("थोड़ा ज़्यादा चेक कीजिएगा, क्रॉस चेक करके फिर लाइव कर दीजिएगा").
+One file for each week, `tools/current-affairs/weekly/YYYY-MM-DD.txt`; the topic name decides the folder; the builder only adds at the end of a test, so old numbers stay. How to do it: `tools/current-affairs/README.md`.
+- Live (`f72b2ce`), scheduled task every Saturday 10:47 India time is set. First week `weekly/2027-01-02.txt` (40 Odisha news questions from November 2026 to 2 January 2027, 46 on Odisha GK), group `odisha-ca` in the section `odisha`, 47 older tests are shown there too (`SHOWN` in `build.py`; in the catalog `also` and `topicIn`, read by `inGroup`, `inSection`, `topicIn` in `core.js`).
+- Next step: every Saturday the scheduled task adds a week. Next one: 9 January 2027, with the first questions on India for January to June 2027.
+
+## Asked on 2 January 2027: formula cards (live, `b2c0937`)
+"All formulas should be well written, signify every term, colour coded cards." Done: every formula has a list of its symbols with meaning and unit, and a card in the colour of its subject.
+- `assets/js/formula-card.js` draws the card on the Formulas page, flash cards, Saved and the home page. Colours: `TONE` there and "more colours" in `site.css`.
+- Data: field `s` in `content/formulas.json` (43 open formulas). The locked pack has the same field (437 formulas). To change only the formulas of the pack: `node tools/lock.mjs formulas mech-study <file>`.
+- The Owner desk has a box for the symbols, one in each line: `P = axial load [N]`.
+- Tested in six screen sizes, light and dark, with and without the pack.
 
 ## Done and live on 1 January 2027
 A. Students cannot delete their scores. The owner published `tools/firestore.rules` version 4 (checked: `documents/rules/4` answers 404).
@@ -38,5 +60,35 @@ The owner asked for only a calendar page: `railway-calendar-2027.html`, two cata
 - 840 questions checked, `industrial-practice-1`, five open English tests, new password of the Owner desk.
 - In the mock tests the topic "Expected questions" of any subject gets a folder of its own at the top (`assets/js/folders.js`): give its tests this topic and add the topic to the group in `content/catalog.json`.
 
-## Automatic tests (separate work, branch `claude/project-thread-2xe8b7`)
+# RRB JE CBT 1 (another session, branch `claude/eloquent-heisenberg-umwb6n`)
+
+Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owner's Mech Study folder), find the exact pattern, and make expected questions for CBT 1 on the same pattern: Mathematics, Reasoning, General awareness and General science as separate sections, maths topics mixed. Full mocks as well. The owner said yes for going live on 1 January 2027 ("when everything is made, publish it directly"): push to `main` when it is finished and checked.
+
+- Pattern (100 questions, 90 minutes, +1, −1/3) in every shift: Mathematics 30, Reasoning 25, General awareness 15, General science 30.
+- The real questions are private. Only new questions go into this repository.
+- Plan: group `rrb-je-cbt1` in the section `mechanical`; 6 full mocks and 5 sets for each section. Source and generator in `tools/rrb-je/`.
+
+- Written: `tools/rrb-je/kit.py` (helpers), `maths1.py` to `maths3.py` (188 writers), `reasoning.py` (36 writers), `science1.txt` to `science3.txt` (334 questions), `awareness1.txt` to `awareness3.txt` (249 questions).
+- Built: `python3 tools/rrb-je/build.py` writes the 26 tests (1,175 questions), the group and entries in `content/catalog.json`, `version` and the sitemap lines (`--check` only checks, it can be run again after a merge). `node tools/rrb-je/check.mjs` reads the tests the way the site does. Both: 0 problems.
+- Small tables in questions: lines `|a|b|` in the text, see `TABLE` in `assets/js/math.js` and `.qtab` in `site.css`.
+- All 330 maths and all 275 reasoning questions were read and solved again, and all written questions were read.
+
+- Checked in the browser (phone 320 and 390 px, computer): folders, start page, both test screens, tables, score, every question fits the width. All older texts of the website look the same as before.
+- **Live** on `main` since 1 January 2027.
+
+Nothing is unfinished here. To change or add questions: edit the text or the writers in `tools/rrb-je/`, run `python3 tools/rrb-je/build.py`, then `node tools/rrb-je/check.mjs`. Spare questions stand at the end of some chapters in the text files.
+
+# RRB JE: questions at the real level, current affairs folder, analysis (2 January 2027)
+
+Asked: questions as in the real October 2026 papers (many situation questions in science; awareness by the weight of the topics), in the Mechanical folder; a new topic-wise current affairs folder for the last 6 months (sports and Khelo India, defence, appointments, important dates, IIT inventions and others); an analysis of the 2026 papers (topics, repeated types, toughest shift, how to cover it). The owner said yes for going live after extra cross-checking of every question.
+
+- Done: 226 new science questions in `tools/rrb-je/science1.txt` to `science3.txt` (new ones first in each chapter, the older ones after them are partly spare). Tests built, all read again.
+- Done: ten current affairs tests by topic (204 questions, July to December 2026), group `current-affairs`. Text in `tools/current-affairs/*.txt`, then `python3 tools/current-affairs/build.py` and `node tools/rrb-je/check.mjs`. Facts were checked by search in at least two places; facts on which sources differ were left out.
+- Done: 134 new awareness questions, first in each chapter of `awareness1.txt` to `awareness3.txt`; the ones that are also in other tests stand at the end as spare. All tests built, both checks: 0 problems.
+- Done: analysis page `rrb-je-cbt1-2026-analysis.html`, written by `python3 tools/rrb-je/analysis.py` (counts and own words only). Every dot of its tables was compared again with the 600 questions.
+- Checked in the browser (phone 320 and 390 px, light and dark): all 36 tests played question by question, folders, analysis page in five sizes.
+- **Live** on `main` since 2 January 2027.
+- Next step: nothing is unfinished. Offered to the owner: a new set of current affairs every month (the exam asks for events of the last 3 to 11 months). For a new half-year add it to `PERIODS` in `tools/current-affairs/build.py`.
+
+# Automatic tests (separate work, branch `claude/project-thread-2xe8b7`)
 Asked: keep the useful browser tests and run them on each push. Done: `tools/tests/` (run with `node tools/tests/run.mjs`) and `.github/workflows/tests.yml`, pull request opened. Next step: first run on GitHub green, then the owner merges. `tools/drafts/tests/` may be deleted after that.

@@ -207,17 +207,27 @@ export function math(tex, block = false) {
 // ![width](picture) puts a small picture inside a line, for papers that print a formula as a picture
 const PIC = /!\[(\d{1,3})\]\((data:image\/(?:png|webp|svg\+xml);base64,[A-Za-z0-9+/=]+|content\/img\/[\w./-]+)\)/g;
 // Text with $formula$, $$centred formula$$, **bold**, [u]underlined[/u] and line breaks. Everything else is escaped.
-export function rich(text) {
-  const parts = String(text ?? '').replace(/\r\n?/g, '\n').replace(/\\\$/g, '\uE000').split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);
+function inline(text) {
+  const parts = text.replace(/\\\$/g, '\uE000').split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);
   return parts.map((p, i) => {
     if (i % 2) return p.startsWith('$$') ? math(p.slice(2, -2), true) : math(p.slice(1, -1));
     return esc(p).replace(PIC, (_, w, src) => `<img class="inl" src="${src}" width="${w}" alt="Part of the question, shown as a picture">`).replace(/\[u\]([\s\S]+?)\[\/u\]/g, '<u>$1</u>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
   }).join('').replace(/\uE000/g, '$');
 }
+// Two or more lines like |12|15|18| make a small table. A cell in **bold** is a heading.
+// A wide table with a heading at the left is cut into pieces: they stand side by side on a computer and below each other on a phone.
+const TABLE = /\n*((?:^\|[^\n]+\|(?:\n|$)){2,})\n*/gm, HEAD = /^\*\*[^*]+\*\*$/, PIECE = 5;
+const cell = c => HEAD.test(c) ? `<th>${inline(c.slice(2, -2))}</th>` : `<td>${inline(c)}</td>`;
+function table(t) {
+  const rows = t.trim().split('\n').map(r => r.slice(1, -1).split('|')), n = rows[0].length - 1, cut = n > PIECE + 1 && rows.every(r => r.length === n + 1 && HEAD.test(r[0]));
+  const pieces = cut ? Array.from({ length: Math.ceil(n / PIECE) }, (_, i) => rows.map(r => [r[0], ...r.slice(1 + i * PIECE, 1 + (i + 1) * PIECE)])) : [rows];
+  return `<span class="qtab${cut ? ' cut' : ''}">${pieces.map(p => `<table>${p.map(r => `<tr>${r.map(cell).join('')}</tr>`).join('')}</table>`).join('')}</span>`;
+}
+export const rich = text => String(text ?? '').replace(/\r\n?/g, '\n').split(TABLE).map((p, i) => i % 2 ? table(p) : inline(p)).join('');
 
 // Plain text version, for search, sharing and lists
 export function plain(text) {
-  return String(text ?? '').replace(PIC, ' (picture) ').replace(/\[\/?u\]/g, '').replace(/\\\$/g, '\uE000').replace(/\$\$?([^$]+?)\$\$?/g, (_, t) => {
+  return String(text ?? '').replace(TABLE, (_, t) => ` ${t.trim().split('\n').map(r => r.slice(1, -1).split('|').join(', ')).join('; ')} `).replace(PIC, ' (picture) ').replace(/\[\/?u\]/g, '').replace(/\\\$/g, '\uE000').replace(/\$\$?([^$]+?)\$\$?/g, (_, t) => {
     const m = /aria-label="([^"]*)"/.exec(math(t));
     return m ? m[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'") : t;
   }).replace(/\*\*/g, '').replace(/\uE000/g, '$').replace(/\s+/g, ' ').trim();

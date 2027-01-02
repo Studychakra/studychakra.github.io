@@ -2,7 +2,7 @@
 // The standard screen is in this file. The "Real Exam Interface", which a visitor can choose instead, is in exam.js.
 import { countScore } from './count.js';
 import { saveScore } from './account.js';
-import { $, $$, inGroup, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast, lockGate } from './core.js';
+import { $, $$, inGroup, inSection, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast, lockGate } from './core.js';
 
 const main = $('#main'), mode = params.get('mode') || 'test', id = params.get('id') || '';
 const SECS = [20, 30, 45, 60], L = 'ABCDEF';
@@ -46,7 +46,7 @@ async function prepare() {
   }
   if (mode === 'mix') {
     const want = (params.get('from') || '').split(',').filter(Boolean), n = Math.min(100, Math.max(5, +params.get('n') || 10)), topic = params.get('topic');
-    let pool = c.tests.filter(t => !t.course && (!want.length || want.includes(t.section) || want.some(w => w.includes('/') && inGroup(t, ...w.split('/')))));
+    let pool = c.tests.filter(t => !t.course && (!want.length || want.some(w => w.includes('/') ? inGroup(t, ...w.split('/')) : inSection(t, w))));
     // a chosen topic is looked for in the likely tests first, 12 files at a time, until there are enough questions
     const near = t => !!topic && (t.topic === topic || t.title.toLowerCase().includes(topic.toLowerCase()));
     pool = shuffle(pool).sort((a, b) => near(b) - near(a)); let qs = [];
