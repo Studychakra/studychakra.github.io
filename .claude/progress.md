@@ -8,8 +8,9 @@ Last update: 2 January 2027.
 - Shared parts in `assets/js/result.js`, storage in `assets/js/store.js` (`skips`, and `studychakra.taken` for the answers of 300 attempts, without the text of any question). Test: `tools/tests/practice.cjs`.
 - Attempts from before 2 January 2027 have only the score.
 
-## Asked on 2 January 2027: more topic-wise questions (after the feature above, all at the same time)
-Topic-wise questions like Thermodynamics, "put them on the website": (1) CAD, CAM, CIM and CNC machines, (2) Production: material science and manufacturing, (3) Industrial engineering. Long explanations. Builder `tools/topics/build.py`.
+## Asked on 2 January 2027: more topic-wise questions (in work, all at the same time)
+Topic-wise questions like Thermodynamics, "put them on the website": (1) CAD, CAM, CIM and CNC (`cad-01.txt` to `cad-09.txt`), (2) Production: material science and manufacturing (`prod-01.txt` to `prod-19.txt`), (3) Industrial engineering (`ie-01.txt` to `ie-12.txt`). One file for each topic in `tools/topics/`, at least 36 questions, long explanations. The topics stand in `SUBJECTS` of `tools/topics/build.py`.
+**Next step:** see which files are missing, write them in the style of the others, then `python3 tools/topics/build.py --check`, doubtful facts looked up, build, `node tools/rrb-je/check.mjs`, site tests, live. `build.py` runs only when every file is there.
 
 ## Asked on 2 January 2027: previous-year questions of RRB JE CBT 1 (live, finished)
 "Add last year's real CBT 1 questions in a folder, chapter-wise, Mathematics, Reasoning and General Science apart, at once, and put it live." The owner said yes to keeping them behind the Mech Study lock.

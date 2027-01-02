@@ -5,7 +5,7 @@
 
 Questions are in thermo-*.txt, fluid-*.txt and so on: '## topic', 'Q. ', '* right', '- wrong' (3), '> explanation'. The explanation is long: several
 lines with '> ', one for each point or step, for example '> **Step 1:** F = m × a'. A question with numbers has a last line
-'= ...': the calculation in Python, which must be true. near(a, b) allows 1%. After a build: node tools/rrb-je/check.mjs
+'= ...': the calculation in Python, which must be true. near(a, b) allows 1%. Names it may use: see CALC. After a build: node tools/rrb-je/check.mjs
 Another subject: add its files and a line in SUBJECTS. To add questions later, put them in a file with a new name that comes
 after 'first' (thermo-5.txt): each of these files is mixed on its own, so the numbers of the older questions stay.
 """
@@ -100,6 +100,55 @@ SUBJECTS = [dict(
         ('Journal bearings and lubrication', 'journal-bearings', 'journal bearings and lubrication', 'bearing pressure, film lubrication, Stribeck curve, Sommerfeld number, oils and bearing materials'),
         ('Rolling bearings', 'rolling-bearings', 'rolling bearings', 'kinds of ball and roller bearings, bearing numbers, load rating, life, equivalent load and mounting'),
         ('Gear design and springs', 'gears-springs', 'gear design and springs', 'Lewis equation, tooth forces and failures, helical springs, spring index, Wahl factor and leaf springs'),
+    ]), dict(
+    files='prod-*.txt', first='prod-19.txt', section='mechanical', group='prod-topics', name='Production Engineering: topic-wise questions', after='manufacturing', title='Production {}: {}', id='prod-topic-',
+    topics=[     # material science first, then manufacturing. One file for each topic: prod-01.txt is topic 1
+        ('Crystal structure and defects', 'crystals', 'crystal structure and defects', 'unit cells, packing, Miller indices, dislocations, grains and recrystallisation'),
+        ('Mechanical properties, strengthening and failure', 'properties', 'properties, strengthening and failure of metals', 'strength, ductility, hardness tests, creep, fatigue, fracture and ways of strengthening'),
+        ('Phase diagrams and the iron–carbon diagram', 'iron-carbon', 'phase diagrams and the iron–carbon diagram', 'phase rule, lever rule, eutectic and eutectoid, ferrite, austenite, cementite and pearlite'),
+        ('Heat treatment of steel', 'heat-treatment', 'heat treatment of steel', 'TTT diagram, annealing, normalising, hardening, tempering, case hardening and hardenability'),
+        ('Steels and cast irons', 'steels', 'steels and cast irons', 'alloying elements, tool and stainless steels, designations, and the kinds of cast iron'),
+        ('Non-ferrous metals, polymers, ceramics and composites', 'non-ferrous', 'non-ferrous metals, polymers, ceramics and composites', 'copper, aluminium and bearing alloys, plastics, ceramics, composites and corrosion'),
+        ('Casting: patterns, sand and moulds', 'moulding', 'casting: patterns, sand and moulds', 'pattern materials and allowances, moulding sand, its tests, cores and moulding methods'),
+        ('Casting: gating, solidification and special methods', 'casting', 'casting: gating, solidification and special methods', "gating ratio, risers, Chvorinov's rule, die, investment and centrifugal casting, furnaces and defects"),
+        ('Gas and arc welding', 'welding', 'gas and arc welding', 'flames, polarity, electrodes, heat input, MIG, TIG and submerged arc welding'),
+        ('Resistance and other welding, brazing and weld defects', 'joining', 'resistance and other welding, brazing and defects', 'spot and seam welding, thermit, friction, laser and electron beam welding, soldering, brazing and inspection'),
+        ('Rolling, forging, extrusion and drawing', 'forming', 'rolling, forging, extrusion and drawing', 'hot and cold working, draft, bite, forces, defects and products of the bulk forming processes'),
+        ('Sheet metal work', 'sheet-metal', 'sheet metal work', 'clearance, punching and blanking force, shear, bending, spring back, deep drawing and dies'),
+        ('Metal cutting: tool angles, chips and forces', 'cutting', 'metal cutting: tool angles, chips and forces', "tool signature, orthogonal cutting, shear angle, chip thickness ratio, Merchant's circle and power"),
+        ('Tool life, tool materials and cutting fluids', 'tool-life', 'tool life, tool materials and cutting fluids', "Taylor's equation, wear, machinability, economics, carbide, ceramic, CBN and diamond tools"),
+        ('Lathe, drilling, shaping and milling', 'machine-tools', 'lathe, drilling, shaping and milling', 'operations, work holding, taper turning, thread cutting, machining time, indexing and milling methods'),
+        ('Grinding, finishing, gear cutting, jigs and fixtures', 'grinding', 'grinding, finishing, gear cutting, jigs and fixtures', 'wheel marking, honing, lapping, hobbing, shaping of gears, 3-2-1 location and clamping'),
+        ('Non-traditional machining and powder metallurgy', 'non-traditional', 'non-traditional machining and powder metallurgy', 'EDM, ECM, USM, AJM, LBM, EBM, their uses and limits, and parts made from metal powder'),
+        ('Limits, fits and gauges', 'limits-fits', 'limits, fits and gauges', 'tolerance, deviation, hole and shaft basis, clearance and interference, IT grades and plug gauges'),
+        ('Measuring instruments and surface finish', 'metrology', 'measuring instruments and surface finish', 'vernier, micrometer, comparators, sine bar, slip gauges, thread and gear measurement, and roughness'),
+    ]), dict(
+    files='cad-*.txt', first='cad-09.txt', section='mechanical', group='cad-topics', name='CAD, CAM, CIM and CNC: topic-wise questions', after='prod-topics', title='CAD/CAM {}: {}', id='cad-topic-',
+    topics=[
+        ('CAD and computer graphics', 'graphics', 'CAD and computer graphics', 'the design process, hardware and software of CAD, raster display, line and circle algorithms and data exchange'),
+        ('Transformations and geometric modelling', 'modelling', 'transformations and geometric modelling', 'translation, rotation, scaling, homogeneous coordinates, curves, wireframe, surface and solid models'),
+        ('NC, CNC and DNC machines', 'cnc', 'NC, CNC and DNC machines', 'parts of the machines, axes, open and closed loop, point-to-point and contouring control, and interpolation'),
+        ('CNC part programming', 'programming', 'CNC part programming', 'G and M codes, absolute and incremental positions, feeds and speeds, arcs, cutter compensation, canned cycles and APT'),
+        ('Drives, feedback and tooling of CNC machines', 'drives', 'drives, feedback and tooling of CNC machines', 'stepper and servo motors, ball screws, basic length unit, encoders, tool changers and adaptive control'),
+        ('CAM, process planning and group technology', 'capp', 'CAM, process planning and group technology', 'variant and generative CAPP, part families, coding systems and manufacturing cells'),
+        ('FMS and CIM', 'fms-cim', 'FMS and CIM', 'parts and layouts of flexible systems, automation, MRP, networks and computer integrated manufacturing'),
+        ('Industrial robots and automated handling', 'robots', 'industrial robots and automated handling', 'joints, configurations, degrees of freedom, grippers, sensors, programming, AGV and AS/RS'),
+        ('3D printing and Industry 4.0', '3d-printing', '3D printing and Industry 4.0', 'SLA, SLS, FDM, LOM and other processes, STL files, slicing, reverse engineering, IoT and digital twins'),
+    ]), dict(
+    files='ie-*.txt', first='ie-12.txt', section='mechanical', group='ie-topics', name='Industrial Engineering: topic-wise questions', after='industrial', title='Industrial Engineering {}: {}', id='ie-topic-',
+    topics=[
+        ('Plant location, layout and material handling', 'layout', 'plant location, layout and material handling', 'types of production, factors of location, kinds of layout, flow and handling equipment'),
+        ('Work study and method study', 'method-study', 'work study and method study', 'steps, charts and their symbols, therbligs, motion economy, SIMO chart and productivity'),
+        ('Work measurement and wage incentives', 'time-study', 'work measurement and wage incentives', 'time study, rating, allowances, standard time, work sampling, PMTS, and incentive plans'),
+        ('Inventory control', 'inventory', 'inventory control', 'economic order quantity, production lots, reorder level, safety stock, ABC and other analyses'),
+        ('PERT and CPM', 'pert-cpm', 'PERT and CPM', 'networks, critical path, floats, expected time, variance, probability and crashing'),
+        ('Linear programming', 'linear-programming', 'linear programming', 'formulation, graphical method, simplex method, special cases and duality'),
+        ('Transportation, assignment and sequencing', 'transportation', 'transportation, assignment and sequencing', "first solutions, optimality test, degeneracy, Hungarian method and Johnson's rule"),
+        ('Queuing theory', 'queuing', 'queuing theory', 'arrivals and service, Kendall notation, the M/M/1 model, lengths of queues, waiting times and costs'),
+        ('Forecasting, production planning and line balancing', 'planning', 'forecasting, production planning and line balancing', 'moving average, exponential smoothing, routing, loading, MRP, Gantt chart, cycle time and balance delay'),
+        ('Quality control and reliability', 'quality', 'quality control and reliability', 'control charts, sampling plans, process capability, TQM, six sigma, kaizen, and reliability of systems'),
+        ('Break-even analysis, cost and depreciation', 'cost', 'break-even analysis, cost and depreciation', 'fixed and variable cost, margin of safety, elements of cost, depreciation, interest and replacement'),
+        ('Management, maintenance and safety', 'management', 'management, maintenance and safety', 'functions and forms of organisation, motivation, maintenance, lean manufacturing, safety and labour laws'),
     ])]
 
 
@@ -107,7 +156,7 @@ def near(a, b, off=.01):
     return abs(a - b) <= off * max(abs(b), 1e-9)
 
 
-CALC = dict(near=near, ln=math.log, sqrt=math.sqrt, pi=math.pi, abs=abs, __builtins__={})
+CALC = dict(near=near, ln=math.log, sqrt=math.sqrt, pi=math.pi, abs=abs, log10=math.log10, exp=math.exp, sin=math.sin, cos=math.cos, tan=math.tan, rad=math.radians, max=max, min=min, sum=sum, round=round, __builtins__={})
 
 
 def read(f):
