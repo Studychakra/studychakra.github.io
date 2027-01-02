@@ -70,4 +70,5 @@ Asked: questions as in the real October 2026 papers (many situation questions in
 - Done: 226 new science questions in `tools/rrb-je/science1.txt` to `science3.txt` (new ones first in each chapter, the older ones after them are partly spare). Tests built, all read again. Not live yet.
 - Done: ten current affairs tests by topic (204 questions, July to December 2026), group `current-affairs`. Text in `tools/current-affairs/*.txt`, then `python3 tools/current-affairs/build.py` and `node tools/rrb-je/check.mjs`. Facts were checked by search in at least two places; facts on which sources differ were left out. Not live yet.
 - Done: 134 new awareness questions, first in each chapter of `awareness1.txt` to `awareness3.txt`; the ones that are also in other tests stand at the end as spare. All tests built, both checks: 0 problems. Not live yet.
-- Next step: (1) analysis page with counts and own words only, no real questions; (2) browser check, then push to `main`.
+- Done: analysis page `rrb-je-cbt1-2026-analysis.html`, written by `python3 tools/rrb-je/analysis.py` (counts and own words only). Every dot of its tables was compared again with the 600 questions. Not live yet.
+- Next step: browser check of the new tests, then push to `main` and compare the live files.
