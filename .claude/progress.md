@@ -2,6 +2,12 @@
 
 Last update: 2 January 2027.
 
+## Asked on 2 January 2027: skipped questions and attempted mock tests in Practice (in work, first priority)
+"Questions that somebody skips during a mock test shall stand in the Practice section, like Retry wrong answers, to review and attempt again. Attempted mock tests in a section of their own, to look at later and review. Add it at once, finish it first." Also yes to three suggestions: (1) skipped questions can be sorted by subject and topic, (2) a skipped question that is answered right later leaves the list by itself, (3) an attempted mock test shows right, wrong and skipped for each section and the time of each question. Explanations in more detail. Put it live when checked.
+
+## Asked on 2 January 2027: more topic-wise questions (after the feature above, all at the same time)
+Topic-wise questions like Thermodynamics, "put them on the website": (1) CAD, CAM, CIM and CNC machines, (2) Production: material science and manufacturing, (3) Industrial engineering. Long explanations. Builder `tools/topics/build.py`.
+
 ## Asked on 2 January 2027: previous-year questions of RRB JE CBT 1 (live, finished)
 "Add last year's real CBT 1 questions in a folder, chapter-wise, Mathematics, Reasoning and General Science apart, at once, and put it live." The owner said yes to keeping them behind the Mech Study lock.
 - Folder `rrb-je-cbt1-pyq`, 47 chapter tests, 600 questions (also General Awareness), only in the locked pack `content/locked/mech-study/`. The plain text must never be committed.
