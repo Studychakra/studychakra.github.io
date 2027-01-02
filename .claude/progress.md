@@ -9,7 +9,8 @@ Cause: with a weak signal the page waited up to 3 seconds for each of five steps
 "Short questions on all important topics, at least 35 to 50 for each topic, in a folder of its own, put it live directly." Done: group `thermo-topics` "Thermodynamics: topic-wise questions" in Engineering exams, 12 tests, 485 questions, 159 calculations checked by the builder.
 - Source `tools/topics/thermo-1.txt` to `-4.txt`, builder `tools/topics/build.py` (its first lines explain how to add questions or another subject). Check: `node tools/rrb-je/check.mjs`.
 - Then the owner said "Yes go ahead" for other subjects in the same way, one after the other, each live when it is checked: 1. Fluid Mechanics and Hydraulic Machines (`fluid-*.txt`), 2. Strength of Materials (`som-*.txt`), 3. Heat Transfer (`heat-*.txt`).
-- Next step: write the files, add a line for each subject in `SUBJECTS` of `tools/topics/build.py`, build, check, live. See which files exist already.
+- Live: Fluid Mechanics, group `fluid-topics`, 11 tests, 401 questions.
+- Next step: Strength of Materials (`som-*.txt`, group `som-topics`), then Heat Transfer (`heat-*.txt`, group `heat-topics`): write the files, add the subject to `SUBJECTS` of `tools/topics/build.py`, build, check, live. See which files exist already.
 
 ## Asked on 2 January 2027: weekly current affairs and an Odisha folder (live)
 The owner said yes to: new questions in the current affairs folder **every week until the exam**, and a folder "Current affairs and Odisha GK" in the Odisha exams section, topic-wise and chapter-wise, also with new questions every week. These additions may go live without a new question, but only after every fact is cross-checked ("थोड़ा ज़्यादा चेक कीजिएगा, क्रॉस चेक करके फिर लाइव कर दीजिएगा").

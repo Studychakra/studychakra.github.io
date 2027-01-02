@@ -1,4 +1,4 @@
-// Reads the RRB JE CBT 1, the current affairs, the Odisha GK and the topic-wise Thermodynamics tests in the way the website reads them: formulas, tables, options and the catalog.
+// Reads the RRB JE CBT 1, the current affairs, the Odisha GK and the topic-wise tests of engineering subjects in the way the website reads them: formulas, tables, options and the catalog.
 // node tools/rrb-je/check.mjs
 import { readFileSync, existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
@@ -8,7 +8,7 @@ import { sections } from './sections.mjs';
 
 const root = new URL('../../', import.meta.url), read = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
 const cat = read('content/catalog.json'), bad = [], say = (...a) => bad.push(a.join(' '));
-const mine = cat.tests.filter(t => ['rrb-je-cbt1', 'current-affairs', 'odisha-ca', 'thermo-topics'].includes(t.group)), ids = new Set();
+const mine = cat.tests.filter(t => ['rrb-je-cbt1', 'current-affairs', 'odisha-ca', 'thermo-topics', 'fluid-topics', 'som-topics', 'heat-topics'].includes(t.group)), ids = new Set();
 let n = 0, tables = 0;
 for (const t of cat.tests) { if (ids.has(t.id)) say(t.id, 'is in the catalog twice'); ids.add(t.id); }
 // every other folder in which a test is shown must exist, and so must the topic under which it stands there

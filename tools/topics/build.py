@@ -3,10 +3,10 @@
     python3 tools/topics/build.py            writes the tests, the catalog entries and the sitemap
     python3 tools/topics/build.py --check    only checks
 
-Questions are in thermo-*.txt: '## topic', 'Q. ', '* right', '- wrong' (3), '> explanation'. A question with numbers has a last line
+Questions are in thermo-*.txt, fluid-*.txt and so on: '## topic', 'Q. ', '* right', '- wrong' (3), '> explanation'. A question with numbers has a last line
 '= ...': the calculation in Python, which must be true. near(a, b) allows 1%. After a build: node tools/rrb-je/check.mjs
-Another subject: add its files and a line in SUBJECTS. To add questions later, put them at the end of a file with a new name
-(thermo-5.txt): each file is mixed on its own, so the numbers of the older questions stay.
+Another subject: add its files and a line in SUBJECTS. To add questions later, put them in a file with a new name that comes
+after 'first' (thermo-5.txt): each of these files is mixed on its own, so the numbers of the older questions stay.
 """
 import json
 import math
@@ -20,7 +20,7 @@ sys.path.insert(0, str(HERE.parent / 'rrb-je'))
 import build as rrb  # noqa: E402
 
 SUBJECTS = [dict(
-    files='thermo-*.txt', section='mechanical', group='thermo-topics', name='Thermodynamics: topic-wise questions', after='thermo', title='Thermodynamics {}: {}', id='thermo-topic-',
+    files='thermo-*.txt', first='thermo-4.txt', section='mechanical', group='thermo-topics', name='Thermodynamics: topic-wise questions', after='thermo', title='Thermodynamics {}: {}', id='thermo-topic-',
     topics=[     # name of the topic, end of the id, short title, what the test is about
         ('Basics: system, pressure, volume and temperature', 'basics', 'system, pressure, volume and temperature', 'kinds of systems, properties, the zeroth law, temperature scales, gauge and absolute pressure, and the gas laws'),
         ('Isochoric, isobaric, isothermal and adiabatic processes', 'processes', 'isochoric, isobaric, isothermal and adiabatic processes', 'constant volume, pressure, temperature, enthalpy and entropy, the polytropic law, and the work and heat of each process'),
@@ -34,6 +34,20 @@ SUBJECTS = [dict(
         ('Ideal gases, real gases and mixtures', 'gases', 'ideal gases, real gases and mixtures', 'compressibility factor, van der Waals equation, partial pressures and mixtures'),
         ('Gas power cycles: Otto, Diesel, Dual and Brayton', 'gas-cycles', 'Otto, Diesel, Dual and Brayton cycles', 'efficiency, compression and cut-off ratio, mean effective pressure, regeneration and intercooling'),
         ('Steam power cycles: Rankine, reheat and regeneration', 'steam-cycles', 'Rankine cycle, reheat and regeneration', 'efficiency, steam and heat rate, condenser, feed water heating and combined plants'),
+    ]), dict(
+    files='fluid-*.txt', first='fluid-3.txt', section='mechanical', group='fluid-topics', name='Fluid Mechanics: topic-wise questions', after='fluid', title='Fluid Mechanics {}: {}', id='fluid-topic-',
+    topics=[
+        ('Fluid properties', 'properties', 'fluid properties', 'density, viscosity, kinds of fluids, surface tension, capillarity, bulk modulus and vapour pressure'),
+        ('Pressure and manometers', 'pressure', 'pressure and manometers', "Pascal's law, pressure at a depth, gauges, manometers and liquids in moving vessels"),
+        ('Forces on surfaces, buoyancy and floating', 'buoyancy', 'forces on surfaces, buoyancy and floating', 'total force, centre of pressure, upthrust, metacentre and stability'),
+        ('Fluid kinematics', 'kinematics', 'fluid kinematics', 'kinds of flow, streamlines, continuity, acceleration, velocity potential, stream function and vortex flow'),
+        ("Bernoulli's equation and flow measurement", 'bernoulli', "Bernoulli's equation and flow measurement", 'heads, venturimeter, orifice, Pitot tube, momentum and force of jets'),
+        ('Flow through pipes', 'pipes', 'flow through pipes', 'friction, minor losses, pipes in series and parallel, siphon, water hammer and power'),
+        ('Laminar flow, turbulent flow and boundary layer', 'boundary-layer', 'laminar flow, turbulent flow and boundary layer', 'Reynolds number, velocity profiles, friction factor, boundary layer, separation, drag and lift'),
+        ('Notches, weirs and open channels', 'channels', 'notches, weirs and open channels', 'discharge of notches, Froude number, critical depth, hydraulic jump and the most economical section'),
+        ('Dimensional analysis and model laws', 'dimensions', 'dimensional analysis and model laws', "dimensions, Buckingham's theorem, dimensionless numbers, similarity and models"),
+        ('Hydraulic turbines', 'turbines', 'hydraulic turbines', 'Pelton, Francis and Kaplan turbines, draft tube, efficiencies, specific speed and governing'),
+        ('Pumps', 'pumps', 'centrifugal and reciprocating pumps', 'priming, cavitation, head, power, similar pumps, slip, air vessels and other hydraulic machines'),
     ])]
 
 
@@ -75,8 +89,8 @@ def collect():
         assert not lost, f'unknown topics: {lost}'
         for no, (topic, end, short, about) in enumerate(s['topics'], 1):
             l = []
-            first = [q for name, part in files if name <= 'thermo-4.txt' for q in part if q['c'] == topic]      # the first files were made together
-            for name, part in [('', first)] + [(f' {name}', [q for q in part if q['c'] == topic]) for name, part in files if name > 'thermo-4.txt']:
+            first = [q for name, part in files if name <= s['first'] for q in part if q['c'] == topic]      # the first files were made together
+            for name, part in [('', first)] + [(f' {name}', [q for q in part if q['c'] == topic]) for name, part in files if name > s['first']]:
                 rng = random.Random(f'order {s["id"]}{end}{name}')
                 rng.shuffle(part)
                 l += [dict(q=q['q'], o=o, a=a, x=q['x'], t=topic, k=q['k'], sum=q['sum']) for q, (o, a) in zip(part, rrb.place(part, rng) if part else [])]
