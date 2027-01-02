@@ -1,0 +1,1296 @@
+## Design basics, materials and factor of safety
+
+Q. The factor of safety of a ductile material under a steady load is
+* yield stress ÷ working stress
+- ultimate stress ÷ yield stress
+- working stress ÷ yield stress
+- ultimate stress × working stress
+> A ductile part fails in use as soon as it yields, because its shape changes.
+
+Q. The factor of safety of a brittle material under a steady load is based on its
+* ultimate stress
+- yield stress
+- endurance limit
+- creep limit
+> Cast iron has no clear yield point. So the value is also taken higher.
+
+Q. A steel rod has a yield stress of 300 MPa. With a factor of safety of 2.5, what is the working stress?
+* 120 MPa
+- 750 MPa
+- 300 MPa
+- 75 MPa
+> 300 ÷ 2.5 = 120.
+= 300 / 2.5 == 120
+
+Q. Margin of safety is equal to
+* factor of safety − 1
+- factor of safety + 1
+- 1 ÷ factor of safety
+- factor of safety × 100
+> A part with a factor of safety of 1 has no margin at all.
+
+Q. For which load is the largest factor of safety chosen?
+* Shock load
+- Steady load
+- Slowly changing load
+- Dead weight
+> Shock raises the stress suddenly, and its exact size is often not known.
+
+Q. A weight falls on a bar from zero height (suddenly applied). The stress is, compared with the same load put on slowly,
+* twice as large
+- equal
+- half as large
+- four times as large
+> This follows from the energy: work Wδ becomes ½Pδ, so P = 2W.
+
+Q. A tie rod carries 31.4 kN, and its working stress is 100 MPa. Which diameter is needed?
+* 20 mm
+- 10 mm
+- 31 mm
+- 40 mm
+> Area = 31,400 ÷ 100 = 314 mm², and 314 = π/4 × 20².
+= near(31400 / 100, pi / 4 * 20 ** 2)
+
+Q. In the Indian Standard name of a grey cast iron FG 200, the number 200 is
+* the smallest tensile strength in MPa
+- the Brinell hardness
+- the carbon content in hundredths of a percent
+- the melting point in °C divided by 10
+> FG stands for flake graphite.
+
+Q. In the steel name Fe E 250, the number gives the
+* smallest yield stress in MPa
+- smallest tensile strength in MPa
+- carbon content in percent
+- largest elongation in percent
+> Without the letter E, as in Fe 410, the number is the tensile strength.
+
+Q. The steel 40 C 8 has about
+* 0.40% carbon and 0.8% manganese
+- 4% carbon and 8% manganese
+- 40% carbon and 8% chromium
+- 0.04% carbon and 8% manganese
+> It is a medium carbon steel, for example for shafts.
+
+Q. Which material is the usual choice for the bed of a lathe?
+* Grey cast iron
+- Mild steel
+- Aluminium
+- Brass
+> It damps vibrations, is strong in compression and easy to cast. The graphite also lubricates.
+
+Q. Which property is most important for a spring?
+* High resilience
+- High creep
+- High plasticity
+- Low yield stress
+> It is the elastic energy per volume, $\frac{\sigma_y^2}{2E}$.
+
+Q. The area under the whole stress–strain curve up to fracture is a measure of
+* toughness
+- stiffness
+- hardness
+- resilience only
+> Resilience is only the area up to the elastic limit.
+
+Q. Which property tells how little a part bends or stretches under load?
+* Stiffness
+- Ductility
+- Hardness
+- Toughness
+> It depends on Young's modulus and the shape, not on the strength of the material.
+
+Q. A steel shaft bends too much. It is replaced by one of a much stronger steel with the same size. The deflection
+* stays almost the same
+- becomes half
+- becomes zero
+- doubles
+> All steels have nearly the same Young's modulus, about 200 to 210 GPa. A larger diameter helps.
+
+Q. Creep must be taken into account in the design of
+* steam pipes and turbine blades
+- bridges at normal temperature
+- bicycle frames
+- cast iron machine beds
+> It is the slow growth of strain at constant stress and high temperature.
+
+Q. The preferred numbers of the series R10 grow by a factor of about
+* 1.26
+- 1.58
+- 1.12
+- 1.06
+> It is the 10th root of 10. R5 has 1.58, R20 1.12 and R40 1.06.
+= near(10 ** .1, 1.26)
+
+Q. Why are preferred numbers used for sizes?
+* A few sizes cover a wide range, so fewer kinds must be made and stored
+- The parts become stronger
+- All sizes become equal
+- Then no drawing is needed
+> They were introduced by the French engineer Charles Renard.
+
+Q. Interchangeable manufacture means that
+* any part fits any partner part without extra fitting work
+- all machines make the same product
+- a part can be made of any material
+- every part is made to match one special partner
+> It needs limits and tolerances.
+
+Q. The difference between the largest and the smallest allowed size of a part is its
+* tolerance
+- allowance
+- clearance
+- deviation
+> A small tolerance makes the part dear, so it is chosen only as small as needed.
+
+Q. A hole has the limits 25.00 and 25.02 mm, its shaft 24.96 and 24.98 mm. Which fit is it?
+* Clearance fit
+- Interference fit
+- Transition fit
+- Press fit
+> The smallest clearance is 25.00 − 24.98 = 0.02 mm.
+= near(25.00 - 24.98, .02)
+
+Q. For the same pair (hole 25.00 to 25.02 mm, shaft 24.96 to 24.98 mm), what is the largest clearance?
+* 0.06 mm
+- 0.02 mm
+- 0.04 mm
+- 0.08 mm
+> Largest hole − smallest shaft = 25.02 − 24.96.
+= near(25.02 - 24.96, .06)
+
+Q. Which fit is used for a ball bearing ring on a turning shaft?
+* Light interference (or transition) fit
+- Loose running fit
+- Free sliding fit
+- Large clearance fit
+> Otherwise the ring creeps on the shaft and wears it.
+
+Q. Ergonomics in design means
+* fitting the machine to the person who uses it
+- making the machine look beautiful
+- reducing the cost of the material
+- raising the speed of the machine
+> Place, size and force of handles, pedals and displays belong to it. Beauty belongs to aesthetics.
+
+Q. Which colour is used for a stop button in an emergency?
+* Red
+- Green
+- Blue
+- Grey
+> Usually on a yellow background, and large like a mushroom.
+
+Q. Which theory of failure is normally used for ductile shafts, because it agrees best with tests?
+* Distortion energy theory (von Mises)
+- Maximum principal stress theory
+- Maximum principal strain theory
+- Total strain energy theory
+> The maximum shear stress theory is a little safer and also common.
+
+Q. Which theory of failure is suited to brittle materials?
+* Maximum principal stress theory
+- Maximum shear stress theory
+- Distortion energy theory
+- Total strain energy theory
+> It is also called Rankine's theory.
+
+Q. Using the distortion energy theory, the shear yield stress is
+* 0.577 × the tensile yield stress
+- 0.5 × the tensile yield stress
+- 0.8 × the tensile yield stress
+- equal to the tensile yield stress
+> 1/√3 = 0.577. The maximum shear stress theory gives 0.5.
+= near(1 / sqrt(3), .577)
+
+Q. Bearing (crushing) stress between a pin of diameter d and a plate of thickness t is found with the area
+* d × t
+- π d t
+- π d² ÷ 4
+- 2 d t
+> It is the projected area of the pin.
+
+Q. A pin of 20 mm presses on a plate of 10 mm thickness with 16 kN. What is the crushing stress?
+* 80 MPa
+- 51 MPa
+- 25 MPa
+- 160 MPa
+> 16,000 ÷ (20 × 10) = 80.
+= 16000 / 200 == 80
+
+Q. A pin in double shear of 20 mm diameter carries 31.4 kN. What is the shear stress?
+* 50 MPa
+- 100 MPa
+- 25 MPa
+- 79 MPa
+> 31,400 ÷ (2 × 314) = 50.
+= near(31400 / (2 * pi / 4 * 400), 50)
+
+Q. Which heat treatment gives a gear a hard surface and a tough core?
+* Case carburising and hardening
+- Full annealing
+- Normalising
+- Spheroidising
+> Nitriding and induction hardening do the same. The core takes the shocks and the surface resists wear.
+
+Q. White metal (babbitt) is used for bearing linings because it
+* is soft, takes in dirt particles and does not harm the shaft
+- is the hardest metal
+- has the highest melting point
+- is stronger than steel
+> It is an alloy of tin or lead with antimony and copper.
+
+Q. Which material is used for the worm wheel that runs with a hardened steel worm?
+* Phosphor bronze
+- Mild steel
+- Aluminium
+- Glass
+> The two should be different and have little friction. The bronze wheel wears, and it is easier to replace its rim.
+
+Q. What should be done first when a new machine part is designed?
+* Find the forces that act on it
+- Choose the colour
+- Make the working drawing
+- Send it to the workshop
+> Then follow the material, the allowed stress, the size and the drawing.
+
+Q. The stress in a part is the same in all its sections along its length. Such a part is called a part of
+* uniform strength
+- uniform section
+- uniform stiffness
+- uniform mass
+> Leaf springs and bolts with a reduced shank are examples. They save weight and take up more energy.
+
+## Stress concentration and fatigue
+
+Q. Stress concentration is
+* a local rise of stress at a sudden change of the section
+- the stress in the middle of a long uniform rod
+- the sum of all stresses
+- the stress at high temperature
+> Holes, notches, keyways, threads and sharp corners cause it.
+
+Q. The theoretical stress concentration factor is
+* largest stress at the notch ÷ nominal stress
+- nominal stress ÷ largest stress at the notch
+- yield stress ÷ working stress
+- endurance limit ÷ ultimate stress
+> It depends only on the shape of the part and the kind of load, not on the material.
+
+Q. A wide plate with a small round hole is pulled. What is the stress concentration factor at the edge of the hole?
+* 3
+- 1
+- 2
+- 6
+> This classic result goes back to Kirsch (1898).
+
+Q. The stress concentration factor of an elliptical hole with the half axis a at a right angle to the load and b along it is
+* $1 + \frac{2a}{b}$
+- $1 + \frac{2b}{a}$
+- $1 + \frac{a}{2b}$
+- $\frac{2a}{b}$
+> With a = b it gives 3, as for a round hole. A fine crack across the load has a very large value.
+
+Q. An elliptical hole has its long axis across the load, 4 times as long as the short one. What is the stress concentration factor?
+* 9
+- 3
+- 5
+- 1.5
+> 1 + 2 × 4 = 9.
+= 1 + 2 * 4 == 9
+
+Q. A plate of 50 × 10 mm has a hole of 10 mm diameter. It carries 20 kN, and the stress concentration factor is 2.5. What is the largest stress?
+* 125 MPa
+- 50 MPa
+- 100 MPa
+- 40 MPa
+> Net area = 40 × 10 = 400 mm², nominal stress 50 MPa, and 50 × 2.5 = 125.
+= 20000 / ((50 - 10) * 10) * 2.5 == 125
+
+Q. How can the stress concentration at a shoulder of a shaft be made smaller?
+* By a larger fillet radius
+- By a sharper corner
+- By a harder material
+- By a keyway at the shoulder
+> Extra notches beside the first one and holes in the line of force help as well.
+
+Q. Why is stress concentration less serious in a ductile material under a steady load?
+* The material yields locally and the stress is spread out
+- The stress concentration factor is then below 1
+- Ductile materials have no stress
+- The hole becomes smaller
+> In brittle materials and under changing loads it must always be taken into account.
+
+Q. Which material is the least sensitive to notches?
+* Grey cast iron
+- High-strength steel
+- Hardened spring steel
+- Glass
+> It is already full of fine notches, the graphite flakes.
+
+Q. Failure by fatigue happens under
+* stresses that change many times, even below the yield stress
+- one very large load
+- high temperature only
+- a steady load below the yield stress
+> Most broken machine parts, such as shafts and axles, fail in this way.
+
+Q. What does a fatigue fracture of a shaft look like?
+* A smooth area with beach marks and a rough area of the last break
+- A cup on one side and a cone on the other
+- A necked part with a long stretch
+- A surface at exactly 45° in all cases
+> The crack grows slowly and rubs smooth. The rest breaks suddenly.
+
+Q. The endurance limit of steel is the largest completely reversed stress that it bears for
+* an unlimited number of cycles
+- exactly 1,000 cycles
+- one cycle
+- 100 hours
+> For steel it is reached at about 10⁶ to 10⁷ cycles in the S–N diagram.
+
+Q. Which material shows no clear endurance limit?
+* Aluminium
+- Mild steel
+- Medium carbon steel
+- Titanium-free carbon steel
+> Its S–N curve keeps falling, so a fatigue strength for a given number of cycles, such as 5 × 10⁸, is used.
+
+Q. The endurance limit of a polished steel sample in rotating bending is about
+* half of the ultimate tensile strength
+- equal to the ultimate tensile strength
+- twice the yield stress
+- one tenth of the ultimate tensile strength
+> The rule holds for steels up to a strength of about 1,400 MPa.
+
+Q. A steel has an ultimate strength of 600 MPa. About which endurance limit does its polished sample have?
+* 300 MPa
+- 600 MPa
+- 150 MPa
+- 60 MPa
+> 0.5 × 600.
+= .5 * 600 == 300
+
+Q. In a rotating beam test, the stress at a point of the sample is
+* completely reversed
+- constant
+- always tensile
+- repeated from zero to a maximum
+> The load keeps its direction while the sample turns, so the point goes from tension to compression.
+
+Q. A stress changes between +120 and −40 MPa. What is its mean value?
+* 40 MPa
+- 80 MPa
+- 160 MPa
+- 60 MPa
+> (120 − 40) ÷ 2 = 40.
+= (120 - 40) / 2 == 40
+
+Q. A stress changes between +120 and −40 MPa. What is its amplitude?
+* 80 MPa
+- 40 MPa
+- 160 MPa
+- 120 MPa
+> (120 + 40) ÷ 2 = 80.
+= (120 + 40) / 2 == 80
+
+Q. For a repeated stress that changes between 0 and 100 MPa, the stress ratio R = smallest ÷ largest stress is
+* 0
+- 1
+- −1
+- 0.5
+> For a completely reversed stress it is −1, for a steady stress 1.
+= 0 / 100 == 0
+
+Q. Which line for changing stress joins the endurance limit with the yield stress?
+* Soderberg line
+- Goodman line
+- Gerber curve
+- Mohr's envelope
+> It is the safest of the three. Goodman's line ends at the ultimate stress and so does Gerber's parabola.
+
+Q. The Goodman line has the equation (σ_a = amplitude, σ_m = mean stress)
+* $\frac{\sigma_a}{\sigma_e} + \frac{\sigma_m}{\sigma_u} = 1$
+- $\frac{\sigma_a}{\sigma_e} + \frac{\sigma_m}{\sigma_y} = 1$
+- $\frac{\sigma_a}{\sigma_u} + \frac{\sigma_m}{\sigma_e} = 1$
+- $\frac{\sigma_a}{\sigma_e} + \left(\frac{\sigma_m}{\sigma_u}\right)^2 = 1$
+> With the yield stress it is the Soderberg line, with the square Gerber's parabola.
+
+Q. A part has an endurance limit of 200 MPa and a yield stress of 400 MPa. Its stress has an amplitude of 50 MPa and a mean value of 100 MPa. What is the factor of safety by Soderberg?
+* 2
+- 4
+- 1
+- 0.5
+> 50/200 + 100/400 = 0.5, and 1 ÷ 0.5 = 2.
+= 1 / (50 / 200 + 100 / 400) == 2
+
+Q. What does a tensile mean stress do to the allowed amplitude?
+* It lowers it
+- It raises it
+- It has no effect
+- It makes it infinite
+> A compressive mean stress is good for the fatigue strength.
+
+Q. The notch sensitivity q connects both stress concentration factors by
+* $K_f = 1 + q (K_t - 1)$
+- $K_f = q K_t$
+- $K_t = 1 + q (K_f - 1)$
+- $K_f = K_t - q$
+> $K_t$ is the theoretical factor and $K_f$ the one for fatigue.
+
+Q. With a theoretical stress concentration factor of 2.5 and a notch sensitivity of 0.8, what is the fatigue stress concentration factor?
+* 2.2
+- 2.0
+- 3.1
+- 1.7
+> 1 + 0.8 × 1.5 = 2.2.
+= near(1 + .8 * 1.5, 2.2)
+
+Q. The notch sensitivity of a material is zero. Then a notch
+* has no effect on its fatigue strength beyond the smaller section
+- makes the part break at once
+- has the full theoretical effect
+- makes the part stronger
+> $K_f$ is then 1. For q = 1 the full theoretical factor acts.
+
+Q. What does shot peening do for a spring or an axle?
+* It puts the surface under compressive stress and raises the fatigue strength
+- It makes the surface soft
+- It removes the carbon from the surface
+- It gives a mirror-like polish
+> Small steel balls are shot on the surface. Cracks then open less easily.
+
+Q. Which surface gives the highest endurance limit?
+* A polished one
+- A hot-rolled one
+- A forged one with scale
+- A rusted one
+> Scratches are small notches. So the surface factor is largest for a polished sample.
+
+Q. The endurance limit of a large shaft is, compared with a small sample of the same steel,
+* smaller
+- larger
+- equal
+- zero
+> In a large volume the chance of a flaw is higher, and the stress falls more slowly below the surface. This is the size factor.
+
+Q. Corrosion during the changing load
+* lowers the fatigue strength very much
+- raises the fatigue strength
+- has no effect
+- only changes the colour
+> Steel then has no endurance limit any more.
+
+Q. Miner's rule for changing amplitudes says that failure comes when
+* $\sum \frac{n_i}{N_i} = 1$
+- $\sum n_i N_i = 1$
+- $\sum n_i = 1$
+- $\sum \frac{N_i}{n_i} = 1$
+> $n_i$ is the number of cycles at one stress level and $N_i$ the life at this level.
+
+Q. A part has used 40,000 cycles at a stress for which its life is 100,000 cycles. By Miner's rule, how many cycles are left at a stress with a life of 50,000 cycles?
+* 30,000
+- 10,000
+- 50,000
+- 20,000
+> Used: 0.4. Left: 0.6 × 50,000 = 30,000.
+= near((1 - 40000 / 100000) * 50000, 30000)
+
+Q. Why are aeroplane windows round or have large rounded corners?
+* Sharp corners would cause stress concentration and fatigue cracks
+- Round windows are lighter to clean
+- They let in more light
+- Round glass is cheaper
+> The Comet jets of the 1950s broke up after cracks had started at the corners of cut-outs.
+
+Q. Low-cycle fatigue means failure
+* after less than about 1,000 cycles, with plastic strain
+- after more than 10 million cycles
+- at very low frequency of sound
+- only at low temperature
+> Bending a wire to and fro by hand until it breaks is an example.
+
+## Riveted joints
+
+Q. A riveted joint is a
+* permanent joint
+- temporary joint
+- flexible joint
+- screwed joint
+> It can only be opened by destroying the rivets. Welding is permanent too, bolts, keys and cotters are not.
+
+Q. Where are riveted joints still widely used?
+* In aeroplane bodies
+- In water taps
+- In bicycle wheels
+- In ball bearings
+> Thin aluminium sheets lose strength when they are welded. Older bridges and boilers are riveted as well.
+
+Q. The pitch of a riveted joint is the distance
+* between the centres of two neighbouring rivets in one row
+- between two rows of rivets
+- from the rivet centre to the edge of the plate
+- between the two plates
+> The distance between the rows is the back pitch, the distance to the edge the margin.
+
+Q. The margin of a riveted joint is usually
+* 1.5 d
+- 3 d
+- 0.5 d
+- 6 d
+> d is the diameter of the rivet hole. Then the plate does not tear out at the edge.
+
+Q. Unwin's formula for the diameter of a rivet hole (plate thickness t in mm, more than 8 mm) is
+* $d = 6 \sqrt{t}$
+- $d = 2t$
+- $d = \sqrt{6t}$
+- $d = \frac{t}{6}$
+> For thinner plates the diameter follows from equal strength in shear and crushing.
+
+Q. What diameter of the rivet hole does Unwin's formula give for plates of 16 mm?
+* 24 mm
+- 16 mm
+- 32 mm
+- 10 mm
+> 6 × √16 = 24.
+= 6 * sqrt(16) == 24
+
+Q. In a lap joint,
+* one plate lies over the other and both are riveted together
+- both plates lie in one plane with a cover plate over them
+- the plates meet at a right angle
+- the plates are only glued
+> In a butt joint the plates lie edge to edge, with one or two cover plates (straps).
+
+Q. What is the disadvantage of a lap joint compared with a butt joint with two straps?
+* The two forces are not in one line, so the plates bend
+- It needs more plates
+- Its rivets are in double shear
+- It can only be used for thin paper
+> The butt joint with two straps has its rivets in double shear and no bending.
+
+Q. A rivet in double shear carries, in theory, compared with single shear,
+* twice the load
+- the same load
+- half the load
+- four times the load
+> Boiler rules often take only 1.75 to 1.875 times, to be safe.
+
+Q. The tearing strength of a plate per pitch is
+* $(p - d) t \sigma_t$
+- $p t \sigma_t$
+- $\frac{\pi}{4} d^2 \sigma_t$
+- $d t \sigma_t$
+> The holes take away a part of the plate.
+
+Q. The crushing strength of n rivets per pitch is
+* $n d t \sigma_c$
+- $n \frac{\pi}{4} d^2 \sigma_c$
+- $n \pi d t \sigma_c$
+- $(p - d) t \sigma_c$
+> The projected area d × t is used.
+
+Q. The shearing strength of n rivets in single shear is
+* $n \frac{\pi}{4} d^2 \tau$
+- $n d t \tau$
+- $2 n \frac{\pi}{4} d^2 \tau$
+- $n \pi d t \tau$
+> In double shear the value is doubled.
+
+Q. Plates of 10 mm have a pitch of 60 mm and holes of 20 mm. The allowed tensile stress is 100 MPa. What is the tearing strength per pitch?
+* 40 kN
+- 60 kN
+- 20 kN
+- 31 kN
+> (60 − 20) × 10 × 100 = 40,000 N.
+= (60 - 20) * 10 * 100 == 40000
+
+Q. What is the shearing strength of one rivet with a 20 mm hole in single shear at 80 MPa?
+* 25.1 kN
+- 50.3 kN
+- 16.0 kN
+- 12.6 kN
+> 314 × 80 = 25,133 N.
+= near(pi / 4 * 400 * 80, 25133)
+
+Q. What is the crushing strength of one rivet with a 20 mm hole in a 10 mm plate at 150 MPa?
+* 30 kN
+- 47 kN
+- 15 kN
+- 60 kN
+> 20 × 10 × 150 = 30,000 N.
+= 20 * 10 * 150 == 30000
+
+Q. Per pitch, a joint has a tearing strength of 40 kN, a shearing strength of 25 kN and a crushing strength of 30 kN. At which load does it fail?
+* 25 kN
+- 30 kN
+- 40 kN
+- 95 kN
+> The weakest way decides. Here the rivet shears off.
+= min(40, 25, 30) == 25
+
+Q. The efficiency of a riveted joint is the ratio of
+* the smallest strength of the joint to the strength of the plate without holes
+- the strength of the rivet to the strength of the plate with holes
+- the weight of the rivets to the weight of the plate
+- the largest strength of the joint to the smallest one
+> It shows how much of the plate is used.
+
+Q. The plate without holes carries 60 kN per pitch, and the joint fails at 42 kN. What is its efficiency?
+* 70%
+- 143%
+- 30%
+- 58%
+> 42 ÷ 60 = 0.7.
+= near(42 / 60, .7)
+
+Q. The efficiency of a plate against tearing is
+* $\frac{p - d}{p}$
+- $\frac{d}{p}$
+- $\frac{p}{p - d}$
+- $\frac{p + d}{p}$
+> With p = 80 mm and d = 20 mm it is 75%.
+= (80 - 20) / 80 == .75
+
+Q. Which riveted joint has the highest efficiency for a wide tie bar in a structure?
+* Diamond (Lozenge) joint
+- Single riveted lap joint
+- Double riveted lap joint
+- Chain riveted joint with full rows
+> The outer row has only one rivet, so only one hole weakens the plate there.
+
+Q. A tie bar of 200 mm has a diamond joint with holes of 20 mm. What is the efficiency of the bar against tearing at the outer row?
+* 90%
+- 80%
+- 70%
+- 10%
+> (200 − 20) ÷ 200.
+= (200 - 20) / 200 == .9
+
+Q. Caulking of a boiler joint is done to
+* make the joint tight against leaking
+- make the rivets longer
+- raise the pitch
+- remove the rust from the plates
+> The edge of the plate is pressed down with a blunt tool. Fullering uses a tool as thick as the plate.
+
+Q. In which arrangement do the rivets of neighbouring rows stand opposite the gaps?
+* Zigzag riveting
+- Chain riveting
+- Single riveting
+- Diamond riveting only
+> In chain riveting they stand directly opposite each other.
+
+Q. Rivets must be made of a material that is
+* ductile and tough
+- brittle and hard
+- very elastic but weak
+- as soft as lead
+> The head is formed by plastic flow. Mild steel, aluminium and copper are usual.
+
+Q. Why does a hot-driven rivet press the plates together?
+* It shrinks when it cools and is then under tension
+- It expands when it cools
+- It melts into the plates
+- It becomes magnetic
+> The plates are pulled together, and the friction between them carries a part of the load.
+
+Q. The hole for a rivet is, compared with the shank,
+* a little larger
+- a little smaller
+- twice as large
+- exactly equal in every case
+> About 1 to 2 mm more. The shank fills the hole when it is hammered.
+
+Q. Why are holes for boiler plates drilled rather than punched?
+* Punching damages the metal around the hole
+- Drilling is always faster
+- Punched holes are too round
+- Drilled holes need no rivets
+> Punched holes may have small cracks, so they are reamed if they are used.
+
+Q. The longitudinal joint of a boiler drum must be stronger than the circumferential joint, because
+* the hoop stress is twice the longitudinal stress
+- the longitudinal stress is twice the hoop stress
+- it is always hotter
+- it is shorter
+> So the long seam is made as a butt joint with two straps, and the round seam as a lap joint.
+
+Q. The thickness of a boiler shell with the efficiency η of the longitudinal joint is (without extra for corrosion)
+* $\frac{p D}{2 \sigma_t \eta}$
+- $\frac{p D \eta}{2 \sigma_t}$
+- $\frac{p D}{4 \sigma_t \eta}$
+- $\frac{2 \sigma_t \eta}{p D}$
+> At least 1 mm is then added for corrosion.
+
+Q. A boiler has D = 2 m, p = 1.5 MPa, an allowed stress of 100 MPa and a joint efficiency of 75%. What shell thickness is needed (without extra)?
+* 20 mm
+- 15 mm
+- 11 mm
+- 10 mm
+> 1.5 × 2,000 ÷ (2 × 100 × 0.75) = 20.
+= 1.5 * 2000 / (2 * 100 * .75) == 20
+
+Q. In an eccentrically loaded riveted joint, the secondary shear force on a rivet is proportional to
+* its distance from the centre of gravity of the rivets
+- the thickness of the plate
+- its distance from the load
+- its length
+> It is caused by the moment P × e. The primary force is equal for all rivets.
+
+Q. An eccentric load of 20 kN acts on a group of 4 equal rivets. What is the primary shear force on each rivet?
+* 5 kN
+- 20 kN
+- 10 kN
+- 80 kN
+> 20 ÷ 4.
+= 20 / 4 == 5
+
+Q. A load of 20 kN acts 200 mm away from the centre of 4 rivets. Each rivet is 100 mm from this centre. What is the secondary force on each?
+* 10 kN
+- 5 kN
+- 40 kN
+- 20 kN
+> P e r ÷ Σr² = 20 × 200 × 100 ÷ (4 × 100²) = 10.
+= 20 * 200 * 100 / (4 * 100 ** 2) == 10
+
+Q. Which rivet of an eccentrically loaded group carries the largest force?
+* The one where the primary and the secondary force have the smallest angle between them
+- The one that is the farthest away from the load in every case
+- The one in the centre of gravity
+- All rivets carry the same force
+> There both forces add up most. It is usually the one nearest to the load line.
+
+Q. The strength of a joint should be the same against tearing, shearing and crushing. The reason is that
+* then no material is wasted in any part of it
+- then the joint cannot fail at all
+- then no rivets are needed
+- then its efficiency is 100%
+> The joint is as strong as its weakest part.
+
+Q. The standard shape of the rivet head on a boiler or a steel structure is
+* snap (round) head
+- countersunk head
+- flat head
+- hexagonal head
+> Countersunk heads are used where the surface must be smooth, as on a ship or an aeroplane.
+
+## Welded joints
+
+Q. What is an advantage of a welded joint over a riveted joint?
+* No holes weaken the plates
+- It can be taken apart easily
+- It never has residual stresses
+- It damps vibrations better
+> It is also lighter and tight. But heat causes residual stress and distortion.
+
+Q. What is a disadvantage of welded joints?
+* Residual stresses and distortion caused by heat
+- Larger weight than riveted joints
+- The need for cover plates
+- Leaking through rivet holes
+> Stress relieving by heating can lower them.
+
+Q. The size (leg) of a fillet weld is s. Its throat is
+* 0.707 s
+- 1.414 s
+- 0.5 s
+- s
+> s × cos 45°. The throat is the smallest section and decides the strength.
+= near(1 / sqrt(2), .707)
+
+Q. A parallel fillet weld is loaded mainly in
+* shear
+- tension
+- compression
+- bending
+> Its length runs along the line of the load.
+
+Q. A transverse fillet weld lies
+* at a right angle to the direction of the load
+- along the direction of the load
+- at the back of the plate only
+- inside a hole
+> In simple design it is calculated with the tensile stress on the throat area.
+
+Q. Which weld is stronger for the same size and length?
+* Transverse fillet weld
+- Parallel fillet weld
+- Both are equal
+- It depends only on the colour of the electrode
+> By about one third. But the parallel weld can stretch more before it breaks.
+
+Q. The load of a double parallel fillet weld (two welds of length l and leg s) with the allowed shear stress τ is
+* $1.414 \, s l \tau$
+- $0.707 \, s l \tau$
+- $2 s l \tau$
+- $0.5 \, s l \tau$
+> Two times the throat area 0.707 s l.
+= near(2 * .7071, 1.414)
+
+Q. A plate is joined by two parallel fillet welds of 10 mm size and 100 mm length each. The allowed shear stress is 70 MPa. Which load can it carry?
+* 99 kN
+- 70 kN
+- 140 kN
+- 49 kN
+> 1.414 × 10 × 100 × 70 = 99,000 N.
+= near(1.414 * 10 * 100 * 70, 98980)
+
+Q. Two parallel fillet welds of 8 mm size must carry 90.5 kN at 80 MPa. How long must each weld be?
+* 100 mm
+- 141 mm
+- 200 mm
+- 71 mm
+> l = 90,500 ÷ (1.414 × 8 × 80) = 100.
+= near(90500 / (1.414 * 8 * 80), 100)
+
+Q. Why is about 12.5 mm added to the calculated length of each weld?
+* The start and the end of a weld are not perfect
+- The plate becomes longer by heat
+- The electrode is always too long
+- The weld must be seen from far away
+> Crater and poor fusion make the ends weak.
+
+Q. The strength of a full-penetration butt weld in tension is
+* t l σ_t
+- 0.707 t l σ_t
+- 1.414 t l σ_t
+- 0.5 t l σ_t
+> Its throat is equal to the plate thickness. The reinforcement is not counted.
+
+Q. A butt weld joins plates of 12 mm thickness and 200 mm width. The allowed tensile stress of the weld is 80 MPa. Which load can it carry?
+* 192 kN
+- 136 kN
+- 96 kN
+- 272 kN
+> 12 × 200 × 80 = 192,000 N.
+= 12 * 200 * 80 == 192000
+
+Q. Why are the edges of thick plates bevelled before butt welding?
+* So that the weld metal reaches the full thickness
+- To make the plates lighter
+- To save the cleaning
+- To keep the plates cold
+> Plates up to about 5 mm can be welded with square edges. Then come V, U, X and J forms.
+
+Q. The circumferential fillet weld of a shaft (diameter d, leg s) under a torque T has the shear stress
+* $\frac{2.83 \, T}{\pi s d^2}$
+- $\frac{16 T}{\pi d^3}$
+- $\frac{5.66 \, T}{\pi s d^2}$
+- $\frac{T}{\pi s d}$
+> Force at the rim 2T ÷ d divided by the throat area 0.707 s π d. Under a bending moment M it is $\frac{5.66 M}{\pi s d^2}$.
+= near(2 / .7071, 2.83)
+
+Q. An angle section is welded with two parallel welds of the lengths $l_a$ and $l_b$. So that the load passes through its centre of gravity (distances a and b from the welds),
+* $l_a a = l_b b$
+- $l_a b = l_b a$
+- $l_a = l_b$ always
+- $l_a + l_b = a + b$
+> The weld nearer to the centre of gravity must be longer.
+
+Q. An angle section needs 300 mm of weld in all. The centre of gravity is 30 mm from the upper weld and 70 mm from the lower one. How long is the upper weld?
+* 210 mm
+- 90 mm
+- 150 mm
+- 100 mm
+> $l_a = \frac{l b}{a + b}$ = 300 × 70 ÷ 100.
+= 300 * 70 / 100 == 210
+
+Q. An eccentric load on a welded bracket causes in the weld
+* direct shear and a shear or bending stress by the moment
+- only direct shear
+- only compression
+- only thermal stress
+> If the moment twists the group in its own plane, the second part is torsional shear.
+
+Q. The heat-affected zone of a weld is the part of the plate that
+* did not melt but changed its structure by heat
+- melted completely
+- was never heated
+- consists of the electrode
+> Cracks often start here, because it can become hard and brittle.
+
+Q. Why are steels with high carbon content hard to weld?
+* They form hard, brittle martensite and crack
+- They do not melt
+- They conduct no heat
+- They are too soft
+> Preheating and slow cooling help. Steels with a carbon equivalent below about 0.4% are easy to weld.
+
+Q. Which test finds cracks inside a weld without destroying it?
+* Ultrasonic or X-ray test
+- Tensile test
+- Bend test
+- Impact test
+> Dye penetrant and magnetic particle tests show cracks at the surface.
+
+Q. Undercut is a weld defect in which
+* a groove is melted into the plate beside the weld
+- gas bubbles stay in the weld
+- slag stays between two runs
+- the weld is higher than needed
+> It acts like a notch. Bubbles are called porosity.
+
+Q. A weld symbol stands below the reference line. The weld is
+* on the arrow side
+- on the other side
+- on both sides
+- not needed
+> This is the American (AWS) way. In the ISO way, the full line is for the arrow side and the dashed line for the other side.
+
+Q. A small circle at the corner of a weld symbol means
+* weld all around
+- site weld
+- spot weld with one point
+- no grinding
+> A small flag means that the weld is made on site.
+
+Q. Which joint has its plates at a right angle, with one in the middle of the other?
+* T-joint
+- Lap joint
+- Butt joint
+- Edge joint
+> The five basic types are butt, lap, T, corner and edge.
+
+Q. Why are fillet welds under changing loads checked with a stress concentration factor?
+* The toe of a fillet weld is a notch
+- The electrode is too soft
+- The weld has a larger section than the plate
+- The plates are always curved
+> The factor is about 1.5 for a transverse and 2.7 for the end of a parallel weld.
+
+Q. Two plates of different thickness are joined with a fillet weld. The size of the weld should not be larger than
+* the thickness of the thinner plate
+- the thickness of the thicker plate
+- the sum of both thicknesses
+- twice the thinner plate
+> Otherwise the thin plate would burn through.
+
+Q. Which allowed stress is normally given for welds in design?
+* A stress on the throat area
+- A stress on the whole plate area
+- A stress on the leg area
+- A stress on the area of the electrode
+> The throat is the smallest section of the weld.
+
+Q. A transverse double fillet weld has a leg of 10 mm and a length of 80 mm on each side. The allowed tensile stress is 100 MPa. Which load can it carry?
+* 113 kN
+- 80 kN
+- 57 kN
+- 160 kN
+> 1.414 × 10 × 80 × 100 = 113,000 N.
+= near(1.414 * 10 * 80 * 100, 113120)
+
+Q. Spot welds are used mostly for
+* thin sheets such as car bodies
+- thick boiler plates
+- pipes under high pressure
+- joining shafts end to end
+> Current and pressure melt a small nugget between the sheets.
+
+Q. A spot weld of 6 mm diameter has an allowed shear stress of 100 MPa. What load can one spot carry?
+* 2.83 kN
+- 5.65 kN
+- 1.13 kN
+- 11.3 kN
+> π/4 × 36 × 100 = 2,827 N.
+= near(pi / 4 * 36 * 100, 2827)
+
+Q. Why should the welds of a part be placed symmetrically and not be larger than needed?
+* To keep distortion small
+- To use more electrodes
+- To make the part heavier
+- To hide the welds
+> Shrinking on both sides then balances. Small intermittent welds help as well.
+
+Q. Stress relieving of a welded steel vessel is done at about
+* 600 °C
+- 1,500 °C
+- 100 °C
+- 1,100 °C
+> This is below the critical temperature. Then it cools slowly in the furnace.
+
+Q. Compared with a casting, a welded frame of steel for the same load is
+* lighter
+- heavier
+- always cheaper for thousands of pieces
+- better at damping vibration
+> Steel is stronger and stiffer. For large numbers of pieces, and where damping counts, casting is better.
+
+Q. The efficiency of a good butt weld that was fully tested by X-ray is taken as
+* 100%
+- 70%
+- 50%
+- 35%
+> Without this test, lower values such as 85% or 70% are used for pressure vessels.
+
+Q. A fillet weld with a throat of 7.07 mm has a leg of
+* 10 mm
+- 5 mm
+- 14.1 mm
+- 7.07 mm
+> 7.07 ÷ 0.707.
+= near(7.07 / .7071, 10)
+
+## Bolts and power screws
+
+Q. In the thread name M20 × 1.5, the two numbers are
+* outer diameter 20 mm and pitch 1.5 mm
+- core diameter 20 mm and length 1.5 m
+- pitch 20 mm and depth 1.5 mm
+- outer diameter 20 mm and 1.5 threads per mm
+> Without the second number it is a coarse thread, for M20 with a pitch of 2.5 mm.
+
+Q. The thread angle of a metric (ISO) thread is
+* 60°
+- 55°
+- 29°
+- 47.5°
+> Whitworth has 55°, Acme 29°, the metric trapezoidal thread 30° and British Association 47.5°.
+
+Q. The nominal diameter of a bolt is its
+* outer (major) diameter
+- core (minor) diameter
+- pitch diameter
+- head diameter
+> For the strength in tension, the core or the stress area counts.
+
+Q. In a double-start thread with a pitch of 4 mm, the lead is
+* 8 mm
+- 4 mm
+- 2 mm
+- 16 mm
+> Lead = number of starts × pitch. The nut moves 8 mm in one turn.
+= 2 * 4 == 8
+
+Q. Where does a bolt under tension break most often?
+* At the first thread in the nut
+- In the middle of the head
+- In the middle of the shank without thread
+- At its free end
+> The first thread carries the largest part of the load, and it is a notch.
+
+Q. Coarse threads are preferred to fine threads for
+* quick assembly and soft materials
+- thin-walled tubes
+- places with strong vibration
+- fine adjustment
+> Fine threads have a smaller helix angle, so they loosen less and have a larger core.
+
+Q. Which thread is used for power that is passed on in one direction only, as in a vice?
+* Buttress thread
+- V-thread
+- Knuckle thread
+- Whitworth thread
+> One side is nearly at a right angle to the axis, the other slopes by 45°.
+
+Q. Which thread is used for the couplings of railway wagons and for bottle caps?
+* Knuckle thread
+- Square thread
+- Acme thread
+- Buttress thread
+> It is rounded, so it stands dirt and rough handling.
+
+Q. Why do power screws have square or trapezoidal threads and not V-threads?
+* Their friction is smaller
+- They are easier to cut than all others
+- They need no nut
+- They look better
+> The square thread has the best efficiency, the trapezoidal one is stronger at the root and can be cut more easily.
+
+Q. Why is the lead screw of a lathe given an Acme thread?
+* The split nut can be closed on it easily
+- It has no friction
+- It has the best efficiency
+- It cannot wear
+> The sloped flanks guide the half nuts, and wear can be taken up.
+
+Q. A bolt has a core area of 245 mm² and is pulled with 24.5 kN. What is the tensile stress?
+* 100 MPa
+- 10 MPa
+- 50 MPa
+- 245 MPa
+> 24,500 ÷ 245 = 100.
+= 24500 / 245 == 100
+
+Q. A cylinder cover with an inner diameter of 200 mm is under a pressure of 1 MPa. It is held by 8 bolts. What load acts on each bolt (without initial tension)?
+* 3.93 kN
+- 31.4 kN
+- 7.85 kN
+- 1.96 kN
+> Force = π/4 × 200² × 1 = 31,416 N, and ÷ 8 = 3,927 N.
+= near(pi / 4 * 200 ** 2 / 8, 3927)
+
+Q. A bolt of the strength class 8.8 has a tensile strength and a yield stress of about
+* 800 MPa and 640 MPa
+- 880 MPa and 88 MPa
+- 80 MPa and 64 MPa
+- 640 MPa and 800 MPa
+> The first number × 100 is the tensile strength. The product of both numbers × 10 is the yield stress.
+= 8 * 8 * 10 == 640
+
+Q. What is the yield stress of a bolt of the class 10.9?
+* 900 MPa
+- 1,000 MPa
+- 109 MPa
+- 90 MPa
+> 10 × 9 × 10.
+= 10 * 9 * 10 == 900
+
+Q. A bolt of uniform strength is made by
+* turning the shank down to the core diameter or drilling a hole in it
+- making the head larger
+- using two nuts
+- hardening the thread only
+> The whole shank then stretches, and the bolt takes up more shock energy.
+
+Q. Why is a long, thin bolt better against shock loads than a short, thick one?
+* It can take up more strain energy
+- It is heavier
+- It has a larger stiffness
+- It has more threads in the nut
+> The energy is proportional to the stretched volume at the same stress. Engine bolts are made so.
+
+Q. Two nuts are screwed tightly against each other on a bolt. This is done
+* to stop them from loosening by vibration
+- to double the strength of the bolt
+- to make the bolt longer
+- to protect the thread from rust
+> The second nut is a lock nut. Castle nut with split pin, spring washer and nylon insert are other ways.
+
+Q. What is the purpose of a plain washer under a nut?
+* To spread the load and protect the surface
+- To make the bolt stronger
+- To shorten the bolt
+- To raise the pitch
+> A spring washer also keeps the joint tight.
+
+Q. In a pretightened bolted joint, an outer load P acts. If the parts are much stiffer than the bolt, the load of the bolt
+* hardly rises above the initial tension
+- becomes the initial tension plus the whole load P
+- falls to zero
+- becomes twice the load P
+> This protects bolts against fatigue. A soft gasket has the opposite effect.
+
+Q. The initial tension of a bolt is 30 kN, and the outer load is 20 kN. The bolt takes one quarter of the outer load. What is the total load of the bolt?
+* 35 kN
+- 50 kN
+- 30 kN
+- 10 kN
+> 30 + 0.25 × 20 = 35.
+= 30 + .25 * 20 == 35
+
+Q. What does a soft gasket between two flanges do to the load of the bolts?
+* They take nearly the whole outer load in addition
+- They take no outer load
+- Their initial tension doubles
+- They are loaded only in shear
+> The gasket is much softer than the bolts, so the joint stiffness factor is close to 1.
+
+Q. The torque to tighten a bolt with the force F and the diameter d is roughly
+* 0.2 F d
+- 2 F d
+- F d
+- 0.02 F d
+> Only about 10% of it stretches the bolt. The rest is lost in friction under the head and in the thread.
+
+Q. A bolt with d = 16 mm is tightened to 50 kN. About what torque is needed with T = 0.2 F d?
+* 160 N·m
+- 800 N·m
+- 16 N·m
+- 1,600 N·m
+> 0.2 × 50,000 × 0.016 = 160.
+= near(.2 * 50000 * .016, 160)
+
+Q. An eye bolt is mainly used
+* to lift heavy machines
+- to join two shafts
+- as a power screw
+- to hold glass panes
+> Motors and gearboxes have one on top.
+
+Q. Which fastener has threads on both ends and no head?
+* Stud
+- Tap bolt
+- Set screw
+- Machine bolt
+> One end stays in the cast body, so its thread is not worn out when the cover is taken off.
+
+Q. A set screw is used to
+* stop a hub from moving on a shaft
+- join thick plates with a nut
+- lift a load
+- close a pipe
+> It presses on the shaft and is mostly loaded in compression.
+
+Q. A screw jack is raised with a screw of mean diameter 40 mm. The friction angle is 8° and the helix angle 4°. Which statement is right?
+* It is self-locking
+- It runs back under the load
+- Its efficiency is 100%
+- Its efficiency is above 50%
+> The friction angle is larger than the helix angle. The efficiency is tan 4° ÷ tan 12° = 33%.
+= near(.06993 / .21256, .329)
+
+Q. A single-start screw has a mean diameter of 31.8 mm and a pitch of 5 mm. What is the tangent of its helix angle?
+* 0.05
+- 0.16
+- 0.5
+- 0.025
+> Lead ÷ circumference = 5 ÷ (π × 31.8) = 0.05.
+= near(5 / (pi * 31.8), .05)
+
+Q. A screw raises 10 kN by 6 mm in each turn with a torque of 30 N·m. What is its efficiency?
+* 32%
+- 50%
+- 20%
+- 64%
+> Useful work 60 J, work put in 30 × 2π = 188 J.
+= near(10000 * .006 / (30 * 2 * pi), .318)
+
+Q. Why should a power screw have several starts if it must move quickly and efficiently?
+* The lead and the helix angle become larger
+- The core becomes thinner
+- The friction coefficient becomes zero
+- It is then always self-locking
+> With a larger helix angle the efficiency rises, but the screw may run back.
+
+Q. What is the advantage of a ball screw over a sliding screw?
+* An efficiency of about 90%
+- It is always self-locking
+- It is the cheapest screw
+- It needs no lubrication
+> Balls roll between screw and nut. CNC machines and car steering use it.
+
+Q. In a power screw, the compressive stress in the body is found with
+* the core area
+- the area of the outer diameter
+- the area of the nut
+- the area of the collar
+> Long screws are also checked against buckling.
+
+Q. The nut of a power screw is usually made of bronze or cast iron because
+* the nut should wear before the screw and have little friction
+- it must be stronger than the screw
+- steel cannot be threaded inside
+- it must rust
+> The nut is cheaper to replace.
+
+Q. The number of threads in contact in a nut follows from
+* the allowed bearing pressure between the threads
+- the weight of the nut
+- the speed of the motor only
+- the colour of the bronze
+> $n = \frac{4 W}{\pi (d_o^2 - d_c^2) p_b}$ for a square thread.
+
+Q. A bracket is bolted to a wall, and its load pulls it down and away. The bolt with the largest tension is
+* the one farthest from the tilting edge
+- the one nearest to the tilting edge
+- the one in the middle
+- equal for all bolts
+> The bracket tilts about its lower edge, and the tension grows with the distance.
+
+Q. Foundation bolts are used to
+* fix a machine to its concrete base
+- join two pipes
+- hold a pulley on a shaft
+- lift a machine
+> The lower end is bent or has a plate, so it cannot be pulled out of the concrete.
