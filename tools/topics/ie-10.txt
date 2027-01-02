@@ -36,7 +36,7 @@ Q. An X̄ chart is made with samples of 4 parts. The mean of all samples is 80 m
 - 83.65 mm
 - 75.00 mm
 - 79.27 mm
-> **Formula:** $LCL = \bar{\bar{X}} - A_2 \bar{R}$
+> **Formula:** LCL = mean of all samples − A₂ × R̄
 > **Step 1:** A₂ × R̄ = 0.729 × 5 = 3.645 mm.
 > **Step 2:** LCL = 80 − 3.645 = **76.36 mm** (rounded).
 > **Upper limit:** 80 + 3.645 = 83.65 mm.
@@ -357,7 +357,7 @@ Q. In the bathtub curve of a machine, which statement about the first period (ea
 * The failure rate falls, as weak parts fail and are replaced
 - The failure rate rises, as the parts become worn and tired
 - The failure rate is constant, as failures come by chance
-- The failure rate is zero, as all of the parts are still new
+- The failure rate is zero, as the parts are still quite new
 > **Early period (infant mortality):** faults of material, making and assembly show up soon. When they are removed, the failure rate falls.
 > **Useful life:** the failure rate is low and constant. Failures come by chance, and the exponential law holds.
 > **Wear-out period:** wear, fatigue and corrosion make the failure rate rise.

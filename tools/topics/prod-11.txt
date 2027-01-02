@@ -20,7 +20,7 @@ Q. Which of these is an advantage of hot working over cold working?
 > **Scale:** it forms at high temperature, so it is a drawback of hot working.
 > **In practice:** the metal is first hot worked to nearly the right size and then finished cold.
 
-Q. A metal follows σ = 500 ε^0.2 (in MPa, ε is the true strain). A bar is stretched evenly from 50 mm to 75 mm. What is its flow stress now?
+Q. A metal follows $\sigma = 500 \epsilon^{0.2}$ (σ in MPa, ε is the true strain). A bar is stretched evenly from 50 mm to 75 mm. What is its flow stress now?
 * 417 MPa
 - 348 MPa
 - 435 MPa
@@ -28,7 +28,7 @@ Q. A metal follows σ = 500 ε^0.2 (in MPa, ε is the true strain). A bar is str
 > **Given:** K = 500 MPa, n = 0.2, l₀ = 50 mm, l = 75 mm.
 > **Formula:** $\epsilon = \ln \frac{l}{l_0}$ and $\sigma = K \epsilon^{n}$
 > **Step 1:** ε = ln(75 ÷ 50) = ln 1.5 = 0.405.
-> **Step 2:** 0.405^0.2 = 0.835.
+> **Step 2:** $0.405^{0.2}$ = 0.835.
 > **Step 3:** σ = 500 × 0.835 = **417 MPa**.
 > **Typical mistakes:** 435 MPa puts in the engineering strain of 0.5. 348 MPa is the average flow stress K εⁿ ÷ (1 + n).
 > **Remember:** the flow stress grows with strain in cold working. In hot working it depends mainly on the strain rate.

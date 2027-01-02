@@ -12,6 +12,10 @@ Last update: 2 January 2027.
 Topic-wise questions like Thermodynamics, "put them on the website": (1) CAD, CAM, CIM and CNC (`cad-01.txt` to `cad-09.txt`), (2) Production: material science and manufacturing (`prod-01.txt` to `prod-19.txt`), (3) Industrial engineering (`ie-01.txt` to `ie-12.txt`). One file for each topic in `tools/topics/`, at least 36 questions, long explanations. The topics stand in `SUBJECTS` of `tools/topics/build.py`.
 **Next step:** see which files are missing, write them in the style of the others, then `python3 tools/topics/build.py --check`, doubtful facts looked up, build, `node tools/rrb-je/check.mjs`, site tests, live. `build.py` runs only when every file is there.
 
+## Asked on 2 January 2027: long explanations for the 2,295 older topic questions (owner said yes, after the new subjects are live)
+Thermodynamics, Fluid Mechanics, Strength of Materials, Heat Transfer, Theory of Machines, Machine Design: make the short explanations long, point by point and line by line, one subject after the other, each one put live when it is ready. Only the `> ` lines in `tools/topics/<subject>-*.txt` change; questions, options and their order stay, so that the numbers of the questions stay the same.
+Done so far: none. **Next step:** Thermodynamics.
+
 ## Asked on 2 January 2027: previous-year questions of RRB JE CBT 1 (live, finished)
 "Add last year's real CBT 1 questions in a folder, chapter-wise, Mathematics, Reasoning and General Science apart, at once, and put it live." The owner said yes to keeping them behind the Mech Study lock.
 - Folder `rrb-je-cbt1-pyq`, 47 chapter tests, 600 questions (also General Awareness), only in the locked pack `content/locked/mech-study/`. The plain text must never be committed.

@@ -125,7 +125,7 @@ Q. A cube and a sphere have the same volume and are cast in the same metal and s
 - 1.91 times
 > **Rule:** $t = k (\frac{V}{A})^{2}$. With equal volume the time depends only on the surface: t sphere ÷ t cube = (A cube ÷ A sphere)².
 > **Step 1:** take V = 1. The cube has a = 1 and A = 6.
-> **Step 2:** the sphere has r = (3 ÷ 4π)^(1/3) = 0.620 and A = 4πr² = 4.836.
+> **Step 2:** the sphere has $r = (\frac{3}{4 \pi})^{1/3}$ = 0.620 and A = 4πr² = 4.836.
 > **Step 3:** ratio = (6 ÷ 4.836)² = 1.241² = **1.54**.
 > **Typical mistake:** 1.24 is the ratio of the surfaces without the square.
 > **Remember:** the sphere has the smallest surface for its volume, so it stays liquid longest. As a riser it is ideal, but it is difficult to mould.

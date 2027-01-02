@@ -1,0 +1,446 @@
+## Sheet metal work
+
+Q. The cut edge of a punched sheet has four zones. Which one is smooth, straight and shiny?
+* Burnished zone
+- Fracture zone
+- Rollover zone
+- Burr
+> **Order of the zones:** the punch first bends the surface and makes a rounded edge (rollover). Then it cuts into the metal and rubs on it, which leaves the smooth burnished band.
+> **Fracture:** when the remaining metal is overloaded, cracks run from the punch edge and from the die edge. This part is rough and a little slanted.
+> **Burr:** a thin, sharp lip is pulled out at the end of the cut.
+> **Influence of clearance:** a larger clearance gives more rollover and burr and a smaller burnished band.
+> **Remember:** the burnished zone decides the size that is measured on the blank or the hole.
+
+Q. What happens when the clearance between punch and die is too small?
+* The cracks miss each other, and a second shearing takes place
+- The cracks meet exactly, and the edge becomes clean at once
+- The sheet is pulled into the gap, and a large burr is formed
+- The sheet is not cut at all, and only a deep cup is formed
+> **Right clearance:** the crack from the punch and the crack from the die run towards each other and meet. The cut is clean with the smallest effort.
+> **Too small:** the cracks run past each other. The metal between them is sheared once more, which gives a second burnished band, a higher force and quick wear of the tool.
+> **Too large:** the sheet is pulled into the gap. This gives a large rollover and a heavy burr.
+> **Size:** the clearance is some percent of the sheet thickness on each side. It is larger for thick and for hard sheets.
+
+Q. A hole of 30 mm diameter is to be pierced in a sheet. The clearance is 0.08 mm on each side. What are the right sizes of punch and die?
+* Punch 30.00 mm, die 30.16 mm
+- Punch 29.84 mm, die 30.00 mm
+- Punch 30.00 mm, die 30.08 mm
+- Punch 29.92 mm, die 30.08 mm
+> **Rule:** in piercing (punching) the hole is the useful part. Its size is given by the punch, so the punch is made to the size of the hole.
+> **Clearance goes to the die:** die = punch + 2 × clearance per side.
+> **Step 1:** punch = 30.00 mm.
+> **Step 2:** die = 30.00 + 2 × 0.08 = **30.16 mm**.
+> **Typical mistakes:** 29.84 and 30.00 would be right for a blank of 30 mm. A die of 30.08 mm adds the clearance on one side only.
+> **Remember:** hole: clearance on the die. Blank: clearance on the punch.
+= near(30 + 2 * 0.08, 30.16) and abs(30 + 2 * 0.08 - 30.16) < 0.001
+
+Q. A rule for the clearance per side is c = 0.0032 t √τ (t in mm, τ in MPa). What is the clearance for a 2 mm sheet with a shear strength of 400 MPa?
+* 0.128 mm
+- 0.064 mm
+- 0.256 mm
+- 2.560 mm
+> **Given:** t = 2 mm, τ = 400 MPa.
+> **Formula:** $c = 0.0032 \times t \times \sqrt{\tau}$
+> **Step 1:** √400 = 20.
+> **Step 2:** c = 0.0032 × 2 × 20 = **0.128 mm** on each side.
+> **Meaning:** this is 6.4% of the thickness, which is a usual value.
+> **Typical mistakes:** 0.256 mm is the difference of the two diameters (both sides). 0.064 mm forgets the thickness. 2.560 mm forgets the square root.
+> **Remember:** the clearance grows in proportion to the thickness, but only with the root of the strength.
+= near(0.0032 * 2 * sqrt(400), 0.128)
+
+Q. A rectangular blank of 50 mm × 30 mm is cut from a sheet 2 mm thick. The shear strength is 300 MPa. What is the cutting force?
+* 96 kN
+- 48 kN
+- 450 kN
+- 900 kN
+> **Given:** sides 50 mm and 30 mm, t = 2 mm, τ = 300 N/mm².
+> **Formula:** F = perimeter × thickness × shear strength.
+> **Step 1:** perimeter = 2 × (50 + 30) = 160 mm.
+> **Step 2:** sheared area = 160 × 2 = 320 mm².
+> **Step 3:** F = 320 × 300 = 96,000 N = **96 kN**.
+> **Typical mistakes:** 450 kN multiplies the area of the blank by the strength. 48 kN takes only half of the perimeter.
+> **Remember:** the sheared area is the cut edge, and not the flat face of the blank.
+= 2 * (50 + 30) * 2 * 300 / 1000 == 96
+
+Q. The maximum punching force for a 4 mm plate is 100 kN. The punch must go in by 40% of the thickness before the metal breaks. What work is done, if the force stays constant during this path?
+* 160 J
+- 400 J
+- 40 J
+- 250 J
+> **Given:** F = 100 kN, t = 4 mm, penetration K = 0.40.
+> **Formula:** W = F × K × t.
+> **Step 1:** path under load = 0.40 × 4 = 1.6 mm.
+> **Step 2:** W = 100,000 N × 0.0016 m = **160 J**.
+> **Typical mistakes:** 400 J takes the whole thickness as the path. 250 divides by the penetration.
+> **Meaning:** after this path the metal cracks through, and the force drops to nearly zero.
+> **Remember:** a soft, ductile metal has a larger penetration than a hard one. So its cutting work can be large although its force is small.
+= near(100000 * 0.40 * 4 / 1000, 160)
+
+Q. A 5 mm plate needs 240 kN with a flat punch, and the penetration is 40%. The punch now gets a shear of 4 mm. Use the rule that the work is unchanged: F₀Kt = F(Kt + S). What is the new force?
+* 80 kN
+- 120 kN
+- 96 kN
+- 160 kN
+> **Given:** F₀ = 240 kN, K = 0.4, t = 5 mm, S = 4 mm.
+> **Idea:** with a slanted edge only a part of the contour is cut at a time. The path becomes longer and the force smaller, while the work stays the same.
+> **Step 1:** Kt = 0.4 × 5 = 2 mm.
+> **Step 2:** F × (2 + 4) = 240 × 2 = 480 kN·mm.
+> **Step 3:** F = 480 ÷ 6 = **80 kN**.
+> **Typical mistakes:** 120 kN divides by the shear alone. 160 kN is the saving, and not the new force.
+> **Remember:** shear lowers the force of the press, but not the energy.
+= near(240 * 0.4 * 5 / (0.4 * 5 + 4), 80)
+
+Q. Shear (a slanted cutting edge) is given to the punch for piercing, but to the die for blanking. Why?
+* So that the bent piece is the scrap, and the useful part stays flat
+- So that the useful part is bent, and the scrap falls out by itself
+- So that the clearance is doubled, and the cut edge has no burr left
+- So that the punch stays sharp, and the die never has to be ground
+> **Rule:** the metal is bent by the tool that has the slanted face. The metal that lies on the flat tool stays flat.
+> **Piercing:** the slug is scrap. A slanted punch bends the slug, and the sheet on the flat die stays flat.
+> **Blanking:** the blank is the product. The flat punch keeps it flat, and the slanted die bends only the remaining strip.
+> **Purpose of shear:** the cut is made step by step, so the largest force and the shock are reduced.
+> **Remember:** the product must always touch the flat tool.
+
+Q. A punch may be loaded to 1,500 MPa in compression. What is the smallest hole that it can punch in a 5 mm plate with a shear strength of 300 MPa?
+* 4 mm
+- 1 mm
+- 25 mm
+- 8 mm
+> **Given:** σ = 1,500 N/mm², t = 5 mm, τ = 300 N/mm².
+> **Rule:** the punching force must not be larger than the strength of the punch: π d t τ = π/4 d² σ.
+> **Formula:** $d = \frac{4 \tau t}{\sigma}$
+> **Step 1:** 4 × 300 × 5 = 6,000.
+> **Step 2:** d = 6,000 ÷ 1,500 = **4 mm**.
+> **Typical mistake:** 1 mm forgets the 4 from the area of the circle. 25 mm turns the ratio of the stresses upside down.
+> **Remember:** the force grows with d, but the strength of the punch grows with d². So small holes are the dangerous ones.
+= 4 * 300 * 5 / 1500 == 4
+
+Q. Round blanks of 40 mm diameter are cut in one row from a strip. The bridge between blanks and the margin at each edge are 2 mm. What part of the strip is used?
+* 68%
+- 79%
+- 75%
+- 32%
+> **Given:** d = 40 mm, bridge = 2 mm, margin = 2 mm on both edges.
+> **Step 1:** area of a blank = π/4 × 40² = 1,257 mm².
+> **Step 2:** width of the strip = 40 + 2 × 2 = 44 mm.
+> **Step 3:** feed for each blank = 40 + 2 = 42 mm.
+> **Step 4:** strip used per blank = 44 × 42 = 1,848 mm².
+> **Step 5:** utilisation = 1,257 ÷ 1,848 = 0.68 = **68%**.
+> **Typical mistakes:** 79% is a circle in its square, without bridge and margin. 32% is the scrap.
+> **Remember:** more rows set in a zigzag raise the utilisation.
+= near(pi / 4 * 40 ** 2 / ((40 + 4) * (40 + 2)), 0.68)
+
+Q. What is the work of the stripper in a cutting die?
+* It pushes the sheet off the punch when the punch goes up
+- It pushes the blank down through the opening of the die
+- It guides the ram of the press between the two columns
+- It cuts the strip into pieces of equal length for feeding
+> **Why needed:** after the cut the sheet springs back a little and grips the punch. It would be lifted together with the punch.
+> **Fixed stripper:** a plate with a hole for the punch is fastened above the strip. A spring-loaded stripper also holds the sheet flat during the cut.
+> **Stripping force:** it is only a small part of the cutting force, often taken as up to about 10 to 20%.
+> **Others:** a blank is pushed out by a knockout or simply falls through the die. The ram is guided by the press frame or by guide pillars.
+
+Q. A strip moves through several stations. At each stroke of the press a different operation is done at every station, and a finished part falls out. This tool is a
+* progressive die
+- compound die
+- combination die
+- rubber pad die
+> **Progressive die:** the part stays joined to the strip until the last station. Pilots enter the holes made before and set the strip exactly.
+> **Compound die:** two or more cutting operations, such as blanking and piercing, at one station in one stroke. It makes very flat and accurate washers.
+> **Combination die:** cutting and forming, such as blanking and drawing, at one station in one stroke.
+> **Transfer die:** the blank is cut free first, and then fingers carry it from station to station.
+> **Remember:** progressive: many stations, one strip, high output.
+
+Q. Which pair of operations is typical of a combination die?
+* Blanking and drawing in the same stroke
+- Blanking and piercing in the same stroke
+- Notching and piercing in the same stroke
+- Trimming and shaving in the same stroke
+> **Rule:** a combination die does one cutting and one non-cutting (forming) operation at one station.
+> **Example:** the tool first cuts a round blank and then, in the same stroke, draws it to a cup.
+> **Others:** blanking with piercing is the work of a compound die. Notching with piercing, or trimming with shaving, are also only cutting operations.
+> **Advantage:** the part is not moved between the two operations, so the blank is always in the right place.
+> **Remember:** compound: cut and cut. Combination: cut and form.
+
+Q. A tab is cut on three sides and bent down in one stroke, so that no metal is removed. What is this operation called?
+* Lancing
+- Notching
+- Nibbling
+- Perforating
+> **Lancing:** the punch cuts only a part of the contour, and the metal remains attached on one side. Louvres for cooling air are made like this.
+> **Notching:** a piece is cut out from the edge of the sheet.
+> **Nibbling:** a contour is cut by many small, overlapping punch strokes.
+> **Perforating:** many equal holes are punched in a regular pattern.
+> **Remember:** lancing leaves no slug and no scrap, in contrast to the other three operations.
+
+Q. A few large sheets with an irregular outline are needed. No special die is available. Which operation is the best choice?
+* Nibbling
+- Blanking
+- Coining
+- Shaving
+> **Nibbling:** a small punch moves quickly up and down and makes overlapping cuts along the line. The sheet is guided by hand, by a template or by a CNC control.
+> **Why it fits:** the same simple punch makes any contour, so no costly die is needed for a few parts.
+> **Blanking:** it is faster, but it needs a special die for each shape, which pays only for large numbers.
+> **Coining and shaving:** coining presses fine details into the surface. Shaving is the finishing of an edge that was cut before.
+> **Drawback:** the edge has small steps and often needs finishing.
+
+Q. Why is shaving done on a blank or a hole?
+* To make the cut edge smooth, square and exact in size
+- To make the sheet thinner over its whole flat surface
+- To cut the blank free from the strip at the last station
+- To round off the edge, so that it is safe for the hands
+> **After normal blanking:** the edge is partly rough, slightly tapered and has a burr.
+> **Shaving:** a second punch with very small clearance removes a thin layer from the edge, like a chip.
+> **Result:** a straight, smooth edge with close tolerances, for example for the teeth of clock gears.
+> **Others:** cutting free from the strip is parting or cut-off. Edges are made safe by hemming or wiring.
+> **Related:** trimming cuts off the extra metal from a part that was formed before, such as the uneven rim of a cup.
+
+Q. Where does the neutral axis lie when a sheet is bent sharply (small radius compared with the thickness)?
+* It moves from the middle towards the inner side of the bend
+- It moves from the middle towards the outer side of the bend
+- It stays exactly in the middle of the thickness of the sheet
+- It lies on the outer surface, where the strain is the largest
+> **Neutral axis:** the layer that is neither stretched nor shortened. Outside it the metal is in tension, inside it in compression.
+> **Shift:** in a sharp bend the outer layers become thinner, and the neutral layer moves inwards. Its distance from the inner surface is K × t, with K about 0.33 for sharp bends.
+> **Large radius:** when the radius is more than about twice the thickness, K = 0.5 is used, which is the middle.
+> **Use:** the length of this layer is the bend allowance, so it gives the right length of the flat blank.
+
+Q. A 2 mm sheet is bent by 90° to an inner radius of 6 mm. The straight parts are 40 mm and 60 mm long. What is the length of the flat blank, with the neutral axis in the middle (K = 0.5)?
+* 111.0 mm
+- 109.4 mm
+- 112.6 mm
+- 100.0 mm
+> **Given:** t = 2 mm, R = 6 mm, bend angle = 90° = π/2, K = 0.5, straight parts 40 mm and 60 mm.
+> **Formula:** bend allowance = α (R + K t), with α in radians.
+> **Step 1:** R + Kt = 6 + 0.5 × 2 = 7 mm.
+> **Step 2:** bend allowance = 1.571 × 7 = 11.0 mm.
+> **Step 3:** blank = 40 + 60 + 11.0 = **111.0 mm**.
+> **Typical mistakes:** 109.4 mm uses the inner radius of 6 mm, and 112.6 mm the outer radius of 8 mm.
+> **Remember:** the length of the neutral axis does not change in bending, so it is the length of the blank.
+= abs(40 + 60 + pi / 2 * (6 + 0.5 * 2) - 111.0) < 0.05
+
+Q. A 2 mm thick sheet is bent to an inner radius of 10 mm, with the neutral axis in the middle. What is the strain in the outer surface?
+* 9.1%
+- 10.0%
+- 20.0%
+- 16.7%
+> **Given:** t = 2 mm, R = 10 mm.
+> **Formula:** $\epsilon = \frac{t/2}{R + t/2} = \frac{1}{2R/t + 1}$
+> **Step 1:** radius of the neutral axis = 10 + 1 = 11 mm.
+> **Step 2:** distance from it to the outer surface = 1 mm.
+> **Step 3:** ε = 1 ÷ 11 = 0.091 = **9.1%**.
+> **Typical mistakes:** 10.0% divides by the inner radius, and 16.7% by the outer radius, with the whole thickness: 2 ÷ 12.
+> **Remember:** a smaller radius gives more strain. When it reaches the limit of the metal, the outer side cracks. This sets the smallest bend radius.
+= near(1 / (2 * 10 / 2 + 1), 0.091)
+
+Q. In which direction should the bend line lie on a rolled sheet, so that cracks on the outside are least likely?
+* At right angles to the rolling direction
+- Parallel to the rolling direction
+- At any angle, because rolled sheet is isotropic
+- Parallel to the longer side of the blank
+> **Reason:** rolling stretches the grains and inclusions into long fibres. The sheet is more ductile along the fibres than across them.
+> **Bend line across the rolling direction:** the outer side is stretched along the fibres, which they stand well.
+> **Bend line parallel to the rolling direction:** the stretching pulls the fibres apart sideways, and cracks open along them.
+> **Two bends at right angles:** the blank is placed at 45° to the rolling direction.
+> **Remember:** the length of the sides has no influence. What counts is the direction in which the sheet was rolled.
+
+Q. Which method does NOT reduce or correct the effect of spring back in bending?
+* Choosing a metal with a higher yield strength
+- Bending to a slightly sharper angle than required
+- Pressing the bend hard at the end of the stroke
+- Stretching the sheet while it is being bent
+> **Spring back:** when the punch goes up, the elastic part of the strain is given back. The angle opens a little, and the radius grows.
+> **Yield strength:** a higher yield strength and a lower E mean more elastic strain. So the spring back becomes larger.
+> **Overbending:** the angle is made a little too sharp, and the part springs back to the right value.
+> **Bottoming or coining the bend:** the high pressure turns the elastic zone into a plastic one.
+> **Stretch bending:** the whole section is pulled beyond yield, so little elastic bending remains.
+
+Q. What is the main advantage of air bending over bottoming on a press brake?
+* One punch and die can make bends of different angles
+- The angle is more exact, because there is no spring back
+- The force is much higher, so the corner becomes sharper
+- The sheet touches the whole surface of the V die at the end
+> **Air bending:** the sheet rests on the two edges of the die, and the punch presses it into the opening. The depth of the stroke decides the angle, so the same tool is used for many angles. The force is low.
+> **Bottoming:** the sheet is pressed fully against the faces of the die. It needs several times more force, but the angle is more exact and there is less spring back.
+> **Drawback of air bending:** the spring back must be allowed for by pushing the punch deeper.
+> **Remember:** air bending is flexible, bottoming is exact.
+
+Q. A cup of 40 mm diameter and 30 mm height is drawn from a flat sheet. Thickness changes and the corner radius are neglected. What is the diameter of the blank?
+* 80 mm
+- 69 mm
+- 100 mm
+- 53 mm
+> **Given:** d = 40 mm, h = 30 mm.
+> **Rule:** the surface of the blank equals the surface of the cup (bottom + wall): π/4 D² = π/4 d² + π d h.
+> **Formula:** $D = \sqrt{d^{2} + 4 d h}$
+> **Step 1:** d² = 1,600 and 4dh = 4 × 40 × 30 = 4,800.
+> **Step 2:** D = √6,400 = **80 mm**.
+> **Typical mistakes:** 69 mm leaves out the bottom (√4,800). 100 mm unrolls the cup as d + 2h. 53 mm forgets the 4 and takes √(1,600 + 1,200).
+> **Remember:** a small extra margin is added for trimming the rim.
+= sqrt(40 ** 2 + 4 * 40 * 30) == 80
+
+Q. A cup of 80 mm diameter is drawn from a blank of 200 mm. The largest reduction of diameter is 40% in the first draw, 25% in the second and 20% in the third. How many draws are needed?
+* 3
+- 2
+- 1
+- 4
+> **Given:** blank D = 200 mm, cup d = 80 mm, limits 40%, 25%, 20%.
+> **Step 1:** smallest cup after the first draw = 200 × 0.60 = 120 mm.
+> **Step 2:** after the second draw = 120 × 0.75 = 90 mm. This is still larger than 80 mm.
+> **Step 3:** after the third draw = 90 × 0.80 = 72 mm. This is smaller than 80 mm, so **3 draws** are enough.
+> **Check:** the drawing ratio is 200 ÷ 80 = 2.5. In one draw only about 2 is possible.
+> **Remember:** the allowed reduction becomes smaller from draw to draw, because the metal work hardens.
+= 200 * 0.6 * 0.75 > 80 >= 200 * 0.6 * 0.75 * 0.8
+
+Q. The drawing force is estimated with F = π d t σ (D/d − 0.7). A cup of 50 mm diameter is drawn from a 90 mm blank, 1 mm thick, with a tensile strength of 400 MPa. What is the force?
+* 69 kN
+- 113 kN
+- 63 kN
+- 157 kN
+> **Given:** d = 50 mm, t = 1 mm, D = 90 mm, σ = 400 N/mm².
+> **Step 1:** D ÷ d = 90 ÷ 50 = 1.8, and 1.8 − 0.7 = 1.1.
+> **Step 2:** π × d × t = π × 50 × 1 = 157.1 mm². This is the cross-section of the cup wall.
+> **Step 3:** F = 157.1 × 400 × 1.1 = 69,100 N = **69 kN**.
+> **Typical mistakes:** 63 kN leaves out the bracket. 113 kN forgets to subtract 0.7.
+> **Meaning:** the force grows with the drawing ratio. The wall of the cup has to carry it, so a too large blank tears the cup.
+= near(pi * 50 * 1 * 400 * (90 / 50 - 0.7) / 1000, 69.1)
+
+Q. Why do wrinkles form in the flange of a blank during deep drawing?
+* The flange gets smaller in circumference, and the hoop compression makes it buckle
+- The flange gets larger in circumference, and the hoop tension makes it tear apart
+- The flange gets thinner under the blank holder, and the punch then pushes it out
+- The flange gets hot from the friction on the die, and the heat makes it expand
+> **Movement:** the outer ring of the blank is pulled inwards to a smaller diameter. So it is pressed together along its circumference.
+> **Buckling:** a thin, wide ring cannot carry this pressure and folds into waves.
+> **Blank holder:** it presses the flange flat. The metal can still slide in, but it cannot buckle.
+> **Thickness:** the flange tends to become thicker, and not thinner, at its outer edge.
+> **Remember:** thin sheet and a large blank need the blank holder most. Thick sheet with a small drawing ratio can be drawn without it.
+
+Q. A drawn cup tears near the bottom corner, just above the punch radius. What is a likely cause?
+* Blank holder force too high, or punch radius too small
+- Blank holder force too low, or die radius too large
+- Lubricant too good, or the blank diameter too small
+- Planar anisotropy, or the rim of the cup not trimmed
+> **Weakest place:** the wall near the punch radius carries the whole drawing force. It was made thinner by bending and stretching, and it is hardly work hardened.
+> **Too much holding force:** the flange cannot slide in, the pull in the wall rises and the cup tears.
+> **Also:** a sharp radius, a large drawing ratio, poor lubrication of the die or a brittle sheet.
+> **Too low a force:** it gives wrinkles in the flange.
+> **Anisotropy:** it gives ears at the rim and no tear at the bottom.
+> **Remember:** the right force lies between wrinkling and tearing.
+
+Q. The rim of a drawn cup is wavy, with four high points at equal distances. What is the reason?
+* The properties of the sheet differ with the direction in its plane
+- The blank holder presses with the same force on all sides of the blank
+- The clearance between punch and die is smaller than the sheet thickness
+- The blank was cut with a diameter that is too small for this cup height
+> **Defect:** it is called earing. The sheet was rolled, and its grains have a preferred direction (texture). So it flows more easily in some directions than in others. This is planar anisotropy.
+> **Result:** usually four ears, sometimes two, six or eight.
+> **Cure:** the rim is trimmed, or a sheet with less texture is used.
+> **Others:** an even holding force is right. A small clearance makes the wall thinner (ironing). A small blank only gives a lower cup.
+> **Remember:** ears mean lost metal, so cans are made from sheet with low earing.
+
+Q. What is the purpose of ironing a drawn cup?
+* To make the wall thinner and even, with the cup getting taller
+- To make the bottom thinner and flat, with the cup getting wider
+- To make the rim stronger by folding it over a steel wire
+- To make the cup smaller in diameter with the same wall thickness
+> **Process:** the cup is pushed through a die with a gap that is smaller than the wall thickness. The wall is pressed thinner, and by constant volume it becomes longer.
+> **Example:** drink cans have a thick bottom and a very thin wall.
+> **Redrawing:** it reduces the diameter and leaves the thickness nearly the same.
+> **Wiring:** the rim is rolled around a wire to make it stiff and safe.
+> **Remember:** in normal deep drawing the gap is about 10% larger than the sheet thickness, so that no ironing takes place.
+
+Q. A few large, round lamp reflectors are to be made from sheet, with cheap tooling. Which process is suitable?
+* Metal spinning
+- Impact extrusion
+- Progressive die work
+- Stretch forming
+> **Spinning:** a round blank is clamped against a turning form. A roller or a blunt tool presses the sheet step by step onto the form.
+> **Why cheap:** only one simple form of wood or metal is needed, so it suits small numbers and large diameters.
+> **Limit:** only parts that are round about an axis can be made, such as reflectors, pans, bells and cones.
+> **Others:** impact extrusion is for small tubes. Progressive dies are costly and need large numbers. Stretch forming is for slightly curved, large panels.
+> **Remember:** in shear spinning the wall also becomes thinner. In ordinary spinning it stays almost the same.
+
+Q. Which process suits the large, gently curved skin panels of an aircraft, and gives very little spring back?
+* Stretch forming
+- Deep drawing
+- Roll bending
+- Embossing
+> **Process:** the sheet is gripped at its ends and pulled until it just yields. Then it is wrapped over a form block while the pull goes on.
+> **Little spring back:** the whole thickness is in tension and plastic. There is no change from tension to compression inside the sheet, so hardly any elastic bending is left.
+> **Limits:** sharp bends and deep shapes are not possible. The gripped ends are cut off as scrap, and the output is low.
+> **Others:** deep drawing makes cups, roll bending makes cylinders and cones from plate, and embossing makes raised figures.
+
+Q. What is the difference between embossing and coining?
+* Embossing keeps the thickness nearly equal, coining changes it
+- Embossing changes the thickness, coining keeps it nearly equal
+- Embossing cuts the sheet through, coining only bends its edge
+- Embossing needs a higher pressure than coining for equal size
+> **Embossing:** the punch and the die have matching shapes. A raised figure on one side is a hollow on the other side, as on number plates and name plates.
+> **Coining:** the metal is enclosed between two dies with different patterns. Very high pressure makes it flow into all details, so the thickness is different from place to place.
+> **Force:** coining needs several times the flow stress of the metal, so its pressure is much higher.
+> **Remember:** embossing is stretching and bending of a sheet, coining is a squeezing process like closed-die forging.
+
+Q. In rubber pad forming (Guerin process)
+* a thick rubber pad takes the place of the female die
+- a thick rubber pad takes the place of the blank itself
+- a thin rubber sheet cuts the blank like a sharp knife
+- a thin rubber sheet heats the blank before it is drawn
+> **Process:** the blank lies on a form block. The ram presses a rubber pad, held in a steel box, onto it. The rubber behaves almost like a fluid and presses the sheet around the block from all sides.
+> **Gain:** only one rigid tool is needed, it can be made of wood or light metal, and the surface of the sheet is not scratched.
+> **Use:** small numbers of shallow parts in aluminium, mostly in the aircraft industry.
+> **Limit:** the forming pressure is low, so sharp details and steel sheets are difficult.
+
+Q. Which press gives its full force at any point of the stroke, and so suits deep drawing with a long stroke?
+* Hydraulic press
+- Crank press
+- Eccentric press
+- Knuckle joint press
+> **Hydraulic press:** the force comes from oil pressure on a piston. It is independent of the position, and speed and stroke can be set as needed.
+> **Crank and eccentric presses:** the force that can be used changes with the angle of the crank. Full force is available only close to the bottom of the stroke. They are faster, so they are used for blanking and piercing.
+> **Knuckle joint press:** it gives a very high force at the very end of a short stroke, which is right for coining.
+> **Remember:** hydraulic: slow, with constant force. Mechanical: fast, with the force near the end.
+
+Q. Sheet thickness is often given by a gauge number (SWG). Which sheet is the thickest?
+* 10 SWG
+- 16 SWG
+- 20 SWG
+- 26 SWG
+> **Rule:** the larger the gauge number, the thinner the sheet or wire. So the smallest number here is the thickest sheet.
+> **Values:** 10 SWG is about 3.25 mm, 16 SWG about 1.63 mm, 20 SWG about 0.91 mm and 26 SWG about 0.46 mm.
+> **Origin:** the number comes from wire drawing. It showed roughly how many times the wire had been drawn, and each draw makes it thinner.
+> **Others:** the order of thickness is the reverse of the order of the numbers.
+> **Remember:** because several gauge systems exist, drawings today give the thickness in millimetres.
+
+Q. Why is the edge of a sheet metal box folded over (hemmed)?
+* To stiffen the edge and remove the sharp rim
+- To join the box to its lid without any solder
+- To make the sheet thinner at the folded edge
+- To leave an opening for the rivets of a handle
+> **Hem:** the edge is bent back on itself by 180°. It is done as a single or a double hem.
+> **Effect:** the edge is two or three layers thick, so it is stiff, smooth and safe for the hands.
+> **Wired edge:** the rim is wrapped around a wire. This is even stronger, for example on buckets and funnels.
+> **Joining sheets:** this is done with a seam, such as the grooved seam. Two hooked edges are locked into each other and pressed flat with a groover.
+> **Hand tools:** the edges are bent on a stake with a mallet, and the sheet is cut before with snips.
+
+Q. Food cans are made of tinplate and not of galvanised sheet. What is the reason?
+* Zinc is attacked by acid food and forms harmful salts
+- Zinc melts at a lower temperature than the tin coating
+- Galvanised sheet cannot be cut or folded without cracks
+- Galvanised sheet is not a steel, so it is far too weak
+> **Two coated sheets:** tinplate is thin mild steel with a layer of tin. Galvanised iron (GI) sheet is mild steel with a layer of zinc.
+> **Tin:** it resists food acids, is not poisonous and is easy to solder. So it is right for cans and kitchen ware.
+> **Zinc:** it protects steel very well against rust, even at scratches, because it corrodes in place of the steel. But acids dissolve it. So GI sheet is used for roofs, buckets, tanks and ducts.
+> **Melting points:** tin melts at 232 °C and zinc at 420 °C, so zinc is the one with the higher value.
+> **Remember:** tin for food, zinc for weather.
+
+Q. Two sheets are hooked into each other at their folded edges. Which hand tool presses this grooved seam together and locks it?
+* Hand groover
+- Scratch awl
+- Straight snips
+- Wing compass
+> **Seam:** the edges of the two sheets are folded in opposite directions and hooked together. The groover has a groove in its face. It is set over the seam and struck with a hammer, so that one side is offset and the joint cannot slip open.
+> **Scratch awl:** a pointed steel tool for marking lines on the sheet.
+> **Straight snips:** hand shears for straight cuts and wide outside curves.
+> **Wing compass:** it marks circles and arcs and steps off equal distances.
+> **Remember:** the order of work is mark, cut, fold, hook, groove. Solder is added only when the seam must be watertight.

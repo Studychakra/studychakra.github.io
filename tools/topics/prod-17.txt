@@ -1,0 +1,442 @@
+## Non-traditional machining and powder metallurgy
+
+Q. For which of these jobs is a non-traditional machining process NOT a sensible choice?
+* Turning thousands of plain mild steel pins
+- Sinking a deep square hole in hardened steel
+- Drilling holes of 0.2 mm in a nickel alloy
+- Cutting a fine slot in a thin brittle ceramic
+> **Right answer:** mild steel is soft, and a round pin is a simple shape. An automatic lathe makes it in seconds and very cheaply, so a special process would only be slower and need more energy.
+> **When they are needed:** the work is very hard or brittle, the shape is complicated, the part is too thin to bear cutting forces, or the holes are tiny.
+> **What they have in common:** the tool need not be harder than the work, because the metal is removed by sparks, ions, heat, chemicals or small particles.
+> **Price:** slow removal, high energy per mm³ and expensive machines.
+> **Remember:** hard, thin, tiny or intricate: then think of a non-traditional process.
+
+Q. Which group contains only processes that remove metal by heat (melting and vaporising)?
+* EDM, LBM and EBM
+- ECM, EDM and USM
+- USM, AJM and WJM
+- ECM, ECG and CHM
+> **Thermal group:** electric discharge machining uses sparks, laser beam machining uses light, and electron beam machining uses fast electrons. Each of them melts and vaporises tiny spots. Plasma arc machining belongs here too.
+> **Mechanical group:** USM, AJM and WJM. Small particles or a jet of water hit the work and break off or wash away material.
+> **Electrochemical group:** ECM and ECG. Metal atoms go into solution as ions.
+> **Chemical group:** CHM. An acid or alkali etches the surface.
+> **Remember:** the thermal group leaves a heat-affected layer; the electrochemical and chemical groups do not.
+
+Q. In electrochemical grinding (ECG), what removes most of the metal?
+* Electrolytic action between the work and the wheel
+- Cutting by the sharp abrasive grains of the wheel
+- Melting by sparks between the work and the wheel
+- Chemical etching by a strong acid without current
+> **Set-up:** the wheel has a metal bond and is the cathode, the work is the anode. An electrolyte flows through the small gap that the projecting grains keep open.
+> **Shares:** about 90% or more of the metal is dissolved by the current. Only a few percent are removed by the grains, which wipe off the soft oxide film.
+> **Gains:** the wheel wears very slowly, there is little heat, no burr and no grinding cracks.
+> **Use:** sharpening of carbide tools, thin tubes, honeycomb parts and other delicate work.
+> **Condition:** the work must conduct electricity.
+
+Q. Which of these is NOT a task of the dielectric fluid in EDM?
+* To dissolve the workpiece by electrolysis
+- To insulate the gap until the spark breaks through
+- To cool the electrode and the workpiece
+- To flush the eroded particles out of the gap
+> **Right answer:** electrolysis needs a conducting solution and belongs to ECM. The fluid in EDM is an insulator, so no steady current flows through it.
+> **Insulating:** the voltage rises until the fluid breaks down at the narrowest place. So the energy is set free in a very short, concentrated spark.
+> **Cooling and flushing:** the fluid makes the melted drops solid and carries them away. Poor flushing leads to arcs and burnt spots.
+> **Fluids:** hydrocarbon oils such as kerosene for die sinking, deionised water for wire cutting.
+> **Remember:** EDM: dielectric (insulator). ECM: electrolyte (conductor).
+
+Q. Which properties should a good tool electrode for EDM have?
+* High melting point and high electrical conductivity
+- High hardness and low electrical conductivity
+- Low melting point and low thermal conductivity
+- High magnetism and high electrical resistance
+> **Melting point:** each spark also melts a little of the electrode. A high melting point (graphite, tungsten) keeps this wear small.
+> **Conductivity:** the current must reach the gap without heating the electrode, and good heat flow carries the heat of the sparks away.
+> **Common materials:** graphite, copper, brass, copper with tungsten.
+> **Hardness:** it does not matter, since the tool never touches the work. That is why soft copper can erode hardened steel.
+> **Wear ratio:** it compares the volume lost by the work with the volume lost by the tool. Brass wears quickly, copper–tungsten slowly.
+> **Remember:** the electrode should also be easy to machine, because it has the reverse shape of the cavity.
+
+Q. Why is the wire in wire-cut EDM always moving from one spool to another?
+* The sparks wear the wire, so fresh wire is always needed
+- The moving wire cuts the metal by rubbing like a saw
+- The moving wire pumps the kerosene out of the gap
+- The wire must be cooled by the air outside the tank
+> **Reason:** each spark takes away a little of the thin wire as well. If it stood still, it would become thin at one place and break, and the slot would become narrower.
+> **Wire:** mostly brass, often coated with zinc, about 0.1 to 0.3 mm in diameter. It is used once.
+> **No contact:** the wire never touches the work. A gap of a few hundredths of a millimetre stays between them.
+> **Fluid:** usually deionised water, which flushes the narrow slot well.
+> **Uses:** punches and dies, extrusion dies and fixtures from hardened steel, with a path that is controlled by CNC in two or more axes.
+
+Q. A through hole of 20.00 mm diameter is made by EDM with a spark gap of 0.05 mm on each side. Which electrode diameter is needed?
+* 19.90 mm
+- 19.95 mm
+- 20.05 mm
+- 20.10 mm
+> **Given:** hole diameter 20.00 mm, side gap g = 0.05 mm.
+> **Idea:** sparks jump over the gap, so the hole becomes larger than the electrode. This difference is called overcut.
+> **Formula:** electrode diameter = hole diameter − 2 g
+> **Step 1:** 2 × 0.05 = 0.10 mm.
+> **Step 2:** 20.00 − 0.10 = **19.90 mm**.
+> **Typical mistakes:** taking the gap only once gives 19.95 mm. Adding it gives an electrode that is larger than the hole.
+> **Remember:** a larger current or a longer pulse makes the gap larger, so roughing electrodes are made smaller than finishing electrodes.
+= near(20.00 - 2 * 0.05, 19.90, 0.001)
+
+Q. An EDM relaxation circuit has a capacitor of 10 µF that discharges at 100 V. What is the energy of one spark?
+* 0.05 J
+- 0.10 J
+- 0.50 J
+- 5.00 J
+> **Given:** C = 10 µF = 10 × 10⁻⁶ F, V = 100 V.
+> **Formula:** $E = \frac{1}{2} C V^{2}$
+> **Step 1:** V² = 100 × 100 = 10,000.
+> **Step 2:** C × V² = 10 × 10⁻⁶ × 10,000 = 0.1 J.
+> **Step 3:** E = 0.1 ÷ 2 = **0.05 J**.
+> **Typical mistake:** forgetting the ½ gives 0.10 J.
+> **Meaning:** more energy per spark removes more metal but leaves larger craters. So roughing works with large sparks, finishing with small ones at a high frequency.
+> **Remember:** energy grows with the square of the voltage. Modern machines use transistor pulse generators in place of this circuit.
+= near(0.5 * 10e-6 * 100 ** 2, 0.05)
+
+Q. A wire of 0.25 mm diameter cuts a 30 mm thick plate by EDM with a gap of 0.02 mm on each side. The wire advances 2 mm/min. What is the metal removal rate?
+* 17.4 mm³/min
+- 15.0 mm³/min
+- 16.2 mm³/min
+- 8.7 mm³/min
+> **Given:** wire diameter d = 0.25 mm, gap g = 0.02 mm, thickness h = 30 mm, feed v = 2 mm/min.
+> **Formulas:** width of the slot b = d + 2 g, and MRR = b × h × v.
+> **Step 1:** b = 0.25 + 2 × 0.02 = 0.29 mm.
+> **Step 2:** 0.29 × 30 = 8.7 mm².
+> **Step 3:** 8.7 × 2 = **17.4 mm³/min**.
+> **Typical mistakes:** taking only the wire diameter as the slot width gives 15.0 mm³/min. Counting the gap on one side gives 16.2 mm³/min.
+> **Remember:** the slot (kerf) is always wider than the wire. The CNC program moves the wire beside the contour by half the slot width.
+= near((0.25 + 2 * 0.02) * 30 * 2, 17.4)
+
+Q. Iron (atomic mass 55.85, valency 2) is dissolved by ECM with a current of 1,000 A. How much is removed in one minute? Take F = 96,500 C.
+* 17.4 g
+- 34.7 g
+- 8.7 g
+- 0.29 g
+> **Given:** A = 55.85 g, Z = 2, I = 1,000 A, t = 60 s, F = 96,500 C.
+> **Formula (Faraday):** $m = \frac{A I t}{Z F}$
+> **Step 1:** charge I × t = 1,000 × 60 = 60,000 C.
+> **Step 2:** 55.85 × 60,000 = 3,351,000.
+> **Step 3:** Z × F = 2 × 96,500 = 193,000.
+> **Step 4:** m = 3,351,000 ÷ 193,000 = **17.4 g**.
+> **Typical mistakes:** forgetting the valency gives 34.7 g. Forgetting the 60 seconds gives 0.29 g.
+> **Remember:** the removal depends on current, atomic mass and valency, but not on the hardness of the metal.
+= near(55.85 * 1000 * 60 / (2 * 96500), 17.36)
+
+Q. In ECM of iron the current density is 1 A/mm². Atomic mass 55.85 g, valency 2, density 0.00786 g/mm³, F = 96,500 C. At which speed can the tool be fed into the work?
+* 2.2 mm/min
+- 4.4 mm/min
+- 1.1 mm/min
+- 13 mm/min
+> **Given:** J = 1 A/mm², A = 55.85 g, Z = 2, ρ = 0.00786 g/mm³.
+> **Formula:** mass removed per mm² and second is A J ÷ (Z F). Dividing by the density gives the speed: $v = \frac{A J}{Z F \rho}$
+> **Step 1:** Z F ρ = 2 × 96,500 × 0.00786 = 1,517.
+> **Step 2:** v = 55.85 ÷ 1,517 = 0.0368 mm/s.
+> **Step 3:** in one minute: 0.0368 × 60 = **2.2 mm/min**.
+> **Typical mistake:** leaving out the valency gives 4.4 mm/min.
+> **Remember:** the tool is fed just as fast as the metal dissolves. So the gap stays constant, usually between 0.1 and 0.5 mm.
+= near(55.85 * 1 / (2 * 96500 * 0.00786) * 60, 2.2)
+
+Q. How are tool and workpiece connected in electrochemical machining, and what happens at the tool?
+* Tool is the cathode, and hydrogen gas forms on it
+- Tool is the anode, and it slowly dissolves
+- Tool is the cathode, and work metal is plated on it
+- Tool is the anode, and oxygen gas forms on it
+> **Work = anode (+):** its atoms give up electrons and go into the electrolyte as ions. So the work takes on the reverse shape of the tool.
+> **Tool = cathode (−):** water is split here, and hydrogen gas is set free. No metal leaves the tool, so it keeps its shape for thousands of parts.
+> **Why no plating:** the metal ions combine with hydroxyl ions to an insoluble sludge, which the fast flow of electrolyte washes away.
+> **Electrolyte:** mostly a solution of common salt or sodium nitrate, pumped at high speed.
+> **Remember:** ECM is electroplating in reverse. It uses low voltage (5 to 25 V) and very large current.
+
+Q. What is the task of the horn (concentrator) in an ultrasonic machine?
+* To increase the amplitude of the vibration at the tool
+- To change the electric current into a vibration
+- To increase the frequency of the vibration at the tool
+- To pump the abrasive slurry below the tool face
+> **Problem:** the transducer vibrates with an amplitude of only a few µm, which is too small for cutting.
+> **Horn:** it is a metal rod that becomes thinner towards the tool. The same energy passes through a smaller section, so the amplitude grows to about 0.01 to 0.1 mm.
+> **Frequency:** it stays the same, usually about 20 kHz. The horn must be in resonance with it.
+> **Transducer:** this part turns electric energy into vibration, by the magnetostrictive or the piezoelectric effect.
+> **Slurry:** boron carbide, silicon carbide or aluminium oxide in water, supplied by a separate pump.
+> **Remember:** horn: larger amplitude, same frequency.
+
+Q. Why is pure oxygen never used as the carrier gas in abrasive jet machining?
+* It may react violently with the chips or the abrasive
+- It is too heavy to reach a high speed in the nozzle
+- It makes the abrasive grains stick in the mixing tube
+- It would cool the workpiece below the freezing point
+> **Danger:** fine hot dust in pure oxygen can burn suddenly or explode. So clean dry air, nitrogen or carbon dioxide is used.
+> **Process:** grains of about 10 to 50 µm leave a nozzle of tungsten carbide or sapphire at 150 to 300 m/s. They chip off tiny pieces of brittle material.
+> **Abrasive:** aluminium oxide or silicon carbide for cutting, softer powders for cleaning. It is used once, because the grains become blunt and mixed with dust.
+> **Uses:** glass, ceramics, germanium, removal of films and burrs, frosting.
+> **Others:** the density of oxygen is close to that of air, so weight, sticking and cooling are not the reason.
+
+Q. Which of these materials is normally cut with a pure water jet without abrasive?
+* Foam rubber
+- Hardened steel
+- Granite
+- Titanium plate
+> **Pure water jet:** a jet of about 0.1 to 0.4 mm diameter at a pressure of 200 to 400 MPa cuts soft materials: foam, leather, paper, cloth, food and thin plastics.
+> **Gain:** no heat, no dust, hardly any force, and no tool that becomes blunt.
+> **Hard materials:** steel, titanium, stone, glass and composites need garnet grains in the jet (abrasive water jet). The grains do the cutting, the water only carries them.
+> **Speed:** the water leaves the nozzle at about two to three times the speed of sound in air.
+> **Remember:** soft: water alone. Hard: water with garnet.
+
+Q. Why is it difficult to cut polished copper with an ordinary infrared laser?
+* It reflects most of the light and conducts heat away quickly
+- It absorbs the light and melts over a very large area
+- It does not conduct electricity, so no circuit is closed
+- It is too hard for the pressure of the laser beam
+> **Reflection:** a clean copper surface throws back more than 90% of infrared light. So only a small part of the energy is used.
+> **Conductivity:** copper spreads the heat fast, and the spot does not reach the melting temperature easily. Aluminium, silver and gold behave in a similar way.
+> **No circuit:** a laser does not need a conducting work. It also cuts wood, plastic and ceramic.
+> **No force:** the beam presses on the work with almost no force, so hardness does not matter.
+> **Strong points of the laser:** no vacuum, no tool wear, very small holes and a narrow heat-affected zone.
+
+Q. Why does electron beam machining need a vacuum chamber?
+* Air molecules would scatter and slow down the electrons
+- Air would make the workpiece lose its magnetism
+- The electrons would burn the nitrogen of the air to ash
+- The workpiece must float freely below the beam
+> **Reason:** electrons are very light. When they hit gas molecules, they lose energy and direction, so the beam cannot be focused on a small spot. The hot cathode would also oxidise in air.
+> **How metal is removed:** electrons accelerated by about 100 kV or more give up their energy on a spot of some hundredths of a millimetre. The metal melts and vaporises.
+> **Result:** the chamber limits the size of the work, and pumping takes time.
+> **Uses:** thousands of very fine holes in a second or so each, filters, nozzles, thin sheet.
+> **Compare:** a laser beam is light, so it passes through air and needs no vacuum.
+
+Q. Thick plates of stainless steel and aluminium must be cut quickly, and an oxy-acetylene cutter does not work on them. Which process is suitable?
+* Plasma arc cutting
+- Ultrasonic machining
+- Electron beam machining
+- Chemical milling
+> **Why the gas cutter fails:** it needs an oxide that melts before the metal and flows away. Stainless steel and aluminium form oxides with a very high melting point, which protect the metal.
+> **Plasma:** an arc is squeezed through a narrow nozzle, and the gas becomes ionised at more than 10,000 °C. It melts every metal, and the fast jet blows the melt away.
+> **Strong point:** the highest metal removal rate among the usual non-traditional processes.
+> **Weak points:** rough and slightly tapered edges, a heat-affected zone, glare and noise.
+> **Others:** ultrasonic, electron beam and chemical methods remove only small volumes and are far too slow for thick plates.
+
+Q. What is the purpose of the maskant in chemical milling?
+* To protect the places where no metal should be removed
+- To speed up the attack of the etchant on the metal
+- To carry the electric current to the metal surface
+- To harden the metal surface before it is etched
+> **Process:** the part is cleaned, covered with a maskant (rubber or plastic film), and the film is cut and peeled off where metal should go. Then the part is dipped in an etchant.
+> **Etchants:** for example sodium hydroxide for aluminium and ferric chloride for copper and steel.
+> **Undercut:** the etchant also attacks sideways below the edge of the mask. So the opening in the mask must be smaller than the pocket that is wanted.
+> **Uses:** making large aircraft panels lighter, and thin parts such as shims and printed circuits without burrs.
+> **Remember:** no current flows; the removal is purely chemical.
+
+Q. Which of these processes has the highest metal removal rate?
+* Plasma arc machining
+- Electric discharge machining
+- Ultrasonic machining
+- Laser beam machining
+> **Usual order:** plasma arc, then electrochemical, then electric discharge, then ultrasonic, and last the laser and electron beam.
+> **Reason:** in plasma cutting a powerful arc melts the whole slot and a strong gas jet blows the metal away. The other processes work in tiny steps: single sparks, single grains or a very small spot.
+> **Price of the speed:** the edges are rough, and there is a heat-affected zone. So plasma is used for cutting plates, not for accurate parts.
+> **Energy:** ECM has a good removal rate but needs the largest energy for each cubic centimetre among the common ones, because of its huge current.
+> **Remember:** even plasma is often slower than heavy turning or milling of ordinary steel.
+
+Q. By which process can a square hole be sunk in a plate of ordinary glass?
+* Ultrasonic machining
+- Electric discharge machining
+- Electrochemical machining
+- Electrochemical grinding
+> **Glass:** it is hard, brittle and does not conduct electricity.
+> **Ultrasonic machining:** grains in the slurry are hammered against the glass by the vibrating tool and chip off tiny pieces. The hole takes the shape of the tool, so square or other forms are possible.
+> **Others:** electric discharge machining, ECM and ECG all need a current through the workpiece. With an insulator no spark and no electrolysis can take place.
+> **Other processes for glass:** abrasive jet and abrasive water jet.
+> **Remember:** first ask whether the work conducts. Electric processes need it, mechanical jets, vibration and laser do not.
+
+Q. What is the "white layer" that EDM leaves on the surface of hardened steel?
+* Molten metal that solidified again on the surface
+- Chalk from the dielectric fluid dried on the surface
+- Copper of the electrode rolled flat on the surface
+- Oxide that formed during the grinding before EDM
+> **How it forms:** not all the metal melted by a spark is washed away. The rest is cooled very quickly by the fluid and freezes on the surface as a recast layer.
+> **Properties:** it is very hard and brittle and often contains fine cracks and tensile stress. So the fatigue strength of the part falls.
+> **Remedy:** finish with small pulse energy, so that the layer is only a few µm thick, or remove it by polishing, lapping or ECM.
+> **Name:** it stays white when a section is etched and viewed under the microscope.
+> **Compare:** ECM does not heat the metal, so its surface has no such layer and no residual stress.
+
+Q. Which setting gives the smoother surface in electric discharge machining?
+* Low current with a high spark frequency
+- High current with a low spark frequency
+- High current with a long time for each pulse
+- Large capacitor with a low spark frequency
+> **Idea:** each spark leaves a small crater. The surface is the sum of thousands of craters, so small craters mean a smooth surface.
+> **Energy per spark:** it is voltage × current × time of the pulse. Low current and short pulses make the crater small and flat.
+> **High frequency:** many small sparks in each second keep the removal rate from falling too much.
+> **Roughing:** uses large current and long pulses, and then finishing passes follow.
+> **Others:** high current, long pulses and a large capacitor all raise the energy of one spark and so the roughness.
+> **Remember:** removal rate and smoothness pull in opposite directions.
+
+Q. Water-atomised iron powder has irregular grains, gas-atomised powder has round ones. What is the advantage of the irregular grains in pressing?
+* They lock into each other and give a higher green strength
+- They flow faster into the die than round grains do
+- They need no sintering after they have been pressed
+- They contain no oxide, as water keeps the air away
+> **Atomisation:** a stream of molten metal is broken into drops by jets of gas or water. Water cools the drops so fast that they freeze before they can become round.
+> **Irregular grains:** they hook into each other under pressure. So the pressed part can be handled safely before sintering.
+> **Round grains:** they flow better and fill the die evenly, but hold together badly in a cold pressed part. They are preferred for hot isostatic pressing and metal injection moulding.
+> **Oxide:** water-atomised powder contains more oxide, so it is often annealed in hydrogen.
+> **Remember:** gas: round and clean. Water: irregular and cheap.
+
+Q. How is tungsten powder usually produced?
+* By reducing its oxide with hydrogen
+- By spraying liquid tungsten in water
+- By crushing cast tungsten ingots
+- By depositing it from a salt bath of copper
+> **Reason:** tungsten melts at about 3,400 °C, so melting and atomising it is not practical.
+> **Reduction:** tungsten oxide powder is heated in a stream of hydrogen. The hydrogen takes the oxygen away as steam, and pure metal powder stays behind, well below the melting point.
+> **Products:** lamp filaments, electrodes for TIG welding, heavy counterweights, and after reaction with carbon the carbide for cutting tools.
+> **Other methods for other metals:** atomisation for steel, aluminium and bronze, electrolysis for very pure copper and iron, and crushing for brittle metals.
+> **Remember:** iron sponge powder is also made by reduction of the oxide, mostly with carbon or hydrogen.
+
+Q. Why is a little zinc stearate mixed with metal powder before compacting?
+* To reduce the friction at the die wall and between the grains
+- To join the grains by melting at the sintering temperature
+- To raise the hardness of the part by forming zinc carbide
+- To make the finished part fully resistant to rust
+> **Lubricant:** zinc stearate, stearic acid or wax, about 0.5 to 1%, lowers the friction. So the pressure reaches deeper into the powder and the density is more even.
+> **Further gains:** the part is pushed out of the die more easily, and the die wears less.
+> **After pressing:** the lubricant burns off in the first zone of the furnace, before the real sintering begins. So it does not stay in the part.
+> **Too much:** it takes up space, lowers the green strength and leaves pores.
+> **Remember:** blending mixes different powders, sizes and the lubricant evenly. Mixing that is too violent breaks or hardens the grains.
+
+Q. Copper melts at 1,083 °C. A copper part is sintered at 80% of its absolute melting temperature. What is the sintering temperature?
+* 812 °C
+- 866 °C
+- 1,085 °C
+- 593 °C
+> **Given:** melting point 1,083 °C, factor 0.8 on the **absolute** temperature.
+> **Step 1:** change into kelvin: 1,083 + 273 = 1,356 K.
+> **Step 2:** 0.8 × 1,356 = 1,085 K.
+> **Step 3:** back to Celsius: 1,085 − 273 = **812 °C**.
+> **Typical mistakes:** multiplying the Celsius value gives 866 °C. Stopping at step 2 and writing °C gives 1,085 °C, where copper would already be liquid.
+> **Rule:** sintering is done at about 0.7 to 0.9 of the absolute melting temperature.
+> **Remember:** the main metal stays solid. The grains grow together by diffusion.
+= near(0.8 * (1083 + 273) - 273, 812)
+
+Q. What joins the powder grains during solid-state sintering?
+* Diffusion of atoms, which builds necks between the grains
+- Complete melting of the powder, which then solidifies
+- The dried lubricant, which acts as glue between the grains
+- The pressure of the punch, which is kept during heating
+> **Process:** the pressed part is heated below the melting point of the main metal. Atoms move to the points of contact, and small bridges (necks) form and grow.
+> **Driving force:** the large surface of fine powder holds much energy. It falls when the grains grow together.
+> **Result:** strength and ductility rise strongly, the pores become round and smaller, and the part shrinks a little.
+> **Atmosphere:** hydrogen, nitrogen mixtures, cracked ammonia or vacuum prevent oxidation.
+> **Others:** the lubricant has already burnt away, and in ordinary sintering no pressure acts. Pressure with heat is a special process, hot pressing.
+
+Q. Cemented carbide is sintered at a temperature where the cobalt becomes liquid. What is the effect?
+* The liquid wets the carbide grains and fills the pores
+- The liquid runs out and leaves pure tungsten carbide
+- The carbide grains melt and are cast into a solid block
+- The liquid keeps the grains apart and raises the porosity
+> **Liquid-phase sintering:** at about 1,350 to 1,500 °C cobalt, with some dissolved carbide, forms a melt. Capillary force pulls it between the solid grains and draws them close together.
+> **Result:** the part shrinks strongly and reaches almost full density. After cooling the cobalt is a tough binder for the hard grains.
+> **Carbide:** tungsten carbide itself melts at about 2,800 °C, so it stays solid.
+> **After sintering:** the part is so hard that only grinding with diamond or EDM can shape it. So shapes are pressed close to the final size.
+> **Remember:** no other method could make this material at such low cost.
+
+Q. What is the difference between infiltration and impregnation of sintered parts?
+* Infiltration fills the pores with a metal, impregnation with oil
+- Infiltration fills the pores with oil, impregnation with a metal
+- Infiltration is done before pressing, impregnation after pressing
+- Infiltration closes the pores by rolling, impregnation by forging
+> **Infiltration:** a metal with a lower melting point, for example copper in an iron part, melts on the hot part and is sucked into the pores by capillary force. Strength, toughness and density rise, and the part becomes tight.
+> **Impregnation:** the part is dipped in warm oil, often in vacuum, so that the pores fill with oil. Resin is also used to seal pores.
+> **Condition for both:** the pores must be connected to each other and open to the surface.
+> **Use:** infiltration for gears and valve parts, impregnation for self-lubricating bearings.
+> **Remember:** infiltration for strength, impregnation for lubrication.
+
+Q. How does a self-lubricating bearing made by powder metallurgy supply oil to the shaft?
+* Oil stored in its pores comes out when the bearing gets warm
+- Oil is pumped from outside through a drilled groove
+- Its zinc content turns into oil under high pressure
+- Its dense surface holds one thick film for its whole life
+> **Structure:** the bush is made from bronze powder (about 90% copper, 10% tin) or iron powder. Pores take up about 20 to 30% of its volume and are filled with oil.
+> **Running:** the shaft draws oil out by its rotation, and the heat makes the oil expand and come to the surface.
+> **Standing still:** when the bearing cools, capillary force draws the oil back into the pores.
+> **Uses:** fans, small motors, sewing machines, starters and places that cannot be reached for oiling.
+> **Limits:** moderate loads and speeds, because pores lower the strength.
+> **Remember:** here the porosity is wanted, not a fault.
+
+Q. What is meant by green strength in powder metallurgy?
+* The strength of the pressed part before it is sintered
+- The strength of the loose powder before it is pressed
+- The strength of the sintered part after infiltration
+- The strength of the die that forms the powder
+> **Green:** the word means fresh, not yet fired. The part has been pressed but not yet heated.
+> **Why it counts:** the part must survive being pushed out of the die and carried to the furnace. It holds together only by interlocking and by cold welding at the points of contact.
+> **How to raise it:** higher pressure, irregular grains, soft clean metal and not too much lubricant.
+> **Loose powder:** has no strength that could be used. Its important values are the flow rate and the apparent density.
+> **After sintering:** the strength is many times larger than the green strength.
+
+Q. A sintered iron part has a mass of 63 g and a volume of 10 cm³. The density of solid iron is 7.87 g/cm³. What is its porosity?
+* 20%
+- 80%
+- 25%
+- 12.5%
+> **Given:** m = 63 g, V = 10 cm³, density of solid iron 7.87 g/cm³.
+> **Formula:** $\text{porosity} = 1 - \frac{\rho_{part}}{\rho_{solid}}$
+> **Step 1:** density of the part = 63 ÷ 10 = 6.3 g/cm³.
+> **Step 2:** relative density = 6.3 ÷ 7.87 = 0.80.
+> **Step 3:** porosity = 1 − 0.80 = **20%**.
+> **Typical mistake:** giving the relative density of 80% as the porosity. The two always add up to 100%.
+> **Remember:** parts for bearings have about 20 to 30% porosity. Machine parts that carry loads should have less than about 10%.
+= near(100 * (1 - 63 / 10 / 7.87), 20)
+
+Q. Iron powder of apparent density 2.5 g/cm³ is pressed to a part of 20 mm height and 6.0 g/cm³ density. How high must the die be filled?
+* 48 mm
+- 30 mm
+- 50 mm
+- 8.3 mm
+> **Given:** apparent density of the powder 2.5 g/cm³, density after pressing 6.0 g/cm³, height 20 mm.
+> **Idea:** the mass and the area of the die stay the same, so height × density is constant.
+> **Formula:** $h_{fill} = h \frac{\rho_{pressed}}{\rho_{powder}}$
+> **Step 1:** compression ratio = 6.0 ÷ 2.5 = 2.4.
+> **Step 2:** filling height = 20 × 2.4 = **48 mm**.
+> **Typical mistake:** turning the ratio upside down gives 8.3 mm, which is lower than the finished part.
+> **Remember:** the usual compression ratio is between 2 and 3. So tall parts need very deep dies, and this limits the length.
+= near(20 * 6.0 / 2.5, 48)
+
+Q. A tall powder part is pressed from the top only. Where is its density the lowest?
+* At the bottom, far away from the moving punch
+- At the top, directly below the moving punch
+- On the axis, at half the height of the part
+- Nowhere, as powder passes pressure on equally
+> **Reason:** powder is not a liquid. Friction at the wall of the die takes up a part of the force, so the pressure becomes smaller with the distance from the punch.
+> **Effect:** the lower end stays more porous, is weaker and shrinks more in sintering, so the part can lose its shape.
+> **Remedies:** press from both ends (double action), use a lubricant, and keep the ratio of height to diameter below about 2 to 3.
+> **Best evenness:** isostatic pressing, where a fluid presses on a flexible mould from all sides.
+> **Remember:** with pressing from both ends, the weakest place is in the middle of the height.
+
+Q. A cube is pressed to 80% of full density and reaches 95% after sintering. By how much does each edge shrink?
+* 5.6%
+- 15%
+- 5.0%
+- 7.9%
+> **Given:** relative density before sintering 0.80, after sintering 0.95. The mass does not change.
+> **Formula:** volume × density is constant, so $\frac{L_2}{L_1} = (\frac{0.80}{0.95})^{1/3}$
+> **Step 1:** 0.80 ÷ 0.95 = 0.842. So the volume shrinks by 15.8%.
+> **Step 2:** the cube root of 0.842 is 0.944.
+> **Step 3:** shrinkage of each edge = 1 − 0.944 = 0.056 = **5.6%**.
+> **Typical mistake:** taking the difference of the densities, 15%, as the shrinkage of the length. Dividing it by 3 gives 5.0%, which is only a rough estimate.
+> **Remember:** the die is made larger by this shrinkage, like a pattern in casting.
+= near(100 * (1 - (0.80 / 0.95) ** (1 / 3)), 5.56)
+
+Q. Which feature cannot be formed directly when a powder part is pressed in a rigid die?
+* A hole at right angles to the pressing direction
+- A through hole parallel to the pressing direction
+- A splined bore parallel to the pressing direction
+- A flat shoulder square to the pressing direction
+> **Rule:** the part must be pushed straight out of the die. So every shape must be free in the direction of the punches.
+> **Cross holes, undercuts and threads:** they would lock the part in the die, so they are machined after sintering.
+> **Holes along the axis:** a core rod stands in the die, round or splined, and the powder is pressed around it. So gears with splined bores are typical products.
+> **Shoulders:** are formed by stepped punches.
+> **Other limits:** expensive dies, so large numbers are needed, limited size because of the press, and lower toughness because of pores.
+> **Gains:** almost no scrap and high accuracy without machining.

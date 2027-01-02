@@ -1,0 +1,438 @@
+## Break-even analysis, cost and depreciation
+
+Q. A factory raises its output, but stays within its capacity. What happens to the cost of one unit?
+* Fixed cost per unit falls, variable cost per unit stays the same
+- Fixed cost per unit stays the same, variable cost per unit falls
+- Fixed cost per unit rises, variable cost per unit stays the same
+- Fixed cost per unit stays the same, variable cost per unit rises
+> **Fixed cost:** rent, insurance and salaries of the managers are the same in total for any output. Shared among more units, they give less for each one.
+> **Variable cost:** material and direct labour grow in total with the output, but each unit needs the same amount.
+> **Example:** rent ₹20,000: for 1,000 units it is ₹20 each, for 4,000 units only ₹5 each. Material of ₹30 per unit stays ₹30.
+> **Consequence:** this is why full use of the capacity makes a product cheaper.
+> **Limit:** beyond the capacity new machines are needed, and the fixed cost jumps up.
+
+Q. An electricity bill has a fixed monthly charge and a charge for each unit of energy used. Which kind of cost is this?
+* Semi-variable cost
+- Fixed cost
+- Variable cost
+- Sunk cost
+> **Semi-variable:** it has a fixed part, which is paid even if nothing is made, and a part that grows with the output. Electricity, telephone and maintenance are typical.
+> **For a break-even study:** the cost must be split. The fixed part goes to the fixed costs, the other part to the variable costs.
+> **Fixed cost:** does not change with the output, for example rent.
+> **Variable cost:** changes in proportion to the output, for example raw material.
+> **Sunk cost:** money that has been spent already and cannot be recovered. It should not influence a decision about the future.
+
+Q. What is the contribution of one unit?
+* The selling price minus the variable cost of the unit
+- The selling price minus the total cost of the unit
+- The variable cost plus the share of the fixed cost
+- The profit that remains after all costs are paid
+> **Rule:** contribution = selling price − variable cost = fixed cost + profit.
+> **Name:** each unit sold contributes this amount, first to pay the fixed cost and after that to the profit.
+> **At the break-even point:** the sum of all contributions is equal to the fixed cost, so the profit is zero.
+> **Price minus total cost** is the profit per unit.
+> **Use:** in a slack time an order can be worth taking even below the total cost, as long as the price is above the variable cost. It still gives a contribution to the fixed cost.
+
+Q. The fixed cost is ₹24,000 a month. The selling price is ₹50 and the variable cost is ₹30 per unit. At which monthly sales in rupees does the firm break even?
+* ₹60,000
+- ₹36,000
+- ₹40,000
+- ₹24,000
+> **Formula:** break-even sales = fixed cost ÷ P/V ratio.
+> **Step 1:** contribution = 50 − 30 = ₹20 per unit.
+> **Step 2:** P/V ratio = 20 ÷ 50 = 0.4 = 40%.
+> **Step 3:** sales = 24,000 ÷ 0.4 = **₹60,000**.
+> **Check with units:** 24,000 ÷ 20 = 1,200 units, and 1,200 × 50 = ₹60,000.
+> **Typical mistake:** 1,200 units × ₹30 = ₹36,000 is the variable cost at this point. The sales must cover this and the fixed cost: 36,000 + 24,000 = 60,000.
+= near(24000 / ((50 - 30) / 50), 60000, 0.0001)
+
+Q. A firm sells 8,000 units a month. Its break-even point is 5,000 units. What is its margin of safety in per cent of the sales?
+* 37.5%
+- 62.5%
+- 60.0%
+- 30.0%
+> **Formula:** margin of safety = (real sales − break-even sales) ÷ real sales.
+> **Step 1:** 8,000 − 5,000 = 3,000 units.
+> **Step 2:** 3,000 ÷ 8,000 = 0.375 = **37.5%**.
+> **Meaning:** the sales can fall by 37.5% before the firm makes a loss.
+> **Typical mistakes:** 3,000 ÷ 5,000 = 60% uses the wrong base. 62.5% is the break-even point as a share of the sales.
+> **How to raise it:** lower fixed or variable costs, a higher price, or more sales.
+= (8000 - 5000) / 8000 * 100 == 37.5
+
+Q. The profit of a firm is ₹20,000 and its P/V ratio is 25%. What is its margin of safety in rupees of sales?
+* ₹80,000
+- ₹5,000
+- ₹25,000
+- ₹60,000
+> **Formula:** margin of safety = profit ÷ P/V ratio.
+> **Why:** the fixed cost is already paid at the break-even point. From there on the whole contribution of each rupee of sales is profit. So profit = margin of safety × P/V ratio.
+> **Step 1:** 25% = 0.25.
+> **Step 2:** 20,000 ÷ 0.25 = **₹80,000**.
+> **Check:** 25% of ₹80,000 is ₹20,000.
+> **Typical mistake:** multiplying by 0.25 gives ₹5,000. The margin of safety must be larger than the profit, since only a part of the sales is contribution.
+= 20000 / 0.25 == 80000
+
+Q. In a break-even chart, what does a large angle of incidence show?
+* The profit grows quickly once the break-even point is passed
+- The profit grows slowly once the break-even point is passed
+- The break-even point is reached only at a very large output
+- The fixed cost is much larger than the total variable cost
+> **Angle of incidence:** the angle between the sales line and the total cost line at the point where they cross.
+> **Large angle:** the two lines move apart quickly to the right of this point, so each further unit brings much profit.
+> **What it depends on:** the slopes of the two lines, that is price and variable cost per unit. The fixed cost only shifts the cost line up or down.
+> **Left of the point:** a large angle also means that the loss grows quickly when the sales fall.
+> **Best case for a firm:** a large angle together with a large margin of safety.
+
+Q. In one year the sales were ₹2,00,000 and the profit was ₹20,000. In the next year the sales were ₹2,50,000 and the profit was ₹35,000. Prices and costs did not change. What is the P/V ratio?
+* 30%
+- 14%
+- 10%
+- 25%
+> **Formula:** P/V ratio = change of profit ÷ change of sales. This holds because the fixed cost is the same in both years.
+> **Step 1:** change of profit = 35,000 − 20,000 = ₹15,000.
+> **Step 2:** change of sales = 2,50,000 − 2,00,000 = ₹50,000.
+> **Step 3:** 15,000 ÷ 50,000 = 0.30 = **30%**.
+> **Further result:** contribution in the first year = 30% of 2,00,000 = ₹60,000, so the fixed cost = 60,000 − 20,000 = ₹40,000.
+> **Typical mistake:** profit ÷ sales (10% or 14%) is the profit margin. It changes with the output, the P/V ratio does not.
+= near((35000 - 20000) / (250000 - 200000) * 100, 30)
+
+Q. A firm can make a part with a yearly fixed cost of ₹30,000 and ₹12 per piece, or buy it for ₹18 per piece. From which yearly quantity on is making cheaper than buying?
+* More than 5,000 pieces
+- More than 2,500 pieces
+- More than 1,667 pieces
+- More than 1,000 pieces
+> **Step 1, cost of making:** 30,000 + 12 Q.
+> **Step 2, cost of buying:** 18 Q.
+> **Step 3, equal costs:** 30,000 = (18 − 12) Q, so Q = 30,000 ÷ 6 = **5,000 pieces**.
+> **Decision:** below 5,000 pieces buy, above 5,000 pieces make, because then the fixed cost is shared among many pieces.
+> **Typical mistakes:** 30,000 ÷ 12 = 2,500 or 30,000 ÷ 18 = 1,667 look at only one of the two prices.
+> **Other points of a make or buy decision:** quality, secrecy, sure delivery and free capacity.
+= 30000 / (18 - 12) == 5000
+
+Q. For a lathe the set-up of a job costs ₹400 and each piece ₹20. For a turret lathe the set-up costs ₹1,600 and each piece ₹8. For which lot size are the two machines equally cheap?
+* 100 pieces
+- 133 pieces
+- 43 pieces
+- 60 pieces
+> **Step 1, costs:** lathe: 400 + 20 Q. Turret lathe: 1,600 + 8 Q.
+> **Step 2, equal:** 400 + 20 Q = 1,600 + 8 Q.
+> **Step 3:** 12 Q = 1,200, so Q = **100 pieces**.
+> **Check:** both cost ₹2,400 for 100 pieces.
+> **Decision:** for smaller lots the lathe with the low set-up cost is cheaper, for larger lots the turret lathe with the low cost per piece.
+> **General rule:** Q = difference of the fixed costs ÷ difference of the variable costs.
+= (1600 - 400) / (20 - 8) == 100
+
+Q. The fixed cost is ₹30,000, the variable cost is ₹15 and the selling price is ₹25 per unit. The price is lowered to ₹20. How does the break-even quantity change?
+* It rises from 3,000 to 6,000 units
+- It rises from 3,000 to 3,750 units
+- It rises from 1,200 to 1,500 units
+- It falls from 6,000 to 3,000 units
+> **Formula:** break-even quantity = fixed cost ÷ (price − variable cost).
+> **Step 1, before:** 30,000 ÷ (25 − 15) = 3,000 units.
+> **Step 2, after:** 30,000 ÷ (20 − 15) = **6,000 units**.
+> **Meaning:** a price cut of 20% halves the contribution from ₹10 to ₹5. So twice as many units must be sold just to avoid a loss.
+> **Typical mistake:** dividing the fixed cost by the price alone gives 1,200 and 1,500 units.
+> **Remember:** the break-even point reacts to the contribution, not to the price itself.
+= 30000 / (25 - 15) == 3000 and 30000 / (20 - 15) == 6000
+
+Q. Which of these is NOT an assumption of the simple break-even chart with straight lines?
+* The selling price falls when more units are sold
+- The fixed cost stays the same for every output
+- The variable cost per unit stays always the same
+- All the units that are made are also really sold
+> **Assumptions of the straight lines:** constant fixed cost, constant variable cost per unit, constant price per unit, everything made is sold, and one product or a fixed mix of products.
+> **Why a falling price does not fit:** the sales line would bend and not be straight. Then there can even be two break-even points, with the best output between them.
+> **In real life:** discounts for large orders, overtime pay and new machines break these assumptions. So the chart is a good guide only near the usual output.
+> **Use in spite of this:** it shows at a glance the profit or loss for each output.
+
+Q. Which costs together make up the prime cost of a product?
+* Direct material, direct labour and direct expenses
+- Direct material, direct labour and factory overhead
+- Factory cost, office overhead and selling overhead
+- Indirect material, indirect labour and factory rent
+> **Prime cost:** all costs that can be traced straight to the product: its material, the wages of the men who work on it, and special expenses such as a die or a pattern made only for it.
+> **Next steps of the ladder:** prime cost + factory overhead = factory cost. Factory cost + office overhead = office cost (cost of production). Office cost + selling and distribution overhead = total cost. Total cost + profit = selling price.
+> **Indirect costs:** oil, cotton waste, wages of the foreman, rent. They cannot be traced to one product, so they are overhead.
+
+Q. For one product the direct material costs ₹50, direct labour ₹30, direct expenses ₹5, factory overhead ₹25, office overhead ₹15 and selling overhead ₹10. What is the factory cost?
+* ₹110
+- ₹85
+- ₹125
+- ₹135
+> **Step 1, prime cost:** 50 + 30 + 5 = ₹85.
+> **Step 2, factory cost:** prime cost + factory overhead = 85 + 25 = **₹110**.
+> **Step 3, office cost:** 110 + 15 = ₹125.
+> **Step 4, total cost:** 125 + 10 = ₹135.
+> **Other names:** factory cost is also called works cost. Office cost is also called cost of production.
+> **Remember the order:** prime, factory, office, total, selling price. Each step adds one more group of cost.
+= 50 + 30 + 5 + 25 == 110
+
+Q. The total cost of a product is ₹160. The firm wants a profit of 20% of the selling price. What is the selling price?
+* ₹200
+- ₹192
+- ₹180
+- ₹208
+> **Read carefully:** the profit is a share of the selling price, not of the cost.
+> **Step 1:** if the price is 100%, the profit is 20% and the cost is 80%.
+> **Step 2:** 0.80 × price = 160.
+> **Step 3:** price = 160 ÷ 0.80 = **₹200**.
+> **Check:** the profit is 200 − 160 = ₹40, and 40 ÷ 200 = 20%.
+> **Typical mistake:** 160 × 1.20 = ₹192 is the price for a profit of 20% of the **cost**.
+> **Conversion:** 20% of the price is the same as 25% of the cost.
+= near(160 / (1 - 0.20), 200, 0.0001)
+
+Q. Which of these is an indirect cost of a machine shop?
+* The salary of the foreman who looks after several machines
+- The steel bars from which the shafts of an order are turned
+- The wages of the turner who machines the shafts of an order
+- The casting that is bought for the body of one lathe model
+> **Direct cost:** it can be traced to one product or order. The steel bars and the casting are direct material, the wages of the turner are direct labour.
+> **Indirect cost (overhead):** it is spent for the whole shop. The foreman watches many jobs, so no single job can be charged exactly.
+> **More examples of overhead:** cutting oil, cotton waste, lighting, rent, depreciation, wages of sweepers and storekeepers.
+> **How it reaches the product:** it is shared with a key, for example for each machine hour or as a percentage of direct wages.
+
+Q. The factory overhead of a machine shop is ₹60,000 a month for 12,000 machine hours. A job needs 40 machine hours. How much overhead is charged to it by the machine hour rate?
+* ₹200
+- ₹500
+- ₹300
+- ₹1,500
+> **Step 1, rate:** overhead ÷ machine hours = 60,000 ÷ 12,000 = ₹5 per machine hour.
+> **Step 2, job:** 40 × 5 = **₹200**.
+> **When this method fits:** in shops where the machines do most of the work, because power, depreciation and repairs depend on the running time.
+> **Other keys:** percentage of direct labour cost, labour hour rate, percentage of direct material, percentage of prime cost, rate per unit.
+> **Typical mistake:** sharing the overhead equally among the jobs. Then a short job pays for the long ones, and its price becomes too high.
+= 60000 / 12000 * 40 == 200
+
+Q. A machine costs ₹50,000. Its salvage value after 9 years is ₹5,000. What is its book value after 4 years by the straight-line method?
+* ₹30,000
+- ₹20,000
+- ₹25,000
+- ₹27,778
+> **Step 1, yearly depreciation:** (50,000 − 5,000) ÷ 9 = 45,000 ÷ 9 = ₹5,000.
+> **Step 2, after 4 years:** 4 × 5,000 = ₹20,000 have been written off.
+> **Step 3, book value:** 50,000 − 20,000 = **₹30,000**.
+> **Typical mistakes:** ₹20,000 is the amount written off. Taking the 20,000 from 45,000 in place of the full price gives 25,000. Forgetting the salvage value gives 27,778.
+> **Remember:** in this method the charge is the same each year, and the book value falls along a straight line to the salvage value.
+= 50000 - 4 * (50000 - 5000) / 9 == 30000
+
+Q. A machine costs ₹40,000. Depreciation is 20% a year by the declining balance method. What is its book value after 3 years?
+* ₹20,480
+- ₹16,000
+- ₹25,600
+- ₹24,000
+> **Rule:** the percentage is taken each year from the book value at the beginning of that year, not from the first cost.
+> **Formula:** book value = C (1 − r)ⁿ.
+> **Step 1:** 1 − 0.20 = 0.80.
+> **Step 2:** 0.80³ = 0.512.
+> **Step 3:** 40,000 × 0.512 = **₹20,480**.
+> **Year by year:** 32,000, then 25,600, then 20,480.
+> **Typical mistake:** taking 20% of ₹40,000 three times gives 40,000 − 24,000 = ₹16,000. This is the straight-line idea.
+> **Remember:** the charge is highest in the first year and becomes smaller each year.
+= near(40000 * (1 - 0.20) ** 3, 20480, 0.0001)
+
+Q. A machine costs ₹33,000 and has a salvage value of ₹3,000 after 5 years. What is the depreciation in the second year by the sum of years' digits method?
+* ₹8,000
+- ₹10,000
+- ₹6,000
+- ₹8,800
+> **Step 1, sum of the digits:** 1 + 2 + 3 + 4 + 5 = 15.
+> **Step 2, amount to write off:** 33,000 − 3,000 = ₹30,000.
+> **Step 3, share of the second year:** the years left at its beginning are 4, so the share is 4 ÷ 15.
+> **Step 4:** 30,000 × 4 ÷ 15 = **₹8,000**.
+> **All years:** 10,000, 8,000, 6,000, 4,000 and 2,000, in all ₹30,000.
+> **Typical mistakes:** forgetting the salvage value gives ₹8,800. Straight line gives ₹6,000.
+> **Remember:** the charge falls each year by the same amount.
+= (33000 - 3000) * 4 / (1 + 2 + 3 + 4 + 5) == 8000
+
+Q. A press costs ₹88,000 and will be sold for ₹8,000 after 40,000 working hours. It runs for 3,000 hours this year. What is the depreciation of this year by the units of production (working hours) method?
+* ₹6,000
+- ₹6,600
+- ₹8,000
+- ₹7,200
+> **Rule:** the loss of value is charged by the use of the machine and not by the calendar.
+> **Step 1:** amount to write off = 88,000 − 8,000 = ₹80,000.
+> **Step 2:** rate = 80,000 ÷ 40,000 = ₹2 per hour.
+> **Step 3:** this year = 3,000 × 2 = **₹6,000**.
+> **Typical mistake:** leaving out the salvage value gives ₹2.20 per hour and ₹6,600.
+> **Where it fits:** machines whose wear depends on the running time, for example presses, vehicles (per km) and mining machines. In a year without work there is no charge.
+= near((88000 - 8000) / 40000 * 3000, 6000, 0.0001)
+
+Q. ₹33,100 must be collected in 3 years to replace a machine. Equal amounts are put into a fund at the end of each year at 10% compound interest (sinking fund method). What is the yearly amount?
+* ₹10,000
+- ₹11,033
+- ₹13,310
+- ₹8,275
+> **Formula:** $A = \frac{F i}{(1+i)^n - 1}$ with F = sum needed, i = rate, n = years.
+> **Step 1:** 1.10³ = 1.331, minus 1 gives 0.331.
+> **Step 2:** F × i = 33,100 × 0.10 = 3,310.
+> **Step 3:** 3,310 ÷ 0.331 = **₹10,000**.
+> **Check:** 10,000 × 1.21 + 10,000 × 1.10 + 10,000 = 12,100 + 11,000 + 10,000 = ₹33,100.
+> **Compare:** without interest ₹33,100 ÷ 3 = ₹11,033 would be needed. The interest pays the rest.
+> **Remember:** the sinking fund is the method that takes the interest into account.
+= near(33100 * 0.10 / ((1 + 0.10) ** 3 - 1), 10000, 0.0001)
+
+Q. With which method of depreciation does the book value never become exactly zero, however long the machine is used?
+* Declining balance method
+- Straight-line method
+- Sum of years' digits method
+- Sinking fund method
+> **Reason:** each year only a fixed percentage of the remaining value is taken off. So a part is always left: 80%, then 64%, then 51% and so on, but never nothing.
+> **Straight line:** equal amounts bring the book value down to the salvage value, which may be zero.
+> **Sum of years' digits:** the shares add up to 1, so the whole amount is written off at the end of the life.
+> **Sinking fund:** at the end of the life the fund holds the full amount.
+> **Advantage of declining balance:** high charges at the beginning, when the machine works best and needs few repairs. Later low charges and high repairs balance each other.
+
+Q. A computer still works without a fault, but a much better model makes it worthless for the firm. What is this loss of value called?
+* Obsolescence
+- Wear and tear
+- Depletion
+- Inadequacy
+> **Obsolescence:** the loss of value because of new inventions, better designs or a change of fashion. The machine itself may be in good order.
+> **Wear and tear:** the loss of value through use, which shows in play, noise and loss of accuracy.
+> **Depletion:** the using up of a natural store, such as a coal mine or an oil field.
+> **Inadequacy:** the machine is too small for the work that has grown.
+> **Difference in time:** wear can be foreseen quite well. Obsolescence can come suddenly, so firms with fast changing technology write off their machines in a short time.
+
+Q. What is the book value of a machine?
+* Its first cost minus the depreciation charged up to now
+- The price a buyer would pay for it in the market today
+- The price at which it can be sold at the end of its life
+- The price of an equal new machine at the present time
+> **Book value:** a figure in the accounts. It shows how much of the first cost has not yet been written off.
+> **Market value:** what a buyer really pays today. It may be higher or lower than the book value.
+> **Salvage value:** the expected selling price at the end of the useful life. If the machine is sold only for its material, the word scrap value is used.
+> **Replacement cost:** the price of an equal new machine now. It is mostly higher than the old price, because prices rise.
+> **Purpose of depreciation:** to spread the cost of the machine over the years in which it earns money.
+
+Q. ₹10,000 are put into a bank at 10% compound interest a year. What is the amount after 3 years?
+* ₹13,310
+- ₹13,000
+- ₹12,100
+- ₹14,641
+> **Formula:** S = P (1 + i)ⁿ.
+> **Step 1:** 1 + i = 1.10.
+> **Step 2:** 1.10³ = 1.10 × 1.10 × 1.10 = 1.331.
+> **Step 3:** S = 10,000 × 1.331 = **₹13,310**.
+> **Year by year:** 11,000, then 12,100, then 13,310.
+> **Simple interest:** 10,000 + 3 × 1,000 = ₹13,000. The difference of ₹310 is the interest on the interest.
+> **Typical mistake:** counting one year too few (12,100) or too many (14,641).
+= near(10000 * 1.10 ** 3, 13310, 0.0001)
+
+Q. A machine will bring ₹24,200 after 2 years. What is the present worth of this sum at 10% a year?
+* ₹20,000
+- ₹19,360
+- ₹22,000
+- ₹29,282
+> **Formula:** $P = \frac{S}{(1+i)^n}$
+> **Step 1:** (1 + 0.10)² = 1.21.
+> **Step 2:** P = 24,200 ÷ 1.21 = **₹20,000**.
+> **Meaning:** ₹20,000 in the bank today would also grow to ₹24,200 in two years. So both are worth the same.
+> **Typical mistakes:** taking off 20% gives ₹19,360. Multiplying by 1.21 gives ₹29,282, which goes the wrong way in time.
+> **Use:** sums at different times may be added or compared only after all are brought to the same date.
+= near(24200 / 1.10 ** 2, 20000, 0.0001)
+
+Q. A new fixture costs ₹80,000 and saves ₹25,000 each year. What is its payback period?
+* 3.2 years
+- 2.5 years
+- 0.31 year
+- 5.5 years
+> **Formula:** payback period = investment ÷ yearly saving, if the saving is the same each year.
+> **Step 1:** 80,000 ÷ 25,000 = **3.2 years**.
+> **Meaning:** after 3.2 years the fixture has earned its price. All later savings are gain.
+> **Typical mistake:** turning the fraction round gives 0.31, which is the yearly saving for each rupee that was spent.
+> **Decision:** the project with the shorter payback is preferred, and many firms set a longest allowed period.
+> **Uneven savings:** add up the savings year by year until the sum reaches the investment.
+= 80000 / 25000 == 3.2
+
+Q. What is a weak point of the payback period as a measure for investments?
+* It leaves out all the earnings after the payback date
+- It can be worked out only with very difficult formulas
+- It always prefers the project with the longer time span
+- It needs the salvage value of every machine in the firm
+> **Main weakness:** two machines may both pay back in 3 years, but one works for 4 years and the other for 15. The payback period sees no difference.
+> **Second weakness:** in its simple form it ignores the time value of money. A rupee in the third year counts as much as one in the first year.
+> **Strong points:** it is easy to work out and to understand. It prefers quick returns, and this lowers the risk.
+> **Better measures:** net present worth and internal rate of return, which use all cash flows and their dates.
+
+Q. At which rate of interest is the present worth of all receipts of a project equal to the present worth of its costs?
+* Internal rate of return
+- Accounting rate of return
+- Rate of straight-line depreciation
+- Bank rate of the central bank
+> **Internal rate of return (IRR):** the rate at which the net present worth is zero. It is found by trial or with a computer.
+> **Decision:** if the IRR is higher than the rate at which the firm borrows money (cost of capital), the project is worth doing.
+> **Example:** ₹1,000 spent today bring ₹1,210 after 2 years. The IRR is 10%, because 1,000 × 1.10² = 1,210.
+> **Accounting rate of return:** yearly profit ÷ investment. It is simple but ignores the dates of the payments.
+> **Bank rate:** the rate at which the central bank lends money. It has nothing to do with a single project.
+
+Q. A machine costs ₹60,000. It brings a yearly income of ₹27,000, the yearly running cost is ₹12,000 and the yearly depreciation is ₹6,000. What is the yearly rate of return on the first investment?
+* 15%
+- 25%
+- 45%
+- 35%
+> **Formula:** rate of return = yearly net profit ÷ investment.
+> **Step 1:** net profit = income − running cost − depreciation = 27,000 − 12,000 − 6,000 = ₹9,000.
+> **Step 2:** 9,000 ÷ 60,000 = 0.15 = **15%**.
+> **Typical mistakes:** forgetting the depreciation gives 15,000 ÷ 60,000 = 25%. Taking the income alone gives 45%.
+> **Why depreciation is a cost:** the machine loses value each year, and this loss must be earned before there is a real profit.
+> **Payback period:** it uses the cash flow without depreciation: 60,000 ÷ 15,000 = 4 years.
+= near((27000 - 12000 - 6000) / 60000 * 100, 15)
+
+Q. A machine costs ₹12,000 and has no resale value. Its running cost is ₹1,000 in the first year, ₹2,500 in the second, ₹5,000 in the third and ₹8,000 in the fourth year. After how many years is it best to replace it?
+* 3 years
+- 1 year
+- 2 years
+- 4 years
+> **Method:** find the average yearly cost for each possible life and take the lowest. Interest is not counted here.
+> **Step 1, 1 year:** 12,000 + 1,000 = ₹13,000.
+> **Step 2, 2 years:** (13,000 + 2,500) ÷ 2 = ₹7,750.
+> **Step 3, 3 years:** (15,500 + 5,000) ÷ 3 = ₹6,833.
+> **Step 4, 4 years:** (20,500 + 8,000) ÷ 4 = ₹7,125.
+> **Answer:** the average is lowest after **3 years**. This is the economic life.
+> **Quick test:** the running cost of the fourth year (8,000) is higher than the average so far (6,833), so a fourth year does not pay.
+= min(13000 / 1, 15500 / 2, 20500 / 3, 28500 / 4) == (12000 + 1000 + 2500 + 5000) / 3
+
+Q. The running cost of a machine rises every year. Money has the same value over time. What is the rule for the best time to replace it?
+* When the next year's running cost is above the average cost so far
+- When the next year's running cost is above the first cost of it
+- When the average cost so far is exactly twice the salvage value
+- When the running cost so far is equal to the yearly depreciation
+> **Two opposite effects:** the share of the first cost falls with each year of use, and the running cost rises. Their sum per year first falls and then rises.
+> **Logic of the rule:** if the next year costs less than the average so far, it pulls the average down, so keep the machine. If it costs more, it pushes the average up, so replace it.
+> **Economic life:** the age at which the average yearly cost is lowest. It is often shorter than the physical life.
+> **With interest:** all costs are first changed into present worth, and then the same idea is used.
+
+Q. A factory has 2,000 equal lamps that fail suddenly and without any warning. Which replacement policy is often the cheapest?
+* All lamps at fixed intervals, and single ones when they fail between
+- Each lamp only after it has failed, as its loss of light can be seen
+- Each lamp as soon as its light becomes weaker than that of a new one
+- All lamps together on the day on which the very first one has failed
+> **Kind of item:** lamps, fuses and electronic parts do not get slowly worse. They work fully and then fail at once.
+> **Why group replacement:** changing one lamp alone is dear, because a man must bring a ladder each time. Changing all in one go costs little per lamp.
+> **Policy:** at fixed intervals all lamps are changed, whether they work or not. Those that fail in between are changed singly.
+> **Best interval:** the one with the lowest average cost per week or month. It must also be cheaper than replacing only the failed ones.
+> **Machines that slowly get worse** are treated with the lowest average yearly cost.
+
+Q. A firm paid ₹50,000 last year for a special die. It now thinks about a better process that does not need the die, and the die cannot be sold. How should the ₹50,000 be treated in the decision?
+* As a sunk cost that is left out
+- As a cost of the new process
+- As a yearly running cost of the die
+- As an income of the old process
+> **Sunk cost:** money that is already spent and cannot be brought back by any decision. It is the same for both choices, so it must not influence them.
+> **What counts:** only the future costs and incomes that differ between the two processes.
+> **Typical mistake in practice:** "we paid so much for the die, so we must go on using it". This may lead to further losses.
+> **If the die could be sold:** its selling price would count, as an income of the change to the new process.
+> **Opportunity cost:** the gain that is lost because a means is used for one thing and not for its best other use.
+
+Q. The price of a product rises by 10%, and its demand falls by 20%. What is the size of the price elasticity of demand, and what is the demand called?
+* 2.0, elastic
+- 0.5, inelastic
+- 2.0, inelastic
+- 0.5, elastic
+> **Formula:** elasticity = percentage change of the demand ÷ percentage change of the price (the minus sign is mostly left out).
+> **Step 1:** 20 ÷ 10 = **2.0**.
+> **Step 2:** a value above 1 means **elastic** demand: the buyers react strongly.
+> **Income of the seller:** a higher price lowers the income here, because more is lost in quantity than is gained in price: 1.10 × 0.80 = 0.88 of the old income.
+> **Inelastic (below 1):** salt, medicines and other things that people need in any case or that have no replacement.
+> **Exactly 1:** the income stays nearly the same when the price changes a little.
+= 20 / 10 == 2
