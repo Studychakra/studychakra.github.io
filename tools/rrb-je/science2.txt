@@ -1,11 +1,361 @@
 ## Atoms, molecules and bonding
 
+Q. A scientist fires alpha particles at a thin gold foil, and a very small number of them bounce straight back. What does this observation show about the atom?
+* Its positive charge and most of its mass lie in a tiny nucleus
+- Its positive charge is spread evenly over the whole atom
+- Its electrons are heavy enough to stop alpha particles
+- Its nucleus is made of neutrons and electrons only
+> Only a small, dense and positively charged centre can turn back a fast alpha particle.
+
+Q. A chemist finds two atoms. One has 6 protons and 6 neutrons, and the other has 6 protons and 8 neutrons. Which statement is correct?
+* They are isotopes of the same element
+- They are isobars of two different elements
+- They are ions of the same element
+- They are atoms of two different elements
+> The number of protons is the same, so both are carbon. The mass numbers are 12 and 14.
+
+Q. An atom of potassium (Z = 19) loses one electron in a reaction. Which of the following changes takes place?
+* It becomes a positive ion with 18 electrons
+- It becomes a negative ion with 20 electrons
+- Its atomic number becomes 18
+- Its mass number becomes one unit less
+> The number of protons stays 19. With 18 electrons the charge is +1.
+
+Q. An element X has 2 electrons in its outermost shell, and an element Y has 7. What is the most likely formula of the compound formed by X and Y?
+* XY₂
+- X₂Y
+- XY
+- X₂Y₇
+> X loses 2 electrons and Y gains 1. So two atoms of Y are needed for one atom of X, as in MgCl₂.
+
+Q. Samples of water from a river, a well and melted ice are purified and analysed. In all of them, hydrogen and oxygen are in the ratio 1 : 8 by mass. Which law does this show?
+* Law of constant proportions
+- Law of conservation of mass
+- Law of multiple proportions
+- Law of conservation of energy
+> A compound always contains the same elements in the same ratio by mass, wherever it comes from.
+
+Q. In a closed flask, 5.3 g of sodium carbonate reacts with 6.0 g of ethanoic acid. What will be the total mass of all the products in the flask?
+* 11.3 g
+- 5.3 g
+- 6.0 g
+- 0.7 g
+> By the law of conservation of mass, the products have the same mass as the reactants: 5.3 + 6.0 = 11.3 g.
+
+Q. Which of the following statements about the mass number of an atom is INCORRECT?
+* It is equal to the number of electrons and protons together
+- It is always a whole number
+- It is the number of protons and neutrons together
+- It may be the same for atoms of two different elements
+> The mass number is the total number of protons and neutrons (nucleons) in the nucleus.
+
+Q. Why does a neutral atom of an element have no electric charge, although it contains charged particles?
+* The number of protons is equal to the number of electrons
+- The number of protons is equal to the number of neutrons
+- The neutrons cancel the charge of the electrons
+- The electrons are too light to have any charge
+> Each proton has a charge of +1 and each electron a charge of −1, so the total is zero.
+
+Q. Which of the following pairs of element and symbol is correctly matched?
+* Potassium – K
+- Sodium – S
+- Copper – Co
+- Silver – Si
+> K comes from kalium. Sodium is Na, copper is Cu and silver is Ag.
+
+Q. A laboratory label reads "Ca(OH)₂". How many atoms are there in one formula unit of this compound?
+* 5
+- 3
+- 4
+- 6
+> There are 1 calcium atom, 2 oxygen atoms and 2 hydrogen atoms: 1 + 2 + 2 = 5.
+
+Q. A student writes the electronic configuration of chlorine (Z = 17). Which arrangement is correct, and what is the valency of chlorine?
+* 2, 8, 7 and the valency is 1
+- 2, 8, 7 and the valency is 7
+- 2, 7, 8 and the valency is 1
+- 8, 8, 1 and the valency is 1
+> Chlorine needs one more electron to complete its octet, so its valency is 1.
+
+Q. Which of the following is the correct formula of ammonium sulphate?
+* (NH₄)₂SO₄
+- NH₄SO₄
+- NH₄(SO₄)₂
+- (NH₃)₂SO₄
+> The ammonium ion has a charge of +1 and the sulphate ion a charge of −2, so two ammonium ions are needed.
+
+Q. Sodium metal burns in chlorine gas to form common salt. Which statement best describes the bond in the salt?
+* It is an attraction between Na⁺ and Cl⁻ ions
+- It is formed by sharing one pair of electrons
+- It is formed by sharing two pairs of electrons
+- It is an attraction between two neutral atoms
+> Sodium gives one electron to chlorine. The oppositely charged ions are held by an electrostatic force.
+
+Q. A crystalline solid melts at about 800 °C, dissolves in water and conducts electricity when it is molten. What kind of compound is it most likely to be?
+* An ionic compound
+- A covalent compound
+- A mixture of two metals
+- A compound of carbon and hydrogen
+> A high melting point and conduction in the molten state are typical of ionic compounds.
+
+Q. The relative atomic mass of copper is 63.5 u. What is the best reason for this value not being a whole number?
+* It is the average mass of the isotopes of copper found in nature
+- An atom of copper contains half a neutron in its nucleus
+- The electrons of copper add 0.5 u to the mass of the atom
+- Copper atoms lose some mass when they are weighed in air
+> Natural copper is a mixture of Cu-63 and Cu-65. The average of their masses is about 63.5 u.
+
+Q. Which statement about the electrons in an atom is correct according to Bohr and Bury?
+* A shell n can hold at the most 2n² electrons
+- The outermost shell can hold up to 18 electrons
+- The L shell is filled before the K shell
+- Each shell can hold at the most 2 electrons
+> The K, L and M shells can hold 2, 8 and 18 electrons. The outermost shell cannot have more than 8.
+
+Q. A doctor uses an isotope of cobalt and an engineer uses an isotope of uranium in their work. For what are these isotopes used?
+* Treatment of cancer and fuel in nuclear reactors
+- Treatment of goitre and finding the age of fossils
+- Setting of broken bones and welding of pipes
+- Cleaning of wounds and making steel harder
+> Cobalt-60 gives gamma rays for the treatment of cancer. Uranium-235 is the fuel of nuclear reactors.
+
+Q. How many molecules of carbon dioxide are present in 88 g of the gas? (C = 12 u, O = 16 u, Avogadro constant = 6.022 × 10²³)
+* 1.2044 × 10²⁴
+- 6.022 × 10²³
+- 3.011 × 10²³
+- 1.2044 × 10²³
+> The molar mass is 44 g, so 88 g is 2 moles. The number of molecules is 2 × 6.022 × 10²³.
+
+Q. A jeweller sees the letters "Ag" stamped on an ornament. From which word does this symbol come?
+* The Latin word argentum
+- The Latin word aurum
+- The Greek word argos
+- The English word alloy
+> Argentum is the Latin name of silver.
+
+Q. Atoms of argon (Z = 18), potassium (Z = 19) and calcium (Z = 20) can all have the mass number 40. What is different in these atoms?
+* The numbers of protons and neutrons
+- Only the number of neutrons
+- The total number of nucleons
+- Nothing, because they are the same element
+> They are isobars. The sum of protons and neutrons is 40, but each of the two numbers is different.
+
+Q. Which of the following is a molecule of a compound made of two atoms only?
+* CO
+- O₂
+- H₂O
+- O₃
+> Carbon monoxide has one carbon and one oxygen atom. O₂ and O₃ are molecules of an element, and H₂O has three atoms.
+
+Q. The formula unit mass of a salt is 58.5 u. Which salt is it? (Na = 23 u, K = 39 u, Cl = 35.5 u, Br = 80 u)
+* NaCl
+- KCl
+- NaBr
+- KBr
+> 23 + 35.5 = 58.5 u.
+
+Q. A student places a magnesium atom (2, 8, 2) next to a neon atom (2, 8). What should the magnesium atom do to become as stable as neon?
+* Lose two electrons
+- Gain two electrons
+- Gain six electrons
+- Share two protons
+> After losing two electrons, magnesium has the arrangement 2, 8 and becomes Mg²⁺.
+
+Q. J. J. Thomson's model explained that an atom is electrically neutral. Why was the model given up later?
+* It could not explain the results of Rutherford's alpha particle experiment
+- It said that an atom does not contain any negative charge
+- It said that the electrons move around a small nucleus
+- It could not be used for elements other than gold and silver
+> A sphere of spread-out positive charge cannot turn alpha particles back. This led to the nuclear model.
+
+Q. According to Rutherford's model, electrons revolve around the nucleus. Which problem could this model not solve?
+* A revolving electron should lose energy and fall into the nucleus
+- An atom should have the same number of electrons as protons
+- Most of the space inside an atom should be empty
+- The nucleus should be much smaller than the atom
+> An accelerated charge gives out energy. Such an atom would be unstable, and Bohr's allowed orbits solved this problem.
+
+Q. In a molecule of carbon dioxide, how are the atoms joined to one another?
+* By two double covalent bonds
+- By two single covalent bonds
+- By one triple covalent bond
+- By ionic bonds only
+> Carbon shares two pairs of electrons with each of the two oxygen atoms: O=C=O.
+
+Q. An unknown atom has 15 protons, 16 neutrons and 15 electrons. Which statement about this atom is correct?
+* Its mass number is 31 and its valence electrons are 5
+- Its mass number is 30 and its valence electrons are 5
+- Its mass number is 31 and its valence electrons are 8
+- Its mass number is 46 and its valence electrons are 3
+> Mass number = 15 + 16 = 31. The configuration of phosphorus is 2, 8, 5.
+
+Q. Sugar and common salt are both white solids that dissolve in water. Why does only the salt solution conduct electricity well?
+* Salt gives free ions in water, but sugar does not
+- Salt gives free electrons in water, but sugar does not
+- Sugar molecules are smaller than the ions of salt
+- Sugar forms a true solution, but salt does not
+> The current in a solution is carried by ions. Sugar dissolves as neutral molecules.
+
+Q. Which of the following statements about ions is correct?
+* A cation has fewer electrons than protons
+- A cation has more electrons than protons
+- An anion is formed when an atom loses electrons
+- An anion is formed when an atom loses protons
+> Loss of electrons gives a positive ion (cation). Gain of electrons gives a negative ion (anion).
+
+Q. What is the mass of 3 moles of water? (H = 1 u, O = 16 u)
+* 54 g
+- 18 g
+- 36 g
+- 48 g
+> The molar mass of water is 18 g. So 3 moles have a mass of 3 × 18 = 54 g.
+
 Q. Who discovered the neutron in 1932?
 * James Chadwick
 - J. J. Thomson
 - Ernest Rutherford
 - Niels Bohr
 > Chadwick discovered the neutron, a particle with no charge and a mass nearly equal to that of a proton.
+
+Q. A particle has 17 protons, 18 neutrons and 18 electrons. The particle is:
+* a negative ion with mass number 35
+- a positive ion with mass number 35
+- a neutral atom with mass number 36
+- a negative ion with mass number 36
+> It has one electron more than its protons, so its charge is −1. Mass number = 17 + 18 = 35. It is a chloride ion.
+
+Q. What is the mass of 0.5 mole of calcium carbonate (CaCO₃)? (Ca = 40 u, C = 12 u, O = 16 u)
+* 50 g
+- 100 g
+- 25 g
+- 68 g
+> Molar mass = 40 + 12 + 3 × 16 = 100 g. Half a mole is 50 g.
+
+Q. How many moles of atoms are present in one mole of ammonia (NH₃) molecules?
+* 4 moles
+- 1 mole
+- 3 moles
+- 2 moles
+> Each molecule has 1 nitrogen atom and 3 hydrogen atoms, which makes 4 atoms. So one mole of molecules has 4 moles of atoms.
+
+Q. Which of the following chemical formulas is INCORRECT?
+* Calcium chloride – CaCl
+- Magnesium oxide – MgO
+- Sodium sulphate – Na₂SO₄
+- Aluminium chloride – AlCl₃
+> Calcium has valency 2 and chlorine has valency 1, so calcium chloride is CaCl₂.
+
+Q. Which of the following is a polyatomic ion?
+* Ammonium ion
+- Sodium ion
+- Chloride ion
+- Magnesium ion
+> The ammonium ion, NH₄⁺, is a group of atoms that carries a charge. The others are single charged atoms.
+
+Q. What is the atomicity of a molecule of sulphur?
+* 8
+- 2
+- 4
+- 1
+> A sulphur molecule is S₈. Phosphorus is P₄, and oxygen is O₂.
+
+Q. A sample of bromine has two isotopes: mass 79 u (50%) and mass 81 u (50%). The average atomic mass of bromine in this sample is:
+* 80 u
+- 79 u
+- 81 u
+- 160 u
+> Average = 79 × 0.5 + 81 × 0.5 = 80 u.
+
+Q. Which statement of Dalton's atomic theory was later found to be wrong?
+* Atoms cannot be divided into smaller particles
+- All matter is made of very small particles
+- Atoms combine in the ratio of small whole numbers
+- Atoms are not created or destroyed in a chemical reaction
+> The discovery of electrons, protons and neutrons showed that atoms can be divided.
+
+Q. What kind of bond joins the two atoms in a molecule of nitrogen (N₂)?
+* Triple covalent bond
+- Single covalent bond
+- Double covalent bond
+- Ionic bond
+> Each nitrogen atom has 5 outer electrons and needs 3 more, so the atoms share three pairs of electrons.
+
+Q. Helium, neon and argon are chemically almost inactive because:
+* their outermost shells are completely filled
+- they have no electrons in their atoms
+- they are lighter than all other gases
+- they have only one shell in each of their atoms
+> Atoms with a full outermost shell do not need to gain, lose or share electrons.
+
+Q. The atomic number of an element is 12. In the modern periodic table it is placed in:
+* group 2 and period 3
+- group 3 and period 2
+- group 12 and period 3
+- group 2 and period 2
+> Its configuration is 2, 8, 2: three shells (period 3) and two outer electrons (group 2). The element is magnesium.
+
+Q. Elements placed in the same group of the modern periodic table have the same number of:
+* valence electrons
+- shells
+- neutrons
+- protons
+> The number of outer electrons is the same, so their chemical properties are alike.
+
+Q. The atomic radius increases on going down a group of the periodic table because:
+* a new shell of electrons is added at each step
+- the number of protons decreases at each step
+- the outermost electrons are pulled closer to the nucleus
+- the number of valence electrons increases at each step
+> The outermost shell becomes farther from the nucleus, although the nuclear charge increases.
+
+Q. While preparing his periodic table, Mendeleev left some gaps. He did this because:
+* he expected that some undiscovered elements would fit there
+- he did not know the atomic masses of the noble gases
+- some elements had more than one atomic number
+- the table had more groups than elements
+> He predicted their properties. Gallium and germanium, found later, matched his predictions closely.
+
+Q. Which of the following elements of the third period is the most metallic?
+* Sodium
+- Magnesium
+- Aluminium
+- Silicon
+> Metallic character decreases from left to right across a period. Sodium is the first element of the period.
+
+Q. Which of these ions has the same number of electrons as a neon atom (atomic number 10)?
+* Mg²⁺ (Mg = 12)
+- K⁺ (K = 19)
+- Cl⁻ (Cl = 17)
+- Ca²⁺ (Ca = 20)
+> Mg²⁺ has 12 − 2 = 10 electrons. K⁺, Cl⁻ and Ca²⁺ have 18 electrons each.
+
+Q. The oxide of a metal M has the formula M₂O₃. The formula of its chloride is:
+* MCl₃
+- M₂Cl₃
+- MCl₂
+- M₃Cl
+> In M₂O₃ the valency of M is 3. Chlorine has valency 1, so the chloride is MCl₃.
+
+Q. Which of the following atoms has NO neutron in its nucleus?
+* Ordinary hydrogen (mass number 1)
+- Helium (mass number 4)
+- Deuterium (mass number 2)
+- Carbon (mass number 12)
+> Ordinary hydrogen has one proton and mass number 1, so the number of neutrons is 0.
+
+Q. The atoms of an element have three shells, and the third shell has 7 electrons. The atomic number of the element is:
+* 17
+- 7
+- 10
+- 21
+> The configuration is 2, 8, 7. Atomic number = 2 + 8 + 7 = 17, which is chlorine.
+
+Q. Which of these pairs of atoms are isobars?
+* ⁴⁰Ca (Z = 20) and ⁴⁰K (Z = 19)
+- ¹²C (Z = 6) and ¹⁴C (Z = 6)
+- ³⁵Cl (Z = 17) and ³⁷Cl (Z = 17)
+- ¹H (Z = 1) and ²H (Z = 1)
+> Isobars have the same mass number (40 here) but different atomic numbers. The other pairs are isotopes.
 
 Q. In Rutherford's gold foil experiment, most of the alpha particles passed straight through the foil. This showed that:
 * most of the space inside the atom is empty
@@ -42,13 +392,6 @@ Q. How many neutrons are present in the nucleus of a sodium atom with mass numbe
 - 34
 > Number of neutrons = mass number − atomic number = 23 − 11 = 12.
 
-Q. A particle has 17 protons, 18 neutrons and 18 electrons. The particle is:
-* a negative ion with mass number 35
-- a positive ion with mass number 35
-- a neutral atom with mass number 36
-- a negative ion with mass number 36
-> It has one electron more than its protons, so its charge is −1. Mass number = 17 + 18 = 35. It is a chloride ion.
-
 Q. An isotope of which element is used in the treatment of goitre?
 * Iodine
 - Cobalt
@@ -63,47 +406,12 @@ Q. The Avogadro constant, the number of particles in one mole of a substance, is
 - 9.109 × 10³¹
 > One mole of any substance has 6.022 × 10²³ particles.
 
-Q. What is the mass of 0.5 mole of calcium carbonate (CaCO₃)? (Ca = 40 u, C = 12 u, O = 16 u)
-* 50 g
-- 100 g
-- 25 g
-- 68 g
-> Molar mass = 40 + 12 + 3 × 16 = 100 g. Half a mole is 50 g.
-
-Q. How many moles of atoms are present in one mole of ammonia (NH₃) molecules?
-* 4 moles
-- 1 mole
-- 3 moles
-- 2 moles
-> Each molecule has 1 nitrogen atom and 3 hydrogen atoms, which makes 4 atoms. So one mole of molecules has 4 moles of atoms.
-
 Q. The chemical formula of aluminium sulphate is:
 * Al₂(SO₄)₃
 - AlSO₄
 - Al₃(SO₄)₂
 - Al(SO₄)₃
 > Aluminium has valency 3 and the sulphate ion has valency 2. Crossing the valencies gives Al₂(SO₄)₃.
-
-Q. Which of the following chemical formulas is INCORRECT?
-* Calcium chloride – CaCl
-- Magnesium oxide – MgO
-- Sodium sulphate – Na₂SO₄
-- Aluminium chloride – AlCl₃
-> Calcium has valency 2 and chlorine has valency 1, so calcium chloride is CaCl₂.
-
-Q. Which of the following is a polyatomic ion?
-* Ammonium ion
-- Sodium ion
-- Chloride ion
-- Magnesium ion
-> The ammonium ion, NH₄⁺, is a group of atoms that carries a charge. The others are single charged atoms.
-
-Q. What is the atomicity of a molecule of sulphur?
-* 8
-- 2
-- 4
-- 1
-> A sulphur molecule is S₈. Phosphorus is P₄, and oxygen is O₂.
 
 Q. The symbol Au for gold comes from its Latin name:
 * aurum
@@ -125,20 +433,6 @@ Q. Hydrogen and oxygen combine in the ratio 1 : 8 by mass to form water. What ma
 - 11 g
 - 27 g
 > Oxygen needed = 3 × 8 = 24 g, and 27 g of water is formed.
-
-Q. Which statement of Dalton's atomic theory was later found to be wrong?
-* Atoms cannot be divided into smaller particles
-- All matter is made of very small particles
-- Atoms combine in the ratio of small whole numbers
-- Atoms are not created or destroyed in a chemical reaction
-> The discovery of electrons, protons and neutrons showed that atoms can be divided.
-
-Q. What kind of bond joins the two atoms in a molecule of nitrogen (N₂)?
-* Triple covalent bond
-- Single covalent bond
-- Double covalent bond
-- Ionic bond
-> Each nitrogen atom has 5 outer electrons and needs 3 more, so the atoms share three pairs of electrons.
 
 Q. How is magnesium chloride (MgCl₂) formed from its atoms?
 * Magnesium loses two electrons, and two chlorine atoms gain one each
@@ -168,54 +462,12 @@ Q. How many pairs of electrons are shared in a molecule of methane (CH₄)?
 - 1
 > Carbon shares one pair of electrons with each of the four hydrogen atoms.
 
-Q. Helium, neon and argon are chemically almost inactive because:
-* their outermost shells are completely filled
-- they have no electrons in their atoms
-- they are lighter than all other gases
-- they have only one shell in each of their atoms
-> Atoms with a full outermost shell do not need to gain, lose or share electrons.
-
-Q. The atomic number of an element is 12. In the modern periodic table it is placed in:
-* group 2 and period 3
-- group 3 and period 2
-- group 12 and period 3
-- group 2 and period 2
-> Its configuration is 2, 8, 2: three shells (period 3) and two outer electrons (group 2). The element is magnesium.
-
 Q. In the modern periodic table, the elements are arranged in the order of increasing:
 * atomic number
 - atomic mass
 - number of neutrons
 - density
 > Henry Moseley showed in 1913 that the atomic number is a more basic property than the atomic mass.
-
-Q. Elements placed in the same group of the modern periodic table have the same number of:
-* valence electrons
-- shells
-- neutrons
-- protons
-> The number of outer electrons is the same, so their chemical properties are alike.
-
-Q. The atomic radius increases on going down a group of the periodic table because:
-* a new shell of electrons is added at each step
-- the number of protons decreases at each step
-- the outermost electrons are pulled closer to the nucleus
-- the number of valence electrons increases at each step
-> The outermost shell becomes farther from the nucleus, although the nuclear charge increases.
-
-Q. While preparing his periodic table, Mendeleev left some gaps. He did this because:
-* he expected that some undiscovered elements would fit there
-- he did not know the atomic masses of the noble gases
-- some elements had more than one atomic number
-- the table had more groups than elements
-> He predicted their properties. Gallium and germanium, found later, matched his predictions closely.
-
-Q. Which of the following elements of the third period is the most metallic?
-* Sodium
-- Magnesium
-- Aluminium
-- Silicon
-> Metallic character decreases from left to right across a period. Sodium is the first element of the period.
 
 Q. What is the maximum number of electrons that the M shell of an atom can hold?
 * 18
@@ -230,20 +482,6 @@ Q. An atom of tritium, an isotope of hydrogen with mass number 3, has:
 - 3 protons and no neutron
 - 1 proton and 3 neutrons
 > All isotopes of hydrogen have one proton. Neutrons = 3 − 1 = 2.
-
-Q. A sample of bromine has two isotopes: mass 79 u (50%) and mass 81 u (50%). The average atomic mass of bromine in this sample is:
-* 80 u
-- 79 u
-- 81 u
-- 160 u
-> Average = 79 × 0.5 + 81 × 0.5 = 80 u.
-
-Q. Which of these ions has the same number of electrons as a neon atom (atomic number 10)?
-* Mg²⁺ (Mg = 12)
-- K⁺ (K = 19)
-- Cl⁻ (Cl = 17)
-- Ca²⁺ (Ca = 20)
-> Mg²⁺ has 12 − 2 = 10 electrons. K⁺, Cl⁻ and Ca²⁺ have 18 electrons each.
 
 Q. The molecular mass of nitric acid (HNO₃) is: (H = 1 u, N = 14 u, O = 16 u)
 * 63 u
@@ -273,20 +511,6 @@ Q. An atom is electrically neutral because it has:
 - no charged particles in it
 > The positive charge of the protons balances the negative charge of the electrons.
 
-Q. The oxide of a metal M has the formula M₂O₃. The formula of its chloride is:
-* MCl₃
-- M₂Cl₃
-- MCl₂
-- M₃Cl
-> In M₂O₃ the valency of M is 3. Chlorine has valency 1, so the chloride is MCl₃.
-
-Q. Which of the following atoms has NO neutron in its nucleus?
-* Ordinary hydrogen (mass number 1)
-- Helium (mass number 4)
-- Deuterium (mass number 2)
-- Carbon (mass number 12)
-> Ordinary hydrogen has one proton and mass number 1, so the number of neutrons is 0.
-
 Q. Which of the following is a molecule of an element?
 * P₄
 - CO
@@ -314,13 +538,6 @@ Q. How many atoms are there in one formula unit of washing soda, Na₂CO₃·10H
 - 9
 - 26
 > 2 Na + 1 C + 3 O = 6 atoms, and 10 H₂O = 30 atoms. The total is 36.
-
-Q. The atoms of an element have three shells, and the third shell has 7 electrons. The atomic number of the element is:
-* 17
-- 7
-- 10
-- 21
-> The configuration is 2, 8, 7. Atomic number = 2 + 8 + 7 = 17, which is chlorine.
 
 Q. The atomic number of sulphur is 16. How many electrons does a sulphide ion (S²⁻) have?
 * 18
@@ -350,13 +567,6 @@ Q. Which of the following compounds is formed by covalent bonds only?
 - Potassium bromide (KBr)
 > Carbon and chlorine are both non-metals and share electrons. The other three have a metal and a non-metal, so they are ionic.
 
-Q. Which of these pairs of atoms are isobars?
-* ⁴⁰Ca (Z = 20) and ⁴⁰K (Z = 19)
-- ¹²C (Z = 6) and ¹⁴C (Z = 6)
-- ³⁵Cl (Z = 17) and ³⁷Cl (Z = 17)
-- ¹H (Z = 1) and ²H (Z = 1)
-> Isobars have the same mass number (40 here) but different atomic numbers. The other pairs are isotopes.
-
 Q. How many molecules are present in 4 g of methane (CH₄)? (C = 12 u, H = 1 u, Avogadro constant = 6.022 × 10²³)
 * 1.5055 × 10²³
 - 6.022 × 10²³
@@ -366,12 +576,47 @@ Q. How many molecules are present in 4 g of methane (CH₄)? (C = 12 u, H = 1 u,
 
 ## Mixtures and solutions
 
+Q. A beam of light is passed through two glasses. Its path is seen in diluted milk but not in salt water. Which statement explains the difference?
+* The particles of milk are large enough to scatter light
+- The particles of salt are large enough to scatter light
+- The particles of milk absorb all the light that falls on them
+- Salt water is not transparent, so light cannot enter it
+> Milk is a colloid and shows the Tyndall effect. Salt water is a true solution with very small particles.
+
+Q. A worker has to separate iron filings, sand and common salt that are mixed together. In which order should the steps be carried out?
+* Use a magnet, add water and filter, then evaporate the water
+- Add water and filter, evaporate the water, then use a magnet
+- Evaporate, filter, then use a magnet on the solution
+- Use a magnet, sublimate the mixture, then filter it
+> The magnet takes out the iron. Water dissolves the salt, the sand stays on the filter, and evaporation gives back the salt.
+
+Q. Muddy water is kept in a tank. After some hours the mud settles at the bottom. What kind of mixture is muddy water?
+* A suspension
+- A true solution
+- A colloid
+- A compound
+> The particles of a suspension are large. They settle down when the mixture is left undisturbed.
+
+Q. A sugar solution is heated, and more sugar can now be dissolved in it. Which conclusion is correct?
+* The solubility of sugar in water increases with temperature
+- The solubility of sugar in water decreases with temperature
+- Sugar changes into a new substance in hot water
+- A hot solution can dissolve any amount of sugar
+> The solubility of most solids rises with temperature. At every temperature there is still a limit, the saturated solution.
+
 Q. A solution contains 40 g of common salt in 320 g of water. What is its concentration in mass by mass percentage?
 * 11.1%
 - 12.5%
 - 8%
 - 40%
 > Mass of solution = 40 + 320 = 360 g. Concentration = 40 ÷ 360 × 100 = 11.1%.
+
+Q. The different dyes present in black ink can be separated by:
+* chromatography
+- sublimation
+- centrifugation
+- magnetic separation
+> The dye that dissolves more in water rises faster on the filter paper, so the colours separate.
 
 Q. Which method is suitable for separating ammonium chloride from a mixture of ammonium chloride and sand?
 * Sublimation
@@ -401,14 +646,140 @@ Q. Which of the following is a pure substance?
 - Milk
 > Distilled water is a compound with a fixed composition. Brass, air and milk are mixtures.
 
-Q. The different dyes present in black ink can be separated by:
-* chromatography
-- sublimation
-- centrifugation
-- magnetic separation
-> The dye that dissolves more in water rises faster on the filter paper, so the colours separate.
-
 ## Chemical reactions, acids, bases and salts
+
+Q. A farmer's soil turns blue litmus paper red. Which step will help the farmer the most to grow a normal crop?
+* Mixing slaked lime with the soil
+- Mixing ammonium chloride with the soil
+- Adding vinegar to the soil
+- Adding more common salt to the soil
+> The soil is acidic. A base such as slaked lime neutralises the extra acid.
+
+Q. A student adds zinc granules to dilute sulphuric acid and brings a burning splinter near the gas that comes out. What is observed?
+* The gas burns with a pop sound
+- The gas puts out the flame quietly
+- The gas makes the splinter burn brighter without a sound
+- The gas turns into a brown smoke
+> Zinc reacts with the acid and gives hydrogen, which burns in air with a pop sound.
+
+Q. An old building made of marble near a factory is slowly being damaged by rain. What is the most likely cause?
+* The acids in the rain react with the calcium carbonate of the marble
+- The bases in the rain react with the calcium carbonate of the marble
+- The rain water dissolves marble because marble is an ionic salt
+- The marble melts slowly because of the heat of the factory
+> Oxides of sulphur and nitrogen make the rain acidic. The acid reacts with calcium carbonate and eats away the stone.
+
+Q. A patient has a broken bone in the arm. A white powder is mixed with water and put around the arm, and it soon becomes hard. Which change takes place?
+* Plaster of Paris takes up water and forms gypsum
+- Gypsum loses water and forms plaster of Paris
+- Quicklime takes up carbon dioxide and forms marble
+- Baking soda loses water and forms washing soda
+> CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O. Gypsum sets as a hard solid mass.
+
+Q. The water of a swimming pool has to be made free from germs. Which compound is commonly added to it?
+* Bleaching powder
+- Baking powder
+- Washing soda
+- Plaster of Paris
+> Bleaching powder gives chlorine, which kills germs. It is also used for drinking water.
+
+Q. Chips packets are filled with nitrogen before they are sealed. Which statement gives the correct reason?
+* Nitrogen keeps the oil of the chips from being oxidised
+- Nitrogen reacts with the salt and makes the chips tasty
+- Nitrogen removes the water vapour by reacting with it
+- Nitrogen makes the packets lighter than the air around
+> Fats and oils become rancid when they are oxidised. Nitrogen is an unreactive gas and keeps oxygen away.
+
+Q. Copper powder is heated in air and turns black. Hydrogen gas is then passed over the hot black powder, and it becomes brown again. What happens in the second step?
+* Copper oxide is reduced to copper
+- Copper oxide is oxidised to copper
+- Copper is reduced to copper oxide
+- Hydrogen is reduced to water
+> CuO + H₂ → Cu + H₂O. Copper oxide loses oxygen (reduction) and hydrogen is oxidised to water.
+
+Q. Which of the following statements about the pH scale is INCORRECT?
+* A solution of pH 3 has fewer H⁺ ions than a solution of pH 6
+- A solution of pH 7 is neutral
+- A solution of pH 12 is more basic than a solution of pH 9
+- A solution of pH 2 turns blue litmus red
+> The lower the pH, the greater the concentration of H⁺ ions. A solution of pH 3 is much more acidic than one of pH 6.
+
+Q. A worker has to dilute concentrated sulphuric acid. What is the safe way to do it?
+* Add the acid slowly to the water and stir all the time
+- Add the water slowly to the acid and stir all the time
+- Pour the water and the acid together into the vessel at once
+- Heat the acid first and then pour all the water into it
+> Mixing gives out a lot of heat. If water is added to the acid, the mixture may splash out and cause burns.
+
+Q. In the reaction Fe₂O₃ + 2Al → Al₂O₃ + 2Fe, which is used to join railway tracks, what is the role of aluminium?
+* It reduces iron oxide to iron
+- It oxidises iron oxide to iron
+- It acts only as a catalyst
+- It cools the molten iron
+> This is the thermit reaction. Aluminium is more reactive than iron and takes away the oxygen.
+
+Q. Lead nitrate crystals are heated strongly in a test tube, and brown fumes come out. Which gas gives the brown colour?
+* Nitrogen dioxide
+- Nitrogen
+- Oxygen
+- Carbon dioxide
+> 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂. Nitrogen dioxide is a brown gas.
+
+Q. A cook adds baking soda to a dough that contains curd, and the dough rises. Which reaction makes this possible?
+* The acid of the curd and baking soda give carbon dioxide
+- The acid of the curd and baking soda give hydrogen
+- Baking soda takes up oxygen from the air and expands
+- The curd takes up water from the baking soda and swells
+> Sodium hydrogencarbonate reacts with the acid. The bubbles of carbon dioxide make the dough soft and light.
+
+Q. Which combination of substances is used for making sodium hydroxide, chlorine and hydrogen in the chlor-alkali process?
+* A solution of common salt in water and an electric current
+- Dry common salt and sulphuric acid
+- A solution of common salt and ammonia gas
+- Sodium metal and dilute hydrochloric acid
+> When electricity is passed through brine, chlorine forms at the anode, hydrogen at the cathode and sodium hydroxide near the cathode.
+
+Q. A solution changes the colour of phenolphthalein from colourless to pink. Dilute hydrochloric acid is added drop by drop until the pink colour disappears. What does this show?
+* The base in the solution has been neutralised by the acid
+- The acid in the solution has been neutralised by the base
+- The indicator has been destroyed by the heat of the reaction
+- The solution has become strongly basic
+> Phenolphthalein is pink in a base. It becomes colourless when the base is used up.
+
+Q. Four substances were tested for pH: lemon juice 2.4, milk of magnesia 10.5, blood 7.4 and pure water 7.0. Which order shows increasing acidity?
+* Milk of magnesia, blood, pure water, lemon juice
+- Lemon juice, pure water, blood, milk of magnesia
+- Pure water, blood, milk of magnesia, lemon juice
+- Blood, pure water, lemon juice, milk of magnesia
+> Acidity increases as the pH falls: 10.5, 7.4, 7.0, 2.4.
+
+Q. When silver nitrate solution is added to a solution of sodium chloride, a white solid appears. What kind of reaction is this?
+* Double displacement with the formation of a precipitate
+- Combination with the formation of a precipitate
+- Displacement of a less reactive metal by another metal
+- Decomposition of sodium chloride into its elements
+> AgNO₃ + NaCl → AgCl + NaNO₃. The ions are exchanged and insoluble silver chloride is formed.
+
+Q. A white-washed wall becomes shiny two or three days after slaked lime is applied. Which compound gives the shine?
+* Calcium carbonate
+- Calcium oxide
+- Calcium chloride
+- Calcium sulphate
+> Slaked lime reacts slowly with the carbon dioxide of the air and forms a thin layer of calcium carbonate.
+
+Q. Which statement correctly compares an endothermic reaction with an exothermic reaction?
+* An endothermic reaction absorbs heat, and an exothermic one gives out heat
+- An endothermic reaction gives out heat, and an exothermic one absorbs heat
+- Both absorb heat, but the exothermic reaction is always slower
+- Both give out heat, but the endothermic reaction is always faster
+> Burning of fuel is exothermic. Decomposition of limestone by heat is endothermic.
+
+Q. A strip of metal X is put into a blue solution of copper sulphate. After some time the solution becomes colourless, and a brown layer forms on the strip. X could be:
+* zinc
+- silver
+- gold
+- mercury
+> Zinc is more reactive than copper and displaces it. Zinc sulphate solution is colourless.
 
 Q. Quicklime reacts vigorously with water to form slaked lime and a lot of heat. This reaction is:
 * a combination and exothermic reaction
@@ -417,19 +788,54 @@ Q. Quicklime reacts vigorously with water to form slaked lime and a lot of heat.
 - a double displacement and endothermic reaction
 > CaO + H₂O → Ca(OH)₂ + heat. Two substances form one product, and heat is given out.
 
-Q. Why is a magnesium ribbon rubbed with sandpaper before it is burnt in air?
-* To remove the layer of magnesium oxide from its surface
-- To make the ribbon thinner so that it weighs less than before
-- To add a little carbon to its surface
-- To melt the ribbon before burning
-> Magnesium reacts slowly with oxygen of the air. The oxide layer stops it from burning easily.
-
 Q. When green ferrous sulphate crystals are heated strongly, they form ferric oxide, sulphur dioxide and sulphur trioxide. This is a:
 * thermal decomposition reaction
 - combination reaction
 - displacement reaction
 - neutralisation reaction
 > One compound breaks up into three substances on heating: 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃.
+
+Q. What is the colour of the precipitate formed when potassium iodide solution is added to lead nitrate solution?
+* Yellow
+- White
+- Blue
+- Green
+> The yellow precipitate is lead iodide: Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃.
+
+Q. Which compound is used for removing the permanent hardness of water?
+* Washing soda
+- Baking soda
+- Plaster of Paris
+- Bleaching powder
+> Sodium carbonate reacts with the calcium and magnesium salts and removes them as insoluble carbonates.
+
+Q. Solutions of hydrochloric acid and acetic acid have the same concentration. Which statement is correct?
+* Hydrochloric acid has the lower pH because it gives more H⁺ ions
+- Acetic acid has the lower pH because it gives more H⁺ ions
+- Both have the same pH because their concentration is the same
+- Both have a pH greater than 7
+> Hydrochloric acid is a strong acid and ionises almost fully. Acetic acid is a weak acid.
+
+Q. In the balanced equation 4Al + x O₂ → 2Al₂O₃, the value of x is:
+* 3
+- 2
+- 6
+- 4
+> The right side has 2 × 3 = 6 oxygen atoms, so x = 6 ÷ 2 = 3.
+
+Q. The pH of fresh milk is about 6. When the milk changes into curd, its pH:
+* falls, because lactic acid is formed
+- rises, because a base is formed
+- stays the same, because milk is neutral
+- becomes exactly 7
+> Bacteria change the sugar of milk into lactic acid, so the pH becomes lower than 6.
+
+Q. Why is a magnesium ribbon rubbed with sandpaper before it is burnt in air?
+* To remove the layer of magnesium oxide from its surface
+- To make the ribbon thinner so that it weighs less than before
+- To add a little carbon to its surface
+- To melt the ribbon before burning
+> Magnesium reacts slowly with oxygen of the air. The oxide layer stops it from burning easily.
 
 Q. In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, zinc is:
 * oxidised, because it loses electrons
@@ -444,13 +850,6 @@ Q. When solutions of sodium sulphate and barium chloride are mixed, what is obse
 - A colourless gas is given out quickly
 - The mixture turns deep blue
 > Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. It is a precipitation (double displacement) reaction.
-
-Q. What is the colour of the precipitate formed when potassium iodide solution is added to lead nitrate solution?
-* Yellow
-- White
-- Blue
-- Green
-> The yellow precipitate is lead iodide: Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃.
 
 Q. The soil of a field has a pH of 4.5. Which substance should the farmer add to make it suitable for most crops?
 * Slaked lime
@@ -480,26 +879,12 @@ Q. Baking powder makes a cake soft and spongy because, when it is heated or mixe
 - nitrogen
 > Baking powder is baking soda with a mild acid such as tartaric acid. The CO₂ makes the cake rise.
 
-Q. Which compound is used for removing the permanent hardness of water?
-* Washing soda
-- Baking soda
-- Plaster of Paris
-- Bleaching powder
-> Sodium carbonate reacts with the calcium and magnesium salts and removes them as insoluble carbonates.
-
 Q. A gas is given out when dilute hydrochloric acid is poured on marble chips. The gas:
 * turns lime water milky
 - burns with a pop sound
 - makes a glowing splinter burst into flame
 - turns moist red litmus paper blue
 > CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Carbon dioxide turns lime water milky.
-
-Q. Solutions of hydrochloric acid and acetic acid have the same concentration. Which statement is correct?
-* Hydrochloric acid has the lower pH because it gives more H⁺ ions
-- Acetic acid has the lower pH because it gives more H⁺ ions
-- Both have the same pH because their concentration is the same
-- Both have a pH greater than 7
-> Hydrochloric acid is a strong acid and ionises almost fully. Acetic acid is a weak acid.
 
 Q. Blue crystals of copper sulphate turn white when they are heated because they:
 * lose their water of crystallisation
@@ -543,13 +928,6 @@ Q. Respiration is considered an exothermic process because:
 - oxygen is given out during the process
 > C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy.
 
-Q. In the balanced equation 4Al + x O₂ → 2Al₂O₃, the value of x is:
-* 3
-- 2
-- 6
-- 4
-> The right side has 2 × 3 = 6 oxygen atoms, so x = 6 ÷ 2 = 3.
-
 Q. On heating gypsum (CaSO₄·2H₂O) at 373 K, the substance formed is:
 * plaster of Paris
 - quicklime
@@ -570,13 +948,6 @@ Q. Silver bromide is used in black and white photography because light:
 - changes it into silver oxide
 - combines it with the oxygen of the air
 > 2AgBr → 2Ag + Br₂ in sunlight. It is a photochemical decomposition.
-
-Q. The pH of fresh milk is about 6. When the milk changes into curd, its pH:
-* falls, because lactic acid is formed
-- rises, because a base is formed
-- stays the same, because milk is neutral
-- becomes exactly 7
-> Bacteria change the sugar of milk into lactic acid, so the pH becomes lower than 6.
 
 Q. Which of these reactions absorbs heat?
 * Decomposition of calcium carbonate
@@ -601,12 +972,138 @@ Q. Tooth enamel starts to get damaged when the pH of the mouth falls below 5.5. 
 
 ## Metals and non-metals
 
+Q. An electrician chooses copper for the wires of a house. Which two properties make copper suitable for this use?
+* It is ductile and a good conductor of electricity
+- It is brittle and a good conductor of electricity
+- It is ductile and a poor conductor of electricity
+- It has a low density and a low melting point
+> Copper can be drawn into thin wires, and its resistance is very low.
+
+Q. Pieces of four metals are dropped into cold water. One of them reacts so violently that the gas catches fire. Which metal is it?
+* Potassium
+- Iron
+- Zinc
+- Copper
+> Potassium reacts very fast with cold water. The heat produced sets the hydrogen on fire.
+
+Q. A ship's iron hull is fitted with blocks of magnesium or zinc. How do these blocks protect the hull?
+* They are oxidised in place of the iron
+- They form a layer of paint on the iron
+- They make the iron less heavy in water
+- They remove the salt from the sea water
+> Magnesium and zinc are more reactive than iron, so they corrode first. This is called sacrificial protection.
+
+Q. An engineer studies three iron nails. One is in dry air, one is in boiled water under oil and one is in ordinary water open to the air. Which nail will rust?
+* Only the nail in ordinary water open to the air
+- Only the nail in dry air
+- Only the nail in boiled water under oil
+- All three nails at the same rate
+> Rusting needs both water and oxygen. Only the third nail has both of them.
+
+Q. Aluminium is a reactive metal, but vessels made of it do not corrode easily in air. What is the best explanation?
+* A thin, strong layer of oxide covers the metal and protects it
+- Aluminium does not react with the oxygen of the air at all
+- The moisture of the air forms a layer of hydrogen on the metal
+- Aluminium gives its electrons to the nitrogen of the air
+> The oxide layer sticks firmly to the surface and keeps oxygen and water away from the metal below.
+
+Q. Brass and bronze are both alloys of copper. Which statement about their composition is correct?
+* Brass has copper and zinc, and bronze has copper and tin
+- Brass has copper and tin, and bronze has copper and zinc
+- Brass has copper and iron, and bronze has copper and lead
+- Brass has copper and carbon, and bronze has copper and nickel
+> Alloys are usually harder than the pure metal and resist corrosion better.
+
+Q. A metal M is found in nature as its carbonate ore. Which process is used first to change the carbonate into the oxide?
+* Calcination, heating in a limited supply of air
+- Roasting, heating with excess of carbon
+- Electrolysis of the molten carbonate
+- Heating with a more reactive metal
+> ZnCO₃ → ZnO + CO₂ on heating. The oxide is then reduced to the metal.
+
+Q. Sodium, magnesium and aluminium are obtained by the electrolysis of their molten compounds and not by heating their oxides with carbon. Why?
+* These metals hold oxygen more strongly than carbon does
+- These metals are less reactive than carbon and copper
+- Carbon does not burn at the temperature of a furnace
+- Their oxides are gases at the temperature of a furnace
+> Carbon can reduce only the oxides of metals that are less reactive than itself, such as zinc and iron.
+
+Q. A student hammers pieces of sulphur, iron and aluminium. Which of them breaks into small pieces, and why?
+* Sulphur, because non-metals are brittle
+- Iron, because it contains a little carbon
+- Aluminium, because it is a light metal
+- Iron and aluminium, because metals are brittle
+> Metals are malleable and can be beaten into sheets. Solid non-metals break when they are hammered.
+
+Q. Which of the following statements about the physical properties of metals and non-metals is INCORRECT?
+* All non-metals are poor conductors of electricity without exception
+- Mercury is a metal that is liquid at room temperature
+- Sodium and potassium can be cut with a knife
+- Gallium melts when it is kept on the palm of the hand
+> Graphite, a form of the non-metal carbon, is a good conductor of electricity.
+
+Q. An oxide of an element dissolves in water, and the solution turns blue litmus red. What is the element most likely to be?
+* A non-metal such as sulphur
+- A metal such as sodium
+- A metal such as calcium
+- A metal such as magnesium
+> Oxides of non-metals are usually acidic. Sulphur dioxide forms sulphurous acid with water.
+
+Q. During the electrolytic refining of a block of impure copper, what happens at the cathode?
+* Pure copper from the solution is deposited on it
+- The impurities of the block are collected on it
+- Copper from it dissolves in the solution
+- Oxygen gas is given off from its surface
+> Copper leaves the anode as Cu²⁺ ions, and the same amount of pure copper is deposited on the cathode.
+
+Q. Aluminium oxide reacts with hydrochloric acid as well as with sodium hydroxide solution. What name is given to such oxides?
+* Amphoteric oxides
+- Acidic oxides
+- Neutral oxides
+- Basic oxides
+> Amphoteric oxides behave both as acids and as bases. Zinc oxide is another example.
+
+Q. Copper vessels left in moist air for months are covered with a green layer. What is this layer made of?
+* Basic copper carbonate
+- Copper sulphate
+- Copper chloride
+- Pure copper oxide
+> Copper reacts slowly with carbon dioxide, water and oxygen of the air. The layer is a mixture of copper carbonate and copper hydroxide.
+
 Q. Sodium and potassium are stored under kerosene because they:
 * react vigorously with the air and water
 - melt at room temperature
 - evaporate quickly in air
 - are attracted by magnets
 > They react so fast that they can catch fire in the open. Kerosene keeps air and moisture away.
+
+Q. Iron is mixed with nickel and chromium to make:
+* stainless steel
+- brass
+- bronze
+- amalgam
+> Stainless steel is hard and does not rust. An amalgam is an alloy that contains mercury.
+
+Q. Which non-metal has a shining surface (lustre)?
+* Iodine
+- Sulphur
+- Phosphorus
+- Oxygen
+> Non-metals usually have no lustre, but iodine is lustrous. Graphite, a form of carbon, conducts electricity.
+
+Q. Which metal can displace iron from a solution of ferrous sulphate?
+* Zinc
+- Copper
+- Silver
+- Lead
+> Zinc is above iron in the reactivity series. Copper, silver and lead are below iron.
+
+Q. Which of the following shows the metals in decreasing order of reactivity?
+* Sodium, magnesium, zinc, copper
+- Copper, zinc, magnesium, sodium
+- Magnesium, sodium, copper, zinc
+- Zinc, sodium, copper, magnesium
+> In the reactivity series, sodium is near the top, and then come magnesium, zinc and copper.
 
 Q. The solution of which oxide in water turns red litmus paper blue?
 * Sodium oxide
@@ -622,13 +1119,6 @@ Q. Solder, the alloy used for joining electrical wires, is made of:
 - iron and nickel
 > Solder has a low melting point. Brass is copper and zinc, and bronze is copper and tin.
 
-Q. Iron is mixed with nickel and chromium to make:
-* stainless steel
-- brass
-- bronze
-- amalgam
-> Stainless steel is hard and does not rust. An amalgam is an alloy that contains mercury.
-
 Q. Cinnabar is an ore of which metal?
 * Mercury
 - Zinc
@@ -642,13 +1132,6 @@ Q. Changing a sulphide ore into an oxide by heating it strongly in excess of air
 - electrolysis
 - galvanisation
 > Calcination is used for carbonate ores and is done in a limited supply of air.
-
-Q. Which non-metal has a shining surface (lustre)?
-* Iodine
-- Sulphur
-- Phosphorus
-- Oxygen
-> Non-metals usually have no lustre, but iodine is lustrous. Graphite, a form of carbon, conducts electricity.
 
 Q. Which of the following metals does NOT react even with steam?
 * Copper
@@ -684,20 +1167,6 @@ Q. Hydrogen gas is usually not given out when a metal reacts with nitric acid be
 - contains no hydrogen
 - turns the hydrogen into ammonia gas only
 > Nitric acid is a strong oxidising agent. It is itself reduced to oxides of nitrogen.
-
-Q. Which metal can displace iron from a solution of ferrous sulphate?
-* Zinc
-- Copper
-- Silver
-- Lead
-> Zinc is above iron in the reactivity series. Copper, silver and lead are below iron.
-
-Q. Which of the following shows the metals in decreasing order of reactivity?
-* Sodium, magnesium, zinc, copper
-- Copper, zinc, magnesium, sodium
-- Magnesium, sodium, copper, zinc
-- Zinc, sodium, copper, magnesium
-> In the reactivity series, sodium is near the top, and then come magnesium, zinc and copper.
 
 Q. Gold of 22 carats, used for making ornaments, contains:
 * 22 parts of pure gold and 2 parts of copper or silver
@@ -736,12 +1205,75 @@ Q. Which pair of metals is found in nature in the free (native) state?
 
 ## Carbon and its compounds
 
+Q. A piece of pencil lead (graphite) allows a small bulb to glow in a circuit, but a diamond does not. What is the reason?
+* Graphite has free electrons, but diamond has none
+- Graphite is a metal, but diamond is a non-metal
+- Diamond has free ions, but graphite has none
+- Diamond is made of silicon and not of carbon
+> In graphite each carbon atom uses three electrons for bonds and one is free. In diamond all four are used.
+
+Q. Liquid vegetable oil is changed into solid fat in a factory by passing hydrogen over it with a nickel catalyst. Which type of reaction is this?
+* Addition reaction
+- Substitution reaction
+- Neutralisation reaction
+- Combustion reaction
+> Vegetable oils have double bonds between carbon atoms. Hydrogen is added at these double bonds.
+
+Q. Clothes are washed with soap in a town where the water is hard, and a white scum forms. Which statement explains the scum?
+* Soap reacts with calcium and magnesium ions of the water
+- Soap reacts with the oxygen dissolved in the water
+- Soap crystallises because hard water is very cold
+- Soap changes back into oil and glycerol in hard water
+> The calcium and magnesium salts of fatty acids do not dissolve in water. Detergents do not form such a scum.
+
+Q. Four members of a homologous series are CH₄, C₂H₆, C₃H₈ and C₄H₁₀. By how much does each member differ from the next one?
+* One CH₂ unit, or 14 u
+- One CH₃ unit, or 15 u
+- One CH₄ unit, or 16 u
+- Two carbon atoms, or 24 u
+> Successive members of a homologous series differ by –CH₂–. Its mass is 12 + 2 = 14 u.
+
+Q. Carbon does not form C⁴⁺ or C⁴⁻ ions easily. How does it complete its octet?
+* By sharing its four valence electrons with other atoms
+- By giving its four valence electrons to other atoms
+- By taking four protons from other atoms
+- By losing its two inner electrons
+> Losing or gaining four electrons needs too much energy. Carbon therefore forms covalent bonds.
+
+Q. Gas leaking from a welding cylinder burns in oxygen with a very hot flame that can cut steel. Which hydrocarbon is used for this purpose?
+* Ethyne
+- Methane
+- Ethanol
+- Benzene
+> A mixture of ethyne (acetylene) and oxygen gives a flame of about 3,000 °C.
+
 Q. The functional group present in ethanoic acid (vinegar) is:
 * –COOH
 - –OH
 - –CHO
 - –CO–
 > –COOH is the carboxylic acid group. –OH is alcohol, –CHO is aldehyde and –CO– is ketone.
+
+Q. Ethanoic acid reacts with ethanol in the presence of an acid catalyst. The product is:
+* a sweet-smelling ester
+- a soap
+- a saturated hydrocarbon
+- carbon dioxide gas
+> This is esterification. Esters are used in perfumes and as flavouring agents.
+
+Q. In a soap micelle formed in water, the hydrocarbon tails:
+* point inwards, towards the oil or dirt
+- point outwards, towards the water
+- break away from the ionic ends
+- lie only on the surface of the container
+> The hydrocarbon tail mixes with oil, and the ionic end stays in contact with the water. So the dirt is pulled out.
+
+Q. Which is the first member of the alkane series that has structural isomers?
+* Butane
+- Methane
+- Ethane
+- Propane
+> Butane, C₄H₁₀, has two isomers: a straight chain and a branched chain.
 
 Q. The general formula of alkynes, which have one triple bond, is:
 * CₙH₂ₙ₋₂
@@ -757,13 +1289,6 @@ Q. The property of carbon atoms to form bonds with other carbon atoms and make l
 - saponification
 > The C–C bond is strong and stable. Together with the valency of 4, this gives a very large number of carbon compounds.
 
-Q. Ethanoic acid reacts with ethanol in the presence of an acid catalyst. The product is:
-* a sweet-smelling ester
-- a soap
-- a saturated hydrocarbon
-- carbon dioxide gas
-> This is esterification. Esters are used in perfumes and as flavouring agents.
-
 Q. Saturated hydrocarbons burn with a clean blue flame. Unsaturated hydrocarbons usually burn with:
 * a yellow flame with black smoke
 - a green flame without smoke
@@ -777,20 +1302,6 @@ Q. Pure ethanoic acid is called glacial acetic acid because it:
 - is prepared from ice
 - has the colour of ice at all temperatures
 > Its melting point is 290 K (about 17 °C), so it becomes an ice-like solid in winter.
-
-Q. In a soap micelle formed in water, the hydrocarbon tails:
-* point inwards, towards the oil or dirt
-- point outwards, towards the water
-- break away from the ionic ends
-- lie only on the surface of the container
-> The hydrocarbon tail mixes with oil, and the ionic end stays in contact with the water. So the dirt is pulled out.
-
-Q. Which is the first member of the alkane series that has structural isomers?
-* Butane
-- Methane
-- Ethane
-- Propane
-> Butane, C₄H₁₀, has two isomers: a straight chain and a branched chain.
 
 Q. Graphite is soft and slippery because:
 * its layers of carbon atoms can slide over one another

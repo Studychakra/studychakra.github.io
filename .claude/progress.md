@@ -62,3 +62,10 @@ Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owne
 - **Live** on `main` since 1 January 2027.
 
 Nothing is unfinished here. To change or add questions: edit the text or the writers in `tools/rrb-je/`, run `python3 tools/rrb-je/build.py`, then `node tools/rrb-je/check.mjs`. Spare questions stand at the end of some chapters in the text files.
+
+# RRB JE: questions at the real level, current affairs folder, analysis (2 January 2027)
+
+Asked: questions as in the real October 2026 papers (many situation questions in science; awareness by the weight of the topics), in the Mechanical folder; a new topic-wise current affairs folder for the last 6 months (sports and Khelo India, defence, appointments, important dates, IIT inventions and others); an analysis of the 2026 papers (topics, repeated types, toughest shift, how to cover it). The owner said yes for going live after extra cross-checking of every question.
+
+- Done: 226 new science questions in `tools/rrb-je/science1.txt` to `science3.txt` (new ones first in each chapter, the older ones after them are partly spare). Tests built, all read again. Not live yet.
+- Next step: (1) new questions for `awareness1.txt` to `awareness3.txt` (longer, with context); (2) current affairs July to December 2026 by topic, new group in the section `mechanical`, each fact checked by search; (3) analysis page with counts and own words only, no real questions; (4) checks, then push to `main`.
