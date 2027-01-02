@@ -1,8 +1,8 @@
 # Progress
 
-Last update: 2 January 2027. One change waits for the owner's yes: the new formula cards.
+Last update: 2 January 2027. Everything that the owner asked for is done and live.
 
-## Asked on 2 January 2027: formula cards (ready on the work branch, not live yet)
+## Asked on 2 January 2027: formula cards (live, `b2c0937`)
 "All formulas should be well written, signify every term, colour coded cards." Done: every formula has a list of its symbols with meaning and unit, and a card in the colour of its subject.
 - `assets/js/formula-card.js` draws the card on the Formulas page, flash cards, Saved and the home page. Colours: `TONE` there and "more colours" in `site.css`.
 - Data: field `s` in `content/formulas.json` (43 open formulas). The locked pack has the same field (437 formulas). To change only the formulas of the pack: `node tools/lock.mjs formulas mech-study <file>`.
@@ -30,7 +30,7 @@ Asked later the same day:
 4. Whatever the learner types (Hindi, Odia, off-topic) comes out in English, and a choice of Indian, British and American English.
 
 ## Next step
-After the owner's yes: push the formula cards to `main` and compare the live files. Otherwise only if the owner asks:
+Nothing is unfinished. Only if the owner asks:
 - Real AI in the open talk: the owner must first switch on Firebase AI Logic (Gemini) in the Firebase console. Google allows it for users of 18 and older only, and the free limits are shared by all students. Nothing is built for it yet.
 - A recorded-like woman's voice for freely typed text needs a small voice model from huggingface.co, which this environment cannot reach. Today the phone's own voice reads typed text.
 
