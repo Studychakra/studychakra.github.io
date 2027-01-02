@@ -26,7 +26,7 @@ self.SITE = {
     'assets/translate/bergamot-translator-worker.js': '748b2418418a',
     'assets/js/core.js': '5294c1ad136a',
     'assets/js/store.js': 'fc0334c1ee86',
-    'assets/js/lock.js': 'a44038d88ccb',
+    'assets/js/lock.js': '744290241c8a',
     'assets/js/count.js': 'dedf5554fc24',
     'assets/js/account.js': '27a8bd388453',
     'assets/js/math.js': 'dfcf73028cb0',

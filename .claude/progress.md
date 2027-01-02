@@ -2,6 +2,13 @@
 
 Last update: 2 January 2027.
 
+## Asked on 2 January 2027: previous-year questions of RRB JE CBT 1 (folder live, explanations in work)
+"Add last year's real CBT 1 questions in a folder, chapter-wise, Mathematics, Reasoning and General Science apart, at once, and put it live." The owner said yes to keeping them behind the Mech Study lock.
+- Folder `rrb-je-cbt1-pyq`, 47 chapter tests, 600 questions (also General Awareness), only in the locked pack `content/locked/mech-study/`. The plain text must never be committed.
+- New command: `node tools/lock.mjs add mech-study <folder>` adds or replaces tests and keeps the key, so everyone who is let in stays in. A group with `after` stands behind that folder.
+- Also asked: from now on every explanation long, point by point, numericals line by line. The rule is in `.claude/CLAUDE.md`.
+- Next step: write the explanations of these 600 questions in that way (Mathematics first), add them with the same command, live. If the work stops: `unpack` the pack into the scratchpad; the tests are in it. What is already rewritten has "**Given**" or "**Step" or "**Why" in `x`.
+
 ## Asked on 2 January 2027: page stays at "Loading…" on the phone (live)
 Cause: with a weak signal the page waited up to 3 seconds for each of five steps, one after the other (15 s), and after an update old and new scripts could mix, and then the page never opened. Now `sw-core.js` opens pages from the device, one complete version at a time; `assets/js/theme.js` repairs a stuck page or offers "Try again". A new list of tests that comes late is shown by the page itself (reload, or the bar "New tests have arrived"); "Thermodynamics" also leads to its topic-wise folder. After a change in a page, script or style: `node tools/stamp.mjs`.
 

@@ -27,7 +27,7 @@ export async function addLocked(c) {
   await Promise.all(c.locks.filter(l => mine[l.id]).map(async l => {
     try {
       const lockKey = await aes(b64(mine[l.id])), d = await readJSON({ file: l.index, lockKey }), mark = x => ({ ...x, lockKey, lock: l.name });
-      for (const [s, groups] of Object.entries(d.groups || {})) for (const g of groups) if (c.sec[s] && !c.sec[s].groups.some(x => x.id === g.id)) c.sec[s].groups.push(g);
+      for (const [s, groups] of Object.entries(d.groups || {})) for (const g of groups) if (c.sec[s] && !c.sec[s].groups.some(x => x.id === g.id)) { const l = c.sec[s].groups, i = l.findIndex(x => x.id === g.after); l.splice(i < 0 ? l.length : i + 1, 0, g); }   // "after": the folder it stands behind
       c.tests.push(...d.tests.map(mark)); c.materials.push(...d.materials.map(mark)); c.formulas.push(...(d.formulas || []));
       l.open = true;
     } catch (e) { if (e.name === 'OperationError') { const o = saved(); delete o[l.id]; keep(o); } else l.offline = true; }   // the owner changed the password, or no internet

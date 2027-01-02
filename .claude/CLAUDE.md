@@ -17,3 +17,9 @@ The usage limit or the session can end at any moment. So:
 - Push to `main` only after the owner says yes for that change.
 - When tests in `content/tests/` change, raise `version` in `content/catalog.json`.
 - When a page, script or style changes (any file listed in `sw.js` or `typing/sw.js`), run `node tools/stamp.mjs` before the commit. Without it, phones keep the old version.
+
+## Explanations of questions
+The owner asked for this on 2 January 2027, for every question written from then on:
+- Write the explanation in detail, point by point, so that it also serves for revision. Not one short line.
+- A numerical goes line by line: what is given, the formula, the values put in, each step of the calculation, the answer with its unit.
+- A theory question says why the right option is right, the rule or fact behind it, and where useful why the other options are wrong.
