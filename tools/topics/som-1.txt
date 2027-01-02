@@ -376,7 +376,7 @@ Q. A cube is under an equal stress σ on all sides. Its volumetric strain is
 - $\frac{\sigma}{3E}$
 > It is the sum of the three equal strains.
 
-Q. The strain in the direction x under the stresses σₓ and σ_y is
+Q. The strain in the direction x under the stresses $\sigma_x$ and $\sigma_y$ is
 * $\frac{1}{E}(\sigma_x - \mu \sigma_y)$
 - $\frac{1}{E}(\sigma_x + \mu \sigma_y)$
 - $\frac{1}{E}(\mu \sigma_x - \sigma_y)$
@@ -514,7 +514,7 @@ Q. Complementary shear stresses on planes at a right angle to each other are
 - in the ratio 2 : 1
 > Otherwise the element would turn. They point both towards or both away from the common edge.
 
-Q. Two thin plates are pulled in both directions by the same stress σ. The strain in each direction is
+Q. A thin plate is pulled in two directions at a right angle by the same stress σ. The strain in each direction is
 * $\frac{\sigma}{E}(1 - \mu)$
 - $\frac{\sigma}{E}(1 + \mu)$
 - $\frac{2\sigma}{E}$

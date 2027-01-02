@@ -48,6 +48,20 @@ SUBJECTS = [dict(
         ('Dimensional analysis and model laws', 'dimensions', 'dimensional analysis and model laws', "dimensions, Buckingham's theorem, dimensionless numbers, similarity and models"),
         ('Hydraulic turbines', 'turbines', 'hydraulic turbines', 'Pelton, Francis and Kaplan turbines, draft tube, efficiencies, specific speed and governing'),
         ('Pumps', 'pumps', 'centrifugal and reciprocating pumps', 'priming, cavitation, head, power, similar pumps, slip, air vessels and other hydraulic machines'),
+    ]), dict(
+    files='som-*.txt', first='som-3.txt', section='mechanical', group='som-topics', name='Strength of Materials: topic-wise questions', after='som', title='Strength of Materials {}: {}', id='som-topic-',
+    topics=[
+        ('Simple stress and strain', 'stress-strain', 'simple stress and strain', "Hooke's law, elongation of bars, tapering bars, own weight, shear and factor of safety"),
+        ('Elastic constants and volumetric strain', 'elastic-constants', 'elastic constants and volumetric strain', "Poisson's ratio, E, G and K, their relations, and change of volume"),
+        ('Temperature stress, compound bars and strain energy', 'thermal-energy', 'temperature stress, compound bars and strain energy', 'heated bars, composite bars, resilience, sudden loads and impact'),
+        ('Mechanical properties and testing of materials', 'testing', 'mechanical properties and testing', 'stress–strain diagram, ductility, hardness, creep, fatigue and the usual tests'),
+        ('Shear force and bending moment', 'sfd-bmd', 'shear force and bending moment', 'reactions, diagrams, cantilevers, simply supported and fixed beams, and contraflexure'),
+        ('Bending stress and shear stress in beams', 'bending', 'bending stress and shear stress in beams', 'bending equation, section modulus, second moment of area and shear stress in sections'),
+        ('Deflection of beams', 'deflection', 'deflection of beams', 'slope and deflection formulas, moment area method, stiffness and propped beams'),
+        ("Principal stresses, Mohr's circle and theories of failure", 'principal', "principal stresses, Mohr's circle and theories of failure", "stresses on inclined planes, Mohr's circle, combined bending and torsion, and theories of failure"),
+        ('Torsion of shafts and springs', 'torsion', 'torsion of shafts and springs', 'torsion equation, power, hollow shafts, helical and leaf springs'),
+        ('Columns and struts', 'columns', 'columns and struts', "Euler's and Rankine's formulas, effective length, slenderness ratio and eccentric loads"),
+        ('Thin and thick cylinders', 'cylinders', 'thin and thick cylinders', "hoop and longitudinal stress, spheres, strains, Lame's equations and compound cylinders"),
     ])]
 
 
