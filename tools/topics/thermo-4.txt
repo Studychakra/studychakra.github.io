@@ -167,7 +167,7 @@ Q. Steam that is just dry has the dryness fraction
 - 100
 > Saturated water has 0. For superheated steam and subcooled water the dryness fraction has no meaning.
 
-Q. Wet steam expands isentropically in a turbine from a high to a low pressure. Starting from the dry saturated state, it becomes
+Q. Dry saturated steam expands isentropically in a turbine. It becomes
 * wet
 - superheated
 - dry saturated
@@ -952,7 +952,7 @@ Q. A gas turbine has an efficiency of 40%. Its exhaust heat goes completely to a
 - 70%
 - 12%
 - 35%
-> $\eta = \eta_1 + \eta_2 - \eta_1 \eta_2 = 0.4 + 0.3 - 0.12 = 0.58$.
+> $\eta = \eta_1 + \eta_2 - \eta_1 \eta_2$ = 0.4 + 0.3 − 0.12 = 0.58.
 = near(.4 + .3 - .12, .58)
 
 Q. A plant that gives electricity and useful heat from the same fuel is called

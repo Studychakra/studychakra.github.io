@@ -515,7 +515,7 @@ Q. A shaft turns at 1,500 rpm with a torque of 200 N·m. What is its power?
 - 15.7 kW
 - 300 kW
 - 62.8 kW
-> $P = \frac{2 \pi N T}{60} = \frac{2 \pi \times 1500 \times 200}{60} = 31{,}416$ W.
+> $P = \frac{2 \pi N T}{60}$ = 2π × 1,500 × 200 ÷ 60 = 31,416 W.
 = near(2 * pi * 1500 * 200 / 60, 31416)
 
 Q. A spring with a stiffness of 200 kN/m is pressed by 0.1 m from its free length. How much work is stored?

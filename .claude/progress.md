@@ -2,7 +2,12 @@
 
 Last update: 2 January 2027.
 
-## Asked on 2 January 2027: weekly current affairs and an Odisha folder (in work)
+## Asked on 2 January 2027: Thermodynamics by topic (live)
+"Short questions on all important topics, at least 35 to 50 for each topic, in a folder of its own, put it live directly." Done: group `thermo-topics` "Thermodynamics: topic-wise questions" in Engineering exams, 12 tests, 485 questions, 159 calculations checked by the builder.
+- Source `tools/topics/thermo-1.txt` to `-4.txt`, builder `tools/topics/build.py` (its first lines explain how to add questions or another subject). Check: `node tools/rrb-je/check.mjs`.
+- Next step: nothing open. The same can be made for other subjects when the owner asks.
+
+## Asked on 2 January 2027: weekly current affairs and an Odisha folder (live)
 The owner said yes to: new questions in the current affairs folder **every week until the exam**, and a folder "Current affairs and Odisha GK" in the Odisha exams section, topic-wise and chapter-wise, also with new questions every week. These additions may go live without a new question, but only after every fact is cross-checked ("थोड़ा ज़्यादा चेक कीजिएगा, क्रॉस चेक करके फिर लाइव कर दीजिएगा").
 One file for each week, `tools/current-affairs/weekly/YYYY-MM-DD.txt`; the topic name decides the folder; the builder only adds at the end of a test, so old numbers stay. How to do it: `tools/current-affairs/README.md`.
 - Live (`f72b2ce`), scheduled task every Saturday 10:47 India time is set. First week `weekly/2027-01-02.txt` (40 Odisha news questions from November 2026 to 2 January 2027, 46 on Odisha GK), group `odisha-ca` in the section `odisha`, 47 older tests are shown there too (`SHOWN` in `build.py`; in the catalog `also` and `topicIn`, read by `inGroup`, `inSection`, `topicIn` in `core.js`).

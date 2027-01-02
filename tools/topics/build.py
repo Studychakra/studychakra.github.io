@@ -1,0 +1,147 @@
+"""Makes the topic-wise tests of an engineering subject: one test for each topic, all in a folder of its own.
+
+    python3 tools/topics/build.py            writes the tests, the catalog entries and the sitemap
+    python3 tools/topics/build.py --check    only checks
+
+Questions are in thermo-*.txt: '## topic', 'Q. ', '* right', '- wrong' (3), '> explanation'. A question with numbers has a last line
+'= ...': the calculation in Python, which must be true. near(a, b) allows 1%. After a build: node tools/rrb-je/check.mjs
+Another subject: add its files and a line in SUBJECTS. To add questions later, put them at the end of a file with a new name
+(thermo-5.txt): each file is mixed on its own, so the numbers of the older questions stay.
+"""
+import json
+import math
+import random
+import sys
+import time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / 'rrb-je'))
+import build as rrb  # noqa: E402
+
+SUBJECTS = [dict(
+    files='thermo-*.txt', section='mechanical', group='thermo-topics', name='Thermodynamics: topic-wise questions', after='thermo', title='Thermodynamics {}: {}', id='thermo-topic-',
+    topics=[     # name of the topic, end of the id, short title, what the test is about
+        ('Basics: system, pressure, volume and temperature', 'basics', 'system, pressure, volume and temperature', 'kinds of systems, properties, the zeroth law, temperature scales, gauge and absolute pressure, and the gas laws'),
+        ('Isochoric, isobaric, isothermal and adiabatic processes', 'processes', 'isochoric, isobaric, isothermal and adiabatic processes', 'constant volume, pressure, temperature, enthalpy and entropy, the polytropic law, and the work and heat of each process'),
+        ('Heat, work and internal energy', 'first-law', 'heat, work and internal energy', 'kinds of work, signs, the first law, cycles and internal energy'),
+        ('Enthalpy, specific heats and throttling', 'enthalpy', 'enthalpy, specific heats and throttling', 'enthalpy, the two specific heats, latent heat, isenthalpic processes and the Joule–Thomson effect'),
+        ('Nozzles, turbines and compressors (steady flow)', 'steady-flow', 'nozzles, turbines and compressors', 'the steady flow energy equation, nozzles, turbines, compressors, pumps and heat exchangers'),
+        ('Second law and Carnot cycle', 'second-law', 'second law and Carnot cycle', 'heat engines, refrigerators and heat pumps, the Carnot cycle and its limits'),
+        ('Entropy', 'entropy', 'entropy', 'entropy generation, the increase of entropy, change of phase, T–s diagrams and entropy changes of gases and solids'),
+        ('Available energy and thermodynamic relations', 'exergy', 'available energy and thermodynamic relations', 'exergy, irreversibility, Gibbs and Helmholtz functions, Maxwell relations and the Clapeyron equation'),
+        ('Steam and pure substances', 'steam', 'steam and pure substances', 'phase rule, triple and critical point, dryness fraction, steam tables and the Mollier diagram'),
+        ('Ideal gases, real gases and mixtures', 'gases', 'ideal gases, real gases and mixtures', 'compressibility factor, van der Waals equation, partial pressures and mixtures'),
+        ('Gas power cycles: Otto, Diesel, Dual and Brayton', 'gas-cycles', 'Otto, Diesel, Dual and Brayton cycles', 'efficiency, compression and cut-off ratio, mean effective pressure, regeneration and intercooling'),
+        ('Steam power cycles: Rankine, reheat and regeneration', 'steam-cycles', 'Rankine cycle, reheat and regeneration', 'efficiency, steam and heat rate, condenser, feed water heating and combined plants'),
+    ])]
+
+
+def near(a, b, off=.01):
+    return abs(a - b) <= off * max(abs(b), 1e-9)
+
+
+CALC = dict(near=near, ln=math.log, sqrt=math.sqrt, pi=math.pi, abs=abs, __builtins__={})
+
+
+def read(f):
+    """The questions of one file, and how many calculations were done."""
+    out, topic, q = [], '', None
+    for n, line in enumerate(f.read_text('utf-8').split('\n'), 1):
+        at, text = f'{f.name}:{n}', line[2:].strip()
+        if line.startswith('## '):
+            topic = line[3:].strip()
+        elif line.startswith('Q. '):
+            q = dict(k=at, c=topic, q=line[3:].strip(), r=[], w=[], x=[], sum=False)
+            out.append(q)
+        elif line[:2] in ('* ', '- ', '> '):
+            q[{'*': 'r', '-': 'w', '>': 'x'}[line[0]]].append(text)
+        elif line.startswith('= '):
+            assert eval(text, CALC) is True, f'{at}: the calculation is wrong: {text}'
+            q['sum'] = True
+        else:
+            assert not line.strip(), f'{at}: a line in the wrong place'
+    for q in out:
+        assert len(q['r']) == 1 and len(q['w']) == 3 and len(q['x']) == 1, f"{q['k']}: needs one right option, three wrong ones and an explanation"
+        q['r'], q['x'] = q['r'][0], q['x'][0]
+    return out
+
+
+def collect():
+    out = {}
+    for s in SUBJECTS:
+        files = [(f.name, read(f)) for f in sorted(HERE.glob(s['files']))]
+        lost = {q['c'] for _, l in files for q in l} - {t[0] for t in s['topics']}
+        assert not lost, f'unknown topics: {lost}'
+        for no, (topic, end, short, about) in enumerate(s['topics'], 1):
+            l = []
+            first = [q for name, part in files if name <= 'thermo-4.txt' for q in part if q['c'] == topic]      # the first files were made together
+            for name, part in [('', first)] + [(f' {name}', [q for q in part if q['c'] == topic]) for name, part in files if name > 'thermo-4.txt']:
+                rng = random.Random(f'order {s["id"]}{end}{name}')
+                rng.shuffle(part)
+                l += [dict(q=q['q'], o=o, a=a, x=q['x'], t=topic, k=q['k'], sum=q['sum']) for q, (o, a) in zip(part, rrb.place(part, rng) if part else [])]
+            sums = sum(q['sum'] for q in l)
+            out[s['id'] + end] = s, dict(
+                lang='English', marks=1, secs=45, daily=True, sample=False, origin='original', originNote='written by this website for topic-wise practice. Every calculation was checked by a program.',
+                section=s['section'], type='chapter', neg=.25, negText='0.25', id=s['id'] + end, title=s['title'].format(no, short), group=s['group'], topic=topic,
+                desc=f'{len(l)} short questions, {sums} of them with a small calculation: {about}.', count=len(l), file=f"content/tests/{s['id']}{end}.json"), l
+    return out
+
+
+def save(tests):
+    cat_file, changed, today = rrb.ROOT / 'content/catalog.json', 0, time.strftime('%Y-%m-%d')
+    cat = json.loads(cat_file.read_text('utf-8'))
+    before = rrb.pack(cat)
+    for name, (_, t, l) in tests.items():
+        f = rrb.ROOT / t['file']
+        text = rrb.pack({'questions': [dict(id=f'q{i}', q=q['q'], o=q['o'], a=q['a'], x=q['x'], t=q['t']) for i, q in enumerate(l, 1)]})
+        if not f.exists() or f.read_text('utf-8') != text:
+            f.write_text(text, 'utf-8')
+            changed += 1
+    for s in SUBJECTS:
+        groups = next(x for x in cat['sections'] if x['id'] == s['section'])
+        others = [g for g in groups['groups'] if g['id'] != s['group']]
+        at = next(i for i, g in enumerate(others) if g['id'] == s['after']) + 1
+        groups['groups'] = others[:at] + [dict(id=s['group'], name=s['name'], topics=[t[0] for t in s['topics']])] + others[at:]
+    old = {t['id']: t for t in cat['tests']}
+    top = max(t.get('seq', 0) for t in cat['tests'] + cat['materials'] if t['id'] not in tests and t.get('seq', 0) < 1e9)
+    for i, (name, (_, t, l)) in enumerate(tests.items()):
+        was = old.get(name, {})
+        t.update(added=was['added'] if was and was['count'] == len(l) else today, seq=was.get('seq', top + len(tests) - i))
+        if was:
+            was.clear()
+            was.update(t)
+        else:
+            cat['tests'].append(t)
+    if changed or rrb.pack(cat) != before:
+        cat['version'] = rrb.base36(int(time.time() * 1000))
+        cat['updated'] = today
+        cat_file.write_text(rrb.pack(cat), 'utf-8')
+    site = rrb.ROOT / 'sitemap.xml'
+    lines = site.read_text('utf-8').split('\n')
+    here = [i for i, l in enumerate(lines) if '/test.html?id=' in l]
+    add = [l for l in (f'<url><loc>https://studychakra.github.io/test.html?id={n}</loc></url>' for n in tests) if l not in lines]
+    if add:
+        lines[here[-1] + 1:here[-1] + 1] = add
+        site.write_text('\n'.join(lines), 'utf-8')
+    print(f'{changed} test files written, {len(add)} lines added to the sitemap, catalog version {cat["version"]}')
+
+
+def main(args):
+    tests = collect()
+    lists = {n: l for n, (_, _, l) in tests.items()}
+    bad, close = rrb.check(lists, [])
+    rrb.report(lists)
+    for c in sorted((c for c in close if c[1] not in tests), key=lambda c: -c[0]):
+        print('CLOSE', *c, sep=' | ')
+    for b in bad:
+        print('BAD', b)
+    print(f"{len(tests)} tests, {sum(map(len, lists.values()))} questions, {sum(q['sum'] for l in lists.values() for q in l)} calculations right, {len(bad)} problems")
+    if bad:
+        raise SystemExit(1)
+    if '--check' not in args:
+        save(tests)
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])
