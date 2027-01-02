@@ -1,0 +1,1013 @@
+## Shear force and bending moment
+
+Q. The shear force at a section of a beam is
+* the sum of all vertical forces on one side of the section
+- the sum of all moments on one side of the section
+- the sum of all loads on the whole beam
+- the reaction at the nearer support
+> The sum of the moments on one side is the bending moment.
+
+Q. The relation between the shear force F and the bending moment M is
+* $F = \frac{dM}{dx}$
+- $M = \frac{dF}{dx}$
+- $F = \frac{d^2M}{dx^2}$
+- $F = M x$
+> So the area of the shear force diagram between two points gives the change of the bending moment.
+
+Q. The slope of the shear force diagram at a point is equal to
+* the load per unit length at that point
+- the bending moment at that point
+- the slope of the beam at that point
+- the reaction
+> $\frac{dF}{dx} = -w$. Where there is no load, the shear force diagram is horizontal.
+
+Q. The bending moment is largest where the shear force
+* is zero or changes its sign
+- is largest
+- is constant
+- jumps to the largest value
+> Its derivative is zero there. At a free end or a hinge M is zero too, so look at all such points.
+
+Q. A simply supported beam of span L has a point load W in the middle. What is the largest bending moment?
+* $\frac{WL}{4}$
+- $\frac{WL}{8}$
+- $\frac{WL}{2}$
+- $WL$
+> Each reaction is W/2, and W/2 × L/2 = WL/4.
+
+Q. A simply supported beam of span L has a uniform load w per unit length. What is the largest bending moment?
+* $\frac{wL^2}{8}$
+- $\frac{wL^2}{4}$
+- $\frac{wL^2}{2}$
+- $\frac{wL^2}{12}$
+> It acts in the middle. With the total load W = wL it is WL/8.
+
+Q. A cantilever of length L has a point load W at its free end. What is the largest bending moment?
+* $WL$ at the fixed end
+- $WL$ at the free end
+- $\frac{WL}{2}$ at the fixed end
+- $\frac{WL}{4}$ in the middle
+> The moment grows in a straight line from the free end.
+
+Q. A cantilever of length L has a uniform load w per unit length. What is the largest bending moment?
+* $\frac{wL^2}{2}$
+- $\frac{wL^2}{8}$
+- $wL^2$
+- $\frac{wL^2}{6}$
+> The total load wL acts at the distance L/2 from the fixed end.
+
+Q. A simply supported beam of 6 m carries 20 kN in the middle. What is the largest bending moment?
+* 30 kN·m
+- 60 kN·m
+- 15 kN·m
+- 120 kN·m
+> 20 × 6 ÷ 4 = 30 kN·m.
+= 20 * 6 / 4 == 30
+
+Q. A simply supported beam of 4 m has a uniform load of 10 kN/m. What is the largest bending moment?
+* 20 kN·m
+- 40 kN·m
+- 80 kN·m
+- 10 kN·m
+> 10 × 4² ÷ 8 = 20 kN·m.
+= 10 * 16 / 8 == 20
+
+Q. A cantilever of 2 m has a uniform load of 5 kN/m. What is the bending moment at the fixed end?
+* 10 kN·m
+- 20 kN·m
+- 2.5 kN·m
+- 5 kN·m
+> 5 × 2² ÷ 2 = 10 kN·m.
+= 5 * 4 / 2 == 10
+
+Q. A simply supported beam of span L has a load W at the distance a from one end and b from the other. What is the moment below the load?
+* $\frac{W a b}{L}$
+- $\frac{W a}{L}$
+- $\frac{W L}{a b}$
+- $W a b$
+> With a = b = L/2 it gives WL/4.
+
+Q. A load of 12 kN acts 2 m from the left end of a simply supported beam of 6 m. What is the reaction at the left end?
+* 8 kN
+- 4 kN
+- 6 kN
+- 12 kN
+> 12 × 4 ÷ 6 = 8 kN. The nearer support carries more.
+= 12 * 4 / 6 == 8
+
+Q. A point load causes in the shear force diagram
+* a sudden jump
+- a sloping line
+- a parabola
+- no change
+> The jump is as large as the load. In the bending moment diagram it causes a corner.
+
+Q. Under a uniform load, the bending moment diagram is
+* a parabola
+- a straight sloping line
+- a horizontal line
+- a cubic curve
+> The shear force diagram is a sloping straight line there.
+
+Q. Under a load that grows in a straight line (triangular load), the bending moment diagram is
+* a cubic curve
+- a parabola
+- a straight line
+- a horizontal line
+> Each integration raises the power by one: load 1, shear force 2, bending moment 3.
+
+Q. Between two point loads, where the beam has no load, the bending moment diagram is
+* a straight line
+- a parabola
+- a cubic curve
+- a circle
+> The shear force is constant there.
+
+Q. A point where the bending moment changes its sign is called
+* point of contraflexure
+- point of maximum deflection
+- neutral point
+- shear centre
+> The beam changes there from sagging to hogging. Such points are found in beams with overhangs and in fixed beams.
+
+Q. A sagging bending moment causes
+* tension at the bottom and compression at the top
+- compression at the bottom and tension at the top
+- tension on both sides
+- shear only
+> The beam bends like a smile. Hogging is the opposite, as in a cantilever.
+
+Q. Concrete is weak in tension. In a cantilever balcony, where must the steel bars be?
+* Near the top
+- Near the bottom
+- In the middle
+- At the free end only
+> The cantilever is hogging, so the top is in tension.
+
+Q. A couple M acts at a point of a beam. The bending moment diagram there has
+* a sudden jump
+- a corner only
+- no change
+- a parabola
+> The shear force diagram does not show the couple at that point.
+
+Q. Two equal loads W act on a simply supported beam, each at the distance a from its end. Between the loads
+* the bending moment is constant, $W a$
+- the shear force is W
+- the bending moment is zero
+- the bending moment is $\frac{W a}{2}$
+> This is pure bending, because the shear force is zero. Four-point bending tests use it.
+
+Q. A beam with more supports than are needed for equilibrium is called
+* statically indeterminate
+- statically determinate
+- simply supported
+- a cantilever
+> Fixed beams, continuous beams and propped cantilevers are examples. The deflection is also needed to find the reactions.
+
+Q. A beam with both ends built in has a uniform load w. What is the moment at its ends?
+* $\frac{wL^2}{12}$
+- $\frac{wL^2}{8}$
+- $\frac{wL^2}{24}$
+- $\frac{wL^2}{2}$
+> In the middle it is $\frac{wL^2}{24}$. A simply supported beam has $\frac{wL^2}{8}$ there, which is much more.
+
+Q. A beam with both ends built in has a point load W in the middle. What is the moment at the ends and in the middle?
+* $\frac{WL}{8}$ at both places
+- $\frac{WL}{4}$ at both places
+- $\frac{WL}{12}$ at both places
+- $\frac{WL}{8}$ at the ends and zero in the middle
+> The signs are opposite: hogging at the ends and sagging in the middle.
+
+Q. Where are the points of contraflexure of a fixed beam with a point load in the middle?
+* At L/4 from each end
+- At L/2
+- At the ends
+- At L/3 from each end
+> The moment is −WL/8 at the end and rises by W/2 for each metre, so it is zero at x = L/4.
+
+Q. What is the largest shear force in a simply supported beam with a uniform load w?
+* $\frac{wL}{2}$ at the supports
+- $wL$ at the supports
+- $\frac{wL}{2}$ in the middle
+- $\frac{wL}{4}$ at the supports
+> In the middle it is zero.
+
+Q. The total load on a simply supported beam stays the same. When it is spread uniformly instead of acting in the middle, the largest bending moment is
+* halved
+- doubled
+- the same
+- one-fourth
+> WL/8 in place of WL/4.
+
+Q. A simply supported beam with overhangs on both sides can be designed with equal hogging and sagging moments. Why is this good?
+* The largest moment becomes as small as possible
+- The shear force becomes zero
+- The load becomes smaller
+- The supports can be left out
+> With a uniform load each support then stands at about 0.207 L from the end.
+
+Q. A propped cantilever with a uniform load w has what reaction at the prop?
+* $\frac{3wL}{8}$
+- $\frac{5wL}{8}$
+- $\frac{wL}{2}$
+- $\frac{wL}{4}$
+> The fixed end carries $\frac{5wL}{8}$. The prop is at the free end and at the same level.
+
+Q. The shear force at a section is 5 kN and stays constant for 3 m. By how much does the bending moment change over this length?
+* 15 kN·m
+- 5 kN·m
+- 1.67 kN·m
+- 45 kN·m
+> Change of moment = area of the shear force diagram = 5 × 3.
+= 5 * 3 == 15
+
+Q. A roller support can give
+* one reaction, at a right angle to the surface
+- two reactions
+- two reactions and a moment
+- a moment only
+> A hinge gives two and a fixed end three: two forces and a moment.
+
+Q. What is the bending moment at the free end of a cantilever without a couple there?
+* Zero
+- The largest value
+- $\frac{WL}{2}$
+- $WL$
+> At simple supports at the ends of a beam it is zero too.
+
+Q. A simply supported beam has a load that grows from zero at one end to w at the other. Its largest moment is at which distance from the unloaded end?
+* $\frac{L}{\sqrt{3}}$
+- $\frac{L}{2}$
+- $\frac{2L}{3}$
+- $\frac{L}{3}$
+> The shear force is zero at 0.577 L. The moment there is $\frac{wL^2}{9\sqrt{3}}$.
+= near(1 / sqrt(3), .577)
+
+Q. A wheel load moves over a simply supported bridge. When is the largest bending moment the greatest?
+* When the load is in the middle
+- When the load is at a support
+- When the load is at L/3
+- It is always the same
+> M = Wab/L has its greatest value for a = b. The shear force is the greatest with the load next to a support.
+
+## Bending stress and shear stress in beams
+
+Q. The bending equation is
+* $\frac{M}{I} = \frac{\sigma}{y} = \frac{E}{R}$
+- $\frac{M}{I} = \frac{\sigma}{R} = \frac{E}{y}$
+- $\frac{M}{y} = \frac{\sigma}{I} = \frac{E}{R}$
+- $\frac{I}{M} = \frac{\sigma}{y} = \frac{R}{E}$
+> y is the distance from the neutral axis and R the radius of curvature.
+
+Q. In the theory of simple bending it is assumed that plane sections
+* stay plane after bending
+- become curved
+- turn into circles
+- do not turn
+> It means that the strain grows in a straight line with the distance from the neutral axis.
+
+Q. The neutral axis of a beam is the line where the bending stress is
+* zero
+- largest in tension
+- largest in compression
+- equal to the shear stress
+> In simple bending of an elastic beam it goes through the centroid of the section.
+
+Q. The bending stress in a beam section is the largest
+* at the top or the bottom
+- at the neutral axis
+- at the centroid
+- at half of the depth between the centre and the edge
+> It is proportional to the distance y from the neutral axis.
+
+Q. The section modulus Z is
+* $\frac{I}{y_{max}}$
+- $I y_{max}$
+- $\frac{y_{max}}{I}$
+- $\frac{A}{y_{max}}$
+> The largest stress is M ÷ Z. A large Z means a strong section.
+
+Q. What is the section modulus of a rectangle with the width b and the depth d?
+* $\frac{b d^2}{6}$
+- $\frac{b d^3}{12}$
+- $\frac{b d^2}{12}$
+- $\frac{b^2 d}{6}$
+> $\frac{b d^3}{12}$ is its second moment of area.
+
+Q. What is the section modulus of a solid round bar of diameter d?
+* $\frac{\pi d^3}{32}$
+- $\frac{\pi d^4}{64}$
+- $\frac{\pi d^3}{16}$
+- $\frac{\pi d^4}{32}$
+> $\frac{\pi d^3}{16}$ is the polar modulus, used in torsion.
+
+Q. A beam of rectangular section is turned from flat to upright. Its size is 50 mm × 200 mm. Its strength in bending becomes
+* 4 times
+- 2 times
+- 16 times
+- the same
+> $Z = \frac{b d^2}{6}$: 50 × 200² against 200 × 50², which is 4 : 1. That is why beams are placed upright.
+= 50 * 200 ** 2 / (200 * 50 ** 2) == 4
+
+Q. The depth of a rectangular beam is doubled. The bending moment that it can carry becomes
+* 4 times
+- 2 times
+- 8 times
+- the same
+> Z grows with d². Its stiffness grows with d³ and becomes 8 times.
+
+Q. A beam of 100 mm × 200 mm (upright) carries a moment of 20 kN·m. What is the largest bending stress?
+* 30 MPa
+- 15 MPa
+- 60 MPa
+- 3 MPa
+> Z = 100 × 200² ÷ 6 = 666,667 mm³, and 20 × 10⁶ ÷ 666,667 = 30.
+= near(20e6 / (100 * 200 ** 2 / 6), 30)
+
+Q. Why are I-sections used for beams?
+* Most of the material is far from the neutral axis
+- They are the easiest to paint
+- They have the largest area
+- They have no shear stress
+> Little material lies near the neutral axis, where the bending stress is small. So they are strong for their weight.
+
+Q. In an I-beam, which part carries most of the bending moment and which part most of the shear force?
+* The flanges the moment, the web the shear force
+- The web the moment, the flanges the shear force
+- The flanges both
+- The web both
+> The flanges take about 80% to 90% of the moment, and the web about 90% of the shear force.
+
+Q. The shear stress in a beam section is given by
+* $\frac{F A \bar{y}}{I b}$
+- $\frac{F I}{A \bar{y} b}$
+- $\frac{M y}{I}$
+- $\frac{F b}{I A \bar{y}}$
+> $A\bar{y}$ is the first moment of the area beyond the layer, and b is the width of the layer.
+
+Q. The shear stress in a rectangular beam is the largest
+* at the neutral axis
+- at the top
+- at the bottom
+- at the corners
+> It is zero at the top and bottom. The bending stress is just the other way round.
+
+Q. The largest shear stress in a rectangular section is how many times the mean shear stress?
+* 1.5
+- 1.33
+- 2
+- 1
+> For a solid round section it is 4/3.
+
+Q. The largest shear stress in a solid round section is how many times the mean shear stress?
+* 4/3
+- 3/2
+- 2
+- 9/8
+> For a thin round tube it is 2.
+
+Q. The shear stress over the depth of a rectangular section changes along
+* a parabola
+- a straight line
+- a circle
+- a cubic curve
+> It is zero at the edges and largest in the middle.
+
+Q. In a triangular section, the largest shear stress is
+* at half of the height
+- at the neutral axis
+- at the base
+- at the top corner
+> It is 1.5 times the mean stress. At the neutral axis it is 4/3 times the mean stress.
+
+Q. In a square section with a diagonal placed upright, the largest shear stress is
+* not at the neutral axis
+- at the neutral axis
+- at the top corner
+- at the bottom corner
+> It lies at the distance d/8 from the neutral axis (d = diagonal) and is 9/8 of the mean stress.
+
+Q. A beam of 100 mm × 200 mm carries a shear force of 40 kN. What is the largest shear stress?
+* 3 MPa
+- 2 MPa
+- 4 MPa
+- 6 MPa
+> Mean stress = 40,000 ÷ 20,000 = 2 MPa, and 1.5 × 2 = 3 MPa.
+= near(1.5 * 40000 / 20000, 3)
+
+Q. A strip of steel 2 mm thick is bent around a drum of 2 m radius. What is the bending stress? (E = 200 GPa)
+* 100 MPa
+- 200 MPa
+- 50 MPa
+- 400 MPa
+> $\sigma = \frac{E y}{R}$ = 200,000 × 1 ÷ 2,000 = 100.
+= near(200000 * 1 / 2000, 100)
+
+Q. Why are wire ropes made from many thin wires?
+* Thin wires have little bending stress on a pulley
+- Thin wires are heavier
+- Thin wires have a larger E
+- Thin wires cannot rust
+> The bending stress is proportional to the thickness. The rope also warns before it breaks, as single wires go first.
+
+Q. The strongest rectangular beam that can be cut from a round log has the ratio depth : width of
+* $\sqrt{2} : 1$
+- 1 : 1
+- 2 : 1
+- $\sqrt{3} : 1$
+> $b d^2$ is the largest when $d = \sqrt{2}\, b$. For the stiffest beam it is $\sqrt{3} : 1$.
+
+Q. In pure bending, the shear force is
+* zero
+- largest
+- equal to the load
+- equal to the bending moment
+> The bending moment is then constant along the beam.
+
+Q. What is the second moment of area of a rectangle about its base?
+* $\frac{b d^3}{3}$
+- $\frac{b d^3}{12}$
+- $\frac{b d^3}{6}$
+- $\frac{b d^3}{36}$
+> Parallel axis theorem: $\frac{bd^3}{12} + bd \left(\frac{d}{2}\right)^2 = \frac{bd^3}{3}$.
+= near(1 / 12 + 1 / 4, 1 / 3)
+
+Q. What is the second moment of area of a solid circle about its diameter?
+* $\frac{\pi d^4}{64}$
+- $\frac{\pi d^4}{32}$
+- $\frac{\pi d^3}{32}$
+- $\frac{\pi d^4}{16}$
+> The polar moment $\frac{\pi d^4}{32}$ is twice as large, as $J = I_x + I_y$.
+
+Q. What is the second moment of area of a triangle about the axis through its centroid parallel to the base?
+* $\frac{b h^3}{36}$
+- $\frac{b h^3}{12}$
+- $\frac{b h^3}{24}$
+- $\frac{b h^3}{3}$
+> About its base it is $\frac{b h^3}{12}$.
+
+Q. A beam of two materials joined together is called
+* a flitched beam
+- a fixed beam
+- a continuous beam
+- a curved beam
+> A wooden beam with steel plates is an example. Both bend with the same radius.
+
+Q. A beam of uniform strength with constant width and a load at the free end of a cantilever has a depth that
+* changes with the square root of the distance
+- is constant
+- changes in a straight line
+- changes with the square of the distance
+> The stress $\frac{6Wx}{bd^2}$ must be constant, so $d \propto \sqrt{x}$. With constant depth, the width changes in a straight line.
+
+Q. A leaf spring is made with leaves of different length so that
+* the bending stress is nearly uniform along it
+- it is easier to paint
+- it has no bending stress
+- its weight is larger
+> It is like a beam of uniform strength and takes up much energy for its weight.
+
+Q. A square and a round section have the same area. In bending, the section modulus of the square is
+* larger, by about 18%
+- smaller, by about 18%
+- the same
+- twice as large
+> For A = 1: square 0.1667, circle $\frac{\pi d^3}{32}$ with d = 1.128 gives 0.141.
+= near((1 / 6) / (pi * (4 / pi) ** 1.5 / 32), 1.18)
+
+Q. A hollow and a solid round beam have the same weight and material. Which one is stronger in bending?
+* The hollow beam
+- The solid beam
+- Both are equal
+- It depends on the length
+> Its material is farther from the neutral axis. Bones and bamboo are hollow as well.
+
+Q. A beam is loaded at its free end through a channel section, and it also twists. Where must the load act to avoid the twist?
+* Through the shear centre
+- Through the centroid
+- At the top flange
+- At the bottom flange
+> For a section with two axes of symmetry the shear centre and the centroid are the same point. For a channel it lies outside the web.
+
+Q. The radius of curvature of a beam under the moment M is
+* $\frac{EI}{M}$
+- $\frac{M}{EI}$
+- $\frac{E}{MI}$
+- $\frac{MI}{E}$
+> EI is called the flexural rigidity. A large EI gives a large radius, so the beam bends little.
+
+Q. A moment bends a beam of T-section so that the flange is in compression. The neutral axis lies nearer to the flange. The largest stress is
+* tension at the end of the web
+- compression in the flange
+- at the neutral axis
+- equal in the flange and the web
+> The end of the web is farther from the neutral axis. So such cast iron beams are placed with the flange in tension.
+
+## Deflection of beams
+
+Q. The differential equation of the elastic curve of a beam is
+* $EI \frac{d^2y}{dx^2} = M$
+- $EI \frac{dy}{dx} = M$
+- $EI \frac{d^3y}{dx^3} = M$
+- $EI \frac{d^4y}{dx^4} = M$
+> One more derivative gives the shear force, and the fourth gives the load.
+
+Q. A cantilever of length L has a load W at its free end. What is the deflection of the end?
+* $\frac{WL^3}{3EI}$
+- $\frac{WL^3}{8EI}$
+- $\frac{WL^3}{48EI}$
+- $\frac{WL^3}{2EI}$
+> The slope at the end is $\frac{WL^2}{2EI}$.
+
+Q. A cantilever of length L has a uniform load w. What is the deflection of the end?
+* $\frac{wL^4}{8EI}$
+- $\frac{wL^4}{3EI}$
+- $\frac{wL^4}{6EI}$
+- $\frac{5wL^4}{384EI}$
+> The slope at the end is $\frac{wL^3}{6EI}$.
+
+Q. A cantilever has a couple M at its free end. What is the deflection of the end?
+* $\frac{ML^2}{2EI}$
+- $\frac{ML^2}{3EI}$
+- $\frac{ML}{EI}$
+- $\frac{ML^2}{8EI}$
+> The slope at the end is $\frac{ML}{EI}$. The beam bends into an arc of a circle.
+
+Q. A simply supported beam has a load W in the middle. What is the largest deflection?
+* $\frac{WL^3}{48EI}$
+- $\frac{WL^3}{3EI}$
+- $\frac{WL^3}{192EI}$
+- $\frac{5WL^3}{384EI}$
+> The slope at the supports is $\frac{WL^2}{16EI}$.
+
+Q. A simply supported beam has a uniform load w. What is the largest deflection?
+* $\frac{5wL^4}{384EI}$
+- $\frac{wL^4}{384EI}$
+- $\frac{wL^4}{48EI}$
+- $\frac{wL^4}{8EI}$
+> The slope at the supports is $\frac{wL^3}{24EI}$.
+
+Q. A beam with both ends built in has a load W in the middle. What is the largest deflection?
+* $\frac{WL^3}{192EI}$
+- $\frac{WL^3}{48EI}$
+- $\frac{WL^3}{96EI}$
+- $\frac{WL^3}{384EI}$
+> It is one-fourth of the deflection of a simply supported beam.
+= 192 / 48 == 4
+
+Q. A beam with both ends built in has a uniform load w. What is the largest deflection?
+* $\frac{wL^4}{384EI}$
+- $\frac{5wL^4}{384EI}$
+- $\frac{wL^4}{192EI}$
+- $\frac{wL^4}{48EI}$
+> It is one-fifth of the deflection of a simply supported beam.
+
+Q. The length of a beam is doubled while its point load and section stay the same. The deflection becomes
+* 8 times
+- 2 times
+- 4 times
+- 16 times
+> It is proportional to L³. With a uniform load w per metre it is proportional to L⁴, which is 16 times.
+= 2 ** 3 == 8
+
+Q. The depth of a rectangular beam is doubled. Its deflection under the same load becomes
+* one-eighth
+- one-fourth
+- one-half
+- one-sixteenth
+> $I = \frac{b d^3}{12}$, so the deflection is proportional to $\frac{1}{d^3}$.
+
+Q. The width of a rectangular beam is doubled. Its deflection under the same load becomes
+* one-half
+- one-fourth
+- one-eighth
+- the same
+> I is proportional to the width.
+
+Q. A cantilever and a simply supported beam have the same length, section and point load (at the end and in the middle). The deflection of the cantilever is larger by the factor
+* 16
+- 4
+- 8
+- 48
+> 48 ÷ 3 = 16.
+= 48 / 3 == 16
+
+Q. A cantilever 2 m long carries 3 kN at its end. EI = 4,000 kN·m². What is the deflection of the end?
+* 2 mm
+- 1 mm
+- 4 mm
+- 0.5 mm
+> 3 × 8 ÷ (3 × 4,000) = 0.002 m.
+= near(3 * 8 / (3 * 4000), .002)
+
+Q. A simply supported beam of 4 m carries 12 kN in the middle. EI = 8,000 kN·m². What is the largest deflection?
+* 2 mm
+- 4 mm
+- 1 mm
+- 8 mm
+> 12 × 64 ÷ (48 × 8,000) = 0.002 m.
+= near(12 * 64 / (48 * 8000), .002)
+
+Q. In the moment area method, the change of slope between two points is equal to
+* the area of the M/EI diagram between them
+- the area of the shear force diagram between them
+- the moment of the M/EI diagram between them
+- the area of the load diagram between them
+> Mohr's second theorem uses the moment of this area to find the deflection from the tangent.
+
+Q. Macaulay's method is best for
+* beams with several loads at different places
+- beams without load
+- columns only
+- shafts in torsion only
+> One equation of the bending moment with brackets holds for the whole beam.
+
+Q. In the conjugate beam method, the load on the conjugate beam is
+* the M/EI diagram of the real beam
+- the load of the real beam
+- the shear force diagram of the real beam
+- the deflection of the real beam
+> Its shear force gives the slope, and its bending moment gives the deflection of the real beam.
+
+Q. The fixed end of a real beam becomes in the conjugate beam
+* a free end
+- a fixed end
+- a hinge
+- a roller
+> A fixed end has no slope and no deflection, so the conjugate end must have no shear force and no moment.
+
+Q. At the point of the largest deflection between the supports of a beam, the slope is
+* zero
+- largest
+- equal to the deflection
+- 45°
+> Under a load that is not in the middle, this point lies between the load and the middle of the beam.
+
+Q. At the supports of a simply supported beam
+* the deflection is zero and the slope is not zero
+- the slope is zero and the deflection is not zero
+- the deflection and the slope are zero
+- the deflection and the slope are largest
+> At a fixed end both are zero.
+
+Q. The stiffness of a beam is
+* the load that is needed for a unit deflection
+- the deflection under a unit load
+- the largest stress in it
+- the length divided by the depth
+> For a cantilever it is $\frac{3EI}{L^3}$.
+
+Q. Two beams of the same size, one of steel (E = 200 GPa) and one of aluminium (E = 70 GPa), carry the same load. Which is right?
+* The stress is the same, the aluminium beam bends more
+- The stress is larger in steel, the deflection is the same
+- The stress and the deflection are the same
+- The stress is larger in aluminium, the deflection is the same
+> The stress M/Z depends on the size only. The deflection depends on E as well.
+
+Q. For the limits of serviceability, the deflection of a floor beam is often limited to about
+* span ÷ 325
+- span ÷ 10
+- span ÷ 50
+- span ÷ 5,000
+> Too much bending cracks the plaster and feels unsafe, even if the stress is small.
+
+Q. A load W acts at the distance a from the fixed end of a cantilever of length L. The part of the beam beyond the load
+* stays straight and only tilts
+- bends into a parabola
+- bends into a circle
+- does not move
+> It has no bending moment. The deflection of the end is $\frac{Wa^3}{3EI} + \frac{Wa^2}{2EI}(L - a)$.
+
+Q. A cantilever with a uniform load w is propped at its free end to the same level. What is the prop force?
+* $\frac{3}{8} wL$
+- $\frac{1}{2} wL$
+- $\frac{5}{8} wL$
+- $\frac{1}{8} wL$
+> The upward deflection $\frac{PL^3}{3EI}$ must be equal to $\frac{wL^4}{8EI}$.
+= near(3 / 8, .375)
+
+Q. The uniform load on a beam of fixed span is doubled. The deflection becomes
+* 2 times
+- 4 times
+- 8 times
+- 16 times
+> The deflection of an elastic beam is proportional to the load.
+
+Q. A wooden beam of 50 mm × 100 mm is used upright and then flat with the same load. The deflection in the flat position is larger by the factor
+* 4
+- 2
+- 8
+- 16
+> I upright: 50 × 100³, I flat: 100 × 50³. The ratio is 4.
+= 50 * 100 ** 3 / (100 * 50 ** 3) == 4
+
+Q. A cantilever has the same total load W once at its free end and once spread uniformly. The ratio of the deflections of the end is
+* 8 : 3
+- 3 : 8
+- 2 : 1
+- 4 : 1
+> $\frac{1}{3}$ against $\frac{1}{8}$.
+= near((1 / 3) / (1 / 8), 8 / 3)
+
+Q. What is the slope at the free end of a cantilever with a point load W at the end?
+* $\frac{WL^2}{2EI}$
+- $\frac{WL^2}{3EI}$
+- $\frac{WL^2}{16EI}$
+- $\frac{WL^2}{6EI}$
+> It is the area of the triangular M/EI diagram: ½ × L × WL/EI.
+
+Q. What is the slope at the ends of a simply supported beam with a point load W in the middle?
+* $\frac{WL^2}{16EI}$
+- $\frac{WL^2}{2EI}$
+- $\frac{WL^2}{24EI}$
+- $\frac{WL^2}{48EI}$
+> By symmetry the slope in the middle is zero.
+
+Q. A beam on two supports carries a uniform load. An extra support in the middle mainly
+* makes the deflection much smaller
+- makes the deflection larger
+- changes the load on the beam
+- makes the beam lighter
+> The beam becomes statically indeterminate. The middle support carries $\frac{5}{8}$ of the total load.
+
+Q. Which quantity does the deflection of a beam NOT depend on?
+* The yield stress of the material
+- The modulus of elasticity
+- The span
+- The second moment of area
+> A high-strength steel beam bends as much as one of mild steel, because E is the same.
+
+Q. A horizontal shelf bends too much. Which change helps the most?
+* Making the board twice as thick
+- Making the board twice as wide
+- Using a board of stronger steel with the same size
+- Halving the load
+> Twice the thickness makes the deflection one-eighth. Twice the width or half the load only halves it.
+
+Q. Two equal boards lie on each other without glue and carry a load. When they are glued together, the deflection becomes
+* one-fourth
+- one-half
+- one-eighth
+- the same
+> Loose: 2 × d³. Glued: (2d)³ = 8d³. The ratio is 4.
+= 2 ** 3 / 2 == 4
+
+## Principal stresses, Mohr's circle and theories of failure
+
+Q. A principal plane is a plane on which
+* the shear stress is zero
+- the normal stress is zero
+- the shear stress is the largest
+- both stresses are zero
+> The normal stress on it is a principal stress. It is the largest or the smallest normal stress at that point.
+
+Q. The angle between the two principal planes at a point is
+* 90°
+- 45°
+- 60°
+- 180°
+> In three dimensions there are three principal planes, each at a right angle to the others.
+
+Q. The planes of the largest shear stress are inclined to the principal planes at
+* 45°
+- 90°
+- 30°
+- 60°
+> On Mohr's circle the angle is twice as large, 90°.
+
+Q. A bar carries a tensile stress σ along its axis. What is the largest shear stress in it?
+* $\frac{\sigma}{2}$
+- $\sigma$
+- $\frac{\sigma}{4}$
+- zero
+> It acts on planes at 45° to the axis.
+
+Q. A bar with a tensile stress of 120 MPa: what is the normal stress on a plane whose normal makes 60° with the axis?
+* 30 MPa
+- 60 MPa
+- 90 MPa
+- 120 MPa
+> $\sigma \cos^2 \theta$ = 120 × 0.25 = 30 MPa.
+= near(120 * .25, 30)
+
+Q. The two principal stresses in a plane are 100 MPa and 40 MPa, both tensile. What is the largest shear stress in this plane?
+* 30 MPa
+- 70 MPa
+- 60 MPa
+- 140 MPa
+> (100 − 40) ÷ 2 = 30 MPa.
+= (100 - 40) / 2 == 30
+
+Q. The principal stresses are 80 MPa tension and 40 MPa compression. What is the largest shear stress?
+* 60 MPa
+- 20 MPa
+- 40 MPa
+- 120 MPa
+> (80 + 40) ÷ 2 = 60 MPa, because the second stress is −40.
+= (80 - -40) / 2 == 60
+
+Q. The radius of Mohr's circle is equal to
+* the largest shear stress
+- the largest normal stress
+- the sum of the principal stresses
+- the mean normal stress
+> Its centre lies at the mean normal stress $\frac{\sigma_x + \sigma_y}{2}$.
+
+Q. An element is under pure shear τ. The principal stresses are
+* +τ and −τ
+- +2τ and 0
+- +τ and 0
+- +τ/2 and −τ/2
+> They act at 45° to the planes of shear. Mohr's circle has its centre at the origin.
+
+Q. Mohr's circle becomes a point when
+* the two normal stresses are equal and there is no shear stress
+- there is only shear stress
+- one normal stress is zero
+- the two normal stresses are equal and opposite
+> No plane has shear stress then, as in a fluid at rest.
+
+Q. The principal stresses for σₓ, σ_y and τ are
+* $\frac{\sigma_x + \sigma_y}{2} \pm \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau^2}$
+- $\frac{\sigma_x - \sigma_y}{2} \pm \sqrt{\left(\frac{\sigma_x + \sigma_y}{2}\right)^2 + \tau^2}$
+- $\frac{\sigma_x + \sigma_y}{2} \pm \tau$
+- $\sigma_x + \sigma_y \pm \sqrt{\sigma_x \sigma_y + \tau^2}$
+> The root is the radius of Mohr's circle.
+
+Q. σₓ = 60 MPa, σ_y = 0 and τ = 40 MPa. What is the larger principal stress?
+* 80 MPa
+- 50 MPa
+- 100 MPa
+- 70 MPa
+> 30 + √(30² + 40²) = 30 + 50 = 80 MPa. The other one is −20 MPa.
+= near(30 + sqrt(900 + 1600), 80)
+
+Q. The sum of the normal stresses on two planes at right angles
+* is the same for every pair of such planes
+- changes with the angle
+- is always zero
+- is equal to the shear stress
+> So σ₁ + σ₂ = σₓ + σ_y. This is a good check of a calculation.
+
+Q. An angle θ between two planes in a body appears on Mohr's circle as
+* 2θ
+- θ
+- θ/2
+- 4θ
+> So the principal planes, which are 90° apart, lie at opposite ends of a diameter.
+
+Q. The planes of the largest shear stress carry a normal stress equal to
+* the mean of the two principal stresses
+- zero in every case
+- the larger principal stress
+- the smaller principal stress
+> It is zero only if the principal stresses are equal and opposite.
+
+Q. On which theory of failure is the design of brittle materials based?
+* Maximum principal stress theory (Rankine)
+- Maximum shear stress theory (Tresca)
+- Distortion energy theory (von Mises)
+- Maximum strain energy theory (Haigh)
+> Cast iron breaks when its largest tensile stress reaches the ultimate stress.
+
+Q. Which theory of failure agrees best with tests on ductile materials?
+* Distortion energy theory (von Mises)
+- Maximum principal stress theory (Rankine)
+- Maximum principal strain theory (Saint-Venant)
+- Maximum strain energy theory (Haigh)
+> The maximum shear stress theory of Tresca is a little on the safe side and is easy to use.
+
+Q. Which theory of failure gives the safest (heaviest) design for ductile materials?
+* Maximum shear stress theory
+- Distortion energy theory
+- Maximum strain energy theory
+- Maximum principal strain theory
+> Tresca's hexagon lies inside the ellipse of von Mises.
+
+Q. According to the maximum shear stress theory, the yield stress in shear is
+* 0.5 × yield stress in tension
+- 0.577 × yield stress in tension
+- equal to the yield stress in tension
+- 0.3 × yield stress in tension
+> The distortion energy theory gives 0.577.
+= near(1 / sqrt(3), .577)
+
+Q. What is the yield stress in shear by the von Mises theory if the yield stress in tension is 300 MPa?
+* 173 MPa
+- 150 MPa
+- 300 MPa
+- 212 MPa
+> 300 ÷ √3 = 173 MPa.
+= near(300 / sqrt(3), 173.2)
+
+Q. The equivalent stress of von Mises for two principal stresses is
+* $\sqrt{\sigma_1^2 - \sigma_1 \sigma_2 + \sigma_2^2}$
+- $\sqrt{\sigma_1^2 + \sigma_1 \sigma_2 + \sigma_2^2}$
+- $\sigma_1 - \sigma_2$
+- $\frac{\sigma_1 + \sigma_2}{2}$
+> Yield begins when it reaches the yield stress of the tensile test.
+
+Q. A point has the principal stresses 100 MPa and 100 MPa. What is its von Mises stress in plane stress?
+* 100 MPa
+- 200 MPa
+- 0
+- 141 MPa
+> √(10,000 − 10,000 + 10,000) = 100 MPa.
+= near(sqrt(100 ** 2 - 100 * 100 + 100 ** 2), 100)
+
+Q. Under equal pressure on all sides, a ductile material
+* does not yield
+- yields at once
+- yields at half of the yield stress
+- breaks like glass
+> There is no shear stress and no distortion energy. Only its volume gets a little smaller.
+
+Q. Which theory of failure is NOT good for ductile materials, above all when the stresses have opposite signs?
+* Maximum principal stress theory
+- Maximum shear stress theory
+- Distortion energy theory
+- All three are equally good
+> For pure shear it predicts yielding at τ = σ_y, which is nearly twice the real value.
+
+Q. A shaft has a bending moment M and a torque T. The equivalent torque is
+* $\sqrt{M^2 + T^2}$
+- $M + T$
+- $\frac{M + T}{2}$
+- $\sqrt{M^2 - T^2}$
+> It is used with the maximum shear stress theory.
+
+Q. A shaft has a bending moment M and a torque T. The equivalent bending moment is
+* $\frac{1}{2}\left(M + \sqrt{M^2 + T^2}\right)$
+- $\sqrt{M^2 + T^2}$
+- $\frac{1}{2}(M + T)$
+- $M + \sqrt{M^2 + T^2}$
+> It is used with the maximum principal stress theory.
+
+Q. A shaft carries M = 3 kN·m and T = 4 kN·m. What is the equivalent torque?
+* 5 kN·m
+- 7 kN·m
+- 4 kN·m
+- 3.5 kN·m
+> √(9 + 16) = 5.
+= near(sqrt(25), 5)
+
+Q. A shaft carries M = 3 kN·m and T = 4 kN·m. What is the equivalent bending moment?
+* 4 kN·m
+- 5 kN·m
+- 3 kN·m
+- 8 kN·m
+> ½ × (3 + 5) = 4.
+= (3 + 5) / 2 == 4
+
+Q. The principal stresses at the surface of a shaft in pure torsion act
+* at 45° to the axis
+- along the axis
+- at a right angle to the axis
+- at 30° to the axis
+> One is tensile and one compressive, each as large as the shear stress.
+
+Q. Strains on the surface of a loaded part are measured by
+* strain gauges
+- a barometer
+- a hydrometer
+- a pyrometer
+> The electrical resistance of a thin foil changes when it is stretched. Three gauges in different directions (a rosette) give the principal strains.
+
+Q. In a thin-walled cylinder with a hoop stress of 100 MPa and a longitudinal stress of 50 MPa, what is the largest shear stress in the plane of the wall?
+* 25 MPa
+- 50 MPa
+- 75 MPa
+- 100 MPa
+> (100 − 50) ÷ 2 = 25 MPa. With the third stress near zero, the absolute largest shear stress is 50 MPa.
+= (100 - 50) / 2 == 25
+
+Q. The ellipse of distortion energy and the hexagon of maximum shear stress are drawn on axes of
+* the two principal stresses
+- stress and strain
+- load and elongation
+- normal stress and shear stress
+> Each point in the plane is a state of stress. Points inside are safe.
+
+Q. Where does a beam in bending with shear force have a principal stress at 45° to its axis?
+* At the neutral axis
+- At the top
+- At the bottom
+- Nowhere
+> There is only shear stress there. In concrete beams slanting cracks near the supports come from this tension.
+
+Q. The normal stress on a plane is 50 MPa and the shear stress on it is 120 MPa. What is the resultant stress?
+* 130 MPa
+- 170 MPa
+- 70 MPa
+- 85 MPa
+> √(50² + 120²) = 130 MPa.
+= near(sqrt(50 ** 2 + 120 ** 2), 130)
+
+Q. A point has σₓ = 50 MPa, σ_y = −50 MPa and no shear stress on these planes. On the planes at 45° there is
+* pure shear of 50 MPa
+- no stress
+- a tension of 100 MPa
+- pure shear of 100 MPa
+> The centre of Mohr's circle is at zero, and its radius is 50 MPa.
+= (50 - -50) / 2 == 50
