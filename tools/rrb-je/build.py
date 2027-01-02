@@ -9,6 +9,7 @@ Maths and reasoning questions come from the writers in maths1-3.py and reasoning
 The seeds are fixed, so the same source always gives the same tests. After it: node tools/rrb-je/check.mjs
 """
 import json
+import math
 import random
 import re
 import sys
@@ -252,6 +253,22 @@ def words(s):
     return re.findall(r'[a-z0-9₀-₉⁰-⁹.]+', s)
 
 
+def similar(sets, old):
+    """All pairs (i, j, share) with i < j and j not before old, of which more than 70% of the words are the same. Such a pair must have
+    one of its rarest words in common, so only the few sets with this word are compared, and not all with all."""
+    number = Counter(w for s in sets for w in s)
+    index = {}
+    for j, a in enumerate(sets):
+        rare = sorted(a, key=lambda w: (number[w], w))[:len(a) - math.ceil(.7 * len(a)) + 1]
+        if j >= old:
+            for i in sorted({i for w in rare for i in index.get(w, ())}):
+                part = len(a & sets[i]) / len(a | sets[i])
+                if part > .7:
+                    yield i, j, part
+        for w in rare:
+            index.setdefault(w, []).append(j)
+
+
 def check(all_tests, real):
     bad = []
     seen = {}
@@ -275,14 +292,15 @@ def check(all_tests, real):
     others += real
     close = []
     texts = [(w, set(words(t)), t, r) for w, t, r in others]
-    for at, a, q in mine:
-        for w, b, t, r in texts:
-            if .7 < len(b) / len(a) < 1.43 and len(a & b) / len(a | b) > .7:
-                close.append((round(len(a & b) / len(a | b), 2), w, t, r, at, q['o'][q['a']]))
-    for i, (at, a, q) in enumerate(mine):
-        for at2, b, q2 in mine[i + 1:]:
-            if len(a & b) / len(a | b) > .7:
-                close.append((round(len(a & b) / len(a | b), 2), at2, q2['q'], q2['o'][q2['a']], at, q['o'][q['a']]))
+    sets = [b for _, b, _, _ in texts] + [a for _, a, _ in mine]
+    for i, j, part in similar(sets, len(texts)):
+        at, _, q = mine[j - len(texts)]
+        if i < len(texts):
+            w, _, t, r = texts[i]
+        else:
+            w, _, q2 = mine[i - len(texts)]
+            t, r = q2['q'], q2['o'][q2['a']]
+        close.append((round(part, 2), w, t, r, at, q['o'][q['a']]))
     return bad, close
 
 

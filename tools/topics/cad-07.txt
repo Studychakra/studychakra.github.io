@@ -171,7 +171,7 @@ Q. What lies in the centre of the newer CIM wheel (manufacturing enterprise whee
 - The data base
 - The machine tool
 > **CASA/SME:** the Computer and Automated Systems Association of the Society of Manufacturing Engineers in the USA. It drew the CIM wheel to show how the functions of a firm belong together.
-> **Newer wheel (1993):** the customer is the hub. Around it come people and teamwork, shared knowledge and systems, the processes, the resources, and the infrastructure outside the firm.
+> **Newer wheel (early 1990s):** the customer is the hub. Around it come people and teamwork, shared knowledge and systems, the processes, the resources, and the infrastructure outside the firm.
 > **Older wheel:** the integrated systems architecture with the common data base was in the middle.
 > **Message of the change:** technology is only a means. The purpose of the whole firm is to satisfy the customer.
 
