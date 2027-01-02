@@ -1,0 +1,1029 @@
+## Shafts, keys, couplings and cotter joints
+
+Q. What is the difference between a shaft and an axle?
+* A shaft passes on torque, an axle carries only bending
+- An axle is always longer
+- A shaft never turns
+- An axle passes on torque, a shaft carries only bending
+> A railway wagon axle turns, but it drives nothing. A spindle is a short shaft.
+
+Q. The torque of a shaft with the power P (W) and the speed N (rpm) is
+* $\frac{60 P}{2 \pi N}$
+- $\frac{2 \pi N}{60 P}$
+- $\frac{2 \pi N P}{60}$
+- $\frac{P}{N}$
+> So a slow shaft needs a larger diameter for the same power.
+
+Q. A shaft passes on 15.7 kW at 300 rpm. What is its torque?
+* 500 N·m
+- 52 N·m
+- 50 N·m
+- 3,140 N·m
+> 60 × 15,700 ÷ (2π × 300) = 500.
+= near(60 * 15700 / (2 * pi * 300), 500)
+
+Q. A solid shaft of 50 mm diameter has an allowed shear stress of 40 MPa. Which torque can it carry?
+* 982 N·m
+- 491 N·m
+- 1,963 N·m
+- 98 N·m
+> π/16 × 50³ × 40 = 982,000 N·mm.
+= near(pi / 16 * 50 ** 3 * 40 / 1000, 981.7)
+
+Q. The equivalent twisting moment of a shaft under the bending moment M and the torque T is
+* $\sqrt{M^2 + T^2}$
+- $M + T$
+- $\frac{1}{2}(M + T)$
+- $\sqrt{M T}$
+> It is used with the maximum shear stress theory.
+
+Q. A shaft carries M = 600 N·m and T = 800 N·m. What is the equivalent twisting moment?
+* 1,000 N·m
+- 1,400 N·m
+- 700 N·m
+- 200 N·m
+> √(600² + 800²).
+= sqrt(600 ** 2 + 800 ** 2) == 1000
+
+Q. For the same shaft (M = 600 N·m, T = 800 N·m), what is the equivalent bending moment?
+* 800 N·m
+- 1,000 N·m
+- 1,600 N·m
+- 700 N·m
+> ½ (M + √(M² + T²)) = ½ (600 + 1,000).
+= .5 * (600 + 1000) == 800
+
+Q. A hollow shaft and a solid shaft have the same weight, length and material. The hollow shaft is
+* stronger in torsion
+- weaker in torsion
+- equally strong in torsion
+- not able to carry torque
+> Its material lies farther from the axis, where the shear stress is high.
+
+Q. The diameter of a solid shaft is doubled. The torque that it can carry becomes
+* 8 times as large
+- 2 times as large
+- 4 times as large
+- 16 times as large
+> It grows with d³. The stiffness grows with d⁴, so 16 times.
+= 2 ** 3 == 8
+
+Q. Shafts up to about 90 mm diameter are mostly made by
+* cold drawing or turning from hot-rolled bars
+- casting
+- powder metallurgy
+- blow moulding
+> The usual material is a medium carbon steel such as 40 C 8 or 45 C 8.
+
+Q. A transmission shaft is designed for stiffness. What is limited?
+* The angle of twist and the deflection
+- Only the weight
+- Only the shear stress
+- The temperature
+> For line shafts about 0.25° per metre is a usual limit for the twist.
+
+Q. What is the purpose of a key?
+* To stop relative rotation between shaft and hub
+- To keep oil in the bearing
+- To join two plates
+- To measure the torque
+> The key should be the weakest part, because it is the cheapest to replace.
+
+Q. Which key needs no keyway in the shaft?
+* Saddle key
+- Sunk key
+- Woodruff key
+- Feather key
+> It holds only by friction (hollow saddle) or on a flat of the shaft, so only for light loads.
+
+Q. Which key allows the hub to slide along the shaft?
+* Feather key
+- Gib-head key
+- Saddle key
+- Round key
+> It is fixed to one of the two parts. Gears of a sliding gearbox are an example, splines do it better.
+
+Q. Which key is a part of a disc and adjusts itself to the taper of the shaft?
+* Woodruff key
+- Kennedy key
+- Feather key
+- Square key
+> It is used in machine tools and cars. Its deep keyway weakens the shaft.
+
+Q. The gib-head of a key
+* makes it easy to take the key out
+- makes the key stronger in shear
+- closes the bearing
+- balances the shaft
+> Such a head is a danger on a turning shaft, so it is covered.
+
+Q. The usual width of a sunk key for a shaft of diameter d is
+* d/4
+- d
+- d/2
+- d/10
+> The thickness of a rectangular key is about d/6, that of a square key d/4.
+
+Q. The taper of a taper sunk key is
+* 1 in 100
+- 1 in 10
+- 1 in 24
+- 1 in 48
+> It is on the upper side only. The value 1 in 24 or 1 in 30 belongs to a cotter.
+
+Q. The torque that a key of width b and length l can pass on in shear is
+* $l b \tau \cdot \frac{d}{2}$
+- $l b \tau \cdot d$
+- $l \frac{t}{2} \tau \cdot \frac{d}{2}$
+- $\frac{\pi}{16} b^3 \tau$
+> In crushing it is $l \frac{t}{2} \sigma_c \cdot \frac{d}{2}$.
+
+Q. A key is 12 mm wide and 80 mm long on a shaft of 50 mm. The allowed shear stress is 50 MPa. Which torque can it pass on?
+* 1,200 N·m
+- 2,400 N·m
+- 48 N·m
+- 600 N·m
+> 80 × 12 × 50 = 48,000 N, and 48,000 × 25 = 1.2 × 10⁶ N·mm.
+= 80 * 12 * 50 * 25 == 1200000
+
+Q. For a square key that is equally strong in shear and crushing, the allowed crushing stress must be
+* twice the allowed shear stress
+- equal to the allowed shear stress
+- half of the allowed shear stress
+- four times the allowed shear stress
+> l b τ = l (t/2) σ_c and b = t.
+
+Q. A key and its shaft are made of the same material. The key is as strong as the shaft in shear if its length is about (width d/4)
+* 1.57 d
+- 4 d
+- 0.5 d
+- 3.14 d
+> l × d/4 × d/2 = π d³/16, so l = π d/2.
+= near(pi / 2, 1.571)
+
+Q. Splines are used in place of a key when
+* the torque is large and the hub must slide
+- the load is very small
+- the shaft does not turn
+- the hub is made of wood
+> A spline shaft is like a shaft with several keys made from one piece. The sliding gears of a car gearbox sit on it.
+
+Q. A keyway in a shaft
+* lowers its strength, mainly by stress concentration
+- raises its strength
+- changes nothing
+- raises its stiffness
+> By Moore's formula the strength falls to about 75% for a usual keyway.
+
+Q. Which coupling is a rigid coupling?
+* Flange coupling
+- Bushed pin coupling
+- Oldham's coupling
+- Hooke's joint
+> Muff (sleeve) and clamp couplings are rigid as well. The two shafts must be exactly in line.
+
+Q. Two parallel shafts with a small distance between their axes are joined by
+* Oldham's coupling
+- a flange coupling
+- a muff coupling
+- a clamp coupling
+> Its middle disc slides in both flanges. The speed ratio is exactly 1 at each moment.
+
+Q. Two shafts meet at an angle that changes while they run. They are joined by
+* a universal (Hooke's) joint
+- a muff coupling
+- a flange coupling
+- a knuckle joint
+> The propeller shaft of a car has such joints.
+
+Q. The rubber bushes of a bushed pin coupling
+* take up shocks and small misalignment
+- make the coupling rigid
+- cool the shafts
+- raise the speed
+> This coupling is common between an electric motor and a pump.
+
+Q. In a protected flange coupling, the rims of the flanges
+* cover the bolt heads and nuts
+- carry the torque
+- cool the bolts
+- hold the key
+> So clothes cannot be caught by the turning bolts.
+
+Q. The outer diameter of a muff for a shaft of diameter d (mm) is usually
+* 2d + 13 mm
+- d + 2 mm
+- 5d
+- 1.1d
+> Its length is about 3.5 d. The muff is made of cast iron.
+
+Q. The bolts of a flange coupling lie on a circle of 120 mm diameter. The torque is 1,200 N·m, and there are 4 bolts. What is the shear force on each?
+* 5 kN
+- 20 kN
+- 10 kN
+- 2.5 kN
+> 1,200 ÷ 0.06 = 20,000 N, divided by 4.
+= near(1200 / .06 / 4, 5000)
+
+Q. A cotter joint is used to join
+* two rods in one line under tension or compression
+- two parallel shafts under torque
+- two plates side by side
+- two pipes under pressure
+> The piston rod and the crosshead of a steam engine are an example. It does not pass on torque.
+
+Q. The taper of a cotter is usually
+* 1 in 24 to 1 in 48
+- 1 in 2
+- 1 in 100 to 1 in 200
+- 1 in 5
+> A larger taper would let the cotter slip out. It is on one side only.
+
+Q. In a cotter joint, the cotter is loaded mainly in
+* double shear and bending
+- torsion
+- pure tension
+- single shear only
+> It is a wedge that goes through the spigot and the socket.
+
+Q. A knuckle joint is used for
+* two rods under tension that need a small angular movement
+- two rods under heavy torque
+- two plates that must be tight
+- two shafts at high speed
+> The link of a cycle chain and the tie rods of a roof truss are examples. It may take compression if the rods are guided.
+
+Q. The pin of a knuckle joint is loaded in
+* double shear
+- torsion
+- tension along its axis
+- single shear
+> The single eye sits between the two arms of the fork.
+
+Q. A knuckle pin of 25 mm diameter carries 49.1 kN. What is its shear stress?
+* 50 MPa
+- 100 MPa
+- 25 MPa
+- 79 MPa
+> Double shear: 49,100 ÷ (2 × 491) = 50.
+= near(49100 / (2 * pi / 4 * 625), 50)
+
+## Journal bearings and lubrication
+
+Q. A journal bearing supports a load that acts
+* at a right angle to the shaft axis
+- along the shaft axis
+- only when the shaft stands still
+- as a torque
+> Loads along the axis need a thrust bearing, such as a footstep or collar bearing.
+
+Q. The bearing pressure of a journal bearing (load W, length l, diameter d) is
+* $\frac{W}{l d}$
+- $\frac{W}{\pi d l}$
+- $\frac{4 W}{\pi d^2}$
+- $\frac{2 W}{l d}$
+> The projected area is used.
+
+Q. A journal of 60 mm diameter and 90 mm length carries 10.8 kN. What is the bearing pressure?
+* 2 MPa
+- 0.64 MPa
+- 3.8 MPa
+- 1 MPa
+> 10,800 ÷ (60 × 90) = 2.
+= 10800 / (60 * 90) == 2
+
+Q. In hydrodynamic lubrication, the pressure in the oil film is produced by
+* the motion of the journal that draws oil into a wedge-shaped gap
+- a pump outside the bearing
+- the weight of the oil
+- the heat of the shaft
+> So at the start and the stop the surfaces still touch each other.
+
+Q. In a hydrostatic bearing,
+* oil is pumped in under pressure, so the shaft floats even at rest
+- no oil is used
+- the shaft must turn very fast before it floats
+- grease fills the space between balls
+> It is used for very heavy, slow parts such as large telescopes and mills.
+
+Q. Boundary lubrication means that
+* only a very thin film separates the surfaces, and their peaks touch
+- a thick film separates the surfaces completely
+- there is no lubricant at all
+- air is used as the lubricant
+> It happens at low speed, high load and at starting.
+
+Q. The Stribeck curve shows the friction coefficient against
+* $\frac{\mu N}{p}$
+- $\frac{p}{\mu N^2}$
+- the temperature only
+- the length of the bearing
+> μ is the viscosity, N the speed and p the bearing pressure. The value is called the bearing characteristic number.
+
+Q. At the lowest point of the Stribeck curve,
+* the lubrication changes from mixed to thick film
+- the shaft stands still
+- the viscosity is zero
+- the bearing has its largest friction
+> A bearing should work well to the right of it, at about 3 times this value or more.
+
+Q. A bearing works in the thick-film range. Its temperature rises and the oil gets thinner. What happens to the friction?
+* It falls, so the bearing is stable
+- It rises and the bearing burns
+- It becomes infinite
+- It does not change
+> Less friction means less heat. Left of the minimum it is the other way round, and the bearing may seize.
+
+Q. The Sommerfeld number contains
+* viscosity, speed, bearing pressure and the ratio of radius to clearance
+- only the load and the length
+- the hardness of the shaft and the lining
+- the mass of the shaft
+> $S = \frac{\mu N}{p} \left(\frac{r}{c}\right)^2$. It has no dimension.
+
+Q. The radial clearance is c and the eccentricity of the journal e. The smallest film thickness is
+* c − e
+- c + e
+- c × e
+- e − c
+> With the eccentricity ratio ε = e/c it is c (1 − ε).
+
+Q. A bearing has a radial clearance of 0.05 mm and an eccentricity ratio of 0.6. What is the smallest film thickness?
+* 0.02 mm
+- 0.03 mm
+- 0.08 mm
+- 0.05 mm
+> 0.05 × (1 − 0.6).
+= near(.05 * .4, .02)
+
+Q. The eccentricity ratio of a journal bearing is 0. Then the journal
+* turns in the middle of the bearing and carries no load
+- touches the bearing
+- carries the largest load
+- stands still
+> At the value 1 the journal touches the bearing.
+
+Q. The usual diametral clearance of a journal bearing is about
+* 0.001 of the diameter
+- 0.1 of the diameter
+- 0.00001 of the diameter
+- half of the diameter
+> For a shaft of 50 mm this is about 0.05 mm.
+
+Q. Petroff's equation gives the friction of a journal bearing that is
+* lightly loaded, with the journal in the middle
+- heavily loaded at low speed
+- without oil
+- filled with balls
+> $f = 2 \pi^2 \frac{\mu N}{p} \cdot \frac{r}{c}$
+
+Q. A bearing carries 20 kN at a journal speed of 3 m/s, and the friction coefficient is 0.005. How much heat is produced?
+* 300 W
+- 60 W
+- 3,000 W
+- 100 W
+> Friction force 100 N × 3 m/s.
+= near(20000 * .005 * 3, 300)
+
+Q. Which property of an oil is the most important for a journal bearing?
+* Viscosity
+- Colour
+- Smell
+- Density
+> Too thin an oil does not hold the film, too thick an oil causes friction and heat.
+
+Q. The viscosity index of an oil tells
+* how little its viscosity changes with temperature
+- how thick it is at 20 °C
+- at which temperature it burns
+- how old it is
+> A high index is good. Multigrade engine oils have a high one.
+
+Q. What happens to the viscosity of an oil when it gets warmer?
+* It falls
+- It rises
+- It stays the same
+- It becomes negative
+> For gases it is the other way round.
+
+Q. The flash point of an oil is the temperature at which
+* its vapour catches fire for a moment near a flame
+- it becomes solid
+- it starts to flow
+- it burns on by itself for hours
+> The fire point, where it keeps burning, is a little higher. The pour point is the lowest temperature at which it flows.
+
+Q. Where is grease preferred to oil?
+* In slow or hard-to-reach bearings where oil would leak away
+- In fast turbine bearings that must be cooled
+- In gearboxes at very high speed
+- In the cylinder of a petrol engine
+> Oil also carries heat away, grease does not.
+
+Q. Which solid is used as a lubricant at high temperature?
+* Graphite
+- Sand
+- Chalk
+- Salt
+> Molybdenum disulphide is another solid lubricant.
+
+Q. Bushes that need no oiling for a long time are made of
+* porous sintered bronze soaked with oil
+- hard chrome steel
+- glass
+- grey cast iron painted inside
+> When the bush gets warm, the oil comes out of the pores.
+
+Q. A bearing material must have good embeddability. This means that it
+* takes in small dirt particles so that they do not scratch the shaft
+- bonds well to the steel shell
+- stands high temperature
+- does not rust
+> Conformability means that it adapts to small errors of the shaft.
+
+Q. The l/d ratio of a bearing is 0.5. This bearing is called
+* short
+- long
+- square
+- solid
+> At 1 it is a square bearing, above 1 a long one. Long bearings suffer more from a bent shaft.
+
+Q. Why should the oil not be fed in where the film pressure is high?
+* The oil could not enter and the film would be disturbed
+- The oil would freeze
+- The shaft would stop at once
+- The pressure would become infinite
+> The hole and the grooves are placed in the unloaded part.
+
+Q. Oil whirl in a fast, lightly loaded journal bearing has a frequency of about
+* half of the shaft speed
+- twice the shaft speed
+- ten times the shaft speed
+- one tenth of the shaft speed
+> The oil in the gap moves with about half of the journal speed. Tilting pad bearings prevent it.
+
+Q. Which bearing carries a large axial load of a turbine or ship's propeller shaft?
+* Michell (Kingsbury) tilting pad thrust bearing
+- Plain bushed bearing
+- Needle bearing
+- Knife-edge bearing
+> Each pad tilts a little and makes its own oil wedge.
+
+Q. The bearings of a crankshaft are split into two halves so that
+* they can be fitted around the crank pins and journals
+- they need no oil
+- they can turn with the shaft
+- they weigh twice as much
+> Plummer blocks also have a split bearing.
+
+Q. A journal of 50 mm diameter turns at 1,200 rpm. What is its surface speed?
+* 3.14 m/s
+- 6.28 m/s
+- 1.57 m/s
+- 60 m/s
+> π × 0.05 × 20.
+= near(pi * .05 * 20, 3.1416)
+
+Q. Which bearing needs the smallest force to start to move?
+* Ball bearing
+- Plain journal bearing
+- Collar bearing without oil
+- Footstep bearing
+> A hydrodynamic bearing has a high friction at the start, because there is no film yet.
+
+Q. At very high speed and for a very long life, large power plants use
+* journal bearings with thick-film lubrication
+- ball bearings filled with grease
+- wooden bearings
+- needle bearings
+> Without metal contact there is almost no wear. They also damp vibration.
+
+Q. The bearing pressure is halved and the speed is doubled with the same oil. The bearing characteristic number becomes
+* 4 times as large
+- 2 times as large
+- unchanged
+- 1/4
+> μN/p: 2 ÷ 0.5 = 4.
+= 2 / .5 == 4
+
+Q. Air bearings are used
+* at very high speed and small load, as in dental drills
+- for railway axles
+- for heavy crane hooks
+- in crankshafts of trucks
+> Air has a very small viscosity, so friction is tiny, but it carries little.
+
+## Rolling bearings
+
+Q. Rolling bearings are also called antifriction bearings because
+* their friction is very small
+- they have no friction at all
+- they use no lubricant
+- their balls do not move
+> A typical friction coefficient is 0.001 to 0.005.
+
+Q. What is the function of the cage in a ball bearing?
+* It keeps the balls apart at equal distances
+- It carries the load
+- It keeps the grease cool
+- It holds the shaft
+> Without it, neighbouring balls would rub against each other in opposite directions.
+
+Q. Which bearing carries radial and also moderate axial loads in both directions?
+* Deep groove ball bearing
+- Cylindrical roller bearing
+- Needle bearing
+- Thrust ball bearing
+> This is the most widely used rolling bearing.
+
+Q. Which bearing is used for the front wheels of cars and trucks with large radial and axial loads?
+* Taper roller bearing
+- Needle bearing
+- Self-aligning ball bearing
+- Thrust ball bearing
+> They are mounted in pairs, because one bearing takes axial load in one direction only.
+
+Q. Which bearing needs the least space in the radial direction?
+* Needle bearing
+- Spherical roller bearing
+- Deep groove ball bearing
+- Taper roller bearing
+> Its rollers are long and thin. Gearboxes and universal joints use it.
+
+Q. The shaft bends or the housings are not exactly in line. Which bearing is suited?
+* Self-aligning ball bearing
+- Cylindrical roller bearing
+- Needle bearing
+- Deep groove ball bearing
+> Its outer race has a spherical surface. Spherical roller bearings do the same for heavy loads.
+
+Q. For the same size, a roller bearing compared with a ball bearing
+* carries a larger radial load
+- runs at a higher speed
+- carries less radial load
+- has point contact
+> It has line contact. Balls have point contact and less friction.
+
+Q. Balls and rings of bearings are made of
+* high-carbon chromium steel
+- grey cast iron
+- mild steel
+- pure aluminium
+> It has about 1% carbon and 1.5% chromium and is hardened to about 60 HRC.
+
+Q. A bearing has the number 6210. What is its bore diameter?
+* 50 mm
+- 10 mm
+- 62 mm
+- 210 mm
+> The last two digits × 5 give the bore (from 04 upward).
+= 10 * 5 == 50
+
+Q. What is the bore diameter of a bearing with the number 6305?
+* 25 mm
+- 5 mm
+- 30 mm
+- 63 mm
+> 05 × 5 = 25.
+= 5 * 5 == 25
+
+Q. Which bore does the last number 00 stand for in a bearing name such as 6200?
+* 10 mm
+- 0 mm
+- 100 mm
+- 20 mm
+> 01 stands for 12 mm, 02 for 15 mm and 03 for 17 mm.
+
+Q. The first digit 6 in the bearing number 6205 stands for
+* a deep groove ball bearing
+- six balls in the bearing
+- 6 mm width
+- a taper roller bearing
+> 3 is a taper roller bearing, 5 a thrust ball bearing and 7 an angular contact ball bearing.
+
+Q. The rating life L₁₀ of a bearing is the life that is reached by
+* 90% of a large group of equal bearings
+- 10% of a large group of equal bearings
+- all bearings
+- half of the bearings
+> The average life is about 5 times as long.
+
+Q. The basic dynamic load rating C is the load at which the rating life is
+* 1 million revolutions
+- 1,000 hours
+- 1 million hours
+- 10 revolutions
+> 90% of the bearings must reach it.
+
+Q. The life of a ball bearing in million revolutions is
+* $\left(\frac{C}{P}\right)^3$
+- $\left(\frac{P}{C}\right)^3$
+- $\left(\frac{C}{P}\right)^{10/3}$
+- $\left(\frac{C}{P}\right)^2$
+> For roller bearings the exponent is 10/3.
+
+Q. A ball bearing has C = 30 kN and an equivalent load of 6 kN. What is its rating life?
+* 125 million revolutions
+- 5 million revolutions
+- 25 million revolutions
+- 15 million revolutions
+> (30 ÷ 6)³ = 125.
+= (30 / 6) ** 3 == 125
+
+Q. The load on a ball bearing is doubled. Its life becomes
+* 1/8
+- 1/2
+- 1/4
+- 1/16
+> It changes with the third power of the load.
+= (1 / 2) ** 3 == 1 / 8
+
+Q. The load on a ball bearing is reduced by 10%. Its life becomes about
+* 1.37 times as long
+- 1.10 times as long
+- 1.21 times as long
+- 2 times as long
+> 1 ÷ 0.9³ = 1.37.
+= near(1 / .9 ** 3, 1.372)
+
+Q. A bearing has a life of 60 million revolutions and runs at 500 rpm. How many hours is this?
+* 2,000 h
+- 120,000 h
+- 20,000 h
+- 500 h
+> 60 × 10⁶ ÷ (500 × 60).
+= 60e6 / (500 * 60) == 2000
+
+Q. A ball bearing must run 10,000 h at 1,000 rpm. What is its life in million revolutions?
+* 600
+- 10
+- 60
+- 6,000
+> 10,000 × 60 × 1,000 = 600 × 10⁶.
+= 10000 * 60 * 1000 / 1e6 == 600
+
+Q. A ball bearing must reach 64 million revolutions at an equivalent load of 5 kN. What load rating C is needed?
+* 20 kN
+- 320 kN
+- 40 kN
+- 1.25 kN
+> C = P × 64^(1/3) = 5 × 4.
+= near(5 * 64 ** (1 / 3), 20)
+
+Q. The equivalent dynamic load of a bearing is
+* $P = X V F_r + Y F_a$
+- $P = F_r F_a$
+- $P = \sqrt{F_r + F_a}$
+- $P = X F_a + Y F_r$
+> X and Y are the radial and the thrust factor. V is 1 if the inner ring turns and 1.2 if the outer ring turns.
+
+Q. A bearing has F_r = 4 kN, F_a = 2 kN, X = 0.56, Y = 1.6 and V = 1. What is the equivalent load?
+* 5.44 kN
+- 6.00 kN
+- 4.32 kN
+- 3.36 kN
+> 0.56 × 4 + 1.6 × 2 = 2.24 + 3.2.
+= near(.56 * 4 + 1.6 * 2, 5.44)
+
+Q. The basic static load rating is the load at which the permanent deformation of ball and race together is
+* 0.0001 of the ball diameter
+- 0.01 of the ball diameter
+- 1 mm
+- zero
+> It matters for bearings that stand still or turn very slowly.
+
+Q. Most rolling bearings that are well mounted and lubricated fail at last by
+* pitting (fatigue) of the races
+- melting of the cage
+- breaking of the shaft
+- corrosion of the grease
+> The contact stress of each ball changes from zero to a maximum again and again.
+
+Q. Why are some bearings preloaded?
+* To remove the play and make the shaft stiffer
+- To make them turn more easily
+- To raise their weight
+- To keep dirt out
+> The main spindle of a machine tool is an example. Too much preload shortens the life.
+
+Q. The inner ring turns and the load has a fixed direction. Which ring needs the tight fit?
+* The inner ring
+- The outer ring
+- Both rings a loose fit
+- No ring
+> Each of its points passes the load zone. With a loose fit it would creep on the shaft.
+
+Q. A shaft runs on two bearings and gets warm. Why is one of them free to move along the axis?
+* So that the shaft can expand
+- So that the shaft can be taken out quickly
+- So that the oil can flow
+- So that the load becomes zero
+> One fixed and one floating bearing are the usual arrangement.
+
+Q. Which bearing can carry only axial loads?
+* Thrust ball bearing
+- Deep groove ball bearing
+- Taper roller bearing
+- Cylindrical roller bearing
+> It is not suited to high speed, because the balls are pushed outward.
+
+Q. Which rolling bearing carries NO axial load, or almost none?
+* Cylindrical roller bearing without ribs on one ring
+- Angular contact ball bearing
+- Taper roller bearing
+- Deep groove ball bearing
+> One ring can slide along the axis. So it is used as the floating bearing.
+
+Q. The reliability of a system with 2 bearings of 90% reliability each is
+* 81%
+- 90%
+- 99%
+- 180%
+> 0.9 × 0.9, because both must work.
+= near(.9 * .9, .81)
+
+Q. What does the letter Z or RS after a bearing number mean?
+* A shield or a seal on the side
+- A left-hand bearing
+- A larger bore
+- A bearing without balls
+> Two seals (2RS) keep the grease in for the whole life.
+
+Q. How is a large ball bearing mounted on a shaft with a tight fit?
+* It is warmed in oil to about 80 to 100 °C and pushed on
+- It is hit on the outer ring with a hammer
+- The shaft is filed smaller
+- It is cut and welded on the shaft
+> The force must never go through the balls. Above about 120 °C the hardness may suffer.
+
+Q. Compared with a journal bearing, a rolling bearing
+* has less starting friction but makes more noise
+- is always cheaper and quieter at high speed
+- takes shocks better
+- needs more length along the shaft
+> It needs more space in the radial and less in the axial direction.
+
+Q. What is the contact stress between a ball and its race called?
+* Hertz stress
+- Hoop stress
+- Thermal stress
+- Residual stress
+> The area is very small, so it may reach 2,000 to 4,000 MPa.
+
+## Gear design and springs
+
+Q. In the Lewis equation, a gear tooth is treated as
+* a cantilever beam
+- a simply supported beam
+- a column
+- a thin cylinder
+> The load acts at the tip, and the bending stress is largest at the root.
+
+Q. The beam strength of a tooth by Lewis is (b = face width, m = module, Y = form factor)
+* $\sigma_b b m Y$
+- $\frac{\sigma_b b}{m Y}$
+- $\sigma_b b m^2 Y$
+- $\frac{\sigma_b m Y}{b}$
+> With the other form factor y it is $\sigma_b b \pi m y$.
+
+Q. The Lewis form factor depends on
+* the number of teeth and the tooth system
+- the material of the gear
+- the speed of the gear
+- the face width
+> It grows with the number of teeth, because the root gets thicker.
+
+Q. A gear tooth has b = 40 mm, m = 4 mm and Y = 0.3, and the allowed bending stress is 100 MPa. What is its beam strength?
+* 4.8 kN
+- 48 kN
+- 1.2 kN
+- 16 kN
+> 100 × 40 × 4 × 0.3 = 4,800 N.
+= near(100 * 40 * 4 * .3, 4800)
+
+Q. Pinion and gear are made of the same material. Which one is weaker in bending?
+* The pinion
+- The gear
+- Both are equal
+- It depends on the oil
+> Its form factor is smaller. So pinions are often made of a harder steel. In general the product σ_b × Y decides.
+
+Q. The face width of a spur gear is usually
+* 8 to 12 times the module
+- equal to the module
+- 50 times the module
+- equal to the pitch diameter of the gear
+> If the face is too wide, the load is not spread evenly. Too narrow a face wears quickly.
+
+Q. The velocity factor for ordinary cut gears (v up to 10 m/s) by Barth is
+* $\frac{3}{3 + v}$
+- $\frac{3 + v}{3}$
+- $\frac{v}{3 + v}$
+- $\frac{3}{v}$
+> It takes into account the dynamic load caused by errors of the teeth.
+
+Q. What is the velocity factor 3 ÷ (3 + v) at a pitch line velocity of 6 m/s?
+* 0.33
+- 0.5
+- 3
+- 0.67
+> 3 ÷ 9.
+= near(3 / 9, .3333)
+
+Q. Buckingham's equation gives for gears
+* the dynamic load and the wear load
+- the speed ratio
+- the centre distance
+- the efficiency of a belt
+> A design is safe if the beam strength and the wear strength are larger than the dynamic load.
+
+Q. The force between two involute teeth acts along the line of action. Its radial component is (F_t = tangential force)
+* $F_t \tan \varphi$
+- $F_t \sin \varphi$
+- $F_t \cos \varphi$
+- $\frac{F_t}{\tan \varphi}$
+> It pushes the two shafts apart. The whole force is $\frac{F_t}{\cos \varphi}$.
+
+Q. A spur gear with a pressure angle of 20° has a tangential force of 1,000 N. What is the radial force?
+* 364 N
+- 342 N
+- 940 N
+- 1,064 N
+> 1,000 × tan 20° = 364.
+= near(1000 * .36397, 364)
+
+Q. Pitting of gear teeth is a kind of
+* surface fatigue
+- bending fatigue
+- corrosion only
+- plastic bending
+> Small pits appear near the pitch line. Harder surfaces and better oil help.
+
+Q. Scoring (scuffing) of gear teeth happens when
+* the oil film breaks down and the surfaces weld together for a moment
+- the gear stands still for years
+- the tooth is bent too often
+- there is too much oil
+> It comes at high speed and load. Extreme pressure oils prevent it.
+
+Q. The formative (virtual) number of teeth of a helical gear with T teeth and the helix angle β is
+* $\frac{T}{\cos^3 \beta}$
+- $T \cos^3 \beta$
+- $\frac{T}{\cos \beta}$
+- $T \sin \beta$
+> For a bevel gear it is $\frac{T}{\cos \gamma}$, with γ as the pitch angle.
+
+Q. The axial thrust of a helical gear with the tangential force F_t is
+* $F_t \tan \beta$
+- $F_t \cos \beta$
+- $F_t \sin \beta$
+- $\frac{F_t}{\tan \beta}$
+> So helix angles of single helical gears are only about 15° to 25°.
+
+Q. The shear stress in a helical spring is (D = mean coil diameter, d = wire diameter, K = Wahl factor)
+* $\frac{8 W D K}{\pi d^3}$
+- $\frac{16 W D K}{\pi d^3}$
+- $\frac{8 W D^3 K}{G d^4}$
+- $\frac{4 W K}{\pi d^2}$
+> The torque in the wire is W × D/2.
+
+Q. The deflection of a closely coiled helical spring with n active coils is
+* $\frac{8 W D^3 n}{G d^4}$
+- $\frac{8 W D n}{\pi d^3}$
+- $\frac{64 W D^3 n}{G d^4}$
+- $\frac{8 W D^3}{G d^4 n}$
+> Written with the mean radius R in place of D, the number is 64.
+
+Q. The spring index is the ratio of
+* mean coil diameter to wire diameter
+- free length to solid length
+- load to deflection
+- number of coils to wire diameter
+> Usual values are 4 to 12. Small values are hard to coil, large ones make the spring buckle and tangle.
+
+Q. A spring has a mean coil diameter of 60 mm and a wire of 10 mm. What is its spring index?
+* 6
+- 600
+- 0.17
+- 70
+> 60 ÷ 10.
+= 60 / 10 == 6
+
+Q. What does the Wahl factor take into account?
+* Direct shear and the curvature of the wire
+- The weight of the spring
+- The temperature of the spring
+- The friction between the coils
+> For an index of 6 it is about 1.25. It is larger for a small index.
+= near((4 * 6 - 1) / (4 * 6 - 4) + .615 / 6, 1.2525)
+
+Q. Where is the stress in the wire of a helical spring the largest?
+* At the inner side of the coil
+- At the outer side of the coil
+- In the centre of the wire
+- At the ends only
+> There the curvature is larger and both shear stresses add up.
+
+Q. The wire diameter of a helical spring is doubled with the same mean coil diameter and number of coils. Its stiffness becomes
+* 16 times as large
+- 8 times as large
+- 4 times as large
+- twice as large
+> k = G d⁴ ÷ (8 D³ n).
+= 2 ** 4 == 16
+
+Q. The mean coil diameter of a helical spring is doubled, all else unchanged. Its stiffness becomes
+* 1/8
+- 1/2
+- 1/4
+- 8 times as large
+> It changes with 1/D³.
+= 1 / 2 ** 3 == .125
+
+Q. A spring is pressed by 400 N and becomes 25 mm shorter. What is its stiffness?
+* 16 N/mm
+- 10,000 N/mm
+- 0.06 N/mm
+- 8 N/mm
+> 400 ÷ 25.
+= 400 / 25 == 16
+
+Q. What energy is stored in a spring that is pressed by 50 mm with a final force of 600 N?
+* 15 J
+- 30 J
+- 12 J
+- 30,000 J
+> ½ × 600 × 0.05.
+= near(.5 * 600 * .05, 15)
+
+Q. A compression spring with squared and ground ends has 10 coils in all. How many are active?
+* 8
+- 10
+- 9
+- 12
+> One coil at each end only carries the load over to the seat.
+= 10 - 2 == 8
+
+Q. The solid length of a spring with 10 coils in all and a wire of 5 mm (squared and ground ends) is
+* 50 mm
+- 40 mm
+- 2 mm
+- 100 mm
+> All coils touch each other: 10 × 5.
+= 10 * 5 == 50
+
+Q. Surge in a spring means that
+* a wave of vibration runs along the coils, near the natural frequency
+- the spring is loaded beyond its solid length
+- the spring rusts from the inside
+- the load is taken off suddenly for ever
+> Valve springs of fast engines suffer from it. Two springs, one inside the other, help.
+
+Q. A compression spring may buckle if
+* its free length is more than about 4 times the mean coil diameter
+- its wire is too thick
+- it is very short
+- it is placed in a tube
+> A rod inside or a tube outside guides it.
+
+Q. Springs for clutches and engine valves are often two springs one inside the other. Their coils are wound
+* in opposite directions
+- in the same direction
+- without any gap between them
+- from square wire only
+> So the coils of one cannot slip between those of the other.
+
+Q. In a leaf spring, the longest leaf with eyes at its ends is called
+* the master leaf
+- the graduated leaf
+- the camber
+- the shackle
+> The other leaves are the graduated leaves. They are held together by clips and a centre bolt.
+
+Q. What is nipping of a leaf spring?
+* The leaves are given different curvature, so that the master leaf is relieved
+- The ends of the leaves are cut off
+- The leaves are greased
+- The spring is hung upside down
+> The full-length leaves get a stress of the opposite sign before loading, and then all leaves are loaded more equally.
+
+Q. The spring that is used in watches and toys to store energy is
+* a flat spiral spring
+- a leaf spring
+- a Belleville spring
+- a helical compression spring
+> It is wound up and gives back its energy as torque. Belleville (disc) springs carry large loads at a small deflection.
+
+Q. A helical torsion spring, as in a clothes peg, has its wire loaded mainly in
+* bending
+- shear by torsion
+- pure tension
+- pure compression
+> In a helical compression or tension spring, the wire is twisted.
+
+Q. The usual material for the valve springs of an engine is
+* oil-tempered chrome vanadium or silicon steel wire
+- grey cast iron
+- brass wire
+- mild steel
+> It must stand many cycles and some heat. Shot peening raises its fatigue strength.

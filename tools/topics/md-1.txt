@@ -352,7 +352,7 @@ Q. Which material shows no clear endurance limit?
 * Aluminium
 - Mild steel
 - Medium carbon steel
-- Titanium-free carbon steel
+- Low carbon steel
 > Its S–N curve keeps falling, so a fatigue strength for a given number of cycles, such as 5 × 10⁸, is used.
 
 Q. The endurance limit of a polished steel sample in rotating bending is about
@@ -508,6 +508,21 @@ Q. Low-cycle fatigue means failure
 - at very low frequency of sound
 - only at low temperature
 > Bending a wire to and fro by hand until it breaks is an example.
+
+Q. A polished sample has an endurance limit of 300 MPa. The real part has a surface factor of 0.8 and a size factor of 0.85. What is its endurance limit?
+* 204 MPa
+- 240 MPa
+- 255 MPa
+- 441 MPa
+> 300 × 0.8 × 0.85 = 204.
+= near(300 * .8 * .85, 204)
+
+Q. Where on a rotating axle under a bending load does a fatigue crack normally start?
+* At the surface, at a notch or a shoulder
+- In the centre of the section
+- At the point where the stress is zero
+- Evenly in the whole section
+> The bending stress is the largest at the surface, and scratches and shoulders raise it further.
 
 ## Riveted joints
 

@@ -87,6 +87,18 @@ SUBJECTS = [dict(
         ('Governors', 'governors', 'governors', 'Watt, Porter, Proell and Hartnell governors, height, sensitiveness, stability, hunting, effort and power'),
         ('Balancing and gyroscopic couple', 'balancing', 'balancing and gyroscopic couple', 'balancing of rotating and reciprocating masses, locomotives, in-line engines, and gyroscopic effects on ships, aeroplanes and vehicles'),
         ('Vibrations and whirling', 'vibrations', 'vibrations and whirling', 'natural frequency, damping, resonance, vibration isolation, whirling speed and torsional vibration'),
+    ]), dict(
+    files='md-*.txt', first='md-2.txt', section='mechanical', group='md-topics', name='Machine Design: topic-wise questions', after='design', title='Machine Design {}: {}', id='md-topic-',
+    topics=[
+        ('Design basics, materials and factor of safety', 'basics', 'design basics, materials and factor of safety', 'factor of safety, materials and their names, fits and tolerances, preferred numbers and theories of failure'),
+        ('Stress concentration and fatigue', 'fatigue', 'stress concentration and fatigue', 'stress concentration factor, notch sensitivity, endurance limit, Soderberg, Goodman and Gerber, and Miner\'s rule'),
+        ('Riveted joints', 'rivets', 'riveted joints', 'kinds of joints, pitch and margin, tearing, shearing and crushing strength, efficiency, boiler joints and eccentric loads'),
+        ('Welded joints', 'welds', 'welded joints', 'fillet and butt welds, throat, strength, eccentric loads, weld symbols and defects'),
+        ('Bolts and power screws', 'bolts', 'bolts and power screws', 'thread forms, strength classes, initial tension, gaskets, locking, and efficiency of power screws'),
+        ('Shafts, keys, couplings and cotter joints', 'shafts', 'shafts, keys, couplings and cotter joints', 'torque and equivalent moments, kinds of keys, rigid and flexible couplings, cotter and knuckle joints'),
+        ('Journal bearings and lubrication', 'journal-bearings', 'journal bearings and lubrication', 'bearing pressure, film lubrication, Stribeck curve, Sommerfeld number, oils and bearing materials'),
+        ('Rolling bearings', 'rolling-bearings', 'rolling bearings', 'kinds of ball and roller bearings, bearing numbers, load rating, life, equivalent load and mounting'),
+        ('Gear design and springs', 'gears-springs', 'gear design and springs', 'Lewis equation, tooth forces and failures, helical springs, spring index, Wahl factor and leaf springs'),
     ])]
 
 
