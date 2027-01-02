@@ -117,7 +117,7 @@ Q. A copper–nickel alloy with 40% Ni is at a temperature where the liquid has 
 - 38.5%
 - 40.0%
 - 71.1%
-> **Given:** alloy C₀ = 40% Ni, liquid C_L = 32% Ni, solid C_S = 45% Ni.
+> **Given:** alloy C₀ = 40% Ni, liquid $C_L$ = 32% Ni, solid $C_S$ = 45% Ni.
 > **Formula:** lever rule $W_S = \frac{C_0 - C_L}{C_S - C_L}$
 > **Step 1:** 40 − 32 = 8 (the arm on the side of the liquid).
 > **Step 2:** 45 − 32 = 13 (the whole lever).

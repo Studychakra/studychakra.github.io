@@ -427,9 +427,8 @@ Q. How much iron does pure haematite (Fe₂O₃) contain by weight? (Atomic mass
 - 77.7%
 > **Given:** one unit of Fe₂O₃ has 2 atoms of iron and 3 atoms of oxygen.
 > **Step 1:** mass of iron = 2 × 55.85 = 111.7.
-> **Step 2:** mass of oxygen = 3 × 16 = 48.
-> **Step 3:** 111.7 + 48 = 159.7.
-> **Step 4:** 111.7 ÷ 159.7 = 0.699 = **69.9%**.
+> **Step 2:** mass of oxygen = 3 × 16 = 48, and the total is 111.7 + 48 = 159.7.
+> **Step 3:** 111.7 ÷ 159.7 = 0.699 = **69.9%**.
 > **Comparison:** magnetite (Fe₃O₄) contains 72.4% iron and is the richest ore, but haematite is the most used ore in India. FeO would have 77.7%.
 > **Typical mistake:** 40% counts the atoms (2 of 5) and not their masses.
 > **Real ores** contain also silica and alumina, so the iron content is lower, often about 55 to 65%.

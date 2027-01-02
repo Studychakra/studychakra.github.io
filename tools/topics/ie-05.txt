@@ -344,7 +344,7 @@ Q. A project takes 20 days. Its indirect cost is â‚¹800 a day. Crashing costs â‚
 = 20 - 3 - 2 == 15 and 500 < 800 and 700 < 800 and 900 > 800 and 3*(800-500) + 2*(800-700) == 1100
 
 Q. A project has two separate critical paths of the same length. How can its duration be made shorter?
-* Both of the critical paths must be shortened together
+* Both critical paths must be shortened at the same time
 - Either of the two critical paths may be shortened alone
 - The longest of the non-critical paths must be shortened
 - The cheapest activity of the project must be left out

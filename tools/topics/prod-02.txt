@@ -175,10 +175,9 @@ Q. In a Brinell test a 10 mm ball is pressed with 3,000 kgf and leaves an impres
 - About 115
 > **Given:** ball D = 10 mm, load P = 3,000 kgf, diameter of the impression d = 4 mm.
 > **Formula:** $BHN = \frac{2P}{\pi D (D - \sqrt{D^2 - d^2})}$
-> **Step 1:** 10² − 4² = 84 and √84 = 9.165.
-> **Step 2:** 10 − 9.165 = 0.835.
-> **Step 3:** 3.1416 × 10 × 0.835 = 26.2.
-> **Step 4:** 6,000 ÷ 26.2 = **about 229**.
+> **Step 1:** 10² − 4² = 84, √84 = 9.165 and 10 − 9.165 = 0.835.
+> **Step 2:** 3.1416 × 10 × 0.835 = 26.2.
+> **Step 3:** 6,000 ÷ 26.2 = **about 229**.
 > **Typical mistake:** 239 comes from dividing the load by the flat circle (12.57 mm²). Brinell uses the curved surface of the impression.
 > **Remember:** 115 comes from forgetting the 2 in the formula.
 = near(2 * 3000 / (pi * 10 * (10 - sqrt(10 ** 2 - 4 ** 2))), 229)
@@ -204,9 +203,8 @@ Q. A Vickers test with a load of 30 kgf gives an impression with a mean diagonal
 - About 445
 > **Given:** load P = 30 kgf, mean diagonal d = 0.5 mm.
 > **Formula:** $HV = \frac{1.854 P}{d^2}$
-> **Step 1:** d² = 0.5² = 0.25 mm².
-> **Step 2:** 1.854 × 30 = 55.6.
-> **Step 3:** 55.6 ÷ 0.25 = **about 222**.
+> **Step 1:** d² = 0.5² = 0.25 mm² and 1.854 × 30 = 55.6.
+> **Step 2:** 55.6 ÷ 0.25 = **about 222**.
 > **Where 1.854 comes from:** it is 2 × sin 68°, because the faces of the pyramid enclose 136°.
 > **Typical mistakes:** 111 comes from forgetting the square of d, and 120 from leaving out the factor 1.854.
 > **Remember:** the Vickers number hardly depends on the load, because the shape of the dent is always similar.

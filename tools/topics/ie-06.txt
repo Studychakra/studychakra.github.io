@@ -1,0 +1,417 @@
+## Linear programming
+
+Q. A shaft needs 3 hours of turning and a gear needs 2 hours of turning. Only 120 turning hours are available in a week. With x shafts and y gears a week, how is this limit written?
+* 3x + 2y ≤ 120
+- 2x + 3y ≤ 120
+- 3x + 2y ≥ 120
+- x + y ≤ 120
+> **Step 1:** x shafts need 3x hours, y gears need 2y hours.
+> **Step 2:** together they use 3x + 2y hours.
+> **Step 3:** the use may be equal to or less than the available time, so the sign is ≤ and the right side is 120.
+> **Others:** 2x + 3y exchanges the two products. The sign ≥ would mean that at least 120 hours must be used. x + y counts pieces and not hours.
+> **Remember the three parts of a formulation:** decision variables, objective function, constraints. Check the units: both sides of a constraint must have the same unit, here hours.
+
+Q. A firm must make at least twice as many items of type A (number x) as of type B (number y). Which constraint says this?
+* x − 2y ≥ 0
+- 2x − y ≥ 0
+- x − 2y ≤ 0
+- x + 2y ≥ 0
+> **Step 1:** twice the number of B is 2y.
+> **Step 2:** the number of A must be this large or larger: x ≥ 2y.
+> **Step 3:** variables are brought to the left side: **x − 2y ≥ 0**.
+> **Test with numbers:** x = 10 and y = 4 is allowed (10 ≥ 8): 10 − 8 = 2 ≥ 0, right. x = 6 and y = 4 is not allowed: 6 − 8 = −2, which breaks the rule as it should.
+> **Typical mistake:** 2x − y ≥ 0 puts the 2 at the wrong variable. It would allow x = 2 and y = 4.
+> **Remember:** always test a ratio constraint with one allowed and one forbidden pair.
+
+Q. A linear programming model gives 3.6 tonnes of product P as the best output. Which assumption of linear programming allows such a value that is not a whole number?
+* Divisibility
+- Additivity
+- Certainty
+- Proportionality
+> **Right answer:** divisibility (continuity) means that the decision variables may take fractional values.
+> **Proportionality:** if the output is doubled, its profit and its use of resources are doubled, too.
+> **Additivity:** the total profit or use is the sum of the single parts. The products do not influence each other.
+> **Certainty:** all coefficients and limits are known and constant.
+> **When fractions make no sense** (3.6 aeroplanes), integer programming is used. Simply rounding the result can give a plan that is not feasible or not the best.
+
+Q. Which of these is NOT an assumption of a linear programming model?
+* The coefficients change at random during the period
+- The profit is proportional to the quantity produced
+- The total use is the sum of the uses of each product
+- The decision variables cannot take negative values
+> **Why:** linear programming assumes certainty: the profit per unit, the use per unit and the available amounts are known and stay constant. If they changed at random, stochastic programming would be needed.
+> **Others:** profit in proportion to the quantity is proportionality, the sum of the uses is additivity, and variables not below zero is the non-negativity condition, because nobody can produce −5 pieces.
+> **Remember the list:** proportionality, additivity, divisibility, certainty, and non-negative variables.
+
+Q. Which of these expressions cannot be a constraint of a linear programming problem?
+* 3xy ≤ 12
+- 2x + 5y ≤ 40
+- x − y = 3
+- 4x + y ≥ 8
+> **Why:** in a linear expression each variable stands alone with power 1 and a constant factor. In 3xy two variables are multiplied with each other, so the line becomes a curve (a hyperbola).
+> **Allowed signs:** a constraint may have ≤, = or ≥. So the other three are all correct linear constraints.
+> **Also not allowed:** x², √y, 1/x, sin x and products of variables.
+> **Basis:** a product of variables breaks proportionality and additivity. Such problems belong to non-linear programming.
+
+Q. For which problems can the graphical method of linear programming be used easily?
+* Problems with two decision variables
+- Problems with two constraints only
+- Problems with any number of variables
+- Problems with whole-number answers only
+> **Why:** each variable needs its own axis. Two variables give a flat drawing, in which each constraint is a straight line and the feasible region is an area.
+> **Number of constraints:** it may be larger than two, because each one is just one more line in the same drawing.
+> **More variables:** three would need a drawing in space, and more cannot be drawn at all. Then the simplex method is used.
+> **Steps:** draw the lines, mark the feasible region, find its corners, calculate Z at each corner, and take the best one.
+
+Q. If a linear programming problem has a best solution, where can this solution always be found?
+* At a corner point of the feasible region
+- At the centre of the feasible region
+- At the point nearest to the origin
+- At a point outside the feasible region
+> **Why:** the lines of equal Z are parallel straight lines. When such a line is moved in the better direction, the last point where it still touches the region is a corner (or a whole edge, whose ends are corners).
+> **Use:** so only the few corners need to be checked and not the endless number of inner points. The simplex method uses this fact.
+> **Others:** an inner point can always be improved by moving in the direction of better Z. Points outside break at least one constraint.
+> **Another name:** corners are also called extreme points or vertices.
+
+Q. What is true for the feasible region of every linear programming problem that has feasible points?
+* It is a convex set
+- It is always a closed triangle
+- It always contains the origin
+- It always has exactly four corners
+> **Right answer:** each constraint allows one side of a straight line (or plane), and the common part of such half-planes is convex. That means: the straight line between any two feasible points lies fully inside the region.
+> **Others:** the number of corners depends on the constraints. The region can also be open (unbounded) on one side. The origin is not feasible when there is a constraint such as x + y ≥ 6.
+> **Why convexity helps:** a corner that is better than all its neighbours is then the best of all, so the simplex method can stop there.
+
+Q. Maximise the profit 50x + 40y with 3x + 2y ≤ 120 (turning hours), x + 2y ≤ 80 (milling hours) and x, y ≥ 0. What is the highest profit?
+* ₹2,200
+- ₹2,000
+- ₹1,600
+- ₹3,600
+> **Step 1, crossing of the lines:** subtract x + 2y = 80 from 3x + 2y = 120: 2x = 40, so x = 20 and y = 30.
+> **Step 2, corners:** (0, 0), (40, 0), (20, 30), (0, 40).
+> **Step 3, profit at the corners:** 0; 50 × 40 = 2,000; 50 × 20 + 40 × 30 = 2,200; 40 × 40 = 1,600.
+> **Answer:** the highest profit is **₹2,200** with x = 20 and y = 30.
+> **Typical mistake:** ₹3,600 comes from adding the best of both axes, x = 40 and y = 40. This point breaks both limits.
+> **Remember:** the intercepts must be feasible: y = 60 from the first line is cut off by the second one.
+= max(50*0 + 40*0, 50*40, 50*20 + 40*30, 40*40) == 2200 and 3*20 + 2*30 == 120 and 20 + 2*30 == 80
+
+Q. Minimise the cost 5x + 4y with 2x + y ≥ 8, x + 2y ≥ 7 and x, y ≥ 0. What is the lowest cost?
+* 23
+- 32
+- 35
+- 0
+> **Step 1, crossing of the lines:** from the first line y = 8 − 2x. Put in: x + 16 − 4x = 7, so x = 3 and y = 2.
+> **Step 2, corners of the region:** (7, 0), (3, 2) and (0, 8).
+> **Step 3, cost:** 5 × 7 = 35; 5 × 3 + 4 × 2 = 23; 4 × 8 = 32.
+> **Answer:** the lowest cost is **23** at x = 3, y = 2.
+> **Why not 0:** the origin breaks both constraints (0 is not ≥ 8).
+> **Remember:** with ≥ constraints the region lies away from the origin and is open outwards. A minimum with positive costs still exists.
+= min(5*7, 5*3 + 4*2, 4*8) == 23 and 2*3 + 2 == 8 and 3 + 2*2 == 7
+
+Q. The corners of a feasible region are (0, 0), (8, 0), (6, 5) and (0, 9). At which corner is Z = 3x + 4y largest?
+* (6, 5)
+- (0, 9)
+- (8, 0)
+- (0, 0)
+> **Rule:** the best value of a linear function over the region lies at a corner. So it is enough to calculate Z at each one.
+> **(0, 0):** Z = 0.
+> **(8, 0):** Z = 3 × 8 = 24.
+> **(6, 5):** Z = 3 × 6 + 4 × 5 = 18 + 20 = 38.
+> **(0, 9):** Z = 4 × 9 = 36.
+> **Answer:** the largest value, 38, belongs to **(6, 5)**.
+> **Remember:** a larger factor of y does not mean that the corner on the y axis is the best. All corners must be compared.
+= max(3*0 + 4*0, 3*8 + 4*0, 3*6 + 4*5, 3*0 + 4*9) == 3*6 + 4*5
+
+Q. A plant can make at most 4 units of A and at most 6 units of B a day, and at most 8 units of both together. The profit is ₹300 for a unit of A and ₹200 for a unit of B. What is the highest daily profit?
+* ₹2,000
+- ₹2,400
+- ₹1,800
+- ₹1,200
+> **Model:** maximise Z = 300x + 200y with x ≤ 4, y ≤ 6, x + y ≤ 8.
+> **Step 1, corners:** (0, 0), (4, 0), (4, 4), (2, 6), (0, 6).
+> **Step 2, profit:** (4, 0) gives 1,200; (4, 4) gives 1,200 + 800 = 2,000; (2, 6) gives 600 + 1,200 = 1,800; (0, 6) gives 1,200.
+> **Answer:** the best plan is 4 units of A and 4 units of B with **₹2,000** a day.
+> **Typical mistake:** ₹2,400 comes from 4 of A and 6 of B, but this is 10 units, more than the allowed 8.
+> **Idea behind it:** the dearer product A is made up to its limit first, and B fills the rest.
+= max(300*4, 300*4 + 200*4, 300*2 + 200*6, 200*6) == 2000
+
+Q. The constraint 3x + 2y ≤ 18 gives the kilograms of steel that may be used. What is the value of its slack variable at the plan x = 2, y = 4?
+* 4 kg
+- 14 kg
+- 0 kg
+- 18 kg
+> **Rule:** slack = available amount − used amount.
+> **Step 1:** used steel = 3 × 2 + 2 × 4 = 6 + 8 = 14 kg.
+> **Step 2:** slack = 18 − 14 = **4 kg**.
+> **Meaning:** 4 kg of steel are left over with this plan. With the slack s the constraint becomes an equation: 3x + 2y + s = 18.
+> **Value 0** would mean that all the steel is used. The constraint is then called binding (active).
+> **Remember:** a slack variable is never negative. A negative value shows that the plan breaks the limit.
+= 18 - (3 * 2 + 2 * 4) == 4
+
+Q. What does a surplus variable show in a linear programming problem?
+* By how much the left side exceeds the minimum requirement
+- How much of a limited resource is left over without use
+- How much the profit rises for one more unit of a resource
+- By how much the cost of a product may change without effect
+> **Right answer:** it belongs to a constraint with ≥. It is subtracted to make an equation: 2x + 5y ≥ 20 becomes 2x + 5y − s = 20.
+> **Example:** at x = 5, y = 4 the left side is 30, so the surplus is 10. That is 10 more than was required.
+> **Others:** the unused part of a resource is the slack of a ≤ constraint. The gain by one more unit of a resource is the shadow price. The allowed change of a cost is found by sensitivity analysis.
+> **Remember:** ≤ add a slack, ≥ subtract a surplus.
+
+Q. Why are artificial variables added to some constraints in the simplex method?
+* To get a first basic solution to start the calculation
+- To show the unused part of each of the resources
+- To change a minimum problem into a maximum problem
+- To make the number of variables and constraints equal
+> **Why:** the simplex table needs one basic variable with the factor +1 in each row. A slack does this for ≤. For ≥ the surplus has −1, and for = there is no extra variable, so an artificial variable with +1 is added.
+> **Meaning:** it has no meaning in the real problem. It must become zero before the end, and the Big M or the two-phase method takes care of this.
+> **Others:** unused resources are shown by slack variables. A minimum is changed into a maximum by changing the signs of the objective function.
+> **Remember:** ≤ needs a slack, = needs an artificial variable, ≥ needs a surplus and an artificial variable.
+
+Q. Which feature belongs to the standard form of a linear programming problem for the simplex method?
+* All constraints are equations with a right side not below zero
+- All constraints have the sign ≤ with a right side below zero
+- All variables may take positive as well as negative values
+- All variables are written in the objective with the factor 1
+> **Right answer:** in the standard form every inequality has been changed into an equation by slack or surplus variables, the right-hand sides are ≥ 0, and all variables are ≥ 0.
+> **Negative right side:** the whole row is multiplied by −1, which also turns the sign ≤ into ≥.
+> **Example:** x − y ≤ −4 becomes −x + y ≥ 4, and then −x + y − s = 4.
+> **Do not mix up:** in the canonical form of a maximum problem the constraints stay as ≤. This form is used for writing the dual.
+
+Q. A variable x may be positive, zero or negative. How is it treated before the simplex method is used?
+* It is replaced by the difference of two non-negative variables
+- It is left out of the problem, because it is not allowed there
+- It is replaced by its square, which can never become negative
+- It is multiplied by a very large number M in the objective
+> **Rule:** write x = x′ − x″ with x′ ≥ 0 and x″ ≥ 0. Any number can be written in this way: 5 = 5 − 0 and −3 = 0 − 3.
+> **After the solution:** at most one of the two is in the basis with a positive value, and x is found by subtraction.
+> **Others:** a square would make the problem non-linear. Leaving the variable out changes the problem. The large number M belongs to artificial variables.
+> **Example of such a variable:** the change of the stock in a month, which can be a rise or a fall.
+
+Q. A system has 3 independent equations and 5 variables. What is the largest possible number of basic solutions?
+* 10
+- 15
+- 8
+- 60
+> **Given:** m = 3 equations, n = 5 variables.
+> **Rule:** in a basic solution n − m variables are set to zero, and the other m are calculated. The number of ways to choose the m basic variables is
+> $\frac{n!}{m! (n - m)!}$
+> **Step 1:** 5! = 120, 3! = 6, 2! = 2.
+> **Step 2:** 120 ÷ (6 × 2) = **10**.
+> **Note:** some of them may be infeasible, because a variable becomes negative. So the number of basic feasible solutions is 10 or less.
+> **Typical mistakes:** 5 × 3 = 15 and 5 × 4 × 3 = 60, which counts the order of the variables, too.
+= (5 * 4 * 3 * 2 * 1) / ((3 * 2 * 1) * (2 * 1)) == 10
+
+Q. In standard form a problem has 4 constraints and 9 variables, including slack and surplus. How many variables are set to zero (non-basic) in a basic solution?
+* 5
+- 4
+- 9
+- 13
+> **Given:** m = 4 equations, n = 9 variables.
+> **Rule:** number of basic variables = number of constraints = m. Number of non-basic variables = n − m.
+> **Step 1:** basic variables = 4.
+> **Step 2:** non-basic variables = 9 − 4 = **5**. They have the value zero.
+> **Meaning:** each corner of the feasible region belongs to such a solution. With 4 constraints at most 4 variables can be larger than zero there.
+> **If a basic variable is also zero,** more than 5 variables are zero, and the solution is called degenerate.
+= 9 - 4 == 5
+
+Q. How does the simplex method look for the best solution?
+* It goes from one corner to a neighbouring corner that is not worse
+- It calculates the objective at each point inside the whole region
+- It starts outside the region and tries points chosen at random
+- It goes through the centre of the region on the shortest line
+> **Right answer:** the method starts at one basic feasible solution, which is a corner. In each step one variable enters the basis and one leaves it. That is a move along an edge to the next corner, with a better (or equal) value of Z.
+> **End:** it stops when no neighbour is better. Because the region is convex, this corner is the best of all.
+> **Origin:** George B. Dantzig developed the method in 1947.
+> **Gain:** usually only a small part of all the corners has to be visited, even in problems with hundreds of variables.
+
+Q. In a simplex table of a maximum problem the values C − Z of the non-basic variables are: x₁: 5, x₂: 8, x₃: −2, x₄: 0. Which variable enters the basis by the usual rule?
+* x₂
+- x₁
+- x₃
+- x₄
+> **Rule for a maximum:** the variable with the largest positive value of C − Z enters. The value shows by how much Z rises for one unit of this variable.
+> **Step 1:** positive values are 5 (for x₁) and 8 (for x₂).
+> **Step 2:** the largest one is 8, so **x₂** enters.
+> **Others:** x₃ would make Z smaller by 2 for each unit, and x₄ would not change Z.
+> **If the table shows Z − C** the signs are reversed, and the most negative value is taken.
+> **Remember:** the column of the entering variable is called the key (pivot) column.
+= max(5, 8, -2, 0) == 8
+
+Q. In a simplex table the key column has the values 3, 5 and −1, and the right-hand side has 12, 10 and 15 in the same rows. Which row leaves the basis?
+* The row with the right side 10
+- The row with the right side 12
+- The row with the right side 15
+- The two rows with 12 and 15 together
+> **Rule:** divide the right side by the value in the key column, but only for positive values. The row with the smallest ratio leaves.
+> **Step 1:** 12 ÷ 3 = 4.
+> **Step 2:** 10 ÷ 5 = 2.
+> **Step 3:** the row with −1 is not used, because its basic variable grows when the new one enters.
+> **Answer:** the smallest ratio is 2, so the row with the right side **10** leaves.
+> **Why the smallest:** with a larger step this basic variable would become negative, and the solution would no longer be feasible.
+> **Remember:** exactly one variable leaves in each step.
+= min(12 / 3, 10 / 5) == 10 / 5
+
+Q. When is the solution in the simplex table of a maximum problem the best one?
+* When no value of C − Z is larger than zero
+- When at least one value of C − Z is zero
+- When all the slack variables are in the basis
+- When all values on the right side are equal
+> **Why:** a positive C − Z means that Z would still grow if this variable entered. If all of these values are zero or negative, no change can make Z larger.
+> **Minimum problem:** there all values of C − Z must be zero or positive.
+> **Zero values:** the basic variables always have C − Z = 0, so a single zero proves nothing. A zero at a non-basic variable shows another best solution.
+> **Others:** all slacks in the basis is the usual start of the calculation with Z = 0, and equal values on the right side have no special meaning.
+
+Q. How is an artificial variable written in the objective function of a maximum problem in the Big M method?
+* With the factor −M, where M is a very large number
+- With the factor +M, where M is a very large number
+- With the factor 0, like the slack variables
+- With the factor 1, like a product with a small profit
+> **Why:** the large penalty −M makes each unit of the artificial variable very expensive. So the simplex method drives it out of the solution to reach a high Z.
+> **Minimum problem:** there the penalty is a high cost, so the factor is +M.
+> **Others:** the factor 0 belongs to slack and surplus variables. With +M in a maximum problem the artificial variable would be made as large as possible, which is the opposite of the aim.
+> **Another name:** it is also called the penalty method and is due to A. Charnes.
+
+Q. What is minimised in the first phase of the two-phase method?
+* The sum of the artificial variables
+- The sum of the slack variables
+- The total cost of the real problem
+- The number of the constraints
+> **Phase 1:** the sum of all artificial variables is made as small as possible. If it becomes zero, a feasible solution of the real problem has been found.
+> **Phase 2:** the artificial columns are dropped, the real objective function is put in, and the simplex method goes on from there.
+> **If the sum stays above zero** at the end of phase 1, the real problem has no feasible solution, and phase 2 is not needed.
+> **Gain over Big M:** no very large number M is needed, which causes rounding errors in a computer.
+
+Q. In the last table of the Big M method an artificial variable is still in the basis with a value above zero. What does this mean?
+* The problem has no feasible solution
+- The problem has an unbounded solution
+- The problem has two best solutions
+- The problem has a redundant constraint
+> **Why:** an artificial variable above zero means that its constraint is not really fulfilled. Even with the huge penalty M it could not be made zero, so the constraints contradict each other.
+> **Example:** x + y ≤ 4 and x + y ≥ 7 can never be true together. In a drawing there is no common area.
+> **Unbounded:** the key column has no positive value, so no row can leave.
+> **Two best solutions:** a non-basic variable has C − Z = 0 in the last table.
+> **Redundant constraint:** it can be left out without changing the region.
+
+Q. A variable should enter the basis, but all values in its column of the simplex table are zero or negative. What does this show?
+* The solution is unbounded
+- The solution is degenerate
+- The problem is infeasible
+- The best solution is reached
+> **Why:** the ratio test uses only positive values. Without them no basic variable falls to zero, so the entering variable, and Z with it, can grow without limit.
+> **In a drawing:** the feasible region is open in the direction in which Z gets better.
+> **Practical meaning:** no firm can earn endless profit, so a constraint was forgotten or a sign was written wrongly.
+> **Careful:** an open region alone is not enough. A minimum problem with ≥ constraints has an open region and still a clear best point.
+> **Infeasible** is different: there not even one point fulfils all constraints.
+
+Q. In a basic feasible solution one of the basic variables has the value zero. What is such a solution called?
+* Degenerate
+- Unbounded
+- Infeasible
+- Redundant
+> **Right answer:** normally the basic variables are larger than zero and only the non-basic ones are zero. If a basic variable is zero, too, the solution is degenerate.
+> **Sign before it:** two rows have the same smallest ratio in the ratio test. One leaves, and the other one becomes zero.
+> **Danger:** the next step may not improve Z, and in rare cases the same tables come again and again (cycling).
+> **In a drawing:** more than two lines pass through the same corner.
+> **Others:** unbounded means no limit for Z, infeasible means no allowed point, and redundant is a word for a constraint that is not needed.
+
+Q. How can it be seen in the final simplex table that another best solution exists?
+* A non-basic variable has the value C − Z = 0
+- A basic variable has the value C − Z = 0
+- An artificial variable has a value above zero
+- A slack variable has a value above zero
+> **Why:** C − Z = 0 means that this variable could enter without changing Z. So the next table gives another corner with the same best value.
+> **More than two:** each point on the line between the two corners is also a best solution, so there are endlessly many.
+> **Basic variables** always have C − Z = 0, so this tells nothing.
+> **Artificial variable above zero:** no feasible solution. **Slack above zero:** a resource is not fully used, which is quite normal.
+> **Use in practice:** the manager can choose the plan that is easier to carry out.
+
+Q. The constraints are 2x + 3y ≤ 12, x + y ≤ 5 and x, y ≥ 0. Which objective function, to be maximised, has more than one best solution?
+* Z = 4x + 6y
+- Z = x + 4y
+- Z = 3x + 2y
+- Z = 5x + 6y
+> **Rule:** several best solutions exist when the line of Z is parallel to a constraint line that forms the best edge.
+> **Step 1:** corners: (0, 0), (5, 0), (3, 2), (0, 4).
+> **Step 2, Z = 4x + 6y:** (0, 4) gives 24, and (3, 2) gives 12 + 12 = 24. Both are the best, because 4 : 6 = 2 : 3.
+> **Step 3, others:** x + 4y is best only at (0, 4) with 16. 3x + 2y is best only at (5, 0) with 15. 5x + 6y is best only at (3, 2) with 27.
+> **Remember:** compare the ratio of the factors of Z with the ratios in the constraints.
+= 4*0 + 6*4 == 4*3 + 6*2 == max(4*5, 24) and 4*4 > 3 + 4*2 and 3*5 > 3*3 + 2*2 and 5*3 + 6*2 > max(5*5, 6*4)
+
+Q. Which constraint is redundant in the set x ≤ 4, y ≤ 3, x + y ≤ 10, 2x + y ≤ 9 with x, y ≥ 0?
+* x + y ≤ 10
+- x ≤ 4
+- y ≤ 3
+- 2x + y ≤ 9
+> **Rule:** a constraint is redundant if it can be left out without changing the feasible region.
+> **Step 1:** from x ≤ 4 and y ≤ 3 follows x + y ≤ 7. So x + y ≤ 10 can never be broken, and its line does not touch the region.
+> **Step 2, test of 2x + y ≤ 9:** at x = 4 and y = 3 the left side is 11, more than 9. So this constraint cuts off a corner and is needed.
+> **Step 3:** without x ≤ 4 the point (4.5, 0) would be allowed, and without y ≤ 3 the point (0, 9).
+> **Remember:** a redundant constraint does no harm, it only makes the calculation longer.
+= 4 + 3 < 10 and 2 * 4 + 3 > 9 and 2 * 4.5 <= 9 and 9 <= 9
+
+Q. The primal problem is: maximise 8x + 5y with 2x + y ≤ 10, x + 3y ≤ 15 and x, y ≥ 0. What is the objective of its dual with the variables u and v?
+* Minimise 10u + 15v
+- Maximise 10u + 15v
+- Minimise 8u + 5v
+- Minimise 3u + 4v
+> **Rules of the dual:** maximum becomes minimum, the right-hand sides of the primal become the factors of the dual objective, and the profit factors become the new right-hand sides.
+> **Step 1:** the right sides are 10 and 15, so the objective is: **minimise 10u + 15v**.
+> **Step 2:** the columns become rows: 2u + v ≥ 8 and u + 3v ≥ 5, with u, v ≥ 0.
+> **Check of the values:** the primal is best at x = 3, y = 4 with 24 + 20 = 44. The dual is best at u = 3.8, v = 0.4 with 38 + 6 = 44. Both are equal.
+> **Typical mistake:** keeping 8 and 5 in the objective of the dual.
+= 8*3 + 5*4 == 44 and near(10*3.8 + 15*0.4, 44) and near(2*3.8 + 0.4, 8) and near(3.8 + 3*0.4, 5) and max(8*5, 44, 5*5) == 44
+
+Q. A constraint of the primal problem is an equation (=). What follows for the dual variable that belongs to it?
+* It may be positive, zero or negative
+- It must always be larger than zero
+- It must always be equal to zero
+- It must always be a whole number
+> **Rule:** an equation in the primal gives a dual variable that is unrestricted in sign. In the same way a primal variable that is unrestricted in sign gives an equation in the dual.
+> **Why:** an equation can be written as a pair of ≤ and ≥. Each gives its own dual variable ≥ 0, and their difference can have any sign.
+> **Inequality constraints:** with ≤ in a maximum problem the dual variable is ≥ 0.
+> **Others:** whole numbers are never forced by duality.
+> **Remember:** the number of dual variables is equal to the number of primal constraints, and the dual of the dual is the primal again.
+
+Q. The best value of a maximum problem in linear programming is 240. What is the best value of its dual problem?
+* It is also 240
+- It is always below 240
+- It is always above 240
+- It is always −240
+> **Rule (strong duality):** if one of the two problems has a finite best solution, the other one has it too, and both objective values are equal.
+> **On the way there (weak duality):** each feasible value of the minimum problem is at least as large as each feasible value of the maximum problem. So the two meet at 240 from both sides.
+> **Use:** the problem with fewer constraints is solved, because this needs less work, and the solution of the other one is read from its last table.
+> **Special cases:** if the primal is unbounded, the dual has no feasible solution.
+
+Q. The shadow price of milling time is ₹15 an hour in the best plan, and it stays valid for up to 20 extra hours. By how much does the profit rise if 8 extra hours become available at no extra cost?
+* ₹120
+- ₹300
+- ₹15
+- ₹23
+> **Meaning:** the shadow price is the change of the best value of Z when one more unit of a resource is available.
+> **Step 1:** 8 hours are within the valid range of 20 hours.
+> **Step 2:** rise of the profit = 15 × 8 = **₹120**.
+> **Use:** the firm may pay up to ₹15 extra for an hour of milling time. At a higher extra price it would lose money.
+> **Typical mistake:** ₹300 takes the full 20 hours, although only 8 are bought.
+> **Remember:** the shadow prices are the values of the dual variables.
+= 15 * 8 == 120 and 8 <= 20
+
+Q. In the best plan 12 hours of drilling time are left over. What is the shadow price of the drilling time?
+* Zero
+- Equal to the profit of one unit
+- Equal to 12 rupees an hour
+- Less than zero
+> **Why:** there is already more drilling time than is needed. One more hour would only make the unused rest larger, and the profit would not change.
+> **Rule (complementary slackness):** if a constraint has slack, its dual variable is zero. If a dual variable is larger than zero, its resource is fully used.
+> **Scarce resource:** a resource without slack usually has a positive shadow price. This is the bottleneck, where extra capacity pays.
+> **Others:** the number of hours left over is not a price, and the profit of a unit belongs to the product and not to the resource.
+
+Q. What is examined by sensitivity (post-optimality) analysis in linear programming?
+* How far the data may change before the best plan changes
+- How fast the computer finds the best solution of the model
+- How many basic solutions the system of equations can have
+- How well the workers accept the new production plan
+> **Right answer:** profits, costs and available amounts are only estimates. The analysis finds the range of each number in which the present solution (its basis) stays the best, without solving all again.
+> **What is changed:** the factors of the objective function, the right-hand sides, the factors in the constraints, a new variable or a new constraint.
+> **Use:** the manager sees which numbers must be known exactly and which are not critical.
+> **Link:** the shadow price is valid only inside the range found for the right-hand side.

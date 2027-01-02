@@ -117,10 +117,8 @@ Q. The start of martensite is estimated with Ms (°C) = 539 − 423 C − 30.4 M
 - About 203 °C
 > **Given:** C = 0.4%, Mn = 0.7%, Cr = 1.0%.
 > **Formula:** Ms = 539 − 423 C − 30.4 Mn − 12.1 Cr
-> **Step 1:** 423 × 0.4 = 169.2.
-> **Step 2:** 30.4 × 0.7 = 21.3.
-> **Step 3:** 12.1 × 1.0 = 12.1.
-> **Step 4:** 539 − 169.2 − 21.3 − 12.1 = **336 °C**.
+> **Step 1:** 423 × 0.4 = 169.2; 30.4 × 0.7 = 21.3; 12.1 × 1.0 = 12.1.
+> **Step 2:** 539 − 169.2 − 21.3 − 12.1 = **336 °C**.
 > **Typical mistake:** 370 °C counts only the carbon.
 > **Meaning:** carbon has by far the strongest effect. Nearly all alloying elements lower Ms (cobalt and aluminium are the exceptions). With about 0.6% C and more, Mf falls below room temperature.
 = near(539 - 423 * 0.4 - 30.4 * 0.7 - 12.1 * 1.0, 336.4)
@@ -296,9 +294,8 @@ Q. Carburising for 2 hours gives a case depth of 0.5 mm. The depth grows with th
 - 2.8 hours
 > **Given:** depth 0.5 mm after 2 h, wanted depth 1.0 mm, same temperature.
 > **Formula:** $x = k \sqrt{t}$, so $\frac{t_2}{t_1} = \left(\frac{x_2}{x_1}\right)^2$
-> **Step 1:** 1.0 ÷ 0.5 = 2.
-> **Step 2:** 2² = 4.
-> **Step 3:** 4 × 2 h = **8 hours**.
+> **Step 1:** 1.0 ÷ 0.5 = 2, and 2² = 4.
+> **Step 2:** 4 × 2 h = **8 hours**.
 > **Typical mistake:** 4 hours would be right only if the depth grew in a straight line with time.
 > **Reason:** the deeper the carbon has gone, the longer is the way for the next atoms, so the process becomes slower.
 > **In practice:** very deep cases are costly, so most case depths lie between 0.5 and 2 mm.

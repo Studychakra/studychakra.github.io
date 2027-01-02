@@ -406,7 +406,7 @@ Q. In a year the cost of the goods sold by a firm is ₹24,00,000. Its stock was
 = near(2400000 / ((300000 + 500000) / 2), 6)
 
 Q. What is meant by the lead time of a purchased item?
-* The time from noticing the need until the goods are ready for use
+* The time from the decision to order until the goods can be used
 - The time for which the goods lie in the store before they are issued
 - The time between two orders when the economic quantity is used
 - The time that the supplier allows for the payment of the bill
