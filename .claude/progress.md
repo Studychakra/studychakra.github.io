@@ -8,13 +8,12 @@ Last update: 2 January 2027.
 - Shared parts in `assets/js/result.js`, storage in `assets/js/store.js` (`skips`, and `studychakra.taken` for the answers of 300 attempts, without the text of any question). Test: `tools/tests/practice.cjs`.
 - Attempts from before 2 January 2027 have only the score.
 
-## Asked on 2 January 2027: more topic-wise questions (in work, all at the same time)
-Topic-wise questions like Thermodynamics, "put them on the website": (1) CAD, CAM, CIM and CNC (`cad-01.txt` to `cad-09.txt`), (2) Production: material science and manufacturing (`prod-01.txt` to `prod-19.txt`), (3) Industrial engineering (`ie-01.txt` to `ie-12.txt`). One file for each topic in `tools/topics/`, at least 36 questions, long explanations. The topics stand in `SUBJECTS` of `tools/topics/build.py`.
-**Next step:** see which files are missing, write them in the style of the others, then `python3 tools/topics/build.py --check`, doubtful facts looked up, build, `node tools/rrb-je/check.mjs`, site tests, live. `build.py` runs only when every file is there.
+## Asked on 2 January 2027: three more subjects by topic (live, finished)
+"Put them on the website": Production Engineering (material science and manufacturing, group `prod-topics`, 19 tests, 709 questions), CAD, CAM, CIM and CNC (`cad-topics`, 9 tests, 336 questions), Industrial Engineering (`ie-topics`, 12 tests, 446 questions). Long explanations everywhere. Source `tools/topics/prod-*.txt`, `cad-*.txt`, `ie-*.txt`, one file for each topic; builder `tools/topics/build.py`. Every answer was read and calculated again.
 
-## Asked on 2 January 2027: long explanations for the 2,295 older topic questions (owner said yes, after the new subjects are live)
+## Asked on 2 January 2027: long explanations for the 2,295 older topic questions (in work, owner said yes)
 Thermodynamics, Fluid Mechanics, Strength of Materials, Heat Transfer, Theory of Machines, Machine Design: make the short explanations long, point by point and line by line, one subject after the other, each one put live when it is ready. Only the `> ` lines in `tools/topics/<subject>-*.txt` change; questions, options and their order stay, so that the numbers of the questions stay the same.
-Done so far: none. **Next step:** Thermodynamics.
+Live so far: none. In work at the same time: Thermodynamics, Fluid Mechanics, Strength of Materials. **Next step:** see which `tools/topics/<subject>-*.txt` still have one short `> ` line for a question, and write these explanations.
 
 ## Asked on 2 January 2027: previous-year questions of RRB JE CBT 1 (live, finished)
 "Add last year's real CBT 1 questions in a folder, chapter-wise, Mathematics, Reasoning and General Science apart, at once, and put it live." The owner said yes to keeping them behind the Mech Study lock.
