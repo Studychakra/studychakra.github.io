@@ -1,0 +1,1041 @@
+## Belt, rope and chain drives
+
+Q. Which drive has an exact (positive) speed ratio?
+* Chain drive
+- Flat belt drive
+- V-belt drive
+- Rope drive
+> The links fit on the teeth of the sprocket, so there is no slip. Gears and toothed (timing) belts are positive too.
+
+Q. In an open belt drive, the two pulleys turn
+* in the same direction
+- in opposite directions
+- at a right angle to each other
+- only at the same speed
+> With a crossed belt they turn in opposite directions.
+
+Q. Why does a crossed belt pass on more power than an open belt of the same size?
+* Its angle of contact is larger
+- It has no friction
+- It runs at a lower speed
+- Its length is shorter
+> But it rubs at the crossing point and wears out faster.
+
+Q. The velocity ratio of a belt drive without slip and with a thin belt is
+* $\frac{N_2}{N_1} = \frac{d_1}{d_2}$
+- $\frac{N_2}{N_1} = \frac{d_2}{d_1}$
+- $\frac{N_2}{N_1} = \frac{d_1^2}{d_2^2}$
+- $N_1 N_2 = d_1 d_2$
+> Both rims move with the speed of the belt.
+
+Q. A motor pulley of 150 mm turns at 1,440 rpm and drives a pulley of 450 mm. What is the speed of the driven pulley without slip?
+* 480 rpm
+- 4,320 rpm
+- 720 rpm
+- 160 rpm
+> 1,440 × 150 ÷ 450 = 480.
+= 1440 * 150 / 450 == 480
+
+Q. In the same drive (480 rpm without slip), the total slip is 5%. What is the speed of the driven pulley?
+* 456 rpm
+- 475 rpm
+- 504 rpm
+- 432 rpm
+> 480 × 0.95 = 456.
+= near(480 * .95, 456)
+
+Q. What is the speed of a belt on a pulley of 0.3 m that turns at 1,000 rpm?
+* 15.7 m/s
+- 31.4 m/s
+- 5.0 m/s
+- 7.85 m/s
+> πdN ÷ 60 = 3.14 × 0.3 × 1,000 ÷ 60.
+= near(pi * .3 * 1000 / 60, 15.71)
+
+Q. What is creep of a belt?
+* A small movement caused by the different stretch of the tight and slack sides
+- The slip of the whole belt on the pulley
+- The sideways running of the belt off the pulley
+- The slow rusting of the pulley
+> The belt is longer on the tight side than on the slack side. Creep is always there, slip only at overload.
+
+Q. The length of an open belt is nearly (r₁, r₂ = radii, x = centre distance)
+* $\pi (r_1 + r_2) + 2x + \frac{(r_1 - r_2)^2}{x}$
+- $\pi (r_1 + r_2) + 2x + \frac{(r_1 + r_2)^2}{x}$
+- $\pi (r_1 - r_2) + 2x$
+- $2 \pi (r_1 + r_2) + x$
+> In a crossed belt the last part has the sum (r₁ + r₂)².
+
+Q. For a crossed belt, the length does not change as long as
+* the sum of the radii is constant
+- the difference of the radii is constant
+- the product of the radii is constant
+- the ratio of the radii is constant
+> So the same crossed belt fits all steps of a cone pulley if the sum of the radii is the same.
+
+Q. The ratio of the tensions of a flat belt just before it slips is
+* $\frac{T_1}{T_2} = e^{\mu \theta}$
+- $\frac{T_1}{T_2} = \mu \theta$
+- $T_1 - T_2 = e^{\mu \theta}$
+- $\frac{T_2}{T_1} = e^{\mu \theta}$
+> T₁ is the tension on the tight side and θ the angle of contact in radians.
+
+Q. In an open belt drive, which angle of contact is used for the design?
+* That of the smaller pulley
+- That of the larger pulley
+- The mean of both
+- Always 180°
+> The belt slips first on the smaller pulley, where the contact is shorter.
+
+Q. The power of a belt drive is
+* $(T_1 - T_2) v$
+- $(T_1 + T_2) v$
+- $\frac{T_1}{T_2} v$
+- $T_1 T_2 v$
+> T in newton and v in m/s give the power in watt.
+
+Q. The tensions in a belt are 1,200 N and 400 N, and its speed is 10 m/s. What power does it pass on?
+* 8 kW
+- 16 kW
+- 12 kW
+- 4 kW
+> (1,200 − 400) × 10 = 8,000 W.
+= (1200 - 400) * 10 == 8000
+
+Q. A belt passes on 6 kW at 12 m/s, and the ratio of the tensions is 2. What is the tension on the tight side?
+* 1,000 N
+- 500 N
+- 1,500 N
+- 250 N
+> T₁ − T₂ = 6,000 ÷ 12 = 500 N. With T₁ = 2T₂, T₂ = 500 N and T₁ = 1,000 N.
+= 6000 / 12 * 2 == 1000
+
+Q. The centrifugal tension in a belt with the mass m per metre and the speed v is
+* $m v^2$
+- $\frac{m v^2}{2}$
+- $m v$
+- $\frac{m}{v^2}$
+> It acts in the whole belt and does not help to pass on power.
+
+Q. A belt has a mass of 0.8 kg per metre and runs at 20 m/s. What is the centrifugal tension?
+* 320 N
+- 16 N
+- 160 N
+- 640 N
+> 0.8 × 20² = 320 N.
+= near(.8 * 400, 320)
+
+Q. For the largest power, the centrifugal tension is what part of the largest tension of the belt?
+* One third
+- One half
+- Two thirds
+- One quarter
+> Then the speed is $v = \sqrt{\frac{T}{3m}}$.
+
+Q. The largest safe tension of a belt is 2,700 N and its mass is 1 kg per metre. At which speed does it pass on the largest power?
+* 30 m/s
+- 52 m/s
+- 90 m/s
+- 15 m/s
+> v = √(2,700 ÷ 3) = √900 = 30 m/s.
+= near(sqrt(2700 / 3), 30)
+
+Q. The initial tension of a belt (without centrifugal tension) is nearly
+* $\frac{T_1 + T_2}{2}$
+- $T_1 - T_2$
+- $\frac{T_1 - T_2}{2}$
+- $T_1 T_2$
+> The tight side becomes longer by about as much as the slack side becomes shorter.
+
+Q. Why is the face of a flat pulley made slightly convex (crowned)?
+* To keep the belt in the middle of the pulley
+- To raise the speed ratio
+- To make the pulley lighter
+- To cool the belt
+> The belt moves by itself to the largest diameter.
+
+Q. Why does a V-belt pass on more power than a flat belt at the same tension?
+* Its sides are wedged in the groove, so the normal force is larger
+- It is always longer
+- It touches the bottom of the groove
+- It has no centrifugal tension
+> The effective friction is $\frac{\mu}{\sin \beta}$, with β as half of the groove angle.
+
+Q. The included angle of a V-belt is about
+* 40°
+- 60°
+- 90°
+- 14.5°
+> The groove of the pulley is a little narrower, 32° to 38°, because the belt changes its shape when it is bent.
+
+Q. A V-belt must not touch the bottom of the groove, because
+* then the wedge action is lost
+- then it runs too slowly
+- it would pass on too much power
+- it would become shorter
+> The friction must act on the sides.
+
+Q. One belt of a multiple V-belt drive breaks. What should be done?
+* All belts are replaced together
+- Only the broken belt is replaced
+- The drive runs on with the rest for ever
+- The pulley is replaced
+> A new belt is shorter than the stretched old ones, so it would carry too much load.
+
+Q. An idler (jockey) pulley is pressed on a flat belt to
+* raise the angle of contact and the tension
+- lower the friction
+- change the speed ratio
+- stop the driven shaft
+> It is placed on the slack side near the smaller pulley.
+
+Q. Fast and loose pulleys are used to
+* start and stop a machine while the main shaft keeps running
+- double the speed of a machine
+- drive two shafts at a right angle
+- reduce the length of the belt
+> The belt is shifted from the pulley that is keyed to the shaft to the one that turns freely.
+
+Q. Stepped cone pulleys are used when
+* the driven shaft must run at several speeds
+- the shafts are not parallel
+- the belt must be crossed
+- the power is very small
+> They are found in drilling machines and older lathes.
+
+Q. Wire ropes are used mostly for
+* lifts, cranes and mines
+- watches
+- machine tools with exact speed ratios
+- camshafts of engines
+> They carry very large loads over long distances.
+
+Q. In a wire rope marked 6 × 19, the two numbers mean
+* 6 strands with 19 wires each
+- 19 strands with 6 wires each
+- 6 mm diameter and 19 m length
+- a strength of 619 MPa
+> 6 × 37 has thinner wires and is more flexible.
+
+Q. The pitch of a chain is the distance between
+* the centres of two neighbouring rollers
+- the two sprockets
+- the inner and the outer plate
+- the top and the root of a tooth
+> It is measured in a straight line (chord), not along the pitch circle.
+
+Q. Why does a chain drive not run quite evenly?
+* The chain lies on the sprocket as a polygon
+- The chain slips on the sprocket
+- The chain has no tension
+- The sprockets have different materials
+> The effect is called polygon or chordal action. More teeth make it smaller, so a sprocket should have at least 17.
+
+Q. The pitch diameter of a sprocket with the chain pitch p and T teeth is
+* $\frac{p}{\sin(180^\circ / T)}$
+- $\frac{p T}{2}$
+- $p T$
+- $p \sin(180^\circ / T)$
+> The pitch is a chord of the pitch circle. With many teeth it is nearly $\frac{pT}{\pi}$.
+
+Q. A silent chain is another name for
+* an inverted tooth chain
+- a bush roller chain
+- a coil chain
+- a stud-link chain
+> Its plates have the form of teeth and touch the sprocket with little shock.
+
+Q. The sprocket of a bicycle has 48 teeth in front and 16 at the back. How many turns does the rear wheel make in one turn of the pedals?
+* 3
+- 1/3
+- 4
+- 32
+> 48 ÷ 16 = 3.
+= 48 / 16 == 3
+
+Q. Which drive suits best two parallel shafts that are 8 m apart?
+* Flat belt
+- Spur gears
+- Bevel gears
+- Worm and wheel
+> Gears need a small distance. Long distances of up to about 10 m and more are covered with flat belts.
+
+## Gears
+
+Q. Which gears connect two parallel shafts?
+* Spur and helical gears
+- Bevel gears
+- Worm and worm wheel
+- Crossed helical gears
+> Bevel gears are for shafts that meet, worm gears and crossed helical gears for shafts that neither meet nor are parallel.
+
+Q. Bevel gears of equal size on shafts at a right angle are called
+* mitre gears
+- hypoid gears
+- spiral gears
+- annular gears
+> The speed ratio is 1 and only the direction changes.
+
+Q. Hypoid gears are used mainly in
+* the rear axle of vehicles
+- wrist watches
+- hand drills
+- lathe change gears
+> The axes do not meet, so the propeller shaft can lie lower.
+
+Q. A rack is a gear with
+* an infinite radius
+- teeth on the inside
+- only one tooth
+- curved axis
+> With a pinion it changes turning into straight motion, as in the steering of a car.
+
+Q. The module of a gear is
+* $m = \frac{d}{T}$
+- $m = \frac{T}{d}$
+- $m = \pi d$
+- $m = \frac{\pi d}{T}$
+> d is the pitch diameter in mm and T the number of teeth. Two gears in mesh must have the same module.
+
+Q. The circular pitch and the module are connected by
+* $p_c = \pi m$
+- $p_c = \frac{m}{\pi}$
+- $p_c = \frac{\pi}{m}$
+- $p_c = \pi m^2$
+> It is measured along the pitch circle from tooth to tooth.
+
+Q. A gear has 40 teeth and a module of 5 mm. What is its pitch diameter?
+* 200 mm
+- 8 mm
+- 628 mm
+- 100 mm
+> d = mT = 5 × 40.
+= 5 * 40 == 200
+
+Q. What is the outer (addendum circle) diameter of a standard gear with 40 teeth and a module of 5 mm?
+* 210 mm
+- 200 mm
+- 205 mm
+- 187.5 mm
+> The addendum is one module on each side: 200 + 2 × 5.
+= 5 * (40 + 2) == 210
+
+Q. The product of the diametral pitch and the circular pitch is
+* π
+- 1
+- 2π
+- m
+> Diametral pitch is $\frac{T}{d}$, circular pitch $\frac{\pi d}{T}$.
+
+Q. Two gears with 20 and 60 teeth and a module of 4 mm are in mesh. What is their centre distance?
+* 160 mm
+- 320 mm
+- 80 mm
+- 240 mm
+> m (T₁ + T₂) ÷ 2 = 4 × 80 ÷ 2.
+= 4 * 80 / 2 == 160
+
+Q. The height of a standard tooth above the pitch circle is called
+* addendum
+- dedendum
+- clearance
+- backlash
+> Dedendum is the depth below the pitch circle, about 1.25 modules.
+
+Q. The space between the top of a tooth and the root of the other gear is called
+* clearance
+- backlash
+- addendum
+- face width
+> Clearance = dedendum − addendum.
+
+Q. Backlash is
+* the difference between the tooth space and the tooth thickness on the pitch circle
+- the distance between the centres of two gears in mesh
+- the height of the whole tooth from root to top
+- the noise of the gears at high speed
+> A little of it prevents jamming when the teeth get warm.
+
+Q. The law of gearing says that the common normal at the point of contact
+* always passes through the pitch point
+- is always parallel to the line of centres
+- passes through the centre of the pinion
+- changes its direction all the time
+> Then the speed ratio is constant.
+
+Q. Which tooth profile keeps the right speed ratio even if the centre distance changes a little?
+* Involute
+- Cycloidal
+- Circular arc
+- Straight (radial)
+> Only the pressure angle changes. This is a main reason for its wide use.
+
+Q. The profile of an involute rack tooth is
+* a straight line
+- an involute
+- a cycloid
+- a circular arc
+> So its cutter is simple to make.
+
+Q. The pressure angle of an involute gear in mesh
+* stays constant during the contact
+- is zero at the pitch point
+- changes from the start to the end of contact
+- is always 45°
+> In cycloidal teeth it changes and is zero at the pitch point.
+
+Q. The usual pressure angle of modern gears is
+* 20°
+- 14.5°
+- 30°
+- 45°
+> The older 14.5° runs more quietly, but the tooth is weaker at the root and interference comes earlier.
+
+Q. The base circle and the pitch circle are connected by (φ = pressure angle)
+* $r_b = r \cos \varphi$
+- $r_b = r \sin \varphi$
+- $r_b = \frac{r}{\cos \varphi}$
+- $r_b = r \tan \varphi$
+> The involute begins at the base circle.
+
+Q. A gear has a pitch diameter of 100 mm and a pressure angle of 20°. What is its base circle diameter?
+* 94 mm
+- 34 mm
+- 106 mm
+- 80 mm
+> 100 × cos 20° = 100 × 0.94.
+= near(100 * .9397, 94)
+
+Q. The angle of action divided by the pitch angle gives
+* the contact ratio
+- the speed ratio
+- the pressure angle
+- the module
+> It is the mean number of pairs of teeth in contact and must be more than 1, normally more than 1.2.
+
+Q. A contact ratio of 1.6 means that
+* two pairs of teeth are in contact for 60% of the time
+- each gear has 1.6 teeth in contact all the time
+- the speed ratio is 1.6
+- 60% of the teeth are never used
+> For the other 40% only one pair is in contact.
+
+Q. Interference in involute gears happens when
+* the tip of a tooth touches the other tooth below its base circle
+- the two gears have the same module
+- there is too much oil
+- the pressure angle is constant
+> The part below the base circle is not an involute, so the tip digs into the root.
+
+Q. Which step makes interference less likely?
+* A larger pressure angle
+- Fewer teeth on the pinion
+- A larger addendum
+- A smaller centre distance
+> More teeth on the pinion, stub teeth and undercutting help as well.
+
+Q. The smallest number of teeth of a 20° full-depth pinion that meshes with a rack without interference is
+* 18
+- 12
+- 32
+- 25
+> $\frac{2}{\sin^2 20^\circ}$ = 17.1, so 18 teeth (often 17 in practice).
+= near(2 / .34202 ** 2, 17.1)
+
+Q. Undercutting of a pinion
+* makes the tooth weaker at the root
+- makes the tooth stronger
+- raises the contact ratio
+- changes the module
+> A part of the root is cut away to avoid interference.
+
+Q. Helical gears run more quietly than spur gears because
+* the teeth come into contact gradually
+- they have no axial thrust
+- they have only one tooth in contact
+- they are always made of plastic
+> The price is an axial thrust on the bearings.
+
+Q. Herringbone gears are used because
+* the axial thrusts of both halves cancel each other
+- they have no sliding
+- they are cheaper than spur gears
+- they can connect shafts at 90°
+> They consist of a right-hand and a left-hand helical gear.
+
+Q. In a helical gear with the helix angle β, the normal module is
+* $m_n = m_t \cos \beta$
+- $m_n = \frac{m_t}{\cos \beta}$
+- $m_n = m_t \sin \beta$
+- $m_n = m_t$
+> $m_t$ is the module in the plane of rotation.
+
+Q. A double-start worm drives a worm wheel with 60 teeth. What is the speed reduction?
+* 30
+- 60
+- 120
+- 15
+> 60 ÷ 2 = 30. The worm works like a gear with 2 teeth.
+= 60 / 2 == 30
+
+Q. What is the main advantage of a worm drive?
+* A large speed reduction in a small space
+- A very high efficiency
+- No sliding between the teeth
+- Both shafts are parallel
+> Its efficiency is low and it gets warm. A small lead angle makes it self-locking, which is useful in hoists.
+
+Q. In internal gearing, the pinion and the annular gear turn
+* in the same direction
+- in opposite directions
+- at the same speed
+- at a right angle to each other
+> In external gearing they turn in opposite directions.
+
+Q. Two internal gears have 60 and 20 teeth and a module of 4 mm. Their centre distance is
+* 80 mm
+- 160 mm
+- 320 mm
+- 40 mm
+> The difference counts here: 4 × (60 − 20) ÷ 2.
+= 4 * 40 / 2 == 80
+
+Q. At the pitch point, the sliding velocity between two gear teeth is
+* zero
+- the largest
+- equal to the pitch line velocity
+- constant over the whole contact
+> There is only rolling at this point. Sliding grows with the distance from it.
+
+Q. A gear passes on 10 kW at a pitch line velocity of 5 m/s. What is the tangential force on the teeth?
+* 2,000 N
+- 50,000 N
+- 500 N
+- 20,000 N
+> 10,000 ÷ 5 = 2,000 N.
+= 10000 / 5 == 2000
+
+## Gear trains
+
+Q. A gear train in which every shaft carries only one gear is called
+* a simple train
+- a compound train
+- a reverted train
+- an epicyclic train
+> If a middle shaft carries two gears that are fixed together, it is a compound train.
+
+Q. What is the effect of an idler gear in a simple train?
+* It changes the direction of rotation but not the speed ratio
+- It doubles the speed ratio
+- It changes the speed ratio but not the direction
+- It has no effect at all
+> Its number of teeth cancels in the calculation. It also fills a larger centre distance.
+
+Q. In a simple train with 4 gears in a row, the first and the last gear turn
+* in opposite directions
+- in the same direction
+- at the same speed in all cases
+- at a right angle to each other
+> With an even number of gears the directions are opposite, with an odd number the same.
+
+Q. The speed ratio of a compound train (driver speed ÷ driven speed) is
+* product of teeth of driven gears ÷ product of teeth of drivers
+- product of teeth of drivers ÷ product of teeth of driven gears
+- teeth of the last gear ÷ teeth of the first gear
+- sum of teeth of driven gears ÷ sum of teeth of drivers
+> So a large reduction needs only small gears.
+
+Q. Gear A (20 teeth) drives B (50 teeth). C (25 teeth) is on the shaft of B and drives D (75 teeth). A turns at 1,500 rpm. What is the speed of D?
+* 200 rpm
+- 400 rpm
+- 600 rpm
+- 11,250 rpm
+> 1,500 × (20 × 25) ÷ (50 × 75) = 200.
+= near(1500 * 20 * 25 / (50 * 75), 200)
+
+Q. In a reverted gear train
+* the first and the last gear are on the same axis
+- the first and the last gear have equal teeth
+- all gears turn in the same direction
+- the axes of the gears move
+> The back gear of a lathe and the gearbox of a car are examples.
+
+Q. A reverted train has the gears 1, 2 and 3, 4 with the same module. Which condition must hold?
+* T₁ + T₂ = T₃ + T₄
+- T₁ × T₂ = T₃ × T₄
+- T₁ + T₃ = T₂ + T₄
+- T₁ = T₄
+> Both pairs have the same centre distance.
+
+Q. In a reverted train of one module, T₁ = 20, T₂ = 60 and T₃ = 30. What is T₄?
+* 50
+- 40
+- 90
+- 70
+> 20 + 60 − 30 = 50.
+= 20 + 60 - 30 == 50
+
+Q. In the same reverted train with T₁ = 20, T₂ = 60, T₃ = 30 and T₄ = 50, what is the total reduction?
+* 5
+- 3
+- 2.5
+- 1.67
+> (60 × 50) ÷ (20 × 30) = 5.
+= near(60 * 50 / (20 * 30), 5)
+
+Q. A gear train in which the axis of at least one gear moves around another axis is called
+* epicyclic (planetary)
+- reverted
+- compound
+- simple
+> The gear that moves around is the planet, the gear in the middle the sun.
+
+Q. How many inputs does an epicyclic train need for a definite output?
+* Two
+- One
+- Three
+- None
+> It has two degrees of freedom. Often one of the gears is held fixed, which counts as one input.
+
+Q. The train value is defined as
+* speed of the last gear ÷ speed of the first gear
+- speed of the first gear ÷ speed of the last gear
+- teeth of the last gear ÷ teeth of the first gear
+- number of gears in the train
+> It is the inverse of the speed ratio.
+
+Q. An arm carries gear B (30 teeth) that rolls around the fixed gear A (60 teeth). The arm makes one turn. How many turns does B make?
+* 3
+- 2
+- 1
+- 0.5
+> B turns 1 + 60 ÷ 30 = 3 times in the direction of the arm.
+= 1 + 60 / 30 == 3
+
+Q. A coin rolls without slip once around a fixed coin of the same size. How many turns does it make about its own centre?
+* 2
+- 1
+- 4
+- 0.5
+> 1 + 1 = 2. This is the same as an epicyclic train with two equal gears.
+= 1 + 1 == 2
+
+Q. In a planetary train, the sun has 20 teeth and each planet 30 teeth. How many teeth has the ring gear?
+* 80
+- 50
+- 70
+- 110
+> $T_R = T_S + 2 T_P$ = 20 + 60.
+= 20 + 2 * 30 == 80
+
+Q. A planetary train has a sun with 20 teeth (input) and a fixed ring with 80 teeth. The arm is the output. What is the reduction?
+* 5
+- 4
+- 3
+- 0.25
+> $1 + \frac{T_R}{T_S}$ = 1 + 4 = 5, in the same direction.
+= 1 + 80 / 20 == 5
+
+Q. In the same planetary train (sun 20 teeth, ring 80 teeth), the sun turns at 1,000 rpm with the ring fixed. What is the speed of the arm?
+* 200 rpm
+- 250 rpm
+- 800 rpm
+- 4,000 rpm
+> 1,000 ÷ 5 = 200.
+= 1000 / (1 + 80 / 20) == 200
+
+Q. In a planetary train, the arm is held fixed. The sun (20 teeth) turns at 400 rpm. What does the ring (80 teeth) do?
+* It turns at 100 rpm in the opposite direction
+- It turns at 100 rpm in the same direction
+- It turns at 1,600 rpm in the opposite direction
+- It stands still
+> With a fixed arm it is a simple train. The planets are only idlers.
+= 400 * 20 / 80 == 100
+
+Q. The differential of a car is needed because, in a curve,
+* the outer wheel must turn faster than the inner one
+- the inner wheel must turn faster than the outer one
+- both wheels must stop
+- the engine must run faster
+> It is an epicyclic train with bevel gears.
+
+Q. A car drives straight on. The planet pinions of its differential
+* do not turn about their own axis
+- turn at the speed of the engine
+- turn twice as fast as the wheels
+- are out of contact with the sun gears
+> They move around together with the cage and push both sides equally.
+
+Q. A car is lifted at one rear wheel. The crown wheel turns at 100 rpm and the other rear wheel stands still. What is the speed of the lifted wheel?
+* 200 rpm
+- 100 rpm
+- 50 rpm
+- 0 rpm
+> The cage speed is the mean of both wheels: (0 + 200) ÷ 2 = 100.
+= (0 + 200) / 2 == 100
+
+Q. In a curve, the outer wheel turns at 320 rpm and the inner wheel at 280 rpm. What is the speed of the crown wheel?
+* 300 rpm
+- 600 rpm
+- 40 rpm
+- 320 rpm
+> The mean of both wheels.
+= (320 + 280) / 2 == 300
+
+Q. Which method is used to solve epicyclic trains?
+* Tabular method
+- Klein's construction
+- Mohr's circle
+- Lewis equation
+> First the arm is fixed and the motions are written down, then the turning of the arm is added.
+
+Q. With the arm fixed, the relation in an epicyclic train of the gears 1 and 2 (external) is
+* $\frac{N_2 - N_a}{N_1 - N_a} = -\frac{T_1}{T_2}$
+- $\frac{N_2 - N_a}{N_1 - N_a} = \frac{T_2}{T_1}$
+- $\frac{N_2}{N_1} = -\frac{T_1}{T_2}$
+- $N_2 + N_1 = N_a$
+> The speeds are counted relative to the arm with the speed $N_a$.
+
+Q. The sum of the torques on input, output and fixed member of an epicyclic train at constant speed is
+* zero
+- equal to the input torque
+- equal to the output torque
+- always positive
+> From it the holding torque follows.
+
+Q. The input torque of a planetary gearbox is 50 N·m and the reduction is 5 in the same direction. What holding torque does the fixed ring need (no loss)?
+* 200 N·m
+- 250 N·m
+- 50 N·m
+- 300 N·m
+> Output torque = 250 N·m, and 250 − 50 = 200 N·m.
+= 50 * 5 - 50 == 200
+
+Q. A gearbox reduces the speed by 4 and has an efficiency of 90%. The input torque is 100 N·m. What is the output torque?
+* 360 N·m
+- 400 N·m
+- 444 N·m
+- 90 N·m
+> 100 × 4 × 0.9 = 360 N·m.
+= near(100 * 4 * .9, 360)
+
+Q. The gears of a clock between the minute hand and the hour hand give a reduction of
+* 12
+- 60
+- 24
+- 6
+> It is a reverted train, because both hands turn about the same axis.
+= 12 * 60 / 60 == 12
+
+Q. A lathe with a lead screw of 6 mm pitch cuts a thread of 2 mm pitch. What is the ratio of the gears (driver ÷ driven)?
+* 1/3
+- 3
+- 1/2
+- 12
+> The lead screw must make one turn while the work makes three: 2 ÷ 6.
+= near(2 / 6, .3333)
+
+Q. Why are compound trains preferred to simple trains for a large reduction?
+* The gears stay small and the space is better used
+- They need no bearings
+- They have no friction loss
+- They always reverse the direction
+> A simple train with a reduction of 20 would need one gear 20 times as large as the other.
+
+Q. Which of these uses an epicyclic gear train?
+* Automatic gearbox of a car
+- Screw jack
+- Bicycle with a single sprocket
+- Hand drill with bevel gears
+> Sun, planets and ring are held or released by brakes and clutches. Wind turbines use planetary gears too.
+
+Q. A winch has a drum of 0.4 m diameter and a gear reduction of 20. The motor turns at 1,500 rpm. What is the speed of the rope?
+* 1.57 m/s
+- 31.4 m/s
+- 3.14 m/s
+- 0.5 m/s
+> The drum turns at 75 rpm: π × 0.4 × 75 ÷ 60 = 1.57 m/s.
+= near(pi * .4 * 75 / 60, 1.571)
+
+Q. A pinion of 20 teeth drives a wheel of 100 teeth with a module of 3 mm. By which factor is the torque raised (no loss)?
+* 5
+- 0.2
+- 15
+- 2.5
+> What is lost in speed is gained in torque: 100 ÷ 20.
+= 100 / 20 == 5
+
+Q. In a simple train, gear A (30 teeth) drives C (90 teeth) through an idler B (45 teeth). A turns clockwise at 600 rpm. What does C do?
+* 200 rpm clockwise
+- 200 rpm anticlockwise
+- 400 rpm clockwise
+- 1,800 rpm clockwise
+> 600 × 30 ÷ 90 = 200. Three gears in a row keep the direction.
+= 600 * 30 / 90 == 200
+
+Q. A hunting tooth is added to a gear pair so that
+* the same teeth do not meet in every turn and the wear is even
+- the speed ratio becomes an exact whole number
+- the gear can be taken off more easily
+- the pressure angle becomes larger
+> For example 41 teeth are used in place of 40.
+
+## Cams and followers
+
+Q. Which pair do a cam and its follower form?
+* A higher pair
+- A lower pair
+- A screw pair
+- A spherical pair
+> The contact is along a line or at a point.
+
+Q. Where are cams used in a petrol engine?
+* To open the inlet and exhaust valves
+- To turn the crankshaft
+- To cool the cylinder
+- To drive the piston
+> In a four-stroke engine the camshaft runs at half of the crankshaft speed.
+
+Q. The smallest circle that can be drawn to the cam profile from its centre is
+* the base circle
+- the prime circle
+- the pitch circle
+- the addendum circle
+> The prime circle belongs to the pitch curve.
+
+Q. The pitch curve of a cam with a roller follower is the path of
+* the centre of the roller relative to the cam
+- the point of contact
+- the centre of the cam
+- the end of the follower guide
+> The real cam profile lies inside it at the distance of the roller radius.
+
+Q. The prime circle is
+* the smallest circle from the cam centre that touches the pitch curve
+- the largest circle around the cam
+- the circle through the pitch points of both gears
+- the circle of the roller
+> Prime circle radius = base circle radius + roller radius.
+
+Q. A cam has a base circle of 30 mm radius and a roller of 10 mm radius. What is the radius of the prime circle?
+* 40 mm
+- 20 mm
+- 30 mm
+- 50 mm
+> 30 + 10 = 40. With a knife-edge follower both circles are the same.
+= 30 + 10 == 40
+
+Q. The pressure angle of a cam is the angle between
+* the direction of motion of the follower and the normal to the pitch curve
+- the base circle and the prime circle
+- the two sides of the cam
+- the follower and the camshaft axis
+> A large angle presses the follower sideways into its guide, where it can jam.
+
+Q. The pressure angle of a cam with a translating follower should normally not exceed about
+* 30°
+- 60°
+- 5°
+- 75°
+> Otherwise the side thrust on the guide becomes too large.
+
+Q. How can the pressure angle of a cam be made smaller?
+* By a larger base circle
+- By a smaller base circle
+- By a larger lift
+- By a shorter angle of rise
+> A larger base circle makes the slope of the profile smaller, but the cam gets larger.
+
+Q. A dwell is a period in which
+* the follower stands still while the cam turns
+- the cam stands still
+- the follower moves with constant speed
+- the follower jumps off the cam
+> The profile is a circular arc around the centre of the cam there.
+
+Q. Which follower wears fastest?
+* Knife-edge follower
+- Roller follower
+- Flat-faced (mushroom) follower
+- Spherical-faced follower
+> The contact area is very small, so it is hardly used in practice.
+
+Q. Why is the axis of a flat-faced follower often set off a little from the cam axis?
+* The follower then turns slowly and wears evenly
+- The cam turns faster
+- The lift becomes zero
+- The spring is not needed
+> The valve tappets of engines work in this way.
+
+Q. Which follower is used in large stationary gas and oil engines because of its low wear at high force?
+* Roller follower
+- Knife-edge follower
+- Flat-faced follower
+- A follower without spring
+> Sliding is replaced by rolling. In cars, flat or spherical tappets are common because there is little space.
+
+Q. In which follower is the side thrust on the guide the smallest?
+* Flat-faced follower
+- Knife-edge follower
+- Roller follower
+- Pointed follower with a small base circle
+> The force acts always at a right angle to the flat face, apart from friction.
+
+Q. A follower moves with uniform velocity during its rise. What is its acceleration at the beginning and the end?
+* Infinite (in theory)
+- Zero
+- Constant and small
+- Equal to g
+> The velocity changes suddenly. So the corners are rounded, or another motion is chosen.
+
+Q. Which motion gives the smallest largest acceleration for the same lift and time?
+* Uniform acceleration and retardation (parabolic)
+- Simple harmonic motion
+- Cycloidal motion
+- Uniform velocity
+> But its acceleration changes suddenly in the middle and at the ends, so the jerk is infinite there.
+
+Q. Which motion is the best for high-speed cams among the basic ones?
+* Cycloidal motion
+- Uniform velocity
+- Simple harmonic motion
+- Parabolic motion
+> Its acceleration is zero at both ends, so there is no sudden jump and no shock.
+
+Q. Jerk is the rate of change of
+* acceleration
+- velocity
+- lift
+- force and lift
+> A large jerk causes noise and vibration in high-speed cams.
+
+Q. The largest velocity of a follower with uniform acceleration and retardation is (S = lift, θ = angle of rise)
+* $\frac{2 \omega S}{\theta}$
+- $\frac{\omega S}{\theta}$
+- $\frac{\pi \omega S}{2 \theta}$
+- $\frac{4 \omega^2 S}{\theta^2}$
+> It is twice the mean velocity and is reached in the middle of the rise.
+
+Q. The largest velocity of a follower with simple harmonic motion is
+* $\frac{\pi \omega S}{2 \theta}$
+- $\frac{2 \omega S}{\theta}$
+- $\frac{\omega S}{\theta}$
+- $\frac{\pi^2 \omega^2 S}{2 \theta^2}$
+> It is π/2 = 1.57 times the mean velocity. The last formula is the largest acceleration.
+
+Q. The largest velocity of a follower with cycloidal motion is, compared with the mean velocity,
+* twice
+- 1.57 times
+- equal
+- four times
+> $\frac{2 \omega S}{\theta}$ in the middle of the rise.
+
+Q. A cam lifts its follower by 30 mm in 90° of rotation and turns at 120 rpm. What is the mean velocity of the follower?
+* 0.24 m/s
+- 0.06 m/s
+- 0.96 m/s
+- 2.4 m/s
+> One turn takes 0.5 s, so 90° takes 0.125 s: 0.03 ÷ 0.125 = 0.24 m/s.
+= near(.03 / .125, .24)
+
+Q. For the same cam (mean velocity 0.24 m/s), the follower moves with uniform acceleration and retardation. What is its largest velocity?
+* 0.48 m/s
+- 0.24 m/s
+- 0.38 m/s
+- 0.96 m/s
+> Twice the mean velocity.
+= near(2 * .24, .48)
+
+Q. The camshaft of a four-stroke engine turns at 1,500 rpm. What is the speed of the crankshaft?
+* 3,000 rpm
+- 1,500 rpm
+- 750 rpm
+- 6,000 rpm
+> Each valve opens once in two turns of the crankshaft.
+= 1500 * 2 == 3000
+
+Q. What does undercutting of a cam mean?
+* The cam profile crosses itself and the follower cannot follow the wanted motion
+- The camshaft is cut off behind the cam to save material and weight
+- The base circle is larger than the prime circle of the same cam
+- The roller is pressed by a spring that is too strong for it
+> It happens if the roller radius is larger than the smallest radius of curvature of the pitch curve.
+
+Q. How can undercutting of a cam be avoided?
+* By a smaller roller or a larger base circle
+- By a larger roller
+- By a smaller base circle
+- By a higher speed
+> The smallest radius of curvature of the pitch curve must be larger than the roller radius.
+
+Q. Jump of a follower happens when
+* the inertia force is larger than the spring force
+- the cam turns too slowly
+- the spring is too strong
+- the follower has no mass
+> It comes at high speed. A stronger spring or a lighter follower prevents it.
+
+Q. A cam made as a circular disc that turns about a point away from its centre is called
+* an eccentric
+- a wedge cam
+- a globoidal cam
+- a tangent cam
+> Its lift is twice the eccentricity.
+
+Q. An eccentric has an eccentricity of 12 mm. What is the lift of its follower?
+* 24 mm
+- 12 mm
+- 6 mm
+- 48 mm
+> From the nearest to the farthest position: 2e.
+= 2 * 12 == 24
+
+Q. In a cylindrical (barrel) cam, the follower moves
+* parallel to the axis of the cam
+- at a right angle to the axis, away from it
+- around the cam in a full circle
+- only when the cam stops
+> It slides in a groove on the surface of the cylinder. In a disc cam it moves at a right angle to the axis.
+
+Q. A tangent cam has
+* straight flanks and a circular nose
+- only circular arcs
+- no base circle
+- a groove around a cylinder
+> It is used with a roller follower for the valves of engines.
+
+Q. Why is a spring used with most followers?
+* To keep the follower in contact with the cam
+- To lower the speed of the cam
+- To make the lift larger
+- To cool the cam
+> Such a pair is force-closed. A cam with a groove needs no spring.
+
+Q. The displacement diagram of a cam shows
+* the lift of the follower against the cam angle
+- the force on the follower against the time
+- the profile of the cam itself
+- the speed of the camshaft
+> It is drawn first, and the profile is made from it.
+
+Q. To draw a cam profile, one uses the idea that
+* the cam stands still and the follower goes around it in the opposite direction
+- the follower stands still while the cam moves up and down
+- both of them stand still
+- the cam and the follower turn together at the same speed
+> This is the principle of inversion.
+
+Q. The angle of rise of a cam is made larger with the same lift and speed. The acceleration of the follower
+* becomes smaller
+- becomes larger
+- stays the same
+- becomes infinite
+> There is more time for the same lift. It falls with the square of the angle.
+
+Q. The speed of a cam is doubled. The largest acceleration of the follower becomes
+* 4 times as large
+- twice as large
+- half as large
+- 8 times as large
+> It is proportional to ω².
+= 2 ** 2 == 4
