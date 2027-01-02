@@ -312,19 +312,19 @@ Q. Which change makes the heat affected zone beside an arc weld wider?
 > **Why it matters:** grains grow near the fusion line, and steel with more carbon can form hard martensite there. So cracks often begin in this zone.
 > **Remember:** gas welding heats slowly and widely, so its heat affected zone is especially wide.
 
-Q. Use the formula CE = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15. A steel has 0.20% C, 1.20% Mn, 0.50% Cr and 0.30% Ni. What is its carbon equivalent?
-* 0.52%
-- 2.20%
-- 0.40%
-- 0.50%
-> **Given:** C = 0.20, Mn = 1.20, Cr = 0.50, Ni = 0.30, and no Mo, V or Cu.
-> **Step 1:** Mn ÷ 6 = 1.20 ÷ 6 = 0.20.
-> **Step 2:** Cr ÷ 5 = 0.50 ÷ 5 = 0.10.
-> **Step 3:** Ni ÷ 15 = 0.30 ÷ 15 = 0.02.
-> **Step 4:** CE = 0.20 + 0.20 + 0.10 + 0.02 = **0.52%**.
-> **Meaning:** a high carbon equivalent means that hard martensite forms easily beside the weld. Above roughly 0.4 to 0.45% preheating is normally needed.
-> **Typical mistake:** 2.20% simply adds all the percentages.
-= near(0.20 + 1.20 / 6 + 0.50 / 5 + 0.30 / 15, 0.52)
+Q. The cross-section of an arc weld shows 60 mm² of filler metal and 40 mm² of melted plate metal, mixed in one bead. How large is the dilution of this weld?
+* 40%
+- 60%
+- 67%
+- 20%
+> **Meaning:** dilution tells what part of the finished weld metal comes from the melted base metal. The rest comes from the electrode or filler wire.
+> **Given:** filler metal 60 mm², melted plate metal 40 mm².
+> **Formula:** dilution = melted base metal ÷ (melted base metal + filler metal) × 100.
+> **Step 1:** the whole bead has 40 + 60 = 100 mm².
+> **Step 2:** dilution = 40 ÷ 100 × 100 = **40%**.
+> **Typical mistake:** 67% divides 40 by 60, but the base metal must be compared with the whole bead.
+> **Why it matters:** when stainless steel is laid on a carbon steel plate, a high dilution lowers the chromium content of the layer, so the weld loses corrosion resistance. Low heat input keeps the dilution small.
+= near(40 / (40 + 60) * 100, 40)
 
 Q. What is the main purpose of preheating a steel plate before welding?
 * To slow down the cooling, so that hard and brittle zones do not form

@@ -1,0 +1,424 @@
+## Management, maintenance and safety
+
+Q. A manager compares the real output of the week with the target, finds the reason for a shortfall and corrects it. Which function of management is this?
+* Controlling
+- Planning
+- Organising
+- Staffing
+> **Controlling has four steps:** set a standard, measure the result, compare the two, and correct the difference.
+> **Planning:** deciding in advance what is to be done, when and how. It gives the standard for the control.
+> **Organising:** dividing the work and giving authority to persons and departments.
+> **Staffing:** choosing, training and placing people. **Directing:** leading and motivating them.
+> **Circle:** planning looks ahead and controlling looks back. What is learnt in controlling goes into the next plan, so the two belong together.
+
+Q. In Taylor's functional foremanship a worker gets orders from several specialist foremen, such as the speed boss and the inspector. Against which principle of Fayol is this?
+* Unity of command
+- Division of work
+- Unity of direction
+- Equity
+> **Unity of command:** each person should get orders from one superior only. With several foremen the orders can contradict each other, and nobody is fully responsible.
+> **Taylor's idea:** he divided the work of the foreman among eight specialists, four for planning and four for the shop. So each of them could be an expert.
+> **Division of work:** Taylor's plan is an extreme use of this principle and not against it.
+> **Unity of direction:** one plan and one head for all activities with the same goal.
+> **Equity:** kind and just treatment of the staff.
+> **Today:** the staff specialists of a line and staff organisation give advice but no orders.
+
+Q. In Fayol's scalar chain, what does the "gang plank" allow?
+* Two persons of equal rank may talk directly in urgent cases
+- A worker may get orders from two superiors at the same time
+- The top manager may leave out all the levels below at will
+- Two departments may be joined under one head for some time
+> **Scalar chain:** the unbroken line of superiors from the top to the lowest rank. Orders and reports normally go step by step along this line.
+> **Trouble:** between two departments a message would have to climb to the common superior and come down again. This is slow.
+> **Gang plank:** a bridge between two persons of the same level in different departments. They settle an urgent matter directly and inform their superiors.
+> **Limit:** it is an exception with the knowledge of the superiors. The chain of command itself stays as it is.
+
+Q. What was the main finding of the Hawthorne studies, which are linked with Elton Mayo?
+* Social relations and attention strongly influence the output
+- Better lighting is the only thing that raises the output
+- Higher piece rates are the only thing that workers care for
+- Shorter working hours always lower the output of a group
+> **The studies:** they were made at the Hawthorne works of Western Electric near Chicago in the 1920s and 1930s.
+> **Surprise:** in the test groups the output often rose, whether the light was made better or worse. The workers felt that they were noticed and worked as a team.
+> **Conclusion:** a factory is also a social system. Informal groups, recognition and the style of the supervisor matter, not only money and physical conditions.
+> **Result:** the human relations movement began, as a counterweight to Taylor's technical view.
+> **"Hawthorne effect":** people change their behaviour because they know that they are being watched.
+
+Q. A worker has enough income for food and housing and a secure job. Which need becomes the next strong motive in Maslow's hierarchy?
+* Social needs, belonging to a group
+- Physiological needs, food and rest
+- Esteem needs, respect and status
+- Self-actualisation, using all talents
+> **Order of Maslow from the bottom:** physiological, safety, social, esteem, self-actualisation.
+> **Here:** food and housing are the first level, a secure job is the second. So the third level comes next: friendship, acceptance and belonging to a group.
+> **Rule:** a need that is largely satisfied no longer motivates. The next higher one takes over.
+> **For a manager:** wages help with the first level, a safe job with the second, team work with the third, praise and titles with the fourth, interesting and responsible tasks with the fifth.
+
+Q. According to Herzberg, what happens when a poor canteen and low wages are improved?
+* The workers are less dissatisfied, but not really motivated
+- The workers are strongly motivated for a very long time
+- The workers become dissatisfied, as they want still more
+- The workers are motivated, but still just as dissatisfied
+> **Two groups of factors:** hygiene factors and motivators.
+> **Hygiene factors:** wages, working conditions, company rules, supervision, job security. If they are poor, people are dissatisfied. If they are good, people are only "not dissatisfied".
+> **Motivators:** achievement, recognition, responsibility, the work itself, growth. Only these bring real satisfaction and effort.
+> **Comparison:** hygiene keeps illness away but does not make anybody strong.
+> **Practical use:** job enrichment, which gives a worker more responsibility and a complete task.
+
+Q. Which belief about workers belongs to McGregor's Theory X?
+* They dislike work and must be watched and pushed
+- They like work and can direct and control themselves
+- They look for responsibility and have many new ideas
+- They work best when all decisions are made together
+> **Theory X:** the average person dislikes work, avoids responsibility and wants to be led. So close control, pressure and punishment are needed. It leads to an autocratic style.
+> **Theory Y:** work is as natural as play. People control themselves if they accept the goal, they look for responsibility, and many have ideas. It leads to delegation and participation.
+> **Important point:** both are beliefs of the **manager** about people and not two kinds of workers.
+> **Link with Maslow:** Theory X counts on the lower needs, Theory Y on the higher ones.
+
+Q. What is the main feature of management by objectives (MBO)?
+* Superior and subordinate agree on goals and review them together
+- The superior fixes the method of work in detail and watches over it
+- The subordinate gets no goal and is judged only by the personality
+- The goals are set by an outside expert and kept secret from the staff
+> **MBO:** the idea was made popular by Peter Drucker in the 1950s.
+> **Steps:** the goals of the firm are broken down, each manager and the subordinate agree on clear and measurable goals with dates, the work is done with freedom in the method, and the results are reviewed together.
+> **Advantage:** everybody knows what counts, and people stand behind goals that they have helped to set.
+> **Weak point:** it costs time and paper, and goals that are hard to measure may be forgotten.
+> **Judged by:** results, and not by personality or by the hours spent.
+
+Q. In a line and staff organisation, what is the task of the staff specialists?
+* To advise the line managers, who give the orders
+- To give orders directly to the workers of the shop
+- To replace the line managers during their holidays
+- To do the routine work on the machines of the shop
+> **Line:** the direct chain of command from the top to the worker. It is responsible for the output and gives the orders.
+> **Staff:** experts for planning, quality, law, maintenance or personnel. They study, plan and advise, but they have no right to command the line.
+> **Advantage:** the clear command of the line organisation is joined with the knowledge of specialists.
+> **Weak point:** conflicts, when the line ignores the advice or the staff behaves like a superior.
+> **Pure line organisation:** simple and quick, as in the army of old times, but the managers are overloaded, because they must know everything.
+
+Q. In which form of organisation does an engineer report to the head of the department and to a project manager at the same time?
+* Matrix organisation
+- Line organisation
+- Functional organisation
+- Line and staff organisation
+> **Matrix:** the vertical lines are the departments (design, production, purchase). The horizontal lines are the projects. Each person stands at a crossing and has two superiors.
+> **Advantage:** experts are shared by several projects and keep the contact to their own field.
+> **Weak point:** it breaks the unity of command, so conflicts about time and priority can arise.
+> **Where it is used:** aircraft, construction, research and consulting, where many projects run at once.
+> **Pure project organisation:** the members leave their departments and work for one project only. The team is dissolved when the project is finished.
+
+Q. A company widens the span of control of its managers. How does its structure change?
+* It becomes flatter, with fewer levels of management
+- It becomes taller, with more levels of management
+- It becomes flatter, with more levels of management
+- It keeps its levels, as the span has no effect on them
+> **Span of control:** the number of subordinates who report directly to one superior.
+> **Wide span:** with many people under each manager, fewer managers and fewer levels are needed. Messages travel fast and the cost of management is low, but each manager has less time for each person.
+> **Narrow span:** close supervision, but a tall structure with a long way for messages.
+> **Example:** 64 workers need 8 foremen with a span of 8, but 16 with a span of 4.
+> **Wide spans fit:** simple and equal work, trained staff, one place, good rules. Difficult work needs a narrow span.
+
+Q. A manager delegates a task to a subordinate. What stays with the manager in spite of this?
+* The final accountability to the own superior
+- The authority to carry out the single task
+- The duty to do every step of the task alone
+- The right of the subordinate to give orders
+> **Authority:** the right to decide and to give orders. It can be delegated, and it flows from the top to the bottom.
+> **Responsibility:** the duty of the subordinate to do the accepted task.
+> **Accountability:** having to answer for the result. It flows from the bottom to the top and cannot be passed on. If the subordinate fails, the manager must still answer to the own superior.
+> **Rule of balance:** authority and responsibility should be equal. Responsibility without authority makes a person helpless, authority without responsibility leads to misuse.
+
+Q. A limited company goes bankrupt with large debts. What can its shareholders lose, if their shares are fully paid?
+* Only the money that they have put into their shares
+- All their private property, until the debts are paid
+- Their shares and the same amount in cash once more
+- Nothing, because the State must pay the lost shares
+> **Limited liability:** the company is a legal person of its own. It owes the debts, not the shareholders. Their risk ends at the value of their shares.
+> **Sole trader and ordinary partnership:** the liability is unlimited. The owners must pay the debts of the firm with their private property as well.
+> **Why this form is used for large factories:** many people are ready to give money if their risk is limited.
+> **Further advantage:** the company goes on when a shareholder dies or sells the shares. A sole business often ends with its owner.
+
+Q. What can a public limited company do that a private limited company is not allowed to do?
+* Invite the general public to buy its shares
+- Own land and machines in its own name
+- Employ workers and managers for a salary
+- Work with limited liability of its members
+> **Public limited company:** it can offer shares and debentures to everybody, and its shares can be freely transferred. So it can collect large sums.
+> **Private limited company:** it restricts the transfer of its shares and must not invite the public. It is often owned by a family or a small group.
+> **Common to both:** they are legal persons, can own property, employ people and make contracts, and the liability of the members is limited.
+> **Do not mix up:** a public limited company need not belong to the State. A firm that belongs to the State is called a public sector undertaking, such as BHEL.
+
+Q. How are votes given in a typical cooperative society?
+* One vote for each member, whatever the number of shares
+- One vote for each share, whoever the owner of it may be
+- Votes only for the founders of the society and its staff
+- Votes only for those who have bought goods in that year
+> **Principle:** one member, one vote. The society is run democratically, and a rich member has no more power than a poor one.
+> **Company:** there the votes go with the shares, so a large shareholder decides.
+> **Aim:** service to the members and not the highest profit. Farmers, for example, sell their milk together and get a fair price.
+> **Other features:** membership is voluntary and open, and the return on the shares is limited.
+> **Kinds:** consumer stores, credit societies, housing societies, marketing and producer societies.
+
+Q. For which item is breakdown maintenance (run until it fails) a sensible choice?
+* A cheap item whose failure neither stops the plant nor hurts anybody
+- A costly machine that stops the whole assembly line when it fails
+- A lifting rope of a crane that carries heavy loads over the workers
+- A pump for cooling water without which a furnace would be damaged
+> **Breakdown maintenance:** nothing is done until the item fails. Then it is repaired or replaced.
+> **When it fits:** the failure has no serious result and a replacement is quick and cheap, for example a lamp in a store room or a small standby fan.
+> **Why not for the others:** a stopped line, a broken crane rope or a damaged furnace costs far more than regular care, or puts lives in danger.
+> **Disadvantages:** failures come at the worst moment, repairs are rushed, and spare parts must always be in stock.
+> **Rule:** compare the cost of a failure with the cost of its prevention.
+
+Q. The oil of a gearbox is changed after every 2,000 running hours, whether it looks good or not. Which kind of maintenance is this?
+* Preventive maintenance
+- Predictive maintenance
+- Breakdown maintenance
+- Shutdown maintenance
+> **Preventive maintenance:** inspection, lubrication, adjustment and replacement at fixed intervals of time or use, before a failure. The fixed 2,000 hours are the sign of it.
+> **Predictive maintenance:** it would measure the state of the oil and change it only when it is really bad.
+> **Breakdown maintenance:** it would wait until the gearbox fails.
+> **Shutdown maintenance:** large jobs that are done while the whole plant is stopped.
+> **Gain:** fewer sudden stops, longer life, planned work. **Price:** some parts are replaced although they could still be used.
+> **Right amount:** the sum of the costs of prevention and of breakdowns should be lowest.
+
+Q. The vibration of a fan bearing is measured every week. The bearing is replaced only when the readings show that it is going bad. Which kind of maintenance is this?
+* Predictive maintenance
+- Preventive maintenance at fixed dates
+- Breakdown maintenance
+- Running maintenance
+> **Predictive (condition based) maintenance:** the state of the part is measured, and the date of the repair follows from the trend of the readings.
+> **Difference from fixed dates:** there the part is replaced after a set time, even if it is still good.
+> **Advantage:** parts are used nearly to the end of their life, and still a sudden failure is avoided. The repair can be planned for a quiet hour.
+> **Price:** instruments and trained people are needed, so it pays for important machines.
+> **Usual measurements:** vibration, temperature, noise, oil analysis, thickness and cracks.
+
+Q. Which method of condition monitoring finds a loose and overheated joint in an electrical panel without touching it?
+* Infrared thermography
+- Wear debris analysis of the oil
+- Vibration analysis
+- Dye penetrant test
+> **Thermography:** a camera for infrared rays shows the surface temperature as a picture. A loose joint has a high resistance, gets hot and appears as a bright spot, while the panel stays in service.
+> **Wear debris analysis:** metal particles in the oil tell about wear in gears, bearings and engines.
+> **Vibration analysis:** it finds imbalance, misalignment and damaged bearings of rotating machines.
+> **Dye penetrant test:** it makes fine surface cracks visible. The part must be cleaned and reached by hand.
+> **Rule:** choose the method by the sign that the fault gives first: heat, vibration, particles or cracks.
+
+Q. What is typical of total productive maintenance (TPM)?
+* The operators themselves do the daily care of their machines
+- The operators only run machines and never touch any part of them
+- The whole maintenance is given to a firm outside of the factory
+- The machines are repaired only once a year during a long holiday
+> **TPM:** everybody from the operator to the manager takes part in keeping the machines in order. Its goal is zero breakdowns, zero defects and zero accidents.
+> **Autonomous maintenance:** operators clean, oil, tighten and inspect their own machine. They notice the first small changes, such as a new noise or a leak.
+> **Specialists:** they get time for larger tasks, for training and for improving the machines.
+> **Measure of success:** the overall equipment effectiveness (OEE).
+> **Origin:** Japan around 1970, linked with the name of Seiichi Nakajima.
+
+Q. A machine is planned to run for 400 minutes. It stands still for 80 minutes because of breakdowns. Its ideal cycle time is 0.5 minute. It makes 576 pieces, of which 540 are good. What is the overall equipment effectiveness (OEE)?
+* 67.5%
+- 72.0%
+- 80.0%
+- 90.0%
+> **Formula:** OEE = availability × performance × quality.
+> **Step 1, availability:** (400 − 80) ÷ 400 = 320 ÷ 400 = 0.80.
+> **Step 2, performance:** ideal time for the pieces ÷ running time = 576 × 0.5 ÷ 320 = 288 ÷ 320 = 0.90.
+> **Step 3, quality:** good pieces ÷ all pieces = 540 ÷ 576 = 0.9375.
+> **Step 4:** 0.80 × 0.90 × 0.9375 = 0.675 = **67.5%**.
+> **Quick check:** good pieces × ideal cycle time ÷ planned time = 540 × 0.5 ÷ 400 = 0.675.
+> **Typical mistake:** leaving out the quality rate gives 72%.
+= near((400 - 80) / 400 * (576 * 0.5 / (400 - 80)) * (540 / 576) * 100, 67.5, 0.0001)
+
+Q. Why is overproduction often called the worst of the seven wastes of lean manufacturing?
+* It brings other wastes with it, such as stock, transport and hidden defects
+- It is the only waste that can be seen in the yearly accounts of the company
+- It is the only waste that is caused by the workers and not by the managers
+- It makes the delivery to the customers later than it was agreed beforehand
+> **Seven wastes:** overproduction, waiting, transport, over-processing, stock, unneeded motion, defects.
+> **Why overproduction leads:** goods made too early or in too large a number must be carried, stored, counted and perhaps thrown away. Defects stay hidden in the pile for weeks.
+> **Waste (muda):** everything that costs something but adds no value for the customer.
+> **Cure:** just in time, which means to make only what the next step needs, when it needs it and in the needed quantity.
+> **Origin:** the Toyota production system, linked with the name of Taiichi Ohno.
+
+Q. How is production controlled in a kanban system?
+* The use of parts at the next station pulls new parts from the one before
+- A central plan pushes parts to the next station, whether needed or not
+- Each station makes as many parts as it can during the whole of its shift
+- The store sends the parts for a full month to all stations at one time
+> **Pull system:** a station makes new parts only when the next one has used some. The signal is a card (kanban) or an empty container that comes back.
+> **Push system:** parts are made according to a forecast and pushed on. If the forecast is wrong, stock piles up.
+> **Stock limit:** the number of cards fixes the largest possible stock between two stations. Taking cards away lowers the stock and brings hidden problems to light.
+> **Place in lean:** kanban is a tool of just in time (JIT).
+> **Conditions:** steady demand, short set-up times and good quality, because there is no large stock as a cushion.
+
+Q. A station uses 120 parts in an hour. A container holds 15 parts and comes back after 0.5 hour. A safety allowance of 25% is added. The number of kanbans is demand × lead time × (1 + allowance) ÷ container size. How many kanbans are needed?
+* 5
+- 4
+- 10
+- 8
+> **Given:** D = 120 parts per hour, L = 0.5 hour, allowance = 0.25, C = 15 parts.
+> **Step 1, use during the lead time:** 120 × 0.5 = 60 parts.
+> **Step 2, with the allowance:** 60 × 1.25 = 75 parts.
+> **Step 3:** 75 ÷ 15 = **5 kanbans**.
+> **Meaning:** never more than 5 × 15 = 75 parts are in the loop, so the stock has a fixed upper limit.
+> **Typical mistake:** leaving out the allowance gives 4. Then the smallest delay stops the station.
+> **Improvement:** a shorter lead time needs fewer cards and so less stock.
+= 120 * 0.5 * (1 + 0.25) / 15 == 5
+
+Q. What is the basic idea of SMED (single minute exchange of die)?
+* To do set-up work while the machine still runs on the last job
+- To change a die only after it has made a very large lot of parts
+- To buy one machine for each die, so that no change is ever needed
+- To leave a worn die in the press until it does not work any more
+> **SMED:** a method of Shigeo Shingo for very short set-up times. "Single minute" means fewer than 10 minutes.
+> **Internal set-up:** work that is possible only with the machine stopped, such as fixing the die.
+> **External set-up:** work that can be done while it runs, such as bringing the die and the tools or heating the die.
+> **Steps:** separate the two kinds, change internal into external work, and shorten both, for example with quick clamps in place of long bolts.
+> **Effect:** small lots become economical, so stock and lead time fall. This is a condition for just in time.
+
+Q. A factory with 250 workers has 9 lost-time accidents in a year. Each worker works for 2,400 hours. Accident frequency rate = accidents × 1,000,000 ÷ man-hours worked. What is its value?
+* 15
+- 36
+- 3.75
+- 67
+> **Step 1, man-hours:** 250 × 2,400 = 600,000 hours.
+> **Step 2:** 9 × 1,000,000 = 9,000,000.
+> **Step 3:** 9,000,000 ÷ 600,000 = **15**.
+> **Meaning:** 15 accidents with lost time for each million hours worked. So factories of different size can be compared.
+> **Typical mistake:** dividing by the number of workers alone. 9 ÷ 250 = 36 per 1,000 workers is the incidence rate, another measure.
+> **What it does not show:** how serious the accidents were. This is the task of the severity rate.
+= 9 * 1000000 / (250 * 2400) == 15
+
+Q. In a year a plant loses 300 man-days because of accidents. In all, 600,000 man-hours are worked. Severity rate = man-days lost × 1,000,000 ÷ man-hours worked. What is its value?
+* 500
+- 50
+- 2,000
+- 180
+> **Step 1:** 300 × 1,000,000 = 300,000,000.
+> **Step 2:** 300,000,000 ÷ 600,000 = **500** days lost for each million man-hours.
+> **Meaning:** it shows how serious the accidents are, while the frequency rate shows how often they happen.
+> **Two together:** many small cuts give a high frequency and a low severity. One fall from a roof gives the opposite.
+> **Deaths and lasting injuries:** they are counted with a large fixed number of days from a table.
+> **Typical mistake:** turning the fraction round gives 2,000, the man-hours worked for each day that is lost.
+= 300 * 1000000 / 600000 == 500
+
+Q. Which of these causes of an accident is an unsafe act and not an unsafe condition?
+* A worker removes the guard of a press to work faster
+- The floor of a workshop is covered with oil by a leak
+- The passage between two machines is badly lighted
+- The insulation of a cable has become old and cracked
+> **Unsafe act:** a wrong behaviour of a person: removing guards, working without goggles, horseplay, cleaning a running machine.
+> **Unsafe condition:** a fault of the place or the equipment: slippery floor, poor light, bad insulation, a machine delivered without a guard, no safe way to escape.
+> **Heinrich's studies:** most accidents come from unsafe acts, and often both causes act together.
+> **Prevention:** conditions are improved by engineering (guards, lighting, good order). Acts are improved by training, clear rules and supervision.
+> **First choice:** remove the danger itself. Personal protection is the last line of defence.
+
+Q. Why does an arc welder need a shield with dark filter glass and not only clear goggles?
+* The arc sends out strong ultraviolet and infrared rays
+- The arc makes a noise that is harmful to the eyes
+- The arc gives off oxygen, which burns the eyes
+- The arc attracts metal dust by its magnetic field
+> **Danger:** the ultraviolet rays cause a painful burn of the eyes ("arc eye") and of the skin. Infrared rays and the bright light harm the eyes as well.
+> **Protection:** a shield with a filter glass of the right shade number for the current, leather gloves, apron and closed clothing. Helpers must be protected too.
+> **Clear goggles:** they stop chips and splashes, for example in grinding, but not the glare of the arc.
+> **Other equipment:** helmet against falling objects, ear plugs against noise, mask against dust, safety belt for work at a height, rubber gloves for electrical work.
+
+Q. Burning oil in an open tank must not be put out with a jet of water. What is the main reason?
+* Water sinks below the oil and can throw the burning oil about
+- Water burns together with the oil and makes the flame hotter
+- Water makes the oil so cold that it can no longer burn safely
+- Water dissolves in the oil and lowers its temperature too fast
+> **Reason:** water is heavier than oil and does not mix with it. It sinks, boils suddenly on the hot parts below, and the steam throws burning oil out of the tank. Floating oil also spreads the fire.
+> **Right means for class B (burning liquids):** foam, carbon dioxide or dry powder. They cut off the air from the surface.
+> **Class A (wood, paper, cloth):** here water is right, because it cools the glowing material.
+> **Fire triangle:** fuel, oxygen and heat. Taking away any one of them puts the fire out.
+
+Q. Magnesium chips burn beside a milling machine. To which class does this fire belong, and what is used against it?
+* Class D, special dry powder or dry sand
+- Class A, a strong jet of water from above
+- Class B, a thick layer of wet foam
+- Class D, carbon dioxide or wet foam
+> **Class D:** fires of metals such as magnesium, sodium, titanium and aluminium powder.
+> **Right means:** a special dry powder or dry sand covers the metal and cuts off the air.
+> **Water and foam are dangerous:** the hot metal splits water, hydrogen is set free and may explode.
+> **Carbon dioxide does not help:** burning magnesium takes the oxygen out of CO₂ and goes on burning.
+> **Other classes:** A is solid material such as wood and paper, B is burning liquids such as petrol and oil.
+> **Prevention:** keep chips of magnesium dry, collect them often and keep sharp tools.
+
+Q. An electric motor burns, and the current cannot be switched off at once. Which extinguisher is suitable?
+* Carbon dioxide extinguisher
+- Water type extinguisher
+- Foam type extinguisher
+- Soda-acid extinguisher
+> **Reason:** carbon dioxide does not conduct electricity. It pushes the air away from the fire and leaves nothing behind that would harm the motor.
+> **Water, foam and soda-acid:** all of them contain water with dissolved matter, which conducts current. The person who holds the extinguisher can get a deadly shock.
+> **Also suitable:** dry chemical powder, but it leaves dirt in the windings.
+> **First step whenever it is possible:** switch off the supply. After that the fire can be treated like an ordinary one.
+> **Care in small rooms:** carbon dioxide takes the place of the air, so people can suffocate.
+
+Q. What was the main purpose of the Factories Act, 1948?
+* To protect the health, safety and welfare of factory workers
+- To fix the selling prices of goods that are made in factories
+- To settle the rights and duties of partners in a business firm
+- To grant patents for the new inventions of factory engineers
+> **Content:** the Act dealt with cleanliness, ventilation, lighting, fencing of machines, safe lifting gear, working hours, leave, and facilities such as canteens, rest rooms and first aid.
+> **Who checks:** factory inspectors of the State.
+> **Later development:** India has brought many older labour laws together in four labour codes. The one on occupational safety, health and working conditions covers the field of the Factories Act.
+> **Others:** partners are the subject of the Indian Partnership Act, inventions of the Patents Act.
+> **Related fields of labour law:** wages, social security, and industrial relations.
+
+Q. What is meant by collective bargaining?
+* Union and employer negotiate wages and conditions for a group
+- Each worker agrees on the own wages alone with the employer
+- A court of law fixes the wages of all workers in an industry
+- Several firms buy their material together at a lower price
+> **Collective bargaining:** the representatives of the workers, mostly a trade union, and the management talk until they reach an agreement on wages, hours, safety and other conditions. It then holds for the whole group.
+> **Why together:** a single worker is weak against a large firm. As a group the workers have weight.
+> **Trade union:** a lasting association of workers that protects and improves their interests.
+> **If the talks fail:** in **conciliation** a third person helps both sides to find their own solution. In **arbitration** a third person gives a decision (award).
+> **Aim:** industrial peace without strikes and lockouts.
+
+Q. During a fire in the plant, the manager gives short orders and does not ask for opinions. Which leadership style is this, and does it fit?
+* Autocratic, and it fits because time is short
+- Democratic, and it fits because all are involved
+- Autocratic, and it does not fit in any situation
+- Free-rein (laissez-faire), and it fits in danger
+> **Autocratic:** the leader decides alone and expects obedience. It is fast and clear, and right in an emergency or with quite untrained people. In daily work it kills ideas and good will.
+> **Democratic (participative):** the leader asks the group and decides with it. It takes longer, but the people stand behind the decision.
+> **Free-rein:** the leader gives the group full freedom. It can work with experts, for example in research, but without them it ends in disorder.
+> **Lesson:** no style is best for every case. A good leader looks at the task, the people and the time.
+
+Q. News about a coming transfer spreads among the workers at tea time, before any official notice. What is this kind of communication called?
+* Grapevine (informal communication)
+- Downward formal communication
+- Upward formal communication
+- Horizontal formal communication
+> **Grapevine:** informal talk that follows friendships and not the chart of the organisation. It is very quick, but the news is often incomplete or wrong.
+> **How a manager handles it:** it cannot be forbidden. Early and honest official information takes the ground away from rumours.
+> **Downward:** orders and information from the superior to the staff.
+> **Upward:** reports, suggestions and complaints from the staff to the superior.
+> **Horizontal:** between persons of the same level, for example two foremen.
+> **Good communication** always runs in both directions, because only the answer shows if the message was understood.
+
+Q. In a normal purchase by a factory, which of these steps comes first?
+* The purchase requisition of the department that needs the item
+- The purchase order that is sent to the supplier who was chosen
+- The comparison of the quotations from the different suppliers
+- The inspection of the goods that have just reached the factory
+> **Order of the steps:** requisition, enquiry to suppliers, quotations and their comparison, purchase order, follow-up of the delivery, receipt and inspection, checking of the bill and payment.
+> **Requisition:** an internal paper. The store or a department tells the purchase office what is needed, how much and by when.
+> **Purchase order:** the paper to the outside. When the supplier accepts it, it becomes a contract.
+> **Aim of purchasing:** the right quality, in the right quantity, at the right time, from the right source, at the right price.
+> **Materials management** joins purchasing, stores, stock control and transport in one hand.
+
+Q. What marks out an entrepreneur from a salaried manager?
+* The entrepreneur starts the business and bears its risk
+- The entrepreneur gets a fixed salary for the daily work
+- The entrepreneur only lends money at a fixed interest rate
+- The entrepreneur carries out the plans made by the owners
+> **Entrepreneur:** sees a chance, brings together money, people and machines, starts something new and carries the risk of loss. The reward is the profit, which is not certain.
+> **Manager:** runs an existing business for the owners and gets a salary.
+> **Lender:** gets fixed interest and has no say in the daily business.
+> **Useful qualities:** new ideas, courage to take a calculated risk, endurance, leadership and a good eye for the market.
+> **Use for the country:** new firms create jobs, use local material and bring new products. So small enterprises are supported with training, cheap loans and industrial estates.

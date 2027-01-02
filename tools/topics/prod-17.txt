@@ -236,7 +236,7 @@ Q. Which of these processes has the highest metal removal rate?
 > **Usual order:** plasma arc, then electrochemical, then electric discharge, then ultrasonic, and last the laser and electron beam.
 > **Reason:** in plasma cutting a powerful arc melts the whole slot and a strong gas jet blows the metal away. The other processes work in tiny steps: single sparks, single grains or a very small spot.
 > **Price of the speed:** the edges are rough, and there is a heat-affected zone. So plasma is used for cutting plates, not for accurate parts.
-> **Energy:** ECM has a good removal rate but needs the largest energy for each cubic centimetre among the common ones, because of its huge current.
+> **Energy:** all these processes need much more energy for each cubic centimetre than turning or milling does.
 > **Remember:** even plasma is often slower than heavy turning or milling of ordinary steel.
 
 Q. By which process can a square hole be sunk in a plate of ordinary glass?

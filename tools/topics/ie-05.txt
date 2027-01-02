@@ -385,15 +385,16 @@ Q. Only 10 fitters are available, but the plan needs 14 of them in some weeks. T
 > **Others:** the activities themselves and their durations remain the same, only their starting dates are moved.
 > **Practice:** if the later date cannot be accepted, more fitters, overtime or a subcontractor are needed.
 
-Q. What is the main weakness of a simple Gantt (bar) chart for a big project?
-* It does not show clearly which activities depend on each other
-- It does not show at which date an activity starts and ends
-- It cannot be drawn on a time scale with days or weeks
-- It can be understood only by a specialist in mathematics
-> **Why:** each activity is a bar on a time scale, one under the other. If one bar is late, the chart does not tell which later bars must move, and the critical activities cannot be seen.
-> **Strong points:** it is easy to draw and to read, and it shows planned dates and progress very well. So it is still used together with a network.
-> **Others:** start and end dates and the time scale are just what a bar chart does show.
-> **Improvement:** the milestone chart added important points to the bars, and the network then added the dependences.
+Q. How are the earliest and the latest event times of a network found?
+* Forward pass for the earliest times, then backward pass for the latest
+- Backward pass for the earliest times, then forward pass for the latest
+- Forward pass for both, first with normal and then with crash durations
+- Backward pass for both, first without and then with the dummy activities
+> **Forward pass:** it starts at the first event with time 0 and adds the durations along the arrows. Where several activities meet, the **largest** value is taken, because all of them must be finished. This gives the earliest times.
+> **Backward pass:** it starts at the last event with the project time and subtracts the durations. Where several activities leave an event, the **smallest** value is taken. This gives the latest times.
+> **Order:** the backward pass needs the project time, and only the forward pass gives it. So the forward pass must come first.
+> **Result:** events whose earliest and latest times are equal have no slack. The critical path runs through such events.
+> **Remember:** forward = add and take the largest, backward = subtract and take the smallest.
 
 Q. What did the milestone chart add to the simple bar chart?
 * Key events that mark important points within a long bar

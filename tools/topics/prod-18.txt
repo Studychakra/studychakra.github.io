@@ -1,0 +1,456 @@
+## Limits, fits and gauges
+
+Q. What is meant by interchangeability in mass production?
+* Any part taken at random fits its mating part without fitting work
+- Each part is matched by hand with the one part it fits best
+- Every machine of the workshop can produce every part needed
+- All parts have exactly the same size without any tolerance
+> **Idea:** a screw, a bearing or a piston from any batch can be used with any mating part of the same drawing. No filing or selecting is needed.
+> **Condition:** each part is made within fixed limits. The tolerances of hole and shaft are chosen so that even the two worst cases still give the wanted fit.
+> **Gains:** quick assembly on a line, parts from different factories, and easy repair with spare parts.
+> **Others:** matching by hand is the opposite of this idea. Exactly equal size is impossible, because every process has some variation.
+> **Remember:** limits, gauges and interchangeability belong together.
+
+Q. Holes and shafts each have a tolerance of 0.020 mm. Both are sorted by size into 4 equal groups, and matching groups are assembled. By how much does the clearance vary within one group?
+* 0.010 mm
+- 0.040 mm
+- 0.005 mm
+- 0.020 mm
+> **Given:** hole tolerance 0.020 mm, shaft tolerance 0.020 mm, 4 groups.
+> **Rule:** the variation of the clearance is the sum of the two tolerances that take part.
+> **Step 1:** width of one group = 0.020 ÷ 4 = 0.005 mm for holes and 0.005 mm for shafts.
+> **Step 2:** variation within a group = 0.005 + 0.005 = **0.010 mm**.
+> **Without sorting:** it would be 0.020 + 0.020 = 0.040 mm, four times as much.
+> **Meaning:** selective assembly gives a very uniform fit, although the parts are made with easy, cheap tolerances. Examples: ball bearings, pistons and cylinders.
+> **Price:** all parts must be measured and sorted, and some parts may stay without a partner.
+= near(0.020 / 4 + 0.020 / 4, 0.010)
+
+Q. What is the allowance between two mating parts?
+* The planned difference between their maximum material sizes
+- The sum of the tolerances of the hole and the shaft
+- The difference between the two limits of one of the parts
+- The distance of a tolerance zone from the basic size
+> **Maximum material:** it is the smallest hole and the largest shaft. Their difference is the tightest case of the fit.
+> **Sign:** a positive allowance is the minimum clearance. A negative allowance is the maximum interference.
+> **Compare tolerance:** this is the permitted variation of one part, the difference between its two limits. It has no sign and is never zero.
+> **Key point:** the allowance is chosen on purpose to get a certain fit. The tolerance is accepted because no machine works exactly.
+> **Others:** the distance of a tolerance zone from the basic size is the fundamental deviation.
+
+Q. A hole is 30 mm, +0.021 / 0.000, and its shaft is 30 mm, −0.007 / −0.020. What is the allowance?
+* 0.007 mm
+- 0.041 mm
+- 0.021 mm
+- 0.013 mm
+> **Given:** hole from 30.000 to 30.021 mm, shaft from 29.980 to 29.993 mm.
+> **Formula:** allowance = smallest hole − largest shaft
+> **Step 1:** smallest hole 30.000 mm, largest shaft 29.993 mm.
+> **Step 2:** 30.000 − 29.993 = **0.007 mm**. It is positive, so this is a clearance fit.
+> **Others:** 0.041 mm is the maximum clearance (30.021 − 29.980). 0.021 mm and 0.013 mm are the tolerances of the hole and of the shaft.
+> **Check:** maximum clearance = allowance + the two tolerances = 0.007 + 0.021 + 0.013 = 0.041 mm.
+> **Remember:** the allowance always belongs to the two parts with the most metal.
+= near(30.000 - 29.993, 0.007) and near(0.007 + 0.021 + 0.013, 0.041)
+
+Q. Which of these dimensions has a bilateral tolerance?
+* 25 mm, +0.02 / −0.01
+- 25 mm, +0.03 / 0.00
+- 25 mm, 0.00 / −0.03
+- 25 mm, +0.05 / +0.02
+> **Bilateral:** the size may lie on both sides of the basic size. Here it may be up to 0.02 mm larger and up to 0.01 mm smaller than 25 mm. The two parts need not be equal.
+> **Unilateral:** the whole tolerance lies on one side of the basic size. So +0.03 / 0.00, 0.00 / −0.03 and also +0.05 / +0.02 are unilateral.
+> **Why unilateral is preferred for fits:** the tolerance can be changed without changing the GO limit, and standard GO gauges stay in use.
+> **Use of bilateral:** lengths, centre distances and mass production where the machine is set to the basic size.
+> **Remember:** look at the signs: plus and minus together means bilateral.
+
+Q. Why is the hole basis system preferred to the shaft basis system in most workshops?
+* Holes are made with tools of fixed size, while shafts are easily ground to any size
+- Shafts are made with tools of fixed size, while holes are easily bored to any size
+- Holes never need a tolerance, while shafts always need two tolerances
+- Shafts are always stronger than hubs, so only the hole may be changed
+> **Fixed tools:** drills, reamers and broaches have a certain size. If every fit needed another hole size, a shop would need a large stock of these tools and of plug gauges.
+> **Shafts:** on a lathe or a grinding machine any diameter can be made by changing the setting, without a new tool.
+> **Measuring:** outside diameters are also easier to measure than inside diameters.
+> **Result:** the hole is kept constant with its lower limit at the basic size (H), and the shaft gets the letter that gives the fit.
+> **Remember:** H7/f7, H7/k6 and H7/p6 use the same hole and the same reamer.
+
+Q. In which case is the shaft basis system a good choice?
+* One smooth bar carries several parts with different fits
+- One hole receives several shafts with different fits
+- A shaft with many steps is ground to a fine finish
+- A standard reamer is used for a large number of hubs
+> **Shaft basis:** the shaft stays constant with its upper limit at the basic size (h), and the holes are changed to get the different fits.
+> **Typical case:** a cold drawn or ground bar of constant diameter carries a tight pulley, a loose lever and a sliding collar. The bar is used as bought, without steps.
+> **Other examples:** the outer ring of a ball bearing in its housing, and a piston pin that fits in the piston and the connecting rod.
+> **Others:** one hole with several shafts and the use of a standard reamer both point to the hole basis.
+> **Remember:** the part that is kept constant gives the system its name.
+
+Q. A hole is 60 mm, +0.030 / 0.000. The shaft is 60 mm, −0.030 / −0.049. Between which values does the clearance lie?
+* 0.030 mm and 0.079 mm
+- 0.000 mm and 0.049 mm
+- 0.019 mm and 0.030 mm
+- 0.030 mm and 0.049 mm
+> **Given:** hole 60.000 to 60.030 mm, shaft 59.951 to 59.970 mm.
+> **Formulas:** minimum clearance = smallest hole − largest shaft; maximum clearance = largest hole − smallest shaft.
+> **Step 1:** 60.000 − 59.970 = **0.030 mm**.
+> **Step 2:** 60.030 − 59.951 = **0.079 mm**.
+> **Check:** the difference, 0.049 mm, must be the sum of the two tolerances: 0.030 + 0.019 = 0.049 mm.
+> **Typical mistake:** mixing large with large or small with small.
+> **Remember:** clearance is always hole minus shaft. If both results are positive, it is a clearance fit.
+= near(60.000 - 59.970, 0.030) and near(60.030 - 59.951, 0.079)
+
+Q. In the fit 50 H7/p6 the hole is 50.000 to 50.025 mm and the shaft 50.026 to 50.042 mm. What is the maximum interference?
+* 0.042 mm
+- 0.001 mm
+- 0.017 mm
+- 0.067 mm
+> **Given:** hole 50.000 to 50.025 mm, shaft 50.026 to 50.042 mm.
+> **Formula:** maximum interference = largest shaft − smallest hole
+> **Step 1:** 50.042 − 50.000 = **0.042 mm**.
+> **Minimum interference:** smallest shaft − largest hole = 50.026 − 50.025 = 0.001 mm. It is still positive, so every pair is an interference fit.
+> **Typical mistake:** subtracting the largest hole from the largest shaft gives 0.017 mm, which is not the worst case.
+> **Meaning:** the maximum interference decides the stress in the hub, the minimum interference decides the load that is surely carried.
+> **Remember:** interference is shaft minus hole, clearance is hole minus shaft.
+= near(50.042 - 50.000, 0.042)
+
+Q. A hole has the limits 50.000 and 50.025 mm, its shaft 50.002 and 50.018 mm. Which statement about this fit is right?
+* Transition fit, clearance up to 0.023 mm or interference up to 0.018 mm
+- Clearance fit, clearance between 0.007 mm and 0.023 mm
+- Interference fit, interference between 0.002 mm and 0.018 mm
+- Transition fit, clearance up to 0.007 mm or interference up to 0.002 mm
+> **Given:** hole 50.000 to 50.025 mm, shaft 50.002 to 50.018 mm (this is H7/k6).
+> **Step 1:** largest hole − smallest shaft = 50.025 − 50.002 = +0.023 mm, so a clearance is possible.
+> **Step 2:** largest shaft − smallest hole = 50.018 − 50.000 = 0.018 mm, so an interference is possible too.
+> **Result:** the two tolerance zones overlap. That is the sign of a **transition fit**.
+> **Use:** parts that must be located exactly but taken apart now and then, such as gears, couplings and pulleys with a key.
+> **Remember:** only the actual sizes of the two parts decide whether a single pair is a little loose or a little tight.
+= near(50.025 - 50.002, 0.023) and near(50.018 - 50.000, 0.018)
+
+Q. A hole has the limits 40.000 and 40.025 mm. Which shaft gives a clearance fit in every case?
+* 39.975 to 39.991 mm
+- 40.002 to 40.018 mm
+- 40.026 to 40.042 mm
+- 39.995 to 40.006 mm
+> **Rule:** in a clearance fit even the largest shaft must be smaller than the smallest hole, here 40.000 mm.
+> **39.975 to 39.991 mm:** the largest shaft is 39.991 mm. The minimum clearance is 40.000 − 39.991 = **0.009 mm**, so it is always loose.
+> **40.002 to 40.018 mm and 39.995 to 40.006 mm:** these zones overlap with the hole. Some pairs are loose, some tight: transition fits.
+> **40.026 to 40.042 mm:** the smallest shaft is larger than the largest hole, so it is always an interference fit.
+> **Remember:** compare only two numbers first: smallest hole and largest shaft.
+= 40.000 - 39.991 > 0 and 40.006 > 40.000 and 40.018 > 40.000 and 40.026 > 40.025
+
+Q. What is true of a shaft with the letter h?
+* Its upper deviation is zero, so it is never above the basic size
+- Its lower deviation is zero, so it is never below the basic size
+- Its tolerance is zero, so it has exactly the basic size
+- Its tolerance zone lies equally on both sides of the basic size
+> **Letter h:** the tolerance zone of the shaft touches the zero line from below. Example: 50 h6 is 50.000 / 49.984 mm.
+> **Letter H:** for a hole, the zone touches the zero line from above. Example: 50 H7 is 50.000 / 50.025 mm.
+> **Together:** H/h gives a clearance fit whose minimum clearance is just zero. It is used for parts that slide by hand, for example a tailstock sleeve.
+> **Others:** a zone that lies equally on both sides has the letters js for shafts and JS for holes. No real part has zero tolerance.
+> **Remember:** h is the basic shaft of the shaft basis system, H the basic hole of the hole basis system.
+
+Q. Which of these shaft letters gives a clearance fit together with an H7 hole?
+* g
+- m
+- p
+- s
+> **Rule on the hole basis:** shafts a to g lie completely below the basic size, so they always give clearance. The letter h gives a minimum clearance of zero.
+> **Transition:** the letters js, k, m and n usually give transition fits.
+> **Interference:** from p on to zc the shafts lie higher and higher above the basic size, so press and shrink fits arise.
+> **Order:** the clearance is largest with a and becomes smaller up to g. The interference grows from p on.
+> **Examples:** H7/g6 precision sliding, H7/k6 located with a light push, H7/p6 light press, H7/s6 heavy press.
+> **Remember:** early letters loose, late letters tight.
+
+Q. What is the fundamental deviation of a tolerance zone?
+* The deviation that lies nearest to the zero line
+- The deviation that lies farthest from the zero line
+- The difference between upper and lower deviation
+- The mean value of upper and lower deviation
+> **Zero line:** it stands for the basic size, and all deviations are measured from it.
+> **Fundamental deviation:** of the two deviations of a part, the one closer to this line fixes the position of the tolerance zone. It is shown by a letter.
+> **Width of the zone:** this is the tolerance, upper minus lower deviation. It is shown by the IT grade number.
+> **Example:** for 50 g6 the deviations are −0.009 and −0.025 mm. The fundamental deviation is −0.009 mm, and the tolerance is 0.016 mm.
+> **Remember:** letter = position, number = width.
+
+Q. According to the older Indian standard on limits and fits (IS 919), as most textbooks give it, how many fundamental deviations are there for holes?
+* 25
+- 18
+- 10
+- 40
+> **Count:** textbooks give **25** fundamental deviations each for holes (A to ZC) and for shafts (a to zc).
+> **Letters:** some letters are left out, because they can be misread: I, L, O, Q and W. Double letters such as JS, ZA, ZB and ZC are added.
+> **18:** this is the number of tolerance grades in the same standard: IT01, IT0 and IT1 to IT16.
+> **Others:** 10 and 40 appear in no such count.
+> **Note:** newer editions contain some more letters and grades, so a question always refers to the standard it names.
+> **Remember:** 25 positions, 18 widths.
+
+Q. The standard tolerance unit is i = 0.45 D^(1/3) + 0.001 D, with D in mm and i in µm. What is i for D = 64 mm?
+* 1.86 µm
+- 1.80 µm
+- 3.66 µm
+- 2.44 µm
+> **Given:** D = 64 mm (geometric mean of a diameter step).
+> **Formula:** $i = 0.45 D^{1/3} + 0.001 D$
+> **Step 1:** the cube root of 64 is 4.
+> **Step 2:** 0.45 × 4 = 1.80.
+> **Step 3:** 0.001 × 64 = 0.064.
+> **Step 4:** i = 1.80 + 0.064 = **1.86 µm**.
+> **Meaning:** the cube root shows that errors of making grow only slowly with the size. The small second part covers errors of measuring, such as temperature.
+> **Typical mistakes:** taking the square root gives 0.45 × 8 + 0.064 = 3.66 µm.
+> **Remember:** the formula holds for sizes up to 500 mm and for the grades IT5 to IT16.
+= near(0.45 * 64 ** (1 / 3) + 0.001 * 64, 1.864, 0.005)
+
+Q. For a certain diameter step the tolerance unit is i = 1.3 µm. The grade IT8 has the value 25 i. What is the tolerance of grade IT8?
+* 32.5 µm
+- 20.8 µm
+- 13.0 µm
+- 52.0 µm
+> **Given:** i = 1.3 µm, IT8 = 25 i.
+> **Step 1:** 25 × 1.3 = **32.5 µm**, that is about 0.033 mm.
+> **Series of values:** IT6 = 10 i, IT7 = 16 i, IT8 = 25 i, IT9 = 40 i, IT10 = 64 i, IT11 = 100 i.
+> **Others:** 20.8 µm belongs to IT7, 13.0 µm to IT6 and 52.0 µm to IT9 for the same step.
+> **Rule:** each grade is about 1.6 times as wide as the one before. After five grades the tolerance is 10 times as large.
+> **Remember:** the numbers 10, 16, 25, 40, 64, 100 are the preferred numbers of the R5 series.
+= near(25 * 1.3, 32.5)
+
+Q. What does the designation 50 H7/g6 tell?
+* Hole H of grade 7 with shaft g of grade 6, basic size 50 mm
+- Shaft H of grade 7 with hole g of grade 6, basic size 50 mm
+- Hole with tolerance 7 µm and shaft with tolerance 6 µm
+- Hole of class 50 with 7 mm and shaft with 6 mm length
+> **50:** the basic size in mm, common to hole and shaft.
+> **Capital letter:** always the hole. H means that its lower deviation is zero.
+> **Small letter:** always the shaft. g means that the shaft lies a little below the basic size.
+> **Numbers:** these are IT grades, not micrometres. For 50 mm, IT7 is 25 µm and IT6 is 16 µm.
+> **Order:** the hole is written first, then the shaft.
+> **Result:** a clearance fit with a small gap for exact sliding, for example spindles and location spigots.
+> **Remember:** H in the first place shows the hole basis system.
+
+Q. For 50 H7/g6 the tolerance of the hole is 25 µm, that of the shaft 16 µm, and the fundamental deviation of the shaft is −9 µm. What is the maximum clearance?
+* 50 µm
+- 9 µm
+- 41 µm
+- 34 µm
+> **Given:** hole 0 / +25 µm, shaft: upper deviation −9 µm, tolerance 16 µm.
+> **Step 1:** lower deviation of the shaft = −9 − 16 = −25 µm.
+> **Step 2:** maximum clearance = largest hole − smallest shaft = +25 − (−25) = **50 µm**.
+> **Minimum clearance:** 0 − (−9) = 9 µm.
+> **Typical mistakes:** adding only the two tolerances gives 41 µm. Adding only hole tolerance and deviation gives 34 µm.
+> **Remember:** maximum clearance = minimum clearance + both tolerances = 9 + 25 + 16. In µm such sums can be done in the head.
+= 25 - (-9 - 16) == 50
+
+Q. In recommended fits such as H7/g6 or H7/p6 the hole has the coarser grade. What is the reason?
+* A fine tolerance is harder to reach in a hole than on a shaft
+- A hole always wears more slowly than the shaft that runs in it
+- A hole must be larger than the shaft in every kind of fit
+- A shaft can be measured only when its tolerance is very small
+> **Making:** a boring bar or reamer is slender and hidden in the hole. Cooling, removal of chips and measuring are all more difficult there.
+> **Shaft:** it can be ground and measured from outside easily, so one grade finer costs about the same.
+> **Balance:** with hole IT7 and shaft IT6 the cost of both parts is about equal, and the fit is still good.
+> **Others:** in an interference fit the hole is smaller than the shaft, so the size is not the reason. Shafts of every tolerance can be measured.
+> **Remember:** hole one grade coarser: H8/f7, H7/g6, H6/h5.
+
+Q. For which purpose are the grades IT01 to IT4 mainly used?
+* Gauges and measuring tools
+- Castings and forgings
+- Mating parts of machines
+- Sheared and flame-cut plates
+> **Rule:** the smaller the grade number, the smaller the tolerance and the higher the cost.
+> **IT01 to IT4:** tolerances of a few µm or less, for slip gauges, plug gauges and other measuring tools. They are reached by lapping and very fine grinding.
+> **IT5 to IT11:** for mating parts, that is for fits. Grinding gives about IT5 to IT7, turning about IT7 to IT11.
+> **IT12 to IT16:** for parts without a fit, such as castings, forgings, rolled and sheared products.
+> **Remember:** a gauge must be about ten times as accurate as the part it checks.
+
+Q. What does Taylor's principle demand of a NOT GO gauge?
+* It should check only one dimension at a time
+- It should check the full form and the full length
+- It should have exactly the basic size of the part
+- It should be longer than the GO gauge of the part
+> **Principle:** the GO gauge checks the maximum material limit and, as far as possible, the complete form over the full length. The NOT GO gauge checks the minimum material limit, one element at a time.
+> **Reason:** suppose that a hole is oval and too wide in one direction only. A full round NOT GO plug would not enter, and the bad hole would pass. A pin or flat bar type gauge finds the wide place.
+> **Example:** for a rectangular hole the GO gauge is a full block, and two separate NOT GO bars check width and height.
+> **In practice:** NOT GO plugs are still often round, but they are short.
+
+Q. A shaft is 30 mm, −0.020 / −0.041. Which size has the GO side of a snap gauge for it, without gauge tolerances?
+* 29.980 mm
+- 29.959 mm
+- 30.000 mm
+- 30.020 mm
+> **Given:** shaft limits: largest 30 − 0.020 = 29.980 mm, smallest 30 − 0.041 = 29.959 mm.
+> **Rule:** the GO side checks the maximum material limit. For a shaft this is the **largest** size.
+> **Step 1:** GO = **29.980 mm**. It must pass over every good shaft.
+> **Step 2:** NOT GO = 29.959 mm. It must not pass over a good shaft.
+> **Typical mistake:** using the rule for holes. For a hole the maximum material limit is the smallest size, so there the GO plug has the lower limit.
+> **Remember:** GO = most metal, NOT GO = least metal, for holes and for shafts.
+= near(30 - 0.020, 29.980, 0.00001)
+
+Q. Both ends of a GO and NOT GO plug gauge enter a drilled and reamed hole. What does this show?
+* The hole is larger than its upper limit
+- The hole is smaller than its lower limit
+- The hole lies between its two limits
+- The plug gauge has the wrong basic size
+> **GO end:** it has the lower limit of the hole. It enters, so the hole is not too small.
+> **NOT GO end:** it has the upper limit of the hole. It must stay outside. Here it enters, so the hole is **too large**.
+> **Result:** the part is rejected. A hole that is too large cannot be corrected by reaming, only by a bush or a larger shaft.
+> **Good hole:** GO enters, NOT GO does not. **Hole too small:** not even the GO end enters, and the hole can be reamed again.
+> **Remember:** such limit gauges tell only good or bad, they do not tell the actual size.
+
+Q. A hole is 30 mm, +0.050 / 0.000. The gauge tolerance is 10% of the work tolerance and lies inside the work tolerance (unilateral system). What are the limits of the GO plug gauge, without wear allowance?
+* 30.000 and 30.005 mm
+- 29.995 and 30.000 mm
+- 30.045 and 30.050 mm
+- 29.9975 and 30.0025 mm
+> **Given:** hole limits 30.000 and 30.050 mm, work tolerance 0.050 mm.
+> **Step 1:** gauge tolerance = 10% of 0.050 = 0.005 mm.
+> **Step 2:** the GO plug starts from the lower limit of the hole, 30.000 mm. Its tolerance goes into the work zone: **30.000 to 30.005 mm**.
+> **NOT GO plug:** it starts from the upper limit and also goes inwards: 30.045 to 30.050 mm.
+> **Why inwards:** then no hole outside its limits can be accepted. The price is that a few good holes near the limits are rejected.
+> **Bilateral system:** half of the gauge tolerance lies on each side of the limit: 29.9975 to 30.0025 mm.
+= near(30.000 + 0.1 * 0.050, 30.005, 0.00001)
+
+Q. Why is a wear allowance given only to the GO gauge and not to the NOT GO gauge?
+* The GO gauge rubs on every good part and wears
+- The GO gauge is made from a softer kind of steel
+- The NOT GO gauge is thrown away after each batch
+- The NOT GO gauge is checked at a higher temperature
+> **GO gauge:** it must pass into every good hole or over every good shaft. So its surface rubs each time and it slowly loses size.
+> **Allowance:** a GO plug is made a little larger at first, a GO ring or snap gauge a little smaller. So it can wear for some time before it goes beyond the limit.
+> **NOT GO gauge:** it normally does not enter the part, so it hardly wears.
+> **Material:** both are made from hardened wear-resistant steel, sometimes with chrome plating or carbide faces.
+> **When given:** usually only if the work tolerance is fairly large, because for small tolerances it would take up too much of the zone.
+
+Q. A centreless ground shaft with three lobes passes a snap gauge in every position but does not enter a ring gauge of the same size. Why?
+* Its diameter is the same all round although it is not circular
+- Its diameter is different in each position of the snap gauge
+- Its surface is so rough that the snap gauge can slide over it
+- Its length is too short to be held in a snap gauge
+> **Lobed form:** there are shapes with three rounded corners whose width between two parallel faces is the same in every direction, although they are not round.
+> **Snap gauge:** it measures only the distance between two opposite points, so it cannot find this error.
+> **Ring gauge:** it checks the full form at once, as Taylor's principle demands for a GO gauge. The lobes need a larger circle, so the shaft does not enter.
+> **Finding the lobes:** turn the shaft in a V-block below a dial gauge, or use a roundness tester.
+> **Remember:** two-point measuring does not prove roundness.
+
+Q. How can the NOT GO end of a double-ended plug gauge be recognised?
+* It is shorter and is often marked with a red band
+- It is longer and is often marked with a green band
+- It has a hole for air along the whole of its length
+- It has a smaller diameter than the GO end
+> **NOT GO end:** it should not enter the hole, so no long guide is needed. A short cylinder is enough, and it also saves material.
+> **GO end:** it is longer, because it must check the full form over the length of the hole and it wears at the front.
+> **Diameter:** the NOT GO end has the upper limit of the hole, so its diameter is a little **larger** than that of the GO end.
+> **Air groove:** this is sometimes cut in GO plugs for blind holes, so that the air can escape.
+> **Use:** push the gauge in gently by its own weight or light hand pressure, never with force, and clean both surfaces first.
+
+Q. Which of these geometric tolerances needs no datum (reference surface or axis)?
+* Flatness
+- Parallelism
+- Perpendicularity
+- Circular run-out
+> **Form tolerances:** straightness, flatness, circularity and cylindricity look at one surface or line alone. They compare it with its own ideal form, so no datum is needed.
+> **Orientation:** parallelism, perpendicularity and angularity tell how a surface lies to another one. So the other one is named as datum with a letter in a frame.
+> **Location:** position, concentricity and symmetry need datums, too.
+> **Run-out:** the part is turned about a datum axis while a dial gauge touches its surface.
+> **Remember:** a surface can be perfectly flat and still be far from parallel to the base.
+
+Q. In a tolerance frame on a drawing, a circle with a cross of two lines through its centre is shown. Which tolerance is meant?
+* Position
+- Circularity
+- Concentricity
+- Cylindricity
+> **Position:** the circle with crossed lines looks like a target. It limits how far the axis of a hole may be from its exact place.
+> **Circularity:** a simple circle.
+> **Concentricity:** two circles, one inside the other.
+> **Cylindricity:** a circle between two slanting parallel lines.
+> **More symbols:** flatness: a parallelogram; parallelism: two slanting lines; perpendicularity: an upright line on a base line; run-out: a slanting arrow.
+> **Frame:** the first box holds the symbol, the second the value in mm, and the next ones the letters of the datums.
+
+Q. What is the maximum material condition of a hole?
+* The hole at its smallest permitted diameter
+- The hole at its largest permitted diameter
+- The hole at the mean of its two limits
+- The hole at its exact basic size
+> **Meaning:** it is the state in which the part contains the most metal inside its limits. A small hole means that less metal has been removed.
+> **Hole:** lower limit. **Shaft:** upper limit.
+> **Example:** hole 20 mm, +0.15 / +0.05: the maximum material condition is 20.05 mm, and it is not the basic size.
+> **Why it matters:** here two parts fit together with the greatest difficulty. So it is the case that the GO gauge checks.
+> **On drawings:** the letter M in a circle behind a geometric tolerance means that the value holds for this condition and may grow when the hole is larger.
+
+Q. A hole of 10.0 to 10.2 mm has a position tolerance of 0.1 mm at maximum material condition. One hole measures 10.15 mm. What position tolerance does it get?
+* 0.25 mm
+- 0.10 mm
+- 0.15 mm
+- 0.30 mm
+> **Given:** maximum material size of the hole 10.0 mm, actual size 10.15 mm, position tolerance 0.1 mm at maximum material.
+> **Rule:** the amount by which the hole is larger than its maximum material size is added as bonus tolerance.
+> **Step 1:** bonus = 10.15 − 10.0 = 0.15 mm.
+> **Step 2:** total = 0.10 + 0.15 = **0.25 mm**.
+> **Limit:** the largest hole, 10.2 mm, would get 0.1 + 0.2 = 0.30 mm.
+> **Sense:** a larger hole still takes the bolt even if it is a little out of place. So fewer usable parts are rejected.
+> **Remember:** without the letter M in a circle the tolerance stays at 0.10 mm.
+= near(0.1 + (10.15 - 10.0), 0.25)
+
+Q. A plate is 60 ± 0.05 mm long. A step of 25 ± 0.03 mm is cut from one end. What is the length of the remaining part?
+* 35 ± 0.08 mm
+- 35 ± 0.02 mm
+- 35 ± 0.05 mm
+- 35 ± 0.04 mm
+> **Given:** total length A = 60 ± 0.05 mm, step B = 25 ± 0.03 mm, remaining length C = A − B.
+> **Step 1:** nominal length 60 − 25 = 35 mm.
+> **Step 2:** longest C = 60.05 − 24.97 = 35.08 mm.
+> **Step 3:** shortest C = 59.95 − 25.03 = 34.92 mm.
+> **Result:** C = **35 ± 0.08 mm**.
+> **Typical mistake:** subtracting the tolerances, because the lengths are subtracted, gives ± 0.02 mm.
+> **Remember:** tolerances always add up, in sums and in differences. So the one length that is not written on the drawing collects all the errors.
+= near(60.05 - 24.97, 35.08, 0.0001) and near(59.95 - 25.03, 34.92, 0.0001)
+
+Q. Four spacers of 20 ± 0.02 mm are put side by side. What is the worst-case tolerance of the total length?
+* ± 0.08 mm
+- ± 0.02 mm
+- ± 0.04 mm
+- ± 0.16 mm
+> **Given:** 4 parts, each 20 mm with ± 0.02 mm.
+> **Rule (worst case):** all parts may be at their upper limit or all at their lower limit, so the tolerances are added.
+> **Step 1:** 4 × 20 = 80 mm.
+> **Step 2:** 4 × 0.02 = 0.08 mm, so the length is 80 mm **± 0.08 mm**.
+> **Statistical view:** it is very unlikely that all four are at the same limit. The root of the sum of the squares gives √4 × 0.02 = ± 0.04 mm.
+> **Use:** the worst case is taken for few parts and for safety, the statistical value for large numbers.
+> **Remember:** a chain of dimensions builds up errors, so dimensions are better taken from one common base surface.
+= near(4 * 0.02, 0.08)
+
+Q. Nine plates with a tolerance of ± 0.05 mm each form a stack. Which tolerance of the height follows from the statistical (root sum square) method?
+* ± 0.15 mm
+- ± 0.45 mm
+- ± 0.05 mm
+- ± 0.02 mm
+> **Given:** n = 9 parts, t = 0.05 mm each.
+> **Formula:** $T = \sqrt{t_1^{2} + t_2^{2} + \dots} = t\sqrt{n}$
+> **Step 1:** √9 = 3.
+> **Step 2:** T = 0.05 × 3 = **± 0.15 mm**.
+> **Worst case for comparison:** 9 × 0.05 = ± 0.45 mm, three times as much.
+> **Condition:** the sizes of the parts must be independent and follow a normal distribution about the middle of the tolerance. Then only about 3 stacks in 1,000 lie outside.
+> **Gain:** for a given tolerance of the whole stack, each part may have a wider and cheaper tolerance.
+= near(0.05 * sqrt(9), 0.15)
+
+Q. Which fit suits a shaft that turns in an oil-lubricated plain bearing?
+* H8/f7
+- H7/k6
+- H7/p6
+- H7/s6
+> **Need:** the shaft must turn freely, and there must be room for an oil film. So a clearance fit with a medium gap is wanted.
+> **H8/f7:** a normal running fit. For 50 mm the shaft lies 25 to 50 µm below the basic size, and the clearance is between 25 and 89 µm.
+> **H7/k6:** a transition fit, for keyed gears and couplings that are pushed on.
+> **H7/p6:** a light press fit, for example for bushes in a housing.
+> **H7/s6:** a heavy press or shrink fit, for rings and collars that carry load without a key.
+> **Remember:** f for free running, g for guided sliding, h for sliding by hand.
+
+Q. A steel ring of 100 mm bore has an interference of 0.05 mm with its shaft. For easy assembly a clearance of 0.05 mm is wanted. By how much must the ring be heated? Take α = 12 × 10⁻⁶ per K.
+* 83 K
+- 42 K
+- 167 K
+- 8.3 K
+> **Given:** d = 100 mm, interference 0.05 mm, wanted clearance 0.05 mm, α = 12 × 10⁻⁶ per K.
+> **Formula:** $\Delta T = \frac{\Delta d}{\alpha d}$
+> **Step 1:** needed growth Δd = 0.05 + 0.05 = 0.10 mm.
+> **Step 2:** α × d = 12 × 10⁻⁶ × 100 = 0.0012 mm per K.
+> **Step 3:** ΔT = 0.10 ÷ 0.0012 = **83 K**.
+> **Typical mistake:** taking only the interference gives 42 K. Then the ring would have no free space and could stick halfway.
+> **Remember:** a hole grows when it is heated, just as a solid disc of the same size. Cooling the shaft has the same effect.
+= near((0.05 + 0.05) / (12e-6 * 100), 83.3)

@@ -1,0 +1,417 @@
+## Industrial robots and automated handling
+
+Q. Where does the word "robot" come from?
+* From a Czech play by Karel Čapek, where it means forced worker
+- From an American film by Walt Disney, where it means metal man
+- From a Greek legend told by Homer, where it means moving statue
+- From a German patent by Carl Benz, where it means turning arm
+> **Origin:** in 1920 the Czech writer Karel Čapek wrote the play "R.U.R." (Rossum's Universal Robots). The Czech word "robota" means forced labour or heavy duty work.
+> **In the play:** the robots are artificial workers, who in the end rise against the people.
+> **Robotics:** this word was first used by the writer Isaac Asimov in his stories about robots.
+> **Industry:** the first patents and machines followed much later, in the 1950s and 1960s, by George Devol and Joseph Engelberger in the USA.
+
+Q. What was the name of the first industrial robot, which worked in a General Motors plant in the early 1960s?
+* Unimate
+- PUMA
+- SCARA
+- Shakey
+> **Unimate:** it was developed from a patent of George Devol by the company Unimation of Joseph Engelberger, who is often called the father of robotics. Its job was to take hot die castings out of a machine.
+> **PUMA:** Programmable Universal Machine for Assembly, an electric arm of the same company from the late 1970s.
+> **SCARA:** a kind of assembly robot developed in Japan around 1980.
+> **Shakey:** a mobile research robot of the Stanford Research Institute, not an industrial arm.
+> **Why a robot there:** the work was hot, heavy and always the same.
+
+Q. Which word in the usual definition of an industrial robot separates it from a simple mechanical hand in an automatic machine?
+* Reprogrammable
+- Electrically driven
+- Fully unmanned
+- Floor mounted
+> **Definition (Robot Institute of America):** a robot is a reprogrammable, multifunctional manipulator designed to move material, parts, tools or special devices through variable programmed motions for the performance of a variety of tasks.
+> **Key word:** reprogrammable means that a new task needs only a new program. A simple hand with cams can do just one fixed movement.
+> **Multifunctional:** with another gripper or tool the same arm can weld, paint or load machines.
+> **Others:** the kind of drive, the place on the floor and the number of workers do not decide whether a machine is a robot.
+
+Q. What does Asimov's first law of robotics demand?
+* A robot may not injure a human being or let one come to harm
+- A robot must obey all orders, even if somebody would be hurt
+- A robot must protect itself before it protects anybody else
+- A robot may not take away the work of any human being at all
+> **First law:** no harm to a human being, neither by action nor by doing nothing.
+> **Second law:** a robot must obey the orders of human beings, except where such orders would conflict with the first law.
+> **Third law:** a robot must protect its own existence, as long as this does not conflict with the first or the second law.
+> **Order of importance:** safety of people, then obedience, then protection of the robot itself.
+> **In the factory:** real safety comes from fences, light curtains, emergency stops and speed limits.
+
+Q. In which type of robot joint is the axis of rotation parallel to the axes of both links?
+* Twisting joint
+- Linear joint
+- Rotational joint
+- Revolving joint
+> **Twisting joint (T):** the output link turns about its own long axis, like a screwdriver. Both links and the axis of rotation point in the same direction.
+> **Rotational joint (R):** the axis is perpendicular to both links, like the human elbow.
+> **Revolving joint (V):** the input link is parallel to the axis, the output link stands at right angles to it, like an arm that swings around a post.
+> **Linear joint (L):** the links slide and do not turn (prismatic joint).
+> **Use of the letters:** they describe a robot body, for example TRL for the polar type.
+
+Q. Which three movements does a wrist with three degrees of freedom give to the gripper of a robot?
+* Roll, pitch and yaw
+- Lift, reach and sweep
+- Push, pull and press
+- Feed, speed and depth
+> **Roll:** turning about the axis of the arm.
+> **Pitch:** nodding up and down.
+> **Yaw:** turning to the left and right.
+> **Division of work:** the three joints of body and arm bring the wrist to the right position. The three joints of the wrist give the gripper the right orientation.
+> **Total:** 3 + 3 = 6 degrees of freedom, enough for every position and every orientation in space.
+> **Lift, reach and sweep:** these are movements of the arm and body, not of the wrist.
+
+Q. Which joints make up the body and arm of a polar (spherical) robot?
+* Two rotary joints and one sliding joint
+- One rotary joint and two sliding joints
+- Three sliding joints at right angles
+- Three rotary joints and no sliding joint
+> **Polar robot:** the base turns, the arm tilts up and down, and the arm slides in and out. Two angles and one radius are exactly the polar coordinates in space. The old Unimate had this form.
+> **One rotary and two sliding joints:** cylindrical robot.
+> **Three sliding joints:** Cartesian robot.
+> **Three rotary joints:** jointed-arm (articulated) robot.
+> **Work volume:** part of a hollow sphere, because the radius changes only between a smallest and a largest value.
+
+Q. What is the strong point of a jointed-arm (articulated) robot compared with a Cartesian robot?
+* Large work volume for a small floor area, and it reaches around obstacles
+- Equal resolution at every place, and the simplest possible calculation
+- Highest stiffness, and no change of the accuracy with the reach of the arm
+- Lowest number of moving joints, and no need for a program in the control
+> **Jointed arm:** it resembles the human arm with shoulder and elbow. It can fold itself together, reach over a machine and into openings. So it is used for welding, painting and loading of machines.
+> **Price:** the joint angles must be calculated with trigonometry, and a small error of an angle gives a larger error at full reach.
+> **Cartesian robot:** simple straight axes, the same resolution everywhere, high stiffness. But it needs a frame that is larger than its work volume.
+> **Program:** every industrial robot needs one.
+
+Q. A SCARA robot is often used to push pins into holes from above. Which property makes this easy?
+* It is stiff vertically and slightly yielding horizontally
+- It is stiff horizontally and very soft in the vertical line
+- It is equally soft in every direction like a rubber arm
+- It can tilt its tool to every angle like a human wrist
+> **Name:** SCARA = Selective Compliance Assembly Robot Arm. "Selective compliance" means that it gives way only in chosen directions.
+> **Construction:** two rotary joints with parallel vertical axes move the arm in the horizontal plane, and a vertical axis moves the tool up and down.
+> **Why it helps:** the pin can move a little sideways and find the hole, while the vertical stiffness gives enough force to push.
+> **Limit:** it normally has four axes, so the tool stays vertical and cannot be tilted.
+> **Use:** electronics assembly, screwing, packing.
+
+Q. What is the shape of the work volume of a Cartesian robot?
+* A rectangular box
+- A hollow cylinder
+- Part of a sphere
+- A complete cone
+> **Why:** each of the three axes moves in a straight line between two end stops. All the points that can be reached form a box with the sides X, Y and Z.
+> **Cylindrical robot:** hollow cylinder, because the arm cannot reach the space near the column.
+> **Polar robot:** part of a hollow sphere.
+> **Jointed arm:** a complicated, roughly ball-shaped space with several curved borders.
+> **Large form:** a gantry robot is a Cartesian robot on a bridge. It can carry heavy loads over a large area.
+
+Q. A cylindrical robot can turn through 360°. Its reach can be changed from 0.5 m to 1.0 m and its height by 0.8 m. How large is its work volume?
+* 1.88 m³
+- 2.51 m³
+- 0.63 m³
+- 0.94 m³
+> **Shape:** a hollow cylinder with outer radius R = 1.0 m, inner radius r = 0.5 m and height h = 0.8 m.
+> **Formula:** $V = \pi (R^2 - r^2) h$
+> **Step 1:** R² − r² = 1.00 − 0.25 = 0.75 m².
+> **Step 2:** π × 0.75 = 2.356 m².
+> **Step 3:** V = 2.356 × 0.8 = **1.88 m³**.
+> **Typical mistakes:** 2.51 m³ forgets the inner space that cannot be reached. 0.63 m³ takes (R − r)² and not R² − r².
+= near(pi * (1.0 ** 2 - 0.5 ** 2) * 0.8, 1.885)
+
+Q. Robots are often programmed by moving them to the points and storing these points. Why is good repeatability more important than good accuracy in this case?
+* The robot only has to come back to points where it has already been
+- The robot has to reach points that were calculated on a computer
+- The robot has to work without any load and at a very low speed
+- The robot has to change its own program after each of its cycles
+> **Taught points:** the operator brings the tool exactly to the right place and stores the joint positions. In the work the robot must return there again and again, which is repeatability.
+> **Accuracy:** how well the robot reaches a point that is given only by numbers and was never visited before.
+> **When accuracy counts:** with off-line programming, where the points come from a CAD model.
+> **Typical:** the repeatability of industrial robots is usually clearly better than their accuracy, often a few hundredths of a millimetre.
+
+Q. The shoulder joint of a robot can be set in steps of 0.05°. How large is one step at the tool, 1.2 m away from the joint?
+* 1.05 mm
+- 0.06 mm
+- 60 mm
+- 2.10 mm
+> **Formula:** arc length = radius × angle in radians.
+> **Step 1:** 0.05° × π ÷ 180 = 0.000873 rad.
+> **Step 2:** 1,200 mm × 0.000873 = **1.05 mm**.
+> **Typical mistake:** 0.06 comes from multiplying 1.2 by 0.05 without the change into radians.
+> **Lesson:** with rotary joints the resolution at the tool becomes worse when the arm is stretched out. A sliding joint has the same step everywhere.
+> **Practice:** gears and fine encoders make the steps of real robots much smaller.
+= near(1200 * rad(0.05), 1.047)
+
+Q. A light and cheap robot only has to move small plastic parts between two fixed stops, very quickly. Which drive is the usual choice?
+* Pneumatic drive
+- Hydraulic drive
+- Steam drive
+- Hand drive
+> **Pneumatic drive:** compressed air is available in almost every workshop. Cylinders are cheap, quick and clean, and the end positions are set by mechanical stops.
+> **Weak point:** air can be compressed, so stopping exactly at any middle position is difficult. That does not matter with two fixed stops.
+> **Hydraulic drive:** for large forces and heavy loads. It needs a pump unit, and leaks make dirt.
+> **Electric drive:** the most common one today, with exact control of position and speed, clean and quiet.
+> **Name of such simple robots:** pick-and-place or limited sequence robots.
+
+Q. Large glass panes shall be lifted by a robot without damage. Which gripper suits best?
+* Vacuum cups of soft rubber
+- Electromagnetic gripper
+- Two-finger jaw gripper
+- Hook type gripper
+> **Why:** the soft cups lie on the smooth flat face. When the air is sucked out, the outside pressure presses the pane against the cups, spread over a large area.
+> **Conditions:** the surface must be smooth, clean and airtight.
+> **Magnet:** holds only ferromagnetic parts such as steel sheets, and glass is not magnetic.
+> **Fingers:** high pressure at the edges could break the pane, and a large pane is too wide for them.
+> **Hooks:** need eyes or edges on the load and are used for boxes or castings.
+
+Q. A vacuum cup has an effective diameter of 80 mm. The pressure inside is 60 kPa lower than outside. What force can it carry in theory?
+* 302 N
+- 1,206 N
+- 480 N
+- 96 N
+> **Formula:** $F = \Delta p \times \frac{\pi}{4} d^2$
+> **Step 1:** area = π/4 × 0.08² = 0.005027 m².
+> **Step 2:** F = 60,000 × 0.005027 = **302 N**.
+> **Typical mistake:** 1,206 N uses the diameter as the radius (π × 0.08²).
+> **Practice:** because of leaks and acceleration a safety factor of 2 or more is used, so that one cup may carry only about 150 N, or 15 kg.
+> **Remember:** the force grows with the square of the cup diameter.
+= near(60000 * pi / 4 * 0.08 ** 2, 301.6)
+
+Q. A two-finger gripper holds a block of 100 N weight by friction. The friction coefficient is 0.25. What gripping force must each finger apply at least (no acceleration, no safety factor)?
+* 200 N
+- 400 N
+- 50 N
+- 100 N
+> **Rule:** the friction at both contact faces together must carry the weight: μ × n × F = W, with n = 2 faces.
+> **Step 1:** F = W ÷ (μ × n) = 100 ÷ (0.25 × 2).
+> **Step 2:** F = 100 ÷ 0.5 = **200 N**.
+> **Typical mistakes:** 400 N forgets that there are two faces with friction. 50 N divides the weight by two and forgets the friction coefficient.
+> **Practice:** when the robot speeds the block up, the load is larger, so the force is multiplied by a g factor and a safety factor.
+= near(100 / (0.25 * 2), 200)
+
+Q. Which is a typical drawback of a magnetic gripper when it takes steel sheets from a stack?
+* It can lift two or more sheets at the same time
+- It cannot hold any sheet that has a hole in it
+- It needs a completely smooth and airtight sheet
+- It damages the sheets by its very high heat
+> **Why:** the magnetic field goes through the first thin sheet and also pulls the next one. Remedies are weaker fields, sheet separators, or a check of the thickness.
+> **Other drawbacks:** it works only with ferromagnetic material, and some magnetism may remain in the part.
+> **Strong points:** very quick gripping, only one face of the part is needed, and parts with holes can be lifted, which is difficult with vacuum cups.
+> **Airtight surface:** this is the condition for vacuum cups, not for magnets.
+
+Q. The rated load of a robot at the wrist is 12 kg. The gripper weighs 4.5 kg. What is the heaviest part that it may lift?
+* 7.5 kg
+- 12 kg
+- 16.5 kg
+- 3 kg
+> **Rule:** the rated load (payload) at the wrist contains everything that hangs there: gripper, tool, cables and workpiece.
+> **Step 1:** 12 − 4.5 = **7.5 kg** remain for the part.
+> **Typical mistakes:** taking the full 12 kg for the part overloads the robot. 16.5 kg adds the gripper, which makes it even worse.
+> **If a double gripper is used:** the weight of both parts must be counted during the exchange.
+> **Lesson:** a light gripper of aluminium leaves more load for the work.
+= 12 - 4.5 == 7.5
+
+Q. Which sensor tells a robot that a metal part is near, before it touches the part?
+* Inductive proximity sensor
+- Tactile microswitch
+- Strain gauge in the finger
+- Thermocouple in the wrist
+> **Inductive proximity sensor:** a coil makes a high-frequency magnetic field. A metal part that comes near takes energy from this field, and the sensor switches without contact.
+> **Microswitch:** it is a touch (tactile) sensor, and it reacts only when it is pressed.
+> **Strain gauge:** measures the force after the finger has gripped the part.
+> **Thermocouple:** measures temperature.
+> **Other contactless sensors:** light barriers and ultrasonic sensors also find parts of wood, plastic or glass. Cameras even recognise shape and position.
+
+Q. When a robot pushes a peg into a tight hole, a device between wrist and gripper lets the peg shift and tilt slightly by itself. What is this passive device called?
+* Remote centre compliance (RCC)
+- Teach pendant control (TPC)
+- Automatic tool changer (ATC)
+- Optical shaft encoder (OSE)
+> **Problem:** the robot never stands exactly above the hole. A stiff arm would jam the peg at the edge.
+> **RCC device:** elastic elements are arranged so that the centre of yielding lies near the tip of the peg. The contact forces push the peg sideways and turn it until it slides in.
+> **Passive:** it needs no sensor, no current and no program.
+> **Active solution:** a force and torque sensor in the wrist measures the forces, and the control corrects the path.
+> **Teach pendant:** is the hand-held box for programming. An encoder measures the angle of a joint.
+
+Q. A robot has to paint chairs with smooth flowing movements as made by an experienced painter. Which way of programming was developed for this?
+* Manual lead-through with continuous recording
+- Powered lead-through point by point with a pendant
+- Writing of a program with G and M codes by hand
+- Setting of mechanical stops and limit switches
+> **Manual lead-through (walk-through):** the painter takes the arm, or a light copy of it, and carries out the work once. The control records the path many times per second and repeats it.
+> **Result:** a continuous path with all the experience of the painter.
+> **Powered lead-through:** the robot is moved with the buttons of the teach pendant, and only single points are stored. This suits spot welding and loading of machines.
+> **Mechanical stops:** these belong to simple limited sequence robots.
+> **G and M codes:** they are used for CNC machine tools.
+
+Q. What is the main advantage of off-line programming of robots?
+* The robot goes on producing while the new program is written
+- The robot needs no check of the program at the real work place
+- The robot becomes more accurate than it is with taught points
+- The robot does not need a model of its work place any more
+> **How it works:** the program is written and tested on a computer with a model of the robot, the tools and the workpiece. Then it is loaded into the control.
+> **Teaching at the robot:** the production stands still during this time, which is expensive.
+> **Still necessary:** small corrections at the real place, because the model and reality never agree exactly.
+> **Accuracy:** it becomes more important here, because the robot must go to calculated points which it has never visited.
+> **More benefits:** collisions and cycle times are seen beforehand on the screen.
+
+Q. In the robot language VAL there are the commands MOVE P1 and MOVES P1. What is the difference?
+* MOVES goes in a straight line, MOVE goes by joint interpolation
+- MOVES goes at slow speed only, MOVE goes at the highest speed
+- MOVES opens the gripper at the end, MOVE closes the gripper
+- MOVES uses several robots at a time, MOVE uses a single robot
+> **MOVE P1:** all joints start and stop together. It is simple and quick, but the path of the tool is usually a curve.
+> **MOVES P1:** the S stands for straight. The control calculates the joint angles so that the tool runs along a straight line.
+> **When a straight line is needed:** for pulling a part out of a fixture, for putting it in, and for welding a straight seam.
+> **Gripper:** it is moved by the commands OPEN and CLOSE.
+> **APPRO and DEPART:** these commands bring the tool to a certain distance before the point and away from it.
+
+Q. Which work needs a robot with continuous path control and not only point-to-point control?
+* Arc welding along a curved seam
+- Spot welding of a car body
+- Loading blanks into a press
+- Putting boxes on a pallet
+> **Arc welding:** the torch must follow the seam at constant speed and distance. So not only the end points but the whole path counts.
+> **Also continuous path:** painting, gluing, grinding and flame cutting.
+> **Spot welding:** the gun goes from point to point and welds only while it stands still. The way between two points does not matter.
+> **Loading and putting on a pallet:** the exact places for taking and putting down are important, not the path between them.
+> **Compare:** the same difference exists in CNC machines between drilling and contour milling.
+
+Q. Which work is least suited to an industrial robot?
+* Repair of a different old machine every day
+- Spot welding of the same car door all day
+- Taking hot parts out of a die casting machine
+- Spray painting in a cabin with harmful fumes
+> **Why:** repair needs judgement, improvisation and a new sequence of movements each time. Programming would take longer than the work itself.
+> **Good work for robots:** dull (always the same), dirty and dangerous (hot, heavy, poisonous) work, in several shifts.
+> **Conditions:** the parts come in a known position, the cycle is repeated often enough, and the weight is within the rated load.
+> **Others:** welding, unloading of hot parts and painting are classic uses, because they are monotonous or harmful to people.
+
+Q. The arm of a flat two-link robot has the links 400 mm and 300 mm. The first joint stands at 30° to the X axis, the second link is turned 60° further in the same direction. Where is the tool tip?
+* x = 346 mm, y = 500 mm
+- x = 496 mm, y = 460 mm
+- x = 200 mm, y = 646 mm
+- x = 606 mm, y = 350 mm
+> **Rule:** the angle of the second link to the X axis is the sum of both joint angles: 30° + 60° = 90°.
+> **Step 1:** x = 400 cos 30° + 300 cos 90° = 346.4 + 0 = **346 mm**.
+> **Step 2:** y = 400 sin 30° + 300 sin 90° = 200 + 300 = **500 mm**.
+> **Typical mistake:** (496, 460) uses 60° for the second link as if it were measured from the X axis.
+> **Name:** this calculation from joint angles to the tool position is called forward (direct) kinematics.
+= near(400 * cos(rad(30)) + 300 * cos(rad(90)), 346.4) and near(400 * sin(rad(30)) + 300 * sin(rad(90)), 500)
+
+Q. What is meant by inverse kinematics of a robot arm?
+* Finding the joint angles for a wanted position of the tool
+- Finding the position of the tool from given joint angles
+- Finding the motor power from the weight of the links
+- Finding the program from the speed of the conveyor
+> **Forward kinematics:** joint angles are given, the position and orientation of the tool are calculated. The result is always unique.
+> **Inverse kinematics:** the wanted position is given, the joint angles are calculated. The control must do this for every point of a path.
+> **Why harder:** there can be several solutions, for example "elbow up" and "elbow down" for the same point, or no solution if the point lies outside the work volume.
+> **Forces and power:** they belong to dynamics and not to kinematics.
+
+Q. A flat two-link arm has the links 500 mm and 350 mm. Both joints can turn freely. Between which distances from the base can the tip reach?
+* 150 mm to 850 mm
+- 0 mm to 850 mm
+- 350 mm to 500 mm
+- 175 mm to 425 mm
+> **Largest reach:** the arm is stretched: 500 + 350 = **850 mm**.
+> **Smallest reach:** the second link is folded back completely: 500 − 350 = **150 mm**.
+> **Work area:** a ring between the two circles. The middle with 150 mm radius cannot be reached.
+> **Special case:** only if both links are equally long does the smallest reach become zero.
+> **Practice:** joints have limits of their angles, so a real arm cannot use the whole ring.
+= (500 - 350, 500 + 350) == (150, 850)
+
+Q. A robot costs ₹1,800,000 with its equipment. It saves ₹900,000 of wages a year, and its running and upkeep cost ₹180,000 a year. What is the payback period?
+* 2.5 years
+- 2.0 years
+- 1.7 years
+- 10 years
+> **Formula:** payback period = investment ÷ net saving per year.
+> **Step 1:** net saving = 900,000 − 180,000 = ₹720,000 per year.
+> **Step 2:** 1,800,000 ÷ 720,000 = **2.5 years**.
+> **Typical mistakes:** 2.0 years forgets the running cost. 1.7 years adds the running cost to the saving.
+> **In two shifts:** the saving of wages is almost doubled, so the payback period becomes much shorter.
+> **Limit of the method:** interest and the years after the payback are not considered.
+= near(1800000 / (900000 - 180000), 2.5)
+
+Q. How does a wire-guided AGV find its way through the workshop?
+* Coils on the vehicle follow the magnetic field of a wire in the floor
+- A driver in the cabin follows a coloured line painted on the floor
+- Steel wheels on the vehicle run on two rails laid on top of the floor
+- A chain below the floor pulls the vehicle from one station to the next
+> **Principle:** an alternating current of a certain frequency flows through a wire in a narrow slot in the floor. Two coils, left and right of the wire, compare the strength of the field. If one signal is stronger, the vehicle steers back to the middle.
+> **AGV:** automated guided vehicle, battery-driven and without a driver.
+> **Other ways of guiding:** painted or taped lines read by an optical sensor, and laser scanners or maps without any line.
+> **Strong point:** the floor stays free for people and fork lifts. Rail-guided carts and floor chains (towline conveyors) are other systems.
+
+Q. An AGV system must make 40 deliveries per hour. One complete trip takes 4.5 minutes, and each vehicle can use 90% of the hour because of traffic and charging. How many vehicles are needed?
+* 4
+- 3
+- 5
+- 9
+> **Step 1:** useful time of one vehicle = 60 × 0.9 = 54 min per hour.
+> **Step 2:** trips of one vehicle = 54 ÷ 4.5 = 12 per hour.
+> **Step 3:** 40 ÷ 12 = 3.33, so **4 vehicles** (rounded up).
+> **Typical mistake:** 3 is the result without the 90% (60 ÷ 4.5 = 13.3 trips and 40 ÷ 13.3 = 3.0) and would leave no reserve at all.
+> **What belongs to one trip:** loading, drive with the load, unloading and the empty drive to the next load. A good plan keeps the empty part short.
+= 3 < 40 / (60 * 0.9 / 4.5) <= 4
+
+Q. An automated storage and retrieval system has 4 aisles. Each aisle has racks on both sides with 50 places along the length and 10 levels. How many unit loads can be stored?
+* 4,000
+- 2,000
+- 1,000
+- 8,000
+> **Formula:** capacity = 2 × aisles × places along the length × levels. The 2 stands for the racks on both sides of the aisle.
+> **Step 1:** one rack has 50 × 10 = 500 places.
+> **Step 2:** one aisle serves 2 × 500 = 1,000 places.
+> **Step 3:** 4 aisles: 4 × 1,000 = **4,000 unit loads**.
+> **Typical mistake:** 2,000 counts only one side of each aisle.
+> **Strong points of an AS/RS:** high racks on a small floor area, exact stock figures, and no search for material.
+= 2 * 4 * 50 * 10 == 4000
+
+Q. In an AS/RS, why is a dual command cycle better than two single command cycles?
+* On one trip a load is stored and another one is fetched
+- On one trip two aisles are served at the same moment
+- On one trip the loads are counted twice for safety
+- On one trip two cranes lift one very heavy load
+> **Single command:** the crane stores a load and comes back empty, or it goes out empty and brings a load.
+> **Dual command:** it takes a load to its place, drives directly to another place, and brings a load from there back to the front. One empty journey is saved.
+> **Result:** more movements per hour with the same crane.
+> **Parts of an AS/RS:** storage racks, storage and retrieval machine (stacker crane), pickup and deposit station, and the computer control.
+> **Example of a use:** pallets in large stores and unfinished parts near the production.
+
+Q. A conveyor runs at 12 m/min, and the parts lie 1.5 m apart on it. How many parts arrive in one hour?
+* 480
+- 1,080
+- 8
+- 300
+> **Formula:** flow rate = speed ÷ distance between the parts.
+> **Step 1:** 12 ÷ 1.5 = 8 parts per minute.
+> **Step 2:** 8 × 60 = **480 parts per hour**.
+> **Typical mistakes:** 8 is the value per minute. 1,080 multiplies speed and distance (12 × 1.5 × 60).
+> **To raise the flow:** run the conveyor faster or put the parts closer together.
+> **When conveyors are used:** for large, steady flows between fixed points. For changing routes AGVs are more suitable.
+= near(12 / 1.5 * 60, 480)
+
+Q. What is an advantage of RFID tags over printed bar codes?
+* They can be read through dirt and packing without a direct view
+- They are cheaper than a label that is printed on plain paper
+- They need no reader, because people can read them with the eye
+- They can be read only when they lie exactly in front of a laser
+> **RFID:** radio frequency identification. A tag contains a chip and an antenna, and the reader asks it by radio waves.
+> **Strong points:** no line of sight, many tags at once, and on many tags new data can be written again and again.
+> **Weak points:** more expensive than a printed label, and metal or liquids near the tag can disturb the radio waves.
+> **Bar code:** very cheap and exact, but the scanner must see it. Dirt or damage makes it unreadable, and its content cannot be changed.
+> **Use:** pallets, tool holders and bodies of cars on the line carry RFID tags.
+
+Q. From where does a passive RFID tag take the energy for its answer?
+* From the radio field of the reader
+- From a battery inside of the tag
+- From the light of a laser scanner
+- From the heat of the product itself
+> **Passive tag:** it has no battery. The antenna of the tag takes energy from the field of the reader, and the chip uses it to send back its number.
+> **Consequences:** it is small and cheap and works for many years, but the reading distance is short, from some centimetres to some metres.
+> **Active tag:** it has its own battery, can be read from far away, but it is larger, dearer and needs a new battery some day.
+> **Bar code:** here the scanner sends light, and the dark bars reflect less of it than the white spaces.
