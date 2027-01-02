@@ -54,7 +54,7 @@ self.SITE = {
     'assets/js/english-talk.js': 'd4140f9726bf',
     'assets/js/english-free.js': '52486961eb27',
     'assets/js/english-partner.js': '00c673950b03',
-    'assets/js/english-phone.js': '95209faa9954',
+    'assets/js/english-phone.js': 'f839913bc37d',
     'assets/js/english-tools.js': 'c238fee214bf',
     'assets/js/english-tense.js': 'cde24dab14ae',
     'assets/js/english-check.js': '389f1030fc10',

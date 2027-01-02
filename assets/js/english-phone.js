@@ -21,7 +21,8 @@ export async function dial({ title, more = '', leave }) {
   main.innerHTML = `<section class="en-call" aria-label="${T.call}"><header><div class="en-face" aria-hidden="true">${ic('phone')}<i></i><i></i></div><h1>${title}</h1><p id="time" role="timer">${T.ringing}</p></header><div class="en-cap" id="them" aria-live="polite"></div><div class="en-you" id="you" aria-live="polite"></div>
 <div class="en-pad"><form class="en-type" id="type" hidden><input placeholder="${T.type}" aria-label="${T.type}" autocomplete="off" autocapitalize="sentences" spellcheck="false" maxlength="300"><button class="icon-btn" aria-label="${T.send}">${ic('send')}</button></form><p class="en-mt" id="mt" role="status"></p>${speakBox('en')}${more}
 <footer><button type="button" class="en-side" id="pen" aria-expanded="false" aria-controls="type">${ic('pen')}<span>${T.typeIt}</span></button><button type="button" class="en-mic" id="mic">${ic('mic')}<span class="sr">${T.mic}</span></button><button type="button" class="en-side hang" id="hang">${ic('hang')}<span>${T.hang}</span></button></footer></div></section>`;
-  const mic = $('#mic'), box = $('#type'), you = h => { $('#you').innerHTML = h; }, set = (k, t = '') => { $('.en-call').dataset.now = k; mic.classList.toggle('on', k === 'you'); $('#mt').textContent = t; };
+  // A last message of the microphone or of the voice can come after the learner has hung up: then the screen of the call is gone
+  const call = $('.en-call'), mic = $('#mic'), box = $('#type'), you = h => { if (call.isConnected) $('#you').innerHTML = h; }, set = (k, t = '') => { if (!call.isConnected) return; call.dataset.now = k; mic.classList.toggle('on', k === 'you'); $('#mt').textContent = t; };
   keyboard($('.en-pad')); const clock = setInterval(() => { if (!on || !mic.isConnected) return clearInterval(clock); const t = Math.floor((Date.now() - since) / 1000); if (t > 1) $('#time').textContent = `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; }, 500);
   const over = fn => { if (!on) return; on = false; clearInterval(clock); hush(); stop(); document.body.classList.remove('calling'); fn(); };
   const pen = open => { box.hidden = !open; $('#pen').setAttribute('aria-expanded', open); };
@@ -53,7 +54,7 @@ export async function dial({ title, more = '', leave }) {
   if (on) { if (trouble === 'ok') trouble = ''; else { shut = true; pen(true); } }
   return {
     get on() { return on; }, get early() { return !!early; }, you, over, put, speak, hear,
-    caption: h => { $('#them').innerHTML = h; },
+    caption: h => { if (call.isConnected) $('#them').innerHTML = h; },
     // Why the microphone did not open at the start of the call, told once
     trouble: () => { const h = trouble ? help(trouble) : ''; trouble = ''; return h; }
   };
