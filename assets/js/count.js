@@ -42,5 +42,5 @@ export function startCount(c) {
   document.addEventListener('click', e => { const a = e.target.closest?.('a[download]'), m = a && cat.materials.find(x => x.file === a.getAttribute('href')); if (m) count(`save/${m.id}`, m.title); });
 }
 // Scores go out as a percentage rounded to the nearest 5, only when a test is finished
-export const countScore = (run, r) => count(`${run.kind === 'test' ? 'done' : 'quiz'}/${run.kind === 'test' ? run.id : run.kind}/${band(r.score, r.max)}`, run.kind === 'test' ? run.title : { daily: 'Daily quiz', wrong: 'Retry wrong answers', revise: 'Revision', saved: 'Saved questions', mix: 'Mixed quiz' }[run.kind] || run.kind);
+export const countScore = (run, r) => count(`${run.kind === 'test' ? 'done' : 'quiz'}/${run.kind === 'test' ? run.id : run.kind}/${band(r.score, r.max)}`, run.kind === 'test' ? run.title : { daily: 'Daily quiz', wrong: 'Retry wrong answers', revise: 'Revision', saved: 'Saved questions', skip: 'Skipped questions', mix: 'Mixed quiz' }[run.kind] || run.kind);
 export const band = (score, max) => max > 0 ? Math.min(100, Math.max(0, Math.round(score / max * 20) * 5)) : 0;

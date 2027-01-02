@@ -2,6 +2,7 @@
 // A visitor chooses it on the start page of a test and can change the screen at any time.
 // test.js finds the questions, runs the clock and works out the score for both screens; this file only draws.
 import { $, $$, esc, rich, icon, plural, num, negLabel, dialog, toast, mins } from './core.js';
+import { sections } from './result.js';
 
 const L = 'ABCDEF', root = document.documentElement;
 const STATES = [['a', 'Answered'], ['n', 'Not Answered'], ['x', 'Not Visited'], ['m', 'Marked for Review'], ['am', 'Answered & Marked for Review (will also be evaluated)']];
@@ -17,13 +18,6 @@ if (!mine.seat) keepMine({ seat: String(Math.floor(1e12 + Math.random() * 8.9e12
 const uniq = a => [...new Set(a)];
 const clockText = s => { s = Math.max(0, Math.ceil(s)); return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; };
 const shape = (k, t) => `<span class="sh ${k}">${t}</span>`;
-
-// Section tabs: the topics of a paper, or the part before ":" when a paper has many small topics
-export function sections(qs, full) {
-  let s = qs.map(q => q.topic || 'General'); if (uniq(s).length > 6) s = s.map(x => x.split(': ')[0]);
-  const n = uniq(s).length, runs = s.filter((x, i) => !i || s[i - 1] !== x).length;
-  return n > 1 && qs.length / n >= 5 && (full || runs === n) ? s : null;
-}
 
 // ---------- the frame ----------
 const bar = (title, live) => `<header class="ex-top"><button type="button" id="ex-quit" aria-label="${live ? 'Leave the test' : 'Go back'}">${icon('prev')}</button><h1>${esc(title)}</h1>
@@ -206,8 +200,4 @@ export function analysis(r) {
   const marks = l => { const ok = l.filter(i => r.ans[i] === r.qs[i].a).length; return ok * r.marks - (l.length - ok) * r.neg; }, g = [...(out.g0 || []), ...(out.g1 || [])], v = marks(g);
   const end = !sure ? 'This is an estimate from the time you spent and the answers you changed. For an exact report, tick “Ask how sure I am” before you begin.' : g.length ? `You guessed ${plural(g.length, 'question')}: ${(out.g1 || []).length} right and ${(out.g0 || []).length} wrong. ${v > 0 ? `Guessing gained ${num(v)} marks.` : v < 0 ? `Guessing cost ${num(-v)} marks.` : 'It made no difference to your score.'}` : '';
   return { lists: out, html: `<h2 style="margin-bottom:12px">Guess analysis</h2><div class="tw"><table class="tb slim"><thead><tr><th>Kind of answer</th><th>Questions</th><th>Marks</th><th><span class="sr">Show</span></th></tr></thead><tbody>${rows.map(([k, n, t, first]) => `<tr ${first ? 'class="first"' : ''}><th>${n}<small>${t}</small></th><td>${out[k].length}</td><td>${num(marks(out[k]))}</td><td><button type="button" class="btn line sm" data-list="${k}" aria-label="Show: ${n}">Show</button></td></tr>`).join('')}</tbody></table></div>${end ? `<p class="mute">${end}</p>` : ''}` };
-}
-export function marksTable(r) {
-  const by = {}; r.qs.forEach((q, i) => { const t = by[q.topic || 'General'] ||= { n: 0, r: 0, w: 0 }; t.n++; if (r.ans[i] != null) r.ans[i] === q.a ? t.r++ : t.w++; });
-  return Object.keys(by).length < 2 ? '' : `<h2 style="margin-bottom:12px">Score by chapter</h2><div class="tw"><table class="tb slim"><thead><tr><th>Chapter</th><th>Questions</th><th>Right</th><th>Wrong</th><th>Marks</th></tr></thead><tbody>${Object.entries(by).map(([k, t]) => `<tr><th>${esc(k)}</th><td>${t.n}</td><td>${t.r}</td><td>${t.w}</td><td>${num(t.r * r.marks - t.w * r.neg)}</td></tr>`).join('')}</tbody></table></div>`;
 }

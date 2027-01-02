@@ -2,8 +2,11 @@
 
 Last update: 2 January 2027.
 
-## Asked on 2 January 2027: skipped questions and attempted mock tests in Practice (in work, first priority)
-"Questions that somebody skips during a mock test shall stand in the Practice section, like Retry wrong answers, to review and attempt again. Attempted mock tests in a section of their own, to look at later and review. Add it at once, finish it first." Also yes to three suggestions: (1) skipped questions can be sorted by subject and topic, (2) a skipped question that is answered right later leaves the list by itself, (3) an attempted mock test shows right, wrong and skipped for each section and the time of each question. Explanations in more detail. Put it live when checked.
+## Skipped questions and attempted mock tests in Practice (2 January 2027): done
+- `practice.html?view=skipped`: every question left out in a test, by subject and topic, answered right there or as a test (`test.html?mode=skip`). It leaves the list when it is answered right anywhere.
+- `practice.html?view=attempted`: every finished test. It opens again with the answers, the skipped questions, right/wrong/skipped/marks/time of each section and the time of each question (`test.html?mode=review&at=<time>`).
+- Shared parts in `assets/js/result.js`, storage in `assets/js/store.js` (`skips`, and `studychakra.taken` for the answers of 300 attempts, without the text of any question). Test: `tools/tests/practice.cjs`.
+- Attempts from before 2 January 2027 have only the score.
 
 ## Asked on 2 January 2027: more topic-wise questions (after the feature above, all at the same time)
 Topic-wise questions like Thermodynamics, "put them on the website": (1) CAD, CAM, CIM and CNC machines, (2) Production: material science and manufacturing, (3) Industrial engineering. Long explanations. Builder `tools/topics/build.py`.

@@ -6,7 +6,7 @@ export const COUNT_FOR_STREAK = 10;           // questions that make a day count
 const INTERVALS = [1, 3, 7, 15, 30];          // spaced revision gaps, in days
 
 const blank = () => ({
-  v: 1, goal: 20, days: {}, attempts: [], cards: {}, stats: {}, marks: { q: {}, m: {}, t: {}, f: {} },
+  v: 1, goal: 20, days: {}, attempts: [], cards: {}, skips: {}, stats: {}, marks: { q: {}, m: {}, t: {}, f: {} },
   pdf: {}, daily: {}, exam: null, prefs: { secs: 45, clock: 'each', track: 'mix' }, seen: '', lastVisit: ''
 });
 
@@ -41,6 +41,7 @@ export function recordAnswer({ key, correct, where }) {
   d.q++; if (correct) d.c++;
   if (where) { const g = s.stats[where] ||= { q: 0, c: 0 }; g.q++; if (correct) g.c++; }
   if (key) {
+    if (correct) delete s.skips[key];
     const c = s.cards[key];
     if (!correct) s.cards[key] = { b: 0, d: addDays(t, INTERVALS[0]), r: 0, w: (c?.w || 0) + 1 };
     else if (c) {
@@ -59,6 +60,15 @@ export function nextDue() {
   return later.length ? { date: later[0], count: later.filter(d => d === later[0]).length } : null;
 }
 export function dropCards(keys) { const s = state(); keys.forEach(k => delete s.cards[k]); save(); }
+
+// ---- questions left out in a test: key -> { w: where, d: day, n: how often }. The newest stand last ----
+export function addSkips(list) {
+  const k = state().skips; for (const { key, where } of [...list].reverse()) { const n = (k[key]?.n || 0) + 1; delete k[key]; k[key] = { w: where, d: today(), n }; }
+  const all = Object.keys(k); all.slice(0, Math.max(0, all.length - 1000)).forEach(x => delete k[x]);
+}
+// The newest test first, its questions in their order. "from" is "section/group", "topic" the name of a topic, or the part before the topics of a paper: "Mathematics: "
+export const skips = (from = '', topic = null) => Object.entries(state().skips).map(([key, v]) => { const [sec, grp, ...tp] = v.w.split('|'); return { key, from: `${sec}/${grp}`, topic: tp.join('|'), day: v.d, n: v.n }; }).filter(x => (!from || x.from === from) && (topic == null || x.topic === topic || topic.endsWith(': ') && x.topic.startsWith(topic))).reverse();
+export function dropSkips(keys) { const s = state(); keys.forEach(k => delete s.skips[k]); save(); }
 
 // ---- streak ----
 export function streak() {
@@ -86,9 +96,27 @@ export function toggleMark(kind, id) {
 }
 
 // ---- attempts ----
-export function addAttempt(a) {
-  const s = state(); s.attempts.push(a); if (s.attempts.length > 300) s.attempts.splice(0, s.attempts.length - 300);
+export function addAttempt(a, run) {
+  const s = state(); s.attempts.push(a); if (run) keepTaken(a.ts, run); if (s.attempts.length > 300) s.attempts.splice(0, s.attempts.length - 300);
   const n = /^english-level-(\d+)$/.exec(a.id || '')?.[1]; if (n && a.max > 0) { const t = english().tests; t[n] = Math.max(t[n] || 0, Math.round(a.score / a.max * 100)); }
+}
+
+// ---- what was answered in each attempt, for a look at it later: time of the attempt -> answers, seconds, marks. Kept apart because it is large. No text of a question is kept ----
+const TAKEN = 'studychakra.taken';
+const readTaken = () => { try { return JSON.parse(localStorage.getItem(TAKEN)) || {}; } catch { return {}; } };
+function writeTaken(all) {
+  const ts = Object.keys(all).sort((a, b) => a - b); ts.splice(0, Math.max(0, ts.length - 300)).forEach(x => delete all[x]);
+  for (; ;) { try { ts.length ? localStorage.setItem(TAKEN, JSON.stringify(all)) : localStorage.removeItem(TAKEN); return; } catch { if (!ts.length) return; ts.splice(0, Math.ceil(ts.length / 4)).forEach(x => delete all[x]); } }   // storage full: the oldest go first
+}
+function keepTaken(ts, r) {
+  const pre = r.id ? r.id + ':' : '', short = pre && r.qs.every(q => q.key.startsWith(pre)), some = o => o && Object.keys(o).length ? o : undefined;
+  writeTaken({ ...readTaken(), [ts]: { id: r.id, kind: r.kind, href: r.href, full: r.full, part: r.part, marks: r.marks, neg: r.neg, negText: r.negText, clock: r.clock, secs: r.secs, ui: r.ui, pre: short ? pre : '', q: r.qs.map(q => short ? q.key.slice(pre.length) : q.key), a: r.ans.map(x => x ?? '-').join(''), u: r.used.map(x => Math.round(x)), f: r.flag.flatMap((x, i) => x ? [i] : []), conf: some(r.conf), hist: some(r.hist) } });
+}
+export const hasTaken = ts => !!ts && ts in (takenNow ||= readTaken());
+let takenNow; document.addEventListener('sc:change', () => { takenNow = null; });
+export function taken(ts) {
+  const d = readTaken()[ts]; if (!d) return null; const { pre, q, a, u, f, ...rest } = d;
+  return { ...rest, keys: q.map(k => pre + k), ans: [...a].map(x => x === '-' ? null : +x), used: u, flag: q.map((_, i) => f.includes(i)) };
 }
 
 // ---- the English course: language, stars of every lesson, best result in per cent of every level test, questions to repeat, talks ----
@@ -100,12 +128,12 @@ export const getRun = () => { try { return JSON.parse(localStorage.getItem(RUN) 
 export const setRun = r => { try { r ? localStorage.setItem(RUN, JSON.stringify(r)) : localStorage.removeItem(RUN); } catch { /* storage full or blocked */ } };
 
 // ---- backup ----
-export const exportAll = () => JSON.stringify({ app: 'study-chakra', saved: new Date().toISOString(), data: state() });
+export const exportAll = () => JSON.stringify({ app: 'study-chakra', saved: new Date().toISOString(), data: state(), taken: readTaken() });
 export function importAll(text) {
   const j = JSON.parse(text);
   if (j.app !== 'study-chakra' || typeof j.data !== 'object' || !j.data.days) throw new Error('This is not a progress backup from this website.');
-  memory = { ...blank(), ...j.data };
+  memory = { ...blank(), ...j.data }; writeTaken(j.taken && typeof j.taken === 'object' ? j.taken : {});
   return save();
 }
-export function resetAll() { memory = blank(); setRun(null); try { localStorage.removeItem('sc.exam'); } catch { /* blocked */ } save(); }
+export function resetAll() { memory = blank(); setRun(null); writeTaken({}); try { localStorage.removeItem('sc.exam'); } catch { /* blocked */ } save(); }
 export const storageBlocked = () => { try { localStorage.setItem('sc.t', '1'); localStorage.removeItem('sc.t'); return blocked; } catch { return true; } };

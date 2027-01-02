@@ -12,7 +12,7 @@ const js = (dir, names) => names.split(' ').map(n => `${dir}/${n}.js`);
 const LISTS = {
   'sw.js': ['index.html', 'english.html', 'section.html', 'library.html', 'tests.html', 'test.html', 'read.html', 'practice.html', 'progress.html', 'saved.html', 'formulas.html', 'about.html', '404.html', 'manifest.webmanifest',
     'assets/css/site.css', 'assets/css/exam.css', 'assets/css/english.css', 'assets/icons/icon.svg', 'assets/translate/worker.js', 'assets/translate/bergamot-translator-worker.js',
-    ...js('assets/js', 'core store lock count account math wheel theme home section library folders test read exam practice progress saved formulas formula-card about english english-ui english-core english-say english-voice english-mic english-talk english-free english-partner english-phone english-tools english-tense english-check english-any english-translate english-bridge english-roman english-odia english-test')],
+    ...js('assets/js', 'core store lock count account math wheel theme home section library folders test read exam result practice progress saved formulas formula-card about english english-ui english-core english-say english-voice english-mic english-talk english-free english-partner english-phone english-tools english-tense english-check english-any english-translate english-bridge english-roman english-odia english-test')],
   'typing/sw.js': ['typing/index.html', 'typing/typing.css', 'typing/manifest.webmanifest', 'typing/fonts/anek-odia-latin.woff2', 'typing/icons/icon.svg', 'typing/icons/icon-192.png', 'assets/css/site.css', 'assets/js/count.js',
     ...js('typing/js', 'app theme engine exams passages lessons keyboard hands scene hand-mesh watch live run charts store')]
 };

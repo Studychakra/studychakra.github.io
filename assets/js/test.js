@@ -3,6 +3,7 @@
 import { countScore } from './count.js';
 import { saveScore } from './account.js';
 import { $, $$, inGroup, inSection, catalog, params, url, icon, esc, rich, plural, store, loadTest, toQ, questionsByKeys, dailyQuestions, shuffle, whereName, num, negLabel, mins, badges, ORIGIN, markBtn, dialog, ask, reviewCard, share, failed, fmtDate, toast, lockGate } from './core.js';
+import { partBars, partOf, clockTime, reviewLink } from './result.js';
 
 const main = $('#main'), mode = params.get('mode') || 'test', id = params.get('id') || '';
 const SECS = [20, 30, 45, 60], L = 'ABCDEF';
@@ -35,14 +36,16 @@ async function prepare() {
     if (done) return empty('Today’s quiz is done', `You got ${done.right} of ${done.total} right. A new set opens after midnight.`, 'practice.html', 'Keep practising');
     return { kind: 'daily', part: 'Daily quiz', title: `Daily quiz, ${fmtDate(day)}`, desc: `10 questions, ${track === 'mix' ? 'from every section' : c.sec[track].name}. The same set for everyone today.`, marks: 1, neg: 0, qs: await dailyQuestions(c, track), day };
   }
-  if (mode === 'wrong' || mode === 'revise' || mode === 'saved') {
-    const keys = mode === 'wrong' ? store.wrongKeys() : mode === 'revise' ? store.dueKeys() : Object.keys(store.state().marks.q);
+  if (mode === 'review') return review();
+  if (mode === 'wrong' || mode === 'revise' || mode === 'saved' || mode === 'skip') {
+    const topic = params.get('topic'), keys = mode === 'skip' ? store.skips(params.get('from') || '', topic).map(x => x.key) : mode === 'wrong' ? store.wrongKeys() : mode === 'revise' ? store.dueKeys() : Object.keys(store.state().marks.q);
     const { list, gone } = await questionsByKeys(c, keys.slice(0, 200));
-    if (gone.length) { if (mode === 'saved') { gone.forEach(k => delete store.state().marks.q[k]); store.save(); } else store.dropCards(gone); }
-    if (!list.length) return mode === 'wrong' ? empty('No wrong answers waiting', 'When you get a question wrong in any test, it is kept here so you can try it again.', 'tests.html', 'Take a test')
+    if (gone.length) { if (mode === 'skip') store.dropSkips(gone); else if (mode === 'saved') { gone.forEach(k => delete store.state().marks.q[k]); store.save(); } else store.dropCards(gone); }
+    if (!list.length && keys.length > gone.length && lockGate(c, main)) return;
+    if (!list.length) return mode === 'skip' ? empty('No skipped questions here', 'Questions you leave out in a test are kept here so you can try them later.', 'practice.html', 'Go to practice') : mode === 'wrong' ? empty('No wrong answers waiting', 'When you get a question wrong in any test, it is kept here so you can try it again.', 'tests.html', 'Take a test')
       : mode === 'revise' ? empty('Nothing is due today', 'Questions you miss or save come back after 1, 3, 7, 15 and 30 days.', 'practice.html', 'Go to practice') : empty('No saved questions', 'Tap the bookmark beside a question in any review to save it.', 'tests.html', 'Take a test');
     const n = Math.min(list.length, 20);
-    return { kind: mode, part: { wrong: 'Wrong answers', revise: 'Revision', saved: 'Saved questions' }[mode], title: { wrong: 'Retry wrong answers', revise: 'Revision for today', saved: 'Saved questions' }[mode], desc: list.length > n ? `${n} of ${list.length} questions. Come back for the rest.` : { wrong: 'A question leaves this list once you get it right.', revise: 'Get one right and it returns after a longer gap. Get it wrong and it returns tomorrow.', saved: 'Questions you bookmarked.' }[mode], marks: 1, neg: 0, qs: shuffle(list).slice(0, n), learn: true };
+    return { kind: mode, part: { wrong: 'Wrong answers', revise: 'Revision', saved: 'Saved questions', skip: 'Skipped questions' }[mode], title: { wrong: 'Retry wrong answers', revise: 'Revision for today', saved: 'Saved questions', skip: topic ? `Skipped questions: ${topic.replace(/: $/, '')}` : 'Skipped questions' }[mode], desc: list.length > n ? `${n} of ${list.length} questions. Come back for the rest.` : { wrong: 'A question leaves this list once you get it right.', revise: 'Get one right and it returns after a longer gap. Get it wrong and it returns tomorrow.', saved: 'Questions you bookmarked.', skip: 'A question leaves this list once you get it right.' }[mode], marks: 1, neg: 0, qs: shuffle(list).slice(0, n), learn: true };
   }
   if (mode === 'mix') {
     const want = (params.get('from') || '').split(',').filter(Boolean), n = Math.min(100, Math.max(5, +params.get('n') || 10)), topic = params.get('topic');
@@ -59,6 +62,19 @@ async function prepare() {
   if (t.course) { E = await import('./english-test.js'); const shut = await E.gate(c, t); if (shut) return empty(...shut); }
   const d = await loadTest(c, id);
   return { kind: 'test', id, t, full: t.type === 'full', part: t.topic || whereName(c, t) || 'Questions', title: t.title, desc: t.desc, where: whereName(c, t), marks: t.marks || 1, neg: t.neg || 0, negText: t.negText, secs: t.secs, mins: t.mins, origin: t.origin, note: t.originNote, badges: badges(t), qs: d.questions.map(q => toQ(t, q)) };
+}
+
+// An attempt from before, with the answers given then. Its questions are loaded again, so a locked test stays locked
+async function review() {
+  const at = +params.get('at'), a = store.state().attempts.find(x => x.ts === at), d = a && store.taken(at), all = 'practice.html?view=attempted';
+  if (!d) return empty('The answers of this attempt are not on this device', 'They are kept only in the browser in which you took the test.', all, 'See attempted tests');
+  const { list } = await questionsByKeys(c, d.keys), by = new Map(list.map(q => [q.key, q])), pick = d.keys.map((_, i) => i).filter(i => by.has(d.keys[i])), of = l => pick.map(i => l[i]), at2 = o => o && Object.fromEntries(pick.map((i, k) => [k, o[i]]).filter(x => x[1] != null));
+  if (!list.length) { if (!lockGate(c, main)) empty('The questions of this test are not here any more', `You got ${a.right} right and ${a.wrong} wrong. The test was removed after that.`, all, 'See attempted tests'); return; }
+  const old = c.tests.find(x => x.id === d.id);
+  run = { ...d, v: 1, title: a.title, done: true, qs: pick.map(i => by.get(d.keys[i])), ans: of(d.ans), used: of(d.used), flag: of(d.flag), conf: at2(d.conf), hist: at2(d.hist) };
+  set = { kind: d.kind, id: old ? d.id : '', t: old, full: d.full, part: d.part, title: a.title, marks: d.marks, neg: d.neg, negText: d.negText, secs: d.secs, qs: run.qs };
+  if (d.ui === 'exam') await exam().catch(noExam);
+  document.title = `${a.title}: review | ${c.site.name}`; result({ ...score(run), time: a.time }, '', null, a);
 }
 
 const home = () => set?.t?.course ? 'english.html' : set?.id || run?.id ? 'tests.html' : 'practice.html';
@@ -82,7 +98,7 @@ ${same ? `<div class="panel"><h3>You have an unfinished attempt</h3><p style="ma
 ${course ? E.more(ways) : ways}
 ${course ? '' : source}
 <div class="row"><button class="btn" id="go" style="min-width:180px">${same ? 'Start again' : 'Start'}</button><a class="btn line" href="${home()}">Back</a></div>${course ? source : ''}
-${tries.length ? `<div><h3 style="margin-bottom:6px">Your earlier attempts</h3>${tries.slice(-5).reverse().map(a => `<p style="margin:0 0 4px">${fmtDate(a.date)}: <b>${num(a.score)}</b> of ${num(a.max)}, ${a.right} right, ${a.wrong} wrong</p>`).join('')}</div>` : ''}</div>`;
+${tries.length ? `<div><h3 style="margin-bottom:6px">Your earlier attempts</h3>${tries.slice(-5).reverse().map(a => `<p style="margin:0 0 4px">${fmtDate(a.date)}: <b>${num(a.score)}</b> of ${num(a.max)}, ${a.right} right, ${a.wrong} wrong, ${a.skip} skipped${reviewLink(a) ? `. <a href="${reviewLink(a)}">Review</a>` : ''}</p>`).join('')}</div>` : ''}</div>`;
   const val = k => $(`[name=${k}]:checked`).value;
   const upd = () => {
     const k = val('clock'), s = +val('secs'), real = k === 'total' && set.mins; $('#secs').hidden = k === 'none' || !!real;
@@ -198,35 +214,42 @@ function submit(msg) {
   if (real) {
     if (run.clock !== 'none') run.qs.forEach((q, i) => { if (run.ans[i] != null) store.recordAnswer({ key: q.key, correct: run.ans[i] === q.a, where: `${q.sec}|${q.grp}|${q.topic}` }); });
     if (r.right + r.wrong) { countScore(run, r); sent = saveScore(c, run, r); }
-    if (r.right + r.wrong) store.addAttempt({ id: run.id, kind: run.kind, title: run.title, date: store.today(), ts: Date.now(), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: r.time });
+    if (r.right + r.wrong) store.addAttempt({ id: run.id, kind: run.kind, title: run.title, date: store.today(), ts: Date.now(), score: r.score, max: r.max, right: r.right, wrong: r.wrong, skip: r.skip, time: r.time }, run);
+    if (['test', 'mix', 'daily'].includes(run.kind)) store.addSkips(run.qs.filter((q, i) => run.ans[i] == null).map(q => ({ key: q.key, where: `${q.sec}|${q.grp}|${q.topic}` })));
     if (run.kind === 'daily') store.state().daily[run.day || store.today()] = { right: r.right, total: run.qs.length };
     store.setRun(null); store.save();
   }
   result(r, msg, before);
   if (sent) { const p = document.createElement('p'); p.className = 'mute small'; p.id = 'sent'; p.setAttribute('role', 'status'); p.textContent = 'Saving your score with your name…'; $('.result').after(p); sent.then(ok => { p.textContent = ok ? 'Your score is saved with your name.' : 'Your score is kept on this device. It is sent with your name the next time you open this website with internet.'; }); }
 }
-function result(r, msg, before) {
+// "past" is the entry of an attempt from before, when it is opened again for a look
+function result(r, msg, before, past) {
   document.body.classList.remove('play'); document.documentElement.classList.remove('hall'); if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); scrollTo(0, 0);
   const real = run.ui === 'exam' && X, guess = real && run.clock !== 'none' ? X.analysis(run) : null, flagged = run.flag.filter(Boolean).length;
   const acc = r.right + r.wrong ? Math.round(r.right / (r.right + r.wrong) * 100) : 0, n = run.qs.length, now = store.streak(), tp = {};
-  run.qs.forEach((q, i) => { const t = tp[q.topic || 'General'] ||= { n: 0, r: 0, w: 0, u: 0 }; t.n++; t.u += run.used[i]; if (run.ans[i] != null) run.ans[i] === q.a ? t.r++ : t.w++; });
-  const prev = run.id ? store.state().attempts.filter(a => a.id === run.id).slice(-2) : [], diff = prev.length === 2 ? Math.round((prev[1].score - prev[0].score) * 100) / 100 : null;
-  const line = !before.doneToday && now.doneToday ? `Today counts. Your streak is ${plural(now.now, 'day')}.` : !now.doneToday && run.kind !== 'preview' ? `${plural(store.COUNT_FOR_STREAK - now.today, 'more question')} today to keep your streak.` : '';
+  run.qs.forEach((q, i) => { const t = tp[q.topic || 'General'] ||= { n: 0, r: 0, w: 0 }; t.n++; if (run.ans[i] != null) run.ans[i] === q.a ? t.r++ : t.w++; });
+  const prev = run.id && !past ? store.state().attempts.filter(a => a.id === run.id).slice(-2) : [], diff = prev.length === 2 ? Math.round((prev[1].score - prev[0].score) * 100) / 100 : null;
+  const line = past ? '' : !before.doneToday && now.doneToday ? `Today counts. Your streak is ${plural(now.now, 'day')}.` : !now.doneToday && run.kind !== 'preview' ? `${plural(store.COUNT_FOR_STREAK - now.today, 'more question')} today to keep your streak.` : '';
+  const parts = partOf(run), names = [...new Set(parts)], changed = past && (past.right !== r.right || past.wrong !== r.wrong || past.skip !== r.skip);
   const slow = run.clock !== 'none' ? run.used.map((u, i) => [u, i]).sort((a, b) => b[0] - a[0]).slice(0, 1)[0] : null;
-  main.innerHTML = `<div class="wrap" style="padding-top:26px"><h1 style="font-size:calc(clamp(26px,6vw,36px)*var(--step));margin-bottom:16px">${esc(run.title)}: result</h1>${msg ? `<p><b>${esc(msg)}</b></p>` : ''}${run.id && set.t?.course ? `<div style="margin-bottom:20px">${E.outcome(set.t, r, tp)}</div>` : ''}
+  main.innerHTML = `<div class="wrap" style="padding-top:26px"><h1 style="font-size:calc(clamp(26px,6vw,36px)*var(--step));margin-bottom:${past ? 8 : 16}px">${esc(run.title)}: ${past ? 'review' : 'result'}</h1>${past ? `<p class="mute" style="margin-bottom:16px">Attempted on ${fmtDate(past.date)} at ${clockTime(past.ts)}. <a href="practice.html?view=attempted">All attempted tests</a></p>${changed ? `<p class="note-in">Some questions were corrected, removed or locked after this attempt. Your result then was ${num(past.score)} of ${num(past.max)}.</p>` : ''}` : ''}${msg ? `<p><b>${esc(msg)}</b></p>` : ''}${run.id && set.t?.course && !past ? `<div style="margin-bottom:20px">${E.outcome(set.t, r, tp)}</div>` : ''}
 <section class="result"><div><div class="score">${num(r.score)}<small>of ${num(r.max)}</small></div><p>${r.lost ? `${num(r.right * run.marks)} earned, ${num(r.lost)} lost to negative marking` : `${acc}% of your answers were right`}</p></div>
-<div><div class="mix" role="img" aria-label="${r.right} right, ${r.wrong} wrong, ${r.skip} not answered"><i class="c" style="width:${r.right / n * 100}%"></i><i class="w" style="width:${r.wrong / n * 100}%"></i></div><div class="mixkey"><span><i style="background:#39b98a"></i>${r.right} right</span><span><i style="background:#ff7a68"></i>${r.wrong} wrong</span><span><i style="background:#8c8ab8"></i>${r.skip} not answered</span></div>
+<div><div class="mix" role="img" aria-label="${r.right} right, ${r.wrong} wrong, ${r.skip} skipped"><i class="c" style="width:${r.right / n * 100}%"></i><i class="w" style="width:${r.wrong / n * 100}%"></i></div><div class="mixkey"><span><i style="background:#39b98a"></i>${r.right} right</span><span><i style="background:#ff7a68"></i>${r.wrong} wrong</span><span><i style="background:#8c8ab8"></i>${r.skip} skipped</span></div>
 <p style="margin-top:12px">Accuracy ${acc}%. Time ${mins(r.time)}${slow && slow[0] > 1 ? `, longest on question ${slow[1] + 1} (${mins(Math.round(slow[0]))})` : ''}.${diff != null ? ` ${diff > 0 ? `${num(diff)} more than` : diff < 0 ? `${num(-diff)} less than` : 'Same as'} your last attempt.` : ''} ${line}</p></div></section>
-<div class="row" style="margin:20px 0 34px">${r.wrong && run.kind !== 'preview' ? `<button class="btn" id="again">Retry the ${plural(r.wrong, 'wrong answer')} now</button>` : ''}${run.kind === 'preview' ? '<button class="btn" id="cl">Close preview</button>' : run.kind === 'test' ? '<button class="btn line" id="re">Take it again</button>' : '<a class="btn line" href="practice.html">More practice</a>'}${run.kind === 'preview' ? '' : `<button class="btn line" id="sh">${icon('share')}Share</button>`}</div>
-${real ? [X.marksTable(run), guess?.html].filter(Boolean).map(h => `<section style="margin-bottom:30px;max-width:820px">${h}</section>`).join('') : Object.keys(tp).length > 1 ? `<section style="margin-bottom:34px;max-width:720px"><h2 style="margin-bottom:14px">By topic</h2><ul class="bars">${Object.entries(tp).sort((a, b) => a[1].r / a[1].n - b[1].r / b[1].n).map(([k, t]) => `<li><div class="lbl"><span>${esc(k)}</span><span>${t.r} of ${t.n} right</span></div><div class="trk"><i style="width:${t.r / t.n * 100}%"></i></div></li>`).join('')}</ul></section>` : ''}
-<div class="row between"><h2 id="ans">Answers and explanations</h2><fieldset class="seg"><legend class="sr">Show</legend>${[['', 'All'], ['wrong', `Wrong ${r.wrong}`], ['skip', `Not answered ${r.skip}`], ['right', `Right ${r.right}`], ...(flagged ? [['mark', `Marked ${flagged}`]] : [])].map(([v, t]) => `<label><input type="radio" name="f" value="${v}" ${v === '' ? 'checked' : ''}><span>${t}</span></label>`).join('')}</fieldset></div>
-<div id="rev">${run.qs.map((q, i) => reviewCard(c, q, i, run.ans[i], (run.clock !== 'none' && run.used[i] >= 1 ? `<span>${mins(Math.round(run.used[i]))}</span>` : '') + (run.conf?.[i] && X ? `<span>${X.HOW[run.conf[i]]}</span>` : ''))).join('')}</div><p class="empty" id="none" hidden>No questions in this group.</p></div>`;
+<div class="row" style="margin:20px 0 34px">${r.wrong && run.kind !== 'preview' ? `<button class="btn" data-redo="wrong">Retry the ${plural(r.wrong, 'wrong answer')} now</button>` : ''}${r.skip && run.kind !== 'preview' ? `<button class="btn${r.wrong ? ' line' : ''}" data-redo="skip">Try the ${plural(r.skip, 'skipped question')} now</button>` : ''}${run.kind === 'preview' ? '<button class="btn" id="cl">Close preview</button>' : past ? (set.t ? `<a class="btn line" href="${url('test.html', { id: run.id })}">Take it again</a>` : '') : run.kind === 'test' ? '<button class="btn line" id="re">Take it again</button>' : '<a class="btn line" href="practice.html">More practice</a>'}${run.kind === 'preview' || past ? '' : `<button class="btn line" id="sh">${icon('share')}Share</button>`}</div>
+${[partBars(run), guess?.html].filter(Boolean).map(h => `<section style="margin-bottom:34px;max-width:820px">${h}</section>`).join('')}
+<div class="row between"><h2 id="ans">Answers and explanations</h2><fieldset class="seg"><legend class="sr">Show</legend>${[['', 'All'], ['wrong', `Wrong ${r.wrong}`], ['skip', `Skipped ${r.skip}`], ['right', `Right ${r.right}`], ...(flagged ? [['mark', `Marked ${flagged}`]] : [])].map(([v, t]) => `<label><input type="radio" name="f" value="${v}" ${v === '' ? 'checked' : ''}><span>${t}</span></label>`).join('')}</fieldset></div>
+${n > 10 ? `<div class="find">${names.length > 1 ? `<label class="field"><span>${names.length < 12 ? 'Section' : 'Topic'}</span><select id="part"><option value="">All</option>${names.map(x => `<option>${esc(x)}</option>`).join('')}</select></label>` : ''}<details><summary>Go to a question</summary><div class="pal">${run.qs.map((q, i) => { const k = run.ans[i] == null ? '' : run.ans[i] === q.a ? 'r' : 'w'; return `<button type="button" data-see="${i}" class="${k}" aria-label="Question ${i + 1}, ${{ r: 'right', w: 'wrong', '': 'skipped' }[k]}">${i + 1}</button>`; }).join('')}</div></details></div>` : ''}
+<div id="rev">${run.qs.map((q, i) => reviewCard(c, q, i, run.ans[i], (run.used[i] >= 1 ? `<span>${mins(Math.round(run.used[i]))}</span>` : '') + (run.conf?.[i] && X ? `<span>${X.HOW[run.conf[i]]}</span>` : ''))).join('')}</div><p class="empty" id="none" hidden>No questions in this group.</p></div>`;
   const show = f => { let k = 0; $$('.rev').forEach((a, i) => { a.hidden = !f(a, i); k += !a.hidden; }); $('#none').hidden = !!k; };
-  $$('[name=f]').forEach(x => x.onchange = () => show((a, i) => !x.value || (x.value === 'mark' ? run.flag[i] : a.dataset.res === x.value)));
-  $$('[data-list]').forEach(b => b.onclick = () => { const l = guess.lists[b.dataset.list]; $$('[name=f]').forEach(x => x.checked = false); show((a, i) => l.includes(i)); $('#ans').scrollIntoView(); });
+  const sift = () => { const v = $('[name=f]:checked')?.value || '', p = $('#part')?.value; show((a, i) => (!v || (v === 'mark' ? run.flag[i] : a.dataset.res === v)) && (!p || parts[i] === p)); };
+  $$('[name=f]').forEach(x => x.onchange = sift); if ($('#part')) $('#part').onchange = sift;
+  $$('[data-list]').forEach(b => b.onclick = () => { const l = guess.lists[b.dataset.list]; $$('[name=f]').forEach(x => x.checked = false); if ($('#part')) $('#part').value = ''; show((a, i) => l.includes(i)); $('#ans').scrollIntoView(); });
+  $$('[data-see]').forEach(b => b.onclick = () => { const a = $$('.rev')[b.dataset.see]; if (a.hidden) { $('[name=f][value=""]').checked = true; if ($('#part')) $('#part').value = ''; sift(); } a.tabIndex = -1; a.focus({ preventScroll: true }); a.scrollIntoView(); });
   $('#re')?.addEventListener('click', () => { setup(); scrollTo(0, 0); }); $('#cl')?.addEventListener('click', () => close());
   $('#sh')?.addEventListener('click', () => share(run.title, `I scored ${num(r.score)} of ${num(r.max)} in “${run.title}”. Try it free:`, run.kind === 'test' ? location.href : new URL('index.html', location.href).href));
-  $('#again')?.addEventListener('click', () => { const qs = run.qs.filter((q, i) => run.ans[i] != null && run.ans[i] !== q.a), t = run.title; set = { ...set, id: '', kind: 'wrong', full: false, part: 'Wrong answers', title: `Wrong answers: ${t.replace(/^Wrong answers: /, '')}`, neg: 0, marks: 1 }; begin({ clock: 'none', secs: 45, qs }); run.href = 'test.html?mode=wrong'; keep(); });
+  const redo = { wrong: ['Wrong answers', (q, i) => run.ans[i] != null && run.ans[i] !== q.a], skip: ['Skipped questions', (q, i) => run.ans[i] == null] };
+  $$('[data-redo]').forEach(b => b.onclick = () => { const kind = b.dataset.redo, [part, f] = redo[kind], qs = run.qs.filter(f), t = run.title.replace(/^(Wrong answers|Skipped questions): /, ''); set = { ...set, id: '', kind, full: false, part, title: `${part}: ${t}`, neg: 0, marks: 1 }; begin({ clock: 'none', secs: 45, qs }); run.href = `test.html?mode=${kind}`; keep(); });
 }
 
 catalog().then(async x => { c = x; set = await prepare(); if (set) { document.title = `${set.title} | ${c.site.name}`; setup(); } }).catch(e => { console.warn(e); main.innerHTML = '<div class="wrap" id="er" style="padding-top:26px"></div>'; failed($('#er')); });
