@@ -1,6 +1,8 @@
 // Reads the RRB JE CBT 1, the current affairs, the Odisha GK and the topic-wise Thermodynamics tests in the way the website reads them: formulas, tables, options and the catalog.
 // node tools/rrb-je/check.mjs
 import { readFileSync, existsSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { rich, plain, formulaProblems } from '../../assets/js/math.js';
 import { sections } from './sections.mjs';
 
@@ -42,4 +44,6 @@ for (const t of mine) {
 }
 for (const b of bad) console.log('BAD', b);
 console.log(`${mine.length} tests, ${n} questions, ${tables} tables: ${bad.length} problems`);
-process.exitCode = bad.length ? 1 : 0;
+const stamp = spawnSync(process.execPath, [fileURLToPath(new URL('../stamp.mjs', import.meta.url)), '--check'], { encoding: 'utf8' });
+console.log(stamp.stdout.trim());
+process.exitCode = bad.length || stamp.status ? 1 : 0;

@@ -26,7 +26,7 @@ export const icon = (n, c = '') => `<svg class="i ${c}" viewBox="0 0 24 24" aria
 // ---------- content ----------
 let cat;
 export function catalog() {
-  return cat ||= fetch('content/catalog.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(prep).then(addLocked);
+  return cat ||= (self.scList || Promise.reject()).catch(() => fetch('content/catalog.json', { cache: 'no-cache' })).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(prep).then(addLocked);
 }
 export function prep(c) {
   c.materials ||= []; c.tests ||= []; c.sections ||= []; c.site ||= {};
@@ -327,6 +327,11 @@ function frame() {
     if (!c.owner || hasKey(c.owner)) $('.foot ul')?.insertAdjacentHTML('beforeend', '<li><a href="admin.html" rel="nofollow">Owner desk</a></li>');   // only on the owner's devices
   }).catch(() => { });
   const secure = location.protocol === 'https:' || params.has('sw');
-  if ('serviceWorker' in navigator && secure && document.body.dataset.page !== 'admin') navigator.serviceWorker.register('sw.js').catch(() => { });
+  if (!('serviceWorker' in navigator) || !secure || document.body.dataset.page === 'admin') return;
+  const sw = navigator.serviceWorker, had = sw.controller, on = () => sw.register('sw.js').catch(() => { }); let used = false;
+  catalog().then(on, on);      // first the page, then the copy for the next visit
+  // A new version of the website has arrived on the device: show it at once, unless the student has already begun to use this page
+  ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(k => addEventListener(k, () => { used = true; }, { once: true, passive: true, capture: true }));
+  sw.addEventListener('controllerchange', () => { if (had && !used && !document.body.classList.contains('play')) location.reload(); });
 }
 frame();

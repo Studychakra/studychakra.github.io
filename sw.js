@@ -1,22 +1,69 @@
-// Keeps pages and tests that were opened before working without internet.
-// The newest version always wins when there is a connection. PDFs are not kept, to save space on phones.
-const CACHE = 'study-4';
-const SHELL = ['index.html', 'english.html', 'assets/css/english.css', 'content/english/index.json', 'content/english/level-1.json', 'content/english/words.json', 'content/english/talk.json', 'content/english/free.json', 'content/english/odia.txt', 'assets/translate/worker.js', 'assets/translate/bergamot-translator-worker.js', 'assets/voice/index.json', 'section.html', 'library.html', 'tests.html', 'test.html', 'practice.html', 'progress.html', 'saved.html', 'formulas.html', 'about.html', '404.html', 'assets/css/site.css', 'assets/css/exam.css', 'manifest.webmanifest', 'assets/icons/icon.svg', 'content/catalog.json', 'content/formulas.json',
-  ...['core', 'store', 'lock', 'count', 'account', 'math', 'wheel', 'theme', 'home', 'section', 'library', 'folders', 'test', 'exam', 'practice', 'progress', 'saved', 'formulas', 'formula-card', 'about', 'english', 'english-ui', 'english-core', 'english-say', 'english-voice', 'english-mic', 'english-talk', 'english-free', 'english-partner', 'english-phone', 'english-tools', 'english-tense', 'english-check', 'english-any', 'english-translate', 'english-bridge', 'english-roman', 'english-odia', 'english-test'].map(n => `assets/js/${n}.js`)];
-const root = new URL('./', self.location).href;
-const keyOf = a => { const u = new URL(a, root); u.search = u.hash = ''; if (u.href === root) u.pathname += 'index.html'; return u.href; };
-
-self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(p => fetch(p, { cache: 'no-cache' }).then(r => r.ok && c.put(keyOf(p), r)).catch(() => { }))))); });
-self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('study-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
-self.addEventListener('fetch', e => {
-  const r = e.request, u = new URL(r.url);
-  if (r.method !== 'GET' || !u.href.startsWith(root) || /\.(pdf(\.enc)?|apk|gz)$|admin/.test(u.pathname) || r.headers.has('range') || u.searchParams.has('t')) return;
-  e.respondWith((async () => {
-    const c = await caches.open(CACHE), key = keyOf(u);
-    const net = fetch(r).then(x => { if (x.ok && x.type === 'basic') c.put(key, x.clone()); return x; });
-    const old = await c.match(key);
-    if (!old) return net.catch(async () => (r.mode === 'navigate' && await c.match(keyOf('404.html'))) || Response.error());
-    // A slow connection should not hold up a page that is already on the device.
-    return Promise.race([net.catch(() => old), new Promise(ok => setTimeout(() => ok(old), 3000))]);
-  })());
-});
+// Keeps pages and tests that were opened before working without internet: see sw-core.js.
+// After a change in one of these files: node tools/stamp.mjs
+self.SITE = {
+  name: 'study', base: './', before: ['study-4'],
+  keep: ['content/catalog.json', 'content/formulas.json', 'content/english/index.json', 'content/english/level-1.json', 'content/english/words.json', 'content/english/talk.json', 'content/english/free.json', 'content/english/odia.txt', 'assets/voice/index.json'],
+  files: {
+    'index.html': 'f6fdeb900c9b',
+    'english.html': '5d7f2167cd0c',
+    'section.html': 'a406abdb6234',
+    'library.html': 'd4db5d1a60d5',
+    'tests.html': '3c596945aa8d',
+    'test.html': 'a757a2ccedd3',
+    'read.html': '97dc5c0262a5',
+    'practice.html': '2887be54ac6e',
+    'progress.html': '3246c56a5683',
+    'saved.html': '0f4c0a4892d2',
+    'formulas.html': 'c8c09b315414',
+    'about.html': '90935e5d4b60',
+    '404.html': '73210e9da856',
+    'manifest.webmanifest': '09c66d0d92ed',
+    'assets/css/site.css': 'ccc5fc570965',
+    'assets/css/exam.css': '68db5d25a880',
+    'assets/css/english.css': '8f0491a28336',
+    'assets/icons/icon.svg': '849a342549f5',
+    'assets/translate/worker.js': '6d48af4a2007',
+    'assets/translate/bergamot-translator-worker.js': '748b2418418a',
+    'assets/js/core.js': '66bb95c19848',
+    'assets/js/store.js': 'fc0334c1ee86',
+    'assets/js/lock.js': 'a44038d88ccb',
+    'assets/js/count.js': 'dedf5554fc24',
+    'assets/js/account.js': '27a8bd388453',
+    'assets/js/math.js': 'dfcf73028cb0',
+    'assets/js/wheel.js': 'd4c139279de6',
+    'assets/js/theme.js': '7de64d53c28a',
+    'assets/js/home.js': '79dc6f0d1f6c',
+    'assets/js/section.js': '3bf6ad80e737',
+    'assets/js/library.js': 'e9ff014dbb29',
+    'assets/js/folders.js': '0f2e248c946a',
+    'assets/js/test.js': 'ae7ffecbc030',
+    'assets/js/read.js': 'edcfd03f6526',
+    'assets/js/exam.js': '063ccb31349c',
+    'assets/js/practice.js': 'f07c4b9c0c21',
+    'assets/js/progress.js': '0a6e848b4426',
+    'assets/js/saved.js': '485cd81a75ae',
+    'assets/js/formulas.js': '4ca3fc6d99fb',
+    'assets/js/formula-card.js': '9993fb6c257a',
+    'assets/js/about.js': 'e441178f13e6',
+    'assets/js/english.js': 'e5de072dd712',
+    'assets/js/english-ui.js': 'd32f2a81cde4',
+    'assets/js/english-core.js': 'e2c7aa4744e8',
+    'assets/js/english-say.js': 'aecd77aa12e8',
+    'assets/js/english-voice.js': 'bd7be562ea74',
+    'assets/js/english-mic.js': 'c6c8243e81a0',
+    'assets/js/english-talk.js': 'd4140f9726bf',
+    'assets/js/english-free.js': '52486961eb27',
+    'assets/js/english-partner.js': '00c673950b03',
+    'assets/js/english-phone.js': '95209faa9954',
+    'assets/js/english-tools.js': 'c238fee214bf',
+    'assets/js/english-tense.js': 'cde24dab14ae',
+    'assets/js/english-check.js': '389f1030fc10',
+    'assets/js/english-any.js': 'fcb53b4ca448',
+    'assets/js/english-translate.js': '78eb887a42dc',
+    'assets/js/english-bridge.js': '28d72f445f99',
+    'assets/js/english-roman.js': '24bbbd8da57b',
+    'assets/js/english-odia.js': '9aac90dc3c74',
+    'assets/js/english-test.js': 'ec2e458ef847'
+  }
+};
+importScripts('sw-core.js');
