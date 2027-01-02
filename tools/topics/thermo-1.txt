@@ -1,0 +1,847 @@
+## Basics: system, pressure, volume and temperature
+
+Q. A pressure cooker is heated with its valve shut, so no steam leaves. What kind of system is it?
+* Closed system
+- Open system
+- Isolated system
+- Steady flow system
+> Energy crosses the boundary, but mass does not. When the valve lets steam out, it becomes an open system.
+
+Q. Which of these comes nearest to an isolated system?
+* Hot tea in a closed thermos flask
+- Water boiling in an open pan
+- A running car engine
+- Gas in a cylinder with a moving piston
+> An isolated system exchanges neither mass nor energy. A good flask comes close to it for a short time. The universe is taken as an isolated system.
+
+Q. A turbine, a pump and a nozzle are studied as
+* open systems
+- closed systems
+- isolated systems
+- cyclic systems
+> Fluid flows in and out all the time. The fixed space that we study is called a control volume.
+
+Q. The boundary of a thermodynamic system can be
+* real or imaginary, fixed or moving
+- only real and fixed
+- only real and moving
+- only imaginary and fixed
+> The piston face is a real, moving boundary. The inlet section of a nozzle is an imaginary, fixed one.
+
+Q. Which of these is an intensive property?
+* Density
+- Mass
+- Volume
+- Total enthalpy
+> An intensive property does not depend on the mass. Pressure and temperature are intensive too. All specific properties (per kg) are intensive.
+
+Q. Which of these is an extensive property?
+* Entropy of the whole system
+- Specific volume
+- Temperature
+- Pressure
+> An extensive property grows with the mass. Volume, energy, enthalpy and entropy of a whole system are extensive.
+
+Q. A tank of gas in equilibrium is divided into two equal halves by a thin wall. What is the same in each half as before?
+* Temperature
+- Mass
+- Volume
+- Internal energy
+> Mass, volume and internal energy become half because they are extensive. Temperature, pressure and density stay as they were.
+
+Q. The ratio of two extensive properties of a system is
+* an intensive property
+- an extensive property
+- a path function
+- always equal to one
+> For example mass ÷ volume = density, and enthalpy ÷ mass = specific enthalpy.
+
+Q. A system is in thermodynamic equilibrium when it is in
+* thermal, mechanical and chemical equilibrium
+- thermal equilibrium only
+- mechanical equilibrium only
+- thermal and mechanical equilibrium only
+> The temperature is the same everywhere, no force is unbalanced, and no reaction or diffusion goes on. All three are needed.
+
+Q. How many independent intensive properties fix the state of a simple compressible pure substance?
+* Two
+- One
+- Three
+- Four
+> This is the state postulate. For superheated steam, pressure and temperature are enough to find all other properties.
+
+Q. Which of these is NOT a property of a system?
+* Work
+- Enthalpy
+- Entropy
+- Internal energy
+> Work and heat appear only when energy crosses the boundary. They depend on the path, so a system does not "have" work.
+
+Q. A process in which the first and the last state are the same is called
+* a cycle
+- a quasi-static process
+- a throttling process
+- a polytropic process
+> After a cycle every property has its old value again. So the change in internal energy, enthalpy and entropy of the system is zero.
+
+Q. Body A is in thermal equilibrium with body C, and body B is also in thermal equilibrium with C. Then A and B have the same
+* temperature
+- heat
+- pressure
+- internal energy
+> This is the zeroth law. Body C works like a thermometer. R. H. Fowler gave the law this name in 1931.
+
+Q. What is the temperature of the triple point of water on the Kelvin scale?
+* 273.16 K
+- 273.15 K
+- 373.15 K
+- 0 K
+> It is 0.01 °C. Ice, water and steam exist together there. The ice point, 273.15 K, is 0.01 K lower.
+
+Q. A body is heated from 20 °C to 60 °C. By how many kelvin does its temperature rise?
+* 40 K
+- 313 K
+- 233 K
+- 72 K
+> One degree Celsius and one kelvin are steps of the same size, so a difference has the same number on both scales. Only a single temperature needs +273.
+= 60 - 20 == 40
+
+Q. A thermometer shows 104 °F. What is this on the Celsius scale?
+* 40 °C
+- 37 °C
+- 72 °C
+- 58 °C
+> $C = \frac{5}{9}(F - 32) = \frac{5}{9} \times 72 = 40$ °C.
+= near(5 / 9 * (104 - 32), 40)
+
+Q. A thermocouple measures temperature by the
+* Seebeck effect
+- Peltier effect
+- Joule effect
+- Doppler effect
+> Two different metals are joined at two ends. When the ends have different temperatures, a small voltage appears. The Peltier effect is the reverse: a current makes one end hot and the other cold.
+
+Q. Which property is used in a resistance thermometer?
+* Electrical resistance of a platinum wire
+- Length of a mercury column
+- Voltage of two joined metals
+- Pressure of a gas
+> The resistance of platinum rises steadily with temperature. Mercury thermometers use length, thermocouples use voltage and gas thermometers use pressure or volume.
+
+Q. Why is a fast, real process drawn as a dotted line on a P–V diagram?
+* The states in between are not in equilibrium
+- The pressure is always zero
+- The volume does not change
+- The system is isolated
+> Pressure and temperature have one value for the whole system only in equilibrium. A quasi-static process passes through such states, so it can be drawn as a full line.
+
+Q. The idea of a continuum does not hold for a gas
+* at very low pressure, as in a high vacuum
+- at atmospheric pressure
+- at very high density
+- when it flows slowly through a pipe
+> In a high vacuum the molecules are far apart. Then the distance between two collisions is not small compared with the size of the vessel.
+
+Q. Classical thermodynamics uses the macroscopic approach. What does it look at?
+* The average behaviour of very many molecules
+- The speed of each single molecule
+- The structure of the atom
+- The rate at which heat flows
+> Pressure, for example, is the average effect of countless hits on the wall. The study of single molecules is statistical thermodynamics.
+
+## Basics: system, pressure, volume and temperature
+
+Q. One bar is equal to
+* 100 kPa
+- 1 kPa
+- 10 kPa
+- 1,000 kPa
+> 1 bar = 10⁵ N/m². The standard atmosphere is a little more: 101.325 kPa or 1.01325 bar.
+
+Q. Standard atmospheric pressure can hold up a mercury column of
+* 760 mm
+- 670 mm
+- 1,000 mm
+- 1,033 mm
+> In water the column would be about 10.33 m high, because mercury is 13.6 times as heavy as water.
+
+Q. A pressure gauge on an air tank reads 5 bar. The atmospheric pressure is 1 bar. What is the absolute pressure?
+* 6 bar
+- 5 bar
+- 4 bar
+- 0.2 bar
+> Absolute pressure = gauge pressure + atmospheric pressure.
+= 5 + 1 == 6
+
+Q. The vacuum gauge of a condenser shows 0.7 bar below the atmosphere. The atmospheric pressure is 1 bar. What is the absolute pressure?
+* 0.3 bar
+- 0.7 bar
+- 1.7 bar
+- 1.3 bar
+> Absolute pressure = atmospheric pressure − vacuum = 1 − 0.7 = 0.3 bar. An absolute pressure can never be negative.
+= near(1 - .7, .3)
+
+Q. Which values must be used for P and T in the gas equation PV = mRT?
+* Absolute pressure and kelvin
+- Gauge pressure and kelvin
+- Absolute pressure and degree Celsius
+- Gauge pressure and degree Celsius
+> This is the most common mistake in gas problems. Add the atmospheric pressure to the gauge reading, and add 273 to the Celsius temperature.
+
+Q. The absolute pressure of a gas is doubled at constant temperature. Its volume becomes
+* half
+- double
+- four times
+- one-fourth
+> This is Boyle's law: PV = constant.
+
+Q. At constant pressure the volume of a fixed mass of ideal gas is directly proportional to its
+* absolute temperature
+- Celsius temperature
+- absolute pressure
+- density
+> This is Charles's law. Each kelvin changes the volume by 1/273 of its volume at 0 °C.
+
+Q. The pressure in a car tyre rises after a long drive. To which process is this closest?
+* Constant volume
+- Constant pressure
+- Constant temperature
+- Constant entropy
+> The tyre hardly grows, so the heated air shows the law of Gay-Lussac: P ÷ T = constant.
+
+Q. The air in a tyre is at 300 kPa (absolute) and 300 K. It warms up to 330 K at constant volume. What is the new pressure?
+* 330 kPa
+- 300 kPa
+- 363 kPa
+- 273 kPa
+> $P_2 = P_1 \frac{T_2}{T_1} = 300 \times 1.1 = 330$ kPa.
+= near(300 * 330 / 300, 330)
+
+Q. The pressure of a gas is doubled and its absolute temperature becomes 1.5 times. What happens to its volume?
+* It becomes 0.75 times
+- It becomes 1.33 times
+- It becomes 3 times
+- It becomes 0.5 times
+> $\frac{V_2}{V_1} = \frac{P_1}{P_2} \times \frac{T_2}{T_1} = \frac{1}{2} \times 1.5 = 0.75$.
+= near(1.5 / 2, .75)
+
+Q. The density of an ideal gas is
+* $\frac{P}{RT}$
+- $\frac{RT}{P}$
+- $\frac{PT}{R}$
+- $\frac{PR}{T}$
+> From $Pv = RT$ and $\rho = \frac{1}{v}$. So a gas becomes lighter when it is heated at constant pressure. That is why hot air rises.
+
+Q. What is the density of air at 100 kPa and 300 K? (R = 0.287 kJ/kg·K)
+* About 1.16 kg/m³
+- About 0.86 kg/m³
+- About 1.84 kg/m³
+- About 2.87 kg/m³
+> $\rho = \frac{P}{RT} = \frac{100}{0.287 \times 300} = 1.16$ kg/m³.
+= near(100 / (.287 * 300), 1.16)
+
+Q. A room has a volume of 60 m³. What is the mass of its air at 100 kPa and 300 K? (R = 0.287 kJ/kg·K)
+* About 70 kg
+- About 7 kg
+- About 52 kg
+- About 110 kg
+> $m = \frac{PV}{RT} = \frac{100 \times 60}{0.287 \times 300} = 69.7$ kg. Air is heavier than most people guess.
+= near(100 * 60 / (.287 * 300), 69.7)
+
+Q. Which gas has the largest characteristic gas constant R?
+* Hydrogen
+- Oxygen
+- Nitrogen
+- Carbon dioxide
+> $R = \frac{8.314}{M}$. Hydrogen has the smallest molar mass (2), so its R is the largest: 4.157 kJ/kg·K.
+= near(8.314 / 2, 4.157)
+
+Q. What is the volume of 1 kmol of any ideal gas at 0 °C and 1 atm?
+* 22.4 m³
+- 8.314 m³
+- 1 m³
+- 101.3 m³
+> $V = \frac{8.314 \times 273.15}{101.325} = 22.4$ m³. One mole takes 22.4 litres.
+= near(8.314 * 273.15 / 101.325, 22.4)
+
+Q. Equal volumes of two ideal gases are at the same pressure and temperature. They have the same
+* number of molecules
+- mass
+- density
+- specific heat
+> This is Avogadro's law. The masses are in the ratio of the molar masses.
+
+Q. On a P–V diagram, the isotherm of a higher temperature lies
+* farther from the origin
+- nearer to the origin
+- on the same curve
+- parallel to the volume axis
+> PV = mRT, so a higher T gives a larger product PV. Two isotherms never cut each other.
+
+Q. Two constant-volume lines of the same gas are drawn on a P–T diagram. The steeper line belongs to the
+* smaller volume
+- larger volume
+- higher temperature
+- lower pressure
+> $P = \frac{mR}{V} T$ is a straight line through 0 K with the slope $\frac{mR}{V}$. A small volume makes the slope large.
+
+Q. Specific volume is the reciprocal of
+* density
+- pressure
+- mass
+- temperature
+> Its unit is m³/kg. One kilogram of water takes about 0.001 m³, and one kilogram of steam at 1 atm about 1.67 m³.
+
+## Isochoric, isobaric, isothermal and adiabatic processes
+
+Q. In an isochoric process the property that stays constant is
+* volume
+- pressure
+- temperature
+- entropy
+> The boundary does not move, so no displacement work is done. All the heat goes into internal energy.
+
+Q. An isenthalpic process is a process with constant
+* enthalpy
+- entropy
+- internal energy
+- volume
+> Throttling through a valve is the usual example. Do not mix it up with isentropic, which means constant entropy.
+
+Q. An isentropic process is
+* reversible and adiabatic
+- reversible and isothermal
+- irreversible and adiabatic
+- irreversible and isothermal
+> With no heat and no friction there is nothing that could change the entropy. Ideal turbines and compressors are taken as isentropic.
+
+Q. In the polytropic law $PV^n = C$, the value n = 0 stands for
+* a constant pressure process
+- a constant volume process
+- a constant temperature process
+- a reversible adiabatic process
+> $V^0 = 1$, so P = C. The index goes 0 (isobaric), 1 (isothermal), γ (isentropic), ∞ (isochoric).
+
+Q. For an ideal gas, $PV^n = C$ with n = 1 is
+* an isothermal process
+- an isobaric process
+- an isochoric process
+- an isentropic process
+> PV = constant means that T = constant for an ideal gas.
+
+Q. What is the index n of a reversible adiabatic process of air?
+* 1.4
+- 1
+- 0
+- 1.2
+> Here n = γ = $\frac{c_p}{c_v}$. For air γ = 1.4, for a monoatomic gas it is 1.67.
+
+Q. Heat is added to a gas at constant pressure. Where does it go?
+* Into internal energy and work
+- Into internal energy only
+- Into work only
+- Into kinetic energy only
+> The gas gets hotter and it also pushes the piston. That is why more heat is needed than at constant volume for the same rise of temperature.
+
+Q. The heat added to an ideal gas in a constant pressure process is
+* $m c_p (T_2 - T_1)$
+- $m c_v (T_2 - T_1)$
+- $m R (T_2 - T_1)$
+- $m R T \ln \frac{V_2}{V_1}$
+> $m c_v (T_2 - T_1)$ is the change of internal energy and $m R (T_2 - T_1)$ is the work. Their sum is the heat.
+
+Q. Water boils in an open pan. Which process is this?
+* Isobaric and isothermal
+- Isochoric and isothermal
+- Isobaric and adiabatic
+- Isochoric and adiabatic
+> The pressure is that of the atmosphere, and the temperature stays at about 100 °C until all the water has gone.
+
+Q. Air is heated at constant pressure. What part of the heat becomes work? (γ = 1.4)
+* About 29%
+- About 40%
+- About 60%
+- About 71%
+> $\frac{W}{Q} = \frac{R}{c_p} = \frac{\gamma - 1}{\gamma} = \frac{0.4}{1.4} = 0.286$. The other 71% raises the internal energy.
+= near(.4 / 1.4, .286)
+
+Q. A gas expands from the same state to the same final volume in different ways. Which process gives the most work?
+* Constant pressure
+- Isothermal
+- Polytropic with n = 1.2
+- Reversible adiabatic
+> Work is the area under the curve. The constant pressure line is the highest, then come the isothermal, the polytropic and the adiabatic curves.
+
+Q. Air must be compressed from 1 bar to 6 bar in a steady flow compressor. Which process needs the least work?
+* Isothermal
+- Polytropic with n = 1.2
+- Polytropic with n = 1.3
+- Reversible adiabatic
+> When the gas is kept cool, its volume stays small, so less work is needed. Cooling fins and intercoolers bring a compressor nearer to this.
+
+Q. On a P–V diagram an isochoric process is
+* a vertical line
+- a horizontal line
+- a rectangular hyperbola
+- a straight line through the origin
+> The volume is on the horizontal axis and stays the same. The area under a vertical line is zero, so the work is zero. An isobaric process is a horizontal line.
+
+Q. A bicycle pump gets warm when you pump fast. The air inside is compressed almost
+* adiabatically
+- isothermally
+- at constant pressure
+- at constant volume
+> There is no time for the heat to leave. The work raises the internal energy and so the temperature.
+
+Q. A gas is compressed very slowly in a thin metal cylinder that stands in a large water bath. The process is nearly
+* isothermal
+- adiabatic
+- isochoric
+- isenthalpic
+> Slow work and good contact let the heat flow out at once, so the gas keeps the temperature of the bath.
+
+Q. In a reversible adiabatic process of an ideal gas, $\frac{T_2}{T_1}$ is equal to
+* $\left(\frac{P_2}{P_1}\right)^{\frac{\gamma - 1}{\gamma}}$
+- $\left(\frac{P_2}{P_1}\right)^{\gamma}$
+- $\left(\frac{P_1}{P_2}\right)^{\frac{\gamma - 1}{\gamma}}$
+- $\left(\frac{V_2}{V_1}\right)^{\gamma - 1}$
+> In volumes it is $\left(\frac{V_1}{V_2}\right)^{\gamma - 1}$. Compression makes the gas hotter, so the ratio must be larger than 1 when $P_2 > P_1$.
+
+Q. Air at 300 K is compressed isentropically to $\frac{1}{32}$ of its volume. What is the final temperature? ($32^{0.4} = 4$)
+* 1,200 K
+- 900 K
+- 600 K
+- 9,600 K
+> $T_2 = T_1 \left(\frac{V_1}{V_2}\right)^{0.4} = 300 \times 4 = 1200$ K.
+= near(300 * 32 ** .4, 1200)
+
+Q. The work done by a gas in a reversible adiabatic expansion is
+* $\frac{P_1 V_1 - P_2 V_2}{\gamma - 1}$
+- $\frac{P_1 V_1 - P_2 V_2}{\gamma}$
+- $P_1 V_1 \ln \frac{V_2}{V_1}$
+- $P (V_2 - V_1)$
+> For a polytropic process write n in place of γ. The logarithm belongs to the isothermal process.
+
+Q. A gas expands into an empty space (vacuum). Why is the work zero?
+* Nothing resists the expansion
+- The volume does not change
+- The gas gets very cold
+- The gas loses heat
+> Work needs an opposing pressure. In this free expansion the volume grows, but the gas pushes against nothing.
+
+Q. In an adiabatic expansion the work done by the gas is equal to
+* the fall of its internal energy
+- the heat that it takes in
+- the rise of its enthalpy
+- the rise of its internal energy
+> Q = 0, so W = −ΔU. The gas pays for the work from its own store and becomes colder.
+
+Q. The specific heat of a gas in a polytropic process is negative when
+* 1 < n < γ
+- n = 0
+- n < 1
+- n > γ
+> In such an expansion the gas does more work than the heat it receives. So its temperature falls although heat is added.
+
+## Heat, work and internal energy
+
+Q. Which statement is right?
+* Heat is energy on its way across a boundary
+- Heat is stored in a hot body
+- Heat is a property of a system
+- Heat and temperature are the same
+> A hot body has internal energy, not heat. The energy is called heat only while it flows because of a temperature difference.
+
+Q. In the sign convention of engineers, which are positive?
+* Heat added to the system and work done by it
+- Heat added to the system and work done on it
+- Heat rejected by the system and work done by it
+- Heat rejected by the system and work done on it
+> An engine is the picture behind it: heat goes in, work comes out. With this convention the first law is Q = ΔU + W.
+
+Q. An electric heater stands inside a room. The system is the room with the heater, and the current flows in through a wire. How is this energy counted?
+* As work
+- As heat
+- As internal energy
+- As flow energy
+> Electricity could lift a weight completely, so it is work. If only the air of the room is the system, the heater gives heat to it.
+
+Q. The formula $W = \int P\,dV$ holds for
+* a quasi-static process of a closed system
+- every process of every system
+- a free expansion
+- the stirring of a liquid in a rigid tank
+> P must have one value in the whole system at each moment. In a free expansion $\int P\,dV$ is not the work, because the work is zero.
+
+Q. A paddle wheel stirs the water in a rigid, insulated tank. What happens?
+* Work enters and the water gets warmer
+- No work enters, because the volume is constant
+- Heat enters and the water gets warmer
+- Work leaves and the water gets colder
+> Work does not always need a change of volume. James Joule used such a wheel to find how much work gives one unit of heat.
+
+Q. The flow work of 1 kg of fluid is
+* $Pv$
+- $\frac{P}{v}$
+- $\frac{V^2}{2}$
+- $gz$
+> It is the work that pushes the fluid into or out of a control volume. Together with the internal energy it makes the enthalpy: $h = u + Pv$.
+
+Q. One kilowatt-hour is equal to
+* 3,600 kJ
+- 360 kJ
+- 1,000 kJ
+- 860 kJ
+> 1 kW × 3,600 s = 3,600 kJ. This is one "unit" on the electricity bill. It is about 860 kcal.
+= near(3600 / 4.1868, 860)
+
+Q. One calorie is about
+* 4.19 J
+- 1.0 J
+- 9.81 J
+- 0.24 J
+> It is the heat that warms 1 g of water by 1 °C. So 1 kcal is about 4.19 kJ. This number is called the mechanical equivalent of heat.
+
+Q. A 2 kW heater runs for 5 minutes. How much energy does it give?
+* 600 kJ
+- 10 kJ
+- 100 kJ
+- 6,000 kJ
+> 2 kJ/s × 300 s = 600 kJ.
+= 2 * 5 * 60 == 600
+
+Q. A shaft turns at 1,500 rpm with a torque of 200 N·m. What is its power?
+* 31.4 kW
+- 15.7 kW
+- 300 kW
+- 62.8 kW
+> $P = \frac{2 \pi N T}{60} = \frac{2 \pi \times 1500 \times 200}{60} = 31{,}416$ W.
+= near(2 * pi * 1500 * 200 / 60, 31416)
+
+Q. A spring with a stiffness of 200 kN/m is pressed by 0.1 m from its free length. How much work is stored?
+* 1 kJ
+- 2 kJ
+- 10 kJ
+- 20 kJ
+> $W = \frac{1}{2} k x^2 = \frac{1}{2} \times 200 \times 0.1^2 = 1$ kJ.
+= near(.5 * 200 * .1 ** 2, 1)
+
+Q. The pressure of a gas rises in a straight line from 100 kPa to 300 kPa while its volume grows from 0.1 m³ to 0.3 m³. What is the work?
+* 40 kJ
+- 20 kJ
+- 60 kJ
+- 80 kJ
+> The area is a trapezium: mean pressure × change of volume = 200 × 0.2 = 40 kJ.
+= near((100 + 300) / 2 * .2, 40)
+
+Q. A cycle runs clockwise on a P–V diagram. It is
+* an engine that gives work
+- a refrigerator that takes in work
+- a cycle with no work
+- an impossible cycle
+> The enclosed area is the net work. Anticlockwise cycles, such as refrigerators and heat pumps, need work.
+
+Q. Heat that raises the temperature of a body without changing its phase is called
+* sensible heat
+- latent heat
+- heat of fusion
+- heat of reaction
+> A thermometer can sense it. Latent ("hidden") heat changes the phase while the temperature stays the same.
+
+Q. How much heat melts 2 kg of ice at 0 °C into water at 0 °C? (L = 335 kJ/kg)
+* 670 kJ
+- 335 kJ
+- 167.5 kJ
+- 838 kJ
+> Q = mL = 2 × 335 = 670 kJ. The same heat would warm 2 kg of water by 80 °C.
+= 2 * 335 == 670 and near(670 / (2 * 4.187), 80)
+
+Q. Which form of energy can be turned completely into work in an ideal machine?
+* Electrical energy
+- Heat at 500 °C
+- Heat at 100 °C
+- Internal energy of the air
+> Electricity and mechanical energy are high-grade energy. Heat can be turned into work only in part, as the second law says.
+
+## Heat, work and internal energy
+
+Q. Whose paddle-wheel experiment showed that work and heat are equivalent?
+* James Joule
+- Sadi Carnot
+- Rudolf Clausius
+- Lord Kelvin
+> A falling weight turned a wheel in water, and the water became warmer. He did it in the 1840s. The unit of energy has his name.
+
+Q. The first law of thermodynamics is a form of the law of conservation of
+* energy
+- mass
+- momentum
+- entropy
+> Energy changes its form, but its total stays the same. Entropy is not conserved.
+
+Q. A machine that gives work for ever without taking in any energy is called
+* a perpetual motion machine of the first kind
+- a perpetual motion machine of the second kind
+- a Carnot engine
+- a heat pump
+> It would break the first law. A machine of the second kind breaks the second law: it would turn all the heat of one reservoir into work.
+
+Q. The internal energy of a system is mainly the energy of
+* its molecules: their motion and their forces
+- the motion of the system as a whole
+- its height above the ground
+- the heat that flows through it
+> Kinetic and potential energy of the whole system are counted separately: $E = U + KE + PE$.
+
+Q. For an ideal gas the equation $\Delta U = m c_v \Delta T$ holds
+* for every process
+- only at constant volume
+- only at constant pressure
+- only in an adiabatic process
+> Internal energy is a property and depends only on the temperature of an ideal gas. So the path does not matter, although $c_v$ is named after constant volume.
+
+Q. 2 kg of air is heated from 300 K to 400 K. What is the rise of its internal energy? ($c_v$ = 0.718 kJ/kg·K)
+* 143.6 kJ
+- 201 kJ
+- 71.8 kJ
+- 57.4 kJ
+> ΔU = 2 × 0.718 × 100 = 143.6 kJ. With $c_p$ you would get the change of enthalpy, 201 kJ.
+= near(2 * .718 * 100, 143.6) and near(2 * 1.005 * 100, 201)
+
+Q. A gas loses 50 kJ of heat while 120 kJ of work is done on it. The change of its internal energy is
+* +70 kJ
+- −70 kJ
+- +170 kJ
+- −170 kJ
+> Q = −50 and W = −120. ΔU = Q − W = −50 + 120 = +70 kJ.
+= -50 - (-120) == 70
+
+Q. An insulated gas does 80 kJ of work. Its internal energy
+* falls by 80 kJ
+- rises by 80 kJ
+- does not change
+- falls by 40 kJ
+> Q = 0, so ΔU = −W = −80 kJ.
+
+Q. In a cycle the four heat transfers are +100 kJ, −30 kJ, +20 kJ and −10 kJ. What is the net work?
+* 80 kJ
+- 120 kJ
+- 160 kJ
+- 40 kJ
+> In a cycle the net heat is equal to the net work, because the internal energy comes back to its first value.
+= 100 - 30 + 20 - 10 == 80
+
+Q. A system goes from state 1 to 2 along path A with Q = 180 kJ and W = 130 kJ. Along path B the work is 40 kJ. What is the heat along path B?
+* 90 kJ
+- 50 kJ
+- 180 kJ
+- 220 kJ
+> ΔU = 180 − 130 = 50 kJ is the same for both paths. On path B: Q = 50 + 40 = 90 kJ.
+= (180 - 130) + 40 == 90
+
+Q. The internal energy of a system rises by 50 kJ from state 1 to 2. On the way back, 60 kJ of work is done on the system. How much heat flows on the way back?
+* 110 kJ leaves the system
+- 110 kJ enters the system
+- 10 kJ leaves the system
+- 10 kJ enters the system
+> Q = ΔU + W = −50 + (−60) = −110 kJ. The minus sign means that heat leaves.
+= -50 + -60 == -110
+
+Q. A refrigerator runs with its door open in a closed, insulated room. The room gets
+* warmer
+- colder
+- neither warmer nor colder
+- colder first, and then it stays cold
+> Only electrical energy enters the room, and nothing leaves. By the first law the internal energy of the room rises.
+
+Q. A fan runs in a closed and insulated room. The temperature of the air
+* rises slowly
+- falls slowly
+- stays the same
+- falls to that of the blades
+> The work of the motor ends up as internal energy of the air. You feel cool only because the moving air dries the skin.
+
+Q. 200 kJ of heat is given to a gas in a rigid tank. Which is right?
+* W = 0 and ΔU = 200 kJ
+- W = 200 kJ and ΔU = 0
+- W = 100 kJ and ΔU = 100 kJ
+- W = −200 kJ and ΔU = 400 kJ
+> The volume of a rigid tank cannot change, so the gas does no work and keeps all the energy.
+
+Q. What does the first law NOT tell us?
+* In which direction a process goes
+- That energy is conserved
+- How heat, work and internal energy are related
+- That internal energy is a property
+> A cup of tea that gets hotter by cooling the room would not break the first law. The second law forbids it.
+
+Q. 100 kJ of heat is given to air at constant pressure. How much goes into internal energy? (γ = 1.4)
+* 71.4 kJ
+- 28.6 kJ
+- 40 kJ
+- 100 kJ
+> $\frac{\Delta U}{Q} = \frac{c_v}{c_p} = \frac{1}{\gamma} = 0.714$. The remaining 28.6 kJ is work.
+= near(100 / 1.4, 71.4)
+
+Q. Air at 300 K flows from a large pipe into an empty, insulated tank until the pressures are equal. What is the temperature in the tank? (γ = 1.4)
+* 420 K
+- 300 K
+- 214 K
+- 360 K
+> The flow work of the entering air becomes internal energy: $c_v T_2 = c_p T_1$, so $T_2 = \gamma T_1 = 1.4 \times 300 = 420$ K.
+= near(1.4 * 300, 420)
+
+Q. The internal energy of 1 kmol of a monoatomic ideal gas is
+* $\frac{3}{2} \bar{R} T$
+- $\frac{5}{2} \bar{R} T$
+- $\frac{7}{2} \bar{R} T$
+- $\bar{R} T$
+> Its atoms can move in three directions, and each gives $\frac{1}{2}\bar{R}T$. A diatomic gas also turns, so it has $\frac{5}{2}\bar{R}T$.
+
+Q. The energy of an isolated system
+* always stays constant
+- always increases
+- always decreases
+- becomes zero in the end
+> Neither heat nor work nor mass crosses its boundary. Its entropy can still grow, and that is the second law.
+
+## Enthalpy, specific heats and throttling
+
+Q. Enthalpy H is equal to
+* $U + PV$
+- $U - PV$
+- $U - TS$
+- $P + UV$
+> U − TS is the Helmholtz function. The word enthalpy comes from a Greek word for "to warm".
+
+Q. The heat added to a closed system at constant pressure is equal to the change of its
+* enthalpy
+- internal energy
+- entropy
+- volume
+> Q = ΔU + PΔV = ΔH. That is why boilers and heaters are calculated with enthalpy.
+
+Q. For steam at 200 kPa, u = 2,500 kJ/kg and v = 0.9 m³/kg. What is the enthalpy?
+* 2,680 kJ/kg
+- 2,320 kJ/kg
+- 2,500 kJ/kg
+- 2,722 kJ/kg
+> h = u + Pv = 2,500 + 200 × 0.9 = 2,680 kJ/kg. With P in kPa and v in m³/kg, the product is in kJ/kg.
+= near(2500 + 200 * .9, 2680)
+
+Q. 3 kg of air is heated from 300 K to 350 K. By how much does its enthalpy rise? ($c_p$ = 1.005 kJ/kg·K)
+* About 151 kJ
+- About 108 kJ
+- About 50 kJ
+- About 302 kJ
+> ΔH = 3 × 1.005 × 50 = 150.75 kJ.
+= near(3 * 1.005 * 50, 150.75)
+
+Q. For the same rise of temperature of an ideal gas, the ratio $\frac{\Delta H}{\Delta U}$ is equal to
+* γ
+- R
+- $\frac{1}{\gamma}$
+- 1
+> $\Delta H = m c_p \Delta T$ and $\Delta U = m c_v \Delta T$, so the ratio is $\frac{c_p}{c_v}$.
+
+Q. Why is $c_p$ of a gas larger than $c_v$?
+* At constant pressure the gas also does work
+- At constant pressure the gas has more mass
+- At constant volume the gas loses heat
+- At constant volume the gas does more work
+> Part of the heat pushes the surroundings away. The difference for an ideal gas is $c_p - c_v = R$.
+
+Q. For which substances are $c_p$ and $c_v$ almost equal?
+* Solids and liquids
+- Monoatomic gases
+- Diatomic gases
+- Superheated vapours
+> Their volume hardly changes on heating, so almost no work is done. We simply write one specific heat c.
+
+Q. For an ideal gas $c_v$ is equal to
+* $\frac{R}{\gamma - 1}$
+- $\frac{\gamma R}{\gamma - 1}$
+- $R(\gamma - 1)$
+- $\frac{\gamma - 1}{R}$
+> For air: $\frac{0.287}{0.4} = 0.718$ kJ/kg·K. Multiply by γ and you get $c_p$.
+= near(.287 / .4, .718, .002)
+
+Q. A gas has $c_p$ = 2.2 kJ/kg·K and $c_v$ = 1.7 kJ/kg·K. What is its gas constant?
+* 0.5 kJ/kg·K
+- 3.9 kJ/kg·K
+- 1.29 kJ/kg·K
+- 0.77 kJ/kg·K
+> $R = c_p - c_v = 0.5$ kJ/kg·K. The value 1.29 is the ratio γ.
+= near(2.2 - 1.7, .5) and near(2.2 / 1.7, 1.29)
+
+Q. The more atoms the molecule of a gas has, the
+* smaller is its γ
+- larger is its γ
+- nearer is its γ to 2
+- nearer is its γ to zero
+> Monoatomic 1.67, diatomic 1.4, and about 1.3 for three atoms and more. γ is always larger than 1.
+
+Q. What is the specific heat of a gas in a reversible adiabatic process?
+* Zero
+- Infinite
+- Equal to $c_p$
+- Equal to $c_v$
+> The temperature changes, but no heat is added: $c = \frac{\delta Q}{m\,dT} = 0$. In an isothermal process it is infinite.
+
+Q. What is the enthalpy of evaporation of water at 1 atm?
+* About 2,257 kJ/kg
+- About 335 kJ/kg
+- About 4,187 kJ/kg
+- About 1,005 kJ/kg
+> 335 kJ/kg melts ice. To turn water at 100 °C into steam takes more than five times the heat that warms it from 0 °C to 100 °C.
+= 2257 / (4.187 * 100) > 5
+
+Q. When the pressure rises, the enthalpy of evaporation of water
+* falls
+- rises
+- stays the same
+- becomes infinite
+> At the critical pressure (221 bar) it is zero: water and steam become one. So a high-pressure boiler needs less latent heat.
+
+Q. The enthalpy of wet steam with dryness fraction x is
+* $h_f + x h_{fg}$
+- $x h_f + h_{fg}$
+- $x (h_f + h_{fg})$
+- $h_g + x h_{fg}$
+> All the water is first heated ($h_f$), but only the part x has taken up latent heat.
+
+Q. The difference of the molar specific heats, $\bar{C}_p - \bar{C}_v$, is for every ideal gas
+* 8.314 kJ/kmol·K
+- 0.287 kJ/kmol·K
+- 4.187 kJ/kmol·K
+- 1.4 kJ/kmol·K
+> It is the universal gas constant. 0.287 kJ/kg·K is the constant of 1 kg of air.
+
+Q. The specific heat $c_p$ is defined as
+* $\left(\frac{\partial h}{\partial T}\right)_P$
+- $\left(\frac{\partial u}{\partial T}\right)_P$
+- $\left(\frac{\partial h}{\partial T}\right)_V$
+- $\left(\frac{\partial h}{\partial P}\right)_T$
+> In the same way $c_v = \left(\frac{\partial u}{\partial T}\right)_V$. Remember the pairs: P with h, V with u.
+
+Q. 1 kg of water at 80 °C is mixed with 3 kg of water at 20 °C. What is the final temperature?
+* 35 °C
+- 50 °C
+- 40 °C
+- 65 °C
+> Heat lost = heat gained: 1 × (80 − T) = 3 × (T − 20), so T = 140 ÷ 4 = 35 °C.
+= near((80 + 3 * 20) / 4, 35)
+
+Q. An ideal gas expands isothermally. The change of its enthalpy is
+* zero
+- equal to the work done
+- equal to the heat added
+- negative
+> h = u + RT depends only on the temperature. Heat and work are equal to each other, but both u and h stay the same.
+
+Q. In an exothermic reaction at constant pressure, the enthalpy of the substances
+* decreases
+- increases
+- stays the same
+- becomes zero
+> The products have less enthalpy than the reactants, and the difference leaves as heat. Burning fuel is the best known case.
