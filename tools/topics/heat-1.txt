@@ -1,0 +1,1059 @@
+## Modes of heat transfer and thermal conductivity
+
+Q. Heat flows from one body to another only if there is a difference of
+* temperature
+- pressure
+- mass
+- volume
+> It flows by itself from the hotter to the colder body. This is the second law of thermodynamics.
+
+Q. Which mode of heat transfer needs no material between the two bodies?
+* Radiation
+- Conduction
+- Free convection
+- Forced convection
+> The heat of the sun reaches the earth through empty space in this way.
+
+Q. Heat transfer through a solid without movement of its parts is called
+* conduction
+- convection
+- radiation
+- diffusion of mass
+> The energy is handed on by vibrating atoms and, in metals, by free electrons.
+
+Q. Heat transfer between a surface and a moving fluid is called
+* convection
+- conduction
+- radiation
+- evaporation
+> Close to the surface the fluid is at rest, and there the heat passes by conduction.
+
+Q. A metal spoon in hot tea gets hot at its handle mainly by
+* conduction
+- convection
+- radiation
+- evaporation
+> A wooden spoon stays cool, because wood conducts heat badly.
+
+Q. The heating of water in a pan from below spreads mainly by
+* free convection
+- radiation
+- conduction
+- forced convection
+> The hot water is lighter and rises, and colder water takes its place.
+
+Q. Why is the freezer of an old refrigerator at the top?
+* Cold air is heavier and sinks
+- Cold air is lighter and rises
+- The compressor is at the top
+- Heat is only conducted upward
+> This natural circulation cools the whole cabinet without a fan.
+
+Q. Fourier's law for conduction in one direction is
+* $q = -k \frac{dT}{dx}$
+- $q = k \frac{d^2T}{dx^2}$
+- $q = -h \frac{dT}{dx}$
+- $q = k T^4$
+> The minus sign shows that heat flows towards the lower temperature.
+
+Q. Newton's law of cooling is
+* $Q = h A (T_s - T_f)$
+- $Q = k A (T_s - T_f)$
+- $Q = \sigma A (T_s^4 - T_f^4)$
+- $Q = \frac{h A}{T_s - T_f}$
+> h is the heat transfer coefficient. It is not a property of the fluid alone: it depends on the flow as well.
+
+Q. What is the SI unit of thermal conductivity?
+* W/m·K
+- W/m²·K
+- W/m²
+- J/kg·K
+> W/m²·K is the unit of the heat transfer coefficient.
+
+Q. What is the SI unit of the heat transfer coefficient?
+* W/m²·K
+- W/m·K
+- W/K
+- m²·K/W
+> The overall heat transfer coefficient U has the same unit.
+
+Q. What is the SI unit of heat flux?
+* W/m²
+- W
+- J
+- W/m
+> It is the heat flow through one square metre.
+
+Q. Which of these materials has the highest thermal conductivity?
+* Diamond
+- Silver
+- Copper
+- Aluminium
+> Pure diamond has about 2,000 W/m·K or more, silver about 420, copper about 390 and aluminium about 205 to 235.
+
+Q. What is the correct order of thermal conductivity, from high to low?
+* Silver, copper, aluminium, steel
+- Copper, silver, steel, aluminium
+- Aluminium, copper, silver, steel
+- Steel, aluminium, copper, silver
+> Good conductors of electricity are good conductors of heat as well.
+
+Q. The thermal conductivity of water at room temperature is about
+* 0.6 W/m·K
+- 6 W/m·K
+- 60 W/m·K
+- 0.026 W/m·K
+> Air has about 0.026 W/m·K and ice about 2.2 W/m·K.
+
+Q. Why are wool, cork and glass wool good insulators?
+* They hold still air in small spaces
+- They are made of metal
+- They are heavy
+- They reflect all heat
+> Still air conducts very little. If the air could move, convection would carry heat.
+
+Q. The thermal conductivity of a pure metal at rising temperature in general
+* falls
+- rises strongly
+- stays exactly the same
+- becomes zero
+> The stronger vibrations of the atoms disturb the free electrons.
+
+Q. The thermal conductivity of a gas at rising temperature
+* rises
+- falls
+- stays the same
+- becomes negative
+> The molecules move faster and carry the energy more quickly. Light gases such as hydrogen conduct best.
+
+Q. Which gas has the highest thermal conductivity?
+* Hydrogen
+- Air
+- Carbon dioxide
+- Oxygen
+> Its molecules are the lightest and fastest. So large electric generators are cooled with it.
+
+Q. Compared with pure copper, an alloy of copper such as brass conducts heat
+* worse
+- better
+- equally well
+- not at all
+> Foreign atoms disturb the movement of the electrons. Even a small amount of them has a strong effect.
+
+Q. The Wiedemann–Franz law connects the thermal conductivity of metals with their
+* electrical conductivity
+- density
+- melting point
+- hardness
+> The ratio $\frac{k}{\sigma T}$ is nearly the same for all metals. It is called the Lorenz number.
+
+Q. Which of these is equal to the thermal diffusivity?
+* $\frac{k}{\rho c_p}$
+- $\frac{\rho c_p}{k}$
+- $\frac{k \rho}{c_p}$
+- $k \rho c_p$
+> It tells how fast a change of temperature spreads in a material. Its unit is m²/s.
+
+Q. A material with a large thermal diffusivity
+* reaches a steady temperature quickly
+- stores very much heat and warms up slowly
+- is always an insulator
+- has a large density
+> Metals have large values. Wood and brick react slowly.
+
+Q. A slab is 0.1 m thick and has k = 0.5 W/m·K. Its faces are at 60 °C and 20 °C. What is the heat flux?
+* 200 W/m²
+- 20 W/m²
+- 2 W/m²
+- 800 W/m²
+> 0.5 × 40 ÷ 0.1 = 200 W/m².
+= near(.5 * 40 / .1, 200)
+
+Q. A surface of 2 m² at 80 °C is cooled by air at 30 °C with h = 20 W/m²·K. How much heat does it lose?
+* 2,000 W
+- 1,000 W
+- 3,200 W
+- 40 W
+> 20 × 2 × 50 = 2,000 W.
+= 20 * 2 * 50 == 2000
+
+Q. Through a wall of 10 m² flow 500 W. Its thickness is 0.2 m and the temperature difference 20 °C. What is its thermal conductivity?
+* 0.5 W/m·K
+- 5 W/m·K
+- 0.05 W/m·K
+- 2 W/m·K
+> k = 500 × 0.2 ÷ (10 × 20) = 0.5.
+= near(500 * .2 / (10 * 20), .5)
+
+Q. Two slabs of the same size and temperature difference have k = 2 and k = 8 W/m·K. The heat flow through the second one is
+* 4 times as large
+- one-fourth
+- 16 times as large
+- the same
+> The heat flow is proportional to k.
+
+Q. A thermos flask has a vacuum between two silvered walls. The silver mainly reduces
+* radiation
+- conduction
+- convection
+- evaporation
+> The vacuum stops conduction and convection. The stopper stops evaporation and the escape of warm air.
+
+Q. Why does a metal chair feel colder than a wooden chair in the same cold room?
+* Metal carries heat away from the hand faster
+- Metal has a lower temperature
+- Wood makes its own heat
+- Metal reflects the cold
+> Both have the temperature of the room.
+
+Q. Why do two thin blankets keep a person warmer than one blanket with the same total thickness?
+* There is a layer of air between them
+- They are heavier
+- They make more heat
+- They have a higher conductivity
+> Air is a bad conductor as long as it cannot move.
+
+Q. The land and sea breezes at the coast are an example of
+* free convection
+- conduction
+- radiation only
+- forced convection
+> In the day the land gets hotter than the sea. Its air rises, and cool air comes from the sea.
+
+Q. In which material is heat conducted mainly by free electrons?
+* Copper
+- Glass
+- Wood
+- Air
+> In solids without free electrons, only the vibrations of the lattice carry heat.
+
+Q. A material that has the same conductivity in all directions is called
+* isotropic
+- anisotropic
+- homogeneous
+- black
+> Wood conducts heat better along its grain than across it, so it is anisotropic.
+
+Q. In steady conduction, the temperature at a point
+* does not change with time
+- is the same at all points
+- changes with time
+- is zero
+> It may be different from point to point.
+
+Q. Which heat transfer is the largest from a red-hot furnace wall to a person at some distance?
+* Radiation
+- Conduction through the air
+- Free convection
+- Evaporation
+> It grows with the fourth power of the absolute temperature. A simple screen protects from it.
+
+Q. A light bulb with an inert gas loses heat from its filament to the glass by
+* convection and radiation
+- conduction only
+- radiation only
+- evaporation only
+> In an evacuated bulb it would be almost only radiation.
+
+Q. A copper rod and an iron rod are coated with wax and heated at one end. On which rod does the wax melt farther in the end?
+* Copper
+- Iron
+- On both equally far
+- On none
+> This is the experiment of Ingen-Hausz. The distance squared is proportional to k.
+
+Q. Asbestos is no longer used as an insulator because
+* its fibres harm the lungs
+- it conducts heat well
+- it melts easily
+- it is too heavy
+> Glass wool, rock wool and ceramic fibre are used in its place.
+
+## Conduction through walls, pipes and spheres
+
+Q. The thermal resistance of a plane wall is
+* $\frac{L}{kA}$
+- $\frac{kA}{L}$
+- $\frac{kL}{A}$
+- $\frac{1}{kL}$
+> Heat flow = temperature difference ÷ resistance, like Ohm's law for electricity.
+
+Q. In the comparison of heat flow with electric current, the temperature difference stands for
+* voltage
+- current
+- resistance
+- power
+> The heat flow stands for the current.
+
+Q. The thermal resistance of convection at a surface is
+* $\frac{1}{hA}$
+- $hA$
+- $\frac{h}{A}$
+- $\frac{A}{h}$
+> Its unit is K/W, as for conduction.
+
+Q. Layers of a wall lie one behind the other. Their thermal resistances are
+* added
+- multiplied
+- subtracted
+- averaged
+> They are in series. For heat paths side by side, the reciprocal values are added.
+
+Q. A wall has the resistances 0.2, 0.5 and 0.3 K/W in series and a temperature difference of 100 °C. What is the heat flow?
+* 100 W
+- 200 W
+- 50 W
+- 1,000 W
+> 100 ÷ (0.2 + 0.5 + 0.3) = 100 W.
+= near(100 / 1, 100)
+
+Q. Two heat paths with resistances of 2 K/W and 2 K/W lie side by side. What is the resistance of both together?
+* 1 K/W
+- 4 K/W
+- 2 K/W
+- 0.5 K/W
+> Half of one, because the heat has two equal ways.
+= 1 / (1 / 2 + 1 / 2) == 1
+
+Q. In steady conduction through a plane wall with constant k and no heat source, the temperature changes
+* in a straight line
+- along a parabola
+- as a logarithm
+- as an exponential function
+> In a pipe wall it is a logarithm, and in a hollow sphere it changes with 1/r.
+
+Q. In steady conduction through the wall of a pipe, the temperature changes with the radius
+* as a logarithm
+- in a straight line
+- as a parabola
+- as an exponential function
+> The same heat passes through a larger area outside, so the gradient is smaller there.
+
+Q. The heat flow through the wall of a pipe of length L is
+* $\frac{2 \pi k L (T_1 - T_2)}{\ln \frac{r_2}{r_1}}$
+- $\frac{2 \pi k L (T_1 - T_2)}{r_2 - r_1}$
+- $\frac{4 \pi k (T_1 - T_2)}{\ln \frac{r_2}{r_1}}$
+- $\frac{k L (T_1 - T_2)}{2 \pi \ln \frac{r_2}{r_1}}$
+> The thermal resistance is $\frac{\ln \frac{r_2}{r_1}}{2 \pi k L}$.
+
+Q. The heat flow through a hollow sphere is
+* $\frac{4 \pi k r_1 r_2 (T_1 - T_2)}{r_2 - r_1}$
+- $\frac{4 \pi k (T_1 - T_2)}{r_2 - r_1}$
+- $\frac{2 \pi k r_1 r_2 (T_1 - T_2)}{r_2 - r_1}$
+- $\frac{4 \pi k r_1 r_2 (T_1 - T_2)}{\ln \frac{r_2}{r_1}}$
+> A ball has the smallest surface for a given volume, so cold liquids are stored in spheres.
+
+Q. The mean area that is used to treat a pipe wall like a plane wall is
+* the logarithmic mean of the inner and outer area
+- the arithmetic mean of both
+- the geometric mean of both
+- the inner area
+> For a sphere it is the geometric mean, $\sqrt{A_1 A_2}$.
+
+Q. The mean area that is used to treat a hollow sphere like a plane wall is
+* $\sqrt{A_1 A_2}$
+- $\frac{A_1 + A_2}{2}$
+- $\frac{A_2 - A_1}{\ln \frac{A_2}{A_1}}$
+- $A_2 - A_1$
+> This is the geometric mean: $4 \pi r_1 r_2$.
+
+Q. What is the logarithmic mean area of a pipe wall with the inner area 1 m² and the outer area 2.718 m²?
+* 1.718 m²
+- 1.859 m²
+- 1.649 m²
+- 2.718 m²
+> (2.718 − 1) ÷ ln 2.718 = 1.718 ÷ 1.
+= near(1.718 / ln(2.718), 1.718)
+
+Q. What is the critical radius of insulation for a wire or a pipe?
+* $\frac{k}{h}$
+- $\frac{h}{k}$
+- $\frac{2k}{h}$
+- $\frac{k}{2h}$
+> k belongs to the insulation and h to the outer surface.
+
+Q. What is the critical radius of insulation for a sphere?
+* $\frac{2k}{h}$
+- $\frac{k}{h}$
+- $\frac{k}{2h}$
+- $\frac{3k}{h}$
+> It is twice the value of a cylinder.
+
+Q. At the critical radius of insulation, the heat loss of a pipe is
+* largest
+- smallest
+- zero
+- equal to that of the bare pipe
+> The sum of the two resistances is the smallest there. More insulation beyond this radius lowers the loss.
+
+Q. Insulation has k = 0.1 W/m·K, and the outer coefficient is h = 10 W/m²·K. What is the critical radius for a pipe?
+* 10 mm
+- 100 mm
+- 1 mm
+- 20 mm
+> 0.1 ÷ 10 = 0.01 m.
+= near(.1 / 10 * 1000, 10)
+
+Q. A pipe has an outer radius of 50 mm, and the critical radius is 10 mm. Insulation on it
+* lowers the heat loss from the first layer on
+- raises the heat loss at first
+- has no effect
+- raises the heat loss at every thickness
+> The pipe is already larger than the critical radius. This is the usual case of steam pipes.
+
+Q. Why does a plane wall have no critical thickness of insulation?
+* Its outer area does not grow with the insulation
+- It has no convection outside
+- Its conductivity is zero
+- It is always thin
+> Each added layer only adds resistance.
+
+Q. Two insulating materials of the same thickness are put around a hot pipe. For the smallest heat loss, the better one (lower k) should be
+* next to the pipe
+- outside
+- in any place, it makes no difference
+- mixed with the other one
+> The inner layer has the smaller mean area and so a larger share of the resistance. For a plane wall the order does not matter.
+
+Q. The general equation of heat conduction with constant k is $\nabla^2 T + \frac{q_g}{k} =$
+* $\frac{1}{\alpha} \frac{\partial T}{\partial t}$
+- $\alpha \frac{\partial T}{\partial t}$
+- $\frac{\partial^2 T}{\partial t^2}$
+- $\frac{k}{\alpha} T$
+> $q_g$ is the heat generated per unit volume and α the thermal diffusivity.
+
+Q. Heat is generated evenly in a plane wall whose faces have the same temperature. The temperature across the wall is
+* a parabola with its top in the middle
+- a straight line
+- constant
+- a logarithm
+> The heat flow is zero in the middle and grows towards both faces.
+
+Q. In a wall of thickness 2L with even heat generation $q_g$, the middle is hotter than the faces by
+* $\frac{q_g L^2}{2k}$
+- $\frac{q_g L^2}{k}$
+- $\frac{q_g L}{2k}$
+- $\frac{q_g L^2}{4k}$
+> For a long solid rod of radius R it is $\frac{q_g R^2}{4k}$, and for a ball $\frac{q_g R^2}{6k}$.
+
+Q. In a long wire with the radius R and even heat generation, the centre is hotter than the surface by
+* $\frac{q_g R^2}{4k}$
+- $\frac{q_g R^2}{2k}$
+- $\frac{q_g R^2}{6k}$
+- $\frac{q_g R}{4k}$
+> The highest temperature is always at the axis.
+
+Q. A furnace wall is 0.25 m thick with k = 1 W/m·K. Its heat flux is 1,000 W/m². What is the temperature drop in the wall?
+* 250 °C
+- 25 °C
+- 400 °C
+- 4,000 °C
+> 1,000 × 0.25 ÷ 1 = 250 °C.
+= 1000 * .25 == 250
+
+Q. The thickness of a plane wall is doubled while the face temperatures stay the same. The heat flow becomes
+* half
+- double
+- one-fourth
+- the same
+> The resistance of the wall is twice as large.
+
+Q. Two rods of the same size with conductivities $k_1$ and $k_2$ are joined end to end. Their equivalent conductivity is
+* $\frac{2 k_1 k_2}{k_1 + k_2}$
+- $\frac{k_1 + k_2}{2}$
+- $\sqrt{k_1 k_2}$
+- $k_1 + k_2$
+> This is the harmonic mean. For rods side by side it is $\frac{k_1 + k_2}{2}$.
+
+Q. A rod of k = 100 W/m·K and a rod of k = 300 W/m·K of the same size are joined end to end. What is the equivalent conductivity?
+* 150 W/m·K
+- 200 W/m·K
+- 400 W/m·K
+- 173 W/m·K
+> 2 × 100 × 300 ÷ 400 = 150.
+= 2 * 100 * 300 / 400 == 150
+
+Q. Two rods of equal size are joined end to end. The free ends are at 100 °C and 0 °C. The first rod has 3 times the conductivity of the second. What is the temperature of the joint?
+* 75 °C
+- 50 °C
+- 25 °C
+- 33 °C
+> The resistances are as 1 : 3, so one-fourth of the drop is in the first rod.
+= 100 - 100 * 1 / 4 == 75
+
+Q. The overall heat transfer coefficient of a plane wall between two fluids is given by $\frac{1}{U} =$
+* $\frac{1}{h_1} + \frac{L}{k} + \frac{1}{h_2}$
+- $h_1 + \frac{k}{L} + h_2$
+- $\frac{1}{h_1} + \frac{k}{L} + \frac{1}{h_2}$
+- $\frac{h_1 h_2}{h_1 + h_2}$
+> U is always smaller than the smallest of its parts.
+
+Q. A wall has $h_1$ = 10 and $h_2$ = 40 W/m²·K on its sides. Its own resistance is so small that it can be left out. What is U?
+* 8 W/m²·K
+- 50 W/m²·K
+- 25 W/m²·K
+- 12.5 W/m²·K
+> 1 ÷ (0.1 + 0.025) = 8.
+= near(1 / (.1 + .025), 8)
+
+Q. Two rough surfaces are pressed together. Which step lowers the contact resistance?
+* Putting a thin film of thermal grease between them
+- Making the surfaces rougher
+- Pressing them less
+- Leaving air in the gap
+> The grease pushes the air out. It is used between a computer chip and its cooler.
+
+Q. The R-value of an insulation is its
+* thickness ÷ conductivity
+- conductivity ÷ thickness
+- density ÷ conductivity
+- area × conductivity
+> It is the resistance of one square metre, in m²·K/W.
+
+Q. Ice forms on a lake. Why does the growth of the ice layer get slower and slower?
+* The ice layer adds more and more resistance
+- The water gets warmer
+- The air gets warmer
+- Ice has no conductivity
+> The heat of freezing must pass through the ice to the air. The thickness grows with the square root of time.
+
+Q. In steady conduction through a tapering rod with insulated sides, the heat flux is the largest
+* at the smaller end
+- at the larger end
+- in the middle
+- at no place, it is the same everywhere
+> The heat flow is the same in every section, and flux = flow ÷ area.
+
+Q. A steam pipe carries 40 W/m of heat loss without lagging. The lagging makes the total resistance 5 times as large. What is the new loss?
+* 8 W/m
+- 200 W/m
+- 35 W/m
+- 20 W/m
+> 40 ÷ 5 = 8 W/m.
+= 40 / 5 == 8
+
+## Fins and unsteady conduction
+
+Q. Fins are put on a surface to
+* raise the heat transfer by a larger area
+- raise the heat transfer coefficient only
+- lower the heat transfer
+- make the surface stronger
+> Motorcycle engines, radiators and transformers have them.
+
+Q. On which side of a wall should fins be fixed?
+* On the side with the smaller heat transfer coefficient
+- On the side with the larger heat transfer coefficient
+- On the hotter side in every case
+- On the side with the liquid
+> The resistance there is the largest. In a car radiator the fins are on the air side.
+
+Q. Fin efficiency is the ratio of
+* the actual heat flow to the heat flow if the whole fin had the base temperature
+- the heat flow with the fin to the heat flow without the fin
+- the area of the fin to the area of the base
+- the tip temperature to the base temperature
+> The ratio of the heat flow with and without the fin is the effectiveness.
+
+Q. Fin effectiveness is the ratio of
+* the heat flow with the fin to the heat flow without the fin
+- the actual to the largest possible heat flow of the fin
+- the length to the thickness of the fin
+- the conductivity of the fin to that of air
+> It should be more than about 2, or the fin is not worth its cost.
+
+Q. The fin parameter m of a long fin is (P = perimeter, A = section)
+* $\sqrt{\frac{hP}{kA}}$
+- $\sqrt{\frac{kA}{hP}}$
+- $\frac{hP}{kA}$
+- $\sqrt{hPkA}$
+> Its unit is 1/m.
+
+Q. The heat flow through an infinitely long fin is (θ = base temperature − fluid temperature)
+* $\sqrt{hPkA}\, \theta$
+- $\sqrt{\frac{hP}{kA}}\, \theta$
+- $hPA\, \theta$
+- $\sqrt{hPkA}\, \theta \tanh(mL)$
+> The form with tanh(mL) belongs to a fin with an insulated tip.
+
+Q. The efficiency of a fin with an insulated tip is
+* $\frac{\tanh(mL)}{mL}$
+- $\frac{mL}{\tanh(mL)}$
+- $\tanh(mL)$
+- $\frac{1}{mL}$
+> For a very long fin it is $\frac{1}{mL}$.
+
+Q. Which fin material is the best?
+* One with a high thermal conductivity
+- One with a low thermal conductivity
+- One with a high density
+- One with a low melting point
+> Aluminium is used most: it conducts well, is light and is cheap.
+
+Q. The temperature along a fin from its base to its tip
+* falls, steeply at first and then slowly
+- falls in a straight line
+- rises
+- stays the same
+> Near the base the difference to the fluid is large, so much heat leaves there.
+
+Q. Many thin fins close together are better than few thick fins of the same weight, as long as
+* the air can flow freely between them
+- they touch each other
+- they are painted white
+- they are made of steel
+> The effectiveness grows with the ratio P/A. If the gap is too narrow, the two boundary layers meet.
+
+Q. A fin has m = 10 per metre and a length of 0.1 m. What is its efficiency with an insulated tip? (tanh 1 = 0.762)
+* 76%
+- 100%
+- 38%
+- 7.6%
+> mL = 1, so 0.762 ÷ 1.
+= near(.762 / 1, .762)
+
+Q. A round pin fin has the diameter d. Its ratio P/A is
+* $\frac{4}{d}$
+- $\frac{2}{d}$
+- $\frac{d}{4}$
+- $\frac{1}{d}$
+> Perimeter πd divided by area $\frac{\pi d^2}{4}$.
+
+Q. Which fin profile uses the least material for the same heat flow?
+* A concave parabola
+- A rectangle
+- A triangle
+- A trapezium
+> It is hard to make, so triangular and trapezoidal fins are used in practice.
+
+Q. A fin gives off 20 W. If it were at base temperature everywhere, it would give off 25 W. What is its efficiency?
+* 80%
+- 125%
+- 20%
+- 45%
+> 20 ÷ 25 = 0.8.
+= near(20 / 25, .8)
+
+Q. A thermometer pocket (well) in a steam pipe works like a fin. To reduce its error, it should be
+* long, thin-walled and of a material with low conductivity
+- short and thick
+- made of copper with thick walls
+- kept cold at its base
+> Less heat then flows from the tip to the colder pipe wall.
+
+Q. In the lumped capacity method, it is assumed that the temperature of the body is
+* the same at all its points at any moment
+- the same at all times
+- equal to the temperature of the fluid
+- zero at its centre
+> This is good when conduction inside is much easier than convection outside.
+
+Q. The lumped capacity method may be used if the Biot number is less than
+* 0.1
+- 1
+- 10
+- 100
+> The error is then below about 5%.
+
+Q. The Biot number is (L = characteristic length)
+* $\frac{hL}{k}$ with k of the solid
+- $\frac{hL}{k}$ with k of the fluid
+- $\frac{kL}{h}$ with k of the solid
+- $\frac{\alpha t}{L^2}$
+> With k of the fluid it is the Nusselt number.
+
+Q. The Fourier number is
+* $\frac{\alpha t}{L^2}$
+- $\frac{\alpha L^2}{t}$
+- $\frac{hL}{k}$
+- $\frac{t}{\alpha L}$
+> It is a time without a unit. A large value means that the heat has gone deep into the body.
+
+Q. A small hot body cools in a fluid. Its temperature difference to the fluid falls
+* as an exponential function of time
+- in a straight line with time
+- as a parabola
+- suddenly to zero
+> $\frac{T - T_f}{T_0 - T_f} = e^{-Bi\,Fo}$.
+
+Q. The characteristic length in the lumped capacity method is
+* volume ÷ surface area
+- surface area ÷ volume
+- diameter in every case
+- the longest side
+> For a large plate it is half of the thickness, for a long cylinder R/2 and for a ball R/3.
+
+Q. What is the characteristic length of a large plate of thickness 20 mm that is cooled on both sides?
+* 10 mm
+- 20 mm
+- 5 mm
+- 40 mm
+> Volume ÷ area = A × 20 ÷ 2A = 10 mm.
+= 20 / 2 == 10
+
+Q. The time constant of a lumped body is
+* $\frac{\rho V c}{hA}$
+- $\frac{hA}{\rho V c}$
+- $\frac{hV}{\rho A c}$
+- $\frac{\rho A c}{hV}$
+> It is thermal capacity × resistance of convection.
+
+Q. A copper ball (k = 400 W/m·K) has a characteristic length of 10 mm and h = 40 W/m²·K. What is its Biot number?
+* 0.001
+- 0.1
+- 0.01
+- 1
+> 40 × 0.01 ÷ 400 = 0.001. So its temperature is almost the same at all points.
+= near(40 * .01 / 400, .001)
+
+Q. A thermocouple should react quickly to changes. For this, its bead should be
+* small and with a low heat capacity
+- large and heavy
+- covered with an insulator
+- made of a thick wire
+> Its time constant is then small.
+
+Q. A body with a very small Biot number has
+* almost no temperature difference inside
+- a large temperature difference inside
+- no heat transfer at its surface
+- a very low conductivity
+> Its inner resistance is small compared with the resistance at the surface.
+
+Q. A large Biot number means that
+* the resistance inside the body decides
+- the resistance at the surface decides
+- there is no conduction
+- the body is made of copper
+> The surface takes the temperature of the fluid nearly at once, and the inside follows slowly.
+
+Q. Charts of Heisler are used for
+* unsteady conduction in plates, cylinders and balls
+- steady conduction in walls
+- radiation between surfaces
+- design of cooling towers
+> They are needed when the Biot number is more than 0.1.
+
+Q. In a semi-infinite solid, a change of surface temperature goes to a depth that is proportional to
+* $\sqrt{\alpha t}$
+- $\alpha t$
+- $\frac{\alpha}{t}$
+- $(\alpha t)^2$
+> So for twice the depth, 4 times the time is needed.
+
+Q. The daily change of temperature is hardly felt in the ground below about 1 m, because
+* the ground has a small thermal diffusivity
+- the ground has no heat
+- the ground is a perfect conductor
+- the sun does not shine at night
+> Water pipes are laid deep enough to be safe from frost in winter.
+
+Q. Two balls of the same metal have the diameters d and 2d. Both cool as lumped bodies with the same h. The time constant of the larger one is
+* 2 times as long
+- 4 times as long
+- 8 times as long
+- the same
+> The time constant is proportional to V/A = d/6.
+
+Q. Boiled potatoes are cut into small pieces to cool them faster. The reason is that
+* the ratio of surface to volume gets larger
+- their conductivity gets larger
+- their specific heat gets smaller
+- their mass gets larger
+> The time constant falls with V/A.
+
+Q. Tea and a metal spoon: after one time constant, the difference of temperature between a lumped body and the fluid has fallen to about
+* 37% of the first value
+- 63% of the first value
+- 50% of the first value
+- 10% of the first value
+> $e^{-1} = 0.368$. So 63% of the change is done.
+= near(1 - .632, .368)
+
+Q. After about how many time constants has a thermometer shown 95% of a sudden change?
+* 3
+- 1
+- 2
+- 10
+> $1 - e^{-3} = 0.95$.
+= near(1 - 2.71828 ** -3, .95)
+
+Q. Quenching of hot steel in water or oil is an example of
+* unsteady conduction
+- steady conduction
+- radiation only
+- isothermal flow
+> The temperature inside the steel changes with time and place. Water cools faster than oil.
+
+Q. A fin of very low conductivity on a surface
+* can lower the heat transfer, as it acts as insulation
+- always doubles the heat transfer
+- has no effect at all
+- raises the heat transfer coefficient
+> The effectiveness is below 1 if $\frac{hA}{kP}$ is more than 1 for a long fin.
+
+Q. The correct length of a fin that loses heat at its tip is found by adding (t = thickness of a rectangular fin)
+* t/2
+- t
+- 2t
+- t/4
+> For a pin fin of diameter d it is d/4. The fin can then be treated as one with an insulated tip.
+
+## Convection
+
+Q. Movement of a fluid that comes only from differences of density is called
+* free (natural) convection
+- forced convection
+- conduction
+- radiation
+> Warm air rises above a hot plate or a heater. A fan or a pump causes forced convection.
+
+Q. The Nusselt number is the ratio of
+* heat transfer by convection to conduction in the fluid layer
+- inertia force to viscous force
+- buoyancy force to viscous force
+- momentum diffusivity to thermal diffusivity
+> Nu = 1 means pure conduction through the layer.
+
+Q. The Prandtl number is
+* $\frac{\mu c_p}{k}$
+- $\frac{k}{\mu c_p}$
+- $\frac{h L}{k}$
+- $\frac{\rho V L}{\mu}$
+> It is the ratio of kinematic viscosity to thermal diffusivity, and depends on the fluid only.
+
+Q. The Prandtl number of air is about
+* 0.7
+- 7
+- 100
+- 0.01
+> Water has about 7 at room temperature, oils have 100 to 10,000 and liquid metals about 0.01.
+
+Q. If the Prandtl number is 1, the velocity and thermal boundary layers on a plate
+* have the same thickness
+- have the ratio 2 : 1
+- do not exist
+- have the ratio 1 : 2
+> In general $\frac{\delta}{\delta_t} = Pr^{1/3}$ for laminar flow.
+
+Q. For oil with a large Prandtl number, the thermal boundary layer is
+* much thinner than the velocity boundary layer
+- much thicker than the velocity boundary layer
+- equal to the velocity boundary layer
+- absent
+> For liquid metals it is the other way round.
+
+Q. The Grashof number compares
+* buoyancy force with viscous force
+- inertia force with viscous force
+- inertia force with gravity force
+- pressure force with inertia force
+> In free convection it plays the part that the Reynolds number has in forced convection.
+
+Q. In free convection, the Nusselt number depends on
+* the Grashof and Prandtl numbers
+- the Reynolds and Prandtl numbers
+- the Reynolds and Grashof numbers only
+- the Froude and Mach numbers
+> In forced convection it depends on the Reynolds and Prandtl numbers.
+
+Q. The Stanton number is equal to
+* $\frac{Nu}{Re\,Pr}$
+- $\frac{Re\,Pr}{Nu}$
+- $Nu\,Re\,Pr$
+- $\frac{Nu}{Re}$
+> It can also be written as $\frac{h}{\rho V c_p}$.
+
+Q. The Peclet number is the product of
+* Reynolds number and Prandtl number
+- Grashof number and Prandtl number
+- Nusselt number and Reynolds number
+- Reynolds number and Stanton number
+> Grashof × Prandtl is the Rayleigh number.
+
+Q. The Dittus–Boelter equation for heating of a fluid in a tube is
+* $Nu = 0.023\, Re^{0.8} Pr^{0.4}$
+- $Nu = 0.023\, Re^{0.5} Pr^{0.4}$
+- $Nu = 0.332\, Re^{0.5} Pr^{1/3}$
+- $Nu = 0.023\, Re^{0.8} Pr^{0.8}$
+> For cooling of the fluid the exponent of Pr is 0.3. The flow must be turbulent.
+
+Q. The local Nusselt number for laminar flow over a flat plate is
+* $0.332\, Re_x^{1/2} Pr^{1/3}$
+- $0.664\, Re_x^{1/2} Pr^{1/2}$
+- $0.023\, Re_x^{0.8} Pr^{0.4}$
+- $0.332\, Re_x^{1/3} Pr^{1/2}$
+> The mean value over the length L is twice as large: 0.664.
+
+Q. In fully developed laminar flow in a round tube with constant heat flux, the Nusselt number is
+* 4.36
+- 3.66
+- 0.023
+- 2.0
+> With a constant wall temperature it is 3.66. Both values do not depend on the velocity.
+
+Q. Flow over a flat plate usually becomes turbulent at a Reynolds number of about
+* 5 × 10⁵
+- 2,300
+- 100
+- 10⁹
+> In a tube the limit is about 2,300.
+
+Q. Free convection on a vertical plate becomes turbulent at a Rayleigh number of about
+* 10⁹
+- 2,300
+- 10³
+- 5 × 10⁵
+> Then the Nusselt number grows with $Ra^{1/3}$ in place of $Ra^{1/4}$.
+
+Q. Which change does NOT raise the heat transfer coefficient in forced convection?
+* A thicker boundary layer
+- A higher velocity
+- More turbulence
+- A rough or wavy surface
+> Most of the resistance lies in the boundary layer, so it should be thin.
+
+Q. At the surface itself, heat goes from the wall into the fluid by
+* conduction
+- convection
+- radiation only
+- evaporation
+> The fluid touching the wall does not move. So $h = \frac{-k \left(\frac{dT}{dy}\right)_0}{T_s - T_f}$.
+
+Q. Over a flat plate with laminar flow, the heat transfer coefficient is the largest
+* at the front edge
+- at the rear edge
+- in the middle
+- at no place, it is the same everywhere
+> The boundary layer is the thinnest there.
+
+Q. The properties of a fluid in a convection formula are usually taken at
+* the film temperature, the mean of surface and fluid temperature
+- 0 °C
+- the surface temperature only
+- the boiling temperature
+> For flow in tubes the mean bulk temperature is used.
+
+Q. A surface is at 90 °C and the air at 30 °C. What is the film temperature?
+* 60 °C
+- 120 °C
+- 90 °C
+- 30 °C
+> (90 + 30) ÷ 2 = 60 °C.
+= (90 + 30) / 2 == 60
+
+Q. What is the hydraulic diameter of a square duct with the side a?
+* a
+- 4a
+- a/2
+- 2a
+> $\frac{4A}{P} = \frac{4a^2}{4a} = a$.
+
+Q. What is the hydraulic diameter of the gap between two tubes, one inside the other? (D = inner diameter of the outer tube, d = outer diameter of the inner tube)
+* D − d
+- D + d
+- $\sqrt{D d}$
+- $\frac{D - d}{2}$
+> $\frac{4A}{P} = \frac{D^2 - d^2}{D + d}$.
+
+Q. The Reynolds–Colburn analogy connects heat transfer with
+* fluid friction
+- radiation
+- boiling
+- surface tension
+> For Pr = 1: $St = \frac{C_f}{2}$. So h can be found from a measurement of drag.
+
+Q. The friction coefficient on a plate is 0.004, and Pr = 1. What is the Stanton number?
+* 0.002
+- 0.004
+- 0.008
+- 0.001
+> Reynolds analogy: 0.004 ÷ 2.
+= .004 / 2 == .002
+
+Q. Air flows over a plate with Nu = 200 at a length of 0.5 m and k = 0.03 W/m·K. What is h?
+* 12 W/m²·K
+- 3 W/m²·K
+- 120 W/m²·K
+- 6 W/m²·K
+> 200 × 0.03 ÷ 0.5 = 12.
+= near(200 * .03 / .5, 12)
+
+Q. Which hot object cools the fastest in still air?
+* A vertical plate with its surface in the rising air
+- A horizontal plate with its hot face downward
+- A plate covered with a cloth
+- A plate in a closed box
+> Below a hot face the warm air cannot rise, so it stays there.
+
+Q. The typical heat transfer coefficient of free convection in air is
+* 5 to 25 W/m²·K
+- 500 to 1,000 W/m²·K
+- 5,000 to 10,000 W/m²·K
+- 0.01 to 0.1 W/m²·K
+> Forced air has about 25 to 250, forced water 100 to 15,000 and condensing steam 5,000 or more.
+
+Q. In a space station there is no free convection, because
+* there is no effect of weight that makes warm air rise
+- the air has no heat
+- there is no air
+- the temperature is zero
+> Fans must move the air. A candle flame is round there.
+
+Q. The combined effect of free and forced convection is important if
+* $\frac{Gr}{Re^2}$ is about 1
+- $\frac{Gr}{Re^2}$ is much smaller than 1
+- $\frac{Gr}{Re^2}$ is much larger than 1
+- Gr is zero
+> Much smaller than 1 means forced convection, much larger than 1 means free convection.
+
+Q. Mercury and liquid sodium are used to cool some reactors, because they
+* have a very high thermal conductivity
+- are cheap
+- have a large Prandtl number
+- are light
+> Their Prandtl number is only about 0.01. They also stay liquid at high temperature without pressure.
+
+Q. In the entrance region of a tube, the heat transfer coefficient is
+* higher than farther inside
+- lower than farther inside
+- zero
+- the same as farther inside
+> The thermal boundary layer is still thin. It becomes constant when the flow is fully developed.
+
+Q. The thermal entry length of laminar flow in a tube of diameter D is about
+* 0.05 Re Pr D
+- 10 D in every case
+- 0.05 D
+- Re D
+> In turbulent flow it is only about 10 D. In oil with a large Prandtl number it can be very long.
+
+Q. Wind makes cold weather feel colder (wind chill), because it
+* raises the heat transfer coefficient at the skin
+- lowers the temperature of the air
+- lowers the temperature of the blood
+- stops radiation
+> A dry object can still not get colder than the air.
+
+Q. Water flows in a tube with a velocity that is 32 times as large, and the flow stays turbulent. By how many times does h grow?
+* 16
+- 32
+- 8
+- 4
+> $32^{0.8} = 2^4 = 16$.
+= near(32 ** .8, 16)
+
+Q. For a sphere in a fluid at rest, the Nusselt number based on the diameter is at least
+* 2
+- 0
+- 1
+- 3.66
+> This is pure conduction into a large space around the ball. Flow makes it larger.
+
+Q. A hot body at 90 °C in air at 30 °C loses 120 W by convection with constant h. How much does it lose at 60 °C?
+* 60 W
+- 80 W
+- 30 W
+- 120 W
+> The difference falls from 60 °C to 30 °C, so the loss is halved.
+= 120 * 30 / 60 == 60
