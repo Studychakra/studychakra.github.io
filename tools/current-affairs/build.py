@@ -5,7 +5,7 @@
     python3 tools/current-affairs/build.py --check    only checks
 
 One '## topic' of a .txt file becomes one test. The format of the files is explained in tools/rrb-je/build.py (read_text).
-For a new half-year add new .txt files and a new line in PERIODS. After it: node tools/rrb-je/check.mjs
+How to add a month: README.md in this folder. After it: node tools/rrb-je/check.mjs
 """
 import json
 import random
@@ -19,7 +19,11 @@ sys.path.insert(0, str(HERE.parent / 'rrb-je'))
 import build as rrb  # noqa: E402
 rrb.HERE = HERE
 
+LEAST = 5                                     # a topic of a growing period gets its test when it has so many questions
 GROUP = dict(id='current-affairs', name='Current affairs')
+# grow=True: one file for each month. The questions of a new file go to the end of the tests, so the older ones keep their
+# numbers and the saved answers of the students stay right. Never change the order of the files or of the questions in them.
+# 'until' is the last day that the questions cover. 'about' can replace the texts of TOPICS.
 PERIODS = [dict(id='ca-2026-h2', name='July to December 2026', files=['2026-jul-dec-1.txt', '2026-jul-dec-2.txt', '2026-jul-dec-3.txt'], checked='2 January 2027')]
 TOPICS = {                                    # name in the .txt file -> end of the id, what the test is about
     'Sports and Khelo India': ('sports', 'Khelo India Youth Games, Asian Games, Commonwealth Games, hockey, chess, cricket and awards'),
@@ -42,13 +46,20 @@ def collect():
         by = {}
         for f in p['files']:
             for q in rrb.read_text(f):
-                by.setdefault(q['c'], []).append(q)
-        assert set(by) == set(TOPICS), set(by) ^ set(TOPICS)
+                by.setdefault(q['c'], []).append({**q, 'file': f})
+        assert set(by) <= set(TOPICS), set(by) - set(TOPICS)
+        assert p.get('grow') or set(by) == set(TOPICS), set(TOPICS) - set(by)
         for topic, (end, _) in TOPICS.items():
-            name, l = f"{p['id']}-{end}", by[topic][:]
-            rng = random.Random(f'order {name}')
-            rng.shuffle(l)
-            out[name] = p, topic, [dict(q=q['q'], o=o, a=a, x=q['x'], t=topic, k=q['k']) for q, (o, a) in zip(l, rrb.place(l, rng))]
+            name, l = f"{p['id']}-{end}", by.get(topic, [])
+            if p.get('grow') and len(l) < LEAST:
+                print(f'{name}: only {len(l)} questions, no test yet')
+                continue
+            parts = [(f' {f}', [q for q in l if q['file'] == f]) for f in p['files']] if p.get('grow') else [('', l[:])]
+            out[name] = p, topic, []
+            for more, part in parts:
+                rng = random.Random(f'order {name}{more}')
+                rng.shuffle(part)
+                out[name][2].extend(dict(q=q['q'], o=o, a=a, x=q['x'], t=topic, k=q['k']) for q, (o, a) in zip(part, rrb.place(part, rng)))
     return out
 
 
@@ -73,7 +84,8 @@ def save(tests):
         t = dict(lang='English', marks=1, daily=False, sample=False, origin='original',
                  originNote=f"written by this website. The facts were checked in news reports up to {p['checked']}. Posts, ranks and records change, so look at the latest news before your exam.",
                  section='mechanical', group=GROUP['id'], neg=1 / 3, negText='1/3', id=name, title=f"Current affairs {p['name']}: {topic}", topic=topic, type='chapter', secs=30, count=len(l),
-                 desc=f"{len(l)} questions: {TOPICS[topic][1]}. Each answer also explains the background. Useful for RRB JE and other exams.",
+                 desc=f"{len(l)} questions: {p.get('about', {}).get(topic, TOPICS[topic][1])}. Each answer also explains the background. "
+                      + (f"Events up to {p['until']}; new questions come every month." if p.get('grow') else 'Useful for RRB JE and other exams.'),
                  file=f'content/tests/{name}.json', added=was.get('added', time.strftime('%Y-%m-%d')), seq=was.get('seq', top + len(tests) - i))
         if was:
             was.clear()
