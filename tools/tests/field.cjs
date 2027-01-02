@@ -2,7 +2,7 @@
 const { chromium } = require('playwright'), E = './', serve = require(E + 'serve.cjs'), fonts = require(E + 'fonts.cjs'), fs = require('fs');
 const root = process.argv[2] || require('path').join(__dirname, '../..'), only = process.argv[3] || '', oldRoot = process.argv[4], out = require('os').tmpdir() + '/sc-shots/field';
 let bad = 0, n = 0; const ok = (c, t) => { n++; if (!c) { bad++; console.log('NOT OK', t); } };
-const cat = JSON.parse(fs.readFileSync(root + '/content/catalog.json')), count = s => cat.tests.filter(t => t.section === s).length, O = count('odisha'), M = count('mechanical');
+const cat = JSON.parse(fs.readFileSync(root + '/content/catalog.json')), count = s => cat.tests.filter(t => t.section === s || t.also?.some(a => a.startsWith(s + '/'))).length, O = count('odisha'), M = count('mechanical');
 (async () => {
   const s = await serve(root), b = await chromium.launch(), errs = [];
   const visitor = async (field, { w = 390, h = 844, dark, login = true, dpr = 1, url = s.url, state = {} } = {}) => { const ctx = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: dpr, serviceWorkers: 'block', reducedMotion: 'reduce', hasTouch: w < 700 }); await fonts(ctx);

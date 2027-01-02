@@ -91,4 +91,6 @@ Asked: questions as in the real October 2026 papers (many situation questions in
 - Next step: nothing is unfinished. Offered to the owner: a new set of current affairs every month (the exam asks for events of the last 3 to 11 months). For a new half-year add it to `PERIODS` in `tools/current-affairs/build.py`.
 
 # Automatic tests (separate work, branch `claude/project-thread-2xe8b7`)
-Asked: keep the useful browser tests and run them on each push. Done: `tools/tests/` (run with `node tools/tests/run.mjs`) and `.github/workflows/tests.yml`, pull request opened. Next step: first run on GitHub green, then the owner merges. `tools/drafts/tests/` may be deleted after that.
+
+Asked: keep the useful browser tests and run them on each push. Done: `tools/tests/` (`node tools/tests/run.mjs [name ...]`, needs Playwright) and `.github/workflows/tests.yml`. The owner said yes to the merge on 2 January 2027 (pull request 2). When the website changes on purpose, change its test too.
+Next step: the name on the certificate (`cert` in `assets/js/english-tools.js`) is not saved when it is typed before the letters are loaded. The owner said yes to the fix; going live needs a yes.
