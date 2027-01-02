@@ -73,6 +73,20 @@ SUBJECTS = [dict(
         ('Laws of radiation and surface properties', 'radiation', 'laws of radiation', "black, grey and real bodies, laws of Stefan–Boltzmann, Wien, Planck and Kirchhoff"),
         ('Radiation exchange and shape factors', 'shape-factor', 'radiation exchange and shape factors', 'shape factors, parallel plates, enclosures and radiation shields'),
         ('Heat exchangers', 'exchangers', 'heat exchangers', 'types, LMTD, effectiveness, NTU and fouling'),
+    ]), dict(
+    files='tom-*.txt', first='tom-3.txt', section='mechanical', group='tom-topics', name='Theory of Machines: topic-wise questions', after='tom', title='Theory of Machines {}: {}', id='tom-topic-',
+    topics=[
+        ('Mechanisms and inversions', 'mechanisms', 'mechanisms and inversions', 'links, pairs, degrees of freedom, Grashof\'s law, the four-bar chain, slider crank inversions, quick return and special mechanisms'),
+        ('Velocity and acceleration of mechanisms', 'velocity', 'velocity and acceleration', 'instantaneous centres, relative velocity, Coriolis acceleration, motion of the piston and Klein\'s construction'),
+        ('Friction, clutches and brakes', 'friction', 'friction, clutches and brakes', 'laws of friction, screw threads, plate, cone and centrifugal clutches, band and block brakes, and dynamometers'),
+        ('Belt, rope and chain drives', 'belts', 'belt, rope and chain drives', 'speed ratio, slip and creep, belt tensions, power, centrifugal tension, V-belts, ropes and chains'),
+        ('Gears', 'gears', 'gears', 'kinds of gears, module, pitch and tooth parts, law of gearing, involute teeth, contact ratio, interference, helical and worm gears'),
+        ('Gear trains', 'gear-trains', 'gear trains', 'simple, compound, reverted and epicyclic trains, the differential, and torques in gear trains'),
+        ('Cams and followers', 'cams', 'cams and followers', 'base and prime circle, pressure angle, kinds of followers, follower motions, undercutting and jump'),
+        ('Flywheel and turning moment', 'flywheel', 'flywheel and turning moment', 'fluctuation of speed and energy, turning moment diagram, size of a flywheel and punching machines'),
+        ('Governors', 'governors', 'governors', 'Watt, Porter, Proell and Hartnell governors, height, sensitiveness, stability, hunting, effort and power'),
+        ('Balancing and gyroscopic couple', 'balancing', 'balancing and gyroscopic couple', 'balancing of rotating and reciprocating masses, locomotives, in-line engines, and gyroscopic effects on ships, aeroplanes and vehicles'),
+        ('Vibrations and whirling', 'vibrations', 'vibrations and whirling', 'natural frequency, damping, resonance, vibration isolation, whirling speed and torsional vibration'),
     ])]
 
 

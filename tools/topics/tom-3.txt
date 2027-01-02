@@ -1,10 +1,10 @@
 ## Flywheel and turning moment
 
-Q. The function of a flywheel is to
-* even out the speed changes within one cycle
-- keep the mean speed constant when the load changes
-- raise the power of the engine
-- control the fuel supply
+Q. Why is a flywheel fitted to an engine with one cylinder?
+* To even out the speed changes within one cycle
+- To keep the mean speed constant when the load changes
+- To raise the power of the engine
+- To control the fuel supply
 > It stores energy when there is too much and gives it back when there is too little.
 
 Q. What does a governor do that a flywheel cannot?
@@ -693,11 +693,11 @@ Q. The method of direct and reverse cranks is used for
 - flywheels of punching machines
 > The reciprocating mass is replaced by two halves that turn in opposite directions.
 
-Q. The gyroscopic couple is (I = moment of inertia, ω = spin, ω_p = precession)
-* I ω ω_p
-- I ω² ω_p
-- I ω ÷ ω_p
-- ½ I ω²
+Q. The gyroscopic couple is (I = moment of inertia, ω = spin, $\omega_p$ = precession)
+* $I \omega \omega_p$
+- $I \omega^2 \omega_p$
+- $\frac{I \omega}{\omega_p}$
+- $\frac{1}{2} I \omega^2$
 > It appears when the axis of a spinning body is turned.
 
 Q. A rotor with I = 10 kg·m² spins at 100 rad/s, and its axis turns with 0.2 rad/s. What is the gyroscopic couple?
@@ -838,12 +838,13 @@ Q. Two springs of 300 N/m and 600 N/m work in series. What is the total stiffnes
 > 300 × 600 ÷ 900 = 200.
 = 300 * 600 / 900 == 200
 
-Q. A spring is cut into two equal halves. The stiffness of each half is
-* double
-- half
-- the same
-- one quarter
-> Half the number of coils gives half the deflection under the same load.
+Q. A spring of 400 N/m is cut into 4 equal parts. What is the stiffness of each part?
+* 1,600 N/m
+- 100 N/m
+- 400 N/m
+- 800 N/m
+> A quarter of the coils gives a quarter of the deflection under the same load.
+= 400 * 4 == 1600
 
 Q. Vibrations of a shaft in which the particles move parallel to its axis are called
 * longitudinal
@@ -902,7 +903,7 @@ Q. The frequency of damped vibration is, compared with that without damping,
 - twice as large
 > $\omega_d = \omega_n \sqrt{1 - \zeta^2}$
 
-Q. An undamped system has ω_n = 50 rad/s. With a damping ratio of 0.6, what is its damped circular frequency?
+Q. An undamped system has a natural circular frequency of 50 rad/s. With a damping ratio of 0.6, what is its damped circular frequency?
 * 40 rad/s
 - 30 rad/s
 - 50 rad/s
@@ -940,33 +941,33 @@ Q. At resonance, the magnification factor of a system with viscous damping is
 > With ζ = 0.05 the amplitude is 10 times the static deflection.
 = near(1 / (2 * .05), 10)
 
-Q. At which frequency ratio ω/ω_n is the transmissibility equal to 1 for every damping?
+Q. At which frequency ratio $\frac{\omega}{\omega_n}$ is the transmissibility equal to 1 for every damping?
 * √2
 - 1
 - 2
 - 0.5
 > It is also 1 at the ratio 0. Above √2 less force reaches the foundation than acts on the machine.
 
-Q. For good vibration isolation of a machine, the ratio ω/ω_n should be
+Q. For good vibration isolation of a machine, the ratio $\frac{\omega}{\omega_n}$ of its speed to the natural frequency should be
 * much larger than √2
 - equal to 1
 - smaller than 1
 - exactly √2
 > So soft springs are used, which give a low natural frequency.
 
-Q. In the range where a mount isolates well (ω/ω_n > √2), more damping
+Q. In the range where a mount isolates well (ratio of the frequencies above √2), more damping
 * raises the force that is passed on
 - lowers the force that is passed on
 - has no effect
 - makes the natural frequency zero
 > But some damping is needed, because the machine must run through resonance at the start.
 
-Q. The whirling (critical) speed of a shaft is the speed at which
-* the shaft bends out strongly because it is in resonance
-- the shaft melts
-- the bearings carry no load
-- the torque is zero
-> It is equal to the natural frequency of its transverse vibration.
+Q. A shaft that runs at its whirling speed
+* bends out strongly because it is in resonance
+- runs more quietly than at any other speed
+- puts no load on its bearings
+- needs no torque any more
+> The whirling (critical) speed is equal to the natural frequency of the transverse vibration.
 
 Q. The whirling speed of a shaft does NOT depend on
 * the eccentricity of the disc
@@ -1037,7 +1038,7 @@ Q. The natural circular frequency of torsional vibration of one rotor is (q = to
 Q. A shaft with two rotors vibrates torsionally. How many nodes are there?
 * One
 - Two
-- None
+- Zero
 - Three
 > Both rotors swing in opposite directions. The node lies nearer to the rotor with the larger moment of inertia.
 

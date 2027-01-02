@@ -200,7 +200,7 @@ Q. Which link is fixed in the hand pump (pendulum pump)?
 * The slider
 - The crank
 - The connecting rod
-- The cylinder and the crank
+- The crank and the connecting rod
 > It is an inversion of the single slider crank chain.
 
 Q. The Gnome (rotary) engine is an inversion of the single slider crank chain with the fixed

@@ -287,15 +287,15 @@ Q. A rack is a gear with
 * an infinite radius
 - teeth on the inside
 - only one tooth
-- curved axis
+- a curved axis
 > With a pinion it changes turning into straight motion, as in the steering of a car.
 
-Q. The module of a gear is
+Q. Which formula gives the module of a gear from its pitch diameter d and its number of teeth T?
 * $m = \frac{d}{T}$
 - $m = \frac{T}{d}$
 - $m = \pi d$
 - $m = \frac{\pi d}{T}$
-> d is the pitch diameter in mm and T the number of teeth. Two gears in mesh must have the same module.
+> The module is given in mm. Two gears in mesh must have the same module.
 
 Q. The circular pitch and the module are connected by
 * $p_c = \pi m$
@@ -594,7 +594,7 @@ Q. How many inputs does an epicyclic train need for a definite output?
 * Two
 - One
 - Three
-- None
+- Zero
 > It has two degrees of freedom. Often one of the gears is held fixed, which counts as one input.
 
 Q. The train value is defined as
