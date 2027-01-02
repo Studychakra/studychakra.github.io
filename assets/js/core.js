@@ -128,6 +128,8 @@ const lessonsFor = (words, levels) => {
 };
 export const typingCard = () => `<section class="typ" aria-labelledby="typ-h"><div class="typ-k" aria-hidden="true">${['T', 'Y', 'P', 'E'].map(k => `<i>${k}</i>`).join('')}<i class="sp"></i></div><div><h2 id="typ-h">Typing test</h2><p>400 words in 10 minutes, on a screen like the real exam and marked like it. For OSSC JEA, SSC CHSL, SSC CGL, RRB NTPC and Odisha courts.</p><div class="row"><a class="btn" href="typing/#/test/ossc-jea">Take the typing test</a><a class="btn line" href="typing/#/learn">Learn to type</a></div></div></section>`;
 export const fileName = m => m.title.replace(/[^\w\u0B00-\u0B7F ()-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf';
+// The name on a folder: "topic-wise" stays on one line
+export const foldName = s => esc(s).replace(/[\w]+-[\w]+/g, '<bdi class="nb">$&</bdi>');
 export function testItem(c, t) {
   const tone = c.sec[t.section]?.tone || 'blue', last = store.state().attempts.filter(a => a.id === t.id).pop();
   return `<li class="item" data-tone="${tone}"><span class="spine q">${t.count}</span>

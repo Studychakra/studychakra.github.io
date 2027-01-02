@@ -11,7 +11,9 @@ Cause: with a weak signal the page waited up to 3 seconds for each of five steps
 - Then the owner said "Yes go ahead" for other subjects in the same way, one after the other, each live when it is checked: 1. Fluid Mechanics and Hydraulic Machines (`fluid-*.txt`), 2. Strength of Materials (`som-*.txt`), 3. Heat Transfer (`heat-*.txt`).
 - Live: Fluid Mechanics, group `fluid-topics`, 11 tests, 401 questions.
 - Live: Strength of Materials, group `som-topics`, 11 tests, 396 questions.
-- Live: Heat Transfer, group `heat-topics`, 8 tests, 291 questions. All four subjects are done. Nothing open here.
+- Live: Heat Transfer, group `heat-topics`, 8 tests, 291 questions. All four subjects are done.
+- On 2 January 2027 the owner asked for Theory of Machines and Machine Design in the same way.
+- Next step: Theory of Machines (`tom-*.txt`, group `tom-topics`), then Machine Design (`md-*.txt`, group `md-topics`): write, add to `SUBJECTS`, build, check, live. See which files exist already.
 - To add another subject: new file, entry in `SUBJECTS`, group id in `tools/rrb-je/check.mjs`. New questions for a finished subject go into a file with a name after its `first` value, so that the old order stays.
 
 ## Asked on 2 January 2027: weekly current affairs and an Odisha folder (live)
@@ -97,3 +99,6 @@ Asked: questions as in the real October 2026 papers (many situation questions in
 
 Asked: keep the useful browser tests and run them on each push. Done: `tools/tests/` (`node tools/tests/run.mjs [name ...]`, needs Playwright) and `.github/workflows/tests.yml`. The owner said yes to the merge on 2 January 2027 (pull request 2). When the website changes on purpose, change its test too.
 Next step: the name on the certificate (`cert` in `assets/js/english-tools.js`) is not saved when it is typed before the letters are loaded. The owner said yes to the fix; going live needs a yes.
+
+## Asked on 2 January 2027: tests stand in folders again
+The owner saw lists in place of folders. Cause: the folders of the front page led to the old list page (`section.html`), and subjects with up to 12 tests showed a plain list. Now every subject and every topic is a folder card; a topic with one test opens the test itself. Test: `tools/tests/folders.cjs`. Live.

@@ -1,4 +1,4 @@
-import { $, $$, catalog, store, url, icon, esc, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup, inSection } from './core.js';
+import { $, foldName, $$, catalog, store, url, icon, esc, plural, materialItem, testItem, dialog, quick, loadTest, toQ, shuffle, fmtDate, failed, num, lockBox, typingCard, mine, fieldName, hasTyping, formulasFor, inGroup, inSection } from './core.js';
 import { wheel, gear } from './wheel.js';
 import { formulaCard } from './formula-card.js';
 
@@ -32,7 +32,7 @@ function paintDoors(c) {
   if (f) {       // one exam is chosen: its folders instead of a door for every exam
     const all = f.groups.map(g => [g, c.tests.filter(x => inGroup(x, f.id, g.id)).length, c.materials.filter(x => inGroup(x, f.id, g.id)).length]).filter(x => x[1] + x[2]), T = ['blue', 'red', 'leaf', 'plum', 'teal'], at = Math.max(0, T.indexOf(f.tone));
     box.closest('section').querySelector('h2').textContent = `Tests and notes for ${fieldName(f)}`; box.className = 'in-folds';
-    box.innerHTML = `<ul class="folds">${all.map(([g, n, m], i) => `<li><a class="fold" data-tone="${T[(i + at) % 5]}" href="${url('section.html', { s: f.id, g: g.id })}"><b>${esc(g.name)}</b><span>${[n && plural(n, 'test'), m && plural(m, 'PDF')].filter(Boolean).join(', ')}</span></a></li>`).join('')}</ul>`;
+    box.innerHTML = `<ul class="folds">${all.map(([g, n, m], i) => `<li><a class="fold" data-tone="${T[(i + at) % 5]}" href="${url(n ? 'tests.html' : 'library.html', { s: f.id, g: g.id })}"><b>${foldName(g.name)}</b><span>${[n && plural(n, 'test'), m && plural(m, 'PDF')].filter(Boolean).join(', ')}</span></a></li>`).join('')}</ul>`;
     return;
   }
   $('#doors').innerHTML = c.sections.map((x, i) => {

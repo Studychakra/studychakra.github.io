@@ -1,7 +1,7 @@
 // Mock tests in folders: section, then subject or exam, then topic, then chapter.
 // A search or a quick list shows plain results instead of folders.
 // When a student has chosen an exam, the folders start inside it.
-import { $, $$, inGroup, inSection, topicIn, catalog, url, icon, esc, plural, testItem, hay, isNew, failed, store, lockBox, typingCard, typingFor, mine, hasTyping, fieldName } from './core.js';
+import { $, $$, foldName, inGroup, inSection, topicIn, catalog, url, icon, esc, plural, testItem, hay, isNew, failed, store, lockBox, typingCard, typingFor, mine, hasTyping, fieldName } from './core.js';
 
 const app = $('#app'), TONES = ['blue', 'red', 'leaf', 'plum', 'teal'], KEYS = ['q', 's', 'g', 't', 'c', 'k', 'sort', 'fresh', 'all', 'wide'], blank = Object.fromEntries(KEYS.map(k => [k, '']));
 const EXPECTED = 'Expected questions', FIRST = ['Full mocks', 'Previous-year papers'], MONTHS = 'January February March April May June July August September October November December'.split(' ');
@@ -22,7 +22,9 @@ const split = (T, f) => { const m = new Map(); for (const t of T) { const k = f(
 const href = o => url('tests.html', o), items = T => `<ul class="items cols">${T.map(t => testItem(c, t)).join('')}</ul>`;
 const done = () => new Set(store.state().attempts.map(a => a.id));
 
-const folder = (name, o, T, tone, tried, small = '') => { const n = T.filter(t => tried.has(t.id)).length; return `<li><a class="fold" data-tone="${tone}" data-in href="${href(o)}"><b>${esc(name)}</b>${small ? `<small>${esc(small)}</small>` : ''}<span>${plural(T.length, 'test')}${n ? `<i>${n} done</i>` : ''}</span></a></li>`; };
+const folder = (name, o, T, tone, tried, small = '') => { const n = T.filter(t => tried.has(t.id)).length; return `<li><a class="fold" data-tone="${tone}" data-in href="${href(o)}"><b>${foldName(name)}</b>${small ? `<small>${esc(small)}</small>` : ''}<span>${plural(T.length, 'test')}${n ? `<i>${n} done</i>` : ''}</span></a></li>`; };
+// A topic with a single test: its folder opens the test itself, without a list with one line in between
+const single = (name, t, tone, tried) => `<li><a class="fold" data-tone="${tone}" href="${url('test.html', { id: t.id })}"><b>${foldName(name)}</b><span>${plural(t.count, 'question')}${tried.has(t.id) ? '<i>done</i>' : ''}</span></a></li>`;
 const folders = (list, cls = '') => `<ul class="folds ${cls}">${list.join('')}</ul>`;
 const typingFolder = '<li><a class="fold typ-f" href="typing/"><b>Typing test</b><small>400 words in 10 minutes</small><span>Open</span></a></li>';
 
@@ -40,7 +42,7 @@ function inFolder() {
     return folders(many.map(([k, l], i) => folder(k, { ...at, t: topicIn(l[0], g), c: k }, l, TONES[i % 5], tried)), 'mini') + (one.length ? `<h3 class="folds-h">More tests</h3>${items(one)}` : '');
   };
   // "Odisha GK: history", "Odisha GK: land": one heading for all topics with the same first words
-  const topicFolders = m => { const card = (name, [k, l], i) => folder(name, { ...at, t: k }, l, TONES[i % 5], tried), cut = k => k.indexOf(': '), up = k => k.slice(cut(k) + 2).replace(/^./, a => a.toUpperCase()); return m.every(([k]) => cut(k) > 0) ? [...split(m, ([k]) => k.slice(0, cut(k)))].map(([h, l]) => `<h3 class="folds-h">${esc(h)}</h3>${folders(l.map((x, i) => card(up(x[0]), x, i)))}`).join('') : folders(m.map((x, i) => card(x[0], x, i))); };
+  const topicFolders = (m, head) => { const card = (name, [k, l], i) => l.length < 2 ? single(name, l[0], TONES[i % 5], tried) : folder(name, { ...at, t: k }, l, TONES[i % 5], tried), cut = k => k.indexOf(': '), up = k => k.slice(cut(k) + 2).replace(/^./, a => a.toUpperCase()); return m.length && m.every(([k]) => cut(k) > 0) ? (head.length ? folders(head) : '') + [...split(m, ([k]) => k.slice(0, cut(k)))].map(([h, l]) => `<h3 class="folds-h">${esc(h)}</h3>${folders(l.map((x, i) => card(up(x[0]), x, i)))}`).join('') : folders([...head, ...m.map((x, i) => card(x[0], x, i))]); };
   if (!S) body = typingCard() + folders(c.sections.map(x => [x, c.tests.filter(q => inSection(q, x.id))]).filter(x => x[1].length).map(([x, l]) => folder(x.name, { s: x.id }, l, x.tone, tried, x.groups.filter(q => l.some(i => inGroup(i, x.id, q.id))).slice(0, 5).map(q => q.name).join(', ') + ' and more')), 'big') + quickLists;
   else if (!G && S.page) body = `<p><a class="btn line sm" href="${S.page}">Open the course</a></p>${items([...T].sort(byTitle))}`;
   else if (!G) {
@@ -52,10 +54,14 @@ function inFolder() {
   } else if (!t && !ch) {
     const hard = T.filter(x => x.topic === EXPECTED), all = T; T = T.filter(x => x.topic !== EXPECTED);      // the expected questions always have a folder of their own, at the top
     const m = [...split(T, x => topicIn(x, g))].sort((a, b) => topicOrder(a[0]) - topicOrder(b[0]) || a[0].localeCompare(b[0]));
+    const named = m.filter(x => x[0]), other = m.find(x => !x[0]);       // every topic is a folder, however few tests there are
     // "Thermodynamics: topic-wise questions" has a folder of its own, and can also be reached from "Thermodynamics"
     const next = S.groups.filter(q => q.name.startsWith(G.name + ': ')).map(q => [q, c.tests.filter(x => inGroup(x, s, q.id))]).filter(x => x[1].length);
-    body = (G.links?.some(l => /^typing\//.test(l.url)) ? typingCard() : '') + (next.length ? folders(next.map(([q, l]) => folder(q.name, { s, g: q.id }, l, 'leaf', tried))) + (m.length < 2 ? '<h3 class="folds-h">More tests</h3>' : '') : '') + (hard.length ? folders([folder(EXPECTED, { ...at, t: EXPECTED }, hard, 'red', tried, 'Hard level, the whole subject')]) + (T.length && m.length < 2 ? '<h3 class="folds-h">More tests</h3>' : '') : '') + (m.length < 2 ? chapters(T) : m.every(x => x[0] && x[1].length < 2) && T.length <= 12 ? items(m.map(x => x[1][0])) : T.length <= 12 || m.some(x => !x[0]) ? m.map(([k, l]) => `<h3 class="folds-h">${esc(k || 'Other tests')}</h3>${items(l.sort(byTitle))}`).join('') : topicFolders(m)); T = all;
+    const head = [...next.map(([q, l]) => folder(q.name, { s, g: q.id }, l, 'leaf', tried)), ...(hard.length ? [folder(EXPECTED, { ...at, t: EXPECTED }, hard, 'red', tried, 'Hard level, the whole subject')] : [])];
+    body = (G.links?.some(l => /^typing\//.test(l.url)) ? typingCard() : '') + (m.length < 2 && !head.length ? chapters(T) : topicFolders(named, head) + (other ? `<h3 class="folds-h">Other tests</h3>${items(other[1].sort(byTitle))}` : '')); T = all;
   } else body = ch ? items(T.sort(byTitle)) : chapters(T);
+  const pdfs = G && !t && !ch ? c.materials.filter(x => inGroup(x, s, g)).length : 0;
+  if (pdfs) body += `<h3 class="folds-h">Notes and books</h3>${folders([`<li><a class="fold" data-tone="teal" href="${url('library.html', { s, g })}"><b>PDF notes</b><span>${plural(pdfs, 'PDF')}</span></a></li>`])}`;
   const n = T.filter(x => tried.has(x.id)).length, last = path.at(-1)[0];
   $('#view').innerHTML = (S ? `${path.length > 1 ? `<nav class="crumbs" aria-label="Folders">${path.slice(0, -1).map(([n, o]) => `<a data-in href="${href(o)}">${esc(n)}</a>`).join(icon('chev'))}</nav>` : ''}<div class="folds-top"><h2 tabindex="-1">${esc(last)}</h2><p id="n" role="status">${plural(T.length, 'test')}${n ? `, ${n} done` : ''}</p></div>` : `<p class="sr" id="n" role="status">${plural(T.length, 'test')}</p>`) + (T.length ? body : '<div class="empty"><b>This folder is empty</b>New tests will appear here as soon as they are added.</div>');
 }
@@ -65,7 +71,7 @@ function results() {
   const fits = t => (!F.s || inSection(t, F.s)) && (!F.g || inGroup(t, F.s, F.g)) && (!F.t || topicIn(t, F.g) === F.t) && (!F.k || t.type === F.k) && (!F.fresh || isNew(t)) && words.every(w => hay(c, t).toLowerCase().includes(w)), T = c.tests.filter(fits), more = F.q && c.field && !F.s ? all.tests.filter(fits).length - T.length : 0;
   T.sort(F.sort === 'az' ? byTitle : (a, b) => (F.sort === 'todo' ? tried.has(a.id) - tried.has(b.id) : 0) || byNew(a, b));
   const pick = $('#view .picks');                     // the lists stay in place while the results change
-  if (!pick) $('#view').innerHTML = `<nav class="crumbs" aria-label="Folders"><a data-in href="tests.html">${esc(own.field ? fieldName(own.field) : 'All folders')}</a></nav><div class="filters picks"><div class="two three"><select id="g" aria-label="Subject or exam"></select><select id="k" aria-label="Type"></select><select id="sort" aria-label="Sort"></select></div></div><div class="count" style="margin-bottom:4px"><span id="n" role="status"></span><label class="check" style="margin:0"><input type="checkbox" id="fresh"><span>New only</span></label></div><div id="typ"></div><ul class="items cols" id="list"></ul><div id="more" style="margin-top:20px"></div>`;
+  if (!pick) $('#view').innerHTML = `<nav class="crumbs" aria-label="Folders"><a data-in href="tests.html">${esc(own.field ? fieldName(own.field) : 'All folders')}</a></nav><p style="margin:0 0 14px"><a class="btn line sm" data-in href="tests.html">Show folders</a></p><div class="filters picks"><div class="two three"><select id="g" aria-label="Subject or exam"></select><select id="k" aria-label="Type"></select><select id="sort" aria-label="Sort"></select></div></div><div class="count" style="margin-bottom:4px"><span id="n" role="status"></span><label class="check" style="margin:0"><input type="checkbox" id="fresh"><span>New only</span></label></div><div id="typ"></div><ul class="items cols" id="list"></ul><div id="more" style="margin-top:20px"></div>`;
   $('#g').innerHTML = opt('', 'Every subject and exam', sg) + c.sections.map(x => `<optgroup label="${esc(x.name)}">${opt(x.id, 'All ' + x.name, sg)}${x.groups.filter(g => c.tests.some(t => inGroup(t, x.id, g.id))).map(g => opt(`${x.id}/${g.id}`, g.name, sg)).join('')}</optgroup>`).join('');
   $('#k').innerHTML = opt('', 'Chapter and full', F.k) + opt('chapter', 'Chapter tests', F.k) + opt('full', 'Full mocks', F.k); $('#sort').innerHTML = opt('', 'Newest first', F.sort) + opt('az', 'Title A to Z', F.sort) + opt('todo', 'Not tried first', F.sort); $('#fresh').checked = !!F.fresh;
   $('#n').textContent = plural(T.length + (typing.match(/<li /g) || []).length, 'test'); $('#typ').innerHTML = typing; $('#list').innerHTML = T.slice(0, limit).map(t => testItem(c, t)).join('');

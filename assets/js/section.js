@@ -1,7 +1,7 @@
-import { $, inGroup, inSection, topicIn, catalog, params, url, icon, esc, plural, failed, materialItem, testItem, lockBox, field } from './core.js';
+import { $, foldName, inGroup, inSection, catalog, params, url, esc, plural, failed, materialItem, testItem, lockBox, field } from './core.js';
 import { wheel, gear } from './wheel.js';
 
-const main = $('#main');
+const main = $('#main'), TONES = ['blue', 'red', 'leaf', 'plum', 'teal'];
 const counts = (c, f) => ({ t: c.tests.filter(f).length, m: c.materials.filter(f).length });
 const text = n => [n.t && plural(n.t, 'test'), n.m && plural(n.m, 'PDF')].filter(Boolean).join(', ');
 
@@ -13,22 +13,15 @@ catalog().then(c => {
   }
   if (s.page) return location.replace(s.page);      // a section with a page of its own
   document.title = document.title.replace('Subjects and exams', s.name);
-  const open = params.get('g');
-  const groups = s.groups.map(g => ({ g, n: counts(c, i => inGroup(i, s.id, g.id)) })).map(x => ({ ...x, any: x.n.t + x.n.m }));
-  const row = ({ g, n, any }, i) => {
-    const extra = [...new Set([...c.tests, ...c.materials].filter(x => inGroup(x, s.id, g.id)).map(x => topicIn(x, g.id)))].filter(t => t && !g.topics.includes(t));
-    const tops = [...g.topics, ...extra].map(t => ({ t, n: counts(c, x => inGroup(x, s.id, g.id) && topicIn(x, g.id) === t) }));
-    const has = tops.filter(t => t.n.t + t.n.m), no = tops.filter(t => !(t.n.t + t.n.m));
-    return `<details class="group" id="g-${esc(g.id)}" ${open === g.id || (!open && any && i < 3) ? 'open' : ''}><summary><span><h3>${esc(g.name)}</h3><small>${any ? text(n) : 'Being added'}</small></span>${icon('chev', 'chev')}</summary>
-${has.length || g.links ? `<ul class="topics">${has.map(({ t, n }) => `<li><span>${esc(t)}</span><span class="row" style="gap:2px 16px">${n.t ? `<a href="${url('tests.html', { s: s.id, g: g.id, t })}">${plural(n.t, 'test')}</a>` : ''}${n.m ? `<a href="${url('library.html', { s: s.id, g: g.id, t })}">${plural(n.m, 'PDF')}</a>` : ''}</span></li>`).join('')}${(g.links || []).map(l => `<li><span>${esc(l.t)}</span><a href="${esc(l.url)}">${esc(l.b || 'Open')}</a></li>`).join('')}</ul>` : ''}
-${no.length ? `<p class="mute">Topics to come: ${no.map(x => esc(x.t)).join(', ')}.</p>` : ''}</details>`;
-  };
+  const groups = s.groups.map(g => ({ g, n: counts(c, i => inGroup(i, s.id, g.id)) })).map(x => ({ ...x, any: x.n.t + x.n.m, to: url(x.n.t ? 'tests.html' : 'library.html', { s: s.id, g: x.g.id }) }));
+  const wanted = groups.find(x => x.g.id === params.get('g')); if (wanted?.any) return location.replace(wanted.to);      // a link to one subject opens its folder
+  const full = groups.filter(x => x.any), empty = groups.filter(x => !x.any), at = Math.max(0, TONES.indexOf(s.tone));
   const newest = [...c.tests.map(x => ['t', x]), ...c.materials.map(x => ['m', x])].filter(([, x]) => inSection(x, s.id)).sort((a, b) => (b[1].added || '').localeCompare(a[1].added || '') || (b[1].seq || 0) - (a[1].seq || 0)).slice(0, 4);
   const top = document.createElement('section'); top.className = 'sec-top'; top.dataset.tone = s.tone; top.style.marginTop = '0';
   top.innerHTML = `<div class="wrap"><h1>${esc(s.name)}</h1><p>${esc(s.blurb || '')}</p><div class="row" style="margin-top:18px"><a class="btn gold" href="${url('tests.html', { s: s.id })}">All ${esc(s.short || s.name)} tests</a><a class="btn gold" style="background:transparent;color:#fff;border-color:#ffffff8c" href="${url('library.html', { s: s.id })}">All PDFs</a></div></div>`;
   main.before(top); main.style.paddingTop = '0'; main.dataset.tone = s.tone;
-  main.innerHTML = `${[...groups].sort((a, b) => !!b.any - !!a.any).map(row).join('')}
+  main.innerHTML = `<ul class="folds" style="margin-top:22px;isolation:isolate">${full.map(({ g, n, to }, i) => `<li><a class="fold" data-tone="${TONES[(i + at) % 5]}" href="${to}"><b>${foldName(g.name)}</b><span>${text(n)}</span></a></li>`).join('')}</ul>
+${empty.length ? `<p class="mute">Being added: ${empty.map(x => esc(x.g.name)).join(', ')}.</p>` : ''}
 ${newest.length ? `<section class="sect"><h2>Newly added here</h2><ul class="items cols">${newest.map(([k, x]) => k === 't' ? testItem(c, x) : materialItem(c, x)).join('')}</ul></section>` : ''}`;
   const lk = document.createElement('div'); main.prepend(lk); lockBox(c, lk, { s: s.id });
-  if (open) $('#g-' + CSS.escape(open))?.scrollIntoView();
 }).catch(() => failed(main));

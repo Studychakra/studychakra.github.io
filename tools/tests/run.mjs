@@ -2,7 +2,7 @@
 // A test counts as passed only if it ends well and its last result line says "0 not ok".
 import { spawn, execFileSync } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url)), args = process.argv.slice(2), root = path.resolve(args[0] && fs.existsSync(args[0]) ? args.shift() : path.join(here, '../..'));
-const ALL = ['all.cjs', 'flow.cjs', 'flow2.cjs', 'flow3.cjs', 'links.cjs', 'mic.cjs', 'any.cjs', 'voice.cjs', 'field.cjs', 'menu.cjs', 'open.cjs', 'core.mjs', 'sentences.mjs'];
+const ALL = ['all.cjs', 'flow.cjs', 'flow2.cjs', 'flow3.cjs', 'links.cjs', 'mic.cjs', 'any.cjs', 'voice.cjs', 'field.cjs', 'folders.cjs', 'menu.cjs', 'open.cjs', 'core.mjs', 'sentences.mjs'];
 const NEEDS = { 'open.cjs': 'assets/js/english-free.js' };   // a test of a part that is not in this version yet is left out, and that is said
 const list = path.join(os.tmpdir(), 'sc-voice-list.json'); execFileSync(process.execPath, [path.join(root, 'tools/voice/list.mjs'), list]);
 const todo = ALL.filter(f => !args.length || args.includes(f.split('.')[0])), failed = [];
