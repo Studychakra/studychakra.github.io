@@ -62,6 +62,17 @@ SUBJECTS = [dict(
         ('Torsion of shafts and springs', 'torsion', 'torsion of shafts and springs', 'torsion equation, power, hollow shafts, helical and leaf springs'),
         ('Columns and struts', 'columns', 'columns and struts', "Euler's and Rankine's formulas, effective length, slenderness ratio and eccentric loads"),
         ('Thin and thick cylinders', 'cylinders', 'thin and thick cylinders', "hoop and longitudinal stress, spheres, strains, Lame's equations and compound cylinders"),
+    ]), dict(
+    files='heat-*.txt', first='heat-2.txt', section='mechanical', group='heat-topics', name='Heat Transfer: topic-wise questions', after='heat', title='Heat Transfer {}: {}', id='heat-topic-',
+    topics=[
+        ('Modes of heat transfer and thermal conductivity', 'modes', 'modes and thermal conductivity', "conduction, convection, radiation, Fourier's and Newton's laws, and conductivity of materials"),
+        ('Conduction through walls, pipes and spheres', 'conduction', 'conduction through walls, pipes and spheres', 'thermal resistance, composite walls, critical radius, heat generation and overall coefficient'),
+        ('Fins and unsteady conduction', 'fins', 'fins and unsteady conduction', 'fin efficiency and effectiveness, lumped capacity method, Biot and Fourier numbers'),
+        ('Convection', 'convection', 'convection', 'dimensionless numbers, boundary layer, forced and free convection, and flow in tubes'),
+        ('Boiling and condensation', 'boiling', 'boiling and condensation', 'boiling curve, burnout point, filmwise and dropwise condensation'),
+        ('Laws of radiation and surface properties', 'radiation', 'laws of radiation', "black, grey and real bodies, laws of Stefan–Boltzmann, Wien, Planck and Kirchhoff"),
+        ('Radiation exchange and shape factors', 'shape-factor', 'radiation exchange and shape factors', 'shape factors, parallel plates, enclosures and radiation shields'),
+        ('Heat exchangers', 'exchangers', 'heat exchangers', 'types, LMTD, effectiveness, NTU and fouling'),
     ])]
 
 

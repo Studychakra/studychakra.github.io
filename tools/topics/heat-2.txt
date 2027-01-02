@@ -9,8 +9,8 @@ Q. Boiling happens when a liquid touches a surface that is
 
 Q. The difference between evaporation and boiling is that evaporation
 * happens only at the free surface and at any temperature
-- makes bubbles inside the liquid
-- needs a heater
+- makes bubbles of vapour inside the whole liquid
+- needs a surface hotter than the boiling point
 - happens only at 100 °C
 > Wet clothes dry without boiling. Boiling makes vapour bubbles at a hot surface.
 
@@ -30,9 +30,9 @@ Q. Which is the right order on the boiling curve when the surface gets hotter an
 
 Q. In nucleate boiling, the heat transfer is good because
 * rising bubbles stir the liquid at the surface
-- a film of vapour covers the surface
-- the liquid does not move
-- the surface is cold
+- a film of vapour covers the whole surface
+- the liquid at the surface does not move
+- the surface is colder than the liquid
 > Most boilers and evaporators work in this region.
 
 Q. In film boiling, the surface is covered by
@@ -65,9 +65,9 @@ Q. The point with the lowest heat flux in film boiling is called
 
 Q. Why must the burnout point not be passed in a nuclear reactor or a boiler tube?
 * The surface temperature would rise suddenly and damage the metal
+- The surface temperature would fall suddenly and stop the boiling
 - The pressure would fall to zero
 - The water would freeze
-- The heat flow would stop completely
 > With an electric heater or nuclear fuel, the heat flux is fixed. So the temperature must rise until the heat can pass the vapour film.
 
 Q. In nucleate boiling, the heat flux grows with the excess temperature ΔT about as
@@ -87,9 +87,9 @@ Q. Two boilers work in nucleate boiling. In the second one, the excess temperatu
 
 Q. Why are small scratches on a heating surface helpful for boiling?
 * They hold gas and vapour, from which bubbles start
-- They lower the pressure
+- They lower the pressure of the liquid at the surface
+- They stop the bubbles from leaving
 - They cool the surface
-- They stop the bubbles
 > A bubble needs a place to begin. On a very smooth surface the liquid can become superheated.
 
 Q. Inside a small vapour bubble in a liquid, the pressure is larger than outside because of
@@ -136,8 +136,8 @@ Q. Dropwise condensation takes place on a surface that
 
 Q. Why is dropwise condensation seldom used in practice?
 * The coating on the surface does not last long
-- It gives a low heat transfer
-- It needs a high pressure
+- It gives a lower heat transfer than a film
+- It needs a very high pressure of the steam
 - It works only with oil
 > So condensers are designed for filmwise condensation, which is also on the safe side.
 
@@ -186,14 +186,14 @@ Q. Steam condenses on a tube. Which of these lowers the heat transfer?
 
 Q. Condensing steam gives a very high heat transfer coefficient because
 * it gives up its latent heat at the surface
-- it is a good conductor
-- it is very light
+- it is a very good conductor of heat
+- it is lighter than air and rises
 - its specific heat is zero
 > For this reason a burn by steam at 100 °C is worse than one by water at 100 °C.
 
 Q. Horizontal tubes lie below each other in a condenser. The lower tubes have
 * a smaller heat transfer coefficient, as liquid drips on them
-- a larger heat transfer coefficient
+- a larger heat transfer coefficient, as liquid drips on them
 - the same heat transfer coefficient
 - no condensation
 > So the tubes are often placed in staggered rows.
@@ -223,8 +223,8 @@ Q. The evaporator of a refrigerator takes up heat by
 
 Q. What does a heat pipe use to carry much heat with a small temperature difference?
 * Evaporation at one end and condensation at the other
-- A solid rod of copper
-- A pump and cold water
+- Conduction through a solid rod of pure copper
+- Cold water that is moved by a small pump
 - A vacuum only
 > The liquid comes back through a wick by capillary action. Laptops and satellites use heat pipes.
 
@@ -244,9 +244,9 @@ Q. The ratio of sensible heat to latent heat, used in boiling and condensation, 
 
 Q. Dew forms on grass in clear nights mainly because
 * the grass loses heat by radiation and gets colder than the dew point
+- the grass takes in heat from the air and gets warmer than the dew point
 - the ground sends out water
 - the air pressure rises
-- the grass makes water vapour
 > Under clouds or a roof it gets less cold, so there is less dew.
 
 Q. In the transition region of boiling, the heat flux
@@ -310,7 +310,7 @@ Q. A body that reflects all radiation is called
 
 Q. The emissivity of a surface is the ratio of
 * its emissive power to that of a black body at the same temperature
-- its emissive power to its reflectivity
+- its emissive power to that of a white body at the same temperature
 - its absorbed to its reflected radiation
 - its temperature to that of a black body
 > It lies between 0 and 1. Polished silver has about 0.02, and black paint about 0.95.
@@ -339,8 +339,8 @@ Q. At what wavelength does a black body at 1,449 K radiate most strongly?
 
 Q. A piece of iron is heated more and more. Its colour goes from
 * dark red to orange to yellow to white
-- white to yellow to red
-- blue to red to white
+- white to yellow to orange to dark red
+- blue to green to yellow to red
 - yellow to dark red to white
 > The wavelength of the strongest radiation gets shorter at a higher temperature (Wien's law).
 
@@ -353,8 +353,8 @@ Q. The distribution of black-body radiation over the wavelengths is given by
 
 Q. A grey body is a body whose
 * emissivity is the same at all wavelengths
-- emissivity is zero
-- colour is grey
+- emissivity is zero at all wavelengths
+- emissivity changes with the wavelength
 - absorptivity is 1
 > Its value is less than 1. Many calculations treat real surfaces as grey.
 
@@ -412,15 +412,15 @@ Q. The human body radiates most strongly in
 
 Q. Houses in hot countries are often painted white, because white paint
 * absorbs little sunlight and still sends out infrared well
-- absorbs much sunlight
+- absorbs much sunlight and sends out no infrared at all
 - sends out no radiation
-- is a good conductor
+- is a good conductor of heat
 > Its absorptivity for sunlight is about 0.2, and its emissivity at room temperature about 0.9.
 
 Q. Glass of a greenhouse
 * lets sunlight in but holds back the infrared from inside
+- holds back sunlight but lets the infrared out
 - lets all wavelengths through
-- stops sunlight
 - makes heat by itself
 > It also stops the warm air from leaving. Carbon dioxide and water vapour act in a similar way in the air of the earth.
 
@@ -503,6 +503,29 @@ Q. A steel ball at 1,000 K cools in a cold vacuum. At 500 K its loss by radiatio
 - one-eighth
 > (500 ÷ 1,000)⁴ = 1/16.
 = (500 / 1000) ** 4 == 1 / 16
+
+Q. The absolute temperature of a black body rises by 10%. By about how much does its emissive power rise?
+* 46%
+- 10%
+- 21%
+- 40%
+> 1.1⁴ = 1.46.
+= near(1.1 ** 4, 1.464)
+
+Q. A black body at 1,000 K and a grey body of emissivity 0.0625 send out the same energy per square metre. What is the temperature of the grey body?
+* 2,000 K
+- 1,250 K
+- 4,000 K
+- 16,000 K
+> 0.0625 = 1/16, so T⁴ must be 16 times as large and T twice as large.
+= near((1 / .0625) ** .25 * 1000, 2000)
+
+Q. Two stars look red and blue. Which one has the hotter surface?
+* The blue one
+- The red one
+- Both are equally hot
+- The larger one
+> Blue light has a shorter wavelength, and by Wien's law this means a higher temperature.
 
 ## Radiation exchange and shape factors
 
@@ -789,8 +812,8 @@ Q. In a parallel-flow heat exchanger, the two fluids
 Q. In which heat exchanger can the cold fluid leave hotter than the outlet of the hot fluid?
 * Counter-flow
 - Parallel-flow
-- Both
-- None
+- Both of them
+- Neither of them
 > In parallel flow both outlet temperatures come close to each other, but they never cross.
 
 Q. The logarithmic mean temperature difference is
@@ -996,7 +1019,7 @@ Q. Oil with 1 kg/s and c = 2 kJ/kg·K cools by 42 °C. Water with c = 4.2 kJ/kg�
 > 84 kW ÷ (4.2 × 10) = 2 kg/s.
 = near(1 * 2 * 42 / (4.2 * 10), 2)
 
-Q. A designer wants the end temperatures of the wall to change as little as possible, so that a sensitive fluid is not overheated at the inlet. Which flow is used?
+Q. The wall temperature should stay nearly the same along a heat exchanger, so that a sensitive fluid is not overheated. Which flow is best?
 * Parallel flow
 - Counter flow
 - Cross flow only

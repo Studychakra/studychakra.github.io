@@ -592,15 +592,15 @@ Q. Which fin material is the best?
 
 Q. The temperature along a fin from its base to its tip
 * falls, steeply at first and then slowly
+- falls, slowly at first and then steeply
 - falls in a straight line
-- rises
 - stays the same
 > Near the base the difference to the fluid is large, so much heat leaves there.
 
 Q. Many thin fins close together are better than few thick fins of the same weight, as long as
 * the air can flow freely between them
-- they touch each other
-- they are painted white
+- they touch each other at their tips
+- they are polished on both of their sides
 - they are made of steel
 > The effectiveness grows with the ratio P/A. If the gap is too narrow, the two boundary layers meet.
 
@@ -636,7 +636,7 @@ Q. A fin gives off 20 W. If it were at base temperature everywhere, it would giv
 
 Q. A thermometer pocket (well) in a steam pipe works like a fin. To reduce its error, it should be
 * long, thin-walled and of a material with low conductivity
-- short and thick
+- short, thick-walled and of a material with high conductivity
 - made of copper with thick walls
 - kept cold at its base
 > Less heat then flows from the tip to the colder pipe wall.
@@ -708,8 +708,8 @@ Q. A copper ball (k = 400 W/m·K) has a characteristic length of 10 mm and h = 4
 
 Q. A thermocouple should react quickly to changes. For this, its bead should be
 * small and with a low heat capacity
-- large and heavy
-- covered with an insulator
+- large and with a high heat capacity
+- covered with a layer of insulation
 - made of a thick wire
 > Its time constant is then small.
 
@@ -729,8 +729,8 @@ Q. A large Biot number means that
 
 Q. Charts of Heisler are used for
 * unsteady conduction in plates, cylinders and balls
-- steady conduction in walls
-- radiation between surfaces
+- steady conduction in walls of several layers
+- radiation between two grey surfaces
 - design of cooling towers
 > They are needed when the Biot number is more than 0.1.
 
@@ -743,8 +743,8 @@ Q. In a semi-infinite solid, a change of surface temperature goes to a depth tha
 
 Q. The daily change of temperature is hardly felt in the ground below about 1 m, because
 * the ground has a small thermal diffusivity
-- the ground has no heat
-- the ground is a perfect conductor
+- the ground has a large thermal diffusivity
+- the ground has no heat of its own
 - the sun does not shine at night
 > Water pipes are laid deep enough to be safe from frost in winter.
 
@@ -762,7 +762,7 @@ Q. Boiled potatoes are cut into small pieces to cool them faster. The reason is 
 - their mass gets larger
 > The time constant falls with V/A.
 
-Q. Tea and a metal spoon: after one time constant, the difference of temperature between a lumped body and the fluid has fallen to about
+Q. After one time constant, the difference of temperature between a lumped body and the fluid has fallen to about
 * 37% of the first value
 - 63% of the first value
 - 50% of the first value
@@ -787,7 +787,7 @@ Q. Quenching of hot steel in water or oil is an example of
 
 Q. A fin of very low conductivity on a surface
 * can lower the heat transfer, as it acts as insulation
-- always doubles the heat transfer
+- always raises the heat transfer, as the area is larger
 - has no effect at all
 - raises the heat transfer coefficient
 > The effectiveness is below 1 if $\frac{hA}{kP}$ is more than 1 for a long fin.
