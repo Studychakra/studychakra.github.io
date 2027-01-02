@@ -3,7 +3,8 @@
     python3 tools/topics/build.py            writes the tests, the catalog entries and the sitemap
     python3 tools/topics/build.py --check    only checks
 
-Questions are in thermo-*.txt, fluid-*.txt and so on: '## topic', 'Q. ', '* right', '- wrong' (3), '> explanation'. A question with numbers has a last line
+Questions are in thermo-*.txt, fluid-*.txt and so on: '## topic', 'Q. ', '* right', '- wrong' (3), '> explanation'. The explanation is long: several
+lines with '> ', one for each point or step, for example '> **Step 1:** F = m × a'. A question with numbers has a last line
 '= ...': the calculation in Python, which must be true. near(a, b) allows 1%. After a build: node tools/rrb-je/check.mjs
 Another subject: add its files and a line in SUBJECTS. To add questions later, put them in a file with a new name that comes
 after 'first' (thermo-5.txt): each of these files is mixed on its own, so the numbers of the older questions stay.
@@ -127,8 +128,8 @@ def read(f):
         else:
             assert not line.strip(), f'{at}: a line in the wrong place'
     for q in out:
-        assert len(q['r']) == 1 and len(q['w']) == 3 and len(q['x']) == 1, f"{q['k']}: needs one right option, three wrong ones and an explanation"
-        q['r'], q['x'] = q['r'][0], q['x'][0]
+        assert len(q['r']) == 1 and len(q['w']) == 3 and q['x'], f"{q['k']}: needs one right option, three wrong ones and an explanation"
+        q['r'], q['x'] = q['r'][0], '\n'.join(q['x'])
     return out
 
 
