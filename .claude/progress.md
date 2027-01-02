@@ -13,7 +13,7 @@ Last update: 2 January 2027.
 
 ## Asked on 2 January 2027: long explanations for the 2,295 older topic questions (in work, owner said yes)
 Thermodynamics, Fluid Mechanics, Strength of Materials, Heat Transfer, Theory of Machines, Machine Design: make the short explanations long, point by point and line by line, one subject after the other, each one put live when it is ready. Only the `> ` lines in `tools/topics/<subject>-*.txt` change; questions, options and their order stay, so that the numbers of the questions stay the same.
-Live so far: none. In work at the same time: Thermodynamics, Fluid Mechanics, Strength of Materials. **Next step:** see which `tools/topics/<subject>-*.txt` still have one short `> ` line for a question, and write these explanations.
+Live: Thermodynamics (485), Fluid Mechanics (401), Strength of Materials (396). In work: Heat Transfer, Theory of Machines, Machine Design. **Next step:** see which `tools/topics/<subject>-*.txt` still have one short `> ` line for a question, and write these explanations.
 
 ## Asked on 2 January 2027: previous-year questions of RRB JE CBT 1 (live, finished)
 "Add last year's real CBT 1 questions in a folder, chapter-wise, Mathematics, Reasoning and General Science apart, at once, and put it live." The owner said yes to keeping them behind the Mech Study lock.

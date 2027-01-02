@@ -5,21 +5,31 @@ Q. A fluid is a substance that
 - resists shear stress without moving
 - has a fixed shape
 - cannot be compressed
-> A solid deforms a little and then stops. A fluid flows as long as the shear stress acts. Liquids and gases are both fluids.
+> **Rule:** a fluid at rest cannot carry a shear stress. Even a very small shear stress makes it move, and it keeps on deforming as long as the stress acts.
+> **Solid and fluid:** a solid deforms by a certain amount and then stops, because its internal forces balance the load. In a fluid there is no such end position, it flows.
+> **Others:** resisting shear without moving and having a fixed shape are properties of a solid. "Cannot be compressed" is nearly true for liquids, but gases are fluids too and they are easily compressed.
+> **Remember:** fluids = liquids + gases. In a solid the stress depends on the strain, in a fluid on the rate of strain.
 
 Q. The specific gravity of a liquid is its density divided by the density of
 * water at 4 °C
 - air at 0 °C
 - mercury at 0 °C
 - water at 100 °C
-> It has no unit. Mercury has 13.6, sea water about 1.03 and petrol about 0.75.
+> **Formula:** $S = \frac{\rho_{liquid}}{\rho_{water}}$, with water at 4 °C as the standard.
+> **Why 4 °C:** at this temperature water has its largest density, 1,000 kg/m³. This is a fixed and easily repeated value, so it is a good reference for liquids and solids.
+> **Others:** air is used as the reference for gases, not for liquids. Mercury is only a liquid whose specific gravity is 13.6. Water at 100 °C is lighter (about 958 kg/m³), so it is not the standard.
+> **Remember:** specific gravity is a ratio, so it has no unit. Mercury 13.6, sea water about 1.03, petrol about 0.75. Multiply it by 1,000 to get the density in kg/m³.
 
 Q. What is the specific weight of water? (g = 9.81 m/s²)
 * 9,810 N/m³
 - 1,000 N/m³
 - 981 N/m³
 - 98,100 N/m³
-> Specific weight = density × g = 1,000 × 9.81 N/m³.
+> **Given:** density of water ρ = 1,000 kg/m³, g = 9.81 m/s².
+> **Formula:** specific weight is the weight of 1 m³: w = ρ × g
+> **Step 1:** w = 1,000 × 9.81 = **9,810 N/m³** = 9.81 kN/m³.
+> **Mistake:** 1,000 is the density in kg/m³ (mass per volume), not the weight per volume.
+> **Remember:** density does not depend on the place, but specific weight changes with g. On the Moon the density of water is the same and its specific weight is much smaller.
 = near(1000 * 9.81, 9810)
 
 Q. 2 m³ of an oil has a mass of 1,700 kg. What is its specific gravity?
@@ -27,7 +37,11 @@ Q. 2 m³ of an oil has a mass of 1,700 kg. What is its specific gravity?
 - 1.70
 - 0.59
 - 8.50
-> Density = 1,700 ÷ 2 = 850 kg/m³, and 850 ÷ 1,000 = 0.85.
+> **Given:** volume V = 2 m³, mass m = 1,700 kg.
+> **Step 1:** density of the oil: $\rho = \frac{m}{V}$ = 1,700 ÷ 2 = 850 kg/m³.
+> **Step 2:** specific gravity = density of the oil ÷ density of water = 850 ÷ 1,000 = **0.85** (no unit).
+> **Mistake:** 1.70 comes out if the mass is divided by 1,000 and the volume of 2 m³ is forgotten.
+> **Remember:** a specific gravity below 1 means that the liquid floats on water. Most oils lie between 0.8 and 0.95.
 = near(1700 / 2 / 1000, .85)
 
 Q. Newton's law of viscosity says that the shear stress is proportional to the
@@ -35,56 +49,81 @@ Q. Newton's law of viscosity says that the shear stress is proportional to the
 - velocity
 - pressure
 - temperature
-> $\tau = \mu \frac{du}{dy}$. In a solid the shear stress depends on the strain, in a fluid on the rate of strain.
+> **Law:** $\tau = \mu \frac{du}{dy}$. Here τ is the shear stress, μ the dynamic viscosity and $\frac{du}{dy}$ the velocity gradient, that is, how fast the velocity changes from one layer to the next.
+> **Why not velocity:** if all layers move at the same velocity, no layer rubs on another and the shear stress is zero, however fast the fluid is. Only the difference of velocity counts.
+> **Others:** pressure is not in the law. Temperature only changes the value of μ.
+> **Remember:** velocity gradient = rate of shear strain, unit s⁻¹. On a graph of τ against $\frac{du}{dy}$ a Newtonian fluid gives a straight line through the origin, and its slope is μ.
 
 Q. What is the SI unit of dynamic viscosity?
 * Pa·s
 - m²/s
 - N/m
 - Pa/s
-> 1 Pa·s = 1 N·s/m² = 10 poise. m²/s is the unit of kinematic viscosity.
+> **From the law:** $\mu = \frac{\tau}{du/dy}$, so its unit is the unit of stress divided by the unit of velocity gradient.
+> **Step:** N/m² ÷ s⁻¹ = N·s/m² = **Pa·s**. In basic units it is kg/(m·s).
+> **Others:** m²/s is the unit of kinematic viscosity, N/m the unit of surface tension. Pa/s would be a pressure per time, which is no viscosity.
+> **Remember:** 1 Pa·s = 10 poise. The dimensional formula of dynamic viscosity is [M L⁻¹ T⁻¹].
 
 Q. Kinematic viscosity is equal to
 * $\frac{\mu}{\rho}$
 - $\mu \rho$
 - $\frac{\rho}{\mu}$
 - $\frac{\mu}{g}$
-> Its name comes from its unit, m²/s, which has only length and time in it, as in kinematics.
+> **Definition:** kinematic viscosity = dynamic viscosity ÷ density: $\nu = \frac{\mu}{\rho}$
+> **Check by units:** kg/(m·s) ÷ kg/m³ = m²/s. The mass cancels, only length and time are left. As kinematics deals only with length and time, the quantity has this name.
+> **Others:** μρ and ρ/μ do not give m²/s. Dividing by g is wrong too, because it is the density that is needed, not the weight.
+> **Remember:** in the Reynolds number both forms are used: $Re = \frac{\rho V d}{\mu} = \frac{V d}{\nu}$
 
 Q. One stokes is equal to
 * 10⁻⁴ m²/s
 - 10⁻² m²/s
 - 10⁻¹ m²/s
 - 1 m²/s
-> 1 stokes = 1 cm²/s. It is the CGS unit of kinematic viscosity. Water at 20 °C has about 0.01 stokes.
+> **Definition:** the stokes is the CGS unit of kinematic viscosity: 1 stokes = 1 cm²/s.
+> **Change to SI:** 1 cm = 10⁻² m, so 1 cm² = 10⁻² × 10⁻² = 10⁻⁴ m². Therefore 1 stokes = **10⁻⁴ m²/s**.
+> **Mistake:** 10⁻² m²/s comes out if cm is changed to m only once and the square is forgotten.
+> **Remember:** 1 centistokes = 10⁻⁶ m²/s. Water at 20 °C has about 1 centistokes, that is 0.01 stokes. Stokes belongs to kinematic, poise to dynamic viscosity.
 
 Q. One poise is equal to
 * 0.1 Pa·s
 - 1 Pa·s
 - 10 Pa·s
 - 0.01 Pa·s
-> Water at 20 °C has about 1 centipoise, which is 0.001 Pa·s.
+> **Definition:** the poise is the CGS unit of dynamic viscosity: 1 poise = 1 dyne·s/cm².
+> **Change to SI:** 1 dyne = 10⁻⁵ N and 1 cm² = 10⁻⁴ m², so 1 poise = 10⁻⁵ ÷ 10⁻⁴ = 10⁻¹ N·s/m² = **0.1 Pa·s**.
+> **Mistake:** 10 is the number the other way round: 1 Pa·s = 10 poise.
+> **Remember:** 1 centipoise = 0.001 Pa·s, which is about the viscosity of water at 20 °C.
 
 Q. When a liquid is heated, its viscosity
 * falls
 - rises
 - stays the same
 - becomes zero at 100 °C
-> The attraction between the molecules gets weaker. That is why warm engine oil flows more easily.
+> **Why:** in a liquid the molecules are close together, and viscosity comes mainly from the cohesion (attraction) between them. Heat makes the molecules move more and weakens this attraction, so the layers slide more easily and the viscosity falls.
+> **Example:** cold engine oil is thick and makes starting hard in winter. Warm oil is thin and flows easily. Warm honey also runs faster than cold honey.
+> **Others:** rising with temperature is the behaviour of gases. At 100 °C water still has a viscosity of about 0.28 centipoise, it is not zero.
+> **Remember:** heating makes a liquid thinner, but a gas more viscous.
 
 Q. When a gas is heated, its viscosity
 * rises
 - falls
 - stays the same
 - becomes zero
-> In gases viscosity comes from molecules that jump from layer to layer. They move faster in a hot gas, so the exchange of momentum grows.
+> **Why:** in a gas the molecules are far apart, so cohesion hardly matters. Viscosity comes from molecules that jump from a fast layer to a slow one and back and carry momentum with them.
+> **Effect of heat:** in a hot gas the molecules move faster, so more momentum is exchanged between the layers. The resistance between the layers grows, and so does the viscosity.
+> **Others:** falling viscosity belongs to liquids, where cohesion is the cause. The viscosity of a real gas does not become zero by heating.
+> **Remember:** liquid: cohesion, viscosity falls with temperature. Gas: exchange of momentum, viscosity rises with temperature.
 
 Q. The dynamic viscosity of an oil is 0.8 Pa·s and its density 800 kg/m³. What is its kinematic viscosity?
 * 10⁻³ m²/s
 - 10³ m²/s
 - 640 m²/s
 - 10⁻² m²/s
-> ν = 0.8 ÷ 800 = 0.001 m²/s = 10 stokes.
+> **Given:** dynamic viscosity μ = 0.8 Pa·s, density ρ = 800 kg/m³.
+> **Formula:** $\nu = \frac{\mu}{\rho}$
+> **Step 1:** ν = 0.8 ÷ 800 = 0.001 m²/s = **10⁻³ m²/s**.
+> **In stokes:** 1 stokes = 10⁻⁴ m²/s, so ν = 10 stokes.
+> **Mistake:** 640 comes out if the two values are multiplied, and 10³ if the density is divided by the viscosity.
 = near(.8 / 800, .001)
 
 Q. A plate moves at 2 m/s over a fixed plate. Oil of 0.5 Pa·s fills the gap of 2 mm. What is the shear stress?
@@ -92,7 +131,11 @@ Q. A plate moves at 2 m/s over a fixed plate. Oil of 0.5 Pa·s fills the gap of 
 - 0.5 N/m²
 - 50 N/m²
 - 2,000 N/m²
-> $\tau = \mu \frac{V}{y}$ = 0.5 × 2 ÷ 0.002 = 500 N/m².
+> **Given:** velocity V = 2 m/s, viscosity μ = 0.5 Pa·s, gap y = 2 mm = 0.002 m.
+> **Formula:** in a thin gap the velocity changes in a straight line from 0 to V, so $\tau = \mu \frac{V}{y}$
+> **Step 1:** velocity gradient = 2 ÷ 0.002 = 1,000 s⁻¹.
+> **Step 2:** τ = 0.5 × 1,000 = **500 N/m²**.
+> **Mistake:** 0.5 N/m² comes out if the gap is left in mm. Always change mm to m before you put it in.
 = near(.5 * 2 / .002, 500)
 
 Q. What force pulls a plate of 0.5 m² at 1 m/s over an oil film 1 mm thick? (μ = 0.1 Pa·s)
@@ -100,7 +143,12 @@ Q. What force pulls a plate of 0.5 m² at 1 m/s over an oil film 1 mm thick? (μ
 - 100 N
 - 5 N
 - 500 N
-> Shear stress = 0.1 × 1 ÷ 0.001 = 100 N/m², and the force = 100 × 0.5 = 50 N.
+> **Given:** area A = 0.5 m², velocity V = 1 m/s, film y = 1 mm = 0.001 m, μ = 0.1 Pa·s.
+> **Formula:** $F = \tau A = \mu \frac{V}{y} A$
+> **Step 1:** shear stress τ = 0.1 × 1 ÷ 0.001 = 100 N/m².
+> **Step 2:** force F = 100 × 0.5 = **50 N**.
+> **Mistake:** 100 is only the shear stress in N/m². It must still be multiplied by the area.
+> **Remember:** the force grows with the velocity and the area, and falls when the oil film is thicker.
 = near(.1 * 1 / .001 * .5, 50)
 
 Q. The velocity near a wall is u = 4y − y² (m/s, y in m). What is the velocity gradient at the wall?
@@ -108,77 +156,113 @@ Q. The velocity near a wall is u = 4y − y² (m/s, y in m). What is the velocit
 - 2 s⁻¹
 - 0
 - 3 s⁻¹
-> $\frac{du}{dy} = 4 - 2y$, and y = 0 at the wall. Multiply by μ to get the wall shear stress.
+> **Given:** u = 4y − y².
+> **Step 1:** the velocity gradient is the derivative: $\frac{du}{dy} = 4 - 2y$
+> **Step 2:** the wall is at y = 0, so $\frac{du}{dy}$ = 4 − 2 × 0 = **4 s⁻¹**.
+> **Mistake:** 0 is the velocity at the wall (u = 0 by the no-slip condition), not the gradient. 2 s⁻¹ is the gradient at y = 1 m.
+> **Remember:** wall shear stress = μ × gradient at the wall. At y = 2 m the gradient becomes zero, there the velocity has its largest value.
 
 Q. An ideal fluid has
 * no viscosity and cannot be compressed
 - a very high viscosity
 - a large surface tension
 - a viscosity that grows with speed
-> It is only an assumption that makes calculations simple. No such fluid exists. Real fluids have viscosity.
+> **Definition:** an ideal fluid is an imagined fluid with zero viscosity and constant density. It flows without any friction and its volume does not change under pressure.
+> **Why it is used:** without friction there is no loss of energy, and the equations become simple. Bernoulli's equation is derived for such a flow.
+> **Others:** a high viscosity is the opposite of ideal. An ideal fluid also has no surface tension in the usual textbook definition. A viscosity that changes with the rate of shear belongs to a non-Newtonian fluid.
+> **Remember:** no ideal fluid exists. Water and air have a low viscosity, so they are often treated as nearly ideal away from walls.
 
 Q. Which of these is a Newtonian fluid?
 * Water
 - Blood
 - Toothpaste
 - Paint
-> Water, air and petrol follow Newton's law. Their viscosity does not change with the speed of shearing.
+> **Rule:** a Newtonian fluid follows $\tau = \mu \frac{du}{dy}$ with a constant μ. Its viscosity depends on temperature, but not on how fast it is sheared.
+> **Why water:** water has simple, small molecules, and its graph of shear stress against velocity gradient is a straight line through the origin. Air, petrol, kerosene and glycerine behave in the same way.
+> **Others:** blood and paint are shear thinning, they get thinner when they are sheared faster. Toothpaste needs a certain stress before it flows at all.
+> **Remember:** fluids made of large molecules or of particles in a liquid (slurries, paints, blood) are usually non-Newtonian.
 
 Q. Toothpaste does not flow until a certain shear stress is reached. It behaves like
 * a Bingham plastic
 - a Newtonian fluid
 - an ideal fluid
 - a dilatant fluid
-> After the yield stress is passed, the shear stress grows in a straight line. Drilling mud and sewage sludge are similar.
+> **Why:** a Bingham plastic behaves like a solid until the shear stress reaches the yield stress. Above it, the fluid flows and the shear stress grows in a straight line with the velocity gradient.
+> **Law:** $\tau = \tau_{y} + \mu_{p} \frac{du}{dy}$, where $\tau_{y}$ is the yield stress. On the graph it is a straight line that does not start from the origin.
+> **Others:** a Newtonian fluid flows under any small stress. An ideal fluid has no shear stress at all. A dilatant fluid has no yield stress, it only gets thicker when it is sheared faster.
+> **Example:** toothpaste stays on the brush and comes out of the tube only when you press. Drilling mud and sewage sludge are similar.
 
 Q. A fluid that gets thinner when it is stirred faster is called
 * pseudoplastic (shear thinning)
 - dilatant (shear thickening)
 - Newtonian
 - an ideal fluid
-> Paint, blood and milk are examples. A thick mixture of corn flour and water is dilatant: it gets stiffer.
+> **Why:** in a pseudoplastic fluid the apparent viscosity falls when the rate of shear grows. So it gets thinner when it is stirred faster. This is called shear thinning.
+> **Law:** $\tau = K (\frac{du}{dy})^{n}$ with n less than 1 for pseudoplastic, n = 1 for Newtonian and n more than 1 for dilatant fluids.
+> **Example:** paint, blood and milk. Paint flows easily under the moving brush and does not run down the wall afterwards.
+> **Others:** a dilatant fluid does the opposite and gets thicker, for example a thick mixture of corn flour and water. A Newtonian fluid does not change its viscosity, and an ideal fluid has none.
 
 Q. Fluid mechanics that studies pure flow patterns without forces is called
 * kinematics
 - statics
 - dynamics
 - rheology
-> Dynamics also looks at the forces. Rheology studies how materials such as paint and dough flow.
+> **Why:** kinematics describes the motion only: velocity, acceleration, streamlines and the discharge. It does not ask which forces cause the motion.
+> **Others:** statics studies fluids at rest (pressure, manometers, buoyancy). Dynamics studies the motion together with the forces, for example the momentum equation and Bernoulli's equation. Rheology studies how materials such as paint, dough and grease flow and deform.
+> **Example:** the continuity equation A₁V₁ = A₂V₂ belongs to kinematics, because there is no force in it.
+> **Remember:** kinematics = motion without forces, dynamics = motion with forces.
 
 Q. Surface tension has the unit
 * N/m
 - N/m²
 - N·m
 - N/m³
-> It is a force per length, or an energy per area (J/m²). Water against air has about 0.073 N/m at 20 °C.
+> **Definition:** surface tension is the force that acts along the surface of a liquid on each metre of length: $\sigma = \frac{F}{L}$. So the unit is **N/m**.
+> **Second meaning:** it is also the energy needed to make 1 m² of new surface. J/m² = N·m/m² = N/m, the same unit.
+> **Others:** N/m² is the unit of pressure and stress, N·m of work and torque, N/m³ of specific weight.
+> **Remember:** water against air has about 0.073 N/m at 20 °C. Surface tension falls when the temperature rises, and soap also lowers it.
 
 Q. Small drops of water are round because of
 * surface tension
 - viscosity
 - gravity
 - atmospheric pressure
-> The surface tries to be as small as possible. A sphere has the smallest surface for its volume.
+> **Why:** the molecules at the surface are pulled inwards by their neighbours. The surface behaves like a stretched skin and tries to become as small as possible.
+> **Shape:** for a given volume the sphere has the smallest surface of all bodies. So a small free drop becomes round.
+> **Others:** gravity works against the round shape, it makes large drops flat. Viscosity only decides how quickly the drop takes its shape. The atmospheric pressure acts equally from all sides and gives no shape.
+> **Example:** small mercury drops on glass are nearly perfect balls, large ones are flat, because there the weight is stronger than surface tension.
 
 Q. The pressure inside a small water drop of diameter d is higher than outside by
 * $\frac{4 \sigma}{d}$
 - $\frac{8 \sigma}{d}$
 - $\frac{2 \sigma}{d}$
 - $\frac{\sigma}{d}$
-> A soap bubble has two surfaces, so it has $\frac{8\sigma}{d}$. A long jet has $\frac{2\sigma}{d}$.
+> **Idea:** cut the drop through the middle. The excess pressure p pushes the two halves apart, the surface tension along the edge holds them together.
+> **Force of pressure:** p × π d²/4. **Force of surface tension:** σ × π d, as a drop has only one surface.
+> **Balance:** $p \times \frac{\pi d^{2}}{4} = \sigma \times \pi d$, which gives $p = \frac{4 \sigma}{d}$
+> **Others:** 8σ/d belongs to a soap bubble with its two surfaces, 2σ/d to a long round jet.
+> **Remember:** with the radius the drop has 2σ/r, so look carefully whether d or r is given. The smaller the drop, the larger the pressure inside.
 
 Q. The pressure difference between the inside and the outside of a soap bubble is
 * $\frac{8 \sigma}{d}$
 - $\frac{4 \sigma}{d}$
 - $\frac{2 \sigma}{d}$
 - $\frac{\sigma}{2 d}$
-> It has an inner and an outer surface. In a small bubble the pressure is higher than in a large one.
+> **Idea:** a soap bubble is a thin film with air on both sides. So it has two surfaces, an inner and an outer one, and both pull.
+> **Balance of one half:** $p \times \frac{\pi d^{2}}{4} = 2 \times \sigma \times \pi d$, which gives $p = \frac{8 \sigma}{d}$
+> **Others:** 4σ/d is the value for a liquid drop, which has only one surface. 2σ/d is the value for a cylindrical jet.
+> **Remember:** the excess pressure is larger in a small bubble. If two bubbles are joined by a pipe, air flows from the small one into the large one.
 
 Q. What is the excess pressure in a water drop of 1 mm diameter? (σ = 0.073 N/m)
 * 292 Pa
 - 146 Pa
 - 584 Pa
 - 73 Pa
-> $\frac{4\sigma}{d}$ = 4 × 0.073 ÷ 0.001 = 292 N/m².
+> **Given:** diameter d = 1 mm = 0.001 m, σ = 0.073 N/m. A water drop has one surface.
+> **Formula:** $p = \frac{4 \sigma}{d}$
+> **Step 1:** 4 × 0.073 = 0.292 N/m.
+> **Step 2:** p = 0.292 ÷ 0.001 = **292 Pa**.
+> **Mistake:** 584 Pa comes from the formula of the soap bubble (8σ/d), and 146 Pa from 2σ/d, for example if the diameter is put in the place of the radius.
 = near(4 * .073 / .001, 292)
 
 Q. The rise of a liquid in a thin glass tube is called
@@ -186,28 +270,44 @@ Q. The rise of a liquid in a thin glass tube is called
 - cavitation
 - buoyancy
 - compressibility
-> Water wets the glass and rises. Mercury does not wet it and goes down. Oil rises in a lamp wick in the same way.
+> **Cause:** two forces work at the wall: adhesion (liquid to glass) and cohesion (liquid to liquid). Together with surface tension they lift or lower the liquid in a thin tube. This is capillarity.
+> **Rise or fall:** water wets clean glass, adhesion is stronger and it rises. Mercury does not wet glass, cohesion is stronger and it goes down.
+> **Others:** cavitation is the forming and collapsing of vapour bubbles, buoyancy is the upward force on a body in a fluid, compressibility is the change of volume under pressure.
+> **Example:** oil rises in the wick of a lamp, and water rises in soil and in blotting paper.
 
 Q. The capillary rise of a liquid in a tube of diameter d is
 * $\frac{4 \sigma \cos \theta}{\rho g d}$
 - $\frac{2 \sigma \cos \theta}{\rho g d}$
 - $\frac{4 \sigma d}{\rho g}$
 - $\frac{\sigma \cos \theta}{4 \rho g d}$
-> In a tube of half the diameter the liquid rises twice as high.
+> **Balance:** the vertical part of the surface tension carries the weight of the lifted column: $\sigma \cos \theta \times \pi d = \rho g \times \frac{\pi d^{2}}{4} \times h$
+> **Result:** $h = \frac{4 \sigma \cos \theta}{\rho g d}$
+> **Mistake:** the number 2 stands in the formula only if the radius is used: $h = \frac{2 \sigma \cos \theta}{\rho g r}$
+> **What it shows:** h is proportional to 1/d. In a tube of half the diameter the liquid rises twice as high. For θ above 90° cos θ is negative and the liquid goes down.
+> **Remember:** glass tubes of manometers should be wider than about 6 mm, so that the capillary error stays small.
 
 Q. The angle of contact between mercury and glass is about
 * 130°
 - 0°
 - 90°
 - 45°
-> It is larger than 90°, so mercury is pushed down in a glass tube. For water and clean glass the angle is about 0°.
+> **Meaning:** the angle of contact is measured inside the liquid, between the wall and the surface of the liquid.
+> **Mercury:** its cohesion is stronger than its adhesion to glass, so it does not wet the glass and the angle is larger than 90°, about 130° (books give 128° to 140°).
+> **Effect:** cos θ is negative, so mercury goes down in a glass tube, and its surface is curved upwards (convex).
+> **Others:** 0° belongs to water and very clean glass. At 90° the liquid would neither rise nor fall. 45° would mean wetting and a rise.
 
 Q. What is the capillary rise of water in a glass tube of 3 mm diameter? (σ = 0.0735 N/m, θ = 0°)
 * 10 mm
 - 1 mm
 - 5 mm
 - 30 mm
-> h = 4 × 0.0735 ÷ (1,000 × 9.81 × 0.003) = 0.01 m.
+> **Given:** d = 3 mm = 0.003 m, σ = 0.0735 N/m, θ = 0°, so cos θ = 1.
+> **Formula:** $h = \frac{4 \sigma \cos \theta}{\rho g d}$
+> **Step 1:** numerator = 4 × 0.0735 × 1 = 0.294 N/m.
+> **Step 2:** denominator = 1,000 × 9.81 × 0.003 = 29.43 N/m².
+> **Step 3:** h = 0.294 ÷ 29.43 = 0.01 m = **10 mm**.
+> **Mistake:** 5 mm comes out if 2σ is used together with the diameter. The 2 belongs to the formula with the radius.
+> **Remember:** for water in clean glass h is about 30 ÷ d, with both in mm.
 = near(4 * .0735 / (9810 * .003), .01)
 
 Q. The bulk modulus of a fluid is
@@ -215,21 +315,32 @@ Q. The bulk modulus of a fluid is
 - the volumetric strain ÷ the rise of pressure
 - the shear stress ÷ the velocity gradient
 - the force ÷ the length
-> A large bulk modulus means that the fluid is hard to compress. Water has about 2 × 10⁹ N/m².
+> **Formula:** $K = \frac{dp}{-dV/V}$, the rise of pressure divided by the volumetric strain. The minus sign shows that the volume gets smaller when the pressure rises.
+> **Meaning:** a large K means that a great pressure is needed for a small change of volume, so the fluid is hard to compress. The unit is N/m², because strain has no unit.
+> **Others:** the strain divided by the pressure is the compressibility. Shear stress divided by velocity gradient is the dynamic viscosity. Force divided by length is surface tension.
+> **Remember:** water has about 2 × 10⁹ N/m², that is 2 GPa. For steel it is about 160 GPa.
 
 Q. Compressibility is the reciprocal of
 * bulk modulus
 - viscosity
 - density
 - surface tension
-> Water is about 20,000 times as hard to compress as air at atmospheric pressure.
+> **Definition:** compressibility tells how much the volume shrinks for each unit of pressure: $\beta = \frac{1}{K}$, where K is the bulk modulus. Its unit is m²/N.
+> **Meaning:** a fluid with a large bulk modulus has a small compressibility. Water: K = 2 × 10⁹ N/m², so β = 0.5 × 10⁻⁹ m²/N.
+> **Comparison:** slowly compressed air has K equal to its pressure, about 10⁵ N/m² at atmospheric pressure. So water is about 20,000 times as hard to compress as air.
+> **Others:** the reciprocal of viscosity is called fluidity, the reciprocal of density is the specific volume. The reciprocal of surface tension has no special name.
 
 Q. By how much must the pressure rise to make the volume of water 1% smaller? (K = 2 × 10⁹ N/m²)
 * 20 MPa
 - 2 MPa
 - 200 MPa
 - 0.2 MPa
-> 2 × 10⁹ × 0.01 = 2 × 10⁷ N/m² = 200 bar. So water is usually taken as incompressible.
+> **Given:** K = 2 × 10⁹ N/m², volumetric strain = 1% = 0.01.
+> **Formula:** $K = \frac{dp}{dV/V}$, so dp = K × volumetric strain.
+> **Step 1:** dp = 2 × 10⁹ × 0.01 = 2 × 10⁷ N/m².
+> **Step 2:** 2 × 10⁷ ÷ 10⁶ = **20 MPa** = 200 bar.
+> **Mistake:** 2 MPa belongs to 0.1% and 200 MPa to 10%. Be careful when you change the percentage into a number.
+> **Remember:** even 200 bar makes the volume only 1% smaller. So water is taken as incompressible, except in water hammer.
 = near(2e9 * .01 / 1e6, 20)
 
 Q. A liquid starts to boil in a pipe at room temperature when its pressure falls to the
@@ -237,35 +348,51 @@ Q. A liquid starts to boil in a pipe at room temperature when its pressure falls
 - atmospheric pressure
 - gauge pressure
 - critical pressure
-> The bubbles collapse later at places of higher pressure and damage the metal. This is cavitation.
+> **Rule:** a liquid boils when the pressure on it is equal to its vapour pressure at that temperature. This can be reached by heating, or at room temperature by lowering the pressure.
+> **Example:** water at 20 °C has a vapour pressure of only about 2.3 kPa absolute. If the pressure in a pipe or a pump falls to this value, vapour bubbles form.
+> **Result:** the bubbles are carried to places of higher pressure and collapse suddenly. This damages the metal and makes noise. It is called cavitation.
+> **Others:** at atmospheric pressure water boils only at 100 °C. Gauge pressure is only a way of measuring. The critical pressure is the one above which liquid and vapour can no longer be told apart.
 
 Q. Which liquid is used in barometers because of its high density and very low vapour pressure?
 * Mercury
 - Water
 - Alcohol
 - Kerosene
-> A water barometer would be more than 10 m high, and water vapour in the empty space would spoil the reading.
+> **High density:** mercury is 13.6 times as heavy as water. So the atmospheric pressure is balanced by a column of only 760 mm, and the instrument stays short.
+> **Low vapour pressure:** at room temperature mercury hardly evaporates. The space above the column is almost a perfect vacuum, and the reading is correct.
+> **Others:** water would need a tube of more than 10 m (0.76 × 13.6 = 10.3 m), and its vapour would push the column down. Alcohol and kerosene are even lighter than water, and alcohol evaporates easily.
+> **Remember:** mercury is also easy to see and does not wet the glass.
 
 Q. What is the density of water at 4 °C?
 * 1,000 kg/m³, its largest value
 - 1,000 kg/m³, its smallest value
 - 917 kg/m³, its largest value
 - 1,030 kg/m³, its largest value
-> That is why lakes freeze from the top: water of 4 °C sinks to the bottom. Ice has 917 kg/m³.
+> **Fact:** water has its largest density, 1,000 kg/m³, at 4 °C. If it is heated or cooled from this point, it expands and becomes lighter.
+> **Why it matters:** in winter water of 4 °C sinks to the bottom of a lake, and the colder water stays on top. So a lake freezes from the top, and fish can live below the ice.
+> **Others:** 917 kg/m³ is the density of ice, so ice floats. About 1,030 kg/m³ is the density of sea water.
+> **Remember:** this is why water at 4 °C is the reference for specific gravity.
 
 Q. The no-slip condition says that a fluid at a solid wall
 * has the same velocity as the wall
 - has the highest velocity
 - has no pressure
 - has no density
-> At a fixed wall the velocity is zero. This is why dust stays on the blades of a fan.
+> **Rule:** the layer of a viscous fluid that touches a solid wall sticks to it. It has the same velocity as the wall, so there is no slip between them.
+> **Two cases:** at a fixed wall the velocity of the fluid is zero. At a moving plate the fluid layer moves with the velocity of the plate.
+> **Result:** the velocity must grow from the wall value to the value of the free stream. This gives a velocity gradient, a wall shear stress and the boundary layer.
+> **Others:** the highest velocity is far from the wall, in a pipe at the centre line. Pressure and density at a wall do not become zero.
+> **Example:** fine dust stays on the blades of a running fan, because the air at the blade surface does not move relative to it.
 
 Q. Water flows more easily than honey because it has
 * a smaller viscosity
 - a smaller density
 - a larger surface tension
 - a larger bulk modulus
-> Honey has a viscosity of several Pa·s, and water about 0.001 Pa·s.
+> **Why:** viscosity is the resistance of a fluid against the sliding of its layers. Honey has a viscosity of several Pa·s, water only about 0.001 Pa·s. So honey is some thousand times as viscous, and water flows much more easily.
+> **Density does not decide it:** honey is heavier than water (about 1,400 kg/m³), but mercury is heavier still (13,600 kg/m³) and flows easily, because its viscosity is small.
+> **Others:** surface tension acts only at the surface and is important for drops and thin tubes. The bulk modulus tells how hard it is to compress a fluid, not how it flows.
+> **Remember:** "thick" and "thin" liquids mean high and low viscosity, not high and low density.
 
 ## Pressure and manometers
 
@@ -274,28 +401,42 @@ Q. Pascal's law says that the pressure at a point in a fluid at rest
 - acts only downward
 - is largest in the horizontal direction
 - is always equal to the atmospheric pressure
-> It holds because there is no shear stress in a fluid at rest.
+> **Rule:** in a fluid at rest there is no shear stress, so only pressure acts on every small face, at right angles to it.
+> **Why equal:** if the pressure on one side of a tiny wedge of fluid were larger, the wedge would move. At rest the forces balance, and this is possible only if the pressure is the same in all directions.
+> **Others:** the pressure grows with depth, but at one point it is not larger downwards or sideways. It is equal to the atmospheric pressure only at a free surface.
+> **Use:** hydraulic jacks, presses and brakes work on this law: a pressure put on an enclosed fluid is passed on unchanged to every part of it.
 
 Q. Which machine works on Pascal's law?
 * Hydraulic jack
 - Centrifugal pump
 - Steam turbine
 - Venturimeter
-> Pressure put on a small piston is passed on without loss to a large piston. Hydraulic brakes and presses do the same.
+> **Principle:** pressure put on an enclosed liquid is passed on without loss in all directions. In a jack a small force on a small piston makes the same pressure under a large piston.
+> **Formula:** $\frac{F}{a} = \frac{W}{A}$, so the load W is larger than the force F in the ratio of the areas.
+> **Others:** a centrifugal pump works with centrifugal action and the change of velocity into pressure. A steam turbine uses the kinetic energy of steam jets. A venturimeter works on Bernoulli's equation.
+> **Remember:** hydraulic press, hydraulic lift and hydraulic brake also work on Pascal's law. The force is multiplied, the work is not.
 
 Q. The pressure at a depth h below the free surface of a liquid is (gauge)
 * $\rho g h$
 - $\frac{\rho g}{h}$
 - $\rho h$
 - $\frac{\rho h}{g}$
-> It depends only on the depth and the density. The shape of the vessel does not matter. This is called the hydrostatic paradox.
+> **Balance:** take a column of liquid with area A and height h. Its weight is ρ g A h, and the pressure at its bottom carries this weight: p × A = ρ g A h.
+> **Result:** $p = \rho g h$. The area cancels, so the pressure depends only on the depth and the density.
+> **Check by units:** kg/m³ × m/s² × m = N/m². The other three expressions do not give the unit of pressure.
+> **Remember:** the shape of the vessel and the amount of liquid do not matter (hydrostatic paradox). ρgh is the gauge pressure. For the absolute pressure add the atmospheric pressure.
 
 Q. The small piston of a hydraulic press has 20 cm² and the large one 400 cm². A force of 100 N acts on the small piston. What force does the large piston give?
 * 2,000 N
 - 200 N
 - 5 N
 - 20,000 N
-> The pressure is the same, so the force grows with the area: 100 × 400 ÷ 20 = 2,000 N.
+> **Given:** small piston a = 20 cm², large piston A = 400 cm², force on the small piston F = 100 N.
+> **Rule:** by Pascal's law the pressure is the same under both pistons: $\frac{F}{a} = \frac{W}{A}$
+> **Step 1:** ratio of the areas = 400 ÷ 20 = 20.
+> **Step 2:** W = 100 × 20 = **2,000 N**.
+> **Mistake:** 5 N comes out if the ratio is turned round (100 × 20 ÷ 400).
+> **Remember:** the force grows 20 times, but the large piston moves only 1/20 of the distance, so no work is gained.
 = 100 * 400 / 20 == 2000
 
 Q. Three vessels of different shapes are filled with water to the same height. The pressure at the bottom is
@@ -303,14 +444,21 @@ Q. Three vessels of different shapes are filled with water to the same height. T
 - largest in the widest vessel
 - largest in the narrowest vessel
 - largest in the vessel with the most water
-> Pressure depends on the height of the liquid only. The force on the bottom differs, because the areas differ.
+> **Rule:** the pressure at the bottom is p = ρ g h. The liquid and the height are the same in all three vessels, so the pressure is the same too.
+> **Why the amount does not matter:** in a vessel that gets wider upwards, the sloping walls carry the extra weight of the water. The bottom feels only the column that stands straight above it.
+> **Force is different:** force on the bottom = p × area of the bottom. So with a larger bottom area the force is larger, although the pressure is equal.
+> **Remember:** this fact is called the hydrostatic paradox.
 
 Q. A column of 10.33 m of water gives the same pressure as
 * 760 mm of mercury
 - 76 mm of mercury
 - 1,033 mm of mercury
 - 100 mm of mercury
-> 10.33 ÷ 13.6 = 0.76 m. Both are equal to one standard atmosphere.
+> **Rule:** two columns give the same pressure if $\rho_{1} g h_{1} = \rho_{2} g h_{2}$. With specific gravities: S₁ h₁ = S₂ h₂.
+> **Step 1:** water: 1 × 10.33 = 13.6 × h for mercury.
+> **Step 2:** h = 10.33 ÷ 13.6 = 0.76 m = **760 mm** of mercury.
+> **Mistake:** 76 mm comes out if 76 cm is read as mm.
+> **Remember:** one standard atmosphere = 760 mm of mercury = 10.33 m of water = 101.325 kPa = 1.01325 bar.
 = near(10.33 / 13.6, .76)
 
 Q. What is the pressure head of water for 196.2 kPa? (g = 9.81 m/s²)
@@ -318,7 +466,12 @@ Q. What is the pressure head of water for 196.2 kPa? (g = 9.81 m/s²)
 - 2 m
 - 200 m
 - 19.6 m
-> h = P ÷ (ρg) = 196,200 ÷ 9,810 = 20 m.
+> **Given:** p = 196.2 kPa = 196,200 N/m², ρ = 1,000 kg/m³, g = 9.81 m/s².
+> **Formula:** $h = \frac{p}{\rho g}$
+> **Step 1:** ρ g = 1,000 × 9.81 = 9,810 N/m³.
+> **Step 2:** h = 196,200 ÷ 9,810 = **20 m**.
+> **Mistake:** 19.6 m comes out if you calculate with g = 10 m/s², although 9.81 m/s² is given.
+> **Remember:** 1 m of water gives 9.81 kPa. So for a quick check, kPa ÷ 10 gives the head in metres, a little too small.
 = near(196200 / 9810, 20)
 
 Q. What is the gauge pressure 5 m below the surface of an oil with a specific gravity of 0.8? (g = 9.81 m/s²)
@@ -326,7 +479,11 @@ Q. What is the gauge pressure 5 m below the surface of an oil with a specific gr
 - 49.1 kPa
 - 61.3 kPa
 - 4.0 kPa
-> 800 × 9.81 × 5 = 39,240 Pa.
+> **Given:** depth h = 5 m, specific gravity 0.8, so ρ = 0.8 × 1,000 = 800 kg/m³.
+> **Formula:** p = ρ g h
+> **Step 1:** 800 × 9.81 = 7,848 N/m³.
+> **Step 2:** p = 7,848 × 5 = 39,240 N/m² = **39.2 kPa**.
+> **Mistake:** 49.1 kPa is the value for water (1,000 × 9.81 × 5), the specific gravity was forgotten. 61.3 kPa comes out if you divide by 0.8, and 4.0 kPa if g is left out.
 = near(800 * 9.81 * 5 / 1000, 39.24)
 
 Q. A tank holds 1 m of oil (specific gravity 0.8) above 2 m of water. What is the gauge pressure at the bottom? (g = 10 m/s²)
@@ -334,7 +491,12 @@ Q. A tank holds 1 m of oil (specific gravity 0.8) above 2 m of water. What is th
 - 30 kPa
 - 24 kPa
 - 20 kPa
-> 0.8 × 10 × 1 + 1 × 10 × 2 = 8 + 20 = 28 kPa.
+> **Given:** oil 1 m with specific gravity 0.8 (ρ = 800 kg/m³), below it water 2 m (ρ = 1,000 kg/m³), g = 10 m/s².
+> **Rule:** with layers, the pressures of all layers are added: p = ρ₁ g h₁ + ρ₂ g h₂.
+> **Step 1:** oil: 800 × 10 × 1 = 8,000 N/m² = 8 kPa.
+> **Step 2:** water: 1,000 × 10 × 2 = 20,000 N/m² = 20 kPa.
+> **Step 3:** p = 8 + 20 = **28 kPa**.
+> **Mistake:** 30 kPa takes all 3 m as water, 24 kPa takes all 3 m as oil, and 20 kPa forgets the oil.
 = near(.8 * 10 * 1 + 10 * 2, 28)
 
 Q. Absolute pressure is measured from
@@ -342,63 +504,93 @@ Q. Absolute pressure is measured from
 - the atmospheric pressure
 - the pressure of the sea
 - the vapour pressure of water
-> Gauge pressure is measured from the atmospheric pressure. So absolute = gauge + atmospheric.
+> **Definition:** absolute pressure is counted from zero pressure, that is from a complete vacuum. So it can never be negative.
+> **Gauge pressure:** it is counted from the local atmospheric pressure. Most pressure gauges show this value.
+> **Formula:** absolute = atmospheric + gauge. Below the atmosphere: absolute = atmospheric − vacuum.
+> **Example:** a tyre with 2 bar gauge has about 3 bar absolute.
+> **Remember:** gas laws such as pV = mRT always need the absolute pressure.
 
 Q. Which instrument measures the pressure of the atmosphere?
 * Barometer
 - Hydrometer
 - Pyrometer
 - Anemometer
-> Torricelli built the first one in 1643. A hydrometer measures the density of a liquid and an anemometer the speed of wind.
+> **Barometer:** it measures the pressure of the atmosphere. The simple form is a glass tube with mercury, closed at the top, that stands in a dish of mercury. The air presses on the dish and holds a column of about 760 mm at sea level.
+> **Others:** a hydrometer measures the specific gravity of a liquid by floating in it. A pyrometer measures high temperatures, for example in furnaces. An anemometer measures the speed of wind.
+> **History:** Torricelli built the first barometer in 1643. The empty space above the mercury is called the Torricellian vacuum.
+> **Remember:** the aneroid barometer works without a liquid, it has a metal box with very little air inside.
 
 Q. The simplest instrument for a small pressure of a liquid in a pipe is a
 * piezometer
 - Bourdon gauge
 - venturimeter
 - barometer
-> It is an open glass tube on the pipe. The liquid rises in it to its pressure head.
+> **How it works:** a piezometer is an open glass tube that is fixed on the wall of a pipe. The liquid rises in it to the height h, and the gauge pressure is p = ρ g h.
+> **Limits:** it is good only for small positive pressures of liquids. A large pressure would need a very long tube: 1 bar already lifts water about 10 m.
+> **Others:** a Bourdon gauge is used for high pressures. A venturimeter measures discharge. A barometer measures the pressure of the atmosphere.
+> **Remember:** a piezometer shows the static pressure head directly in metres of the same liquid.
 
 Q. A piezometer cannot be used to measure
 * the pressure of a gas
 - a small pressure of water
 - the pressure in an open tank
 - the pressure of an oil
-> A gas has no free surface and would escape. High pressures would also need a very long tube.
+> **Why:** a piezometer is an open tube, and the liquid itself must rise in it and form a free surface. A gas forms no free surface, it would simply escape through the open end.
+> **Others:** water and oil are liquids, so small pressures of both can be read. In an open tank it also works, the liquid stands in the tube as high as in the tank.
+> **Other limits:** it cannot show a pressure below the atmosphere, because then air would be sucked in. High pressures need a tube that is too long.
+> **Remember:** for gases a U-tube manometer with water or mercury is used.
 
 Q. Which device is used for high pressures in boilers and gas cylinders?
 * Bourdon tube gauge
 - Piezometer
 - Inclined manometer
 - Micromanometer
-> A bent metal tube with an oval section tries to become straight under pressure, and this moves a pointer.
+> **How it works:** a Bourdon tube is a bent metal tube with an oval section, closed at one end. Under pressure the section becomes rounder and the tube tries to become straight. The free end moves, and a small gear turns the pointer.
+> **Why for high pressures:** the tube is strong and small, and no liquid column is needed. So it is fitted on boilers, gas cylinders and compressors.
+> **Others:** a piezometer, an inclined manometer and a micromanometer are all instruments for small pressures. An inclined manometer and a micromanometer are made to read very small differences exactly.
+> **Remember:** a Bourdon gauge shows gauge pressure and must be calibrated, for example with a dead weight tester.
 
 Q. A differential manometer measures
 * the difference of pressure between two points
 - the absolute pressure at one point
 - the density of a liquid
 - the speed of a liquid
-> It is a U-tube joined to two pipes or to two points of the same pipe.
+> **Construction:** a differential manometer is a U-tube with a heavy liquid, often mercury. Its two ends are joined to two points, in two pipes or in the same pipe.
+> **What it shows:** the level difference x belongs to the difference of the two pressures. The pressure of each point alone cannot be found from it.
+> **Others:** the absolute pressure of one point needs a reading against a vacuum or the atmosphere. The density of a liquid is measured with a hydrometer. The speed is found with a pitot tube or a current meter.
+> **Use:** it is joined to a venturimeter or an orifice meter, where the difference of pressure gives the discharge.
 
 Q. Why is mercury used in U-tube manometers?
 * It has a high density and does not mix with water
 - It is light and cheap
 - It has a high vapour pressure
 - It wets the glass well
-> A high density keeps the tube short. Its low vapour pressure is another advantage.
+> **High density:** mercury is 13.6 times as heavy as water. So even a large pressure needs only a short column: 1 bar needs 0.75 m of mercury, but about 10.2 m of water.
+> **Does not mix:** it forms a clear boundary with water, so the levels can be read exactly.
+> **Others:** mercury is neither light nor cheap. Its vapour pressure is very low, not high, and this is an advantage. It does not wet glass, its surface in the tube is curved upwards.
+> **Remember:** mercury is poisonous. For small pressures of air a lighter liquid such as water or alcohol is better, because the reading is larger.
 
 Q. An inclined manometer is used to
 * read small pressures more exactly
 - measure very high pressures
 - measure the density of gases
 - avoid the use of a liquid
-> The liquid moves a longer way along the sloping tube for the same height. At 30° the reading is twice as long.
+> **Idea:** the tube is not vertical but slopes at a small angle θ. For the same vertical height h the liquid moves a longer way L along the tube: $L = \frac{h}{\sin \theta}$
+> **Example:** at 30°, sin θ = 0.5, so the reading is twice as long. At a smaller angle it is even longer, and small pressures can be read more exactly.
+> **Others:** very high pressures need a Bourdon gauge. The density is measured with a hydrometer (liquids). A liquid is still needed in an inclined manometer.
+> **Use:** draught of chimneys and small pressures in air ducts.
 
 Q. A mercury manometer on a water pipe shows a level difference of 100 mm between two points at the same height. What is the difference of pressure head in water?
 * 1.26 m
 - 1.36 m
 - 0.10 m
 - 1.46 m
-> $h = x \left(\frac{13.6}{1} - 1\right)$ = 0.1 × 12.6 = 1.26 m. The 1 is taken away because water stands above the mercury.
+> **Given:** x = 100 mm = 0.1 m, mercury 13.6, water 1, both points at the same height.
+> **Formula:** $h = x \left(\frac{S_{m}}{S} - 1\right)$
+> **Step 1:** bracket = 13.6 ÷ 1 − 1 = 12.6.
+> **Step 2:** h = 0.1 × 12.6 = **1.26 m** of water.
+> **Why minus 1:** in the other arm water fills the same height x and presses down too. So only the difference between mercury and water counts.
+> **Mistake:** 1.36 m comes out if this water column is forgotten, and 1.46 m if it is added.
 = near(.1 * 12.6, 1.26)
 
 Q. An inverted U-tube manometer uses a liquid that is
@@ -406,35 +598,54 @@ Q. An inverted U-tube manometer uses a liquid that is
 - heavier than the liquid in the pipe
 - as heavy as the liquid in the pipe
 - a gas only
-> Oil or air is used above water. It is good for small differences of pressure.
+> **Why lighter:** in an inverted U-tube the bend is at the top. The liquid of the manometer must stay there, above the liquid of the pipe. This is possible only if it is lighter, for example oil above water.
+> **Advantage:** the densities of oil and water are close to each other, so a small difference of pressure gives a large reading: $h = x \left(1 - \frac{S_{l}}{S}\right)$
+> **Others:** a heavier liquid such as mercury would fall down into the pipes, it needs the normal U-tube. A liquid of equal density gives no reading. Air can also be used, but it is not the only possibility.
+> **Remember:** normal U-tube: heavy liquid, larger pressures. Inverted U-tube: light liquid, small differences.
 
 Q. A diver is 30 m below the surface of a lake. The absolute pressure on the diver is about
 * 4 atm
 - 3 atm
 - 30 atm
 - 1 atm
-> Each 10 m of water adds about 1 atm, and the atmosphere adds one more.
+> **Given:** depth 30 m of water, atmosphere on the surface of the lake about 1 atm.
+> **Rule:** 10.33 m of water give 1 atm, so about 10 m for each atmosphere.
+> **Step 1:** gauge pressure = 30 ÷ 10 = 3 atm.
+> **Step 2:** absolute pressure = gauge + atmospheric = 3 + 1 = **4 atm**.
+> **Mistake:** 3 atm is only the gauge pressure. The word "absolute" means that the pressure of the air must be added.
+> **Remember:** at a depth of 10 m the absolute pressure is already twice the pressure at the surface.
 
 Q. The pressure of the air gets smaller with height because
 * less air is above
 - gravity disappears
 - the air gets warmer
 - the air moves faster
-> At about 5.5 km only half of the pressure is left. So aircraft cabins must be kept under pressure.
+> **Why:** the pressure of the air at any place comes from the weight of the air above it. The higher you go, the less air is left above, so the pressure falls.
+> **How fast:** near the ground it falls by about 12 Pa for each metre. Air is compressible and gets thinner with height, so the fall is not a straight line. At about 5.5 km only half of the pressure is left.
+> **Others:** gravity is only slightly weaker at such heights. The air gets colder with height in the lower atmosphere, not warmer. The speed of the wind is not the cause.
+> **Example:** water boils below 100 °C on a mountain, and aircraft cabins must be kept under pressure.
 
 Q. The pressure on a dam grows with depth. Therefore a dam is
 * thicker at the bottom
 - thicker at the top
 - of the same thickness everywhere
 - thinner at the bottom
-> At twice the depth the pressure is twice as large.
+> **Why:** the pressure of the water is p = ρ g h, it grows in a straight line from zero at the surface to the largest value at the bottom. At twice the depth it is twice as large.
+> **Result:** the lower parts of the dam carry the largest water pressure, the largest bending moment and also the weight of the dam above them. So the dam is made thicker at the bottom.
+> **Others:** a dam that is thicker at the top or equal everywhere would waste material above and be too weak below.
+> **Remember:** the pressure diagram on a vertical wall is a triangle, and the resultant force acts at 2/3 of the depth from the surface.
 
 Q. A barometer reads 750 mm of mercury. What is the pressure? (density 13,600 kg/m³, g = 9.81 m/s²)
 * 100 kPa
 - 75 kPa
 - 101.3 kPa
 - 110 kPa
-> 13,600 × 9.81 × 0.75 = 100,062 Pa.
+> **Given:** h = 750 mm = 0.75 m, ρ = 13,600 kg/m³, g = 9.81 m/s².
+> **Formula:** p = ρ g h
+> **Step 1:** 13,600 × 9.81 = 133,416 N/m³.
+> **Step 2:** p = 133,416 × 0.75 = 100,062 N/m², about **100 kPa** = 1 bar.
+> **Mistake:** 101.3 kPa belongs to the standard height of 760 mm, not to 750 mm.
+> **Remember:** 1 mm of mercury is about 133.4 Pa, and 750 mm of mercury is about 1 bar.
 = near(13600 * 9.81 * .75 / 1000, 100.06)
 
 Q. A vacuum gauge reads 40 kPa. The atmospheric pressure is 100 kPa. The absolute pressure is
@@ -442,7 +653,11 @@ Q. A vacuum gauge reads 40 kPa. The atmospheric pressure is 100 kPa. The absolut
 - 140 kPa
 - 40 kPa
 - 100 kPa
-> A vacuum is measured down from the atmospheric pressure: 100 − 40 = 60 kPa.
+> **Given:** vacuum gauge 40 kPa, atmospheric pressure 100 kPa.
+> **Rule:** a vacuum is counted downwards from the atmospheric pressure: $p_{abs} = p_{atm} - p_{vac}$
+> **Step 1:** p = 100 − 40 = **60 kPa** absolute.
+> **Mistake:** 140 kPa comes out if the vacuum is added like a normal gauge pressure.
+> **Remember:** a vacuum of 40 kPa is the same as a gauge pressure of −40 kPa. The largest possible vacuum is equal to the atmospheric pressure, then the absolute pressure is zero.
 = 100 - 40 == 60
 
 Q. The surface of a liquid in a car that speeds up
@@ -450,14 +665,22 @@ Q. The surface of a liquid in a car that speeds up
 - slopes up towards the front
 - stays horizontal
 - becomes round
-> The slope is $\tan \theta = \frac{a}{g}$. When the car brakes, the liquid rises at the front.
+> **Why:** when the car speeds up, the liquid stays behind because of its inertia. It collects at the back, so the surface rises there and sinks at the front.
+> **Formula:** the slope is $\tan \theta = \frac{a}{g}$, where a is the horizontal acceleration. It does not depend on the density of the liquid.
+> **Others:** the surface slopes up towards the front when the car brakes. It is horizontal only at rest or at constant velocity.
+> **Remember:** the surface is always at right angles to the combined effect of gravity and inertia. The pressure at a point is still ρ g h, with h measured vertically down from the sloping surface.
 
 Q. A tank with water moves at a constant acceleration of 4.905 m/s² on a level road. What is the slope of the water surface? (g = 9.81 m/s²)
 * 1 in 2
 - 1 in 1
 - 1 in 4
 - 2 in 1
-> $\tan \theta = \frac{4.905}{9.81} = 0.5$.
+> **Given:** a = 4.905 m/s², g = 9.81 m/s².
+> **Formula:** $\tan \theta = \frac{a}{g}$
+> **Step 1:** tan θ = 4.905 ÷ 9.81 = 0.5.
+> **Step 2:** 0.5 means that the surface rises 1 m on a length of 2 m, so the slope is **1 in 2** (θ = 26.6°).
+> **Mistake:** 2 in 1 comes out if the fraction is turned round (g ÷ a). A slope of 1 in 1 needs a = g = 9.81 m/s².
+> **Remember:** the water is high at the back of the tank and low at the front.
 = near(4.905 / 9.81, .5)
 
 Q. Water in a cylinder that turns about its vertical axis has a surface in the form of
@@ -465,21 +688,32 @@ Q. Water in a cylinder that turns about its vertical axis has a surface in the f
 - a cone
 - a sphere
 - a flat plane
-> The water rises at the wall and sinks in the middle: $z = \frac{\omega^2 r^2}{2g}$.
+> **Why:** the whole water turns like a solid body (forced vortex). The pressure must grow outwards to keep the water on its circle, so the water stands higher at the wall than in the middle.
+> **Formula:** $z = \frac{\omega^{2} r^{2}}{2g}$. The height grows with the square of the radius, so the section is a parabola and the surface is a paraboloid.
+> **Others:** a cone would need a height that grows in a straight line with r. A flat surface exists only without rotation.
+> **Remember:** the volume of a paraboloid is half the volume of the cylinder around it. So the water rises at the wall as much as it sinks in the middle, compared with the level at rest.
 
 Q. In a freely falling tank of water, the pressure at the bottom (gauge) is
 * zero
 - $\rho g h$
 - $2 \rho g h$
 - negative
-> The water has no weight relative to the tank. In a lift that speeds up upward the pressure is higher: $\rho (g + a) h$.
+> **Formula:** in a tank with a vertical acceleration the pressure is p = ρ (g + a) h for an upward and p = ρ (g − a) h for a downward acceleration.
+> **Free fall:** here a = g downwards, so p = ρ (g − g) h = **0**. Water and tank fall together, the water has no weight relative to the tank and does not press on the bottom.
+> **Others:** ρgh holds at rest or at constant velocity. 2ρgh would need an upward acceleration equal to g.
+> **Remember:** the gauge pressure is zero, so the pressure everywhere in the water is equal to the pressure of the air around it.
 
 Q. A tank of water with a depth of 2 m is lifted with an acceleration of 2 m/s². What is the gauge pressure at the bottom? (g = 10 m/s²)
 * 24 kPa
 - 20 kPa
 - 16 kPa
 - 4 kPa
-> ρ(g + a)h = 1,000 × 12 × 2 = 24,000 Pa.
+> **Given:** h = 2 m, upward acceleration a = 2 m/s², g = 10 m/s², ρ = 1,000 kg/m³.
+> **Formula:** p = ρ (g + a) h for an upward acceleration.
+> **Step 1:** g + a = 10 + 2 = 12 m/s².
+> **Step 2:** p = 1,000 × 12 × 2 = 24,000 N/m² = **24 kPa**.
+> **Mistake:** 20 kPa is the value at rest. 16 kPa comes out with g − a, which belongs to a downward acceleration. 4 kPa is only the extra part from a.
+> **Remember:** in a lift that moves at constant velocity the pressure is the same as at rest.
 = near(1000 * 12 * 2 / 1000, 24)
 
 Q. Two points in a liquid at rest are at the same height and joined by the same liquid. Their pressures are
@@ -487,14 +721,23 @@ Q. Two points in a liquid at rest are at the same height and joined by the same 
 - different
 - equal only in water
 - equal only in an open tank
-> This is the rule for reading a U-tube: start at equal levels in the same liquid and go up both sides.
+> **Rule:** in a liquid at rest the pressure changes only with the depth, p = ρ g h. Points at the same height in the same connected liquid have the same pressure.
+> **Why:** if the pressures were different, the liquid between the two points would be pushed sideways and would flow. At rest this is not possible.
+> **Conditions:** the same liquid, at rest, and connected without a break. If one of the points is in oil and the other in water, the rule does not hold.
+> **Others:** it is not a special property of water, and the tank may be open or closed.
+> **Use:** in a U-tube take the lower boundary of the heavy liquid as the common level, and set the pressures of both arms equal there.
 
 Q. Oil with a specific gravity of 0.8 in one arm of a U-tube is 15 cm high. How high does the water stand in the other arm above the common level?
 * 12 cm
 - 15 cm
 - 18.75 cm
 - 8 cm
-> 0.8 × 15 = 1 × h, so h = 12 cm.
+> **Given:** oil column 15 cm, specific gravity 0.8. Water column h, specific gravity 1.
+> **Rule:** at the common level both arms have the same pressure: S₁ h₁ = S₂ h₂.
+> **Step 1:** 0.8 × 15 = 1 × h
+> **Step 2:** h = **12 cm**.
+> **Mistake:** 18.75 cm comes out if 15 is divided by 0.8. Check: water is heavier than oil, so its column must be shorter than 15 cm.
+> **Remember:** the heights are in the opposite ratio of the densities. The area of the tubes does not matter.
 = near(.8 * 15, 12)
 
 Q. A pressure of 1 kgf/cm² is about
@@ -502,7 +745,11 @@ Q. A pressure of 1 kgf/cm² is about
 - 9.81 kPa
 - 981 kPa
 - 1.0 kPa
-> 9.81 N ÷ 0.0001 m² = 98,100 Pa. Old gauges often show this unit. It is almost the same as 1 bar.
+> **Given:** 1 kgf is the weight of 1 kg = 9.81 N. 1 cm² = 10⁻⁴ m².
+> **Step 1:** p = 9.81 ÷ 10⁻⁴ = 98,100 N/m².
+> **Step 2:** 98,100 ÷ 1,000 = **98.1 kPa** = 0.981 bar.
+> **Mistake:** 9.81 kPa is the pressure of 1 m of water. 1 kgf/cm² is equal to 10 m of water.
+> **Remember:** 1 kgf/cm² is called one technical atmosphere. It is a little smaller than 1 bar (100 kPa) and than the standard atmosphere (101.3 kPa).
 = near(9.81 / 1e-4 / 1000, 98.1)
 
 Q. In a fluid at rest, the shear stress is
@@ -510,14 +757,22 @@ Q. In a fluid at rest, the shear stress is
 - equal to the pressure
 - largest at the bottom
 - proportional to the depth
-> Without motion there is no velocity gradient. So only normal forces (pressure) act.
+> **Why:** Newton's law says $\tau = \mu \frac{du}{dy}$. At rest no layer moves over another, so the velocity gradient is zero and the shear stress is zero too, even in a very viscous fluid.
+> **What is left:** only normal forces act, and this is the pressure. Therefore the pressure on a wall always acts at right angles to the wall.
+> **Others:** it is the pressure that grows with depth and is largest at the bottom, not the shear stress.
+> **Remember:** this is the basis of hydrostatics. The laws for pressure at rest hold for real fluids without any error from viscosity.
 
 Q. Water in an open tank is 3 m deep. By how much does the pressure at the bottom rise when 1 m more is added? (g = 9.81 m/s²)
 * 9.81 kPa
 - 29.4 kPa
 - 39.2 kPa
 - 3.27 kPa
-> Each metre of water adds 1,000 × 9.81 × 1 = 9,810 Pa.
+> **Given:** the depth grows from 3 m to 4 m, so Δh = 1 m. ρ = 1,000 kg/m³, g = 9.81 m/s².
+> **Formula:** rise of pressure = ρ g Δh
+> **Step 1:** 1,000 × 9.81 × 1 = 9,810 N/m² = **9.81 kPa**.
+> **Mistake:** 29.4 kPa is the old pressure at 3 m, and 39.2 kPa is the new total pressure at 4 m. The question asks only for the rise.
+> **Check:** 39.24 − 29.43 = 9.81 kPa.
+> **Remember:** each metre of water adds 9.81 kPa, whatever the depth already is.
 = near(1000 * 9.81 / 1000, 9.81)
 
 ## Forces on surfaces, buoyancy and floating
@@ -527,56 +782,86 @@ Q. The total force of a liquid on a flat vertical surface is
 - $\rho g A \bar{h}^2$
 - $\frac{\rho g A}{\bar{h}}$
 - $\rho A \bar{h}$
-> $\bar{h}$ is the depth of the centroid. Force = pressure at the centroid × area.
+> **Idea:** on a vertical surface the pressure grows in a straight line with the depth. So the mean pressure is the pressure at the centroid: ρ g $\bar{h}$.
+> **Formula:** force = mean pressure × area, so $F = \rho g A \bar{h}$, where $\bar{h}$ is the depth of the centroid below the free surface.
+> **Check by units:** kg/m³ × m/s² × m² × m = N. With $\bar{h}$², with A/$\bar{h}$ or without g the unit is not a force.
+> **Remember:** the formula holds for every flat surface, vertical, sloping or horizontal. The angle does not change the force as long as $\bar{h}$ stays the same.
 
 Q. The point at which the total force of a liquid acts on a surface is called
 * the centre of pressure
 - the centre of gravity
 - the metacentre
 - the centre of buoyancy
-> On a sloping or vertical surface it lies below the centroid, because the pressure grows with depth.
+> **Definition:** the pressure acts on every part of the surface. The single point where the resultant (total) force acts is the centre of pressure.
+> **Position:** on a vertical or sloping surface it lies below the centroid, because the lower parts carry a larger pressure.
+> **Others:** the centre of gravity is the point where the weight acts. The centre of buoyancy is the centroid of the displaced liquid, the upthrust acts there. The metacentre is used for the stability of floating bodies.
+> **Remember:** the size of the force is found with the centroid (ρ g A $\bar{h}$), but the force acts at the centre of pressure. Use this point for moments about a hinge.
 
 Q. On which surface does the centre of pressure coincide with the centroid?
 * On a horizontal surface
 - On a vertical surface
 - On a surface at 45°
 - On no surface
-> The pressure is the same at all its points.
+> **Why:** all points of a horizontal surface have the same depth, so the pressure is the same everywhere. With a uniform pressure the resultant acts exactly at the centroid.
+> **Others:** on a vertical surface or a surface at 45° the lower parts carry more pressure. So the centre of pressure lies below the centroid.
+> **Formula:** $h_{cp} = \bar{h} + \frac{I_{G} \sin^{2} \theta}{A \bar{h}}$. For a horizontal surface θ = 0°, the second term is zero and both points coincide.
+> **Remember:** at a very great depth the two points nearly coincide on other surfaces too, but never exactly.
 
 Q. A vertical rectangular gate has its top edge at the water surface. Its height is d. At what depth is the centre of pressure?
 * $\frac{2d}{3}$
 - $\frac{d}{2}$
 - $\frac{d}{3}$
 - $\frac{3d}{4}$
-> The pressure diagram is a triangle, and its centroid is at one-third of the height from the bottom.
+> **Given:** rectangle with width b and height d, top edge at the surface. So $\bar{h} = \frac{d}{2}$, A = b d and $I_{G} = \frac{b d^{3}}{12}$.
+> **Formula:** $h_{cp} = \bar{h} + \frac{I_{G}}{A \bar{h}}$
+> **Step 1:** $\frac{I_{G}}{A \bar{h}} = \frac{b d^{3}}{12} \times \frac{2}{b d^{2}} = \frac{d}{6}$
+> **Step 2:** $h_{cp} = \frac{d}{2} + \frac{d}{6} = \frac{2d}{3}$ below the surface.
+> **Others:** d/2 is the depth of the centroid. d/3 is the distance from the bottom, not from the surface.
+> **Remember:** the pressure diagram is a triangle, and its centroid lies at 1/3 of the height above the base.
 
 Q. A triangular plate has its base at the water surface and its corner at the depth d. The centre of pressure is at the depth
 * $\frac{d}{2}$
 - $\frac{2d}{3}$
 - $\frac{d}{3}$
 - $\frac{3d}{4}$
-> With the corner at the surface and the base below, it would be $\frac{3d}{4}$.
+> **Given:** triangle with the base b at the surface and the corner at the depth d. Then $\bar{h} = \frac{d}{3}$, $A = \frac{b d}{2}$ and $I_{G} = \frac{b d^{3}}{36}$.
+> **Step 1:** $A \bar{h} = \frac{b d^{2}}{6}$, so $\frac{I_{G}}{A \bar{h}} = \frac{b d^{3}}{36} \times \frac{6}{b d^{2}} = \frac{d}{6}$
+> **Step 2:** $h_{cp} = \frac{d}{3} + \frac{d}{6} = \frac{d}{2}$
+> **Others:** d/3 is only the centroid. 2d/3 is the value for a rectangle with its top edge at the surface. 3d/4 belongs to the triangle with its corner at the surface and its base below.
+> **Remember:** rectangle 2d/3, triangle with base at the surface d/2, triangle with corner at the surface 3d/4.
 
 Q. The depth of the centre of pressure of a vertical surface is
 * $\frac{I_G}{A \bar{h}} + \bar{h}$
 - $\frac{I_G}{A \bar{h}} - \bar{h}$
 - $\frac{A \bar{h}}{I_G} + \bar{h}$
 - $\frac{I_G}{A} + \bar{h}$
-> $I_G$ is the second moment of area about the centroid. For a surface at the angle θ the first term gets the factor $\sin^2 \theta$.
+> **How it is found:** take moments of the pressure forces about the free surface and divide by the total force ρ g A $\bar{h}$. This gives $h_{cp} = \frac{I_{0}}{A \bar{h}}$, with $I_{0}$ about the line of the free surface.
+> **Parallel axis theorem:** $I_{0} = I_{G} + A \bar{h}^{2}$, so $h_{cp} = \frac{I_{G}}{A \bar{h}} + \bar{h}$
+> **Others:** with a minus sign the point would lie above the centroid, which is wrong, as the pressure grows downwards. The other forms do not have the unit of a length.
+> **Remember:** for a surface at the angle θ to the free surface the first term gets the factor sin²θ.
 
 Q. A gate is lowered deeper and deeper into water. The centre of pressure
 * comes nearer to the centroid
 - moves away from the centroid
 - stays at the same distance from the centroid
 - moves above the centroid
-> The distance is $\frac{I_G}{A \bar{h}}$, and $\bar{h}$ grows.
+> **Formula:** the distance between the centre of pressure and the centroid is $\frac{I_{G}}{A \bar{h}}$.
+> **Why:** $I_{G}$ and A belong to the gate and do not change. Only $\bar{h}$ grows when the gate goes deeper, so the distance gets smaller.
+> **Picture:** near the surface the pressure at the lower edge is many times the pressure at the upper edge. At a great depth both are nearly equal, so the force acts nearly at the centroid.
+> **Example:** gate 2 m high: with $\bar{h}$ = 1 m the distance is 0.33 m, with $\bar{h}$ = 10 m only 0.033 m.
+> **Remember:** the centre of pressure never moves above the centroid. The force itself grows with the depth.
 
 Q. A vertical gate 2 m wide and 3 m high has its top edge at the water surface. What is the total force? (g = 9.81 m/s²)
 * 88.3 kN
 - 176.6 kN
 - 58.9 kN
 - 29.4 kN
-> ρgA$\bar{h}$ = 9.81 × 6 × 1.5 = 88.3 kN.
+> **Given:** width 2 m, height 3 m, top edge at the surface, so A = 2 × 3 = 6 m² and $\bar{h}$ = 3 ÷ 2 = 1.5 m.
+> **Formula:** $F = \rho g A \bar{h}$
+> **Step 1:** ρ g = 1,000 × 9.81 = 9,810 N/m³ = 9.81 kN/m³.
+> **Step 2:** F = 9.81 × 6 × 1.5 = **88.3 kN**.
+> **Mistake:** 176.6 kN comes out if the full depth of 3 m is taken in the place of 1.5 m. 58.9 kN comes out if $\bar{h}$ is forgotten.
+> **Remember:** this force acts at 2/3 of the depth, here 2 m below the surface.
 = near(9.81 * 6 * 1.5, 88.29)
 
 Q. A circular plate of 1 m² lies flat at a depth of 4 m in water. What is the force on its upper side? (g = 10 m/s²)
@@ -584,7 +869,12 @@ Q. A circular plate of 1 m² lies flat at a depth of 4 m in water. What is the f
 - 4 kN
 - 20 kN
 - 400 kN
-> Pressure 1,000 × 10 × 4 = 40 kPa, times 1 m².
+> **Given:** area A = 1 m², depth h = 4 m, g = 10 m/s², plate lies flat.
+> **Rule:** all points of a horizontal plate have the same depth, so the pressure is the same everywhere: F = ρ g h A.
+> **Step 1:** p = 1,000 × 10 × 4 = 40,000 N/m² = 40 kPa.
+> **Step 2:** F = 40 kPa × 1 m² = **40 kN**.
+> **Mistake:** 20 kN comes from half the depth. The half belongs to a vertical wall that starts at the surface, not to a flat plate. 4 kN comes out if g is forgotten.
+> **Remember:** the shape (circle or square) does not matter, only the area and the depth.
 = near(1000 * 10 * 4 * 1 / 1000, 40)
 
 Q. The horizontal part of the force on a curved surface is equal to
@@ -592,42 +882,63 @@ Q. The horizontal part of the force on a curved surface is equal to
 - the weight of the liquid above it
 - the force on its horizontal projection
 - zero
-> The vertical part is equal to the weight of the liquid above the surface, real or imaginary.
+> **Rule:** the horizontal part is $F_{H} = \rho g A_{v} \bar{h}$, where $A_{v}$ is the vertical projection of the curved surface and $\bar{h}$ the depth of the centroid of this projection.
+> **Why:** think of the liquid between the curved surface and its vertical projection. It is at rest, so the horizontal forces on both sides must balance.
+> **Others:** the weight of the liquid above the surface is the vertical part. A force on the horizontal projection also belongs to the vertical direction. The horizontal part is zero only if the forces of both sides cancel.
+> **Remember:** total force $F = \sqrt{F_{H}^{2} + F_{V}^{2}}$ and $\tan \theta = \frac{F_{V}}{F_{H}}$
 
 Q. The vertical part of the force of water on a curved surface is equal to
 * the weight of the water above it
 - the force on its vertical projection
 - the atmospheric pressure
 - half of the total force
-> If the water is below the surface, think of the same volume filled with water. The force then acts upward.
+> **Rule:** the vertical part is equal to the weight of the water that stands above the curved surface up to the free surface: $F_{V} = \rho g V$
+> **Why:** the column of water above the surface is at rest. Only the surface can carry its weight, so the surface feels exactly this force. It acts through the centre of gravity of this volume.
+> **Water below the surface:** then think of the same volume filled with water (imaginary). The size of the force is the same, but it acts upward.
+> **Others:** the force on the vertical projection is the horizontal part. The atmospheric pressure acts on both sides and usually cancels.
+> **Use:** radial (tainter) gates, curved dams and the bottom of tanks.
 
 Q. Archimedes' principle says that the upthrust on a body is equal to
 * the weight of the fluid that it displaces
 - the weight of the body
 - the volume of the body
 - the pressure at its bottom
-> It holds in liquids and in gases. A balloon rises because the air that it displaces is heavier than the balloon.
+> **Principle:** a body in a fluid is pushed up with a force equal to the weight of the displaced fluid: $F_{B} = \rho_{fluid} g V_{displaced}$
+> **Why:** the pressure on the lower side of the body is larger than on the upper side, because it lies deeper. The difference is the upthrust.
+> **Others:** the upthrust is equal to the weight of the body only if it floats or hovers. A volume is not a force. The pressure at the bottom alone is not enough, the pressure from above acts too.
+> **Remember:** the law holds in liquids and in gases. A balloon rises because the displaced air is heavier than the balloon with its gas.
 
 Q. The centre of buoyancy is
 * the centroid of the displaced volume
 - the centre of gravity of the body
 - always above the metacentre
 - the centroid of the whole body
-> The upthrust acts through this point. It moves when a ship tilts.
+> **Rule:** the upthrust acts at the centroid of the displaced volume of liquid. This point is the centre of buoyancy B.
+> **Why not the centroid of the body:** if the body floats, only the part below the surface displaces liquid. The part above the water does not count. Both centroids are the same only for a body that is completely under water.
+> **Others:** the centre of gravity G is the point of the weight and depends on how the mass is spread. The metacentre lies above B, because BM = I/V is always positive.
+> **Example:** a block that lies 0.6 m deep has B at 0.3 m above its bottom.
+> **Remember:** when a ship tilts, the form of the displaced volume changes and B moves to the lower side.
 
 Q. A floating body is in equilibrium when its weight is
 * equal to the weight of the displaced liquid
 - larger than the weight of the displaced liquid
 - smaller than the weight of the displaced liquid
 - equal to the weight of its volume of liquid
-> The body sinks just deep enough. A loaded ship lies deeper in the water.
+> **Condition:** only two vertical forces act, the weight W downwards and the upthrust upwards. At rest they are equal, and the upthrust is the weight of the displaced liquid.
+> **How it finds the level:** if the body lies too high, W is larger and it sinks a little. Then it displaces more liquid, until both forces are equal.
+> **Others:** if W is larger than the largest possible upthrust, the body sinks to the bottom. "Its volume of liquid" means the whole volume of the body, but a floating body displaces only the part under water.
+> **Remember:** a loaded ship lies deeper, because it must displace more water. For rest, W and the upthrust must also lie on the same vertical line.
 
 Q. A block of wood with a density of 600 kg/m³ floats in water. Which part of its volume is under water?
 * 60%
 - 40%
 - 100%
 - 6%
-> Part below = density of the body ÷ density of the liquid = 600 ÷ 1,000.
+> **Given:** density of wood 600 kg/m³, density of water 1,000 kg/m³.
+> **Rule:** weight of the body = weight of the displaced water: 600 × g × V = 1,000 × g × V₁, where V₁ is the part under water.
+> **Step 1:** $\frac{V_{1}}{V} = \frac{600}{1000}$ = 0.6 = **60%**.
+> **Mistake:** 40% is the part above the water (100 − 60).
+> **Remember:** in water the part below the surface is equal to the specific gravity of the body. Wood with 0.6 lies 60% deep, ice with 0.917 lies 91.7% deep in fresh water.
 = near(600 / 1000, .6)
 
 Q. Ice has a density of 917 kg/m³ and sea water 1,025 kg/m³. Which part of an iceberg is above the water?
@@ -635,7 +946,11 @@ Q. Ice has a density of 917 kg/m³ and sea water 1,025 kg/m³. Which part of an 
 - About 90%
 - About 50%
 - About 25%
-> 917 ÷ 1,025 = 0.895 lies below. So the largest part of an iceberg cannot be seen.
+> **Given:** density of ice 917 kg/m³, density of sea water 1,025 kg/m³.
+> **Step 1:** part below the water = 917 ÷ 1,025 = 0.895 = 89.5%.
+> **Step 2:** part above the water = 100 − 89.5 = 10.5%, so **about 10%**.
+> **Mistake:** 90% is the part below the surface. Read carefully which part is asked.
+> **Remember:** most of an iceberg is hidden, which is dangerous for ships. In fresh water even less would be seen, about 8%.
 = near(1 - 917 / 1025, .105)
 
 Q. A ship goes from a river into the sea. It
@@ -643,14 +958,22 @@ Q. A ship goes from a river into the sea. It
 - sinks a little deeper
 - stays at the same depth
 - loses weight
-> Sea water is denser, so a smaller volume of it weighs as much as the ship.
+> **Rule:** a floating ship displaces water that weighs as much as the ship: ρ g V = W. The weight W of the ship does not change.
+> **Why it rises:** sea water (about 1,025 kg/m³) is denser than river water (1,000 kg/m³). So a smaller volume V is enough, and the ship lies a little higher.
+> **Amount:** the displaced volume becomes 1,000 ÷ 1,025 = 0.976 of the old one, that is about 2.4% less.
+> **Others:** the ship sinks deeper on the way back from the sea into a river. It does not lose weight, the upthrust is the same in both places.
+> **Remember:** the Plimsoll marks on the side of a ship show the allowed depth in fresh and in salt water.
 
 Q. A stone weighs 50 N in air and 30 N in water. What is the upthrust?
 * 20 N
 - 80 N
 - 30 N
 - 50 N
-> Upthrust = loss of weight = 50 − 30 = 20 N.
+> **Given:** weight in air 50 N, weight in water 30 N.
+> **Rule:** in water the upthrust carries a part of the weight. So upthrust = weight in air − weight in water.
+> **Step 1:** 50 − 30 = **20 N**.
+> **Mistake:** 80 N comes out if the values are added. 30 N is only the apparent weight in water.
+> **Remember:** the stone displaces water with a weight of 20 N. Its volume is therefore 20 ÷ 9,810 = 0.00204 m³, about 2 litres.
 = 50 - 30 == 20
 
 Q. A metal piece weighs 50 N in air and 30 N in water. What is its specific gravity?
@@ -658,7 +981,11 @@ Q. A metal piece weighs 50 N in air and 30 N in water. What is its specific grav
 - 1.67
 - 0.6
 - 5
-> Weight in air ÷ loss of weight in water = 50 ÷ 20 = 2.5.
+> **Given:** weight in air 50 N, weight in water 30 N.
+> **Step 1:** loss of weight = upthrust = 50 − 30 = 20 N. This is the weight of the same volume of water.
+> **Step 2:** specific gravity = weight of the body ÷ weight of the same volume of water = 50 ÷ 20 = **2.5**.
+> **Mistake:** 1.67 comes out from 50 ÷ 30 and 0.6 from 30 ÷ 50. You must divide by the loss of weight, not by the weight in water.
+> **Check:** the metal sinks in water, so its specific gravity must be larger than 1. That alone excludes 0.6.
 = near(50 / 20, 2.5)
 
 Q. The metacentre of a floating body is the point where
@@ -666,70 +993,105 @@ Q. The metacentre of a floating body is the point where
 - the weight acts
 - the upthrust acts
 - the body touches the water
-> It is found for a small tilt. Its distance from the centre of gravity, GM, is the metacentric height.
+> **Definition:** when a floating body tilts by a small angle, the centre of buoyancy moves to the lower side. The vertical line through the new centre of buoyancy cuts the old axis of the body at the metacentre M.
+> **Meaning:** for small angles the body swings about M, like a pendulum that hangs at M.
+> **Others:** the weight acts at the centre of gravity G, and the upthrust acts at the centre of buoyancy B.
+> **Remember:** the distance GM is the metacentric height. M above G: stable. M at G: neutral. M below G: unstable.
 
 Q. A floating body is stable when the metacentre M lies
 * above the centre of gravity G
 - below the centre of gravity G
 - at the centre of gravity G
 - at the centre of buoyancy
-> Weight and upthrust then form a couple that turns the body back. With M below G the body turns over.
+> **Why:** when the body tilts, the weight acts downwards at G and the upthrust acts upwards along a line through M. If M lies above G, both forces form a couple that turns the body back (righting couple).
+> **Others:** with M below G the couple turns the body further, and it falls over. With M at G there is no couple, the equilibrium is neutral. M always lies above the centre of buoyancy, as BM = I/V is positive.
+> **Remember:** floating body: compare M and G. Body completely under water: compare B and G.
+> **Example:** a ship can be stable even if G lies above B, as long as M lies still higher.
 
 Q. A body that is completely under water is stable when the centre of buoyancy B is
 * above the centre of gravity G
 - below the centre of gravity G
 - at the centre of gravity G
 - at the metacentre only
-> So heavy parts are placed low in a submarine. For a floating body M counts and not B.
+> **Why:** for a body completely under water the displaced volume does not change when it tilts, so B stays at its place in the body. If B lies above G, the upthrust at B pulls up and the weight at G pulls down. After a small tilt this couple turns the body back.
+> **Others:** with B below G the couple turns the body over. With B at G the body stays in any position, this is neutral equilibrium.
+> **Example:** a submarine has its heavy batteries and ballast low. A balloon carries its heavy basket below.
+> **Remember:** the metacentre M counts only for floating bodies, whose displaced volume changes its form.
 
 Q. The distance BM between the centre of buoyancy and the metacentre is
 * $\frac{I}{V}$
 - $\frac{V}{I}$
 - $I V$
 - $\frac{I}{A}$
-> I is the second moment of area of the section at the water surface, and V is the displaced volume. A wide boat has a large I, so it is stable.
+> **Formula:** $BM = \frac{I}{V}$
+> **Meaning of I:** it is the second moment of area of the section at the water surface, about the long axis for rolling. For a rectangular barge with length L and width b: $I = \frac{L b^{3}}{12}$
+> **Meaning of V:** it is the volume of the displaced liquid, not of the whole body.
+> **Check by units:** m⁴ ÷ m³ = m, a length. V/I and I × V are no lengths, and I/A would be m².
+> **Remember:** the width counts with its third power in I. So a wide boat is much more stable than a narrow one.
 
 Q. The metacentric height GM is equal to
 * $\frac{I}{V} - BG$
 - $\frac{I}{V} + BG$
 - $\frac{V}{I} - BG$
 - $BG - \frac{I}{V}$
-> Here G lies above B. A positive GM means a stable body.
+> **Given:** B is the centre of buoyancy, G the centre of gravity and M the metacentre. Usually G lies above B.
+> **Step 1:** BM = I/V, measured from B upwards.
+> **Step 2:** the distance BG lies inside BM, so GM = BM − BG, and $GM = \frac{I}{V} - BG$
+> **Others:** the plus sign holds only if G lies below B. BG − I/V gives the value with the wrong sign, and V/I is not a length.
+> **Remember:** GM positive: stable. GM zero: neutral. GM negative: unstable. First find the depth of immersion, then B, then BM.
 
 Q. A ship with a very large metacentric height
 * rolls fast and uncomfortably
 - rolls slowly and comfortably
 - cannot float
 - is unstable
-> The time of rolling is $2\pi \sqrt{\frac{k^2}{g\,GM}}$. Passenger ships have a smaller GM for comfort, warships a larger one.
+> **Formula:** time of rolling $T = 2\pi \sqrt{\frac{k^{2}}{g \, GM}}$, where k is the radius of gyration. A large GM gives a small T, so the ship rolls fast.
+> **Why uncomfortable:** the righting couple is strong, the ship jerks back quickly. Passengers feel sick and the cargo is strained.
+> **Others:** slow and comfortable rolling belongs to a small GM. A large GM makes the ship very stable, not unstable. It floats in any case, because this depends only on the weight and the upthrust.
+> **Remember:** passenger ships have a smaller GM for comfort, warships a larger one for safety and stability.
 
 Q. Which of these forms of equilibrium does a body have whose G and M are at the same point?
 * Neutral
 - Stable
 - Unstable
 - No equilibrium
-> It stays in any position, like a ball or a round log in water.
+> **Why:** if G and M are at the same point, GM = 0. After a small tilt the weight and the upthrust still act along the same vertical line. There is no couple, so the body stays in its new position. This is neutral equilibrium.
+> **Others:** in stable equilibrium (M above G) the body comes back. In unstable equilibrium (M below G) it turns over. "No equilibrium" is wrong, because the forces are still balanced.
+> **Example:** a uniform ball or a uniform round log in water stays in any position into which you turn it.
+> **Remember:** neutral means no couple that turns back and no couple that turns further.
 
 Q. A hydrometer floats
 * higher in a denser liquid
 - deeper in a denser liquid
 - at the same depth in all liquids
 - only in water
-> It displaces its own weight. In a dense liquid a smaller volume is enough. It is used to test battery acid and milk.
+> **Rule:** the hydrometer floats, so the displaced liquid weighs as much as the hydrometer. Its weight is always the same.
+> **Why higher:** in a denser liquid a smaller volume has this weight. So less of the instrument is under the liquid, and it floats higher.
+> **Scale:** the numbers on the stem therefore grow from top to bottom. The thin stem makes small differences of density easy to read.
+> **Others:** it floats deeper in a lighter liquid, for example in alcohol. It works in every liquid in which it can float, not only in water.
+> **Use:** testing of battery acid and milk (lactometer).
 
 Q. Why does an iron ship float although an iron nail sinks?
 * The hollow ship displaces much more water
 - The ship has a smaller weight
 - Iron is lighter in a large piece
 - The ship has a greater surface tension
-> The mean density of the ship with the air in it is smaller than that of water.
+> **Why:** the ship is hollow. With its large form it displaces a volume of water whose weight is equal to the weight of the whole ship, so it floats. The nail is solid and displaces only its own small volume.
+> **Mean density:** mass of the ship ÷ its whole volume with the air inside is smaller than 1,000 kg/m³. The nail has the density of iron, about 7,800 kg/m³.
+> **Others:** the ship is of course much heavier than the nail. The density of iron does not depend on the size of the piece. Surface tension is far too small to carry a ship.
+> **Remember:** if water fills the hull, the mean density grows above that of water and the ship sinks.
 
 Q. A cube of side 1 m floats in water with 0.4 m above the surface. What is its mass?
 * 600 kg
 - 400 kg
 - 1,000 kg
 - 60 kg
-> It displaces 1 × 1 × 0.6 = 0.6 m³ of water, and that is 600 kg.
+> **Given:** side 1 m, 0.4 m above the surface, so 1 − 0.4 = 0.6 m are under water.
+> **Step 1:** displaced volume = 1 × 1 × 0.6 = 0.6 m³.
+> **Step 2:** mass of the displaced water = 1,000 × 0.6 = 600 kg.
+> **Step 3:** a floating body has the same mass as the displaced water, so m = **600 kg**.
+> **Mistake:** 400 kg comes out if the part above the water is used. 1,000 kg would be a cube that is completely under water.
+> **Remember:** the density of the cube is 600 kg/m³, its specific gravity 0.6.
 = near(.6 * 1000, 600)
 
 Q. A balloon of 100 m³ is filled with a gas of 0.2 kg/m³. The air has 1.2 kg/m³. What mass can it lift, including its own skin?
@@ -737,7 +1099,12 @@ Q. A balloon of 100 m³ is filled with a gas of 0.2 kg/m³. The air has 1.2 kg/m
 - 120 kg
 - 20 kg
 - 140 kg
-> (1.2 − 0.2) × 100 = 100 kg.
+> **Given:** V = 100 m³, density of the gas 0.2 kg/m³, density of the air 1.2 kg/m³.
+> **Step 1:** mass of the displaced air = 1.2 × 100 = 120 kg. This is the upthrust, expressed as a mass.
+> **Step 2:** mass of the gas inside = 0.2 × 100 = 20 kg.
+> **Step 3:** mass that can be lifted = 120 − 20 = **100 kg**, including the skin of the balloon.
+> **Mistake:** 120 kg forgets the mass of the gas. 140 kg comes out if it is added.
+> **Remember:** lift = (density of the air − density of the gas) × volume. Archimedes' principle holds in gases too.
 = near((1.2 - .2) * 100, 100)
 
 Q. Passengers in a small boat should not stand up because
@@ -745,14 +1112,22 @@ Q. Passengers in a small boat should not stand up because
 - the boat gets heavier
 - the upthrust gets smaller
 - the centre of buoyancy moves down
-> The metacentric height gets smaller when G goes up.
+> **Why:** when people stand up, the common centre of gravity G goes up. The metacentre M stays nearly where it is, so the metacentric height GM gets smaller and can even become negative. Then a small tilt is enough to turn the boat over.
+> **Others:** standing up does not change the weight. So the displaced water and the upthrust stay the same, and the centre of buoyancy stays at the same depth too.
+> **Same idea:** heavy cargo is stored low in a ship, and an empty ship takes in ballast water.
+> **Remember:** a low G and a wide water line make a boat stable.
 
 Q. A body of 0.02 m³ is held completely under water. What is the upthrust? (g = 9.81 m/s²)
 * 196 N
 - 20 N
 - 1,962 N
 - 98 N
-> 1,000 × 9.81 × 0.02 = 196.2 N. It does not depend on the depth.
+> **Given:** V = 0.02 m³, ρ = 1,000 kg/m³, g = 9.81 m/s².
+> **Formula:** $F_{B} = \rho g V$
+> **Step 1:** mass of the displaced water = 1,000 × 0.02 = 20 kg.
+> **Step 2:** F = 20 × 9.81 = 196.2 N, about **196 N**.
+> **Mistake:** 20 is the mass in kg, not the force in N.
+> **Remember:** the upthrust depends neither on the depth nor on the material of the body, only on its volume and on the liquid.
 = near(1000 * 9.81 * .02, 196.2)
 
 Q. A lock gate has water 4 m deep on one side and 2 m on the other. What is the net force for each metre of width? (g = 10 m/s²)
@@ -760,7 +1135,12 @@ Q. A lock gate has water 4 m deep on one side and 2 m on the other. What is the 
 - 80 kN
 - 20 kN
 - 100 kN
-> $\frac{1}{2} \rho g h^2$: 80 kN on one side and 20 kN on the other. 80 − 20 = 60 kN.
+> **Given:** water 4 m deep on one side and 2 m on the other, width 1 m, g = 10 m/s².
+> **Formula:** force for 1 m of width: $F = \rho g A \bar{h} = \frac{1}{2} \rho g h^{2}$
+> **Step 1:** deep side: ½ × 1,000 × 10 × 4² = 80,000 N = 80 kN.
+> **Step 2:** shallow side: ½ × 1,000 × 10 × 2² = 20,000 N = 20 kN.
+> **Step 3:** the forces act against each other: 80 − 20 = **60 kN**.
+> **Mistake:** 100 kN comes out if the forces are added. 20 kN comes out if the difference of depth (2 m) is put into ½ρgh².
 = near(.5 * 10 * 16 - .5 * 10 * 4, 60)
 
 Q. The force on the vertical wall of a tank is measured at a depth h. When the depth is doubled, the force becomes
@@ -768,14 +1148,22 @@ Q. The force on the vertical wall of a tank is measured at a depth h. When the d
 - 2 times
 - 8 times
 - the same
-> Force for each metre of width = $\frac{1}{2} \rho g h^2$. Both the mean pressure and the area double.
+> **Formula:** for each metre of width $F = \frac{1}{2} \rho g h^{2}$, so F is proportional to h².
+> **Step:** with twice the depth, F becomes 2² = **4 times** as large.
+> **Why:** the mean pressure ½ρgh becomes twice as large, and the wetted area also becomes twice as large. 2 × 2 = 4.
+> **Others:** 2 times holds for the pressure at the bottom. 8 times holds for the moment of the force about the bottom, because it grows with h³.
+> **Example:** 2 m of water give about 19.6 kN for each metre of width, 4 m give about 78.5 kN.
 
 Q. A wooden block floats in water in a closed lift. The lift starts to move up with an acceleration. The block
 * floats at the same depth
 - sinks deeper
 - rises higher
 - goes to the bottom
-> The weight of the block and the upthrust grow by the same factor $\frac{g + a}{g}$.
+> **At rest:** the block floats with ρ(block) × V × g = ρ(water) × V₁ × g, where V₁ is the part under water. The value g stands on both sides.
+> **In the lift:** with the upward acceleration a, g is replaced by (g + a) on both sides. The apparent weight of the block and the upthrust grow by the same factor $\frac{g + a}{g}$.
+> **Result:** the factor cancels, so V₁ does not change and the block floats at the same depth.
+> **Others:** it would sink deeper only if its mass grew or if the liquid became lighter.
+> **Remember:** the part under water depends only on the ratio of the densities. On the Moon the block would also float at the same depth.
 
 ## Fluid kinematics
 
@@ -784,70 +1172,103 @@ Q. In a steady flow, the velocity at a point
 - is the same at all points
 - is always zero
 - changes with time
-> It may still change from place to place, as in a narrowing pipe with a constant discharge.
+> **Definition:** steady flow means that velocity, pressure and density at a fixed point do not change with time: $\frac{\partial v}{\partial t} = 0$
+> **Important difference:** the velocity may still change from place to place. In a narrowing pipe with a constant discharge each point keeps its own velocity, but the velocity at the narrow end is larger.
+> **Others:** the same velocity at all points is the definition of uniform flow. A velocity that is always zero means a fluid at rest. A velocity that changes with time is unsteady flow.
+> **Remember:** steady = with respect to time, uniform = with respect to space.
 
 Q. In a uniform flow, the velocity at a given moment
 * is the same at every point
 - changes from point to point
 - changes with time
 - is zero at the centre
-> Flow in a long straight pipe of constant diameter is uniform along its length. Flow in a tapering pipe is not.
+> **Definition:** uniform flow means that at a given moment the velocity has the same size and direction at all points of the flow: $\frac{\partial v}{\partial s} = 0$
+> **Example:** flow in a long straight pipe of constant diameter is called uniform, because the velocity does not change along the length. In a tapering pipe or a bend it is non-uniform.
+> **Others:** a change from point to point is non-uniform flow. A change with time is unsteady flow. At the centre of a pipe the velocity is largest, not zero.
+> **Remember:** uniform flow compares different places at one time, steady flow compares different times at one place.
 
 Q. Water flows at a constant rate through a tapering pipe. This flow is
 * steady and non-uniform
 - steady and uniform
 - unsteady and uniform
 - unsteady and non-uniform
-> At each point the speed stays the same with time, but it grows from the wide to the narrow end.
+> **Steady:** the rate of flow is constant, so at each fixed point the velocity does not change with time.
+> **Non-uniform:** the area gets smaller along the pipe. By A₁V₁ = A₂V₂ the velocity grows from the wide to the narrow end, so it is not the same at all points.
+> **Others:** steady and uniform: constant discharge in a pipe of constant diameter. Unsteady and uniform: changing discharge in a pipe of constant diameter. Unsteady and non-uniform: changing discharge in a tapering pipe.
+> **Remember:** constant discharge decides "steady", constant area decides "uniform".
 
 Q. A line whose tangent at every point gives the direction of the velocity is called
 * a streamline
 - a streakline
 - a pathline
 - an equipotential line
-> No fluid crosses a streamline. Two streamlines never cut each other, because the velocity has only one direction at a point.
+> **Definition:** a streamline is an imaginary line in the flow. At every point its tangent has the direction of the velocity at that moment.
+> **Equation:** in two dimensions $\frac{dx}{u} = \frac{dy}{v}$
+> **Others:** a pathline is the real way of one particle over some time. A streakline joins all particles that have passed through one point. An equipotential line joins points with the same velocity potential and cuts the streamlines at right angles.
+> **Remember:** no fluid crosses a streamline. Two streamlines never cut each other, because a particle cannot have two directions at one point.
 
 Q. The path that a single fluid particle follows is called
 * a pathline
 - a streamline
 - a streakline
 - a timeline
-> A streakline joins all the particles that have passed through one point, like the smoke of a chimney.
+> **Definition:** a pathline is the track of one single particle during a period of time. It is like a photo with a long exposure of one shining particle.
+> **Others:** a streamline shows the directions of the velocity of many particles at one moment. A streakline joins all particles that have passed through the same point, like the smoke of a chimney. A timeline joins particles that were marked along a line at the same moment.
+> **Link:** the pathline belongs to the Lagrangian method, which follows a particle.
+> **Remember:** in steady flow pathline, streamline and streakline are the same line. A pathline may cut itself, a streamline may not.
 
 Q. In which flow are streamlines, pathlines and streaklines the same?
 * Steady flow
 - Unsteady flow
 - Every flow
 - Only rotational flow
-> The pattern does not change with time, so each particle follows the one before it.
+> **Why:** in a steady flow the velocity at each point does not change with time, so the pattern of streamlines stays the same. Each particle that passes a point follows the one before it, along the same streamline. So all three lines are the same.
+> **Others:** in an unsteady flow the directions change while the particles move, and the three lines are different. Therefore it is not true for every flow. Rotation of the particles has nothing to do with it.
+> **Example:** the smoke of a chimney in a constant wind shows the streamline. In a changing wind it shows only a streakline.
+> **Remember:** steady flow: streamline = pathline = streakline.
 
 Q. Ink is let into flowing water at one point. The coloured line shows
 * a streakline
 - a pathline
 - a streamline
 - an equipotential line
-> Osborne Reynolds used such a line of dye to see whether a flow is laminar or turbulent.
+> **Why:** the ink enters all the time at one fixed point. The coloured line joins all the particles that have passed through this point one after the other. This is the definition of a streakline.
+> **Others:** a pathline would need one single marked particle that is watched over some time. A streamline is an imaginary line of directions at one moment. An equipotential line cannot be made visible with ink.
+> **Remember:** only in steady flow does the streakline also show the streamline and the pathline.
+> **Use:** Osborne Reynolds let dye into a glass tube. A straight thread meant laminar flow, a broken and mixed thread meant turbulent flow.
 
 Q. The continuity equation is based on the conservation of
 * mass
 - energy
 - momentum
 - volume of all fluids
-> For a liquid of constant density it becomes $A_1 V_1 = A_2 V_2$.
+> **Principle:** mass can neither be created nor destroyed. In steady flow the mass that enters a pipe in one second must also leave it: $\rho_{1} A_{1} V_{1} = \rho_{2} A_{2} V_{2}$
+> **Liquids:** the density is constant and cancels, so $A_{1} V_{1} = A_{2} V_{2}$
+> **Others:** conservation of energy gives Bernoulli's equation. Conservation of momentum gives the force on bends and vanes. Volume is conserved only if the density is constant, so it is not the general principle.
+> **Remember:** mass: continuity. Energy: Bernoulli. Momentum: force of jets and pipe bends.
 
 Q. The diameter of a pipe becomes half. The velocity of the water becomes
 * 4 times
 - 2 times
 - half
 - 8 times
-> The area becomes one-fourth, and A × V stays the same.
+> **Given:** d₂ = d₁ ÷ 2.
+> **Rule:** A₁V₁ = A₂V₂ and A = π d²/4, so $\frac{V_{2}}{V_{1}} = \left(\frac{d_{1}}{d_{2}}\right)^{2}$
+> **Step:** ratio of the diameters = 2, so V₂/V₁ = 2² = **4 times**.
+> **Mistake:** 2 times comes out if the velocity is taken as proportional to 1/d. The area depends on the square of the diameter.
+> **Remember:** at half the diameter the velocity is 4 times and the velocity head V²/2g is 16 times as large.
 
 Q. Water flows at 2 m/s in a pipe of 200 mm diameter. What is its velocity where the diameter is 100 mm?
 * 8 m/s
 - 4 m/s
 - 1 m/s
 - 16 m/s
-> $V_2 = 2 \times \left(\frac{200}{100}\right)^2 = 8$ m/s.
+> **Given:** V₁ = 2 m/s, d₁ = 200 mm, d₂ = 100 mm.
+> **Formula:** A₁V₁ = A₂V₂, so $V_{2} = V_{1} \left(\frac{d_{1}}{d_{2}}\right)^{2}$
+> **Step 1:** ratio of the diameters = 200 ÷ 100 = 2, its square = 4.
+> **Step 2:** V₂ = 2 × 4 = **8 m/s**.
+> **Mistake:** 4 m/s comes out if the square is forgotten. 1 m/s would be a slower flow, which is not possible in the narrow part.
+> **Remember:** the diameters may stay in mm, because only their ratio is used.
 = 2 * (200 / 100) ** 2 == 8
 
 Q. What is the discharge of a pipe with an area of 0.05 m² and a velocity of 3 m/s?
@@ -855,7 +1276,12 @@ Q. What is the discharge of a pipe with an area of 0.05 m² and a velocity of 3 
 - 15 litres per second
 - 60 litres per second
 - 1,500 litres per second
-> Q = AV = 0.15 m³/s, and 1 m³ has 1,000 litres.
+> **Given:** A = 0.05 m², V = 3 m/s.
+> **Formula:** discharge Q = A × V
+> **Step 1:** Q = 0.05 × 3 = 0.15 m³/s.
+> **Step 2:** 1 m³ = 1,000 litres, so Q = 0.15 × 1,000 = **150 litres per second**.
+> **Mistake:** 60 comes out from 3 ÷ 0.05, a division in the place of the product. 15 and 1,500 come from a wrong factor between m³ and litres.
+> **Remember:** 1 m³/s = 1 cumec = 1,000 litres per second.
 = near(.05 * 3 * 1000, 150)
 
 Q. A pipe carries 0.5 m³/s and divides into two branches. One branch takes 0.2 m³/s. What does the other one take?
@@ -863,7 +1289,11 @@ Q. A pipe carries 0.5 m³/s and divides into two branches. One branch takes 0.2 
 - 0.7 m³/s
 - 0.1 m³/s
 - 0.25 m³/s
-> What flows in must flow out: 0.5 − 0.2 = 0.3 m³/s.
+> **Given:** total flow 0.5 m³/s, first branch 0.2 m³/s.
+> **Rule:** continuity at a junction: what flows in must flow out: Q = Q₁ + Q₂.
+> **Step 1:** Q₂ = Q − Q₁ = 0.5 − 0.2 = **0.3 m³/s**.
+> **Mistake:** 0.7 comes out if the values are added. 0.25 would be right only if both branches took the same flow.
+> **Remember:** it is the discharges that are added, not the velocities. The velocity in each branch also depends on its own area.
 = near(.5 - .2, .3)
 
 Q. The continuity equation for a steady, incompressible flow in two dimensions is
@@ -871,35 +1301,56 @@ Q. The continuity equation for a steady, incompressible flow in two dimensions i
 - $\frac{\partial u}{\partial y} + \frac{\partial v}{\partial x} = 0$
 - $\frac{\partial u}{\partial x} - \frac{\partial v}{\partial y} = 0$
 - $\frac{\partial v}{\partial x} - \frac{\partial u}{\partial y} = 0$
-> The last form is the condition for a flow without rotation.
+> **Meaning:** $\frac{\partial u}{\partial x}$ is the stretching of a small fluid element along x, $\frac{\partial v}{\partial y}$ the stretching along y. For constant density the area of the element must stay the same. So what it gains along x it must lose along y, and the sum is zero.
+> **Others:** $\frac{\partial v}{\partial x} - \frac{\partial u}{\partial y} = 0$ is the condition for irrotational flow. The sum $\frac{\partial u}{\partial y} + \frac{\partial v}{\partial x}$ is the rate of shear strain. The form with the minus sign between the two stretchings is no law.
+> **Three dimensions:** the term $\frac{\partial w}{\partial z}$ is added.
+> **Remember:** in continuity each velocity is differentiated along its own direction: u with x, v with y.
 
 Q. Which velocity field is possible for an incompressible flow?
 * u = 3x, v = −3y
 - u = 3x, v = 3y
 - u = 2x, v = y
 - u = x², v = y²
-> $\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y}$ must be zero: 3 − 3 = 0.
+> **Condition:** for incompressible flow $\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} = 0$ at every point.
+> **u = 3x, v = −3y:** 3 + (−3) = 0, so this flow is possible.
+> **u = 3x, v = 3y:** 3 + 3 = 6, not zero.
+> **u = 2x, v = y:** 2 + 1 = 3, not zero.
+> **u = x², v = y²:** 2x + 2y, this is not zero at every point.
+> **Remember:** differentiate u only with respect to x and v only with respect to y, then add. The result must be zero everywhere, not only at one point.
 
 Q. Acceleration because the velocity changes from place to place is called
 * convective acceleration
 - local acceleration
 - angular acceleration
 - centrifugal acceleration
-> Local acceleration comes from a change with time. In a steady flow it is zero, but the convective part can still exist, as in a nozzle.
+> **Convective acceleration:** a particle moves to a place where the velocity is different, so it speeds up or slows down: $a = u \frac{\partial u}{\partial x}$ in one dimension.
+> **Local acceleration:** the velocity at a fixed point changes with time: $\frac{\partial u}{\partial t}$. In steady flow it is zero.
+> **Example:** in a nozzle with constant discharge the local part is zero, but the water speeds up along the nozzle, so the convective part exists.
+> **Others:** angular acceleration is the change of an angular velocity. Centrifugal acceleration belongs to motion on a circle.
+> **Remember:** total acceleration = local (time) + convective (place).
 
 Q. In a steady uniform flow
 * local and convective acceleration are zero
 - only the local acceleration is zero
 - only the convective acceleration is zero
 - neither acceleration is zero
-> Nothing changes with time and nothing changes along the flow.
+> **Steady:** nothing changes with time, so the local acceleration $\frac{\partial u}{\partial t}$ is zero.
+> **Uniform:** nothing changes from place to place, so the convective acceleration $u \frac{\partial u}{\partial x}$ is zero too.
+> **Result:** the total acceleration is zero. Example: constant discharge in a long straight pipe of constant diameter.
+> **Others:** only the local part is zero in steady non-uniform flow (tapering pipe, constant discharge). Only the convective part is zero in unsteady uniform flow (valve slowly closed in a pipe of constant diameter). Both exist in unsteady non-uniform flow.
 
 Q. A flow has the velocity u = 2x (m/s) along x. What is the convective acceleration at x = 3 m?
 * 12 m/s²
 - 6 m/s²
 - 2 m/s²
 - 18 m/s²
-> $a = u \frac{\partial u}{\partial x}$ = 6 × 2 = 12 m/s².
+> **Given:** u = 2x, x = 3 m.
+> **Formula:** convective acceleration $a = u \frac{\partial u}{\partial x}$
+> **Step 1:** velocity at x = 3 m: u = 2 × 3 = 6 m/s.
+> **Step 2:** change of velocity with the place: $\frac{\partial u}{\partial x}$ = 2 s⁻¹.
+> **Step 3:** a = 6 × 2 = **12 m/s²**.
+> **Mistake:** 6 is only the velocity and 2 only the gradient. 18 comes out from 6 × 3, where the place is used in the wrong way.
+> **Remember:** the flow is steady, yet it has an acceleration, because the velocity grows along x.
 = 2 * 3 * 2 == 12
 
 Q. A flow in which the particles do not turn about their own axes is called
@@ -907,42 +1358,61 @@ Q. A flow in which the particles do not turn about their own axes is called
 - rotational
 - turbulent
 - laminar
-> Flow of a real fluid near a wall is rotational. Far from walls it is often nearly irrotational.
+> **Definition:** in irrotational flow the particles move along their paths, but they do not turn about their own axes. The condition is $\frac{\partial v}{\partial x} - \frac{\partial u}{\partial y} = 0$
+> **Picture:** the cabins of a giant wheel move on a circle but stay upright. So a flow on a circle can be irrotational too (free vortex).
+> **Others:** in rotational flow the particles do turn, for example near a wall, where viscosity makes one side of a particle slower. Laminar and turbulent only tell whether the layers mix.
+> **Remember:** far from walls real flow is often nearly irrotational. Only irrotational flow has a velocity potential.
 
 Q. A flow has zero vorticity. It is
 * irrotational
 - compressible
 - unsteady
 - turbulent
-> Vorticity is twice the angular velocity of a fluid particle.
+> **Definition:** vorticity is twice the angular velocity of a fluid particle about its own axis: $\zeta = \frac{\partial v}{\partial x} - \frac{\partial u}{\partial y} = 2 \omega$
+> **Why:** if the vorticity is zero, the angular velocity of the particles is zero too. They do not turn, so the flow is irrotational.
+> **Others:** compressible means that the density changes. Unsteady means a change with time. Turbulent flow is full of eddies, so it has vorticity.
+> **Remember:** circulation ÷ area = vorticity. A free vortex has zero vorticity everywhere except at its centre, a forced vortex has the vorticity 2ω.
 
 Q. The velocity potential exists only for
 * irrotational flow
 - rotational flow
 - compressible flow
 - turbulent flow
-> A flow with a velocity potential is therefore called potential flow.
+> **Why:** the velocity potential φ is defined so that its slope gives the velocity: $u = \frac{\partial \phi}{\partial x}$, $v = \frac{\partial \phi}{\partial y}$ (some books put a minus sign).
+> **Proof:** then $\frac{\partial v}{\partial x}$ and $\frac{\partial u}{\partial y}$ are both equal to $\frac{\partial^{2} \phi}{\partial x \partial y}$. Their difference is zero, and that is the condition of irrotational flow.
+> **Others:** in rotational and in turbulent flow this difference is not zero, so no φ exists. Compressibility does not decide the question.
+> **Remember:** irrotational flow is therefore called potential flow. For incompressible potential flow φ satisfies Laplace's equation.
 
 Q. The stream function exists for
 * rotational and irrotational flow
 - irrotational flow only
 - rotational flow only
 - flow in three dimensions only
-> It comes from the continuity equation of a two-dimensional flow. If it satisfies Laplace's equation, the flow is irrotational.
+> **Why:** the stream function ψ is defined with the continuity equation, for example $u = \frac{\partial \psi}{\partial y}$, $v = -\frac{\partial \psi}{\partial x}$ (some books change the signs). So it exists in every two-dimensional flow that satisfies continuity, whether the particles turn or not.
+> **Others:** the limit "irrotational only" belongs to the velocity potential φ. ψ is used for flow in two dimensions, not for three only.
+> **Test:** if ψ satisfies Laplace's equation $\frac{\partial^{2} \psi}{\partial x^{2}} + \frac{\partial^{2} \psi}{\partial y^{2}} = 0$, the flow is irrotational.
+> **Remember:** φ needs no rotation, ψ needs only continuity.
 
 Q. Along a streamline, the stream function is
 * constant
 - zero only
 - rising
 - falling
-> The difference between the values of two streamlines is the discharge between them for each metre of depth.
+> **Why:** no fluid crosses a streamline. The change of ψ between two points is the discharge between them. Along one streamline this discharge is zero, so ψ does not change.
+> **Each line its own value:** ψ is constant along a streamline, but every streamline has a different constant. The value zero is only one possible case, often chosen for a wall.
+> **Others:** ψ rises or falls only when you go across the streamlines.
+> **Remember:** difference of ψ of two streamlines = discharge between them for 1 m of depth. Along an equipotential line φ is constant, not ψ.
 
 Q. Two streamlines have ψ = 8 and ψ = 5 m²/s. What is the discharge between them per metre of depth?
 * 3 m³/s
 - 13 m³/s
 - 40 m³/s
 - 1.6 m³/s
-> 8 − 5 = 3 m²/s, which is 3 m³/s for each metre.
+> **Given:** ψ₁ = 8 m²/s, ψ₂ = 5 m²/s.
+> **Rule:** the discharge between two streamlines for 1 m of depth is the difference of their stream functions: q = ψ₁ − ψ₂.
+> **Step 1:** q = 8 − 5 = 3 m²/s, that is **3 m³/s** for each metre of depth.
+> **Mistake:** 13, 40 and 1.6 come out if the values are added, multiplied or divided. Only the difference has a meaning.
+> **Remember:** the unit m²/s is the same as (m³/s) per m. No fluid crosses the two lines, so this discharge stays the same along the flow.
 = 8 - 5 == 3
 
 Q. Streamlines and equipotential lines cut each other
@@ -950,70 +1420,104 @@ Q. Streamlines and equipotential lines cut each other
 - at 45°
 - at 60°
 - never
-> Together they form a flow net. Engineers use it for the seepage of water under dams.
+> **Why:** the slope of a streamline is v/u, the slope of an equipotential line is −u/v. The product of both slopes is −1, and this means that the lines are perpendicular.
+> **Picture:** along an equipotential line φ does not change, so there is no velocity along it. The whole velocity is at right angles to it, and this is the direction of the streamline.
+> **Others:** other angles such as 45° or 60° are not possible. An exception is a stagnation point, where the velocity is zero.
+> **Remember:** streamlines and equipotential lines together form the flow net. It is used for the seepage of water under dams and for the flow around bodies.
 
 Q. Where the streamlines come closer together, the velocity
 * rises
 - falls
 - stays the same
 - becomes zero
-> The same discharge must pass through a smaller area. Where they spread, the flow slows down.
+> **Rule:** no fluid crosses a streamline. So the same discharge flows between two neighbouring streamlines all along the flow.
+> **Why it rises:** closer lines mean a smaller area between them. From A₁V₁ = A₂V₂ the velocity must become larger.
+> **Others:** the velocity falls where the lines spread. It stays the same where the lines are parallel. It becomes zero only at a stagnation point.
+> **Example:** above the wing of an aircraft the streamlines are close together. The air is fast there and, by Bernoulli's equation, the pressure is low.
 
 Q. Motion in which the fluid turns like a solid body is called
 * forced vortex
 - free vortex
 - laminar flow
 - source flow
-> The speed grows with the radius: v = ωr. A stirred cup of tea comes close to it. The fluid needs a torque from outside.
+> **Definition:** in a forced vortex the whole fluid turns with the same angular velocity ω, like a solid body: v = ω r. The speed is zero at the centre and grows with the radius.
+> **Cause:** a torque from outside is needed, for example from a turning vessel or an impeller.
+> **Others:** in a free vortex v × r is constant, the speed falls with the radius and no torque is needed. Laminar flow means layers that do not mix. In source flow the fluid moves straight outwards from a point.
+> **Example:** water in a turning bucket, liquid in a centrifuge. The free surface is a paraboloid.
+> **Remember:** a forced vortex is rotational, a free vortex is irrotational (except at the centre).
 
 Q. In a free vortex
 * v × r is constant
 - v ÷ r is constant
 - v is constant
 - r is constant
-> The flow is fastest near the centre. Water that runs out of a wash basin and a whirlpool are examples.
+> **Why:** in a free vortex no torque acts from outside. So the angular momentum m v r of a particle stays the same, and therefore v × r = constant.
+> **Meaning:** v is proportional to 1/r. Near the centre the flow is fast, far outside it is slow.
+> **Others:** v ÷ r = ω is constant in a forced vortex. Neither the speed nor the radius alone is constant in a free vortex.
+> **Example:** at half the radius the speed is twice as large. Water that runs out of a wash basin and a whirlpool in a river are examples.
+> **Remember:** free vortex: v r = constant. Forced vortex: v/r = constant.
 
 Q. Which of these is a free vortex?
 * Water that runs out through the hole of a wash basin
 - Water in a turning bucket
 - Water in the impeller of a centrifugal pump
 - Liquid in a centrifuge
-> No torque from outside acts. In the other cases a machine turns the fluid, so they are forced vortices.
+> **Why:** the water in the wash basin turns only because it flows towards the hole. Nothing drives it from outside, no torque acts, so v × r stays constant. This is a free vortex.
+> **Others:** a turning bucket, the impeller of a pump and a centrifuge all use a machine or a wall that turns the fluid. A torque acts from outside, so these are forced vortices.
+> **How to see it:** in the free vortex the water turns faster near the hole. In a forced vortex it turns faster near the wall.
+> **More examples of a free vortex:** a whirlpool in a river, and the flow in the casing of a centrifugal pump outside the impeller.
 
 Q. A laminar flow is a flow in which the fluid moves
 * in layers that do not mix
 - in eddies
 - at the speed of sound
 - without any viscosity
-> Viscous forces are strong compared with inertia. Honey from a spoon flows like this.
+> **Definition:** in laminar flow the fluid moves in smooth layers that slide over each other. The layers do not mix, each particle stays in its layer.
+> **When:** viscous forces are strong compared with the inertia, so the Reynolds number is small. In a pipe the flow is laminar below about Re = 2,000.
+> **Others:** eddies belong to turbulent flow. The speed of sound is used for the Mach number. Without viscosity the fluid would be ideal, but laminar flow is ruled by viscosity.
+> **Example:** honey from a spoon, oil in a thin bearing film, blood in small vessels.
 
 Q. A flow in which the density changes is called
 * compressible
 - incompressible
 - rotational
 - uniform
-> Air can be taken as incompressible up to a Mach number of about 0.3. Above that the change of density is more than 5%.
+> **Definition:** in compressible flow the density changes clearly from point to point or with time. This happens in gases at high speed.
+> **Limit:** air can be taken as incompressible up to a Mach number of about 0.3. Above it the density changes by more than about 5%.
+> **Others:** incompressible means constant density, as for water in a pipe. Rotational means that the particles turn about their own axes. Uniform means that the velocity is the same at all points.
+> **Remember:** for compressible flow the density stays in the continuity equation: ρ₁A₁V₁ = ρ₂A₂V₂.
 
 Q. The flow of water in a river during a flood that rises is
 * unsteady
 - steady
 - uniform
 - laminar
-> The speed and the depth at each place change with time.
+> **Why:** during a rising flood the depth, the speed and the discharge at each place change with time. A flow that changes with time is unsteady.
+> **Others:** steady would mean a constant discharge. Uniform would mean the same depth and speed along the river, but the flood wave makes them different. A river is nearly always turbulent, because its depth is large and its Reynolds number is very high.
+> **More examples of unsteady flow:** water from a tank while its level falls, the flow when a valve is closed, tides in a river mouth.
+> **Remember:** ask "does it change with time at this place?" to decide between steady and unsteady.
 
 Q. The Lagrangian method follows
 * a single particle as it moves
 - a fixed point in space
 - the walls of the pipe
 - the mean of all pipes
-> The Eulerian method watches fixed points. It is used more often in fluid mechanics.
+> **Lagrangian method:** you choose one particle and follow it on its way. Its position, velocity and acceleration are written as functions of time.
+> **Eulerian method:** you choose a fixed point or a fixed volume in space and watch what passes there. It is used more often, because we usually want to know the velocity and the pressure at a place, not the fate of each particle.
+> **Others:** the walls of a pipe or a mean of pipes have nothing to do with these methods.
+> **Example:** to sit in a boat and drift with the river is Lagrangian. To stand on a bridge and look at the water below is Eulerian.
 
 Q. Flow in a pipe has a mean velocity of 1.5 m/s. 0.03 m³/s is needed. What area must the pipe have?
 * 0.02 m²
 - 0.045 m²
 - 0.05 m²
 - 0.2 m²
-> A = Q ÷ V = 0.03 ÷ 1.5 = 0.02 m².
+> **Given:** Q = 0.03 m³/s, V = 1.5 m/s.
+> **Formula:** Q = A × V, so A = Q ÷ V.
+> **Step 1:** A = 0.03 ÷ 1.5 = **0.02 m²**.
+> **Mistake:** 0.045 comes out if the two values are multiplied. 0.2 is a mistake of the decimal point.
+> **Diameter:** from A = π d²/4 you get d = √(4 × 0.02 ÷ π) = 0.16 m, about 160 mm.
+> **Remember:** check with the units: m³/s ÷ m/s = m².
 = near(.03 / 1.5, .02)
 
 Q. A point in a flow at which the velocity is zero is called
@@ -1021,14 +1525,20 @@ Q. A point in a flow at which the velocity is zero is called
 - a critical point
 - a source
 - an inflection point
-> It lies at the nose of a body in a stream. The pressure is the highest there.
+> **Definition:** at a stagnation point the fluid comes to rest, its velocity is zero. It lies at the nose of a body in a stream, where the flow divides to both sides.
+> **Pressure:** by Bernoulli's equation the whole velocity head changes into pressure: $p_{0} = p + \frac{1}{2} \rho V^{2}$. So the pressure is the highest there.
+> **Others:** critical points belong to the change from one state to another, for example of liquid and vapour. From a source the fluid flows out. An inflection point is a place where a curve changes its bending.
+> **Use:** the pitot tube measures the stagnation pressure and from it the speed.
 
 Q. A source flow is a flow that
 * spreads out from a point in all directions
 - runs into a point from all directions
 - turns around a point
 - has parallel streamlines
-> A flow that runs into a point is a sink. Its speed gets smaller with the distance from the source.
+> **Definition:** in a source the fluid comes out of a point (or a line) and flows straight outwards in all directions. The streamlines are straight lines from the centre, the equipotential lines are circles around it.
+> **Velocity:** the same discharge q passes through every circle: $v_{r} = \frac{q}{2 \pi r}$ for 1 m of depth. So the speed gets smaller with the distance.
+> **Others:** a flow that runs into a point is a sink. A flow that turns around a point is a vortex. Parallel streamlines belong to uniform flow.
+> **Remember:** source and sink differ only in the sign of q.
 
 ## Bernoulli's equation and flow measurement
 
@@ -1037,28 +1547,45 @@ Q. Bernoulli's equation is based on the conservation of
 - mass
 - momentum
 - volume
-> For an ideal flow $\frac{P}{\rho g} + \frac{V^2}{2g} + z$ is constant along a streamline.
+> **Principle:** in an ideal flow no energy is lost. The sum of pressure energy, kinetic energy and potential energy of the fluid stays the same along a streamline.
+> **Equation:** $\frac{P}{\rho g} + \frac{V^{2}}{2g} + z = \text{constant}$
+> **Meaning:** one kind of energy can change into another. If the velocity grows in a level pipe, the pressure must fall.
+> **Others:** conservation of mass gives the continuity equation A₁V₁ = A₂V₂. The momentum equation gives the force on bends, plates and vanes. Volume stays constant only for an incompressible fluid.
+> **Remember:** the equation can be derived from Euler's equation of motion by integration along a streamline.
 
 Q. Which assumption is NOT made for Bernoulli's equation?
 * The flow is turbulent
 - The flow is steady
 - The fluid is incompressible
 - There is no friction
-> Steady, incompressible, without friction and along a streamline: these are the four conditions.
+> **The assumptions:** the flow is steady, the fluid is incompressible, there is no friction (ideal fluid), and the equation is used along a streamline. No energy is added or taken out by a machine between the two points.
+> **Why turbulent flow is not among them:** turbulence means eddies and loss of energy. This is the opposite of a flow without friction.
+> **In practice:** the equation is also used for real turbulent flow in pipes, but then the loss of head is added: $\frac{P_{1}}{\rho g} + \frac{V_{1}^{2}}{2g} + z_{1} = \frac{P_{2}}{\rho g} + \frac{V_{2}^{2}}{2g} + z_{2} + h_{L}$
+> **Remember:** read the word NOT in the question carefully. Steady, incompressible and frictionless are all real assumptions.
 
 Q. Each term of Bernoulli's equation $\frac{P}{\rho g} + \frac{V^2}{2g} + z = C$ has the unit
 * metre
 - pascal
 - joule
 - watt
-> They are heads, that is, energy for each newton of fluid: pressure head, velocity head and datum head.
+> **Check by units:** P/(ρg): N/m² ÷ N/m³ = m. V²/(2g): (m²/s²) ÷ (m/s²) = m. z is a height in m. So each term is a length.
+> **Names:** pressure head, velocity head and datum head. Their sum is the total head.
+> **Meaning:** a head is the energy for each newton of fluid: N·m ÷ N = m.
+> **Others:** in pascal you get the other form of the equation, P + ½ρV² + ρgz. Joule would be the whole energy, and watt is a power.
+> **Remember:** energy per unit weight: m. Energy per unit volume: N/m². Energy per unit mass: J/kg.
 
 Q. What is the velocity head of water that flows at 4.43 m/s? (g = 9.81 m/s²)
 * 1 m
 - 2 m
 - 4.43 m
 - 0.5 m
-> $\frac{V^2}{2g}$ = 19.6 ÷ 19.62 = 1 m.
+> **Given:** V = 4.43 m/s, g = 9.81 m/s².
+> **Formula:** velocity head $= \frac{V^{2}}{2g}$
+> **Step 1:** V² = 4.43 × 4.43 = 19.62 m²/s².
+> **Step 2:** 2g = 2 × 9.81 = 19.62 m/s².
+> **Step 3:** head = 19.62 ÷ 19.62 = **1 m**.
+> **Mistake:** 2 m comes out if the 2 in the denominator is forgotten (V²/g).
+> **Remember:** water that falls freely from a height of 1 m reaches just 4.43 m/s. From 4 m it reaches twice this speed.
 = near(4.43 ** 2 / 19.62, 1)
 
 Q. Water flows through a horizontal pipe that gets narrower. In the narrow part
@@ -1066,77 +1593,117 @@ Q. Water flows through a horizontal pipe that gets narrower. In the narrow part
 - the velocity and the pressure are higher
 - the velocity is lower and the pressure higher
 - the velocity and the pressure are lower
-> The sum of pressure head and velocity head stays the same. Atomisers, carburettors and venturimeters use this.
+> **Step 1, continuity:** A₁V₁ = A₂V₂. The area is smaller in the narrow part, so the velocity is higher.
+> **Step 2, Bernoulli:** the pipe is horizontal, so z stays the same and $\frac{P}{\rho g} + \frac{V^{2}}{2g}$ is constant. If V grows, P must fall.
+> **Why this makes sense:** the water speeds up, so a force must push it forward. This is possible only if the pressure behind is higher than in front.
+> **Others:** both values cannot rise or fall together in a level pipe without losses. A lower velocity with a higher pressure is the state in a wider part.
+> **Use:** venturimeter, carburettor, atomiser, ejector.
 
 Q. The total energy line lies above the hydraulic grade line by
 * the velocity head
 - the pressure head
 - the datum head
 - the loss of head
-> Hydraulic grade line = pressure head + datum head. Total energy line = all three.
+> **Total energy line:** pressure head + velocity head + datum head.
+> **Hydraulic grade line:** pressure head + datum head. It is the height to which water would rise in piezometers along the pipe.
+> **Difference:** total energy line − hydraulic grade line = V²/2g, the velocity head.
+> **Others:** the pressure head is the distance from the pipe axis to the hydraulic grade line. The datum head is the height of the pipe axis above the datum. The loss of head is the fall of the total energy line along the flow.
+> **Remember:** in a pipe of constant diameter both lines are parallel. In a real flow the total energy line always falls, unless a pump adds energy.
 
 Q. Which instrument measures the discharge in a pipe?
 * Venturimeter
 - Pitot tube
 - Hydrometer
 - Barometer
-> A Pitot tube measures the velocity at one point. Orifice meters and nozzle meters also give the discharge.
+> **How it works:** a venturimeter has a narrow throat. The water flows faster there and its pressure falls. From the difference of pressure the discharge is calculated with Bernoulli's equation and continuity.
+> **Others:** a Pitot tube measures the velocity at one point only. A hydrometer measures the specific gravity of a liquid. A barometer measures the pressure of the atmosphere.
+> **More discharge meters:** orifice meter, nozzle meter and rotameter in pipes, notches and weirs in open channels.
+> **Remember:** discharge in a pipe: venturimeter. Velocity at a point: Pitot tube.
 
 Q. The parts of a venturimeter in the direction of flow are
 * converging cone, throat, diverging cone
 - diverging cone, throat, converging cone
 - throat, converging cone, diverging cone
 - converging cone, diverging cone, throat
-> The diverging part is longer, with an angle of 5° to 7°, so that the flow does not separate from the wall.
+> **Converging cone:** it is short, with an angle of about 20° to 22°. The area gets smaller and the velocity rises.
+> **Throat:** a short straight part with the smallest area. Here the velocity is the highest and the pressure the lowest. Its diameter is often about half of the pipe diameter.
+> **Diverging cone:** it is long, with an angle of 5° to 7°. The velocity falls and the pressure rises again.
+> **Why this order:** the flow must first be made fast and then be slowed down gently. In any other order the pressure would not be measured at a smooth narrow section.
+> **Remember:** the pressure is read at the inlet and at the throat.
 
 Q. Why is the diverging part of a venturimeter longer than the converging part?
 * To avoid separation of the flow
 - To raise the velocity at the throat
 - To raise the friction
 - To make the meter heavier
-> The pressure rises in this part. In a short cone the flow would leave the wall and form eddies.
+> **Why:** in the diverging part the velocity falls and the pressure rises along the flow. The slow fluid near the wall is pushed back by this rising pressure. If the cone opens quickly, the flow leaves the wall and forms eddies, this is called separation.
+> **Cure:** a long cone with a small angle (5° to 7°) makes the pressure rise slowly, and the flow stays on the wall. So little head is lost.
+> **Others:** the velocity at the throat depends only on the areas and the discharge. Friction and weight are disadvantages and nobody wants to raise them.
+> **Remember:** in the converging part the pressure falls along the flow. This helps the flow, so this part can be short.
 
 Q. What is the usual coefficient of discharge of a venturimeter?
 * 0.95 to 0.98
 - 0.60 to 0.65
 - 0.45 to 0.50
 - 1.10 to 1.20
-> An orifice meter has only about 0.60 to 0.65, because the jet contracts and much head is lost.
+> **Definition:** $C_{d} = \frac{\text{actual discharge}}{\text{theoretical discharge}}$. It covers the small losses by friction.
+> **Why so high:** the flow in a venturimeter is guided smoothly. There is no contraction of the jet and hardly any separation. So 95 to 98% of the theoretical discharge is reached.
+> **Others:** 0.60 to 0.65 belongs to an orifice meter or a sharp-edged orifice, where the jet contracts. A value above 1 is not possible here, as the real flow always has losses.
+> **Remember:** venturimeter about 0.98, orifice about 0.62, external mouthpiece about 0.82.
 
 Q. Compared with a venturimeter, an orifice meter
 * is cheaper but loses more head
 - is dearer and loses less head
 - has a higher coefficient of discharge
 - needs more length of pipe
-> It is only a plate with a hole. It is used where the loss of head does not matter much.
+> **Cheaper:** an orifice meter is only a thin plate with a round hole that is clamped between two flanges. It needs little space.
+> **More loss:** behind the plate the jet contracts and then spreads suddenly with strong eddies. Much of the pressure is not recovered. In a venturimeter the long cone brings most of the pressure back.
+> **Coefficient:** it is lower (about 0.60 to 0.65), not higher than that of the venturimeter (0.95 to 0.98).
+> **Use:** an orifice meter is chosen where the loss of head does not matter much, a venturimeter in large pipelines, where lost pressure costs pumping energy all the time.
 
 Q. The actual discharge of a venturimeter with areas $a_1$, $a_2$ and the head difference h is
 * $C_d \frac{a_1 a_2 \sqrt{2gh}}{\sqrt{a_1^2 - a_2^2}}$
 - $C_d \frac{a_1 a_2 \sqrt{2gh}}{\sqrt{a_1^2 + a_2^2}}$
 - $C_d \frac{\sqrt{2gh}}{a_1 a_2}$
 - $C_d (a_1 - a_2) \sqrt{2gh}$
-> When the head difference becomes 4 times, the discharge becomes only 2 times.
+> **Step 1, Bernoulli:** for a level meter $h = \frac{V_{2}^{2} - V_{1}^{2}}{2g}$
+> **Step 2, continuity:** $V_{1} = \frac{a_{2} V_{2}}{a_{1}}$. Put in, this gives $V_{2} = \frac{a_{1} \sqrt{2gh}}{\sqrt{a_{1}^{2} - a_{2}^{2}}}$
+> **Step 3, discharge:** $Q = C_{d} a_{2} V_{2} = C_{d} \frac{a_{1} a_{2} \sqrt{2gh}}{\sqrt{a_{1}^{2} - a_{2}^{2}}}$
+> **Others:** the sign under the root is minus, because the two velocity heads are subtracted. The form with a₁a₂ in the denominator does not have the unit m³/s.
+> **Remember:** Q is proportional to √h. The formula also holds for a sloping venturimeter, if h is the difference of the piezometric heads.
 
 Q. The head difference of a venturimeter becomes 4 times as large. The discharge becomes
 * 2 times
 - 4 times
 - 16 times
 - half
-> The discharge is proportional to the square root of h.
+> **Formula:** $Q = C_{d} \frac{a_{1} a_{2} \sqrt{2gh}}{\sqrt{a_{1}^{2} - a_{2}^{2}}}$. For the same meter everything except h is constant, so $Q \propto \sqrt{h}$
+> **Step 1:** $\frac{Q_{2}}{Q_{1}} = \sqrt{\frac{4h}{h}} = \sqrt{4}$ = **2 times**.
+> **Mistake:** 4 times comes out if Q is taken as proportional to h, and 16 times if the square is used in the place of the root.
+> **Remember:** the other way round, twice the discharge gives 4 times the head difference. So small discharges give a very small reading and are measured less exactly.
 
 Q. A Pitot tube measures
 * the velocity at a point
 - the discharge of a pipe
 - the density of a fluid
 - the mean pressure of a pipe
-> It compares the stagnation pressure with the static pressure. Aircraft have one to measure their speed.
+> **How it works:** the tube has an opening that looks against the flow. The fluid comes to rest there, and its velocity head changes into pressure. The liquid rises above the static head by h.
+> **Formula:** $V = C \sqrt{2gh}$, where h is the stagnation head minus the static head and C is about 0.98 to 1.
+> **Others:** the discharge is measured with a venturimeter, the density with a hydrometer, and the static pressure of a pipe with a piezometer or a pressure gauge.
+> **Use:** aircraft measure their speed through the air with it. In pipes it is moved across the section to find how the velocity changes.
 
 Q. A Pitot tube in water shows a difference of 0.2 m between the stagnation head and the static head. What is the velocity? (g = 9.81 m/s², coefficient 1)
 * 1.98 m/s
 - 3.92 m/s
 - 0.99 m/s
 - 2.80 m/s
-> $V = \sqrt{2gh} = \sqrt{3.924}$ = 1.98 m/s.
+> **Given:** h = 0.2 m, g = 9.81 m/s², coefficient 1.
+> **Formula:** $V = \sqrt{2gh}$
+> **Step 1:** 2gh = 2 × 9.81 × 0.2 = 3.924 m²/s².
+> **Step 2:** V = √3.924 = **1.98 m/s**.
+> **Mistake:** 3.92 comes out if the square root is forgotten.
+> **Check:** V²/2g = 3.924 ÷ 19.62 = 0.2 m.
+> **Remember:** the height of 0.2 m is the velocity head. The static head itself has no influence on V.
 = near(sqrt(2 * 9.81 * .2), 1.98)
 
 Q. The stagnation pressure is equal to
@@ -1144,14 +1711,22 @@ Q. The stagnation pressure is equal to
 - static pressure − $\frac{1}{2} \rho V^2$
 - $\frac{1}{2} \rho V^2$ only
 - static pressure + ρV
-> $\frac{1}{2}\rho V^2$ is called the dynamic pressure. The stagnation pressure acts where the flow comes to rest.
+> **Why:** use Bernoulli's equation between a point in the free stream (P, V) and the stagnation point (P₀, velocity 0) at the same height: $P + \frac{1}{2} \rho V^{2} = P_{0} + 0$
+> **Result:** $P_{0} = P + \frac{1}{2} \rho V^{2}$, stagnation pressure = static pressure + dynamic pressure.
+> **Others:** with a minus sign the pressure would fall where the fluid is stopped, which is wrong. ½ρV² alone is only the dynamic pressure. ρV does not have the unit of a pressure.
+> **Remember:** static pressure is what a gauge that moves with the fluid would show. A Pitot tube uses the difference P₀ − P to find the velocity.
 
 Q. What is the dynamic pressure of water at 2 m/s?
 * 2 kPa
 - 4 kPa
 - 1 kPa
 - 20 kPa
-> 0.5 × 1,000 × 2² = 2,000 Pa.
+> **Given:** ρ = 1,000 kg/m³, V = 2 m/s.
+> **Formula:** dynamic pressure $= \frac{1}{2} \rho V^{2}$
+> **Step 1:** V² = 2² = 4 m²/s².
+> **Step 2:** 0.5 × 1,000 × 4 = 2,000 N/m² = **2 kPa**.
+> **Mistake:** 4 kPa comes out if the factor ½ is forgotten, and 1 kPa if the velocity is not squared.
+> **Remember:** as a head this is V²/2g = 4 ÷ 19.62 = 0.2 m of water. At twice the velocity the dynamic pressure is 4 times as large.
 = near(.5 * 1000 * 4 / 1000, 2)
 
 Q. The theoretical velocity of a jet from an orifice under the head h is
@@ -1159,14 +1734,22 @@ Q. The theoretical velocity of a jet from an orifice under the head h is
 - $2gh$
 - $\sqrt{gh}$
 - $\frac{h}{2g}$
-> This is Torricelli's theorem. It is the speed of a body that has fallen freely from the height h.
+> **How it is found:** use Bernoulli's equation from the water surface (atmospheric pressure, velocity nearly 0, height h) to the jet (atmospheric pressure, velocity V, height 0): $h = \frac{V^{2}}{2g}$, so $V = \sqrt{2gh}$
+> **Name:** this is Torricelli's theorem. The speed is the same as that of a body that has fallen freely from the height h.
+> **Others:** 2gh is V², the root is missing. h/2g and √(gh) do not come from this equation; √(gh) is the speed of a small wave in shallow water.
+> **Remember:** the velocity does not depend on the density of the liquid. The real velocity is a little smaller: $C_{v}$ is about 0.97.
 
 Q. Water leaves an orifice under a head of 5 m. What is the theoretical velocity? (g = 10 m/s²)
 * 10 m/s
 - 7.07 m/s
 - 50 m/s
 - 100 m/s
-> $\sqrt{2 \times 10 \times 5}$ = 10 m/s.
+> **Given:** h = 5 m, g = 10 m/s².
+> **Formula:** $V = \sqrt{2gh}$
+> **Step 1:** 2gh = 2 × 10 × 5 = 100 m²/s².
+> **Step 2:** V = √100 = **10 m/s**.
+> **Mistake:** 100 comes out if the root is forgotten, and 7.07 if the factor 2 is forgotten (√50).
+> **Remember:** the velocity grows only with the root of the head. For 20 m/s a head of 20 m is needed, that is 4 times as much.
 = near(sqrt(100), 10)
 
 Q. The section of a jet where its area is the smallest is called
@@ -1174,21 +1757,31 @@ Q. The section of a jet where its area is the smallest is called
 - throat
 - stagnation point
 - nappe
-> For a sharp-edged orifice it lies at about half a diameter behind the hole.
+> **Why it forms:** the water comes to the sharp edge from all sides. It cannot turn suddenly, so the jet goes on getting narrower behind the hole. The section with the smallest area is the vena contracta (Latin: contracted vein).
+> **Position:** for a sharp-edged orifice about half a diameter of the hole behind the plate. There the streamlines are parallel and the pressure in the jet is atmospheric.
+> **Others:** the throat is the narrowest part of a venturimeter or a nozzle, it is made of metal. At a stagnation point the velocity is zero. A nappe is the sheet of water that flows over a notch or a weir.
+> **Remember:** area of the jet there = $C_{c}$ × area of the orifice, with $C_{c}$ about 0.62 to 0.64. The velocity is the largest at this section.
 
 Q. The coefficient of contraction of an orifice is
 * area of the jet at the vena contracta ÷ area of the orifice
 - area of the orifice ÷ area of the jet
 - actual velocity ÷ theoretical velocity
 - actual discharge ÷ theoretical discharge
-> For a sharp-edged orifice it is about 0.62 to 0.64.
+> **Definition:** $C_{c} = \frac{a_{c}}{a}$, where $a_{c}$ is the area of the jet at the vena contracta and a the area of the orifice.
+> **Value:** for a sharp-edged orifice about 0.62 to 0.64. It is always below 1, because the jet is narrower than the hole.
+> **Others:** actual ÷ theoretical velocity is the coefficient of velocity $C_{v}$ (about 0.97). Actual ÷ theoretical discharge is the coefficient of discharge $C_{d}$ (about 0.62). The fraction turned round would be larger than 1.
+> **Remember:** C for contraction compares areas, for velocity speeds, for discharge flow rates.
 
 Q. The coefficients of an orifice are related by
 * $C_d = C_c \times C_v$
 - $C_d = C_c + C_v$
 - $C_v = C_c \times C_d$
 - $C_c = C_d \times C_v$
-> With $C_c$ = 0.64 and $C_v$ = 0.97, $C_d$ is about 0.62.
+> **Proof:** actual discharge = actual area × actual velocity = $(C_{c} a) \times (C_{v} \sqrt{2gh})$
+> **Divide by the theoretical discharge** $a \sqrt{2gh}$: this gives $C_{d} = C_{c} \times C_{v}$
+> **Numbers:** $C_{c}$ = 0.64 and $C_{v}$ = 0.97 give $C_{d}$ = 0.64 × 0.97 = 0.62.
+> **Others:** a sum would give 1.61, more than the theoretical discharge, which is impossible. In the other products the coefficients have changed places.
+> **Remember:** $C_{d}$ is always the smallest of the three, because it is the product of two numbers below 1. $C_{v}$ is the largest for a sharp-edged orifice.
 = near(.64 * .97, .62)
 
 Q. An orifice has $C_d$ = 0.6 and $C_v$ = 0.96. What is its $C_c$?
@@ -1196,7 +1789,12 @@ Q. An orifice has $C_d$ = 0.6 and $C_v$ = 0.96. What is its $C_c$?
 - 0.576
 - 0.36
 - 1.6
-> 0.6 ÷ 0.96 = 0.625.
+> **Given:** $C_{d}$ = 0.6, $C_{v}$ = 0.96.
+> **Formula:** $C_{d} = C_{c} \times C_{v}$, so $C_{c} = \frac{C_{d}}{C_{v}}$
+> **Step 1:** 0.6 ÷ 0.96 = **0.625**.
+> **Mistake:** 0.576 comes out if the two values are multiplied, and 1.6 if the fraction is turned round.
+> **Check:** 0.625 × 0.96 = 0.6. The value also lies in the usual range of 0.62 to 0.64, and it is larger than $C_{d}$, as it must be.
+> **Remember:** no coefficient of an orifice can be larger than 1.
 = near(.6 / .96, .625)
 
 Q. A short tube fitted to an orifice to raise the discharge is called
@@ -1204,14 +1802,24 @@ Q. A short tube fitted to an orifice to raise the discharge is called
 - a notch
 - a weir
 - a siphon
-> Its length is 2 to 3 times its diameter. An external cylindrical mouthpiece has a $C_d$ of about 0.82 against 0.62 of the orifice.
+> **Definition:** a mouthpiece is a short tube, 2 to 3 times as long as its diameter, that is fitted to an orifice.
+> **Why more discharge:** the jet contracts inside the tube and then fills it again. At the contracted section the pressure falls below the atmosphere, and this sucks more water through the opening.
+> **Values:** an external cylindrical mouthpiece has $C_{d}$ of about 0.82, a sharp-edged orifice only about 0.62.
+> **Others:** a notch is an opening in the side of a tank or channel with a free surface. A weir is a wall across a river over which the water flows. A siphon is a bent pipe that carries water over a higher point.
+> **Remember:** mouthpieces can be external or internal (Borda's mouthpiece), cylindrical, converging or diverging.
 
 Q. A jet from the side of a tank falls 1 m while it goes 2 m forward. The head at the orifice is 1 m. What is $C_v$?
 * 1.0
 - 0.5
 - 0.71
 - 0.9
-> $C_v = \frac{x}{\sqrt{4yH}} = \frac{2}{\sqrt{4}}$ = 1. Real orifices reach about 0.97.
+> **Given:** x = 2 m (horizontal way), y = 1 m (fall), H = 1 m (head).
+> **Time of fall:** $y = \frac{1}{2} g t^{2}$ and x = V t, so the real velocity is $V = x \sqrt{\frac{g}{2y}}$
+> **Formula:** $C_{v} = \frac{V}{\sqrt{2gH}} = \frac{x}{\sqrt{4yH}}$
+> **Step 1:** 4yH = 4 × 1 × 1 = 4, and √4 = 2.
+> **Step 2:** $C_{v}$ = 2 ÷ 2 = **1.0**.
+> **Mistake:** 0.5 comes out if the root is forgotten (2 ÷ 4).
+> **Remember:** 1.0 is the ideal case without friction. Real sharp-edged orifices reach about 0.97.
 = near(2 / sqrt(4 * 1 * 1), 1)
 
 Q. Water in an open tank is h deep. At which depth must a hole be made so that the jet goes farthest on the floor?
@@ -1219,42 +1827,65 @@ Q. Water in an open tank is h deep. At which depth must a hole be made so that t
 - $\frac{h}{4}$
 - $\frac{3h}{4}$
 - h
-> The distance is $2\sqrt{y(h - y)}$. It is the largest for y = h/2, and then it is equal to h.
+> **Given:** total depth h, hole at the depth y below the surface. The tank stands on the floor, so the jet falls h − y.
+> **Step 1:** velocity $V = \sqrt{2gy}$, time of fall $t = \sqrt{\frac{2(h - y)}{g}}$
+> **Step 2:** distance x = V t = $2\sqrt{y(h - y)}$
+> **Step 3:** the product y(h − y) has two factors with the constant sum h. It is the largest if both are equal: y = h/2. Then x = h.
+> **Others:** holes at h/4 and 3h/4 give the same distance, 0.87 h. At the depth h the jet is fastest, but the hole is at the floor and the jet has no height to fall.
+> **Remember:** holes at equal distances above and below the middle throw the water equally far.
 
 Q. The flow rate of a river with an open channel is often measured by
 * a current meter
 - a Bourdon gauge
 - a hydrometer
 - a micrometer
-> Its small wheel turns faster in a faster flow. It is held at several points across the river.
+> **How it works:** a current meter has a small wheel with cups or a propeller. The flowing water turns it, and a faster flow gives more turns per minute. A calibration table gives the velocity.
+> **Discharge:** the section of the river is divided into strips. In each strip the velocity is measured, and Q is the sum of area × mean velocity of all strips.
+> **Others:** a Bourdon gauge measures high pressures. A hydrometer measures the specific gravity of a liquid. A micrometer measures small lengths.
+> **Remember:** in a strip the mean velocity is found at 0.6 of the depth below the surface, or as the mean of the values at 0.2 and 0.8 of the depth.
 
 Q. Which instrument shows the discharge by the height of a float in a tapering tube?
 * Rotameter
 - Venturimeter
 - Anemometer
 - Manometer
-> The tube stands upright and gets wider to the top. The float rises until the gap is large enough for the flow.
+> **How it works:** the tapering glass tube stands upright and is wider at the top. The flow comes from below and lifts the float. As it rises, the ring gap around it gets larger. It stops where the upward force of the flow balances its weight, and the scale shows the discharge.
+> **Others:** a venturimeter gives the discharge from a pressure difference and has no float. An anemometer measures the speed of wind. A manometer measures pressure.
+> **Remember:** in a rotameter the area changes and the pressure drop stays nearly constant (variable area meter). In a venturimeter the area is fixed and the pressure drop changes.
+> **Note:** the tube must always be vertical.
 
 Q. Which instrument measures the speed of wind or of gas?
 * Anemometer
 - Hydrometer
 - Barometer
 - Rotameter for water
-> Weather stations use the kind with turning cups. A hot-wire anemometer measures very fast changes.
+> **How it works:** in the cup type the wind turns small cups on a vertical axis. The number of turns shows the speed. Weather stations use this kind.
+> **Hot wire type:** a thin heated wire is cooled by the gas. The cooling shows the speed, even if it changes very fast, as in turbulent flow.
+> **Others:** a hydrometer measures the specific gravity of a liquid. A barometer measures the pressure of the atmosphere. A rotameter for water shows a discharge, not the speed of wind.
+> **Remember:** wind or gas speed: anemometer. Speed of water in a river: current meter. Speed at a point in a pipe: Pitot tube.
 
 Q. The momentum equation of a steady flow says that the force on the fluid is equal to
 * the change of momentum per second
 - the change of energy per second
 - the mass per second
 - the change of pressure
-> F = ρQ(V₂ − V₁). It is used for bends, jets and propellers.
+> **Law:** it comes from Newton's second law: force = change of momentum per second.
+> **Formula:** in steady flow the mass ρQ passes in each second, so $F = \rho Q (V_{2} - V_{1})$ in the direction that is considered.
+> **Others:** the change of energy per second is a power in watt. The mass per second is ρQ in kg/s. A change of pressure is not a force, it must first be multiplied by an area.
+> **Remember:** velocity is a vector. So a force is needed even if only the direction of the flow changes, as in a pipe bend. The force of the fluid on the wall has the same size and the opposite direction.
+> **Use:** bends, jets on plates, turbines and propellers.
 
 Q. A water jet of 0.01 m³/s with 20 m/s hits a fixed flat plate at a right angle. What is the force?
 * 200 N
 - 400 N
 - 100 N
 - 2,000 N
-> F = ρQV = 1,000 × 0.01 × 20 = 200 N.
+> **Given:** Q = 0.01 m³/s, V = 20 m/s, ρ = 1,000 kg/m³, fixed flat plate at a right angle.
+> **Formula:** the water loses its whole velocity in the direction of the jet, so F = ρ Q V.
+> **Step 1:** mass per second = 1,000 × 0.01 = 10 kg/s.
+> **Step 2:** F = 10 × 20 = **200 N**.
+> **Mistake:** 400 N would be the force on a cup that turns the jet back by 180°. 100 N comes out if a factor ½ is added, which belongs to kinetic energy and not to momentum.
+> **Remember:** if the area a is given, use Q = aV, so F = ρaV².
 = near(1000 * .01 * 20, 200)
 
 Q. A jet with the area a and the velocity V hits a fixed vertical plate. The force is
@@ -1262,42 +1893,67 @@ Q. A jet with the area a and the velocity V hits a fixed vertical plate. The for
 - $\rho a V$
 - $2 \rho a V^2$
 - $\frac{1}{2} \rho a V^2$
-> The mass per second is ρaV, and it loses the velocity V in the direction of the jet.
+> **Step 1:** mass that hits the plate in each second = ρ × a × V.
+> **Step 2:** the water spreads sideways along the plate. So its velocity in the direction of the jet falls from V to 0.
+> **Step 3:** force = mass per second × change of velocity = ρaV × (V − 0) = ρaV².
+> **Others:** ρaV is only the mass flow in kg/s. 2ρaV² is the force on a half-round cup that turns the jet back. ½ρaV² has the factor of the kinetic energy.
+> **Remember:** the force grows with the square of the velocity. At twice the speed of the jet it is 4 times as large.
 
 Q. A plate moves away from a jet at the speed u. The force of the jet (speed V, area a) on it is
 * $\rho a (V - u)^2$
 - $\rho a (V + u)^2$
 - $\rho a (V^2 - u^2)$
 - $\rho a V u$
-> Only the water that catches up with the plate hits it, and it hits with the speed V − u.
+> **Step 1:** the plate runs away from the jet, so the water reaches it only with the relative velocity V − u.
+> **Step 2:** mass that hits the plate per second = ρ a (V − u).
+> **Step 3:** change of velocity = V − u. So the force is F = ρ a (V − u) × (V − u) = ρ a (V − u)².
+> **Others:** (V + u)² holds if the plate moves towards the jet. The forms V² − u² and V × u do not follow from the momentum equation.
+> **Check:** for u = 0 you get ρaV², the force on a fixed plate. For u = V the force is zero, because the water never reaches the plate.
+> **Remember:** for a row of plates on a wheel all the water hits, so F = ρaV(V − u).
 
 Q. A jet hits a fixed half-round cup in its middle and is turned back by 180°. Compared with a flat plate, the force is
 * twice as large
 - equally large
 - half as large
 - four times as large
-> The water goes back with the speed V, so the change of velocity is 2V. This is why the buckets of a Pelton wheel are curved.
+> **Flat plate:** the velocity in the direction of the jet changes from V to 0. F = ρaV × V = ρaV².
+> **Cup:** the water comes in with +V and goes out with −V. The change is V − (−V) = 2V, so F = ρaV × 2V = 2ρaV².
+> **Ratio:** 2ρaV² ÷ ρaV² = 2, **twice as large**.
+> **Others:** an equal force would need a change of V only, as on the flat plate. Four times comes out on a plate if the speed of the jet is doubled.
+> **Use:** this is why the buckets of a Pelton wheel are curved. In practice they turn the jet by about 165°, so that the water does not hit the next bucket.
 
 Q. Why are heavy blocks of concrete placed at the bends of large water pipes?
 * To hold the force of the turning water
 - To cool the water
 - To raise the speed of the water
 - To stop evaporation
-> The direction of the momentum changes in the bend, and the pressure also pushes outward.
+> **Why there is a force:** in a bend the direction of the velocity changes, so the momentum of the water changes. By the momentum equation the pipe must push the water, and the water pushes the pipe outwards.
+> **Pressure too:** the pressure at both ends of the bend also has a part that pushes outwards. In large pipes under high pressure this part is usually the larger one.
+> **What the block does:** without it the joints would open and the pipe would move. The heavy concrete block (anchor block or thrust block) takes the force and passes it to the ground.
+> **Others:** concrete does not cool the water. The speed depends on the discharge and the area. In a closed pipe there is no evaporation.
 
 Q. In a siphon the pressure is the lowest
 * at the highest point
 - at the inlet
 - at the outlet
 - at the water surface
-> If the pressure there falls to the vapour pressure, the flow breaks. In practice the top should not be more than about 7 to 8 m above the water.
+> **Why:** write Bernoulli's equation from the water surface to the top of the siphon: $\frac{P}{\rho g} = \frac{P_{atm}}{\rho g} - z - \frac{V^{2}}{2g} - h_{L}$. The height z is the largest at the top, so the pressure is the lowest there, below the atmospheric pressure.
+> **Limit:** if the pressure falls to the vapour pressure, vapour and air collect at the top and the flow breaks. In theory the limit is about 10.3 m of water, in practice about 7 to 8 m.
+> **Others:** at the water surface and at an open outlet the pressure is atmospheric. At the inlet it is higher than at the top.
+> **Remember:** a siphon starts only when it is full of water, and the outlet must lie lower than the surface in the upper tank.
 
 Q. Water flows at 3 m/s and 150 kPa in a level pipe. Farther on the velocity is 5 m/s. What is the pressure there without losses?
 * 142 kPa
 - 158 kPa
 - 150 kPa
 - 134 kPa
-> 150 − 0.5 × (25 − 9) = 150 − 8 = 142 kPa.
+> **Given:** V₁ = 3 m/s, P₁ = 150 kPa, V₂ = 5 m/s, level pipe, no losses.
+> **Formula:** $P_{1} + \frac{1}{2} \rho V_{1}^{2} = P_{2} + \frac{1}{2} \rho V_{2}^{2}$
+> **Step 1:** V₂² − V₁² = 25 − 9 = 16 m²/s².
+> **Step 2:** ½ × 1,000 × 16 = 8,000 N/m² = 8 kPa.
+> **Step 3:** P₂ = 150 − 8 = **142 kPa**.
+> **Mistake:** 158 kPa comes out if the 8 kPa are added, and 134 kPa if the factor ½ is forgotten.
+> **Check:** the velocity is higher, so the pressure must be lower than 150 kPa.
 = near(150 - .5 * (25 - 9), 142)
 
 Q. The kinetic energy correction factor α for laminar flow in a round pipe is
@@ -1305,11 +1961,19 @@ Q. The kinetic energy correction factor α for laminar flow in a round pipe is
 - 1
 - 1.33
 - 1.5
-> For turbulent flow it is about 1.03 to 1.06. The momentum correction factor for laminar flow is 1.33.
+> **Meaning:** α = real kinetic energy per second ÷ kinetic energy calculated with the mean velocity. It is needed because the velocity is not the same over the section.
+> **Laminar flow:** the velocity has the form of a parabola and is very uneven, so α = **2**. The velocity head then becomes αV²/2g = V²/g.
+> **Others:** α = 1 would need the same velocity at all points. 1.33 (= 4/3) is the momentum correction factor β for laminar flow in a round pipe.
+> **Turbulent flow:** the velocity is much more even, α is about 1.03 to 1.06, so it is often taken as 1.
+> **Remember:** laminar pipe flow: α = 2, β = 4/3, largest velocity = 2 × mean velocity.
 
 Q. Two boats that move side by side come closer together. Why?
 * The fast water between them has a lower pressure
 - The water between them has a higher pressure
 - Gravity pulls them together
 - The water between them stands still
-> The water speeds up in the narrow gap, and the pressure falls, as Bernoulli's equation says.
+> **Step 1:** between the boats the water has only a narrow way. By the continuity equation it must flow faster there, relative to the boats.
+> **Step 2:** by Bernoulli's equation the pressure falls where the velocity rises. On the outer sides the water is slower and its pressure is higher.
+> **Result:** the higher pressure from outside pushes the boats together.
+> **Others:** a higher pressure between them would push them apart. The attraction by gravity between two boats is far too small. If the water between them stood still, there would be no fall of pressure.
+> **More examples:** a fast train pulls light things at the platform towards it, and a storm can lift a light roof from a house.

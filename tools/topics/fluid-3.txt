@@ -5,35 +5,55 @@ Q. In turbulent pipe flow, the largest velocity is about
 - 2 times the mean velocity
 - 1.5 times the mean velocity
 - 3 times the mean velocity
-> The eddies mix the fluid, so the profile is flat in the middle. In laminar flow the factor is 2.
+> **Why:** the eddies mix the fast fluid of the middle with the slow fluid near the wall. So the profile is nearly flat in the middle, and the largest velocity is only a little above the mean.
+> **Calculation:** with the power law $\frac{u}{u_{max}} = \left(\frac{y}{R}\right)^{1/7}$ the mean is $\frac{49}{60}$ of the largest velocity = 0.817. So the ratio is 1 ÷ 0.817 = 1.22, about **1.2 times**.
+> **Others:** 2 times is laminar flow in a round pipe, 1.5 times is laminar flow between fixed parallel plates.
+> **Remember:** the higher the Reynolds number, the flatter the profile, and the nearer this factor comes to 1. So in turbulent flow the kinetic energy correction factor is also near 1 (about 1.03 to 1.06), while in laminar flow it is 2.
 
 Q. The region of slow, swirling fluid behind a body in a stream is called
 * the wake
 - the boundary layer
 - the nappe
 - the stagnation point
-> A wide wake means a low pressure behind the body and a large pressure drag. Lorries have a wide wake.
+> **Why:** when the boundary layer separates from a body, the stream cannot close behind it. A region of slow, swirling fluid is left there. This is the wake.
+> **Effect:** the pressure in the wake is low, while it is high at the front. This difference pushes the body backwards: it is the pressure drag. A wide wake means a large drag.
+> **Others:** the boundary layer is the thin slow layer on the surface of the body. The nappe is the sheet of water that falls over a weir. The stagnation point is the point at the front where the velocity is zero.
+> **Example:** a lorry with its flat back has a wide wake. A streamlined body has a very small one.
+> **Remember:** behind a cylinder the eddies leave in turn from the two sides (Karman vortex street), which can make chimneys and wires swing.
 
 Q. Who showed the difference between laminar and turbulent flow with a thread of dye in a glass tube?
 * Osborne Reynolds
 - Henri Pitot
 - Ludwig Prandtl
 - Daniel Bernoulli
-> He did this in 1883. In laminar flow the thread stays straight, and in turbulent flow it breaks up.
+> **The experiment:** Osborne Reynolds (1883) let water flow through a glass tube and led a fine thread of dye into it.
+> **What he saw:** at a low velocity the thread stays straight (laminar flow). At a higher velocity it begins to waver (transition). At a still higher velocity it breaks up and colours the whole tube (turbulent flow).
+> **Result:** the kind of flow depends on the group $\frac{\rho V d}{\mu}$, which is now called the Reynolds number.
+> **Others:** Henri Pitot is known for the Pitot tube, which measures the velocity. Ludwig Prandtl gave the theory of the boundary layer in 1904. Daniel Bernoulli is known for the energy equation of an ideal fluid.
+> **Remember:** in laminar flow the loss of head grows with V, in turbulent flow with about $V^{1.75}$ to $V^2$.
 
 Q. The velocity defect law and the friction velocity $\sqrt{\frac{\tau_0}{\rho}}$ belong to
 * turbulent flow
 - laminar flow
 - flow without friction
 - fluid at rest
-> The friction velocity has the unit m/s, although it is not a real speed in the flow.
+> **Friction velocity:** $u_* = \sqrt{\frac{\tau_0}{\rho}}$. It has the unit m/s, but it is not a real speed in the flow. It is a measure of the shear stress at the wall.
+> **Velocity defect law:** $\frac{u_{max} - u}{u_*} = 5.75 \log_{10} \frac{R}{y}$, where y is the distance from the wall. It holds for turbulent flow in smooth and in rough pipes.
+> **Why turbulent:** it comes from Prandtl's mixing length theory, in which the eddies carry momentum across the flow. This leads to a logarithmic profile.
+> **Others:** in laminar flow the profile is a parabola and comes from $\tau = \mu \frac{du}{dy}$ alone. Without friction, or at rest, there is no shear stress at all.
+> **Remember:** the friction velocity is also called shear velocity. With Darcy's factor it is $u_* = V \sqrt{\frac{f}{8}}$.
 
 Q. The wall shear stress of a flow is 10 N/m² and the density is 1,000 kg/m³. What is the friction velocity?
 * 0.1 m/s
 - 0.01 m/s
 - 1 m/s
 - 10 m/s
-> $\sqrt{\frac{10}{1000}} = 0.1$ m/s.
+> **Given:** wall shear stress τ₀ = 10 N/m², density ρ = 1,000 kg/m³.
+> **Formula:** $u_* = \sqrt{\frac{\tau_0}{\rho}}$
+> **Step 1:** τ₀ ÷ ρ = 10 ÷ 1,000 = 0.01 m²/s².
+> **Step 2:** $u_* = \sqrt{0.01}$ = **0.1 m/s**.
+> **Check of the unit:** N/m² ÷ kg/m³ = m²/s², and its root is m/s.
+> **Mistake:** 0.01 comes out if you forget to take the square root.
 = near(sqrt(10 / 1000), .1)
 
 ## Hydraulic turbines
@@ -43,105 +63,161 @@ Q. A hydraulic turbine changes
 - mechanical energy into the energy of water
 - heat into mechanical energy
 - electrical energy into mechanical energy
-> The generator on its shaft then makes electricity. A pump works the other way round.
+> **Rule:** the water gives its energy of head and motion to the runner, and the runner turns the shaft. So energy of water becomes mechanical energy.
+> **The way of the energy:** reservoir (potential energy), penstock, turbine (mechanical energy), generator (electrical energy).
+> **Others:** a pump works the other way round and changes mechanical energy into energy of the liquid. Heat is changed into mechanical energy by a heat engine or a steam turbine. Electrical energy is changed into mechanical energy by an electric motor.
+> **Remember:** the available power of the water is P = ρgQH. The turbine delivers this value times its overall efficiency.
 
 Q. Which of these is an impulse turbine?
 * Pelton wheel
 - Francis turbine
 - Kaplan turbine
 - Propeller turbine
-> All the head is changed into velocity in the nozzle. The wheel turns in air at atmospheric pressure.
+> **Rule:** in an impulse turbine the whole head is changed into kinetic energy in the nozzle before the water meets the wheel. A free jet strikes the buckets, and the pressure stays atmospheric from inlet to outlet.
+> **Pelton wheel:** the jet strikes the buckets tangentially. The casing only keeps the water from splashing; it does not have to hold pressure.
+> **Others:** Francis, Kaplan and propeller turbines are reaction turbines. Their runner is full of water under pressure, and the pressure falls while the water flows through it.
+> **Remember:** impulse: free jet, no draft tube needed, high head. Reaction: closed and full of water, draft tube, medium and low head. The Turgo turbine is also an impulse turbine.
 
 Q. In a reaction turbine, the water at the inlet of the runner has
 * pressure energy and kinetic energy
 - only kinetic energy
 - only pressure energy
 - no energy
-> Its pressure falls while it flows through the runner. So the runner must always be full of water.
+> **Rule:** in a reaction turbine only a part of the head is changed into velocity before the runner. So at the inlet of the runner the water has both pressure energy and kinetic energy.
+> **In the runner:** the pressure falls along the vanes and the water speeds up relative to them. The reaction of this acceleration helps to turn the runner.
+> **What follows:** the runner must always be full of water and enclosed in a tight casing, and a draft tube is used at the outlet.
+> **Others:** only kinetic energy at the inlet is the mark of an impulse turbine such as the Pelton wheel. Without energy at the inlet no work could be done.
+> **Remember:** examples are Francis, Kaplan and propeller turbines.
 
 Q. Which turbine is the best for a very high head and a small discharge?
 * Pelton wheel
 - Kaplan turbine
 - Francis turbine
 - Propeller turbine
-> It is used above about 250 to 300 m. Francis is for medium and Kaplan for low heads.
+> **Why:** with a very high head the jet gets a very high velocity, V = √(2gH), and a small discharge is enough for a large power. The Pelton wheel uses just such a thin, fast jet.
+> **Range:** it is used above about 250 to 300 m. At 500 m the jet has about 99 m/s in theory.
+> **Others:** the Francis turbine is for medium heads (about 60 to 300 m) and a medium discharge. Kaplan and propeller turbines are for low heads and a large discharge.
+> **Specific speed:** the Pelton wheel has the lowest one, about 10 to 30 with one jet.
+> **Remember:** the higher the head, the lower the specific speed: Pelton, then Francis, then Kaplan.
 
 Q. Which turbine is the best for a low head and a large discharge?
 * Kaplan turbine
 - Pelton wheel
 - Francis turbine
 - Turgo turbine
-> It is used for heads up to about 60 m, as in river power stations.
+> **Why:** at a low head each kilogram of water brings little energy, so much water must flow for a large power. An axial flow runner with few blades has a wide passage for it.
+> **Range:** the Kaplan turbine is used for heads up to about 60 m, as in power stations on rivers.
+> **Advantage:** its blades can be turned, so its efficiency stays good when the load or the river level changes.
+> **Others:** the Pelton wheel is for a high head and a small discharge, the Francis turbine for a medium head and discharge. The Turgo turbine is an impulse turbine for medium and high heads.
+> **Remember:** low head: Kaplan, medium head: Francis, high head: Pelton.
 
 Q. The water flows through a Kaplan turbine in
 * axial direction
 - radial direction
 - tangential direction
 - radial direction at the inlet and axial direction at the outlet
-> Pelton is a tangential flow turbine and a modern Francis turbine has mixed flow.
+> **Rule:** in a Kaplan turbine the water flows through the runner parallel to the shaft. So it is an axial flow reaction turbine.
+> **Way of the water:** spiral casing, guide vanes (here it still flows radially inwards), then a turn of 90°, then axially through the runner, then the draft tube.
+> **Others:** tangential flow belongs to the Pelton wheel. Radial at the inlet and axial at the outlet is mixed flow, as in a modern Francis turbine. A purely radial flow was used in old Francis turbines.
+> **Remember:** Kaplan and propeller: axial, modern Francis: mixed, Pelton: tangential.
 
 Q. In a modern Francis turbine, the water
 * enters radially and leaves axially
 - enters axially and leaves radially
 - enters and leaves tangentially
 - enters and leaves axially
-> Therefore it is called a mixed flow turbine.
+> **Rule:** in a modern Francis turbine the water comes from the guide vanes radially inwards into the runner. In the runner it turns and leaves parallel to the shaft into the draft tube. This is mixed flow.
+> **Others:** entering and leaving axially is the way in a Kaplan or propeller turbine. A tangential jet belongs to the Pelton wheel.
+> **Old and new:** the old Francis turbine was an inward radial flow turbine. The mixed flow runner can take a larger discharge for the same diameter.
+> **Best condition:** at the outlet the whirl velocity should be zero, so that the water leaves without rotation and with little kinetic energy.
+> **Remember:** Francis: medium head, medium discharge, mixed flow, reaction turbine.
 
 Q. What is the difference between a Kaplan and a propeller turbine?
 * The blades of the Kaplan runner can be turned
 - The Kaplan turbine has buckets
 - The propeller turbine is an impulse turbine
 - The Kaplan turbine has no guide vanes
-> The blades are set to fit the load. So the Kaplan turbine has a good efficiency at part load too.
+> **Rule:** both are axial flow reaction turbines for low heads. In the propeller turbine the blades are fixed to the hub. In the Kaplan turbine they can be turned while the machine is running.
+> **Why it helps:** when the load changes, the guide vanes and the runner blades are set together. The water then meets the blades nearly without shock, and the efficiency stays high at part load. The propeller turbine is good only near its full load.
+> **Others:** buckets belong to the Pelton wheel, which is an impulse turbine. Both the Kaplan and the propeller turbine have guide vanes.
+> **Remember:** Kaplan = propeller turbine with adjustable blades. It is the most suitable one for a low head with a changing load.
 
 Q. The number of blades of a Kaplan runner is usually
 * 3 to 8
 - 16 to 24
 - 30 to 40
 - 1 to 2
-> A Francis runner has 16 to 24 vanes. Fewer blades mean less friction.
+> **Rule:** the runner of a Kaplan turbine has only 3 to 8 blades, often 4 to 6.
+> **Why so few:** a large discharge must pass at a low head. Few blades leave a wide passage and have a small wetted surface, so the friction loss is small.
+> **Others:** 16 to 24 is the number of vanes of a Francis runner. One blade alone could not be balanced and could not guide the water.
+> **Form:** the blades sit on a large hub (boss). Inside the hub is the mechanism that turns them.
+> **Remember:** Kaplan 3 to 8 blades, Francis 16 to 24 vanes, Pelton about 15 + D/(2d) buckets.
 
 Q. What is a draft tube?
 * A widening pipe from the runner to the tail race
 - A narrow pipe from the dam to the turbine
 - The pipe from the nozzle to the bucket
 - A tank for the overflow of the dam
-> It changes the kinetic energy at the outlet into pressure energy, and the turbine can stand above the tail race without loss of head.
+> **Rule:** the draft tube is a pipe with a growing section that leads the water from the outlet of the runner to the tail race. Its lower end is always under the water of the tail race.
+> **First use:** the section grows, so the velocity falls and kinetic energy is changed into pressure energy.
+> **Second use:** the turbine can stand above the tail race without loss of head, because the pressure at the runner outlet falls below atmospheric.
+> **Others:** the pipe from the dam to the turbine is the penstock. The water between the nozzle and the bucket is a free jet, without a pipe. The overflow of a dam goes over the spillway.
+> **Remember:** it is needed for reaction turbines only. Types: straight conical, Moody, simple elbow, elbow with a round inlet and a rectangular outlet.
 
 Q. Which turbine does not need a draft tube?
 * Pelton wheel
 - Francis turbine
 - Kaplan turbine
 - Propeller turbine
-> The pressure around its wheel is atmospheric, so a draft tube would be useless.
+> **Why:** the Pelton wheel is an impulse turbine. Its buckets run in air at atmospheric pressure, and the water falls freely from them into the tail race. A tube under the wheel would not be full of water, so it could make no suction.
+> **Others:** Francis, Kaplan and propeller turbines are reaction turbines and run full of water. The draft tube gives them back a large part of the kinetic energy at the outlet and the head between the runner and the tail race.
+> **Loss in the Pelton wheel:** the height between the nozzle and the tail race is lost. Compared with a head of several hundred metres this is little.
+> **Remember:** draft tube: reaction turbines. At a low head it is most important, because there the energy at the outlet is a large part of the whole.
 
 Q. What does a draft tube mainly recover?
 * The kinetic energy at the runner outlet
 - The friction loss in the penstock
 - The energy lost in the generator
 - The heat of the water
-> The angle of its cone should not be more than about 8°, or the flow separates from the wall.
+> **Why:** the water leaves the runner of a reaction turbine with a considerable velocity. Without a draft tube the kinetic energy V²/2g would be lost in the tail race. The widening tube slows the water and changes this energy into pressure energy.
+> **Result:** the pressure at the runner outlet falls below atmospheric, and a larger difference of pressure works on the runner.
+> **Limit:** the cone angle should not be more than about 8°, or the flow separates from the wall and the gain is lost in eddies.
+> **Others:** the friction loss of the penstock is already turned into heat before the turbine. Losses of the generator and the heat of the water have nothing to do with the tube.
+> **Remember:** most important for the Kaplan turbine, because there the kinetic energy at the outlet is a large part of the small head.
 
 Q. The efficiency of a draft tube is the ratio of
 * the kinetic head changed into pressure head to the kinetic head at its inlet
 - the kinetic head at its outlet to that at its inlet
 - the total head of the turbine to the kinetic head
 - the shaft power to the water power
-> It is about 70% to 90%.
+> **Formula:** $\eta_d = \frac{\frac{V_1^2 - V_2^2}{2g} - h_f}{\frac{V_1^2}{2g}}$, with 1 = inlet and 2 = outlet of the draft tube, and $h_f$ = loss in the tube.
+> **Meaning:** it tells which part of the kinetic head at the inlet is really changed into pressure head.
+> **Example:** kinetic head at the inlet 2 m, at the outlet 0.2 m, loss 0.3 m: (2 − 0.2 − 0.3) ÷ 2 = 0.75 = 75%.
+> **Others:** the kinetic head at the outlet divided by that at the inlet is the part that is lost in the tail race. Shaft power divided by water power is the overall efficiency of the turbine.
+> **Remember:** usual values are 70% to 90%.
 
 Q. The speed ratio of a Pelton wheel for the best hydraulic efficiency is (u = bucket speed, V = jet speed)
 * $u = \frac{V}{2}$
 - $u = V$
 - $u = \frac{V}{3}$
 - $u = 2V$
-> In practice about 0.46 V is used, because of friction and the angle of the buckets.
+> **Formula:** work per second on the buckets is proportional to (V − u) × u. Hydraulic efficiency: $\eta_h = \frac{2 u (V - u)(1 + k \cos \phi)}{V^2}$, where φ is the angle of the bucket at the outlet and k the friction factor.
+> **Largest value:** the product (V − u) × u is the largest when both factors are equal, V − u = u. So $u = \frac{V}{2}$.
+> **Others:** with u = V the bucket runs away from the jet as fast as the jet itself, so no water strikes it and no work is done. u = 2V is not possible. With u = V/3 the product is only 2/9 V², less than 1/4 V².
+> **In practice:** about u = 0.46 V gives the best overall result, because of friction and losses.
+> **Remember:** at u = V/2 and without friction, $\eta_h = \frac{1 + \cos \phi}{2}$.
 
 Q. The jet of a Pelton wheel has 80 m/s. What is the best speed of the buckets in theory?
 * 40 m/s
 - 80 m/s
 - 20 m/s
 - 160 m/s
-> u = V ÷ 2 = 40 m/s.
+> **Given:** jet velocity V = 80 m/s.
+> **Rule:** the hydraulic efficiency of a Pelton wheel is the largest when the bucket speed is half of the jet speed: $u = \frac{V}{2}$
+> **Calculation:** u = 80 ÷ 2 = **40 m/s**.
+> **Others:** at 80 m/s the buckets would be as fast as the jet, and no work would be done. 160 m/s comes out if you multiply by 2 instead of dividing.
+> **In practice:** about 0.46 × 80 = 37 m/s is chosen.
+> **Remember:** the speed of the wheel follows from $u = \frac{\pi D N}{60}$, so D and N can be chosen once u is known.
 = 80 / 2 == 40
 
 Q. The water jet of a Pelton wheel is turned in the buckets by about
@@ -149,28 +225,46 @@ Q. The water jet of a Pelton wheel is turned in the buckets by about
 - 90°
 - 180°
 - 45°
-> At 180° the water would hit the back of the next bucket.
+> **Why not 180°:** a full turn back would give the largest force. But the water would then hit the back of the bucket that follows and brake the wheel. So the jet is turned by about 160° to 170°, usually 165°.
+> **Outlet angle:** the angle of the bucket at the outlet is φ = 180° − 165° = 15°.
+> **Loss:** the factor (1 + cos φ) ÷ 2 is (1 + 0.966) ÷ 2 = 0.98, so only about 2% is lost against a full turn.
+> **Others:** at 90°, as on a flat plate, only half of the force of a full turn is reached. 45° would give still less.
+> **Remember:** angle of deflection 165°, outlet angle of the bucket 15°.
 
 Q. Why does the bucket of a Pelton wheel have a ridge (splitter) in the middle?
 * It divides the jet into two equal halves
 - It makes the bucket lighter
 - It cools the water
 - It closes the jet
-> The side forces of the two halves cancel each other, so there is no axial thrust on the bearing.
+> **Why:** the jet strikes the sharp ridge in the middle of the double bucket. It is divided into two equal streams, which flow off to the left and to the right.
+> **Result:** the two side forces are equal and opposite, so they cancel each other. There is no axial thrust on the shaft and its bearings.
+> **Also:** the water is guided smoothly along the curved surface, so there is little loss by shock.
+> **Others:** the ridge does not make the bucket lighter and has nothing to do with cooling. The jet is closed by the spear in the nozzle.
+> **Remember:** splitter = the ridge in the middle. The notch at the outer edge of the bucket is there so that the bucket does not disturb the jet of the bucket before it.
 
 Q. The jet ratio of a Pelton wheel is
 * pitch diameter of the wheel ÷ diameter of the jet
 - diameter of the jet ÷ pitch diameter of the wheel
 - number of jets ÷ number of buckets
 - speed of the jet ÷ speed of the bucket
-> It is usually about 11 to 16. The number of buckets is about 15 + 0.5 × jet ratio.
+> **Formula:** $m = \frac{D}{d}$ = pitch diameter of the wheel ÷ diameter of the jet.
+> **Usual value:** about 11 to 16; 12 is often taken in calculations.
+> **Use:** the number of buckets follows from it: Z = 15 + 0.5 m. With m = 12 this is 15 + 6 = 21 buckets.
+> **Example:** D = 1.2 m and d = 0.1 m give m = 12.
+> **Others:** d ÷ D is the ratio turned upside down and would be less than 1. The ratio of bucket speed to jet speed belongs to the speed ratio and not to the jet ratio.
+> **Remember:** with a very small m the buckets stand too close for the thick jet. With a very large m the wheel is big and heavy for its power.
 
 Q. The pitch diameter of a Pelton wheel is 1.5 m and the jet has 0.1 m. About how many buckets are needed?
 * 23
 - 15
 - 30
 - 8
-> Tygun's formula: $Z = 15 + \frac{D}{2d}$ = 15 + 7.5 = 22.5, so 23.
+> **Given:** pitch diameter D = 1.5 m, jet diameter d = 0.1 m.
+> **Formula (Tygun):** $Z = 15 + \frac{D}{2d}$
+> **Step 1:** jet ratio D ÷ d = 1.5 ÷ 0.1 = 15, and half of it is 7.5.
+> **Step 2:** Z = 15 + 7.5 = 22.5. A bucket cannot be divided, so **23** buckets are taken.
+> **Mistakes:** 30 comes out if the 2 in the denominator is forgotten (15 + 15). 15 is only the constant of the formula.
+> **Remember:** there must be enough buckets that no water of the jet passes the wheel without doing work.
 = near(15 + 1.5 / .2, 22.5)
 
 Q. What regulates the water of a Pelton wheel at changing load?
@@ -178,42 +272,69 @@ Q. What regulates the water of a Pelton wheel at changing load?
 - The draft tube
 - The guide vanes
 - The surge tank
-> The governor moves the spear. When the load falls suddenly, a deflector turns the jet away first.
+> **How it works:** the spear is a needle with a pointed head inside the nozzle. Moved forward it makes the opening smaller, and less water flows. Moved back it lets more water through. The governor moves it with a servomotor.
+> **Advantage:** the velocity of the jet, V = √(2gH), stays nearly the same. So the best ratio of bucket speed to jet speed is kept at part load too.
+> **Sudden fall of load:** closing the nozzle fast would cause water hammer in the long penstock. So a deflector turns the jet away from the buckets at once, and the spear closes slowly.
+> **Others:** guide vanes regulate the Francis and Kaplan turbines. The draft tube belongs to reaction turbines and regulates nothing. The surge tank protects the penstock from water hammer.
+> **Remember:** Pelton: spear. Francis: guide vanes. Kaplan: guide vanes and runner blades.
 
 Q. What regulates the water of a Francis turbine?
 * The guide vanes (wicket gates)
 - A spear in the nozzle
 - The draft tube
 - The spiral casing
-> The governor turns them together, so that the gap between them gets wider or narrower.
+> **How it works:** the guide vanes stand in a ring around the runner. The governor turns them all together by a regulating ring. So the gaps between them, and with them the discharge, become larger or smaller.
+> **Second task:** they lead the water to the runner at the right angle, so that it enters with little shock.
+> **Others:** the spear belongs to the nozzle of a Pelton wheel. The draft tube recovers the kinetic energy at the outlet. The spiral casing spreads the water evenly around the runner, but it has no moving parts.
+> **Part load:** the angle of the water at the runner changes with the gate opening, so the efficiency of a Francis turbine falls at part load.
+> **Remember:** guide vanes are also called wicket gates.
 
 Q. Why does the spiral casing of a Francis turbine get narrower along the flow?
 * To keep the velocity of the water constant around the runner
 - To raise the weight of the casing
 - To lower the head of the water
 - To cool the water
-> Water leaves the casing into the guide vanes all around, so less and less remains in it.
+> **Why:** the water flows around the runner in the casing, and all along the way a part of it leaves through the guide vanes. So the discharge in the casing gets smaller and smaller.
+> **Rule:** velocity = discharge ÷ area. To keep the velocity constant, the area must get smaller in the same way.
+> **Result:** every guide vane gets the same amount of water at the same velocity. The runner is loaded evenly and the loss is small.
+> **Example:** after half of the way around, half of the water has left, so the area there is half of that at the inlet.
+> **Others:** the weight of the casing, the head and the temperature of the water are not the reason.
+> **Remember:** spiral casing is also called scroll casing or volute. In a centrifugal pump the volute gets wider along the flow, because there the water is collected.
 
 Q. The specific speed of a turbine is the speed of a similar turbine that gives
 * 1 kW under a head of 1 m
 - 1 kW at a discharge of 1 m³/s
 - 1 m³/s under a head of 1 m
 - 100 kW under a head of 100 m
-> $N_s = \frac{N \sqrt{P}}{H^{5/4}}$. It tells which kind of turbine fits.
+> **Formula:** $N_s = \frac{N \sqrt{P}}{H^{5/4}}$, with N in rpm, P in kW and H in m.
+> **Check:** with P = 1 kW and H = 1 m the formula gives $N_s = N$. So $N_s$ is the speed of a similar turbine that gives **1 kW under a head of 1 m**.
+> **Others:** 1 m³/s under a head of 1 m is the definition for a pump: $N_s = \frac{N \sqrt{Q}}{H^{3/4}}$. Specific speed of a turbine is based on the power, not on the discharge.
+> **Use:** it tells which kind of turbine fits: Pelton (one jet) about 10 to 30, Francis about 50 to 300, Kaplan about 300 to 1,000.
+> **Remember:** turbine: P and 5/4. Pump: Q and 3/4.
 
 Q. Which turbine has the highest specific speed?
 * Kaplan
 - Francis
 - Pelton with one jet
 - Pelton with four jets
-> Kaplan about 300 to 1,000, Francis about 50 to 300 and Pelton about 10 to 30 for one jet (SI units).
+> **Formula:** $N_s = \frac{N \sqrt{P}}{H^{5/4}}$. A low head H stands in the denominator, so turbines for low heads have a high specific speed.
+> **Values (SI units):** Kaplan about 300 to 1,000, Francis about 50 to 300, Pelton with one jet about 10 to 30.
+> **More jets:** with n jets the power is n times as large, so $N_s$ grows with √n. Four jets give √4 = 2 times the value of one jet, still far below that of a Kaplan turbine.
+> **Why it is useful:** a high specific speed means a small, fast machine for the same power. So at a low head a Kaplan runner can still drive the generator at a good speed.
+> **Remember:** head from high to low: Pelton, Francis, Kaplan. Specific speed from low to high: Pelton, Francis, Kaplan.
 
 Q. A turbine makes 10,000 kW at 200 rpm under a head of 16 m. What is its specific speed?
 * 625
 - 1,250
 - 312
 - 6,250
-> $\frac{200 \times \sqrt{10000}}{16^{1.25}}$ = 20,000 ÷ 32 = 625. That is a Kaplan turbine.
+> **Given:** P = 10,000 kW, N = 200 rpm, H = 16 m.
+> **Formula:** $N_s = \frac{N \sqrt{P}}{H^{5/4}}$
+> **Step 1:** √10,000 = 100, so N × √P = 200 × 100 = 20,000.
+> **Step 2:** $16^{5/4} = (16^{1/4})^5 = 2^5 = 32$
+> **Step 3:** $N_s$ = 20,000 ÷ 32 = **625**.
+> **Meaning:** this lies between 300 and 1,000, so a Kaplan turbine fits. The low head of 16 m says the same.
+> **Mistake:** 1,250 comes out if you divide by H instead of H to the power 5/4. About 312 comes out with the power 3/2.
 = near(200 * 100 / 16 ** 1.25, 625)
 
 Q. The unit speed of a turbine is
@@ -221,14 +342,24 @@ Q. The unit speed of a turbine is
 - $N \sqrt{H}$
 - $\frac{N}{H}$
 - $\frac{N}{H^{3/2}}$
-> Unit discharge is $\frac{Q}{\sqrt{H}}$ and unit power $\frac{P}{H^{3/2}}$.
+> **Rule:** the unit speed is the speed of the same turbine under a head of 1 m, at the same efficiency.
+> **Why the root:** the speed of the wheel goes with the speed of the water, V = √(2gH). So N is proportional to √H, and $N_u = \frac{N}{\sqrt{H}}$.
+> **Unit discharge:** $Q_u = \frac{Q}{\sqrt{H}}$, because Q = area × velocity.
+> **Unit power:** $P_u = \frac{P}{H^{3/2}}$, because P is proportional to Q × H.
+> **Example:** N = 300 rpm at H = 25 m gives $N_u$ = 300 ÷ 5 = 60 rpm. At H = 36 m the same turbine should run at 60 × 6 = 360 rpm.
+> **Remember:** speed and discharge with √H, power with H to the power 3/2.
 
 Q. The head of a turbine becomes 4 times as large. Its power at the same efficiency and gate opening becomes
 * 8 times
 - 4 times
 - 2 times
 - 16 times
-> $P \propto H^{3/2}$, and $4^{1.5} = 8$. Its speed becomes 2 times.
+> **Formula:** unit power $P_u = \frac{P}{H^{3/2}}$ stays constant for the same turbine at the same efficiency and gate opening. So $P \propto H^{3/2}$.
+> **Why:** P = ρgQH × efficiency. The discharge Q grows with √H, and the head itself comes in once more.
+> **Step 1:** $\frac{P_2}{P_1} = 4^{3/2} = 2^3$
+> **Step 2:** the power becomes **8 times** as large.
+> **Mistakes:** 4 times counts only the head and forgets that more water flows. 2 times is the factor for the speed and for the discharge (√4).
+> **Remember:** if the head falls to one quarter, the power falls to one eighth.
 = near(4 ** 1.5, 8)
 
 Q. The speed of a turbine without load, but with full water flow, is called
@@ -236,14 +367,24 @@ Q. The speed of a turbine without load, but with full water flow, is called
 - specific speed
 - synchronous speed
 - unit speed
-> The governor failed in this case. The runner must be strong enough: about 1.8 to 1.9 times the normal speed for a Pelton wheel and up to 3 times for a Kaplan turbine.
+> **Rule:** if the load is suddenly taken away and the governor fails, the full water flow goes on driving the runner. It speeds up until all the power is used up by its own losses. This highest speed is the runaway speed.
+> **Values:** about 1.8 to 1.9 times the normal speed for a Pelton wheel, and up to about 3 times for a Kaplan turbine.
+> **Why it matters:** runner, shaft and generator must be strong enough for the centrifugal forces at this speed. These grow with N², so at twice the speed they are four times as large.
+> **Others:** the synchronous speed is fixed by the frequency and the poles of the generator. The specific speed belongs to 1 kW at a head of 1 m. The unit speed belongs to a head of 1 m.
+> **Remember:** runaway speed: no load, full gate opening, full head.
 
 Q. What power can water give with 10 m³/s and a head of 50 m? (ρg = 10 kN/m³)
 * 5 MW
 - 500 kW
 - 50 MW
 - 2 MW
-> P = ρgQH = 10 × 10 × 50 = 5,000 kW.
+> **Given:** Q = 10 m³/s, H = 50 m, ρg = 10 kN/m³.
+> **Formula:** P = ρgQH
+> **Step 1:** ρg × Q = 10 × 10 = 100 kN/s.
+> **Step 2:** P = 100 × 50 = 5,000 kN·m/s = 5,000 kW.
+> **Step 3:** 5,000 kW ÷ 1,000 = **5 MW**.
+> **Mistake:** 500 kW or 50 MW comes out if one power of ten is lost. So write the units beside the numbers.
+> **Remember:** this is the power of the water. The shaft gives less: with an overall efficiency of 85% it would be 4.25 MW.
 = 10 * 10 * 50 == 5000
 
 Q. The water power of a turbine is 1,000 kW, and its shaft power is 850 kW. What is the overall efficiency?
@@ -251,7 +392,12 @@ Q. The water power of a turbine is 1,000 kW, and its shaft power is 850 kW. What
 - 15%
 - 117%
 - 90%
-> Overall efficiency = hydraulic × mechanical × volumetric efficiency.
+> **Given:** water power = 1,000 kW, shaft power = 850 kW.
+> **Formula:** $\eta_o = \frac{\text{shaft power}}{\text{water power}}$
+> **Calculation:** 850 ÷ 1,000 = 0.85 = **85%**.
+> **Mistakes:** 15% is the part that is lost (150 kW). 117% or more comes out if the ratio is turned upside down (1,000 ÷ 850 = 1.176); an efficiency above 100% is impossible.
+> **Parts:** overall efficiency = hydraulic × mechanical × volumetric efficiency.
+> **Remember:** hydraulic efficiency: runner power ÷ water power. Mechanical efficiency: shaft power ÷ runner power.
 = near(850 / 1000, .85)
 
 Q. A turbine has a hydraulic efficiency of 90% and a mechanical efficiency of 95%. What is its overall efficiency without leakage?
@@ -259,7 +405,12 @@ Q. A turbine has a hydraulic efficiency of 90% and a mechanical efficiency of 95
 - 92.5%
 - 185%
 - 94.7%
-> 0.9 × 0.95 = 0.855.
+> **Given:** hydraulic efficiency 90%, mechanical efficiency 95%, no leakage (volumetric efficiency 100%).
+> **Formula:** $\eta_o = \eta_h \times \eta_m$
+> **Calculation:** 0.90 × 0.95 = 0.855 = **85.5%**.
+> **Why multiply:** of 100 kW of water power 90 kW reach the runner. Of these 90 kW, 95% reach the shaft: 90 × 0.95 = 85.5 kW.
+> **Mistakes:** 92.5% is the mean of the two values, 185% is their sum, and 94.7% is 90 ÷ 95.
+> **Remember:** the overall efficiency is always smaller than the smallest of its parts.
 = near(.9 * .95, .855)
 
 Q. The gross head of a power station is 120 m. The friction loss in the penstock is 20 m. What is the net head?
@@ -267,7 +418,12 @@ Q. The gross head of a power station is 120 m. The friction loss in the penstock
 - 140 m
 - 120 m
 - 20 m
-> Net head = gross head − loss of head.
+> **Given:** gross head = 120 m, friction loss in the penstock = 20 m.
+> **Formula:** net head = gross head − loss of head.
+> **Calculation:** H = 120 − 20 = **100 m**.
+> **Meaning:** the gross head is the difference between the water levels of the reservoir and the tail race. The net or effective head is what is left at the inlet of the turbine.
+> **Mistake:** 140 m comes out if the loss is added. This is done for a pump, which must overcome the friction in addition to the height.
+> **Remember:** the efficiency of the penstock is net head ÷ gross head = 100 ÷ 120 = 83%. The power and the efficiency of a turbine are calculated with the net head.
 = 120 - 20 == 100
 
 Q. Cavitation in a reaction turbine is most likely
@@ -275,35 +431,56 @@ Q. Cavitation in a reaction turbine is most likely
 - at the inlet of the penstock
 - in the guide vanes
 - in the spiral casing
-> The pressure is the lowest there. Setting the turbine lower helps against it.
+> **Why:** cavitation starts where the pressure falls to the vapour pressure of the water. In a reaction turbine the pressure falls through the runner and is the lowest at its outlet, where the draft tube makes suction.
+> **What happens:** vapour bubbles form and collapse a little farther on, where the pressure is higher. The hard blows pit the metal, make noise and lower the efficiency.
+> **Others:** at the inlet of the penstock the cause is missing, and in the spiral casing and the guide vanes the pressure is still high.
+> **Help:** a lower setting of the turbine above the tail race, a smooth shape of the blades, hard materials such as stainless steel.
+> **Remember:** a Pelton wheel runs at atmospheric pressure, so this danger is mainly one of reaction turbines.
 
 Q. Thoma's cavitation factor is used to find
 * how high a turbine may stand above the tail race
 - how many blades a runner has
 - the diameter of the penstock
 - the speed of the generator
-> $\sigma = \frac{H_{atm} - H_v - H_s}{H}$. It must be larger than the critical value of the turbine.
+> **Formula:** $\sigma = \frac{H_{atm} - H_v - H_s}{H}$, with the atmospheric pressure head, the vapour pressure head, the suction head $H_s$ (height of the runner above the tail race) and the net head H.
+> **Use:** every turbine has a critical value $\sigma_c$, found by tests. Cavitation is avoided when σ is larger than $\sigma_c$. From this the largest allowed height $H_s$ follows.
+> **Example:** $H_{atm}$ = 10.3 m, $H_v$ = 0.3 m, H = 40 m, $\sigma_c$ = 0.15: $H_s$ may be at most 10.3 − 0.3 − 0.15 × 40 = 4 m.
+> **Others:** the number of blades, the penstock and the speed of the generator are found in other ways.
+> **Remember:** a larger head needs a deeper setting. If $H_s$ comes out negative, the turbine must stand below the level of the tail race.
 
 Q. The work done for each newton of water in a turbine is given by Euler's equation. With whirl velocity zero at the outlet it is
 * $\frac{V_{w1} u_1}{g}$
 - $\frac{V_{w1}}{g u_1}$
 - $\frac{u_1^2}{2g}$
 - $V_{w1} u_1 g$
-> $V_{w1}$ is the whirl component of the water velocity at the inlet and $u_1$ the speed of the wheel there.
+> **Formula:** Euler's equation: work per newton of water = $\frac{V_{w1} u_1 - V_{w2} u_2}{g}$
+> **Step 1:** the whirl velocity at the outlet is zero, $V_{w2} = 0$, so the term at the outlet drops out.
+> **Step 2:** $\frac{V_{w1} u_1}{g}$ remains. $V_{w1}$ is the whirl component of the water velocity at the inlet and $u_1$ the speed of the wheel there.
+> **Check by units:** (m/s × m/s) ÷ (m/s²) = m, a head, which is N·m per N. With g as a factor or with u₁ in the denominator this does not come out.
+> **Example:** $V_{w1}$ = 20 m/s and $u_1$ = 19.62 m/s give 20 × 19.62 ÷ 9.81 = 40 m.
+> **Remember:** hydraulic efficiency = $\frac{V_{w1} u_1}{g H}$. A zero whirl at the outlet is the best design, because then the water leaves with little energy.
 
 Q. What is the use of a governor in a hydraulic power station?
 * It keeps the speed constant when the load changes
 - It raises the head of the water
 - It cleans the water
 - It changes the voltage
-> The frequency of the electricity (50 Hz) depends on the speed of the turbine.
+> **Why:** the generator must run at a constant speed, because its frequency depends on it: $f = \frac{P N}{120}$ with P poles. For 50 Hz and 20 poles this is 300 rpm.
+> **How:** when the load falls, the turbine begins to run faster. The governor feels this and lets less water in. When the load rises, it lets more water in.
+> **What it moves:** the spear in a Pelton wheel, the guide vanes in a Francis turbine, the guide vanes and runner blades in a Kaplan turbine. Oil under pressure gives the large force.
+> **Others:** the head is given by the dam and the river. Trash racks keep dirt away. The voltage is set by the excitation of the generator and by transformers.
+> **Remember:** governor: speed at changing load. Flywheel: small changes of the speed within one turn.
 
 Q. Which turbine can work as a pump as well, in a pumped storage plant?
 * Francis type pump-turbine
 - Pelton wheel
 - Turgo turbine
 - Steam turbine
-> At night it pumps water up with cheap electricity. In the evening the water comes down and makes electricity.
+> **Why:** a Francis type runner works well in both directions. Turned one way it is a mixed flow turbine, turned the other way it is a centrifugal pump. So one machine does both jobs.
+> **The plant:** when electricity is cheap, for example at night, the machine pumps water into the upper reservoir. At the hour of large demand the water flows down and makes electricity.
+> **Others:** the Pelton wheel and the Turgo turbine are impulse turbines. Their wheel runs in air, so it cannot pump water. A steam turbine works with steam and not with water.
+> **Energy:** more electricity is used for pumping than comes back. The plant saves energy; it does not make new energy.
+> **Remember:** a pumped storage plant takes the peak load.
 
 ## Pumps
 
@@ -312,28 +489,42 @@ Q. A centrifugal pump raises the pressure of a liquid by
 - a piston that moves to and fro
 - a jet of steam
 - a falling weight
-> The liquid gets kinetic energy in the impeller. The casing changes it into pressure.
+> **How it works:** the impeller turns and throws the liquid outwards. The blades give it velocity and some pressure. In the spiral casing the velocity falls, and the kinetic energy is changed into pressure energy.
+> **Suction:** while the liquid moves outwards, the pressure at the centre (eye) falls below atmospheric. So new liquid flows in through the suction pipe.
+> **Others:** a piston that moves to and fro belongs to the reciprocating pump. A jet of steam drives an injector or steam jet pump. A falling weight is used in a hydraulic accumulator, not in a pump of this kind.
+> **Remember:** it is a rotodynamic pump with a continuous flow. It works like an inward flow Francis turbine turned round: in the pump the flow goes outwards.
 
 Q. A reciprocating pump is
 * a positive displacement pump
 - a rotodynamic pump
 - a jet pump
 - an air lift pump
-> In each stroke it pushes out a fixed volume. Gear, vane and screw pumps belong to the same family.
+> **Rule:** a positive displacement pump closes in a fixed volume of liquid and pushes it out. In a reciprocating pump this volume is piston area × stroke for each delivery stroke.
+> **What follows:** the discharge depends on the speed and hardly on the pressure. The pressure rises as high as the delivery pipe needs, so a relief valve is used for safety.
+> **Same family:** gear, vane, screw and lobe pumps (rotary) and the diaphragm pump.
+> **Others:** a rotodynamic pump, such as the centrifugal pump, gives energy by a turning impeller. A jet pump uses a fast jet. An air lift pump uses compressed air blown into the pipe under water.
+> **Remember:** reciprocating pump: small discharge, high head, pulsating flow.
 
 Q. Filling the suction pipe and the casing of a centrifugal pump with liquid before the start is called
 * priming
 - throttling
 - bleeding
 - surging
-> With air inside, the impeller makes only a tiny pressure because air is so light.
+> **Rule:** before the start, the suction pipe, the casing and the delivery pipe up to the delivery valve are filled with the liquid, so that no air is left in them. This is priming.
+> **Why:** the pressure made by the impeller is ρgH, and it depends on the density. Air is about 800 times lighter than water, so an impeller that turns in air makes almost no suction.
+> **Others:** throttling is reducing the flow with a valve. Bleeding is letting a fluid out, for example air out of a pipe. Surging is a back-and-forth flow at a small discharge.
+> **Remember:** the foot valve keeps the water in the suction pipe after stopping. A reciprocating pump is self-priming, because its piston can also draw out the air.
 
 Q. Why must a centrifugal pump be primed?
 * The pressure it makes depends on the density of the fluid in it
 - The impeller would rust without water
 - The motor would turn backward
 - The delivery pipe would burst
-> A head of 20 m of air is equal to only about 2.5 cm of water.
+> **Why:** at a given speed the impeller makes a certain head H, in metres of the fluid that is in it. The pressure is P = ρgH, so it is proportional to the density ρ.
+> **Example:** with a head of 20 m of air (ρ = 1.2 kg/m³) the same pressure in metres of water is 20 × 1.2 ÷ 1,000 = 0.024 m, only about 2.4 cm.
+> **Result:** such a small suction cannot lift the water from the sump, and the pump runs without delivering anything.
+> **Others:** priming is not done against rust. The sense of rotation depends on the motor. The delivery pipe is not in danger, because there is hardly any pressure.
+> **Remember:** running dry also harms the seal, because the water is missing that cools it.
 = near(20 * 1.2 / 1000, .024)
 
 Q. Before a centrifugal pump is started, its delivery valve should be
@@ -341,70 +532,109 @@ Q. Before a centrifugal pump is started, its delivery valve should be
 - fully open
 - half open
 - taken out
-> At zero discharge the pump needs the least power, so the motor starts easily.
+> **Why:** a centrifugal pump needs the least power at zero discharge. With the valve closed the motor starts with a small load and does not draw too much current.
+> **Is it safe?** yes, for a short time. The impeller only churns the water, and the pressure rises no higher than the shut-off head of the pump. Then the valve is opened slowly.
+> **Too long:** if the valve stays closed, the water in the casing gets hot, because all the power is turned into heat.
+> **When stopping:** the delivery valve is closed first too, so that the water does not flow back and cause a water hammer.
+> **Remember:** centrifugal pump: start with the valve closed. Reciprocating pump: start with the valve open. Axial flow pumps are also started with an open valve, because their power is the largest at zero flow.
 
 Q. Before a reciprocating pump is started, its delivery valve must be
 * open
 - closed
 - half closed
 - taken out
-> The piston pushes the liquid out in any case. With a closed valve the pressure would rise until something breaks.
+> **Why:** a reciprocating pump is a positive displacement pump. Every stroke pushes out a fixed volume, whatever the pressure is. A liquid can hardly be compressed, so with a closed valve the pressure would rise until the pipe, the cylinder or the rod breaks or the motor stops.
+> **Half closed:** this also raises the pressure and the power without need. So the valve must be fully open.
+> **Others:** taking the valve out is not needed, because an open valve is enough.
+> **Safety:** a relief valve in the delivery pipe opens when the pressure gets too high.
+> **Remember:** centrifugal pump: closed at the start. Reciprocating pump: open at the start.
 
 Q. Why is the casing of a centrifugal pump made like a spiral (volute)?
 * It changes kinetic energy into pressure energy
 - It makes the pump lighter
 - It lowers the discharge
 - It keeps air in the pump
-> Its area grows towards the outlet, and so the velocity falls.
+> **Why:** the liquid leaves the impeller with a high velocity. In the spiral casing the area grows towards the outlet, so the velocity falls. By Bernoulli's equation the pressure then rises.
+> **Second reason:** the casing collects the liquid all around the impeller. More and more liquid comes in along the way, so the area must grow in the same measure.
+> **Others:** the spiral does not make the pump lighter, and it does not lower the discharge; it improves the efficiency. Air must be kept out of the pump.
+> **Other casings:** a vortex casing has a ring-shaped space between impeller and volute. In a diffuser pump, fixed guide vanes around the impeller do the same work.
+> **Remember:** pump volute: wider along the flow. Turbine spiral casing: narrower along the flow.
 
 Q. The suction lift of a pump for cold water cannot be more than 10.3 m in theory. In practice it is limited to about
 * 6 to 7 m
 - 10 m
 - 2 m
 - 20 m
-> Friction and the vapour pressure use up a part. Otherwise the water boils in the pipe and the pump cavitates.
+> **Why a limit:** a pump does not pull the water. It only lowers the pressure at its inlet, and the atmosphere pushes the water up. The atmospheric pressure is equal to 10.3 m of water, so more is impossible even with a perfect vacuum.
+> **In practice:** a part of it is used up by the velocity head, by friction in the suction pipe and foot valve, and by the vapour pressure. So about **6 to 7 m** remain.
+> **If it is larger:** the pressure falls to the vapour pressure, the water boils in the pipe, and the pump cavitates or stops delivering.
+> **Hot water and mountains:** hot water has a higher vapour pressure, and the atmospheric pressure is lower at a height. Both make the possible lift smaller.
+> **Remember:** the limit is for the suction side only. The delivery head can be much larger.
 
 Q. Cavitation in a pump is noticed by
 * noise, vibration and a fall of the head
 - a higher efficiency
 - a colder motor
 - a smoother run
-> Vapour bubbles collapse on the impeller and make small pits in the metal.
+> **Why:** where the pressure falls to the vapour pressure, bubbles form in the water. They are carried to a place of higher pressure and collapse there suddenly. Each collapse is a small hard blow on the metal.
+> **Signs:** noise like gravel in the pump, vibration, a fall of the head, the discharge and the efficiency.
+> **Damage:** the blows make small pits in the impeller. This is called pitting.
+> **Others:** a higher efficiency and a smoother run are the opposite of what happens. A cold motor tells nothing about it.
+> **Remember:** it is avoided when the available NPSH is larger than the required NPSH: small suction lift, short and wide suction pipe, cold water, not too high a speed.
 
 Q. Where does cavitation begin in a centrifugal pump?
 * At the inlet (eye) of the impeller
 - At the outlet of the impeller
 - In the delivery pipe
 - In the foot valve only
-> The pressure is the lowest there.
+> **Why:** on the way from the sump to the pump the pressure falls, because the water is lifted, gets faster and loses head by friction. It is the lowest at the inlet (eye) of the impeller, just before the blades give new energy. There it reaches the vapour pressure first.
+> **Others:** at the outlet of the impeller and in the delivery pipe the pressure is high, so no bubbles can form. The foot valve lies under water at the lower end of the suction pipe, where the pressure is still higher than at the pump.
+> **Damage:** the bubbles collapse a little farther inside, on the blades, where the pressure rises again. There the pits are found.
+> **Remember:** pump: inlet of the impeller. Reaction turbine: outlet of the runner. In both it is the place of the lowest pressure.
 
 Q. Which change helps against cavitation in a pump?
 * A shorter and wider suction pipe
 - A higher speed
 - A larger suction lift
 - Hotter water
-> All that raises the pressure at the eye of the impeller helps. Hot water has a high vapour pressure.
+> **Rule:** cavitation is avoided by everything that keeps the pressure at the eye of the impeller high. A shorter pipe has less friction. A wider pipe has a smaller velocity, and so less friction and a smaller velocity head.
+> **Others:** a higher speed lowers the pressure at the inlet of the blades and raises the required NPSH. A larger suction lift takes away more of the atmospheric pressure. Hotter water has a higher vapour pressure, so it boils earlier. All three make it worse.
+> **More help:** few bends and valves in the suction pipe, a clean strainer, the pump set lower or even below the water level of the sump.
+> **Remember:** the flow is regulated with the delivery valve, never with a valve in the suction pipe, because that would lower the pressure at the eye.
 
 Q. NPSH of a pump stands for
 * net positive suction head
 - normal pressure and suction height
 - net power of the shaft
 - nominal pump speed and head
-> The available NPSH must be larger than the required one that the maker of the pump gives.
+> **Meaning:** net positive suction head is the absolute head at the inlet of the pump minus the vapour pressure head of the liquid. It tells how far the liquid is from boiling.
+> **Formula:** $NPSH_{available} = \frac{P_{atm} - P_v}{\rho g} - h_s - h_{fs}$, with the suction lift $h_s$ and the friction loss $h_{fs}$ of the suction pipe.
+> **Example:** 10.3 m − 0.3 m − 4 m − 1 m = 5 m.
+> **Condition:** the available NPSH (from the plant) must be larger than the required NPSH (given by the maker of the pump). Otherwise the pump cavitates.
+> **Remember:** N is net, P is positive, S is suction, H is head. The other readings have nothing to do with the shaft power or the speed.
 
 Q. The manometric head of a pump is
 * static head + losses + velocity head at the delivery
 - static head only
 - suction head − delivery head
 - losses in the pipes only
-> It is the head against which the pump really has to work.
+> **Rule:** the manometric head is the head against which the pump really works: $H_m = h_s + h_d + h_{fs} + h_{fd} + \frac{V_d^2}{2g}$
+> **Parts:** $h_s + h_d$ is the static head (suction lift + delivery lift). $h_{fs}$ and $h_{fd}$ are the friction losses in the two pipes. The last term is the velocity head at the delivery.
+> **With gauges:** if both pipes have the same diameter and the gauges are at the same height, it is the pressure head at the outlet minus that at the inlet of the pump.
+> **Others:** the static head alone forgets the losses. The losses alone forget the lift. Suction and delivery lift are added, not subtracted.
+> **Remember:** the water power of the pump is $P = \rho g Q H_m$.
 
 Q. A pump lifts water from 4 m below to 20 m above its axis. The losses are 3 m. What is the total head without velocity head?
 * 27 m
 - 24 m
 - 19 m
 - 17 m
-> 4 + 20 + 3 = 27 m.
+> **Given:** suction lift = 4 m, delivery lift = 20 m, losses = 3 m.
+> **Formula:** total head = suction lift + delivery lift + losses
+> **Step 1:** static head = 4 + 20 = 24 m.
+> **Step 2:** total head = 24 + 3 = **27 m**.
+> **Mistakes:** 24 m forgets the losses. 19 m comes out if the suction lift is subtracted (20 − 4 + 3). 17 m comes out from 20 − 3.
+> **Remember:** the pump must lift the water over the whole height from the sump to the upper tank and overcome the friction too. Only if the sump lies above the pump is the suction side counted as negative.
 = 4 + 20 + 3 == 27
 
 Q. A pump delivers 0.05 m³/s against 30 m with an efficiency of 75%. What shaft power does it need? (ρg = 10 kN/m³)
@@ -412,7 +642,12 @@ Q. A pump delivers 0.05 m³/s against 30 m with an efficiency of 75%. What shaft
 - 15 kW
 - 11.25 kW
 - 200 kW
-> Water power = 10 × 0.05 × 30 = 15 kW, and 15 ÷ 0.75 = 20 kW.
+> **Given:** Q = 0.05 m³/s, H = 30 m, efficiency = 75% = 0.75, ρg = 10 kN/m³.
+> **Formula:** $P_{shaft} = \frac{\rho g Q H}{\eta}$
+> **Step 1:** water power = 10 × 0.05 × 30 = 15 kW.
+> **Step 2:** shaft power = 15 ÷ 0.75 = **20 kW**.
+> **Mistakes:** 15 kW is only the power that the water gets. 11.25 kW comes out if you multiply by the efficiency instead of dividing; then the shaft would give less than the water receives, which is impossible.
+> **Remember:** pump: divide by the efficiency. Turbine: multiply by the efficiency.
 = near(10 * .05 * 30 / .75, 20)
 
 Q. The speed of a centrifugal pump is doubled. Its discharge becomes
@@ -420,21 +655,35 @@ Q. The speed of a centrifugal pump is doubled. Its discharge becomes
 - 4 times
 - 8 times
 - half
-> The laws of similar pumps: $Q \propto N$, $H \propto N^2$ and $P \propto N^3$.
+> **Rule:** for the same pump $Q \propto N$.
+> **Why:** the discharge is area × flow velocity. The area stays the same, and all velocities in the impeller grow in the same ratio as the speed.
+> **Calculation:** $\frac{Q_2}{Q_1} = \frac{N_2}{N_1} = 2$, so the discharge becomes **2 times** as large.
+> **Others:** 4 times is the factor for the head ($H \propto N^2$), and 8 times the factor for the power ($P \propto N^3$).
+> **Remember:** Q, H, P go with N, N², N³. Check: P is proportional to Q × H, and N × N² = N³.
 
 Q. The speed of a centrifugal pump is doubled. Its head becomes
 * 4 times
 - 2 times
 - 8 times
 - 16 times
-> The head comes from the square of the speed of the impeller.
+> **Rule:** for the same pump $H \propto N^2$.
+> **Why:** by Euler's equation the head is $\frac{V_{w2} u_2}{g}$. Both the whirl velocity and the speed of the impeller grow with N, so their product grows with N².
+> **Calculation:** $\frac{H_2}{H_1} = 2^2 = 4$, so the head becomes **4 times** as large.
+> **Others:** 2 times is the factor for the discharge, 8 times for the power.
+> **Example:** 1,450 rpm gives 15 m. At 2,900 rpm the same pump gives 60 m, and the motor needs 8 times the power.
+> **Remember:** the head also grows with the square of the impeller diameter at the same speed.
 
 Q. The speed of a centrifugal pump is raised by 10%. About how much more power does it need?
 * 33%
 - 10%
 - 21%
 - 46%
-> $1.1^3 = 1.331$.
+> **Rule:** for the same pump $P \propto N^3$.
+> **Step 1:** speed ratio = 1.10.
+> **Step 2:** 1.10³ = 1.10 × 1.10 × 1.10 = 1.331.
+> **Step 3:** more power = 1.331 − 1 = 0.331, about **33%**.
+> **Mistakes:** 10% is the growth of the discharge, 21% that of the head (1.10² = 1.21). 46% comes out with the fourth power (1.10⁴ = 1.464).
+> **Remember:** it works the other way too: 10% less speed needs only 0.9³ = 0.729 of the power, which saves 27%. This is why pumps are regulated with variable speed drives.
 = near(1.1 ** 3, 1.331)
 
 Q. A pump at 1,000 rpm gives a head of 20 m. What head does it give at 1,500 rpm?
@@ -442,7 +691,12 @@ Q. A pump at 1,000 rpm gives a head of 20 m. What head does it give at 1,500 rpm
 - 30 m
 - 67.5 m
 - 20 m
-> 20 × 1.5² = 45 m.
+> **Given:** N₁ = 1,000 rpm, H₁ = 20 m, N₂ = 1,500 rpm, the same pump.
+> **Rule:** $\frac{H_2}{H_1} = \left(\frac{N_2}{N_1}\right)^2$
+> **Step 1:** speed ratio = 1,500 ÷ 1,000 = 1.5.
+> **Step 2:** 1.5² = 2.25.
+> **Step 3:** H₂ = 20 × 2.25 = **45 m**.
+> **Mistakes:** 30 m comes out if the head is taken proportional to N itself. 67.5 m comes out with the cube (1.5³ = 3.375), which belongs to the power.
 = near(20 * 1.5 ** 2, 45)
 
 Q. The specific speed of a centrifugal pump is
@@ -450,56 +704,89 @@ Q. The specific speed of a centrifugal pump is
 - $\frac{N \sqrt{P}}{H^{5/4}}$
 - $\frac{N Q}{H}$
 - $\frac{N \sqrt{H}}{Q^{3/4}}$
-> It is the speed of a similar pump that gives 1 m³/s against a head of 1 m. The form with P belongs to turbines.
+> **Formula:** $N_s = \frac{N \sqrt{Q}}{H^{3/4}}$, with N in rpm, Q in m³/s and H in m.
+> **Meaning:** put in Q = 1 m³/s and H = 1 m, and $N_s = N$. So it is the speed of a similar pump that gives 1 m³/s against a head of 1 m.
+> **Where it comes from:** similar pumps follow Q ∝ D²√H and N ∝ √H/D. If D is removed from the two, the formula remains.
+> **Others:** $\frac{N \sqrt{P}}{H^{5/4}}$ is the specific speed of a turbine. In the form with √H above and Q below, head and discharge have changed places.
+> **Example:** N = 1,450 rpm, Q = 0.04 m³/s, H = 16 m: 1,450 × 0.2 ÷ 8 = 36.
+> **Remember:** for a multistage pump H is the head of one stage. A low value means a radial impeller, a high value an axial one.
 
 Q. Two equal centrifugal pumps are joined in series. In theory they give
 * twice the head at the same discharge
 - twice the discharge at the same head
 - twice the head and twice the discharge
 - the same head and the same discharge
-> A multistage pump has several impellers on one shaft for the same reason.
+> **Why:** in series the same water flows through both pumps, one after the other. Each pump adds its head. So the heads are added and the discharge stays the same.
+> **Example:** each pump gives 20 m at 10 litres/s. Together they give 40 m at 10 litres/s.
+> **Others:** twice the discharge at the same head is the result of joining in parallel. Both doubled at once would need four pumps: two pairs side by side.
+> **Use:** tall buildings, deep wells, boiler feed pumps. A multistage pump is the same idea with several impellers on one shaft.
+> **Remember:** series adds heads, parallel adds discharges. In a real pipe the gain is smaller than twofold, because the friction changes with the flow.
 
 Q. Two equal centrifugal pumps are joined in parallel. In theory they give
 * twice the discharge at the same head
 - twice the head at the same discharge
 - half the discharge at the same head
 - half the head at the same discharge
-> This is used when a large amount of water is needed.
+> **Why:** in parallel both pumps draw from the same sump and push into the same delivery pipe. Each one works against the same head, and their discharges are added.
+> **Example:** each pump gives 10 litres/s at 20 m. Together they give 20 litres/s at 20 m.
+> **Others:** twice the head at the same discharge is the result of joining in series. Half of the discharge or the head cannot be the result of adding a second pump.
+> **In practice:** the gain is less than twofold. More water in the same pipe has more friction, so both pumps work against a higher head.
+> **Remember:** much water needed: parallel. Great height: series. A non-return valve behind each pump keeps water from flowing back when one pump stands still.
 
 Q. Which pump is used in a deep borewell?
 * Submersible multistage pump
 - Single-stage centrifugal pump at the ground
 - Hand-driven screw jack
 - Gear pump
-> It pushes the water up from below. A pump at the ground could lift it by suction only for about 7 m.
+> **Why:** the atmosphere can push water up only to about 6 to 7 m in practice. In a deep borewell the water stands much lower. So the pump must sit down in the water and push it up.
+> **Why multistage:** the bore is narrow, so the impellers are small, and each gives only a small head. Many stages on one shaft add their heads.
+> **Motor:** a long, thin, watertight electric motor sits under the pump and is cooled by the water around it.
+> **Others:** a single-stage pump at the ground is limited by its suction lift. A screw jack lifts loads, not water. A gear pump is for oil.
+> **Remember:** a submersible pump needs no priming, because it is always under water.
 
 Q. Which blades does the impeller of most centrifugal pumps have?
 * Blades curved backward
 - Blades curved forward
 - Radial blades
 - Flat plates without curvature
-> They have a better efficiency, and the motor is not overloaded when the discharge grows.
+> **Why:** with blades curved backward (outlet angle less than 90°) the water leaves with a smaller absolute velocity. Less kinetic energy must be changed into pressure in the casing, so the losses are smaller and the efficiency is better.
+> **Motor:** the head falls when the discharge grows. So the power reaches a largest value and then does not rise further, and the motor is not overloaded.
+> **Others:** blades curved forward give a higher head at the same speed, but the power goes on rising with the discharge, and the efficiency is lower. Radial blades lie between the two; they are used for some blowers and for high speeds. Flat plates guide the water badly and cause shock.
+> **Remember:** backward: better efficiency, safe for the motor. The usual outlet angle is about 20° to 25°.
 
 Q. An open impeller is used for
 * sewage and liquids with solid pieces
 - very clean water only
 - petrol only
 - gases only
-> It does not clog easily. Closed impellers have the best efficiency with clean liquids.
+> **Why:** an open impeller has blades only on a hub, without cover plates. Solid pieces, fibres and mud pass through the wide passages and do not get stuck easily. It is also easy to clean.
+> **Three kinds:** closed impeller (a plate on both sides): clean liquids, best efficiency. Semi-open (a plate on one side): liquids with some solids, paper pulp. Open: sewage, mud, sand and water.
+> **Others:** for very clean water and for petrol a closed impeller is better, because less liquid leaks back past the blades. Gases are moved by fans and compressors.
+> **Price of it:** the efficiency is lower because of this leakage.
+> **Remember:** the dirtier the liquid, the more open the impeller.
 
 Q. The slip of a reciprocating pump is
 * theoretical discharge − actual discharge
 - actual discharge + theoretical discharge
 - suction head − delivery head
 - speed of the crank − speed of the piston
-> It comes from leakage at the valves and the piston.
+> **Formula:** slip = $Q_{th} - Q_{act}$. In percent: $\frac{Q_{th} - Q_{act}}{Q_{th}} \times 100$ = $(1 - C_d) \times 100$.
+> **Why it exists:** a part of the liquid leaks past the piston and the valves, and the valves close a little late. So the pump gives less than piston area × stroke × number of strokes.
+> **Usual value:** about 2% for a pump in good condition, more when the valves and the packing are worn.
+> **Others:** the sum of the two discharges has no meaning. The difference of heads or of speeds is not called slip in a pump. In a belt drive the word slip means a loss of speed.
+> **Remember:** the slip can also be negative, when the actual discharge is larger than the theoretical one.
 
 Q. The theoretical discharge of a pump is 10 litres/s, and the actual one is 9.5 litres/s. What is the slip?
 * 5%
 - 0.5%
 - 95%
 - 10%
-> (10 − 9.5) ÷ 10 = 0.05.
+> **Given:** $Q_{th}$ = 10 litres/s, $Q_{act}$ = 9.5 litres/s.
+> **Formula:** slip in % = $\frac{Q_{th} - Q_{act}}{Q_{th}} \times 100$
+> **Step 1:** difference = 10 − 9.5 = 0.5 litres/s.
+> **Step 2:** 0.5 ÷ 10 = 0.05 = **5%**.
+> **Mistakes:** 95% is the coefficient of discharge (9.5 ÷ 10 = 0.95), not the slip. 0.5 is the slip in litres per second, not in percent.
+> **Remember:** coefficient of discharge + slip = 100%.
 = near((10 - 9.5) / 10, .05)
 
 Q. Negative slip in a reciprocating pump happens when
@@ -507,28 +794,44 @@ Q. Negative slip in a reciprocating pump happens when
 - the delivery pipe is long and the speed low
 - the valves leak
 - the cylinder is not full
-> The moving water opens the delivery valve too early, so the actual discharge is larger than the theoretical one.
+> **Rule:** negative slip means that the actual discharge is larger than the theoretical one, so the coefficient of discharge is more than 1.
+> **Why:** in a long suction pipe a large mass of water is moving. At a high speed of the pump its inertia pressure is large. It opens the delivery valve before the suction stroke has ended, and some water flows straight through into the delivery pipe. A short delivery pipe offers little resistance to it.
+> **Others:** a long delivery pipe and a low speed are the opposite conditions. Leaking valves and a cylinder that is not full lower the actual discharge, so they give a positive slip.
+> **Remember:** three conditions: long suction pipe, short delivery pipe, high speed.
 
 Q. What is the use of an air vessel in a reciprocating pump?
 * It makes the flow in the pipes nearly uniform
 - It raises the speed of the crank
 - It cools the cylinder
 - It fills the pump with air
-> The air in it is compressed and expands again. The work against friction in the pipes gets smaller, and the pump can run faster.
+> **How it works:** the vessel is closed and has air above the water. When the piston pushes more water than the mean, the extra water goes into the vessel and compresses the air. When the piston gives less, the air pushes this water out again. So the flow in the pipe beyond the vessel is nearly uniform.
+> **Advantages:** less friction loss and less power, hardly any inertia pressure in the long pipe, no separation in the suction pipe, so the pump can run faster.
+> **Work saved against friction:** about 84.8% for a single-acting pump and 39.2% for a double-acting pump.
+> **Others:** the speed of the crank is given by the motor. The vessel does not cool the cylinder, and its air stays in the vessel.
+> **Remember:** it is placed as near to the cylinder as possible, one on the suction side and one on the delivery side.
 
 Q. The theoretical discharge of a single-acting reciprocating pump is (A = piston area, L = stroke, N = rpm)
 * $\frac{A L N}{60}$
 - $\frac{2 A L N}{60}$
 - $A L N$
 - $\frac{A N}{60 L}$
-> A double-acting pump gives nearly twice as much.
+> **Step 1:** volume of one delivery stroke = piston area × stroke = A × L.
+> **Step 2:** a single-acting pump has one delivery stroke in each turn of the crank, so N per minute.
+> **Step 3:** per second: $Q = \frac{A L N}{60}$
+> **Others:** $\frac{2 A L N}{60}$ is the discharge of a double-acting pump (without the area of the piston rod), which delivers in both strokes. A × L × N is the volume per minute and not per second. In the form with L below the line the unit is not m³/s.
+> **Remember:** L is the stroke, which is twice the crank radius. The actual discharge is this value times the coefficient of discharge.
 
 Q. A single-acting pump has a piston area of 0.02 m², a stroke of 0.3 m and runs at 60 rpm. What is its theoretical discharge?
 * 6 litres/s
 - 12 litres/s
 - 0.6 litres/s
 - 360 litres/s
-> 0.02 × 0.3 × 60 ÷ 60 = 0.006 m³/s.
+> **Given:** A = 0.02 m², L = 0.3 m, N = 60 rpm, single-acting.
+> **Formula:** $Q = \frac{A L N}{60}$
+> **Step 1:** volume of one stroke = 0.02 × 0.3 = 0.006 m³.
+> **Step 2:** 60 rpm is one turn per second, so Q = 0.006 × 60 ÷ 60 = 0.006 m³/s.
+> **Step 3:** 1 m³ = 1,000 litres, so Q = **6 litres/s**.
+> **Mistakes:** 12 litres/s would be a double-acting pump. 360 litres is the volume in one minute, when the division by 60 is forgotten.
 = near(.02 * .3 * 60 / 60 * 1000, 6)
 
 Q. Which pump is the best for a small discharge at a very high pressure?
@@ -536,53 +839,84 @@ Q. Which pump is the best for a small discharge at a very high pressure?
 - Centrifugal pump
 - Axial flow pump
 - Jet pump
-> It is used for testing boilers and in hydraulic presses. For large discharges at low heads an axial flow pump is best.
+> **Why:** the piston pushes the liquid out by force, so the pressure can be as high as the strength of the pump and the power of the motor allow. The discharge is small, because piston area and number of strokes are limited.
+> **Use:** testing boilers and pipes with water pressure, hydraulic presses, injecting fuel, feeding small boilers.
+> **Others:** a centrifugal pump is for medium and large discharges at low to medium heads; for a very high head it needs many stages. An axial flow pump is for a very large discharge at a low head, as in irrigation. A jet pump has a low efficiency and a small head.
+> **Remember:** high head and small discharge: reciprocating. Large discharge and low head: axial flow. Between them: centrifugal.
 
 Q. Which pump is usually used for the lubricating oil of a car engine?
 * Gear pump
 - Centrifugal pump
 - Axial flow pump
 - Hand pump
-> It works well with thick oil and gives a steady flow.
+> **How it works:** two toothed wheels turn in mesh in a closely fitting casing. The oil is carried around in the gaps between the teeth and the casing. In the middle the teeth mesh, so the oil cannot go back and is pushed out.
+> **Why it fits:** it is small and simple, has no valves, gives an even flow, works well with thick oil and builds up pressure even at a low speed. The oil also lubricates the pump itself.
+> **Safety:** it is a positive displacement pump, so a relief valve limits the pressure.
+> **Others:** a centrifugal pump works badly with thick oil and needs priming; in the car it moves the cooling water. An axial flow pump is for large amounts at a low head. A hand pump cannot run with the engine.
+> **Remember:** gear pump: rotary, positive displacement.
 
 Q. The foot valve at the end of a suction pipe is
 * a one-way valve that keeps the pipe filled
 - a valve that controls the discharge
 - a safety valve for the motor
 - a valve that lets air in
-> A strainer around it keeps leaves and stones out.
+> **Rule:** the foot valve sits at the lower end of the suction pipe, under water. It opens only upwards, towards the pump, so it is a one-way (non-return) valve.
+> **Why:** when the pump stops, the water cannot run back into the sump. The suction pipe and the casing stay filled, and the pump need not be primed again.
+> **Strainer:** a sieve around it keeps leaves, stones and fish out of the pump.
+> **Others:** the discharge is controlled by the delivery valve. The motor is protected by electrical switches. Air in the suction pipe is just what must be avoided, because then the pump loses its water.
+> **Remember:** a leaking foot valve is a common reason why a centrifugal pump must be primed again and again.
 
 Q. Which device lifts a small part of the water to a great height with the energy of a large amount of flowing water?
 * Hydraulic ram
 - Hydraulic press
 - Hydraulic accumulator
 - Hydraulic coupling
-> It uses water hammer and needs neither electricity nor fuel. It is used in hilly villages.
+> **How it works:** much water flows from a small height through a pipe and out of the waste valve. When it is fast enough, the waste valve closes suddenly. The water hammer then raises the pressure and presses a small part of the water through the delivery valve into an air vessel and up to a great height. Then the waste valve opens again, and it starts anew.
+> **Energy:** it needs neither electricity nor fuel, only running water. Much water at a small fall lifts little water to a large height.
+> **Others:** a hydraulic press makes a large force. A hydraulic accumulator stores energy. A hydraulic coupling joins two shafts.
+> **Use:** villages in hills with a stream.
+> **Remember:** ram = pump driven by water hammer. Most of the water runs off through the waste valve.
 
 Q. A hydraulic accumulator is used to
 * store the energy of a liquid under pressure
 - lift heavy loads
 - raise the pressure of a small amount of liquid
 - join two shafts
-> It gives its energy back when a press or a lift needs it. An intensifier raises the pressure.
+> **How it works:** a pump presses liquid into a cylinder and lifts a heavy weight on its ram, or compresses a gas. When a press, a lift or a crane needs much liquid for a short time, the weight pushes it out again under pressure.
+> **Why it is useful:** a small pump can work all the time, although the machine needs a large power only now and then. It works like a flywheel or a battery.
+> **Formula:** energy stored = pressure × volume = P × A × L (A = area of the ram, L = its lift).
+> **Others:** loads are lifted by a hydraulic jack, lift or crane. The pressure of a small amount is raised by an intensifier. Shafts are joined by a hydraulic coupling.
+> **Remember:** accumulator: stores energy. Intensifier: raises the pressure.
 
 Q. A hydraulic coupling joins two shafts. Its efficiency is equal to
 * speed of the turbine ÷ speed of the pump
 - speed of the pump ÷ speed of the turbine
 - torque of the turbine ÷ torque of the pump
 - 100% at all speeds
-> Both sides have the same torque, so the slip is the loss. A torque converter can also make the torque larger.
+> **How it works:** the pump wheel on the driving shaft throws oil into the turbine wheel on the driven shaft. There is no solid contact between the shafts.
+> **Formula:** power = torque × angular speed. Both sides have the same torque, so $\eta = \frac{T \omega_t}{T \omega_p} = \frac{\omega_t}{\omega_p}$.
+> **Example:** pump 1,500 rpm, turbine 1,440 rpm: efficiency = 1,440 ÷ 1,500 = 96%, slip = 4%.
+> **Others:** speed of the pump ÷ speed of the turbine would be more than 100%. The ratio of the torques is 1 and tells nothing about the loss. 100% is not possible, because without slip no oil circulates and no torque is carried over.
+> **Remember:** hydraulic coupling: same torque. Torque converter: it has a fixed guide wheel in addition and can make the torque larger.
 
 Q. A centrifugal pump runs at the right speed but gives no water. What is the most likely cause?
 * The pump is not primed
 - The delivery head is too low
 - The suction pipe is too short
 - The water is too cold
-> Air in the casing or in the suction pipe is the most common fault. A leak in the suction pipe has the same effect.
+> **Why:** air in the casing or in the suction pipe is the most common fault. The impeller makes a pressure that depends on the density, and with the very light air the suction is far too small to lift the water.
+> **Same effect:** a leak in the suction pipe or at the stuffing box, through which air is drawn in, or a foot valve that does not close.
+> **Others:** a low delivery head makes pumping easier, and more water would flow. A short suction pipe and cold water are good for the suction and help against cavitation.
+> **Other real causes:** the suction lift is too large, the strainer is blocked, the head is higher than the pump can give, or the motor turns the wrong way.
+> **Remember:** check the priming first, then the suction side, then the sense of rotation.
 
 Q. The manometric efficiency of a centrifugal pump is the ratio of
 * the manometric head to the head given by the impeller
 - the shaft power to the water power
 - the actual discharge to the discharge through the impeller
 - the suction head to the delivery head
-> $\eta_{man} = \frac{g H_m}{V_{w2} u_2}$. The ratio of the discharges is the volumetric efficiency.
+> **Formula:** $\eta_{man} = \frac{g H_m}{V_{w2} u_2}$. The head given by the impeller is $\frac{V_{w2} u_2}{g}$ (Euler), and $H_m$ is the head that the liquid really has gained.
+> **Why it is less than 100%:** a part of the head is lost by friction and eddies in the impeller and the casing.
+> **Example:** $V_{w2}$ = 20 m/s, $u_2$ = 25 m/s: the impeller gives 20 × 25 ÷ 9.81 = 51 m. With $H_m$ = 40.8 m the efficiency is 40.8 ÷ 51 = 80%.
+> **Others:** the actual discharge divided by that through the impeller is the volumetric efficiency. Water power ÷ shaft power is the overall efficiency; the ratio turned upside down would be above 1. Suction head ÷ delivery head is no efficiency.
+> **Remember:** overall = manometric × mechanical × volumetric efficiency.

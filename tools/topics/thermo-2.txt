@@ -5,21 +5,30 @@ Q. Which instrument measures the temperature of molten steel without touching it
 - Mercury thermometer
 - Thermistor
 - Manometer
-> A pyrometer uses the radiation that the hot body sends out. A manometer measures pressure, not temperature.
+> **Why:** molten steel is at about 1,600 °C. An instrument that touches it would be damaged, so the temperature is found from the radiation that the hot body sends out. This is what a **pyrometer** does.
+> **Types:** an optical pyrometer compares the brightness with that of a glowing wire. A radiation pyrometer measures the energy of the radiation.
+> **Others:** mercury boils at about 357 °C, so its thermometer cannot be used here. A thermistor is a small semiconductor resistance for moderate temperatures, and it must touch the body. A manometer measures pressure, not temperature.
 
 Q. A wall that lets heat pass is called diathermic. What is a wall that lets no heat pass called?
 * Adiabatic
 - Isothermal
 - Isobaric
 - Isentropic
-> Insulation such as glass wool comes near to an adiabatic wall. Two systems with a diathermic wall between them reach the same temperature.
+> **Rule:** an **adiabatic** wall lets no heat pass. A diathermic wall lets heat pass.
+> **Example:** thick insulation such as glass wool, or the vacuum wall of a thermos flask, comes near to an adiabatic wall. A thin copper wall is nearly diathermic.
+> **Others:** isothermal means constant temperature, isobaric constant pressure and isentropic constant entropy. These words describe processes, not walls.
+> **Remember:** two systems with a diathermic wall between them come to the same temperature. With an adiabatic wall they can keep different temperatures. Through an adiabatic wall work can still pass, for example by a shaft or a moving piston.
 
 Q. What is the gauge pressure at a depth of 10 m in water? (g = 9.81 m/s²)
 * 98.1 kPa
 - 9.81 kPa
 - 981 kPa
 - 10 kPa
-> P = ρgh = 1,000 × 9.81 × 10 = 98,100 Pa. So 10 m of water presses about as much as one atmosphere.
+> **Given:** h = 10 m, ρ = 1,000 kg/m³ for water, g = 9.81 m/s².
+> **Formula:** P = ρgh
+> **Calculation:** 1,000 × 9.81 × 10 = 98,100 Pa.
+> **In kPa:** 98,100 ÷ 1,000 = **98.1 kPa**.
+> **Remember:** 10 m of water give about 1 bar, nearly one atmosphere. This is the gauge pressure. For the absolute pressure add the atmosphere: about 98.1 + 101.3 = 199.4 kPa.
 = near(1000 * 9.81 * 10 / 1000, 98.1)
 
 Q. A mercury manometer shows a difference of 100 mm. What is the pressure difference? (density of mercury = 13,600 kg/m³)
@@ -27,7 +36,12 @@ Q. A mercury manometer shows a difference of 100 mm. What is the pressure differ
 - 1.33 kPa
 - 133 kPa
 - 9.81 kPa
-> P = 13,600 × 9.81 × 0.1 = 13,342 Pa.
+> **Given:** h = 100 mm = 0.1 m, ρ = 13,600 kg/m³, g = 9.81 m/s².
+> **Formula:** ΔP = ρgh
+> **Calculation:** 13,600 × 9.81 × 0.1 = 13,342 Pa.
+> **In kPa:** 13,342 ÷ 1,000 = **13.3 kPa**.
+> **Check:** 760 mm of mercury are 101.3 kPa, so 100 mm are 101.3 × 100 ÷ 760 = 13.3 kPa.
+> **Mistake:** 1.33 and 133 are wrong by a factor of 10, which happens when millimetres are not changed correctly into metres.
 = near(13600 * 9.81 * .1 / 1000, 13.34)
 
 Q. A quantity of matter with the same chemical composition and the same physical structure everywhere is called
@@ -35,7 +49,10 @@ Q. A quantity of matter with the same chemical composition and the same physical
 - a process
 - a cycle
 - a boundary
-> Ice, water and steam are three phases. Oil and water in one glass are two phases, although both are liquids.
+> **Definition:** a **phase** is a quantity of matter that is the same everywhere in chemical composition and in physical structure (solid, liquid or gas).
+> **Examples:** ice, water and steam are three phases of one substance. Oil and water in one glass are two phases although both are liquids, because their composition is different. A mixture of gases such as air is one single phase.
+> **Others:** a process is a change of state, a cycle is a chain of processes that ends in the first state, and a boundary is the surface around the system.
+> **Remember:** a pure substance has the same chemical composition everywhere, but it may have several phases, such as water with its steam.
 
 ## Isochoric, isobaric, isothermal and adiabatic processes
 
@@ -44,21 +61,33 @@ Q. Gas in a vertical cylinder lifts a free piston with a weight on it while it i
 - isochoric
 - isothermal
 - isentropic
-> The weight and the atmosphere press with the same force all the time, so the pressure of the gas stays the same.
+> **Force balance:** the gas must carry the weight of the piston, the weight on it and the force of the atmosphere. So $P = P_{\text{atm}} + \frac{W}{A}$.
+> **Why isobaric:** none of these forces changes while the piston rises, so the pressure of the gas stays constant.
+> **Others:** the piston moves, so the volume is not constant. Heat is added and the gas gets hotter, so the process is neither isothermal nor isentropic.
+> **Remember:** free piston with a weight = constant pressure. Piston held fast by a pin, or a rigid tank = constant volume. Piston against a spring = the pressure rises with the volume.
 
 Q. A closed glass bottle with air is put into a refrigerator. Which is right for the air in it?
 * The volume is constant and the pressure falls
 - The pressure is constant and the volume falls
 - The temperature is constant and the pressure falls
 - The volume and the pressure are constant
-> It is an isochoric cooling. That is why the lid of a bottle is sometimes hard to open afterwards.
+> **Volume:** glass is rigid and the bottle is closed, so the volume and the mass of the air stay constant.
+> **Pressure:** at constant volume $\frac{P}{T}$ = constant. In the refrigerator the temperature falls, so the **pressure falls** too.
+> **Example:** from 300 K to 276 K the pressure goes from 100 kPa to 100 × 276 ÷ 300 = 92 kPa.
+> **Others:** the volume could become smaller only if the bottle were soft, as a thin plastic bottle is. The temperature is surely not constant.
+> **Remember:** the lower pressure inside is the reason why the lid of a cold bottle is sometimes hard to open.
 
 Q. A gas is compressed at a constant 200 kPa from 0.5 m³ to 0.2 m³. What is the work done by the gas?
 * −60 kJ
 - +60 kJ
 - −100 kJ
 - −40 kJ
-> W = P(V₂ − V₁) = 200 × (0.2 − 0.5) = −60 kJ. The minus sign means that work is done on the gas.
+> **Given:** P = 200 kPa (constant), $V_1$ = 0.5 m³, $V_2$ = 0.2 m³.
+> **Formula:** $W = P (V_2 - V_1)$
+> **Step 1:** change of volume = 0.2 − 0.5 = −0.3 m³.
+> **Step 2:** W = 200 × (−0.3) = **−60 kJ**.
+> **Sign:** the minus sign means that the gas does not do work. 60 kJ of work is done on the gas.
+> **Mistake:** +60 kJ comes from taking the volumes in the wrong order, −100 kJ and −40 kJ from using only one of the two volumes.
 = near(200 * (.2 - .5), -60)
 
 Q. 2 kg of air is heated by 50 K at constant pressure. How much work does it do? (R = 0.287 kJ/kg·K)
@@ -66,7 +95,12 @@ Q. 2 kg of air is heated by 50 K at constant pressure. How much work does it do?
 - 71.8 kJ
 - 100.5 kJ
 - 14.4 kJ
-> $W = mR(T_2 - T_1)$ = 2 × 0.287 × 50 = 28.7 kJ. The heat is 100.5 kJ and the rise of internal energy 71.8 kJ.
+> **Given:** m = 2 kg, ΔT = 50 K, R = 0.287 kJ/kg·K, constant pressure.
+> **Formula:** $W = P (V_2 - V_1) = m R (T_2 - T_1)$
+> **Calculation:** 2 × 0.287 × 50 = **28.7 kJ**.
+> **Others:** the heat is $m c_p \Delta T$ = 2 × 1.005 × 50 = 100.5 kJ and the rise of internal energy is $m c_v \Delta T$ = 2 × 0.718 × 50 = 71.8 kJ.
+> **Check:** Q = ΔU + W, and 71.8 + 28.7 = 100.5 kJ.
+> **Remember:** 14.4 kJ would be the work of only 1 kg.
 = near(2 * .287 * 50, 28.7) and near(2 * 1.005 * 50, 100.5) and near(2 * .718 * 50, 71.8)
 
 Q. A gas is heated at constant pressure from 27 °C until its volume is double. What is the final temperature?
@@ -74,7 +108,12 @@ Q. A gas is heated at constant pressure from 27 °C until its volume is double. 
 - 54 °C
 - 600 °C
 - 273 °C
-> The absolute temperature doubles: 300 K becomes 600 K, which is 327 °C. The answer 54 °C comes from using Celsius in the gas law.
+> **Given:** $T_1$ = 27 °C, constant pressure, $V_2 = 2 V_1$.
+> **Step 1:** $T_1$ = 27 + 273 = 300 K.
+> **Step 2:** at constant pressure $\frac{V}{T}$ = constant, so $T_2$ = 2 × 300 = 600 K.
+> **Step 3:** 600 − 273 = **327 °C**.
+> **Mistake:** 54 °C comes from doubling the Celsius temperature. 600 is the right number, but in kelvin, not in °C.
+> **Remember:** first change to kelvin, then use the gas law, and at the end look which unit is asked.
 = (27 + 273) * 2 - 273 == 327
 
 Q. An ideal gas with $P_1 V_1$ = 200 kJ is compressed isothermally to half its volume. How much heat leaves it? (ln 2 = 0.693)
@@ -82,7 +121,12 @@ Q. An ideal gas with $P_1 V_1$ = 200 kJ is compressed isothermally to half its v
 - 100 kJ
 - 200 kJ
 - 69.3 kJ
-> The temperature does not change, so the heat is equal to the work: 200 × ln 2 = 138.6 kJ.
+> **Given:** $P_1 V_1$ = 200 kJ, $\frac{V_2}{V_1} = \frac{1}{2}$, constant temperature.
+> **Formula:** $W = P_1 V_1 \ln \frac{V_2}{V_1}$
+> **Step 1:** $\ln \frac{1}{2}$ = −0.693, so W = 200 × (−0.693) = −138.6 kJ.
+> **Step 2:** for an ideal gas at constant temperature ΔU = 0, so Q = W = −138.6 kJ.
+> **Answer:** the minus sign means that heat leaves: **138.6 kJ**.
+> **Remember:** the gas cannot keep the energy of the work, because its temperature must not rise. 100 kJ would be right only if the pressure stayed constant.
 = near(200 * ln(2), 138.6)
 
 Q. In which process is all the heat given to an ideal gas turned into work?
@@ -90,28 +134,44 @@ Q. In which process is all the heat given to an ideal gas turned into work?
 - Isobaric expansion
 - Isochoric heating
 - Polytropic expansion with n = 1.3
-> The internal energy stays the same, so Q = W. This does not break the second law, because it is one process and not a cycle.
+> **First law:** Q = ΔU + W. All the heat becomes work only if ΔU = 0.
+> **Why isothermal:** the internal energy of an ideal gas depends only on the temperature. At constant temperature ΔU = 0, so Q = W.
+> **Others:** in an isobaric expansion the gas gets hotter and keeps a part of the heat. In isochoric heating the work is zero and all the heat is kept. With n = 1.3 the temperature falls, so the work is larger than the heat and comes partly from the internal energy.
+> **Second law:** it is not broken. It forbids turning all the heat into work in a **cycle**, and this is a single process that leaves the gas at a lower pressure.
 
 Q. The slope $\frac{dP}{dV}$ of an isothermal curve of an ideal gas is
 * $-\frac{P}{V}$
 - $-\frac{\gamma P}{V}$
 - $\frac{P}{V}$
 - $-\frac{V}{P}$
-> For the reversible adiabatic curve it is $-\frac{\gamma P}{V}$. So the adiabatic curve is steeper by the factor γ.
+> **Start:** for an isothermal curve PV = C.
+> **Differentiate:** P dV + V dP = 0, so $\frac{dP}{dV} = -\frac{P}{V}$.
+> **Sign:** the slope is negative, because the pressure falls when the volume grows. So the form without the minus sign is wrong.
+> **Compare:** for the reversible adiabatic curve $PV^{\gamma} = C$ the same step gives $-\frac{\gamma P}{V}$. At the same point the adiabatic curve is steeper by the factor γ (1.4 times for air).
+> **Remember:** for a polytropic curve the slope is $-\frac{n P}{V}$.
 
 Q. A gas is compressed from the same state to the same smaller volume. Which process ends with the highest pressure?
 * Reversible adiabatic
 - Isothermal
 - Isobaric
 - Polytropic with n = 1.2
-> The heat of compression stays in the gas and raises the pressure as well. On the P–V diagram the adiabatic curve is the steepest one.
+> **Rule:** for $PV^n = C$ the final pressure is $P_2 = P_1 \left(\frac{V_1}{V_2}\right)^n$. For the same change of volume, a larger n gives a larger pressure.
+> **Order:** isobaric n = 0, isothermal n = 1, polytropic n = 1.2, **reversible adiabatic** n = γ = 1.4 for air.
+> **Example:** the volume is halved. The pressure becomes 1 time (isobaric), 2 times (isothermal), 2.30 times (n = 1.2) and 2.64 times (adiabatic).
+> **Why:** in the adiabatic case the heat of compression cannot leave. The gas is hotter, and this raises the pressure still more.
+> **Remember:** the adiabatic curve is the steepest of these curves on the P–V diagram.
 
 Q. When the volume of a gas becomes $\frac{1}{4}$, its pressure becomes 8 times. What is the polytropic index?
 * 1.5
 - 2
 - 1.33
 - 0.67
-> $n = \frac{\ln 8}{\ln 4} = \frac{3 \ln 2}{2 \ln 2} = 1.5$.
+> **Given:** $V_2 = \frac{V_1}{4}$ and $P_2 = 8 P_1$.
+> **Formula:** $P_1 V_1^n = P_2 V_2^n$, so $\frac{P_2}{P_1} = \left(\frac{V_1}{V_2}\right)^n$ and $8 = 4^n$.
+> **Step 1:** write both numbers as powers of 2: $2^3 = 2^{2n}$.
+> **Step 2:** 3 = 2n, so n = **1.5**.
+> **With logarithms:** $n = \frac{\ln 8}{\ln 4}$ = 2.079 ÷ 1.386 = 1.5.
+> **Mistake:** 2 comes from 8 ÷ 4 and 0.67 from the fraction upside down (ln 4 ÷ ln 8).
 = near(ln(8) / ln(4), 1.5)
 
 Q. Air expands by $PV^{1.2} = C$ and does 100 kJ of work. How much heat does it take in? (γ = 1.4)
@@ -119,7 +179,11 @@ Q. Air expands by $PV^{1.2} = C$ and does 100 kJ of work. How much heat does it 
 - 100 kJ
 - 150 kJ
 - 20 kJ
-> $Q = \frac{\gamma - n}{\gamma - 1} W = \frac{0.2}{0.4} \times 100 = 50$ kJ. The other 50 kJ comes from the internal energy.
+> **Given:** n = 1.2, γ = 1.4, W = 100 kJ.
+> **Formula:** $Q = \frac{\gamma - n}{\gamma - 1} \times W$
+> **Calculation:** (1.4 − 1.2) ÷ (1.4 − 1) × 100 = 0.5 × 100 = **50 kJ**.
+> **First law:** ΔU = Q − W = 50 − 100 = −50 kJ. Half of the work is paid by the heat and the other half by the internal energy, so the gas gets colder although heat comes in.
+> **Check of the formula:** n = 1 gives Q = W (isothermal) and n = γ gives Q = 0 (adiabatic).
 = near((1.4 - 1.2) / (1.4 - 1) * 100, 50)
 
 Q. The volume of air is halved in a reversible adiabatic way. Its pressure becomes ($2^{1.4} = 2.64$)
@@ -127,7 +191,11 @@ Q. The volume of air is halved in a reversible adiabatic way. Its pressure becom
 - 2 times
 - 1.32 times
 - 4 times
-> $P V^{1.4}$ = constant. In an isothermal compression it would only double. The extra part comes from the higher temperature.
+> **Given:** $\frac{V_1}{V_2}$ = 2, γ = 1.4 for air.
+> **Formula:** $P_1 V_1^{\gamma} = P_2 V_2^{\gamma}$, so $\frac{P_2}{P_1} = \left(\frac{V_1}{V_2}\right)^{\gamma}$
+> **Calculation:** $2^{1.4}$ = 2.64, so the pressure becomes **2.64 times**.
+> **Why more than 2:** an isothermal compression would only double the pressure. Here the air also gets hotter by the factor $2^{0.4}$ = 1.32, and 2 × 1.32 = 2.64.
+> **Mistake:** 1.32 times is the ratio of the temperatures, not of the pressures.
 = near(2 ** 1.4, 2.64)
 
 Q. A gas expands from the same state to the same lower pressure. Where is the final volume larger?
@@ -135,28 +203,44 @@ Q. A gas expands from the same state to the same lower pressure. Where is the fi
 - In the reversible adiabatic expansion
 - It is the same in both
 - It depends on the mass of the gas
-> In the adiabatic expansion the gas gets colder and so it takes less room.
+> **Rule:** for an ideal gas $V = \frac{mRT}{P}$. Both processes end at the same pressure, so the larger volume belongs to the higher final temperature.
+> **Compare:** in the **isothermal expansion** heat flows in and the temperature stays the same. In the reversible adiabatic expansion no heat comes in, the gas pays for the work from its internal energy and gets colder. So it takes less room.
+> **Example:** the pressure of air falls to one quarter. The volume becomes 4 times isothermally, but only $4^{1/1.4}$ = 2.69 times adiabatically.
+> **Remember:** the adiabatic curve is steeper, so on the P–V diagram it reaches the lower pressure at a smaller volume.
 
 Q. Warm moist air rises and clouds form. Why does the air get cold?
 * It expands almost adiabatically
 - It is compressed almost adiabatically
 - It is heated at constant volume
 - It expands isothermally
-> The pressure is lower higher up. The air does work while it expands and has no time to take in heat, so its temperature falls.
+> **Why it expands:** the pressure of the atmosphere becomes lower with the height, so the rising air expands.
+> **Why adiabatic:** the mass of air is large, air conducts heat badly and the rise is quick enough, so almost no heat comes in from outside.
+> **First law:** with Q = 0 the work of expansion is paid from the internal energy, so the air gets colder. When it is cold enough (at the dew point), the water vapour condenses into small drops: a cloud.
+> **Others:** compression would make the air warmer. Heating at constant volume also makes it warmer. In an isothermal expansion it would not get cold at all.
+> **Remember:** dry air that rises cools by about 10 °C for each kilometre.
 
 Q. Sound waves press and stretch the air. This happens so fast that the changes are
 * adiabatic
 - isothermal
 - isobaric
 - isochoric
-> Newton had taken them as isothermal and got a speed that was too low. Laplace corrected it with γ: $c = \sqrt{\gamma R T}$.
+> **Why:** in a sound wave the air is pressed and stretched hundreds of times in a second. There is no time for the heat to flow from the warm pressed parts to the cool stretched parts. So the changes are **adiabatic** (and nearly reversible).
+> **Speed of sound:** $c = \sqrt{\gamma R T}$. For air at 288 K: $\sqrt{1.4 \times 287 \times 288}$ = 340 m/s.
+> **History:** Newton took the changes as isothermal and used $\sqrt{RT}$, which gives only 287 m/s. Laplace put in γ and got the right value.
+> **Others:** pressure and volume both change in the wave, so it is neither isobaric nor isochoric.
 
 Q. Air is heated at constant pressure. The ratio Q : ΔU : W is (γ = 1.4)
 * 7 : 5 : 2
 - 5 : 3 : 2
 - 7 : 2 : 5
 - 2 : 1 : 1
-> $c_p : c_v : R = \frac{7}{2} : \frac{5}{2} : 1$ for a diatomic gas. For a monoatomic gas it is 5 : 3 : 2.
+> **Given:** constant pressure, γ = 1.4.
+> **Formulas:** $Q = m c_p \Delta T$, $\Delta U = m c_v \Delta T$, $W = m R \Delta T$, so Q : ΔU : W = $c_p : c_v : R$.
+> **Step 1:** $c_p = \frac{\gamma R}{\gamma - 1}$ = 1.4 ÷ 0.4 × R = 3.5 R.
+> **Step 2:** $c_v = \frac{R}{\gamma - 1}$ = 1 ÷ 0.4 × R = 2.5 R.
+> **Step 3:** 3.5 : 2.5 : 1 = **7 : 5 : 2**.
+> **Check:** ΔU + W = 5 + 2 = 7 = Q.
+> **Others:** 5 : 3 : 2 is the ratio for a monoatomic gas (γ = 1.67). 7 : 2 : 5 has internal energy and work in the wrong order.
 = near(5 / 7, 1 / 1.4)
 
 Q. The internal energy of an ideal gas stays constant in
@@ -164,28 +248,42 @@ Q. The internal energy of an ideal gas stays constant in
 - an isobaric process
 - an isochoric process
 - a reversible adiabatic process
-> It depends only on the temperature. Its enthalpy stays constant in an isothermal process too.
+> **Rule:** the internal energy of an ideal gas depends only on its temperature (Joule's law). So U stays constant when T stays constant, in an **isothermal process**.
+> **Others:** in an isobaric process with heat the temperature changes, because V ÷ T is constant. In an isochoric process P ÷ T is constant and the temperature changes with the pressure. In a reversible adiabatic process the work changes the internal energy.
+> **Also:** the enthalpy h = u + RT is constant too in an isothermal process of an ideal gas.
+> **Remember:** this is exact only for an ideal gas. When water boils at constant temperature, its internal energy rises.
 
 Q. Water is turned into steam in the boiler of a power station. This heating is nearly
 * isobaric
 - isochoric
 - isentropic
 - isenthalpic
-> Water flows in and steam flows out at the pressure of the boiler. The condenser also works at constant pressure.
+> **Why isobaric:** the feed pump pushes the water into the boiler at the boiler pressure, and the steam leaves at nearly the same pressure. So the heating, the boiling and the superheating take place at nearly constant pressure.
+> **Heat:** it is equal to the rise of enthalpy, $q = h_2 - h_1$.
+> **Others:** the volume grows very much, so it is not isochoric. Heat is added, so the entropy and the enthalpy rise. Therefore it is neither isentropic nor isenthalpic.
+> **Remember:** in the Rankine cycle the boiler and the condenser work at constant pressure, the turbine and the pump are isentropic in the ideal case.
 
 Q. In a compression with 1 < n < γ the gas
 * gets hotter and gives off heat
 - gets hotter and takes in heat
 - gets colder and gives off heat
 - keeps its temperature
-> It lies between the isothermal case (all heat leaves) and the adiabatic case (no heat leaves). A water-cooled air compressor works like this, with n of about 1.3.
+> **Between two cases:** with n = 1 (isothermal) all the work leaves as heat and the temperature stays the same. With n = γ (adiabatic) no heat leaves and the temperature rises most.
+> **Here:** n lies between them. A part of the work leaves as heat, and the rest raises the internal energy. So the gas **gets hotter and gives off heat**.
+> **Check:** $\frac{T_2}{T_1} = \left(\frac{V_1}{V_2}\right)^{n - 1}$. With n greater than 1 and a smaller volume this is larger than 1.
+> **Others:** the gas would take in heat during the compression only if n were larger than γ. It would get colder only if n were less than 1.
+> **Example:** a water-cooled air compressor has n of about 1.3.
 
 Q. 2 kg of air in a rigid tank is heated by 50 K. How much heat is needed? ($c_v$ = 0.718 kJ/kg·K)
 * 71.8 kJ
 - 100.5 kJ
 - 28.7 kJ
 - 35.9 kJ
-> At constant volume $Q = m c_v \Delta T = 2 \times 0.718 \times 50 = 71.8$ kJ. At constant pressure it would be 100.5 kJ.
+> **Given:** m = 2 kg, ΔT = 50 K, $c_v$ = 0.718 kJ/kg·K, rigid tank (constant volume).
+> **Formula:** W = 0, so $Q = \Delta U = m c_v \Delta T$
+> **Calculation:** 2 × 0.718 × 50 = **71.8 kJ**.
+> **Mistake:** 100.5 kJ comes from using $c_p$ = 1.005. This would be right at constant pressure, where the gas also does 28.7 kJ of work. 35.9 kJ is the heat for only 1 kg.
+> **Remember:** rigid tank = constant volume = $c_v$. Free piston = constant pressure = $c_p$.
 = near(2 * .718 * 50, 71.8)
 
 Q. Two gases, helium (γ = 1.67) and air (γ = 1.4), are compressed adiabatically from the same state to half the volume. Which gets hotter?
@@ -193,7 +291,11 @@ Q. Two gases, helium (γ = 1.67) and air (γ = 1.4), are compressed adiabaticall
 - Air
 - Both get equally hot
 - Neither gets hotter
-> $\frac{T_2}{T_1} = 2^{\gamma - 1}$. This is 1.59 for helium and 1.32 for air. A large γ means a large rise of temperature.
+> **Formula:** $\frac{T_2}{T_1} = \left(\frac{V_1}{V_2}\right)^{\gamma - 1} = 2^{\gamma - 1}$
+> **Helium:** $2^{0.67}$ = 1.59. From 300 K it would reach about 477 K.
+> **Air:** $2^{0.4}$ = 1.32. From 300 K it would reach about 396 K.
+> **Why:** helium atoms can store energy only in their straight motion. Air molecules also rotate, so a part of the work goes into rotation and the temperature rises less.
+> **Remember:** the larger γ is, the larger is the change of temperature in an adiabatic process. In both gases the work raises the internal energy, so both get hotter.
 = near(2 ** .67, 1.59) and near(2 ** .4, 1.32)
 
 ## Heat, work and internal energy
@@ -203,14 +305,23 @@ Q. Q and W depend on the path between two states. What about Q − W?
 - It depends on the path even more
 - It is always zero
 - It is always positive
-> Q − W is the change of internal energy, and that is a property. This is how the first law shows that such a property exists.
+> **First law:** Q − W = ΔU (or ΔE, if the speed and the height change too).
+> **Why no path:** ΔU is the change of a property, so it depends only on the first and the last state. If path A has more work than path B, it also needs exactly as much more heat.
+> **Example:** path A with Q = 180, W = 130 and path B with Q = 90, W = 40 kJ both give 50 kJ.
+> **Others:** Q − W is zero only if the internal energy does not change, for example in a cycle. It is negative when the internal energy falls, as in an adiabatic expansion.
+> **Remember:** this is how the first law shows that the property internal energy exists.
 
 Q. A weight of 500 kg is lifted by 2 m. How much work is needed? (g = 9.81 m/s²)
 * 9.81 kJ
 - 1 kJ
 - 4.9 kJ
 - 98.1 kJ
-> W = mgh = 500 × 9.81 × 2 = 9,810 J.
+> **Given:** m = 500 kg, height h = 2 m, g = 9.81 m/s².
+> **Formula:** W = mgh
+> **Step 1:** weight = 500 × 9.81 = 4,905 N.
+> **Step 2:** W = 4,905 × 2 = 9,810 J = **9.81 kJ**.
+> **Mistake:** 1 kJ comes when g is forgotten (500 × 2 = 1,000). 4.9 kJ is the work for only 1 m.
+> **Remember:** the work does not depend on how fast the weight is lifted. The speed changes only the power.
 = near(500 * 9.81 * 2 / 1000, 9.81)
 
 Q. A car of 1,000 kg stops from a speed of 20 m/s. How much heat appears in the brakes?
@@ -218,7 +329,12 @@ Q. A car of 1,000 kg stops from a speed of 20 m/s. How much heat appears in the 
 - 20 kJ
 - 400 kJ
 - 100 kJ
-> $\frac{1}{2} m V^2$ = 0.5 × 1,000 × 400 = 200,000 J. At twice the speed it is four times as much.
+> **Given:** m = 1,000 kg, V = 20 m/s, final speed zero.
+> **Rule:** the whole kinetic energy turns into internal energy (heat) in the brakes: $\frac{1}{2} m V^2$.
+> **Step 1:** V² = 20 × 20 = 400 m²/s².
+> **Step 2:** 0.5 × 1,000 × 400 = 200,000 J = **200 kJ**.
+> **Mistake:** 400 kJ comes when the factor ½ is forgotten.
+> **Remember:** the speed counts with its square. At 40 m/s the heat would be four times as large, 800 kJ. That is why brakes get so hot after a stop from a high speed.
 = near(.5 * 1000 * 400 / 1000, 200)
 
 Q. 40 kJ of work is done on a gas and its internal energy rises by 30 kJ. Then
@@ -226,7 +342,12 @@ Q. 40 kJ of work is done on a gas and its internal energy rises by 30 kJ. Then
 - 10 kJ of heat enters the gas
 - 70 kJ of heat leaves the gas
 - 70 kJ of heat enters the gas
-> Q = ΔU + W = 30 + (−40) = −10 kJ.
+> **Signs:** work is done on the gas, so W = −40 kJ. The internal energy rises, so ΔU = +30 kJ.
+> **Formula:** Q = ΔU + W
+> **Calculation:** Q = 30 + (−40) = −10 kJ. The minus sign means that **10 kJ of heat leaves the gas**.
+> **Account:** 40 kJ come in, only 30 kJ stay inside, so 10 kJ must have gone out.
+> **Mistake:** 70 kJ comes from adding 30 and 40, when the work is taken with the wrong sign.
+> **Example:** a compressor with a cooled cylinder behaves like this.
 = 30 - 40 == -10
 
 Q. A system takes in heat at 5 kW and gives work at 3 kW. Its energy
@@ -234,7 +355,11 @@ Q. A system takes in heat at 5 kW and gives work at 3 kW. Its energy
 - rises at 8 kW
 - falls at 2 kW
 - stays the same
-> Energy in − energy out = change of the energy in the system: 5 − 3 = 2 kJ in each second.
+> **Given:** heat in = 5 kW, work out = 3 kW.
+> **Formula:** first law as a rate: $\frac{dE}{dt} = \dot{Q} - \dot{W}$
+> **Calculation:** 5 − 3 = +2 kW, so the energy **rises at 2 kW**.
+> **Meaning:** in each second 5 kJ come in and 3 kJ go out, so 2 kJ are stored.
+> **Others:** 8 kW comes from adding, as if the work also came in. The energy would stay the same only if both rates were equal, and it would fall at 2 kW if the work were the larger one by 2 kW.
 = 5 - 3 == 2
 
 Q. Water falls 100 m and all its energy turns into internal energy. By how much does the water warm up? (c = 4.187 kJ/kg·K)
@@ -242,7 +367,12 @@ Q. Water falls 100 m and all its energy turns into internal energy. By how much 
 - About 2.3 °C
 - About 23 °C
 - About 0.023 °C
-> gh = 981 J/kg and 981 ÷ 4,187 = 0.234 °C. It shows how much energy lies in a small change of temperature.
+> **Given:** h = 100 m, g = 9.81 m/s², c = 4.187 kJ/kg·K = 4,187 J/kg·K.
+> **Rule:** potential energy becomes internal energy: $m g h = m c \Delta T$. The mass cancels out.
+> **Step 1:** gh = 9.81 × 100 = 981 J/kg.
+> **Step 2:** ΔT = 981 ÷ 4,187 = 0.234 °C, **about 0.23 °C**.
+> **Mistake:** the other values are wrong by factors of 10, which happens when J and kJ are mixed up.
+> **Remember:** a small rise of temperature holds a lot of energy. To warm water by 1 °C it would have to fall about 427 m.
 = near(9.81 * 100 / 4187, .234)
 
 Q. A gas takes in 60 kJ of heat at a constant 300 kPa, and its volume grows by 0.06 m³. What is the change of its internal energy?
@@ -250,7 +380,11 @@ Q. A gas takes in 60 kJ of heat at a constant 300 kPa, and its volume grows by 0
 - 78 kJ
 - 60 kJ
 - 18 kJ
-> W = 300 × 0.06 = 18 kJ and ΔU = 60 − 18 = 42 kJ.
+> **Given:** Q = 60 kJ, P = 300 kPa (constant), ΔV = 0.06 m³.
+> **Step 1:** work of the gas = P ΔV = 300 × 0.06 = 18 kJ.
+> **Step 2:** first law: ΔU = Q − W = 60 − 18 = **42 kJ**.
+> **Mistake:** 78 kJ comes from adding the work to the heat. 18 kJ is only the work, and 60 kJ would be right only at constant volume.
+> **Remember:** at constant pressure the heat itself is the change of enthalpy, so here ΔH = 60 kJ and ΔU = 42 kJ.
 = near(60 - 300 * .06, 42)
 
 Q. An engine takes in 1,200 J of heat in each cycle and rejects 700 J. How much work does it give in a cycle?
@@ -258,7 +392,11 @@ Q. An engine takes in 1,200 J of heat in each cycle and rejects 700 J. How much 
 - 1,900 J
 - 700 J
 - 950 J
-> Over a cycle ΔU = 0, so W = 1,200 − 700 = 500 J.
+> **Rule:** in one complete cycle the engine comes back to its first state, so ΔU = 0 and the net work is equal to the net heat.
+> **Calculation:** W = $Q_1 - Q_2$ = 1,200 − 700 = **500 J**.
+> **Extra:** the thermal efficiency is 500 ÷ 1,200 = 41.7%.
+> **Mistake:** 1,900 J comes from adding the two heats, 950 J is their mean, and 700 J is the rejected heat and not the work.
+> **Remember:** the rejected heat can be made smaller, but by the second law never zero.
 = 1200 - 700 == 500
 
 Q. How much heat is needed to bring 1 kg of water from 20 °C to 100 °C? (c = 4.187 kJ/kg·K)
@@ -266,7 +404,12 @@ Q. How much heat is needed to bring 1 kg of water from 20 °C to 100 °C? (c = 4
 - 419 kJ
 - 80 kJ
 - 2,257 kJ
-> 4.187 × 80 = 335 kJ. By chance this is as much as the heat that melts 1 kg of ice. To boil the water away takes 2,257 kJ more.
+> **Given:** m = 1 kg, c = 4.187 kJ/kg·K, from 20 °C to 100 °C.
+> **Formula:** $Q = m c \Delta T$
+> **Step 1:** ΔT = 100 − 20 = 80 °C.
+> **Step 2:** Q = 1 × 4.187 × 80 = **335 kJ**.
+> **Mistake:** 419 kJ comes from taking 100 °C as the rise. 80 is only the rise of temperature. 2,257 kJ is the latent heat that is needed afterwards to boil the water away.
+> **Remember:** by chance 335 kJ is also the heat that melts 1 kg of ice at 0 °C.
 = near(4.187 * 80, 335)
 
 Q. Which of these equations is the first law for a closed system in differential form?
@@ -274,7 +417,11 @@ Q. Which of these equations is the first law for a closed system in differential
 - $dQ = \delta U + dW$
 - $\delta Q = dS + \delta W$
 - $\delta Q = T\,dU + \delta W$
-> δ marks small amounts of path functions (heat and work). d marks the change of a property, such as U.
+> **First law:** heat given = rise of internal energy + work done, in small steps: $\delta Q = dU + \delta W$.
+> **Signs δ and d:** heat and work are path functions, so their small amounts are written with δ (inexact differentials). U is a property, so its small change is written with d (exact differential).
+> **Others:** the form with dQ, δU and dW has the signs the wrong way round. The forms with dS or T dU mix in the entropy or the temperature, and their units do not even fit.
+> **Special case:** in a quasi-static process with boundary work only, $\delta Q = dU + P\,dV$.
+> **Remember:** in a cycle $\int dU = 0$ and the sum of all δQ is equal to the sum of all δW.
 
 ## Enthalpy, specific heats and throttling
 
@@ -283,21 +430,33 @@ Q. Enthalpy is
 - a path function like heat
 - a form of work
 - the same as entropy
-> It is made up of the properties U, P and V, so it is a property itself. Specific enthalpy has the unit kJ/kg.
+> **Rule:** H = U + PV. U, P and V are all properties, so their combination is a **property** too. Its value depends only on the state (point function).
+> **Result:** its change between two states is the same for every path, and over a cycle it is zero.
+> **Others:** heat and work are path functions. Enthalpy is equal to the heat only in a special case: the change ΔH at constant pressure. Entropy is another property with another unit (kJ/K).
+> **Units:** H in kJ is extensive, h in kJ/kg is intensive.
+> **Remember:** for this reason steam tables can list h for each state.
 
 Q. The small change of enthalpy dH is equal to
 * $dU + P\,dV + V\,dP$
 - $dU + P\,dV$
 - $dU - V\,dP$
 - $P\,dV + V\,dP$
-> It is the differential of U + PV. At constant pressure dP = 0, and dH = dU + P dV = δQ.
+> **Start:** H = U + PV.
+> **Step:** use the product rule for PV: d(PV) = P dV + V dP. So $dH = dU + P\,dV + V\,dP$.
+> **Others:** dU + P dV is the heat δQ of a quasi-static process. It is equal to dH only at constant pressure, when dP = 0. P dV + V dP is only d(PV), the part of U is missing.
+> **Use:** because dU + P dV = T dS, we get dH = T dS + V dP. For an isentropic flow machine this gives $dh = v\,dP$, the work of an ideal pump or compressor.
 
 Q. The enthalpy of air at 300 K is 300 kJ/kg. What is its internal energy? (R = 0.287 kJ/kg·K)
 * About 214 kJ/kg
 - About 386 kJ/kg
 - About 300 kJ/kg
 - About 86 kJ/kg
-> u = h − Pv = h − RT = 300 − 86.1 = 213.9 kJ/kg.
+> **Given:** h = 300 kJ/kg, T = 300 K, R = 0.287 kJ/kg·K.
+> **Formula:** h = u + Pv and Pv = RT, so u = h − RT.
+> **Step 1:** RT = 0.287 × 300 = 86.1 kJ/kg.
+> **Step 2:** u = 300 − 86.1 = 213.9 kJ/kg, **about 214 kJ/kg**.
+> **Mistake:** 386 comes from adding RT, and 86 is only the flow work Pv.
+> **Check:** h ÷ u = 300 ÷ 213.9 = 1.40, which is γ of air.
 = near(300 - .287 * 300, 213.9)
 
 Q. What is $c_p$ of a gas with R = 0.26 kJ/kg·K and γ = 1.4?
@@ -305,7 +464,13 @@ Q. What is $c_p$ of a gas with R = 0.26 kJ/kg·K and γ = 1.4?
 - 0.65 kJ/kg·K
 - 0.36 kJ/kg·K
 - 1.30 kJ/kg·K
-> $c_p = \frac{\gamma R}{\gamma - 1} = \frac{1.4 \times 0.26}{0.4} = 0.91$ kJ/kg·K. This gas is oxygen. Its $c_v$ is 0.65.
+> **Given:** R = 0.26 kJ/kg·K, γ = 1.4.
+> **Formula:** $c_p = \frac{\gamma R}{\gamma - 1}$
+> **Step 1:** γR = 1.4 × 0.26 = 0.364.
+> **Step 2:** 0.364 ÷ 0.4 = **0.91 kJ/kg·K**.
+> **Check:** $c_v$ = 0.26 ÷ 0.4 = 0.65, and 0.91 − 0.65 = 0.26 = R.
+> **Mistake:** 0.65 is $c_v$, and 0.36 comes when the division by γ − 1 is forgotten.
+> **Extra:** M = 8.314 ÷ 0.26 = 32 kg/kmol, so the gas is oxygen.
 = near(1.4 * .26 / .4, .91) and near(.26 / .4, .65)
 
 Q. The molar specific heat $\bar{C}_p$ of a diatomic ideal gas is
@@ -313,7 +478,11 @@ Q. The molar specific heat $\bar{C}_p$ of a diatomic ideal gas is
 - $\frac{5}{2} \bar{R}$
 - $\frac{3}{2} \bar{R}$
 - $\bar{R}$
-> $\bar{C}_v = \frac{5}{2}\bar{R}$ and $\bar{C}_p = \bar{C}_v + \bar{R}$. So γ = 7 ÷ 5 = 1.4.
+> **Diatomic gas:** the molecule moves in 3 directions and turns about 2 axes, so it has 5 degrees of freedom. Each gives $\frac{1}{2}\bar{R}$, so $\bar{C}_v = \frac{5}{2}\bar{R}$.
+> **Step:** $\bar{C}_p = \bar{C}_v + \bar{R} = \frac{7}{2}\bar{R}$.
+> **Value:** 3.5 × 8.314 = 29.1 kJ/kmol·K. For air, divided by 29 kg/kmol, this is about 1.005 kJ/kg·K.
+> **Others:** $\frac{5}{2}\bar{R}$ is $\bar{C}_v$ of this gas (and $\bar{C}_p$ of a monoatomic gas). $\frac{3}{2}\bar{R}$ is $\bar{C}_v$ of a monoatomic gas. $\bar{R}$ is the difference of the two.
+> **Remember:** γ = 7 ÷ 5 = 1.4.
 = near(7 / 5, 1.4)
 
 Q. Which gas has the largest specific heat $c_p$ per kilogram?
@@ -321,21 +490,33 @@ Q. Which gas has the largest specific heat $c_p$ per kilogram?
 - Helium
 - Air
 - Steam
-> About 14.3 kJ/kg·K for hydrogen, 5.2 for helium, 1.9 for steam and 1.0 for air. Large generators are cooled with hydrogen for this reason.
+> **Rule:** the molar specific heats of gases are similar, so per kilogram the lightest gas has the largest value. Hydrogen has the smallest molar mass (2 kg/kmol).
+> **Values** of $c_p$: hydrogen about 14.3, helium 5.2, steam about 1.9 and air 1.0 kJ/kg·K.
+> **Helium:** its molar mass is 4, twice that of hydrogen, and its single atoms store less energy than diatomic molecules. So its value is clearly smaller.
+> **Use:** large electric generators are cooled with hydrogen, because it carries away much heat and its low density gives little friction.
+> **Remember:** liquid water has 4.19 kJ/kg·K, so hydrogen gas is even above water.
 
 Q. Why is water used to cool engines?
 * It has a large specific heat
 - It has a low density
 - It has a very low boiling point
 - It is a good electrical conductor
-> 1 kg of water takes up 4.19 kJ for each degree. That is about four times as much as air.
+> **Why:** Q = mcΔT. Water has the **large specific heat** of 4.19 kJ/kg·K, so each kilogram carries away much heat with only a small rise of temperature.
+> **Compare:** 1 kg of water takes up about four times as much heat per degree as 1 kg of air (1.005 kJ/kg·K). Water is also about 800 times as dense, so a small pump is enough.
+> **Others:** its density is high, not low. Its boiling point of 100 °C is rather high, and this is useful for cooling. Electrical conductivity plays no part in the cooling.
+> **Remember:** the same property keeps the climate mild near the sea.
 
 Q. How much heat turns 1 kg of water at 30 °C into dry steam at 100 °C? ($c$ = 4.187 kJ/kg·K, $h_{fg}$ = 2,257 kJ/kg)
 * 2,550 kJ
 - 2,257 kJ
 - 293 kJ
 - 2,676 kJ
-> Sensible heat 4.187 × 70 = 293 kJ, and latent heat 2,257 kJ.
+> **Given:** 1 kg, from 30 °C to 100 °C, c = 4.187 kJ/kg·K, $h_{fg}$ = 2,257 kJ/kg.
+> **Step 1, sensible heat:** 4.187 × (100 − 30) = 4.187 × 70 = 293 kJ.
+> **Step 2, latent heat:** 1 × 2,257 = 2,257 kJ.
+> **Step 3, total:** 293 + 2,257 = **2,550 kJ**.
+> **Mistake:** 2,257 forgets to warm the water, 293 forgets the evaporation. 2,676 is the enthalpy of dry steam at 100 °C, counted from water at 0 °C.
+> **Remember:** always draw the steps: heat the water first, then evaporate it. About 89% of the heat is latent here.
 = near(4.187 * 70 + 2257, 2550)
 
 Q. How much heat turns 1 kg of ice at 0 °C into water at 100 °C? (L = 335 kJ/kg, $c$ = 4.187 kJ/kg·K)
@@ -343,7 +524,12 @@ Q. How much heat turns 1 kg of ice at 0 °C into water at 100 °C? (L = 335 kJ/k
 - 419 kJ
 - 335 kJ
 - 2,257 kJ
-> 335 kJ to melt it and 419 kJ to warm it up.
+> **Given:** 1 kg of ice at 0 °C, L = 335 kJ/kg, c = 4.187 kJ/kg·K.
+> **Step 1, melting at 0 °C:** 1 × 335 = 335 kJ.
+> **Step 2, warming from 0 °C to 100 °C:** 4.187 × 100 = 419 kJ.
+> **Step 3, total:** 335 + 419 = **754 kJ**.
+> **Mistake:** 419 kJ forgets the melting, 335 kJ forgets the warming. 2,257 kJ would be needed in addition only if the water were turned into steam.
+> **Remember:** during melting the temperature stays at 0 °C. Only the phase changes.
 = near(335 + 418.7, 754)
 
 Q. A gas flows through a partly closed valve in an insulated pipe. Which property has the same value on both sides?
@@ -351,63 +537,96 @@ Q. A gas flows through a partly closed valve in an insulated pipe. Which propert
 - Pressure
 - Entropy
 - Specific volume
-> There is no heat, no work and hardly any change of speed, so $h_1 = h_2$. The pressure falls, and the entropy rises.
+> **Process:** this is throttling. Insulated means no heat, a valve has no shaft so no work, and the speed changes very little.
+> **Energy equation:** $h_1 + 0 = h_2 + 0$, so the **enthalpy** is the same on both sides.
+> **Others:** the pressure falls because of friction and eddies in the narrow gap. The entropy rises, because the process is irreversible. The gas at the lower pressure takes more room, so the specific volume is larger.
+> **Remember:** exactly in the gap the speed is high and h is lower for a moment. So we say that the enthalpy is equal before and after the valve, not constant on the whole way.
 
 Q. An ideal gas is throttled from 10 bar to 1 bar. Its temperature
 * stays the same
 - falls a lot
 - rises a little
 - falls to one-tenth
-> The enthalpy of an ideal gas depends only on the temperature. Same enthalpy means same temperature. A real gas can cool down or warm up.
+> **Rule:** throttling keeps the enthalpy: $h_1 = h_2$.
+> **Ideal gas:** its enthalpy depends only on the temperature, $h = c_p T$. Same enthalpy means same temperature, so the temperature **stays the same**, whatever the fall of pressure is.
+> **Others:** one-tenth would come from using P ÷ T = constant, but this holds only at constant volume. Here the volume becomes 10 times as large. A strong fall of temperature happens in an expansion with work, as in a turbine.
+> **Remember:** a real gas can cool down or warm up a little in throttling (Joule–Thomson effect). For an ideal gas the coefficient is zero.
 
 Q. The Joule–Thomson coefficient is
 * $\left(\frac{\partial T}{\partial P}\right)_h$
 - $\left(\frac{\partial P}{\partial T}\right)_h$
 - $\left(\frac{\partial T}{\partial P}\right)_s$
 - $\left(\frac{\partial h}{\partial T}\right)_P$
-> It tells how the temperature changes with pressure in throttling, that is, at constant enthalpy.
+> **Definition:** $\mu = \left(\frac{\partial T}{\partial P}\right)_h$. It is the change of temperature for a small change of pressure while the enthalpy stays constant, that is, in throttling.
+> **Sign:** positive means that the gas cools when the pressure falls. Negative means that it gets warmer. Zero holds for an ideal gas and at the inversion temperature.
+> **Others:** the form with constant s describes an isentropic expansion. $\left(\frac{\partial h}{\partial T}\right)_P$ is the specific heat $c_p$. $\left(\frac{\partial P}{\partial T}\right)_h$ is the definition upside down.
+> **Remember:** on a T–P diagram it is the slope of a constant enthalpy line.
 
 Q. The Joule–Thomson coefficient of a gas is positive. What happens when the gas is throttled?
 * It gets colder
 - It gets hotter
 - Its temperature stays the same
 - Its pressure rises
-> The pressure falls, and a positive coefficient means that the temperature falls too. This cooling is used to make liquid air.
+> **Formula:** $\mu = \left(\frac{\partial T}{\partial P}\right)_h$, so for small changes ΔT = μ × ΔP.
+> **Sign:** in throttling the pressure always falls, so ΔP is negative. With a positive μ, ΔT is negative too: the gas **gets colder**.
+> **Others:** it would get hotter if μ were negative (hydrogen and helium at room temperature). The temperature stays the same only if μ = 0, as for an ideal gas. The pressure can never rise in a throttling valve.
+> **Use:** this cooling is used in the Linde process to make liquid air.
+> **Remember:** positive: cooling. Negative: heating. Zero: no change.
 
 Q. The Joule–Thomson coefficient of an ideal gas is
 * zero
 - one
 - infinite
 - equal to γ
-> The molecules of an ideal gas do not attract each other, so moving them apart needs no energy.
+> **Rule:** in throttling $h_1 = h_2$. For an ideal gas h depends only on T, so $T_1 = T_2$. The temperature does not change with the pressure, and $\mu = \left(\frac{\partial T}{\partial P}\right)_h$ = **0**.
+> **Why:** the molecules of an ideal gas do not attract each other. Moving them farther apart needs no energy, so the gas does not get colder.
+> **Real gas:** the forces between the molecules, and their own volume, cause a small cooling or heating.
+> **Others:** the value one or γ would mean a clear change of temperature in every throttling, which an ideal gas does not show.
 
 Q. At the inversion temperature of a gas the Joule–Thomson coefficient is
 * zero
 - positive
 - negative
 - infinite
-> Below the inversion temperature throttling cools the gas. Above it, throttling warms the gas.
+> **Definition:** the inversion temperature is the temperature at which the Joule–Thomson coefficient changes its sign. At this point it is exactly **zero**, so throttling neither cools nor warms the gas.
+> **Below it:** the coefficient is positive and throttling cools the gas.
+> **Above it:** the coefficient is negative and throttling warms the gas.
+> **Example:** most gases, such as nitrogen and oxygen, have a maximum inversion temperature far above room temperature. For hydrogen (about 200 K) and helium (about 40 K) it is far below.
+> **Remember:** to make a gas liquid by throttling, it must first be cooled below its inversion temperature.
 
 Q. Which gas gets warmer when it is throttled at room temperature?
 * Hydrogen
 - Nitrogen
 - Oxygen
 - Carbon dioxide
-> The inversion temperature of hydrogen (about 200 K) is below room temperature. The same holds for helium. They must be cooled first before throttling can make them liquid.
+> **Rule:** a gas gets warmer in throttling when its temperature is above its inversion temperature, because then the Joule–Thomson coefficient is negative.
+> **Hydrogen:** its maximum inversion temperature is only about 200 K (−73 °C). Room temperature (about 300 K) is above this, so **hydrogen** warms up.
+> **Others:** nitrogen, oxygen and carbon dioxide have inversion temperatures far above room temperature, so they get colder. With carbon dioxide from a cylinder one even gets dry ice.
+> **Remember:** helium behaves like hydrogen. Both must be cooled first, for example with liquid nitrogen, before throttling can make them liquid.
 
 Q. Wet steam is throttled to a low pressure. As a rule it
 * becomes drier
 - becomes wetter
 - turns into water
 - keeps its dryness fraction
-> At the lower pressure $h_f$ is smaller. The heat that becomes free evaporates the water drops. A throttling calorimeter is based on this.
+> **Rule:** throttling keeps the enthalpy: $h_{f1} + x_1 h_{fg1} = h_{f2} + x_2 h_{fg2}$.
+> **Why drier:** at the lower pressure the boiling temperature is lower, so the water drops need less sensible heat ($h_f$ is smaller). The heat that becomes free evaporates a part of the drops, and the dryness fraction rises.
+> **Result:** if the steam was not too wet at first, it even becomes superheated.
+> **Use:** the throttling calorimeter needs this. Behind the valve P and T of the superheated steam are measured, h is read from the table, and from $h_1 = h_2$ we get the dryness fraction before the valve.
+> **Remember:** very wet steam does not become superheated, so for it a separating calorimeter is put in front.
 
 Q. Steam at 10 bar is throttled and its enthalpy is found to be 2,680 kJ/kg. What was its dryness fraction? ($h_f$ = 763, $h_{fg}$ = 2,015 kJ/kg at 10 bar)
 * 0.95
 - 0.90
 - 0.85
 - 0.76
-> The enthalpy does not change: 2,680 = 763 + 2,015x, so x = 1,917 ÷ 2,015 = 0.95.
+> **Given:** h = 2,680 kJ/kg, at 10 bar $h_f$ = 763 and $h_{fg}$ = 2,015 kJ/kg.
+> **Rule:** in throttling the enthalpy does not change, so the steam at 10 bar also had 2,680 kJ/kg.
+> **Formula:** $h = h_f + x h_{fg}$, so $x = \frac{h - h_f}{h_{fg}}$
+> **Step 1:** 2,680 − 763 = 1,917 kJ/kg.
+> **Step 2:** x = 1,917 ÷ 2,015 = **0.95**.
+> **Meaning:** 95% of the mass was dry steam and 5% were water drops.
+> **Check:** x = 0.90 would give 763 + 0.9 × 2,015 = 2,577 kJ/kg, which is too little.
 = near((2680 - 763) / 2015, .951, .002)
 
 Q. What throttles the refrigerant in a household refrigerator?
@@ -415,21 +634,32 @@ Q. What throttles the refrigerant in a household refrigerator?
 - Compressor
 - Condenser
 - Evaporator
-> It is a long, very thin copper tube. Larger plants use an expansion valve. The pressure falls, and the liquid becomes cold.
+> **Why:** a **capillary tube** is a long, very thin copper tube. The friction of the refrigerant in it makes the pressure fall from the condenser pressure to the evaporator pressure, at nearly constant enthalpy. A part of the liquid evaporates and the rest becomes very cold.
+> **Others:** the compressor raises the pressure of the vapour. The condenser gives the heat to the room and turns the vapour into liquid. The evaporator takes the heat out of the cold space.
+> **Remember:** the capillary tube is cheap and has no moving part. Larger plants with a changing load use a thermostatic expansion valve instead.
 
 Q. Throttling is
 * an irreversible process
 - a reversible process
 - an isentropic process
 - a cycle
-> The pressure falls without any work being gained, and the gas cannot go back by itself. So the entropy rises.
+> **Why irreversible:** in the valve the fluid rubs and whirls, and its pressure falls without any work being gained. By itself the fluid never goes back to the high pressure. To bring it back, work is needed.
+> **Entropy:** no heat flows, but entropy is generated by the friction, so $s_2 > s_1$. So the process is not isentropic.
+> **What is constant:** the enthalpy before and after.
+> **Others:** a reversible expansion would need a machine that gains work, such as an ideal turbine. Throttling is a single process, not a cycle.
+> **Remember:** ideal gas, throttled from $P_1$ to $P_2$: $\Delta s = R \ln \frac{P_1}{P_2}$, which is always positive.
 
 Q. $c_p$ = 5.19 and $c_v$ = 3.11 kJ/kg·K are the values of a monoatomic gas. What is γ?
 * 1.67
 - 1.40
 - 2.08
 - 0.60
-> γ = 5.19 ÷ 3.11 = 1.67. The gas is helium. The difference, 2.08 kJ/kg·K, is its gas constant.
+> **Given:** $c_p$ = 5.19 and $c_v$ = 3.11 kJ/kg·K.
+> **Formula:** $\gamma = \frac{c_p}{c_v}$
+> **Calculation:** 5.19 ÷ 3.11 = **1.67**.
+> **Others:** 2.08 is the difference, which is the gas constant R in kJ/kg·K. 0.60 is the ratio upside down. 1.40 is the value of diatomic gases such as air.
+> **Extra:** M = 8.314 ÷ 2.08 = 4 kg/kmol, so the gas is helium.
+> **Remember:** 1.67 = 5 ÷ 3 is the value of all monoatomic gases.
 = near(5.19 / 3.11, 1.67) and near(5.19 - 3.11, 2.08)
 
 Q. The specific heat of water vapour is about 1.9 kJ/kg·K. The specific heat of liquid water is about
@@ -437,7 +667,10 @@ Q. The specific heat of water vapour is about 1.9 kJ/kg·K. The specific heat of
 - 2.1 kJ/kg·K
 - 1.0 kJ/kg·K
 - 0.5 kJ/kg·K
-> Ice has about 2.1 kJ/kg·K. Liquid water has one of the highest values of all common liquids.
+> **Value:** liquid water has c = 4.187 kJ/kg·K, **about 4.2 kJ/kg·K**. This is the same as 1 kcal/kg·°C.
+> **Others:** 2.1 is the value of ice and is close to that of water vapour (1.9). So both ice and steam have only about half the specific heat of the liquid. 1.0 is $c_p$ of air.
+> **Use:** liquid water has one of the highest values of all common liquids. So it is used for cooling engines, in hot-water bottles and in solar heaters.
+> **Example:** to warm 1 kg by 10 °C takes 42 kJ for water, but only about 21 kJ for ice.
 
 ## Nozzles, turbines and compressors (steady flow)
 
@@ -446,21 +679,33 @@ Q. In a steady flow the properties of the fluid
 - are the same at every point
 - change with time at every point
 - are zero at the outlet
-> The steam may have 40 bar at the inlet and 0.1 bar at the outlet of a turbine. The flow is steady if these values stay the same from hour to hour.
+> **Meaning:** steady means "the same at all times". At a fixed point the pressure, temperature, speed and density **do not change with time**. From one point to the next they may be very different.
+> **Example:** in a steam turbine the inlet may have 40 bar and the outlet 0.1 bar. The flow is steady if both values stay the same from hour to hour.
+> **Others:** "the same at every point" is the meaning of uniform, not of steady. Values that change with time belong to unsteady flow, for example when a turbine is started.
+> **Result:** in a steady flow the mass and the energy inside the control volume stay constant. So the mass flow in = the mass flow out.
 
 Q. The continuity equation for a steady flow through one pipe is
 * $\rho A V$ = constant
 - $\rho A V^2$ = constant
 - $P A V$ = constant
 - $\frac{A V}{\rho}$ = constant
-> It says that the same mass flows through each section in each second. For a liquid, where ρ is constant, A V is constant.
+> **Rule:** in a steady flow no mass is stored in the pipe. So the same mass passes through every section in each second: $\rho_1 A_1 V_1 = \rho_2 A_2 V_2$.
+> **Why this form:** A × V is the volume that passes in one second (m³/s). Multiplied by ρ (kg/m³) it gives the mass flow in kg/s.
+> **Liquid:** ρ is constant, so A V = constant. In half the area the speed is double.
+> **Others:** the form with V² has the unit of a force (momentum flow). P A V has the unit of power. A V divided by ρ has no useful meaning.
+> **Remember:** the continuity equation is the law of conservation of mass.
 
 Q. Water flows at 2 m/s through a pipe with an area of 0.01 m². What is the mass flow rate?
 * 20 kg/s
 - 2 kg/s
 - 0.02 kg/s
 - 200 kg/s
-> ρAV = 1,000 × 0.01 × 2 = 20 kg/s.
+> **Given:** V = 2 m/s, A = 0.01 m², water with ρ = 1,000 kg/m³.
+> **Formula:** $\dot{m} = \rho A V$
+> **Step 1:** volume flow = 0.01 × 2 = 0.02 m³/s (20 litres in one second).
+> **Step 2:** mass flow = 1,000 × 0.02 = **20 kg/s**.
+> **Mistake:** 0.02 is the volume flow in m³/s, not the mass flow. 2 and 200 are wrong by a factor of 10.
+> **Remember:** 1 m³ of water has a mass of 1,000 kg, so 1 litre has 1 kg.
 = near(1000 * .01 * 2, 20)
 
 Q. Air at 100 kPa and 300 K flows at 10 m/s through a duct of 0.1 m². What is the mass flow rate? (R = 0.287 kJ/kg·K)
@@ -468,7 +713,12 @@ Q. Air at 100 kPa and 300 K flows at 10 m/s through a duct of 0.1 m². What is t
 - 1.00 kg/s
 - 11.6 kg/s
 - 0.86 kg/s
-> Density = 100 ÷ (0.287 × 300) = 1.16 kg/m³, and 1.16 × 0.1 × 10 = 1.16 kg/s.
+> **Given:** P = 100 kPa, T = 300 K, V = 10 m/s, A = 0.1 m², R = 0.287 kJ/kg·K.
+> **Step 1, density:** $\rho = \frac{P}{RT}$ = 100 ÷ (0.287 × 300) = 100 ÷ 86.1 = 1.16 kg/m³.
+> **Step 2, volume flow:** A V = 0.1 × 10 = 1 m³/s.
+> **Step 3, mass flow:** 1.16 × 1 = **1.16 kg/s**.
+> **Mistake:** 1.00 is only the volume flow in m³/s. 0.86 comes from the density formula upside down.
+> **Remember:** for a gas always find the density from P and T first. For water it is simply 1,000 kg/m³.
 = near(100 / (.287 * 300) * .1 * 10, 1.16)
 
 Q. Why does the steady flow energy equation use enthalpy h and not internal energy u?
@@ -476,28 +726,45 @@ Q. Why does the steady flow energy equation use enthalpy h and not internal ener
 - h also contains the kinetic energy
 - h also contains the heat
 - h is always smaller than u
-> Fluid that enters must be pushed in, and fluid that leaves must be pushed out. This work Pv is added to u.
+> **Rule:** in an open system fluid must be pushed in at the inlet and out at the outlet. For 1 kg this **flow work** is Pv.
+> **Step:** each kilogram therefore brings u + Pv with it, and this sum is the enthalpy h = u + Pv. So the equation is written shorter with h.
+> **Equation:** $h_1 + \frac{V_1^2}{2} + g z_1 + q = h_2 + \frac{V_2^2}{2} + g z_2 + w$
+> **Others:** the kinetic energy $\frac{V^2}{2}$ and the heat q stand in the equation as separate terms, they are not in h. And h is larger than u, not smaller.
+> **Remember:** closed system: use u. Open system: use h.
 
 Q. A nozzle is used to
 * raise the speed of a fluid
 - raise the pressure of a fluid
 - raise the temperature of a fluid
 - measure the temperature of a fluid
-> The enthalpy and the pressure fall, and the kinetic energy rises. Steam turbines and rockets have nozzles.
+> **Work of a nozzle:** it is a duct whose shape makes a fluid faster. The pressure and the enthalpy fall, and the kinetic energy rises: a nozzle **raises the speed**.
+> **Energy equation:** no heat and no shaft work, so $\frac{V_2^2 - V_1^2}{2} = h_1 - h_2$.
+> **Others:** the pressure is raised by a pump, a compressor or a diffuser. The temperature of a gas falls in a nozzle, because h falls. Temperature is measured by a thermometer or a thermocouple.
+> **Use:** steam and gas turbines, rockets, Pelton wheels, injectors and garden hoses.
+> **Remember:** nozzle: P falls, V rises. Diffuser: V falls, P rises.
 
 Q. In a diffuser
 * the speed falls and the pressure rises
 - the speed rises and the pressure falls
 - the speed and the pressure fall
 - the speed and the pressure rise
-> It is the opposite of a nozzle. A centrifugal pump has one behind its impeller, and a jet engine has one at its inlet.
+> **Work of a diffuser:** it slows a fluid down. The kinetic energy becomes enthalpy, so **the speed falls and the pressure rises**.
+> **Energy equation:** $h_2 - h_1 = \frac{V_1^2 - V_2^2}{2}$ (no heat, no shaft work).
+> **Others:** rising speed with falling pressure is the nozzle. By the energy equation the speed and the pressure cannot both rise, or both fall in the ideal case, when no work and no heat is exchanged.
+> **Use:** behind the impeller of a centrifugal pump or compressor, at the inlet of a jet engine, and as the draft tube of a water turbine.
+> **Remember:** below the speed of sound a diffuser is a duct that gets wider.
 
 Q. Steam enters a nozzle with a very low speed. Its enthalpy falls by 180 kJ/kg. What is the speed at the outlet?
 * 600 m/s
 - 424 m/s
 - 300 m/s
 - 19 m/s
-> $V = \sqrt{2 \times 180,000}$ = 600 m/s. The fall of enthalpy must be put in J/kg.
+> **Given:** fall of enthalpy Δh = 180 kJ/kg = 180,000 J/kg, inlet speed nearly zero.
+> **Formula:** $\frac{V_2^2}{2} = \Delta h$, so $V_2 = \sqrt{2 \Delta h}$
+> **Step 1:** 2 × 180,000 = 360,000 m²/s².
+> **Step 2:** $V_2 = \sqrt{360000}$ = **600 m/s**.
+> **Mistake:** 19 m/s comes when Δh is left in kJ/kg (√360). 424 m/s comes when the factor 2 is forgotten (√180,000).
+> **Shortcut:** 44.72 × √180 = 44.72 × 13.42 = 600 m/s.
 = near(sqrt(2 * 180000), 600)
 
 Q. With the enthalpy drop Δh in kJ/kg, the speed at the outlet of a nozzle in m/s is
@@ -505,7 +772,12 @@ Q. With the enthalpy drop Δh in kJ/kg, the speed at the outlet of a nozzle in m
 - $4.43 \sqrt{\Delta h}$
 - $\sqrt{2 \Delta h}$
 - $1000 \sqrt{\Delta h}$
-> $\sqrt{2 \times 1000} = 44.72$. The formula holds when the speed at the inlet is very small.
+> **Start:** for a nozzle with a very small inlet speed $\frac{V^2}{2} = \Delta h$ with Δh in J/kg.
+> **Step 1:** Δh in kJ/kg must be multiplied by 1,000: $V = \sqrt{2 \times 1000 \times \Delta h}$.
+> **Step 2:** √2,000 = 44.72, so $V = 44.72 \sqrt{\Delta h}$.
+> **Others:** $\sqrt{2 \Delta h}$ is right only if Δh is put in J/kg. 4.43 is √(2 × 9.81) and belongs to the speed of water under a head, $V = 4.43 \sqrt{H}$.
+> **Example:** Δh = 100 kJ/kg gives 447 m/s.
+> **Remember:** if the inlet speed $V_1$ is not small: $V_2 = \sqrt{2000\,\Delta h + V_1^2}$.
 = near(sqrt(2000), 44.72)
 
 Q. Air enters a diffuser at 200 m/s and almost stops. By how much does its enthalpy rise?
@@ -513,7 +785,13 @@ Q. Air enters a diffuser at 200 m/s and almost stops. By how much does its entha
 - 40 kJ/kg
 - 2 kJ/kg
 - 200 kJ/kg
-> $\frac{V^2}{2} = \frac{200^2}{2}$ = 20,000 J/kg. The temperature of the air rises by about 20 °C.
+> **Given:** $V_1$ = 200 m/s, $V_2$ nearly 0.
+> **Formula:** $h_2 - h_1 = \frac{V_1^2 - V_2^2}{2}$
+> **Step 1:** 200² = 40,000 m²/s².
+> **Step 2:** 40,000 ÷ 2 = 20,000 J/kg = **20 kJ/kg**.
+> **Extra:** the temperature of the air rises by 20 ÷ 1.005 = 19.9 °C.
+> **Mistake:** 40 kJ/kg comes when the division by 2 is forgotten.
+> **Remember:** 1 kJ/kg = 1,000 m²/s², so the kinetic energy in kJ/kg is V² ÷ 2,000.
 = near(200 ** 2 / 2 / 1000, 20) and near(20 / 1.005, 19.9)
 
 Q. Which energy crosses the wall of an ideal nozzle?
@@ -521,14 +799,23 @@ Q. Which energy crosses the wall of an ideal nozzle?
 - Only shaft work
 - Only heat
 - Both heat and shaft work
-> A nozzle has no moving part, and the fluid passes so fast that hardly any heat can flow.
+> **Work:** a nozzle has no rotating part and no shaft, so there is **no shaft work**.
+> **Heat:** the fluid passes in a very short time and the wall is small, so there is almost **no heat transfer**. An ideal nozzle is taken as adiabatic.
+> **Result:** the energy equation keeps only enthalpy and kinetic energy: $h_1 + \frac{V_1^2}{2} = h_2 + \frac{V_2^2}{2}$. Energy changes its form inside the nozzle but does not cross the wall.
+> **Others:** shaft work is found in turbines and compressors, heat in boilers and condensers.
+> **Remember:** the ideal nozzle is also free of friction, so the flow in it is isentropic.
 
 Q. Steam enters an insulated turbine with 3,200 kJ/kg and leaves with 2,400 kJ/kg. The flow is 5 kg/s. What is the power?
 * 4 MW
 - 0.8 MW
 - 16 MW
 - 28 MW
-> P = 5 × (3,200 − 2,400) = 4,000 kW. Changes of speed and height are left out.
+> **Given:** $h_1$ = 3,200 kJ/kg, $h_2$ = 2,400 kJ/kg, mass flow = 5 kg/s, no heat loss.
+> **Formula:** $P = \dot{m} (h_1 - h_2)$
+> **Step 1:** fall of enthalpy = 3,200 − 2,400 = 800 kJ/kg.
+> **Step 2:** P = 5 × 800 = 4,000 kJ/s = 4,000 kW = **4 MW**.
+> **Mistake:** 0.8 MW is the power for only 1 kg/s. 16 MW takes only the inlet enthalpy (5 × 3,200), and 28 MW adds the two enthalpies.
+> **Remember:** the changes of speed and height are small compared with 800 kJ/kg, so they are left out.
 = 5 * 800 == 4000
 
 Q. Steam loses 800 kJ/kg of enthalpy in a turbine, and 20 kJ/kg of heat escapes through the casing. What is the work?
@@ -536,7 +823,12 @@ Q. Steam loses 800 kJ/kg of enthalpy in a turbine, and 20 kJ/kg of heat escapes 
 - 820 kJ/kg
 - 800 kJ/kg
 - 20 kJ/kg
-> The fall of enthalpy is shared between work and lost heat: 800 − 20 = 780 kJ/kg.
+> **Given:** fall of enthalpy = 800 kJ/kg, heat lost q = −20 kJ/kg.
+> **Formula:** $q - w = h_2 - h_1$, so $w = (h_1 - h_2) + q$
+> **Calculation:** w = 800 − 20 = **780 kJ/kg**.
+> **Meaning:** the energy that the steam gives up is shared between the useful work and the heat that escapes through the casing.
+> **Mistake:** 820 comes from adding the lost heat, as if it came in. 800 would be right for a perfectly insulated turbine.
+> **Remember:** turbine casings are insulated to keep this loss small.
 = 800 - 20 == 780
 
 Q. An adiabatic compressor takes in 2 kg/s of air at 300 K and delivers it at 450 K. What power does it need? ($c_p$ = 1.005 kJ/kg·K)
@@ -544,7 +836,12 @@ Q. An adiabatic compressor takes in 2 kg/s of air at 300 K and delivers it at 45
 - About 151 kW
 - About 215 kW
 - About 905 kW
-> P = 2 × 1.005 × 150 = 301.5 kW. Use $c_p$, because it is a flow: the work is equal to the rise of enthalpy.
+> **Given:** mass flow = 2 kg/s, $T_1$ = 300 K, $T_2$ = 450 K, $c_p$ = 1.005 kJ/kg·K, no heat.
+> **Formula:** $P = \dot{m} c_p (T_2 - T_1)$
+> **Step 1:** ΔT = 450 − 300 = 150 K.
+> **Step 2:** P = 2 × 1.005 × 150 = 301.5 kW, **about 302 kW**.
+> **Mistake:** 215 kW comes from using $c_v$ = 0.718. 151 kW is the power for only 1 kg/s. 905 kW uses 450 K instead of the difference.
+> **Remember:** a compressor is a flow machine, so its work is the rise of enthalpy and needs $c_p$. The value $c_v$ belongs to a closed system.
 = near(2 * 1.005 * 150, 301.5)
 
 Q. The work of a reversible steady flow machine for 1 kg of fluid is
@@ -552,14 +849,23 @@ Q. The work of a reversible steady flow machine for 1 kg of fluid is
 - $\int P\,dv$
 - $\int T\,ds$
 - $\int v\,dT$
-> $\int P\,dv$ belongs to a closed system. On a P–v diagram the flow work is the area beside the pressure axis.
+> **Derivation:** energy equation: δq − δw = dh. For a reversible process δq = T ds and T ds = dh − v dP. So δw = −v dP and $w = -\int v\,dP$.
+> **Sign:** in a turbine the pressure falls (dP negative), so the work is positive. In a compressor or pump it is negative, that is, work goes in.
+> **Others:** $\int P\,dv$ is the displacement work of a closed system. $\int T\,ds$ is the reversible heat. $\int v\,dT$ is not a work at all.
+> **Diagram:** the steady flow work is the area between the curve and the pressure axis.
+> **Remember:** changes of speed and height are left out here.
 
 Q. A pump raises the pressure of water from 1 bar to 51 bar. What is the ideal work? (v = 0.001 m³/kg)
 * 5 kJ/kg
 - 50 kJ/kg
 - 0.5 kJ/kg
 - 500 kJ/kg
-> w = v(P₂ − P₁) = 0.001 × 5,000 = 5 kJ/kg, with the pressure in kPa.
+> **Given:** $P_1$ = 1 bar = 100 kPa, $P_2$ = 51 bar = 5,100 kPa, v = 0.001 m³/kg.
+> **Formula:** $w = \int v\,dP = v (P_2 - P_1)$, because v of water is nearly constant.
+> **Step 1:** rise of pressure = 5,100 − 100 = 5,000 kPa.
+> **Step 2:** w = 0.001 × 5,000 = **5 kJ/kg**.
+> **Mistake:** the other values are wrong by factors of 10, which happens when bar is not changed correctly into kPa.
+> **Remember:** 10 bar cost only 1 kJ/kg with water. Therefore the pump work in a steam power plant is very small compared with the turbine work.
 = near(.001 * (5100 - 100), 5)
 
 Q. Why does a pump need much less work than a compressor for the same rise of pressure?
@@ -567,21 +873,33 @@ Q. Why does a pump need much less work than a compressor for the same rise of pr
 - A liquid has a much smaller density
 - A liquid is always hotter
 - A pump has no moving parts
-> w = ∫v dP. One kilogram of steam at 1 atm takes up about 1,700 times as much room as one kilogram of water.
+> **Formula:** the ideal work of both machines is $w = \int v\,dP$. For the same rise of pressure only the specific volume v decides.
+> **Compare:** water has v of about 0.001 m³/kg and steam at 1 atm about 1.67 m³/kg, so 1 kg of steam takes about 1,700 times as much room. To press a **small volume** needs little work.
+> **Others:** the density of a liquid is much larger, not smaller. The temperature is not the reason. A pump has moving parts, for example an impeller or a piston.
+> **Use:** this is why the steam in a power plant is first turned into water in the condenser and only then brought to the boiler pressure.
 
 Q. In a boiler with steady flow, the heat added to each kilogram is equal to
 * the rise of enthalpy
 - the rise of internal energy
 - the work done
 - the rise of pressure
-> There is no shaft work in a boiler. Kinetic and potential energy hardly change.
+> **Energy equation:** $q - w = (h_2 - h_1)$ + changes of kinetic and potential energy.
+> **Boiler:** it has no shaft, so w = 0. The changes of speed and height are very small. So $q = h_2 - h_1$: the heat is equal to the **rise of enthalpy**.
+> **Others:** the rise of internal energy would be right for a closed rigid vessel. Here fluid flows, and the flow work Pv grows strongly when water becomes steam. The pressure hardly changes in a boiler.
+> **Example:** feed water with 400 kJ/kg becomes steam with 3,200 kJ/kg, so the heat is 2,800 kJ/kg.
+> **Remember:** the same holds for superheaters, condensers and heat exchangers.
 
 Q. Steam enters a condenser with 2,300 kJ/kg and leaves as water with 200 kJ/kg. The flow is 2 kg/s. How much heat is rejected?
 * 4,200 kW
 - 2,100 kW
 - 5,000 kW
 - 1,050 kW
-> 2 × (2,300 − 200) = 4,200 kW. The cooling water carries it away.
+> **Given:** $h_1$ = 2,300 kJ/kg, $h_2$ = 200 kJ/kg, mass flow = 2 kg/s.
+> **Formula:** $\dot{Q} = \dot{m} (h_1 - h_2)$, because a condenser has no shaft work.
+> **Step 1:** fall of enthalpy = 2,300 − 200 = 2,100 kJ/kg.
+> **Step 2:** heat = 2 × 2,100 = **4,200 kW**.
+> **Mistake:** 2,100 is the value for only 1 kg/s, 5,000 comes from adding the two enthalpies, and 1,050 from dividing by 2.
+> **Remember:** the cooling water takes this heat. In a steam power plant the condenser is the place of the largest heat rejection.
 = 2 * 2100 == 4200
 
 Q. In a well-insulated heat exchanger, the heat lost by the hot fluid
@@ -589,14 +907,22 @@ Q. In a well-insulated heat exchanger, the heat lost by the hot fluid
 - is twice the heat gained by the cold fluid
 - is equal to the shaft work
 - leaves the heat exchanger to the surroundings
-> No work is done and nothing escapes. So the enthalpy that one fluid loses is gained by the other.
+> **System:** draw the boundary round the whole heat exchanger. It is well insulated and has no shaft, so neither heat nor work crosses it.
+> **Energy balance:** the enthalpy that the hot fluid loses must all go to the cold fluid: $\dot{m}_h (h_1 - h_2)_h = \dot{m}_c (h_2 - h_1)_c$. The two heats are **equal**.
+> **Others:** twice the heat would create energy from nothing. Shaft work does not exist here, and heat to the surroundings is stopped by the insulation.
+> **Care:** equal heat does not mean equal change of temperature. The fluid with the smaller value of mass flow × specific heat changes its temperature more.
 
 Q. 2 kg/s of oil ($c$ = 2 kJ/kg·K) cools by 42 °C. It warms 1 kg/s of water ($c$ = 4.2 kJ/kg·K). By how much does the water get warmer?
 * 40 °C
 - 42 °C
 - 84 °C
 - 20 °C
-> Heat = 2 × 2 × 42 = 168 kW, and 168 ÷ 4.2 = 40 °C.
+> **Given:** oil 2 kg/s, c = 2 kJ/kg·K, cools by 42 °C. Water 1 kg/s, c = 4.2 kJ/kg·K.
+> **Rule:** heat lost by the oil = heat gained by the water.
+> **Step 1:** heat from the oil = 2 × 2 × 42 = 168 kW.
+> **Step 2:** rise for the water = 168 ÷ (1 × 4.2) = **40 °C**.
+> **Mistake:** 42 °C would mean that both fluids change equally, but their values of mass flow × c are 4 and 4.2 kW/K. 20 °C comes when the oil flow is taken as 1 kg/s.
+> **Remember:** the water has the slightly larger value, so its temperature changes slightly less.
 = near(2 * 2 * 42 / 4.2, 40)
 
 Q. The speed of a fluid is 100 m/s. What is its kinetic energy?
@@ -604,7 +930,12 @@ Q. The speed of a fluid is 100 m/s. What is its kinetic energy?
 - 10 kJ/kg
 - 50 kJ/kg
 - 5,000 kJ/kg
-> $\frac{V^2}{2000}$ = 10,000 ÷ 2,000 = 5 kJ/kg. Compared with steam at 3,000 kJ/kg this is small, so it is often left out.
+> **Given:** V = 100 m/s.
+> **Formula:** kinetic energy of 1 kg = $\frac{V^2}{2}$ in J/kg, or $\frac{V^2}{2000}$ in kJ/kg.
+> **Step 1:** 100² = 10,000 m²/s².
+> **Step 2:** 10,000 ÷ 2 = 5,000 J/kg = **5 kJ/kg**.
+> **Mistake:** 5,000 is the right number in J/kg, but not in kJ/kg. 10 comes when the factor ½ is forgotten.
+> **Remember:** compared with steam of about 3,000 kJ/kg this is small, so it is often left out. In nozzles with 500 m/s and more (125 kJ/kg) it must be counted.
 = near(100 ** 2 / 2000, 5)
 
 Q. A fluid rises by 100 m. Its potential energy grows by about
@@ -612,7 +943,12 @@ Q. A fluid rises by 100 m. Its potential energy grows by about
 - 10 kJ/kg
 - 100 kJ/kg
 - 0.1 kJ/kg
-> gz = 9.81 × 100 = 981 J/kg. In steam turbines and nozzles this term is nearly always left out. In water power stations it is the main one.
+> **Given:** rise z = 100 m, g = 9.81 m/s².
+> **Formula:** potential energy of 1 kg = gz
+> **Step 1:** 9.81 × 100 = 981 J/kg.
+> **Step 2:** 981 ÷ 1,000 = 0.981 kJ/kg, **about 1 kJ/kg**.
+> **Others:** 10, 100 and 0.1 are wrong by factors of 10. 981 J must be divided by 1,000 to get kJ.
+> **Remember:** in a steam turbine the height changes only by a few metres, so gz is nearly always left out against some hundred kJ/kg of enthalpy. In a water power station the height is the main source of energy.
 = near(9.81 * 100 / 1000, .981)
 
 Q. 2 m³/s of water falls 50 m into a turbine. What is the largest possible power? (g = 9.81 m/s²)
@@ -620,7 +956,13 @@ Q. 2 m³/s of water falls 50 m into a turbine. What is the largest possible powe
 - 98.1 kW
 - 490 kW
 - 1,962 kW
-> ρgQH = 1,000 × 9.81 × 2 × 50 = 981,000 W.
+> **Given:** Q = 2 m³/s, H = 50 m, ρ = 1,000 kg/m³, g = 9.81 m/s².
+> **Formula:** P = ρgQH
+> **Step 1:** mass flow = 1,000 × 2 = 2,000 kg/s.
+> **Step 2:** energy of 1 kg = gH = 9.81 × 50 = 490.5 J/kg.
+> **Step 3:** P = 2,000 × 490.5 = 981,000 W = **981 kW**.
+> **Mistake:** 490 kW is the power for only 1 m³/s, and 1,962 kW is twice the right value.
+> **Remember:** this is the limit without losses. A real turbine with an overall efficiency of 90% would give about 883 kW.
 = near(1000 * 9.81 * 2 * 50 / 1000, 981)
 
 Q. The isentropic efficiency of a turbine is
@@ -628,14 +970,22 @@ Q. The isentropic efficiency of a turbine is
 - isentropic work ÷ actual work
 - actual work ÷ heat added
 - outlet enthalpy ÷ inlet enthalpy
-> Friction makes the actual work smaller. For a compressor it is the other way round: isentropic work ÷ actual work. So both values stay below 1.
+> **Rule:** an efficiency compares the real machine with the ideal one so that the value stays below 1.
+> **Turbine:** it gives work, and friction makes the actual work smaller than the isentropic work. So $\eta_t = \frac{w_{\text{actual}}}{w_{\text{isentropic}}} = \frac{h_1 - h_2}{h_1 - h_{2s}}$.
+> **Compressor:** it needs work, and friction makes the actual work larger. So here it is the other way round: isentropic work ÷ actual work.
+> **Others:** work ÷ heat added is the thermal efficiency of a whole cycle, not of a turbine. The ratio of the enthalpies is no efficiency.
+> **Remember:** always divide the smaller work by the larger one.
 
 Q. The ideal work of a turbine is 800 kJ/kg and the real work is 680 kJ/kg. What is its isentropic efficiency?
 * 85%
 - 80%
 - 68%
 - 118%
-> 680 ÷ 800 = 0.85.
+> **Given:** ideal (isentropic) work = 800 kJ/kg, real work = 680 kJ/kg.
+> **Formula:** turbine: $\eta = \frac{w_{\text{actual}}}{w_{\text{isentropic}}}$
+> **Calculation:** 680 ÷ 800 = 0.85 = **85%**.
+> **Meaning:** 120 kJ/kg are not gained as work. This energy stays in the steam, which leaves with a higher enthalpy than in the ideal case.
+> **Mistake:** 118% comes from dividing the wrong way round (800 ÷ 680). An efficiency above 100% is always a sign of an error.
 = near(680 / 800, .85)
 
 Q. The ideal work of a compressor is 200 kJ/kg and its isentropic efficiency is 80%. What is the real work?
@@ -643,7 +993,12 @@ Q. The ideal work of a compressor is 200 kJ/kg and its isentropic efficiency is 
 - 160 kJ/kg
 - 200 kJ/kg
 - 280 kJ/kg
-> A real compressor needs more work: 200 ÷ 0.8 = 250 kJ/kg.
+> **Given:** isentropic work = 200 kJ/kg, efficiency = 80% = 0.8.
+> **Formula:** compressor: $\eta = \frac{w_{\text{isentropic}}}{w_{\text{actual}}}$, so $w_{\text{actual}} = \frac{w_{\text{isentropic}}}{\eta}$
+> **Calculation:** 200 ÷ 0.8 = **250 kJ/kg**.
+> **Check:** a real compressor needs more work than the ideal one, so the answer must be larger than 200.
+> **Mistake:** 160 kJ/kg comes from multiplying 200 × 0.8. This is the rule for a turbine.
+> **Remember:** turbine: multiply by the efficiency. Compressor and pump: divide by it.
 = near(200 / .8, 250)
 
 Q. Because of friction in an adiabatic turbine, the steam at the outlet has
@@ -651,14 +1006,24 @@ Q. Because of friction in an adiabatic turbine, the steam at the outlet has
 - a lower enthalpy than in the ideal case
 - the same enthalpy as in the ideal case
 - a lower entropy than at the inlet
-> Less work is taken out, so more energy stays in the steam. The entropy at the outlet is higher than at the inlet.
+> **Energy equation:** adiabatic turbine: $w = h_1 - h_2$, so $h_2 = h_1 - w$.
+> **Friction:** it makes the work w smaller. So less energy is taken out of the steam and more stays in it: the outlet enthalpy is **higher than in the ideal case**.
+> **Entropy:** friction generates entropy, so the entropy at the outlet is higher than at the inlet, not lower. In the ideal case it would be the same.
+> **On the h–s diagram:** the ideal expansion is a vertical line downwards. The real one goes down to the right and ends higher on the same pressure line.
+> **Effect:** the steam leaves a little drier or hotter than in the ideal case.
 
 Q. What is the ideal work to compress 1 kg of air isothermally from 1 bar to 5 bar at 300 K? (R = 0.287 kJ/kg·K, ln 5 = 1.609)
 * 138.6 kJ
 - 86.1 kJ
 - 430.5 kJ
 - 175 kJ
-> $w = RT \ln \frac{P_2}{P_1}$ = 0.287 × 300 × 1.609 = 138.6 kJ/kg. An adiabatic compressor would need about 176 kJ/kg.
+> **Given:** T = 300 K, $\frac{P_2}{P_1}$ = 5, R = 0.287 kJ/kg·K, ln 5 = 1.609.
+> **Formula:** isothermal: $w = RT \ln \frac{P_2}{P_1}$
+> **Step 1:** RT = 0.287 × 300 = 86.1 kJ/kg.
+> **Step 2:** w = 86.1 × 1.609 = 138.5, with all decimals **138.6 kJ**.
+> **Mistake:** 86.1 is only RT, and 430.5 comes from multiplying by 5 instead of ln 5.
+> **Compare:** an adiabatic compressor would need about 176 kJ/kg, because the hot air takes up more room.
+> **Remember:** isothermal compression needs the least work, so compressors are cooled.
 = near(.287 * 300 * ln(5), 138.6) and near(1.005 * 300 * (5 ** (.4 / 1.4) - 1), 176, .01)
 
 Q. Hot and cold water are mixed in a shower: 1 kg/s at 60 °C and 2 kg/s at 15 °C. What is the temperature of the mixture?
@@ -666,7 +1031,12 @@ Q. Hot and cold water are mixed in a shower: 1 kg/s at 60 °C and 2 kg/s at 15 �
 - 37.5 °C
 - 45 °C
 - 25 °C
-> (1 × 60 + 2 × 15) ÷ 3 = 90 ÷ 3 = 30 °C.
+> **Given:** 1 kg/s at 60 °C and 2 kg/s at 15 °C, the same liquid, no heat loss.
+> **Formula:** $T = \frac{m_1 T_1 + m_2 T_2}{m_1 + m_2}$ (the specific heat cancels out)
+> **Step 1:** 1 × 60 + 2 × 15 = 60 + 30 = 90.
+> **Step 2:** 90 ÷ 3 = **30 °C**.
+> **Check:** the hot water loses 1 × 30 and the cold water gains 2 × 15, both 30 parts.
+> **Mistake:** 37.5 °C is the simple mean and is right only for equal flows. 45 °C comes when the two flows are interchanged.
 = near((60 + 30) / 3, 30)
 
 Q. Air (γ = 1.4) flows through a nozzle. At which ratio of throat pressure to inlet pressure does it reach the speed of sound?
@@ -674,7 +1044,13 @@ Q. Air (γ = 1.4) flows through a nozzle. At which ratio of throat pressure to i
 - 0.833
 - 0.700
 - 1.400
-> It is the critical pressure ratio $\left(\frac{2}{\gamma + 1}\right)^{\frac{\gamma}{\gamma - 1}}$. A still lower pressure behind the nozzle cannot bring more mass through: the nozzle is choked.
+> **Rule:** the speed of sound is reached in the throat at the critical pressure ratio $\left(\frac{2}{\gamma + 1}\right)^{\frac{\gamma}{\gamma - 1}}$.
+> **Step 1:** 2 ÷ (1.4 + 1) = 0.833.
+> **Step 2:** exponent = 1.4 ÷ 0.4 = 3.5.
+> **Step 3:** $0.833^{3.5}$ = **0.528**.
+> **Others:** 0.833 is the ratio of the temperatures at the throat and the inlet, and 1.400 is γ itself. A ratio above 1 is impossible here, because the pressure falls.
+> **Choking:** a still lower pressure behind the nozzle brings no more mass through. The mass flow has its largest value.
+> **Remember:** in exam books: air 0.528, superheated steam 0.546, dry saturated steam 0.577.
 = near((2 / 2.4) ** 3.5, .528)
 
 Q. To get a speed above that of sound, a nozzle must be
@@ -682,26 +1058,41 @@ Q. To get a speed above that of sound, a nozzle must be
 - converging only
 - diverging, then converging
 - a straight tube
-> The narrowest section, the throat, has the speed of sound. Rockets and the nozzles of steam turbines (de Laval) have this form.
+> **Converging part:** below the speed of sound a gas becomes faster when the duct gets narrower. The highest speed that it can reach at the narrowest section (the throat) is the speed of sound.
+> **Diverging part:** above the speed of sound the gas expands so strongly that the duct must get wider to make it still faster.
+> **So:** a **converging, then diverging** nozzle is needed. It is called the de Laval nozzle.
+> **Others:** a converging nozzle alone ends at the speed of sound (Mach 1). Diverging first would slow the subsonic flow down. In a straight tube friction alone cannot bring it above the speed of sound.
+> **Use:** rockets, supersonic wind tunnels and steam turbines with a large fall of pressure.
 
 Q. Filling a gas cylinder from a pipeline is
 * an unsteady flow process
 - a steady flow process
 - a closed system process
 - a cycle
-> The mass and the energy inside the cylinder change with time. The same is true when a cylinder is emptied.
+> **Why unsteady:** gas flows in, but nothing flows out. So the mass, the pressure and the energy inside the cylinder **change with time**.
+> **Others:** in a steady flow process the mass inside stays constant. A closed system has a fixed mass, but here gas crosses the boundary. A cycle would bring the gas back to its first state.
+> **Equation:** for an insulated cylinder: $m_2 u_2 - m_1 u_1 = (m_2 - m_1) h_{\text{pipe}}$.
+> **Remember:** filling and emptying of tanks, and the starting of a machine, are unsteady. A turbine, pump or boiler that runs at constant load is steady.
 
 Q. Which device has shaft work but, in the ideal case, no heat transfer?
 * Turbine
 - Boiler
 - Condenser
 - Heat exchanger
-> Turbines, compressors and pumps work with shaft power. Boilers, condensers and heat exchangers work with heat.
+> **Turbine:** it has a rotor with a shaft, so it gives shaft work. The fluid passes quickly and the casing is insulated, so the ideal turbine is adiabatic: $w = h_1 - h_2$.
+> **Others:** boiler, condenser and heat exchanger are the opposite. They exist to transfer heat and have no shaft: $q = h_2 - h_1$.
+> **Same group:** compressors and pumps are also taken as adiabatic in the ideal case, but they take in shaft work.
+> **Remember:** work devices: turbine, compressor, pump, fan. Heat devices: boiler, condenser, evaporator. Neither work nor heat: nozzle, diffuser, throttle valve.
 
 Q. Gas enters an insulated compressor at 300 K. With a certain pressure ratio the ideal outlet temperature is 600 K. What is the ideal work? ($c_p$ = 1 kJ/kg·K)
 * 300 kJ/kg
 - 600 kJ/kg
 - 214 kJ/kg
 - 900 kJ/kg
-> $w = c_p (T_2 - T_1) = 1 \times 300 = 300$ kJ/kg.
+> **Given:** $T_1$ = 300 K, $T_2$ = 600 K, $c_p$ = 1 kJ/kg·K, no heat.
+> **Formula:** $w = h_2 - h_1 = c_p (T_2 - T_1)$
+> **Step 1:** rise of temperature = 600 − 300 = 300 K.
+> **Step 2:** w = 1 × 300 = **300 kJ/kg**.
+> **Mistake:** 600 uses the final temperature instead of the difference, 900 adds the two temperatures. 214 comes from $c_v$ (1 ÷ 1.4 = 0.714), which belongs to a closed system.
+> **Remember:** the real work is larger. With an isentropic efficiency of 75% it would be 300 ÷ 0.75 = 400 kJ/kg.
 = 600 - 300 == 300

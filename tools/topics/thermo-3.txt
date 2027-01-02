@@ -5,28 +5,40 @@ Q. Heat cannot flow by itself from a cold body to a hot body. Whose statement of
 - Kelvin and Planck
 - Joule
 - Carnot
-> A refrigerator does move heat from cold to hot, but not by itself: it needs work.
+> **Clausius statement:** it is impossible to build a device that works in a cycle and has no other effect than moving heat from a colder body to a hotter body. In short: heat does not flow from cold to hot by itself.
+> **Refrigerator:** it does move heat from cold to hot, but not by itself. Its compressor takes in work, so the statement is not broken.
+> **Others:** Kelvin and Planck speak about engines: no cyclic engine can turn all the heat of a single reservoir into work. Joule stands for the equality of heat and work (first law). Carnot studied the best possible engine.
+> **Remember:** Clausius = refrigerator and heat pump, Kelvin–Planck = heat engine.
 
 Q. An inventor plans a ship that cools the sea water and turns all of this heat into work. What would it be?
 * A perpetual motion machine of the second kind
 - A perpetual motion machine of the first kind
 - A Carnot engine
 - A heat pump
-> Energy would be conserved, so the first law is kept. But an engine with only one heat reservoir breaks the Kelvin–Planck statement.
+> **First law:** the work would be equal to the heat taken from the sea, so energy is conserved and the first law is kept.
+> **Second law:** the engine would have only one reservoir (the sea) and no colder sink. The Kelvin–Planck statement forbids this. So it would be a **perpetual motion machine of the second kind** (PMM-2), with an efficiency of 100%.
+> **Others:** a machine of the first kind creates energy from nothing. A Carnot engine has two reservoirs and rejects heat to the colder one. A heat pump takes in work, it does not give work.
+> **Remember:** energy alone is not enough, a difference of temperature is needed to get work.
 
 Q. A machine that breaks the Clausius statement
 * also breaks the Kelvin–Planck statement
 - does not break the Kelvin–Planck statement
 - breaks only the first law
 - is called a Carnot refrigerator
-> The two statements are equivalent. If one could be broken, the other one could be broken as well.
+> **Rule:** the two statements of the second law are equivalent. If one of them could be broken, the other one could be broken too.
+> **Proof:** suppose heat $Q_2$ flows from cold to hot by itself (Clausius broken). Next to it an engine takes $Q_1$ from the hot body, gives work and rejects exactly $Q_2$ to the cold body. Then the cold body has no change at all, and the engine gives the work $Q_1 - Q_2$ with heat from one reservoir only. This breaks the **Kelvin–Planck statement**.
+> **Others:** the first law is not broken, because the energy account is right. A Carnot refrigerator obeys both statements, because it takes in work.
 
 Q. An engine takes in 500 kJ of heat and rejects 300 kJ. What is its thermal efficiency?
 * 40%
 - 60%
 - 67%
 - 25%
-> $\eta = \frac{W}{Q_1} = \frac{500 - 300}{500} = 0.4$.
+> **Given:** heat taken in $Q_1$ = 500 kJ, heat rejected $Q_2$ = 300 kJ.
+> **Step 1:** work W = $Q_1 - Q_2$ = 500 − 300 = 200 kJ.
+> **Step 2:** $\eta = \frac{W}{Q_1}$ = 200 ÷ 500 = 0.4 = **40%**.
+> **Mistake:** 60% is the rejected part (300 ÷ 500). 67% comes from dividing the work by the rejected heat (200 ÷ 300).
+> **Remember:** below the line always stands the heat that we pay for, the heat from the source: $\eta = 1 - \frac{Q_2}{Q_1}$.
 = near(200 / 500, .4)
 
 Q. The Carnot cycle is made up of
@@ -34,21 +46,33 @@ Q. The Carnot cycle is made up of
 - two isothermal and two isochoric processes
 - two isobaric and two isentropic processes
 - two isochoric and two isentropic processes
-> Heat is added and rejected at constant temperature. Isothermal with isochoric is the Stirling cycle, isobaric with isentropic the Brayton cycle.
+> **Cycle:** isothermal expansion (heat comes in at $T_1$), isentropic expansion (the temperature falls to $T_2$), isothermal compression (heat goes out at $T_2$), isentropic compression (the temperature rises to $T_1$ again).
+> **So:** **two isothermal and two isentropic** processes, all reversible. On the T–s diagram this is a rectangle.
+> **Others:** two isothermal and two isochoric: Stirling cycle. Two isobaric and two isentropic: Brayton (Joule) cycle. Two isochoric and two isentropic: Otto cycle.
+> **Remember:** heat is exchanged only in the isothermal parts. Therefore the efficiency depends only on the two temperatures.
 
 Q. Two reversible engines work between the same two temperatures, one with air and one with steam. Their efficiencies are
 * equal
 - higher for air
 - higher for steam
 - equal to 100%
-> This is the Carnot theorem. The efficiency of a reversible engine depends only on the two temperatures and not on the working fluid.
+> **Carnot theorem:** all reversible engines between the same two temperatures have the **same efficiency**, and no engine between them can have a higher one.
+> **Formula:** $\eta = 1 - \frac{T_2}{T_1}$. Only the two temperatures are in it, nothing about the working fluid.
+> **Why:** if one of them were better, it could drive the other one backwards as a refrigerator. Then heat would flow from cold to hot without work, which breaks the second law.
+> **Others:** air or steam makes no difference. 100% would need a sink at 0 K.
+> **Remember:** in real engines the fluid does matter, because real cycles are not Carnot cycles.
 
 Q. What is the efficiency of a Carnot engine between 500 K and 300 K?
 * 40%
 - 60%
 - 67%
 - 50%
-> $1 - \frac{300}{500} = 0.4$.
+> **Given:** source $T_1$ = 500 K, sink $T_2$ = 300 K.
+> **Formula:** $\eta = 1 - \frac{T_2}{T_1}$
+> **Step 1:** 300 ÷ 500 = 0.6.
+> **Step 2:** 1 − 0.6 = 0.4 = **40%**.
+> **Mistake:** 60% is only the ratio of the temperatures, that is, the part of the heat that is rejected. 67% comes from dividing the difference by the lower temperature (200 ÷ 300).
+> **Remember:** the temperatures must be in kelvin. If they are given in °C, first add 273.
 = near(1 - 300 / 500, .4)
 
 Q. An inventor claims an efficiency of 50% for an engine between 600 K and 330 K. This claim is
@@ -56,7 +80,11 @@ Q. An inventor claims an efficiency of 50% for an engine between 600 K and 330 K
 - possible for a real engine
 - possible only for a reversible engine
 - possible only with steam
-> The Carnot limit is $1 - \frac{330}{600} = 45\%$. No engine can be better than that.
+> **Method:** compare the claim with the Carnot efficiency between the same temperatures.
+> **Step 1:** $\eta = 1 - \frac{330}{600}$ = 1 − 0.55 = 0.45 = 45%.
+> **Step 2:** the claim of 50% is above this limit, so the engine is **impossible**. It would break the second law.
+> **Others:** a reversible engine has exactly 45%, a real one has less. The working fluid, steam or anything else, does not change the limit.
+> **Remember:** claim below the Carnot value: possible. Equal: reversible (only ideal). Above: impossible.
 = near(1 - 330 / 600, .45)
 
 Q. The COP of a refrigerator is the ratio of
@@ -64,14 +92,22 @@ Q. The COP of a refrigerator is the ratio of
 - the work to the heat removed from the cold space
 - the heat rejected to the room to the work
 - the heat removed to the heat rejected
-> We pay for the work and we want the cooling. For a heat pump the wanted effect is the heat given to the room.
+> **Rule:** COP = wanted effect ÷ work that we pay for.
+> **Refrigerator:** we want the cooling, so $COP_R = \frac{Q_2}{W}$, the **heat removed from the cold space ÷ work**.
+> **Others:** heat rejected to the room ÷ work is the COP of a heat pump, because there the heating is wanted. Work ÷ heat removed is the reciprocal. Heat removed ÷ heat rejected leaves out the work.
+> **Carnot value:** $COP_R = \frac{T_2}{T_1 - T_2}$.
+> **Remember:** the COP is not called efficiency, because it is often more than 1. A COP of 3 means 3 kW of cooling for 1 kW of power.
 
 Q. A refrigerator has a COP of 4. What is the COP of the same machine as a heat pump between the same temperatures?
 * 5
 - 3
 - 4
 - 0.25
-> $COP_{HP} = COP_R + 1$, because the work also ends up as heat in the room.
+> **Energy balance:** the heat given to the room is the heat from the cold space and the work: $Q_1 = Q_2 + W$.
+> **Step:** divide by W: $\frac{Q_1}{W} = \frac{Q_2}{W} + 1$, so $COP_{HP} = COP_R + 1$.
+> **Calculation:** 4 + 1 = **5**.
+> **Meaning:** for 1 kW of power the machine takes 4 kW from the cold side and gives 5 kW to the warm side.
+> **Mistake:** 3 comes from subtracting 1. This is the right step in the other direction, from heat pump to refrigerator.
 = 4 + 1 == 5
 
 Q. The COP of a heat pump is always
@@ -79,14 +115,22 @@ Q. The COP of a heat pump is always
 - less than 1
 - equal to 1
 - equal to zero
-> The room gets the heat from outside and the work as well. So even a bad heat pump gives at least as much as an electric heater.
+> **Energy balance:** the room gets the heat $Q_2$ from outside and also the work W: $Q_1 = Q_2 + W$.
+> **Step:** $COP_{HP} = \frac{Q_1}{W} = 1 + \frac{Q_2}{W}$. Because $Q_2$ is larger than zero, the COP is **more than 1**.
+> **Others:** exactly 1 is the value of an electric heater, which only turns its work into heat. Less than 1 would mean that energy is lost somewhere, and zero would mean no heating at all.
+> **Remember:** the COP of a refrigerator can be more or less than 1. The COP of a heat pump is always larger by 1.
 
 Q. What is the largest possible COP of a heat pump that keeps a room at 300 K when it is 270 K outside?
 * 10
 - 9
 - 1.1
 - 0.1
-> $\frac{T_1}{T_1 - T_2} = \frac{300}{30} = 10$. As a refrigerator it would have 9.
+> **Given:** room $T_1$ = 300 K, outside $T_2$ = 270 K.
+> **Formula:** the largest COP is that of the Carnot heat pump: $COP_{HP} = \frac{T_1}{T_1 - T_2}$
+> **Step 1:** difference = 300 − 270 = 30 K.
+> **Step 2:** 300 ÷ 30 = **10**.
+> **Mistake:** 9 is the value as a refrigerator (270 ÷ 30). 0.1 is the efficiency of a Carnot engine between these temperatures, and 1.1 is the ratio 300 ÷ 270.
+> **Remember:** real heat pumps reach much less, about 3 to 5.
 = near(300 / 30, 10)
 
 Q. A Carnot engine has an efficiency of 25%. It is run backwards as a refrigerator. What is its COP?
@@ -94,7 +138,12 @@ Q. A Carnot engine has an efficiency of 25%. It is run backwards as a refrigerat
 - 4
 - 0.75
 - 1.33
-> $COP_{HP} = \frac{1}{\eta} = 4$ and $COP_R = 4 - 1 = 3$.
+> **Given:** efficiency of the engine = 25% = 0.25.
+> **Step 1:** as a heat pump the same reversible machine has $COP_{HP} = \frac{1}{\eta}$ = 1 ÷ 0.25 = 4.
+> **Step 2:** $COP_R = COP_{HP} - 1$ = 4 − 1 = **3**.
+> **In one step:** $COP_R = \frac{1 - \eta}{\eta}$ = 0.75 ÷ 0.25 = 3.
+> **Picture:** the engine takes in 100 kJ, gives 25 kJ of work and rejects 75 kJ. Run backwards it takes 75 kJ from the cold side with 25 kJ of work: 75 ÷ 25 = 3.
+> **Mistake:** 4 is the COP as a heat pump, 0.75 is only 1 − η.
 = 1 / .25 - 1 == 3
 
 Q. Two Carnot engines work in series between 900 K and 400 K and have equal efficiencies. What is the temperature between them?
@@ -102,7 +151,12 @@ Q. Two Carnot engines work in series between 900 K and 400 K and have equal effi
 - 650 K
 - 500 K
 - 700 K
-> $T = \sqrt{T_1 T_3} = \sqrt{900 \times 400} = 600$ K. Each engine then has an efficiency of 33.3%.
+> **Given:** $T_1$ = 900 K, $T_3$ = 400 K, equal efficiencies.
+> **Step 1:** $1 - \frac{T}{T_1} = 1 - \frac{T_3}{T}$, so $\frac{T}{T_1} = \frac{T_3}{T}$ and $T^2 = T_1 T_3$.
+> **Step 2:** $T = \sqrt{900 \times 400} = \sqrt{360000}$ = **600 K**.
+> **Check:** first engine 1 − 600 ÷ 900 = 33.3%, second engine 1 − 400 ÷ 600 = 33.3%.
+> **Mistake:** 650 K is the simple mean. It is right for equal work, not for equal efficiency.
+> **Remember:** equal efficiency: geometric mean (root of the product). Equal work: arithmetic mean.
 = near(sqrt(900 * 400), 600) and near(1 - 600 / 900, 1 - 400 / 600)
 
 Q. Two Carnot engines work in series between 900 K and 400 K and give equal work. What is the temperature between them?
@@ -110,7 +164,12 @@ Q. Two Carnot engines work in series between 900 K and 400 K and give equal work
 - 600 K
 - 500 K
 - 450 K
-> For equal work the temperature is the mean: (900 + 400) ÷ 2 = 650 K. For equal efficiency it would be 600 K.
+> **Given:** $T_1$ = 900 K, $T_3$ = 400 K, equal work.
+> **Rule:** in Carnot engines the heat is proportional to the absolute temperature. So the work is proportional to the difference of the temperatures.
+> **Step 1:** equal work means $T_1 - T = T - T_3$.
+> **Step 2:** T = (900 + 400) ÷ 2 = **650 K**.
+> **Check:** 900 − 650 = 250 K and 650 − 400 = 250 K.
+> **Mistake:** 600 K is the geometric mean √(900 × 400). It is right for equal efficiency. 500 K is only the difference 900 − 400.
 = (900 + 400) / 2 == 650
 
 Q. Why is the Carnot cycle not used in real engines?
@@ -118,35 +177,52 @@ Q. Why is the Carnot cycle not used in real engines?
 - Its efficiency is lower than that of other cycles
 - It needs two working fluids
 - It breaks the first law
-> One piston cannot move very slowly and then very fast in the same stroke. The Carnot cycle is the yardstick for other cycles.
+> **Why:** in the isothermal parts heat must flow over a vanishingly small temperature difference, so the piston must move **very slowly**. In the adiabatic parts no heat may flow, so it must move **very fast**. One piston cannot do both in the same stroke.
+> **Also:** the work of one cycle would be small for the size of the engine, so friction would use up a large part of it.
+> **Others:** its efficiency is the highest possible between two temperatures, not lower. It needs only one working fluid, and it obeys the first law.
+> **Use:** the Carnot cycle is the yardstick with which real cycles are compared.
 
 Q. Which of these would be a reversible heat transfer?
 * Across a vanishingly small temperature difference
 - From a flame to water
 - From hot water to ice
 - Through a brick wall in winter
-> A tiny change could turn its direction. Such a transfer would be endlessly slow, so real heat transfer is always irreversible.
+> **Rule:** heat transfer is reversible only if a tiny change of temperature can turn its direction. This needs a **vanishingly small difference of temperature**.
+> **Price:** with such a small difference the heat flows endlessly slowly. So it is only an ideal case, as in the isothermal parts of the Carnot cycle.
+> **Others:** a flame and water differ by many hundred degrees, hot water and ice by tens of degrees, and the two sides of a brick wall in winter also differ clearly. In all three cases the heat never flows back by itself, so they are irreversible.
+> **Remember:** the larger the difference of temperature is, the more entropy is generated.
 
 Q. A Carnot engine could have an efficiency of 100% only if
 * its sink were at 0 K
 - its source were at 1,000 K
 - its friction were zero
 - its fluid were an ideal gas
-> $\eta = 1 - \frac{T_2}{T_1}$ is 1 only for $T_2 = 0$ K, and such a sink does not exist.
+> **Formula:** $\eta = 1 - \frac{T_2}{T_1}$. The value is 1 (100%) only if $\frac{T_2}{T_1} = 0$, that is, if the **sink is at 0 K**.
+> **Why impossible:** a sink at absolute zero does not exist and cannot be made (third law).
+> **Others:** a source at 1,000 K with a sink at 300 K gives only 70%. A Carnot engine has no friction anyway, and still its efficiency is below 100%. An ideal gas as the fluid changes nothing.
+> **Remember:** not friction but the second law sets this limit. An engine must always reject some heat.
 
 Q. A body that can give or take any amount of heat without a change of its temperature is called
 * a thermal reservoir
 - a working fluid
 - a heat engine
 - a regenerator
-> The atmosphere, the sea and a large river come close to it. A source gives heat and a sink takes it.
+> **Definition:** a **thermal reservoir** is so large that its temperature does not change when it gives or takes heat.
+> **Examples:** the atmosphere, the sea and a large river come close to it. In a calculation a furnace with a constant temperature is taken as one too.
+> **Names:** the hot reservoir that gives heat is the source, the cold one that takes heat is the sink.
+> **Others:** the working fluid goes round in the engine and changes its temperature. A heat engine turns a part of the heat into work. A regenerator stores heat for a short time and gives it back to the fluid in the same cycle.
 
 Q. A reversible engine takes in 800 kJ at 800 K and rejects heat at 300 K. How much heat does it reject?
 * 300 kJ
 - 500 kJ
 - 800 kJ
 - 375 kJ
-> $\frac{Q_2}{Q_1} = \frac{T_2}{T_1}$, so $Q_2 = 800 \times \frac{300}{800} = 300$ kJ. The work is 500 kJ.
+> **Given:** $Q_1$ = 800 kJ, $T_1$ = 800 K, $T_2$ = 300 K, reversible engine.
+> **Formula:** $\frac{Q_2}{Q_1} = \frac{T_2}{T_1}$, so $Q_2 = Q_1 \times \frac{T_2}{T_1}$
+> **Calculation:** 800 × 300 ÷ 800 = **300 kJ**.
+> **Extra:** the work is 800 − 300 = 500 kJ, and the efficiency is 500 ÷ 800 = 62.5%.
+> **Mistake:** 500 kJ is the work, not the rejected heat.
+> **Remember:** in a reversible engine $\frac{Q_1}{T_1} = \frac{Q_2}{T_2}$, so the entropy taken in is equal to the entropy given out.
 = near(800 * 300 / 800, 300)
 
 Q. Lord Kelvin based the absolute temperature scale on the Carnot cycle. What is special about this scale?
@@ -154,14 +230,21 @@ Q. Lord Kelvin based the absolute temperature scale on the Carnot cycle. What is
 - It depends on mercury
 - It has no zero point
 - It can have negative values
-> The ratio of two temperatures is the ratio of the two heats of a reversible engine. No property of a gas or a liquid is needed.
+> **Idea:** for a reversible engine $\frac{T_1}{T_2} = \frac{Q_1}{Q_2}$. By the Carnot theorem this ratio is the same for every working fluid. So the temperature can be defined by heats alone, and the scale **does not depend on any substance**.
+> **Others:** a mercury thermometer depends on how mercury expands, and with another liquid the readings between the fixed points differ a little. The Kelvin scale does have a zero point, absolute zero. Therefore it has no negative values like the Celsius scale.
+> **Remember:** it is called the thermodynamic temperature scale. It agrees with the scale of an ideal gas thermometer.
 
 Q. A cold store has a COP of 3 and removes 9 kW of heat. What power does it need?
 * 3 kW
 - 27 kW
 - 6 kW
 - 12 kW
-> W = 9 ÷ 3 = 3 kW. The heat rejected to the surroundings is 9 + 3 = 12 kW.
+> **Given:** COP = 3, heat removed $Q_2$ = 9 kW.
+> **Formula:** $COP_R = \frac{Q_2}{W}$, so $W = \frac{Q_2}{COP_R}$
+> **Calculation:** 9 ÷ 3 = **3 kW**.
+> **Extra:** the heat rejected to the surroundings is 9 + 3 = 12 kW, so 12 kW is not the power.
+> **Mistake:** 27 kW comes from multiplying instead of dividing, and 6 kW from subtracting.
+> **Remember:** the larger the COP, the smaller the power for the same cooling.
 = 9 / 3 == 3
 
 Q. An electric room heater takes 1 kW and gives 1 kW of heat. How much heat does a heat pump with a COP of 4 give with the same 1 kW?
@@ -169,7 +252,12 @@ Q. An electric room heater takes 1 kW and gives 1 kW of heat. How much heat does
 - 1 kW
 - 0.25 kW
 - 5 kW
-> 3 kW of it comes from the cold air outside. That is why heat pumps save electricity.
+> **Given:** COP = 4, W = 1 kW.
+> **Formula:** $COP_{HP} = \frac{Q_1}{W}$, so $Q_1 = COP_{HP} \times W$
+> **Calculation:** 4 × 1 = **4 kW**.
+> **Where it comes from:** 1 kW is the electrical energy, and the other 3 kW are taken from the cold air outside. So the energy is conserved.
+> **Mistake:** 5 kW would be right if 4 were the COP as a refrigerator. 0.25 kW comes from dividing 1 by 4.
+> **Remember:** for the same heat the heat pump needs only a quarter of the electricity of the heater.
 = 4 * 1 == 4
 
 Q. An engine with an efficiency of 25% gives 20 kW. How much heat does it need per second?
@@ -177,7 +265,12 @@ Q. An engine with an efficiency of 25% gives 20 kW. How much heat does it need p
 - 5 kJ
 - 20 kJ
 - 60 kJ
-> $Q_1 = \frac{20}{0.25} = 80$ kJ/s. It rejects 60 kJ each second.
+> **Given:** efficiency = 25% = 0.25, power = 20 kW = 20 kJ/s.
+> **Formula:** $\eta = \frac{W}{Q_1}$, so $Q_1 = \frac{W}{\eta}$
+> **Calculation:** 20 ÷ 0.25 = **80 kJ** in each second.
+> **Extra:** the heat rejected is 80 − 20 = 60 kJ in each second.
+> **Mistake:** 5 kJ comes from multiplying 20 × 0.25. The heat taken in must always be larger than the work. 60 kJ is only the rejected heat.
+> **Remember:** an efficiency of 25% means: one part work, three parts lost heat.
 = near(20 / .25, 80)
 
 Q. An engine gives 84 kW with an efficiency of 40%. Its fuel has a calorific value of 42 MJ/kg. What is the fuel consumption?
@@ -185,7 +278,12 @@ Q. An engine gives 84 kW with an efficiency of 40%. Its fuel has a calorific val
 - 7.2 kg/h
 - 5 kg/h
 - 45 kg/h
-> Heat = 84 ÷ 0.4 = 210 kW. Fuel = 210 ÷ 42,000 = 0.005 kg/s = 18 kg/h.
+> **Given:** power = 84 kW, efficiency = 0.40, calorific value = 42 MJ/kg = 42,000 kJ/kg.
+> **Step 1:** heat needed = 84 ÷ 0.4 = 210 kW = 210 kJ/s.
+> **Step 2:** fuel per second = 210 ÷ 42,000 = 0.005 kg/s.
+> **Step 3:** fuel per hour = 0.005 × 3,600 = **18 kg/h**.
+> **Mistake:** 7.2 kg/h comes when the efficiency is forgotten (84 ÷ 42,000 × 3,600).
+> **Extra:** the specific fuel consumption is 18 ÷ 84 = 0.214 kg/kWh.
 = near(84 / .4 / 42000 * 3600, 18)
 
 Q. What is the COP of a Carnot refrigerator between 240 K and 300 K?
@@ -193,7 +291,12 @@ Q. What is the COP of a Carnot refrigerator between 240 K and 300 K?
 - 5
 - 0.8
 - 0.25
-> $\frac{T_2}{T_1 - T_2} = \frac{240}{60} = 4$.
+> **Given:** cold space $T_2$ = 240 K, surroundings $T_1$ = 300 K.
+> **Formula:** $COP_R = \frac{T_2}{T_1 - T_2}$
+> **Step 1:** difference = 300 − 240 = 60 K.
+> **Step 2:** 240 ÷ 60 = **4**.
+> **Mistake:** 5 is the COP as a heat pump (300 ÷ 60). 0.8 is only the ratio 240 ÷ 300, and 0.25 is the reciprocal of 4.
+> **Remember:** for the refrigerator the lower temperature stands on top, for the heat pump the higher one. Below the line is always the difference.
 = near(240 / 60, 4)
 
 Q. A maker claims a COP of 6 for a refrigerator between 250 K and 300 K. The claim is
@@ -201,7 +304,11 @@ Q. A maker claims a COP of 6 for a refrigerator between 250 K and 300 K. The cla
 - true, because the limit is 6
 - true for a very good machine
 - false, because a COP is never above 1
-> $\frac{250}{50} = 5$ is the largest COP between these temperatures. Real machines reach much less.
+> **Method:** compare the claim with the Carnot value between the same temperatures.
+> **Calculation:** $COP_R = \frac{250}{300 - 250}$ = 250 ÷ 50 = 5.
+> **Result:** no refrigerator can be better than the reversible one, so a COP of 6 is **false, because the limit is 5**.
+> **Others:** 6 is the limit for a heat pump (300 ÷ 50), not for a refrigerator. Even a very good machine stays below the limit. A COP above 1 is quite normal, so this is no reason against the claim.
+> **Remember:** real machines reach much less than the Carnot value.
 = near(250 / 50, 5)
 
 Q. The outside temperature rises on a hot day. What happens to the COP of an air conditioner?
@@ -209,21 +316,33 @@ Q. The outside temperature rises on a hot day. What happens to the COP of an air
 - It rises
 - It stays the same
 - It becomes zero
-> The machine must lift the heat over a larger temperature difference. So it needs more power for the same cooling.
+> **Formula:** $COP_R = \frac{T_2}{T_1 - T_2}$, with $T_2$ for the room and $T_1$ for the outside.
+> **Why it falls:** on a hot day $T_1$ is higher and the difference $T_1 - T_2$ is larger, so the COP **falls**. The machine must lift the heat through a larger difference of temperature.
+> **Example:** ideal case with the room at 300 K: outside 310 K gives 30, outside 320 K gives only 15.
+> **Result:** just when most cooling is wanted, the air conditioner needs more power for each kilowatt of cooling.
+> **Remember:** keep the outdoor unit in the shade and its condenser clean, so that the heat can leave at a lower temperature.
 
 Q. Both temperatures of a Carnot engine are doubled on the Kelvin scale. Its efficiency
 * stays the same
 - becomes double
 - becomes half
 - becomes zero
-> Only the ratio $\frac{T_2}{T_1}$ counts, and it does not change.
+> **Formula:** $\eta = 1 - \frac{T_2}{T_1}$. Only the ratio of the two temperatures counts.
+> **Step:** with both doubled, $\frac{2 T_2}{2 T_1} = \frac{T_2}{T_1}$. The ratio does not change, so the efficiency **stays the same**.
+> **Example:** 300 K and 500 K give 40%. 600 K and 1,000 K also give 1 − 0.6 = 40%.
+> **Trap:** the difference of the temperatures does become double, but so does $T_1$, and $\eta = \frac{T_1 - T_2}{T_1}$.
+> **Remember:** multiplying both by the same number changes nothing. Adding the same number to both lowers the efficiency.
 
 Q. Both temperatures of a Carnot engine are raised by 100 K. Its efficiency
 * falls
 - rises
 - stays the same
 - becomes 100%
-> $\eta = \frac{T_1 - T_2}{T_1}$. The difference stays the same, but $T_1$ is larger. Example: 500/300 K gives 40%, 600/400 K gives 33.3%.
+> **Formula:** $\eta = \frac{T_1 - T_2}{T_1}$
+> **Why it falls:** adding 100 K to both temperatures leaves the difference as it is, but $T_1$ below the line becomes larger. So the efficiency **falls**.
+> **Example:** 500 K and 300 K give 200 ÷ 500 = 40%. 600 K and 400 K give 200 ÷ 600 = 33.3%.
+> **Others:** it would stay the same if both were multiplied by the same number. It would rise if only the source became hotter or only the sink colder.
+> **Remember:** to lower the sink by some degrees helps more than to raise the source by the same number of degrees.
 = near(1 - 400 / 600, .333)
 
 Q. In which order do the processes of a Carnot engine follow each other?
@@ -231,42 +350,63 @@ Q. In which order do the processes of a Carnot engine follow each other?
 - Isothermal expansion, isothermal compression, adiabatic expansion, adiabatic compression
 - Adiabatic expansion, isothermal expansion, adiabatic compression, isothermal compression
 - Isothermal compression, adiabatic expansion, isothermal expansion, adiabatic compression
-> Heat is taken in during the isothermal expansion and rejected during the isothermal compression. The adiabatic parts change the temperature.
+> **Step 1, isothermal expansion:** the gas takes in heat at $T_1$ and does work.
+> **Step 2, adiabatic expansion:** no heat, the gas does more work and cools from $T_1$ to $T_2$.
+> **Step 3, isothermal compression:** the gas gives off heat at $T_2$.
+> **Step 4, adiabatic compression:** no heat, the gas is warmed from $T_2$ to $T_1$ and the cycle is closed.
+> **Others:** two isothermal processes at different temperatures cannot follow each other directly, because an adiabatic process must change the temperature between them. If the adiabatic expansion comes before the isothermal expansion, heat is taken in at the low temperature and given off at the high one. This is the reversed Carnot cycle, a refrigerator and not an engine.
+> **Remember:** expansion, expansion, compression, compression, and always isothermal and adiabatic in turn.
 
 Q. Which of these makes a process irreversible?
 * Friction
 - Infinitely slow motion
 - A very small temperature difference
 - Perfect insulation
-> Friction turns work into heat. Free expansion, mixing, electrical resistance and heat flow over a real temperature difference are other causes.
+> **Why friction:** it turns work into internal energy, and this energy never becomes work again by itself. Entropy is generated, so the process is **irreversible**.
+> **Others:** infinitely slow motion and a very small temperature difference are just the conditions for a reversible process. Perfect insulation only means that no heat flows. An adiabatic process can be reversible.
+> **More causes:** free expansion, mixing of two gases, heat flow over a real difference of temperature, electrical resistance, throttling and chemical reactions such as burning.
+> **Remember:** all real processes have some of these causes, so all real processes are irreversible.
 
 Q. A reversible process is one that
 * can be reversed without any change left in the surroundings
 - can be reversed only with extra work
 - is always very fast
 - takes place only in a cycle
-> System and surroundings both come back to their first state. It is an ideal: no real process is completely reversible.
+> **Definition:** after a reversible process the system and the surroundings can both be brought back to their first state, **without any change left anywhere**.
+> **Conditions:** it goes very slowly through equilibrium states, without friction and without heat flow over a real temperature difference.
+> **Others:** an irreversible process can be reversed too, but only with extra work, and this leaves a change in the surroundings. A very fast process is not in equilibrium, so it is irreversible. It need not be a cycle: a single expansion can be reversible.
+> **Remember:** it is an ideal. It gives the most work from an engine and needs the least work in a compressor.
 
 Q. Between the same two reservoirs, the efficiency of a real engine is
 * less than that of a reversible engine
 - equal to that of a reversible engine
 - more than that of a reversible engine
 - sometimes more, sometimes less
-> If it were more, the real engine could drive the reversible one backwards, and heat would flow from cold to hot without work.
+> **Carnot theorem:** no engine between two reservoirs can have a higher efficiency than a reversible engine. A real engine has friction and heat transfer over real temperature differences, so its efficiency is **less**.
+> **Proof:** if the real engine were better, it could drive the reversible engine backwards as a refrigerator. Both together would move heat from cold to hot without any work from outside. This breaks the Clausius statement.
+> **Example:** between 800 K and 300 K the limit is 62.5%. A real engine may reach 35% to 40%.
+> **Remember:** reversible = the best possible value, never reached by a real machine.
 
 Q. A heat engine must always
 * reject some heat to a sink
 - turn all its heat into work
 - have a COP above 1
 - work with an ideal gas
-> This is what the Kelvin–Planck statement says. In a power station more than half of the heat goes to the cooling water.
+> **Rule:** this is the Kelvin–Planck statement: an engine that works in a cycle cannot turn all the heat of one reservoir into work. It **must reject some heat** to a colder sink.
+> **Why:** the heat brings entropy into the engine, and work cannot carry entropy away. Only rejected heat can, otherwise the engine would not come back to its first state.
+> **Others:** turning all the heat into work would mean an efficiency of 100%. The COP is used for refrigerators and heat pumps, not for engines. The fluid may be steam, air or gas, not only an ideal gas.
+> **Example:** in a steam power station the cooling water of the condenser takes away about half of the heat or more.
 
 Q. One ton of refrigeration is about
 * 3.5 kW
 - 1.0 kW
 - 7.5 kW
 - 35 kW
-> It is the cooling that freezes one ton of water at 0 °C in 24 hours. A 1.5 ton air conditioner removes about 5.3 kW of heat.
+> **Definition:** one ton of refrigeration (1 TR) is the cooling that turns one ton of water at 0 °C into ice at 0 °C in 24 hours.
+> **Value:** 1 TR = 3.517 kW, **about 3.5 kW**, or about 211 kJ/min.
+> **Check:** the old American ton has 907 kg. 907 × 335 kJ/kg ÷ 86,400 s = 3.52 kW.
+> **Example:** an air conditioner of 1.5 ton removes about 1.5 × 3.5 = 5.3 kW of heat.
+> **Remember:** a ton here is not a mass but a rate of cooling. It is also not the electrical power: with a COP of 3.5, 1 TR needs only about 1 kW.
 = near(1.5 * 3.517, 5.3)
 
 Q. To improve the COP of a refrigerator, the evaporator temperature should be
@@ -274,14 +414,23 @@ Q. To improve the COP of a refrigerator, the evaporator temperature should be
 - lowered
 - equal to 0 K
 - equal to the condenser temperature in winter only
-> A smaller gap between the evaporator and the condenser needs less work. So never set a refrigerator colder than necessary.
+> **Formula:** $COP_R = \frac{T_2}{T_1 - T_2}$ with $T_2$ for the evaporator and $T_1$ for the condenser.
+> **Why raise it:** a higher $T_2$ makes the top larger and the difference below smaller. Both raise the COP, because the heat is lifted through a smaller gap.
+> **Example:** condenser at 300 K. Evaporator at 250 K: 250 ÷ 50 = 5. Evaporator at 260 K: 260 ÷ 40 = 6.5.
+> **Others:** lowering it makes the COP smaller, and at 0 K the COP would be zero. Equal temperatures of evaporator and condenser would mean no cooling effect against the surroundings, in winter or in summer.
+> **Remember:** a lower condenser temperature helps too. Never set a refrigerator colder than necessary.
 
 Q. A reversible engine has an efficiency of 50% with a sink at 300 K. What is the source temperature?
 * 600 K
 - 450 K
 - 150 K
 - 900 K
-> $0.5 = 1 - \frac{300}{T_1}$, so $T_1 = 600$ K.
+> **Given:** efficiency = 0.5, sink $T_2$ = 300 K.
+> **Formula:** $\eta = 1 - \frac{T_2}{T_1}$, so $T_1 = \frac{T_2}{1 - \eta}$
+> **Calculation:** 300 ÷ (1 − 0.5) = 300 ÷ 0.5 = **600 K**.
+> **Check:** 1 − 300 ÷ 600 = 0.5.
+> **Mistake:** 150 K comes from multiplying 300 × 0.5. The source must be hotter than the sink. 450 K comes from adding 50% to 300 and gives an efficiency of only 33.3%.
+> **Remember:** at 50% the source always has double the absolute temperature of the sink.
 = near(1 - 300 / 600, .5)
 
 Q. The efficiency of a Carnot engine with a sink at 300 K is 40%. By how much must the source temperature rise to get 50%?
@@ -289,7 +438,13 @@ Q. The efficiency of a Carnot engine with a sink at 300 K is 40%. By how much mu
 - 50 K
 - 125 K
 - 600 K
-> At 40%: $T_1 = \frac{300}{0.6} = 500$ K. At 50%: $T_1 = \frac{300}{0.5} = 600$ K.
+> **Given:** sink $T_2$ = 300 K, efficiency first 40%, then 50%.
+> **Formula:** $T_1 = \frac{T_2}{1 - \eta}$
+> **Step 1, at 40%:** 300 ÷ 0.6 = 500 K.
+> **Step 2, at 50%:** 300 ÷ 0.5 = 600 K.
+> **Step 3:** rise = 600 − 500 = **100 K**.
+> **Mistake:** 600 K is the new source temperature, not the rise. 50 K would give only 1 − 300 ÷ 550 = 45.5%.
+> **Remember:** each further per cent of efficiency needs a larger rise of the source temperature than the one before.
 = near(300 / .5 - 300 / .6, 100)
 
 Q. Heat flows from a hot body to a cold body until both have the same temperature. Which law tells us the direction?
@@ -297,7 +452,10 @@ Q. Heat flows from a hot body to a cold body until both have the same temperatur
 - First law
 - Zeroth law
 - Third law
-> The first law would also allow the opposite direction, as long as the energy is conserved.
+> **Second law:** it gives the **direction** of a process. Heat flows by itself only from hot to cold, and the total entropy never decreases.
+> **Others:** the first law only demands that the heat lost by one body is equal to the heat gained by the other. It would also allow the opposite direction. The zeroth law says when bodies have the same temperature, so it describes the end of the process and not its direction. The third law is about the entropy at absolute zero.
+> **Entropy:** the cold body gains $\frac{Q}{T_2}$, which is more than the hot body loses, $\frac{Q}{T_1}$. So the sum grows.
+> **Remember:** first law: how much. Second law: which way.
 
 ## Entropy
 
@@ -306,203 +464,304 @@ Q. The entropy generation of a reversible process is
 - infinite, the largest possible value
 - negative
 - equal to the heat supplied
-> Every real process has friction, mixing or a temperature difference, and then the entropy generation is larger than zero. It can never be negative.
+> **Rule:** the entropy balance of every process is: change of entropy = entropy carried in by heat and mass + entropy generated. The second law says that the generated part can only be zero or positive.
+> **Why zero:** a reversible process has no friction, no mixing and no finite temperature difference, so there is nothing that could make new entropy. Zero is the lower limit.
+> **Others:** a negative value would mean an impossible process. The heat supplied has the unit kJ and entropy the unit kJ/K, so the two can never be equal.
+> **Remember:** $S_{gen} = 0$ means reversible, $S_{gen} > 0$ means irreversible (all real processes), $S_{gen} < 0$ means impossible.
 
 Q. The entropy of a system can decrease when
 * the surroundings gain more entropy than the system loses
 - the system is isolated
 - the process is adiabatic
 - the surroundings lose entropy too
-> Water that freezes loses entropy. The heat that it gives off raises the entropy of the surroundings by more, so the total still increases.
+> **Rule:** the second law forbids a decrease only for the entropy of the system and its surroundings together. The entropy of one part alone may fall.
+> **Condition:** the surroundings must gain more than the system loses, so that the sum stays positive.
+> **Example:** water that freezes in a freezer loses entropy, because it gives off heat. The air around takes up this heat and gains more entropy than the water has lost.
+> **Others:** an isolated system and a closed system in an adiabatic process have no way to send entropy out, so their entropy cannot fall. If the surroundings lost entropy too, the total would fall, and that is impossible.
 
 Q. The principle of the increase of entropy tells us
 * the direction of natural processes
 - the speed of natural processes
 - the amount of energy in a system
 - the size of a system
-> Natural processes go in the direction in which the entropy of the system and its surroundings together grows. How fast they go is not a question of thermodynamics.
+> **Rule:** natural processes go in the direction in which the entropy of the system and its surroundings together increases. In equilibrium this total has reached its largest value.
+> **Example:** heat flows from hot to cold, a gas fills an empty space and sugar dissolves in tea. The first law would allow the opposite direction as well, the second law does not.
+> **Others:** the speed of a process is a matter of heat transfer and of reaction kinetics. The amount of energy is the subject of the first law. The size of a system has nothing to do with it.
+> **Remember:** the first law gives the quantity of energy, the second law gives the direction and the quality.
 
 Q. The change of entropy when a mass m changes its phase at the constant temperature T is (L = latent heat)
 * $\frac{mL}{T}$
 - $\frac{mT}{L}$
 - $mLT$
 - $mL \ln T$
-> All the heat mL flows at one temperature, so the integral of $\frac{\delta Q}{T}$ is simple. T must be in kelvin.
+> **Start:** the change of entropy is $\Delta S = \int \frac{\delta Q}{T}$ along a reversible path.
+> **Step 1:** during a change of phase at constant pressure the temperature does not change, so T can be taken out of the integral: $\Delta S = \frac{Q}{T}$
+> **Step 2:** all the heat is latent heat, Q = mL. So $\Delta S = \frac{mL}{T}$
+> **Unit check:** kg × kJ/kg ÷ K = kJ/K. The forms $mLT$ and $\frac{mT}{L}$ do not give this unit.
+> **Remember:** T must be in kelvin. A logarithm appears only when the temperature changes, as in $mc \ln \frac{T_2}{T_1}$.
 
 Q. The change of entropy is defined as
 * $\int \frac{\delta Q}{T}$ along a reversible path
 - $\int \frac{\delta Q}{T}$ along any path
 - $\int T\,\delta Q$ along a reversible path
 - $\int \frac{\delta W}{T}$ along any path
-> For a real process, think of a reversible path between the same two states and calculate along it. Entropy is a property, so the answer is the same.
+> **Definition:** Clausius defined $dS = \frac{\delta Q_{rev}}{T}$, so the heat in the integral must be the heat of a reversible path.
+> **Why reversible:** entropy is a property, so its change depends only on the two end states. The integral has the same value for all reversible paths between them. For an irreversible path $\int \frac{\delta Q}{T}$ is smaller than the change of entropy.
+> **In practice:** for a real process take the same two end states, think of any reversible path between them and calculate along it.
+> **Others:** heat is divided by T, not multiplied by it. Work does not carry entropy, so $\int \frac{\delta W}{T}$ has no such meaning.
 
 Q. Entropy is often described as a measure of
 * the disorder of the molecules
 - the total energy of the molecules
 - the speed of a reaction
 - the strength of a material
-> It is also a measure of the energy that cannot be turned into work. Steam has more disorder than water, and water more than ice.
+> **Meaning:** entropy tells how disordered the molecules are, that is in how many ways they can be arranged. In ice they have fixed places, in water they slide past each other, in steam they fly freely. The entropy grows in this order.
+> **Second view:** for the engineer, entropy is also a measure of the energy that cannot be turned into work.
+> **Others:** the total energy of the molecules is the internal energy. The speed of a reaction belongs to chemical kinetics, and the strength of a material to mechanics.
+> **Remember:** more heat, more volume and mixing raise the disorder. Cooling lowers it.
 
 Q. What is the SI unit of entropy?
 * J/K
 - J·K
 - W/K
 - J/s
-> It is heat divided by temperature. Specific entropy has the unit J/kg·K, the same as specific heat.
+> **From the definition:** $dS = \frac{\delta Q}{T}$, so the unit is that of heat divided by that of temperature: joule ÷ kelvin = **J/K**.
+> **Per kilogram:** specific entropy s has the unit J/kg·K or kJ/kg·K. This is the same unit as that of specific heat and of the gas constant R, although the quantities are different.
+> **Others:** J/s is the watt, the unit of power. W/K is the unit of a thermal conductance, as in UA of a heat exchanger. J·K would be heat multiplied by temperature.
+> **Remember:** the temperature in all entropy formulas is the absolute temperature in kelvin.
 
 Q. Entropy of a whole system is
 * an extensive property
 - an intensive property
 - a path function
 - a form of heat
-> Two kilograms of steam have twice the entropy of one kilogram. Specific entropy (per kg) is intensive.
+> **Rule:** an extensive property depends on the amount of substance. If a system is cut into two halves, the entropies of the halves add up to that of the whole.
+> **Example:** 2 kg of steam have twice the entropy of 1 kg of the same steam. The same is true for mass, volume, internal energy and enthalpy.
+> **Others:** the entropy per kilogram, s = S ÷ m, is intensive, just like temperature and pressure. Entropy is a property and so a point function. Path functions are heat and work.
+> **Remember:** every extensive property becomes intensive when it is divided by the mass.
 
 Q. Who introduced the word entropy?
 * Rudolf Clausius
 - Sadi Carnot
 - James Watt
 - Max Planck
-> He chose it in 1865 from a Greek word for change or turning. Ludwig Boltzmann later linked entropy with the number of ways in which molecules can be arranged.
+> **History:** the German physicist Rudolf Clausius found that $\frac{\delta Q_{rev}}{T}$ is the change of a property. In 1865 he named this property entropy, from a Greek word for change or turning.
+> **Others:** Sadi Carnot described the ideal reversible engine in 1824. James Watt improved the steam engine with the separate condenser. Max Planck is known for the quantum theory and for his work on the third law.
+> **Later:** Ludwig Boltzmann linked entropy with the number of ways in which the molecules can be arranged, $S = k \ln W$.
+> **Remember:** the Clausius statement of the second law and the Clausius inequality are also named after him.
 
 Q. The entropy of the system and its surroundings together stays constant only when
 * the process is reversible
 - the process is irreversible
 - heat flows through a wall
 - the system does work against friction
-> In all real processes this sum increases.
+> **Rule:** for the system and its surroundings together $\Delta S_{total} \ge 0$. The equal sign holds only for a reversible process.
+> **Why:** in a reversible process heat passes between equal temperatures. One side loses exactly the entropy $\frac{Q}{T}$ that the other side gains, and nothing new is made.
+> **Others:** an irreversible process always raises the sum. Heat flow through a wall needs a temperature difference, and work against friction turns into heat. Both are typical causes of irreversibility.
+> **Remember:** no real process reaches the equal sign. The reversible process is the ideal limit with which real ones are compared.
 
 Q. Which of these does NOT carry entropy across the boundary?
 * Work
 - Heat
 - Steam flowing in
 - Water flowing out
-> Heat carries the entropy $\frac{Q}{T}$, and mass carries its own entropy. Work is ordered energy and carries none.
+> **Rule:** entropy can cross a boundary in only two ways: with heat, as $\frac{Q}{T}$, and with mass, as $m s$.
+> **Why not work:** work is an ordered movement, for example of a turning shaft or a piston. All parts move together, so no disorder passes over the boundary.
+> **Others:** steam flowing in and water flowing out are both flows of mass. Each kilogram takes its own specific entropy along.
+> **Use:** the entropy balance of an adiabatic turbine has no term for the shaft work: $S_{gen} = m (s_2 - s_1)$.
+> **Remember:** this is the basic difference between heat and work. Heat carries energy and entropy, work carries energy alone.
 
 Q. An engineer calculates an entropy generation of −0.2 kJ/K for a process. The process is
 * impossible
 - reversible
 - irreversible
 - isentropic
-> The second law allows only zero (reversible) or positive values (irreversible).
+> **Given:** entropy generation $S_{gen}$ = −0.2 kJ/K.
+> **Rule:** by the second law $S_{gen} \ge 0$ for every process, without any exception.
+> **Result:** −0.2 is less than zero, so the process is **impossible**. The engineer has to look for a mistake in the data.
+> **Others:** a reversible process has exactly 0 and an irreversible one has a positive value. Isentropic means that the entropy of the system stays constant, which says nothing about a negative generation.
+> **Remember:** do not mix up two things. The change of entropy of a system may be negative (cooling), the entropy generation never.
 
 Q. The entropy of a perfect crystal at 0 K is zero. This is
 * the third law
 - the zeroth law
 - the first law
 - the Clausius statement
-> It gives entropy a natural zero point. The law goes back to Walther Nernst and Max Planck.
+> **Third law:** the entropy of a pure perfect crystal is zero at the absolute zero of temperature, 0 K. All molecules stand in perfect order, and there is only one way to arrange them.
+> **Use:** it gives entropy a natural zero point, so that absolute entropies can be calculated. They are needed for chemical reactions.
+> **Others:** the zeroth law is about thermal equilibrium and temperature, the first law about the conservation of energy. The Clausius statement says that heat does not flow by itself from cold to hot.
+> **Remember:** the third law goes back to Nernst and Planck. It also follows that 0 K cannot be reached in a finite number of steps.
 
 Q. In an irreversible adiabatic process the entropy of the system
 * increases
 - decreases
 - stays constant
 - becomes zero
-> No heat can carry entropy away, and friction makes new entropy. Only the reversible adiabatic process is isentropic.
+> **Entropy balance:** $S_2 - S_1 = \int \frac{\delta Q}{T} + S_{gen}$
+> **Adiabatic:** δQ = 0, so the first part is zero and the change of entropy is equal to $S_{gen}$.
+> **Irreversible:** $S_{gen}$ is larger than zero, so the entropy **increases**. Friction, for example, makes new entropy, and no heat carries it away.
+> **Others:** it would stay constant only if the adiabatic process were reversible. A decrease would need heat flowing out, and that is not allowed here.
+> **Remember:** adiabatic + reversible = isentropic. A real adiabatic turbine or compressor always has $s_2 > s_1$.
 
 Q. A gas is compressed with friction, but its entropy stays the same. What must happen?
 * Heat must leave the gas
 - Heat must enter the gas
 - No heat may flow
 - The gas must expand at the same time
-> Friction raises the entropy and cooling lowers it. So an isentropic process need not be adiabatic.
+> **Entropy balance:** $S_2 - S_1 = \int \frac{\delta Q}{T} + S_{gen}$
+> **Put in:** the entropy stays the same, so the left side is 0. Friction makes $S_{gen}$ positive.
+> **So:** $\int \frac{\delta Q}{T} = -S_{gen}$ must be negative, which means that heat **leaves** the gas. The cooling takes away just as much entropy as the friction makes.
+> **Others:** heat going in would raise the entropy still more. Without any heat flow the friction alone would raise it.
+> **Remember:** reversible and adiabatic gives isentropic, but isentropic alone does not prove that a process is adiabatic.
 
 Q. Which has the largest entropy?
 * 1 kg of steam at 100 °C
 - 1 kg of water at 100 °C
 - 1 kg of water at 0 °C
 - 1 kg of ice at 0 °C
-> Heat is added in each step from ice to steam, so the entropy grows each time. The largest jump comes when water boils.
+> **Rule:** heat that is added raises the entropy. From ice at 0 °C to steam at 100 °C heat is added in every step, so steam has the largest value.
+> **Melting at 273 K:** 335 ÷ 273 = 1.23 kJ/K for 1 kg.
+> **Heating from 273 K to 373 K:** $4.187 \times \ln \frac{373}{273} = 1.31$ kJ/K.
+> **Boiling at 373 K:** 2,257 ÷ 373 = 6.05 kJ/K. This is by far the largest jump.
+> **Remember:** at the same temperature the entropy grows in the order solid, liquid, gas, because the molecules become less and less ordered.
 
 Q. The area under a reversible process on a T–s diagram is
 * heat
 - work
 - pressure
 - enthalpy
-> $Q = \int T\,ds$. On a P–V diagram the area is work.
+> **Rule:** for a reversible process δQ = T ds. On the T–s diagram this is a narrow strip with the height T and the width ds. All strips together give $Q = \int T\,ds$, the area under the line.
+> **Sign:** a line that runs to the right means heat added, a line that runs to the left means heat rejected.
+> **Cycle:** the area enclosed by a reversible cycle is the net heat, and by the first law this is also the net work.
+> **Others:** work is the area under the line on a P–V diagram, $\int P\,dV$. Pressure and enthalpy are properties of a state and not areas.
 
 Q. What does a Carnot cycle look like on a T–s diagram?
 * A rectangle
 - A circle
 - A triangle
 - A hyperbola
-> The two isothermal processes are horizontal lines and the two isentropic ones are vertical lines.
+> **Two isothermal processes:** T is constant, and T stands on the vertical axis. So they are horizontal lines, one at $T_1$ and one at $T_2$.
+> **Two isentropic processes:** s is constant, and s stands on the horizontal axis. So they are vertical lines.
+> **Together:** two horizontal and two vertical lines make a **rectangle**.
+> **Use:** heat added = $T_1 \Delta s$, net work = $(T_1 - T_2) \Delta s$. The ratio gives at once $\eta = 1 - \frac{T_2}{T_1}$.
+> **Others:** curved lines belong to the P–V diagram. There the isothermal lines of an ideal gas are hyperbolas.
 
 Q. A reversible adiabatic process on a T–s diagram is
 * a vertical line
 - a horizontal line
 - a line through the origin
 - a hyperbola
-> s is on the horizontal axis and stays constant. The area under the line is zero, which shows that no heat flows.
+> **Why vertical:** a reversible adiabatic process has δQ = 0, so $ds = \frac{\delta Q}{T} = 0$ and s stays constant. As s is on the horizontal axis, the process is a **vertical line**.
+> **Check with the area:** there is no area under a vertical line, and the area stands for the heat. So Q = 0, as it must be.
+> **Others:** a horizontal line is an isothermal process. A hyperbola is the isothermal line of an ideal gas on a P–V diagram.
+> **Remember:** expansion in an ideal turbine goes down along this line, compression in an ideal compressor or pump goes up.
 
 Q. On a T–s diagram of an ideal gas, a constant-volume line is
 * steeper than a constant-pressure line
 - less steep than a constant-pressure line
 - as steep as a constant-pressure line
 - a horizontal line
-> The slopes are $\frac{T}{c_v}$ and $\frac{T}{c_p}$. As $c_v$ is smaller, its line is steeper.
+> **Constant volume:** $T\,ds = c_v\,dT$, so the slope is $\frac{dT}{ds} = \frac{T}{c_v}$
+> **Constant pressure:** $T\,ds = c_p\,dT$, so the slope is $\frac{dT}{ds} = \frac{T}{c_p}$
+> **Compare:** $c_v$ is smaller than $c_p$. Dividing by the smaller number gives the larger slope, so the constant-volume line is **steeper**. At the same temperature it is γ times as steep.
+> **Others:** the two slopes could be equal only if $c_p = c_v$, which is never true for an ideal gas. A horizontal line is an isothermal process.
+> **Use:** this is why Otto and Diesel cycles can be compared on one T–s diagram.
 
 Q. Two different ideal gases at the same temperature and pressure mix in an insulated tank. What changes?
 * The entropy increases
 - The temperature increases
 - The internal energy decreases
 - Nothing changes
-> Gases mix by themselves but never separate by themselves. To separate them again, work is needed.
+> **Energy:** the tank is insulated and rigid, so Q = 0, W = 0 and ΔU = 0. For ideal gases U depends only on T, so the temperature stays the same.
+> **Entropy:** each gas spreads into the whole volume and its partial pressure falls. For each gas $\Delta S = -m R \ln \frac{p_i}{P}$ is positive, so the entropy of the mixture **increases**.
+> **Meaning:** mixing is irreversible. Gases mix by themselves, but to separate them again work is needed, as in an air separation plant.
+> **Others:** "nothing changes" is true for temperature, pressure and internal energy, but not for entropy.
 
 Q. An ideal gas expands freely in an insulated vessel. Q = 0. Its entropy
 * increases
 - stays constant
 - decreases
 - becomes zero
-> The process is irreversible. On a reversible path between the same two states heat would be needed: $\Delta S = mR \ln \frac{V_2}{V_1}$.
+> **First law:** the vessel is insulated (Q = 0), and the gas pushes against nothing (W = 0). So U and, for an ideal gas, T stay the same.
+> **Entropy:** the process is irreversible, so $\frac{Q}{T}$ must not be used with the real Q = 0. Take a reversible isothermal path between the same two states: $\Delta S = mR \ln \frac{V_2}{V_1}$
+> **Sign:** $V_2$ is larger than $V_1$, so the entropy **increases**.
+> **Typical mistake:** "adiabatic, therefore isentropic". This holds only when the adiabatic process is also reversible, and a free expansion is not.
 
 Q. Heat flows from a hot body to a cold body. The cold body gains
 * more entropy than the hot body loses
 - less entropy than the hot body loses
 - as much entropy as the hot body loses
 - no entropy
-> The same heat Q is divided by a smaller temperature on the cold side: $\frac{Q}{T_2} > \frac{Q}{T_1}$.
+> **Hot body:** at $T_1$ it loses the entropy $\frac{Q}{T_1}$
+> **Cold body:** at $T_2$ it gains the entropy $\frac{Q}{T_2}$
+> **Compare:** Q is the same, but $T_2$ is smaller. Dividing by the smaller number gives more, so the cold body gains **more** than the hot one loses.
+> **Example:** 600 kJ from 600 K to 300 K: loss 1 kJ/K, gain 2 kJ/K, so 1 kJ/K is new.
+> **Remember:** equal amounts would need equal temperatures (the reversible limit). If the gain were smaller, the total entropy would fall, and heat would have to flow by itself from cold to hot.
 
 Q. Heat is removed from a system in a reversible way. The entropy of the system
 * decreases
 - increases
 - stays the same
 - becomes negative
-> $dS = \frac{\delta Q}{T}$ and δQ is negative. The surroundings gain the same amount of entropy.
+> **Rule:** $dS = \frac{\delta Q}{T}$ for a reversible process. T is always positive in kelvin, so dS has the sign of δQ.
+> **Here:** heat is removed, δQ is negative, so dS is negative and the entropy **decreases**.
+> **Surroundings:** they take up the same heat at the same temperature and gain the same amount of entropy. The total stays constant, as it must be in a reversible process.
+> **Trap:** "decreases" does not mean "becomes negative". The entropy only gets smaller than it was before.
+> **Example:** in the isothermal compression of a Carnot cycle the gas gives off heat and its entropy falls.
 
 Q. For the working fluid of a real, irreversible engine, the change of entropy in a complete cycle is
 * zero
 - positive
 - negative
 - equal to the work
-> Entropy is a property, so it comes back to its first value. It is the surroundings whose entropy grows.
+> **Rule:** entropy is a property. After a complete cycle the working fluid is again in its first state, and every property has its first value again. So the change of S is **zero**, also for an irreversible engine.
+> **Where the entropy goes:** friction makes new entropy inside the engine. It is carried away with the heat that is rejected, so the entropy of the surroundings grows.
+> **Do not mix up:** the cyclic integral of $\frac{\delta Q}{T}$ is negative for an irreversible engine (Clausius inequality). But that is not the change of entropy.
+> **Remember:** change of P, V, T, U, H and S of the fluid in a cycle = zero. Only heat and work are not zero.
 
 Q. Which of these is equal to T dS?
 * dU + P dV
 - dU − P dV
 - dH + V dP
 - dU + V dP
-> The second form is T dS = dH − V dP. Both hold for reversible and irreversible processes, because they contain only properties.
+> **First law:** for a reversible process of a closed system δQ = dU + δW.
+> **Put in:** δQ = T dS and δW = P dV. This gives **T dS = dU + P dV**, the first Gibbs equation.
+> **Second form:** with H = U + PV it becomes T dS = dH − V dP.
+> **Others:** the wrong forms have a wrong sign or mix up V dP and P dV. Learn the pairs: dU goes with + P dV, and dH goes with − V dP.
+> **Remember:** both equations contain only properties. So they hold for every process between two equilibrium states, also for an irreversible one.
 
 Q. A cup of hot tea cools down in a room. The entropy of
 * the tea decreases, and that of the room increases more
 - the tea increases, and that of the room decreases
 - the tea and that of the room both decrease
 - the tea decreases, and that of the room stays the same
-> The tea gives off heat at a higher temperature than that at which the room takes it up. So the sum is positive.
+> **Tea:** it gives off the heat Q at its higher temperature $T_{tea}$. Its entropy falls by about $\frac{Q}{T_{tea}}$.
+> **Room:** it takes up the same heat Q at the lower temperature $T_{room}$. Its entropy rises by $\frac{Q}{T_{room}}$, and this is the larger value.
+> **Sum:** positive, as in every natural process.
+> **Others:** the entropy of the tea cannot increase while it only loses heat. If both fell, or if the room did not change, the total would fall, and the second law forbids this.
+> **Remember:** a fall of entropy in one place is always paid for by a larger rise in another place.
 
 Q. Friction in a fluid flow
 * generates entropy
 - destroys entropy
 - does not change the entropy
 - destroys energy
-> Energy is never destroyed, but it loses its value: less of it can be turned into work.
+> **Why:** friction turns ordered motion of the fluid into disordered motion of its molecules, that is into internal energy. This raises the entropy and cannot be undone.
+> **Where it shows:** in a pipe friction lowers the pressure, in a nozzle it lowers the outlet speed, and in a turbine it lowers the work.
+> **Others:** entropy can be made but never destroyed. Energy is neither made nor destroyed, so the total energy stays the same.
+> **Remember:** the lost work is $T_0 S_{gen}$. Less friction means less entropy generation and a better machine.
 
 Q. 1 kg of ice melts at 273 K. What is the change of its entropy? (L = 335 kJ/kg)
 * 1.23 kJ/K
 - 0.81 kJ/K
 - 3.35 kJ/K
 - 2.73 kJ/K
-> ΔS = mL ÷ T = 335 ÷ 273 = 1.23 kJ/K.
+> **Given:** m = 1 kg, L = 335 kJ/kg, T = 273 K (constant while the ice melts).
+> **Formula:** $\Delta S = \frac{mL}{T}$
+> **Step 1:** heat Q = 1 × 335 = 335 kJ.
+> **Step 2:** ΔS = 335 ÷ 273 = **1.23 kJ/K**.
+> **Typical mistakes:** 0.81 comes from turning the fraction round (273 ÷ 335), and 3.35 from dividing by 100 instead of by the absolute temperature.
+> **Remember:** the sign is positive, because heat is added. When 1 kg of water freezes, its entropy falls by the same 1.23 kJ/K.
 = near(335 / 273, 1.227)
 
 Q. 1 kg of water boils away at 373 K. What is the change of its entropy? ($h_{fg}$ = 2,257 kJ/kg)
@@ -510,7 +769,11 @@ Q. 1 kg of water boils away at 373 K. What is the change of its entropy? ($h_{fg
 - 22.6 kJ/K
 - 1.65 kJ/K
 - 8.27 kJ/K
-> 2,257 ÷ 373 = 6.05 kJ/K. This is about five times as much as when ice melts.
+> **Given:** m = 1 kg, $h_{fg}$ = 2,257 kJ/kg, T = 373 K (100 °C, constant during boiling).
+> **Formula:** $\Delta S = \frac{m h_{fg}}{T}$
+> **Calculation:** ΔS = 1 × 2,257 ÷ 373 = **6.05 kJ/K**.
+> **Typical mistakes:** 22.6 comes from dividing by 100, the temperature in °C. 8.27 comes from dividing by 273, the melting point.
+> **Compare:** melting of 1 kg of ice gives only 1.23 kJ/K. Boiling gives about five times as much, because the molecules are separated completely.
 = near(2257 / 373, 6.05)
 
 Q. The change of entropy of a solid or liquid that is heated from $T_1$ to $T_2$ is
@@ -518,14 +781,23 @@ Q. The change of entropy of a solid or liquid that is heated from $T_1$ to $T_2$
 - $m c (T_2 - T_1)$
 - $m c \ln \frac{T_1}{T_2}$
 - $\frac{m c}{T_2 - T_1}$
-> It comes from $\int \frac{m c\,dT}{T}$. The volume hardly changes, so there is no second term as in a gas.
+> **Step 1:** heat for a small rise of temperature: δQ = m c dT.
+> **Step 2:** $dS = \frac{\delta Q}{T} = m c \frac{dT}{T}$
+> **Step 3:** integrate from $T_1$ to $T_2$: $\Delta S = m c \ln \frac{T_2}{T_1}$
+> **Why no second term:** the volume of a solid or liquid hardly changes, so P dV is nearly zero and one specific heat c is enough. A gas needs a second term with R.
+> **Others:** $m c (T_2 - T_1)$ is the heat and not the entropy. With $\frac{T_1}{T_2}$ the sign would be wrong: heating must give a positive value.
 
 Q. 1 kg of water is heated from 300 K to 360 K. What is the change of its entropy? ($c$ = 4.187 kJ/kg·K, ln 1.2 = 0.182)
 * 0.76 kJ/K
 - 0.84 kJ/K
 - 0.70 kJ/K
 - 251 kJ/K
-> 4.187 × 0.182 = 0.763 kJ/K. The value must lie between 251 ÷ 360 = 0.70 and 251 ÷ 300 = 0.84.
+> **Given:** m = 1 kg, c = 4.187 kJ/kg·K, $T_1$ = 300 K, $T_2$ = 360 K.
+> **Formula:** $\Delta S = m c \ln \frac{T_2}{T_1}$
+> **Step 1:** $T_2 \div T_1$ = 360 ÷ 300 = 1.2 and ln 1.2 = 0.182.
+> **Step 2:** ΔS = 1 × 4.187 × 0.182 = **0.76 kJ/K**.
+> **Check:** the heat is 4.187 × 60 = 251 kJ. The result must lie between 251 ÷ 360 = 0.70 and 251 ÷ 300 = 0.84, and it does.
+> **Typical mistake:** 0.70 and 0.84 come from dividing the heat by one end temperature. But T changes all the time, so the logarithm is needed. 251 is the heat in kJ.
 = near(4.187 * ln(1.2), .763) and near(251.2 / 360, .7) and near(251.2 / 300, .84)
 
 Q. An ideal gas is heated at constant volume from $T_1$ to $T_2$. The change of its entropy is
@@ -533,14 +805,22 @@ Q. An ideal gas is heated at constant volume from $T_1$ to $T_2$. The change of 
 - $m c_p \ln \frac{T_2}{T_1}$
 - $m R \ln \frac{T_2}{T_1}$
 - $m c_v (T_2 - T_1)$
-> At constant pressure write $c_p$ in place of $c_v$. At constant temperature it is $mR \ln \frac{V_2}{V_1}$.
+> **Start:** $T\,dS = dU + P\,dV$. At constant volume dV = 0, and for an ideal gas dU = m $c_v$ dT.
+> **Step 1:** $dS = m c_v \frac{dT}{T}$
+> **Step 2:** integrate: $\Delta S = m c_v \ln \frac{T_2}{T_1}$
+> **Others:** with $c_p$ it is the formula for constant pressure. With R it is no formula for heating: R belongs to the ratio of volumes or pressures, as in $mR \ln \frac{V_2}{V_1}$ at constant temperature. $m c_v (T_2 - T_1)$ is the heat.
+> **Remember:** the general form is $\Delta S = m c_v \ln \frac{T_2}{T_1} + m R \ln \frac{V_2}{V_1}$. Each special case drops one term.
 
 Q. 1 kg of air expands isothermally to twice its volume. What is the change of its entropy? (R = 0.287 kJ/kg·K, ln 2 = 0.693)
 * 0.199 kJ/K
 - 0.287 kJ/K
 - 0.697 kJ/K
 - 0.574 kJ/K
-> $\Delta S = mR \ln 2 = 0.287 \times 0.693 = 0.199$ kJ/K.
+> **Given:** m = 1 kg, R = 0.287 kJ/kg·K, $V_2 \div V_1$ = 2, T constant.
+> **Formula:** $\Delta S = m R \ln \frac{V_2}{V_1}$. The term with $c_v$ is zero, because the temperature does not change.
+> **Calculation:** ΔS = 1 × 0.287 × 0.693 = **0.199 kJ/K**.
+> **Typical mistakes:** 0.287 forgets the logarithm, and 0.574 multiplies R by 2 instead of by ln 2. 0.697 uses $c_p$ = 1.005 in place of R.
+> **Remember:** the result does not depend on the temperature at which the gas expands, only on the ratio of the volumes.
 = near(.287 * ln(2), .199)
 
 Q. The change of entropy of an ideal gas with T and P is
@@ -548,14 +828,23 @@ Q. The change of entropy of an ideal gas with T and P is
 - $c_p \ln \frac{T_2}{T_1} + R \ln \frac{P_2}{P_1}$
 - $c_v \ln \frac{T_2}{T_1} - R \ln \frac{P_2}{P_1}$
 - $c_v \ln \frac{P_2}{P_1} - R \ln \frac{T_2}{T_1}$
-> Heating raises the entropy, and a higher pressure lowers it. With volumes it is $c_v \ln \frac{T_2}{T_1} + R \ln \frac{v_2}{v_1}$.
+> **Start:** for 1 kg the second Gibbs equation is T ds = dh − v dP.
+> **Step 1:** for an ideal gas dh = $c_p$ dT and $\frac{v}{T} = \frac{R}{P}$. So $ds = c_p \frac{dT}{T} - R \frac{dP}{P}$
+> **Step 2:** integrate: $\Delta s = c_p \ln \frac{T_2}{T_1} - R \ln \frac{P_2}{P_1}$
+> **Signs:** heating raises the entropy (plus), a higher pressure leaves less room for the molecules and lowers it (minus).
+> **Remember the pairs:** $c_p$ goes with pressure and a minus sign, $c_v$ goes with volume and a plus sign: $c_v \ln \frac{T_2}{T_1} + R \ln \frac{v_2}{v_1}$.
 
 Q. 600 kJ of heat flows from a source at 600 K to a sink at 300 K. What is the total change of entropy?
 * +1 kJ/K
 - −1 kJ/K
 - +3 kJ/K
 - 0
-> Sink: +600 ÷ 300 = +2. Source: −600 ÷ 600 = −1. Sum: +1 kJ/K.
+> **Given:** Q = 600 kJ, source 600 K, sink 300 K.
+> **Step 1, source:** it loses heat: −600 ÷ 600 = −1 kJ/K.
+> **Step 2, sink:** it gains heat: +600 ÷ 300 = +2 kJ/K.
+> **Step 3, sum:** −1 + 2 = **+1 kJ/K**.
+> **Typical mistakes:** +3 comes from adding both amounts without looking at the signs. 0 would mean reversible, which needs equal temperatures. −1 is the source alone.
+> **Remember:** a positive total is the sign of a real, irreversible process.
 = 600 / 300 - 600 / 600 == 1
 
 Q. The entropy of a system rises by 3 kJ/K in a reversible process at 400 K. How much heat is added?
@@ -563,7 +852,12 @@ Q. The entropy of a system rises by 3 kJ/K in a reversible process at 400 K. How
 - 133 kJ
 - 403 kJ
 - 12 kJ
-> Q = TΔS = 400 × 3 = 1,200 kJ.
+> **Given:** ΔS = 3 kJ/K, T = 400 K constant, reversible process.
+> **Formula:** $\Delta S = \frac{Q}{T}$, so $Q = T \Delta S$
+> **Calculation:** Q = 400 × 3 = **1,200 kJ**.
+> **Picture:** on the T–s diagram this is the area of a rectangle with the height 400 K and the width 3 kJ/K.
+> **Typical mistake:** 133 comes from dividing 400 by 3. The unit shows that this is wrong: K ÷ (kJ/K) is not kJ.
+> **Remember:** in an irreversible process with the same rise of entropy the heat would be smaller than TΔS, because friction makes a part of the entropy.
 = 400 * 3 == 1200
 
 Q. A large reservoir at 500 K loses 1,000 kJ of heat. The change of its entropy is
@@ -571,7 +865,11 @@ Q. A large reservoir at 500 K loses 1,000 kJ of heat. The change of its entropy 
 - +2 kJ/K
 - −0.5 kJ/K
 - 0
-> The temperature of a reservoir stays constant: −1,000 ÷ 500 = −2 kJ/K.
+> **Given:** T = 500 K, heat lost 1,000 kJ, so Q = −1,000 kJ for the reservoir.
+> **Formula:** $\Delta S = \frac{Q}{T}$. A reservoir is so large that its temperature stays constant, so no logarithm is needed.
+> **Calculation:** ΔS = −1,000 ÷ 500 = **−2 kJ/K**.
+> **Typical mistakes:** +2 forgets that the heat leaves the reservoir. −0.5 comes from dividing 500 by 1,000.
+> **Remember:** a negative value is allowed here. The body that takes up the heat is colder and gains more than 2 kJ/K.
 = -1000 / 500 == -2
 
 Q. An engine takes in 1,000 kJ at 1,000 K and rejects 600 kJ at 300 K. What is $\oint \frac{\delta Q}{T}$, and what does it tell?
@@ -579,7 +877,12 @@ Q. An engine takes in 1,000 kJ at 1,000 K and rejects 600 kJ at 300 K. What is $
 - +1 kJ/K, an impossible engine
 - 0, a reversible engine
 - −1 kJ/K, an impossible engine
-> 1,000 ÷ 1,000 − 600 ÷ 300 = 1 − 2 = −1. A negative value means irreversible but possible. A positive one would be impossible.
+> **Given:** heat in 1,000 kJ at 1,000 K, heat out 600 kJ at 300 K.
+> **Step 1:** heat taken in: +1,000 ÷ 1,000 = +1 kJ/K.
+> **Step 2:** heat rejected: −600 ÷ 300 = −2 kJ/K.
+> **Step 3:** sum over the cycle: 1 − 2 = **−1 kJ/K**.
+> **Clausius inequality:** the sum is negative for an irreversible engine, zero for a reversible one, and it can never be positive. So this engine is possible and irreversible.
+> **Check:** its efficiency is 400 ÷ 1,000 = 40%. The Carnot value is 1 − 300 ÷ 1,000 = 70%, so 40% is allowed.
 = 1000 / 1000 - 600 / 300 == -1
 
 Q. In a process the entropy of the system changes by −0.5 kJ/K and that of the surroundings by +0.8 kJ/K. The process is
@@ -587,7 +890,11 @@ Q. In a process the entropy of the system changes by −0.5 kJ/K and that of the
 - reversible
 - impossible
 - isentropic
-> The sum is +0.3 kJ/K, and a positive sum is what every real process has.
+> **Given:** system −0.5 kJ/K, surroundings +0.8 kJ/K.
+> **Step 1:** total change = −0.5 + 0.8 = **+0.3 kJ/K**.
+> **Step 2:** the total is larger than zero. So the process is possible, and it is irreversible.
+> **Others:** reversible would need a total of 0. Impossible would need a negative total. Isentropic would mean that the entropy of the system does not change, but here it falls by 0.5.
+> **Typical mistake:** looking only at the minus sign of the system. It means just that heat leaves the system. The sum decides.
 = near(-.5 + .8, .3)
 
 Q. A Carnot engine works between 800 K and 300 K. The entropy changes by 0.5 kJ/K in the isothermal expansion. What is the work of a cycle?
@@ -595,7 +902,12 @@ Q. A Carnot engine works between 800 K and 300 K. The entropy changes by 0.5 kJ/
 - 400 kJ
 - 150 kJ
 - 550 kJ
-> The area of the rectangle on the T–s diagram: (800 − 300) × 0.5 = 250 kJ.
+> **Given:** $T_1$ = 800 K, $T_2$ = 300 K, ΔS = 0.5 kJ/K.
+> **Step 1:** heat added = $T_1 \Delta S$ = 800 × 0.5 = 400 kJ.
+> **Step 2:** heat rejected = $T_2 \Delta S$ = 300 × 0.5 = 150 kJ.
+> **Step 3:** work = 400 − 150 = **250 kJ**. This is the area of the rectangle on the T–s diagram: (800 − 300) × 0.5.
+> **Check:** efficiency = 250 ÷ 400 = 62.5%, and 1 − 300 ÷ 800 = 62.5% too.
+> **Typical mistakes:** 400 is the heat added, 150 is the heat rejected, and 550 is their sum.
 = (800 - 300) * .5 == 250
 
 Q. 100 kJ of work stirs the water in a large insulated tank at 300 K. What is the change of entropy?
@@ -603,7 +915,12 @@ Q. 100 kJ of work stirs the water in a large insulated tank at 300 K. What is th
 - 0
 - −0.33 kJ/K
 - +3 kJ/K
-> Q = 0, but the process is irreversible. Heat of 100 kJ would bring the water to the same state: 100 ÷ 300 = 0.33 kJ/K.
+> **Given:** work 100 kJ, T = 300 K. The tank is large, so its temperature stays nearly constant. Insulated means Q = 0.
+> **First law:** the work goes completely into the internal energy, ΔU = 100 kJ.
+> **Entropy:** the stirring is irreversible. Think of a reversible path to the same end state: add 100 kJ as heat at 300 K.
+> **Calculation:** ΔS = 100 ÷ 300 = **+0.33 kJ/K**.
+> **Typical mistakes:** 0 comes from the idea "Q = 0, so ΔS = 0", but this is true only for a reversible process. 3 comes from 300 ÷ 100.
+> **Remember:** the entropy of an adiabatic closed system can never fall, so the negative value is impossible.
 = near(100 / 300, .333)
 
 Q. An electric heater of 1 kW keeps a steady temperature in a room at 300 K. The change of entropy of the heater itself in 1 minute is
@@ -611,7 +928,11 @@ Q. An electric heater of 1 kW keeps a steady temperature in a room at 300 K. The
 - +0.2 kJ/K
 - −0.2 kJ/K
 - +3.3 kJ/K
-> Its state does not change. The room gains 60 kJ ÷ 300 K = 0.2 kJ/K in this minute.
+> **Rule:** entropy is a property. The heater works in a steady state: its temperature and all other properties stay the same, so its own entropy does not change. The answer is **zero**.
+> **Entropy balance:** electric work brings in no entropy. Inside the heater the entropy 60 ÷ 300 = 0.2 kJ/K is generated in each minute if its surface is at 300 K, and all of it leaves with the heat.
+> **Room:** it takes up 1 kW × 60 s = 60 kJ at 300 K and gains 60 ÷ 300 = 0.2 kJ/K.
+> **Trap:** 0.2 is the value for the room and not for the heater.
+> **Remember:** in a steady state no property of the system changes with time, although entropy is being made all the time.
 = near(60 / 300, .2)
 
 Q. Two equal blocks at 900 K and 400 K drive a reversible engine until both have the same temperature. What is the final temperature?
@@ -619,7 +940,12 @@ Q. Two equal blocks at 900 K and 400 K drive a reversible engine until both have
 - 650 K
 - 500 K
 - 700 K
-> The total entropy stays constant, so $T_f = \sqrt{900 \times 400} = 600$ K. Without the engine, in direct contact, it would be 650 K.
+> **Given:** two equal blocks, $T_1$ = 900 K, $T_2$ = 400 K, reversible engine, so the total entropy does not change.
+> **Step 1:** $m c \ln \frac{T_f}{900} + m c \ln \frac{T_f}{400} = 0$
+> **Step 2:** so $T_f^2 = 900 \times 400 = 360000$
+> **Step 3:** $T_f = \sqrt{360000}$ = **600 K**.
+> **Typical mistake:** 650 K is the ordinary mean (900 + 400) ÷ 2. It holds for direct contact, where no work is gained.
+> **Remember:** the geometric mean is always smaller than the ordinary mean. The energy that is missing in the blocks has left as work.
 = near(sqrt(900 * 400), 600)
 
 Q. A gas is heated through the same rise of temperature once at constant pressure and once at constant volume. The ratio of the entropy changes is
@@ -627,14 +953,23 @@ Q. A gas is heated through the same rise of temperature once at constant pressur
 - 1
 - R
 - $\frac{1}{\gamma}$
-> $\frac{c_p \ln (T_2/T_1)}{c_v \ln (T_2/T_1)} = \gamma$. At constant pressure more heat is added.
+> **Constant pressure:** $\Delta S_p = m c_p \ln \frac{T_2}{T_1}$
+> **Constant volume:** $\Delta S_v = m c_v \ln \frac{T_2}{T_1}$
+> **Ratio:** mass and logarithm are the same and cancel out. What is left is $\frac{c_p}{c_v} = \gamma$, for air 1.4.
+> **Why larger:** at constant pressure the gas also expands and does work. So it needs more heat for the same rise of temperature, and more heat at the same temperatures means more entropy.
+> **Others:** $\frac{1}{\gamma}$ is the ratio turned round. 1 would need $c_p = c_v$. R is the difference of the two specific heats, not their ratio.
 
 Q. The pressure of an ideal gas falls to half at constant temperature. Its entropy
 * increases by mR ln 2
 - decreases by mR ln 2
 - stays the same
 - becomes half
-> A lower pressure means a larger volume, and the molecules have more room. For 1 kg of air this is 0.2 kJ/K.
+> **Formula:** $\Delta S = m c_p \ln \frac{T_2}{T_1} - m R \ln \frac{P_2}{P_1}$
+> **Step 1:** T is constant, so the first term is zero.
+> **Step 2:** $P_2 = \frac{P_1}{2}$, so $\Delta S = -m R \ln \frac{1}{2} = + m R \ln 2$. The entropy **increases by mR ln 2**.
+> **Picture:** at half the pressure the gas has twice the volume. The molecules have more room and so more disorder.
+> **Example:** for 1 kg of air 0.287 × 0.693 = 0.2 kJ/K.
+> **Others:** "stays the same" is true for U and H of the ideal gas at constant temperature, but not for S. It decreases when the gas is compressed.
 = near(.287 * ln(2), .2, .01)
 
 Q. A throttling valve lowers the pressure of steam. Its entropy
@@ -642,14 +977,23 @@ Q. A throttling valve lowers the pressure of steam. Its entropy
 - decreases
 - stays constant
 - falls to zero
-> The enthalpy stays the same, but the chance to get work from the steam is lost. Throttling is a typical irreversible process.
+> **What stays the same:** a throttling valve has no heat flow and no work, so the enthalpy before and after is equal, $h_1 = h_2$.
+> **What grows:** from T ds = dh − v dP with dh = 0 it follows that $ds = -\frac{v}{T} dP$. The pressure falls (dP is negative), so the entropy **increases**.
+> **Meaning:** in a turbine the same fall of pressure would give work. In the valve this chance is lost.
+> **Typical mistake:** "adiabatic, so the entropy is constant". Throttling is adiabatic but highly irreversible, because of the friction and the whirls in the valve.
+> **Remember:** throttling = isenthalpic, ideal turbine = isentropic.
 
 Q. 500 kJ of heat flows through a wall. Its faces have the constant temperatures 500 K and 250 K. How much entropy is generated in the wall?
 * 1 kJ/K
 - 2 kJ/K
 - 3 kJ/K
 - 0
-> Entropy out − entropy in = 500 ÷ 250 − 500 ÷ 500 = 2 − 1 = 1 kJ/K.
+> **Given:** Q = 500 kJ, hot face 500 K, cold face 250 K.
+> **Step 1:** entropy that enters the wall = 500 ÷ 500 = 1 kJ/K.
+> **Step 2:** entropy that leaves the wall = 500 ÷ 250 = 2 kJ/K.
+> **Step 3:** the state of the wall does not change, so entropy generated = 2 − 1 = **1 kJ/K**.
+> **Typical mistakes:** 2 is only the entropy that leaves, and 3 is the sum of both. 0 would need equal temperatures on both faces.
+> **Remember:** the same heat leaves with more entropy than it brought in. Heat flow through a finite temperature difference always generates entropy.
 = 500 / 250 - 500 / 500 == 1
 
 Q. A closed system goes through an adiabatic process. Its entropy can never
@@ -657,21 +1001,30 @@ Q. A closed system goes through an adiabatic process. Its entropy can never
 - increase
 - stay the same
 - be calculated
-> Only heat could carry entropy out of a closed system. So its entropy stays the same (reversible) or increases (irreversible).
+> **Entropy balance of a closed system:** $S_2 - S_1 = \int \frac{\delta Q}{T} + S_{gen}$
+> **Adiabatic:** δQ = 0, so $S_2 - S_1 = S_{gen}$. This is zero or positive, never negative. So the entropy can never **decrease**.
+> **Others:** it increases in an irreversible process, as in a free expansion. It stays the same in a reversible one. It can be calculated in every case from the two end states.
+> **Remember:** to lower the entropy of a closed system heat must flow out. That is exactly what an adiabatic wall prevents.
 
 Q. Which process of an ideal gas is a horizontal line on a T–s diagram?
 * Isothermal
 - Isentropic
 - Isobaric
 - Isochoric
-> T is on the vertical axis. When wet steam boils at constant pressure, the line is horizontal as well.
+> **Why:** the temperature stands on the vertical axis of a T–s diagram. A horizontal line has one constant temperature, so it is the **isothermal** process.
+> **Others:** an isentropic process has constant s and is a vertical line. Isobaric and isochoric lines of an ideal gas are curves that rise to the right, and the isochoric one is the steeper.
+> **Exception for steam:** in the wet region boiling at constant pressure also goes at constant temperature. There the isobaric line is horizontal too. But the question is about an ideal gas.
+> **Use:** heat of an isothermal process = T × (change of s), the area of a rectangle.
 
 Q. In the relation $S = k \ln W$ of Boltzmann, W is
 * the number of ways to arrange the molecules
 - the work done by the molecules
 - the weight of the molecules
 - the heat capacity of the molecules
-> More possible arrangements mean more disorder and more entropy. k is the Boltzmann constant, 1.38 × 10⁻²³ J/K.
+> **Meaning:** W is the number of different ways in which the molecules can be arranged without any change of the state that we see (temperature, pressure, volume). It is often called the thermodynamic probability.
+> **What the formula says:** more possible arrangements mean more disorder and a larger entropy. k is the Boltzmann constant, 1.38 × 10⁻²³ J/K.
+> **Check with the third law:** a perfect crystal at 0 K has only one arrangement, W = 1. As ln 1 = 0, its entropy is zero.
+> **Trap:** the letter W usually means work, and sometimes weight. In this equation W is a pure number, because a logarithm can be taken only of a number.
 
 ## Available energy and thermodynamic relations
 
@@ -680,28 +1033,43 @@ Q. The largest useful work that a system can give until it is in equilibrium wit
 - anergy (unavailable energy)
 - enthalpy
 - internal energy
-> Exergy depends on the system and on the surroundings. A hot spring is worth more in a cold country.
+> **Definition:** exergy (also called available energy or availability) is the largest useful work that can be gained while the system comes reversibly into equilibrium with its surroundings.
+> **Two parts:** energy = exergy + anergy. Anergy is the part that can never be turned into work, for example the heat $T_0 \Delta S$ that must be given to the surroundings.
+> **Others:** enthalpy and internal energy are properties of the system alone. They tell how much energy there is, but not how much work can be gained from it.
+> **Remember:** exergy depends on the system and on the surroundings. A hot spring is worth more in a cold country than in a hot one.
 
 Q. A system is in the dead state when it
 * is in equilibrium with its surroundings
 - is at 0 K
 - has the largest exergy
 - is isolated from its surroundings
-> Its temperature and pressure are those of the surroundings, so no more work can be gained. The air around us has a lot of energy but no exergy.
+> **Meaning:** work can be gained only from a difference, for example of temperature or pressure. In the dead state the system has the temperature $T_0$ and the pressure $P_0$ of its surroundings, so no difference is left and its exergy is zero.
+> **Example:** the air around us has a lot of energy, but no machine can turn it into work without another, colder or hotter body.
+> **Others:** a body at 0 K would be very far from equilibrium, and an engine could work between the surroundings and this cold body. The exergy is smallest in the dead state, not largest. An isolated system need not be in equilibrium with anything outside.
+> **Remember:** dead state = $T_0$, $P_0$, no velocity and no height above the ground.
 
 Q. How much of the heat Q from a source at the temperature T can be turned into work at most? ($T_0$ = surroundings)
 * $Q \left(1 - \frac{T_0}{T}\right)$
 - $Q \left(1 - \frac{T}{T_0}\right)$
 - $Q \frac{T_0}{T}$
 - $Q (T - T_0)$
-> It is the work of a Carnot engine with the surroundings as its sink. The rest, $Q \frac{T_0}{T}$, is unavailable.
+> **Best machine:** the most work comes from a reversible engine (Carnot engine) between the source at T and the surroundings at $T_0$.
+> **Formula:** $W_{max} = Q \eta_{Carnot} = Q \left(1 - \frac{T_0}{T}\right)$
+> **Rest:** $Q \frac{T_0}{T}$ must be rejected to the surroundings. This is the unavailable part, and it is one of the wrong answers here.
+> **Others:** with $\frac{T}{T_0}$ in the bracket the result would be negative for a hot source. $Q (T - T_0)$ has the unit kJ·K and cannot be a work.
+> **Remember:** the surroundings are the coldest sink that nature gives us free of charge, so $T_0$ stands in the formula.
 
 Q. 1,000 kJ of heat is available at 600 K. The surroundings are at 300 K. What is the available energy?
 * 500 kJ
 - 1,000 kJ
 - 300 kJ
 - 600 kJ
-> $1000 \times \left(1 - \frac{300}{600}\right) = 500$ kJ.
+> **Given:** Q = 1,000 kJ, T = 600 K, $T_0$ = 300 K.
+> **Formula:** available energy = $Q \left(1 - \frac{T_0}{T}\right)$
+> **Step 1:** $\frac{T_0}{T}$ = 300 ÷ 600 = 0.5, so the Carnot efficiency is 1 − 0.5 = 0.5.
+> **Step 2:** available energy = 1,000 × 0.5 = **500 kJ**.
+> **Rest:** the other 500 kJ are unavailable. They must go to the surroundings, even with a perfect engine.
+> **Remember:** 1,000 kJ is the whole heat. It could be turned into work completely only if $T_0$ were 0 K.
 = near(1000 * (1 - 300 / 600), 500)
 
 Q. The irreversibility of a process is equal to
@@ -709,14 +1077,22 @@ Q. The irreversibility of a process is equal to
 - $\frac{S_{gen}}{T_0}$
 - $T_0 + S_{gen}$
 - $T_0 c_p$
-> This is the Gouy–Stodola theorem. $T_0$ is the temperature of the surroundings. The lost work grows with the entropy that is generated.
+> **Gouy–Stodola theorem:** $I = W_{rev} - W_{actual} = T_0 S_{gen}$. The irreversibility is the work that is lost.
+> **Why this temperature:** the generated entropy must in the end be given to the surroundings. For this the heat $T_0 S_{gen}$ flows into them, and it can no longer be turned into work.
+> **Unit check:** K × kJ/K = kJ. The quotient $\frac{S_{gen}}{T_0}$ has no unit of work, and a temperature and an entropy cannot be added at all. $T_0 c_p$ is an energy per kg, but it contains nothing about the process.
+> **Remember:** $T_0$ is the temperature of the surroundings in kelvin, not that of the system. For a reversible process $S_{gen}$ = 0 and so I = 0.
 
 Q. A process generates 0.4 kJ/K of entropy. The surroundings are at 300 K. How much work is lost?
 * 120 kJ
 - 750 kJ
 - 300 kJ
 - 12 kJ
-> I = 300 × 0.4 = 120 kJ.
+> **Given:** $S_{gen}$ = 0.4 kJ/K, $T_0$ = 300 K.
+> **Formula:** lost work (irreversibility) $I = T_0 S_{gen}$
+> **Calculation:** I = 300 × 0.4 = **120 kJ**.
+> **Typical mistakes:** 750 comes from dividing 300 by 0.4, and 12 from a slip of the decimal point.
+> **Meaning:** a reversible process between the same states would have given 120 kJ more work (or would have needed 120 kJ less).
+> **Remember:** the temperature of the surroundings is used, whatever the temperature inside the machine is.
 = near(300 * .4, 120)
 
 Q. The reversible work of a process is 500 kJ and the actual work is 380 kJ. The irreversibility is
@@ -724,7 +1100,11 @@ Q. The reversible work of a process is 500 kJ and the actual work is 380 kJ. The
 - 880 kJ
 - 380 kJ
 - 0
-> Irreversibility = reversible work − actual work. In a reversible process it is zero.
+> **Given:** reversible work $W_{rev}$ = 500 kJ, actual work W = 380 kJ.
+> **Formula:** $I = W_{rev} - W$
+> **Calculation:** I = 500 − 380 = **120 kJ**. This work is lost by friction, heat flow through temperature differences and so on.
+> **Typical mistakes:** 880 comes from adding the two values. 380 is the work that is really gained. 0 would be right only for a reversible process.
+> **Remember:** for a machine that takes in work (compressor, pump) it is the other way round: I = actual work − reversible work. The irreversibility is never negative.
 = 500 - 380 == 120
 
 Q. Which statement is right for a real process?
@@ -732,14 +1112,23 @@ Q. Which statement is right for a real process?
 - Energy is destroyed and exergy is conserved
 - Energy and exergy are conserved
 - Energy and exergy are destroyed
-> When we "use up" energy, it is really the exergy that is lost. The energy is still there, as warm air or warm water.
+> **First law:** energy can only change its form. In every process, real or ideal, its amount stays the same.
+> **Second law:** every real process generates entropy, and the exergy $T_0 S_{gen}$ is destroyed. It is turned into anergy, heat of the surroundings that is useless for work.
+> **Example:** a car that brakes turns its kinetic energy into warm brakes. The energy is still there, but nobody can drive with it again.
+> **Others:** energy is never destroyed. Exergy is conserved only in a reversible process, and a real process is never reversible.
+> **Remember:** when we say that we "use up" energy, we really use up exergy.
 
 Q. An engine works between 600 K and 300 K with an efficiency of 30%. What is its second-law efficiency?
 * 60%
 - 30%
 - 50%
 - 80%
-> The Carnot efficiency is 50%, and 30 ÷ 50 = 0.6. The second-law efficiency compares a machine with the best possible one.
+> **Given:** hot side 600 K, cold side 300 K, actual efficiency 30%.
+> **Step 1:** best possible (Carnot) efficiency = 1 − 300 ÷ 600 = 0.5 = 50%.
+> **Step 2:** second-law efficiency = actual efficiency ÷ Carnot efficiency = 30 ÷ 50 = 0.6 = **60%**.
+> **Meaning:** the engine gives 60% of the work that a perfect engine would give between the same temperatures.
+> **Typical mistakes:** 30% is the first-law efficiency, and 50% is the Carnot efficiency. 80% is only the sum of the two.
+> **Remember:** the second-law efficiency of a reversible engine is 100%, although its first-law efficiency is far below 100%.
 = near(.3 / (1 - 300 / 600), .6)
 
 Q. Which of these is high-grade energy?
@@ -747,14 +1136,22 @@ Q. Which of these is high-grade energy?
 - Heat of warm water
 - Heat of the sea
 - Heat of exhaust gas
-> Electricity and mechanical work can be turned completely into other forms. Heat is low-grade energy. The lower its temperature, the lower is its value.
+> **High-grade energy:** it can, in the ideal case, be turned completely into work. Electricity, mechanical work and the kinetic energy of a fluid belong to this group.
+> **Low-grade energy:** heat can be turned into work only partly, at most with the Carnot efficiency $1 - \frac{T_0}{T}$.
+> **Others:** the heat of warm water, of the sea and of exhaust gas are all low-grade. The heat of the sea has almost the temperature of the surroundings, so it is worth nearly nothing. Exhaust gas is hotter and worth a little more.
+> **Remember:** the lower the temperature of the heat, the lower is its grade.
 
 Q. 100 kJ of heat is taken once from a source at 1,000 K and once from a source at 400 K. Which has more available energy?
 * The heat at 1,000 K
 - The heat at 400 K
 - Both have the same
 - Neither has any
-> With surroundings at 300 K it is 70 kJ against 25 kJ.
+> **Rule:** available energy = $Q \left(1 - \frac{T_0}{T}\right)$. Take surroundings at $T_0$ = 300 K.
+> **Source at 1,000 K:** 100 × (1 − 300 ÷ 1,000) = 100 × 0.7 = 70 kJ.
+> **Source at 400 K:** 100 × (1 − 300 ÷ 400) = 100 × 0.25 = 25 kJ.
+> **Result:** the heat at 1,000 K has much more available energy, although both amounts are 100 kJ.
+> **Others:** "both have the same" is right for the amount of energy, but not for its quality. Neither source is at the temperature of the surroundings, so both have some available energy.
+> **Remember:** hot heat is valuable heat. Do not use it where low temperatures are enough.
 = near(100 * (1 - .3), 70) and near(100 * (1 - 300 / 400), 25)
 
 Q. Heat flows from flue gas at 1,200 K to steam at 600 K. What happens to the energy?
@@ -762,172 +1159,271 @@ Q. Heat flows from flue gas at 1,200 K to steam at 600 K. What happens to the en
 - Its amount falls and its available part stays the same
 - Both stay the same
 - Both fall
-> This is the largest loss in a steam boiler, although the boiler may have an efficiency of 90% by the first law.
+> **First law:** the heat that the gas gives off is taken up by the steam, so its **amount stays the same**.
+> **Second law:** the same heat is now at 600 K and no longer at 1,200 K. The **available part falls**.
+> **Example:** with surroundings at 300 K the available part of 100 kJ is 100 × (1 − 300 ÷ 1,200) = 75 kJ before and 100 × (1 − 300 ÷ 600) = 50 kJ after. So 25 kJ of work are lost for ever.
+> **Others:** the amount could fall only if energy were destroyed. Both would stay the same only if the two temperatures were equal.
+> **Remember:** this is the largest loss of a steam boiler, although its first-law efficiency may be 90%.
 
 Q. The availability of a closed system (per kg, without the constant part) is
 * $u + P_0 v - T_0 s$
 - $h - T_0 s$
 - $u - P_0 v + T_0 s$
 - $h + T_0 s$
-> $h - T_0 s$ belongs to a steady flow. $P_0$ and $T_0$ are the values of the surroundings.
+> **Availability function of a closed system:** $\phi = u + P_0 v - T_0 s$ per kg.
+> **Meaning of the parts:** u is the energy of the system. $P_0 v$ takes account of the work on or by the surrounding air when the volume changes. $T_0 s$ is the part that must be given to the surroundings as heat.
+> **Largest useful work:** $\phi_1 - \phi_2$ between two states.
+> **Others:** $h - T_0 s$ belongs to a steady flow (open system). The forms with $+ T_0 s$ are wrong, because entropy always lowers the available energy.
+> **Remember:** closed system u, flow system h. $P_0$ and $T_0$ are the values of the surroundings.
 
 Q. The available part of the kinetic energy of a flowing fluid is
 * all of it
 - none of it
 - half of it
 - the same share as for heat
-> Kinetic and potential energy are mechanical forms, so an ideal machine could turn all of them into work.
+> **Rule:** kinetic energy is ordered motion, all particles move in the same direction. In an ideal machine, for example a frictionless turbine, all of it could be turned into work. So its exergy is equal to its energy.
+> **Formula:** exergy of the motion = $\frac{V^2}{2}$ per kg, exergy of the height = $g z$ per kg.
+> **Others:** heat is disordered motion, and only the share $1 - \frac{T_0}{T}$ is available. This limit does not hold for mechanical forms of energy.
+> **Example:** the water of a high dam has potential energy, and a good water turbine turns more than 90% of it into work.
+> **Remember:** work, electricity, kinetic and potential energy are 100% exergy.
 
 Q. Why is it a waste to heat bath water with an electric heater?
 * High-grade energy is turned into low-grade heat
 - The heater breaks the first law
 - Much of the energy is destroyed
 - Water has a very small specific heat
-> By the first law the heater is almost 100% efficient. By the second law only a few per cent of the exergy is used. A solar heater or a heat pump does it better.
+> **First law:** the heater turns nearly 100% of the electricity into heat, so it looks perfect.
+> **Second law:** electricity is pure exergy, but bath water at about 40 °C is only a little warmer than the surroundings. With 27 °C (300 K) outside the available part of its heat is at most 1 − 300 ÷ 313 = 4%.
+> **Others:** no real device breaks the first law, and energy is not destroyed. The specific heat of water is not small but very large, 4.187 kJ/kg·K.
+> **Better:** a solar heater uses low-grade heat directly. A heat pump gives several units of heat for one unit of electricity.
+> **Remember:** match the quality of the energy to the task.
 
 Q. The unavailable energy of the heat Q taken in at the constant temperature T is
 * $T_0 \Delta S$
 - $T \Delta S$
 - $\frac{\Delta S}{T_0}$
 - $(T - T_0) \Delta S$
-> With $\Delta S = \frac{Q}{T}$ it is $Q \frac{T_0}{T}$. The available part is $(T - T_0) \Delta S$.
+> **Step 1:** the unavailable part of the heat is $Q \frac{T_0}{T}$, the heat that a Carnot engine must reject to the surroundings.
+> **Step 2:** the heat is taken in at the constant temperature T, so $\Delta S = \frac{Q}{T}$.
+> **Step 3:** put together: unavailable energy = $T_0 \Delta S$
+> **Others:** $T \Delta S$ is the whole heat Q, and $(T - T_0) \Delta S$ is the available part. $\frac{\Delta S}{T_0}$ has no unit of energy.
+> **Picture:** on the T–s diagram the heat is a rectangle of the width ΔS. The line $T_0$ cuts it: the part above is available, the part below is unavailable.
 
 Q. A higher temperature of the surroundings makes the available energy of a hot source
 * smaller
 - larger
 - zero
 - negative
-> In $Q \left(1 - \frac{T_0}{T}\right)$ the value $T_0$ is larger. So a power station gives a little less power in summer than in winter.
+> **Formula:** available energy = $Q \left(1 - \frac{T_0}{T}\right)$. If $T_0$ rises, the fraction grows and the bracket gets **smaller**.
+> **Example:** source at 1,200 K: with $T_0$ = 300 K the available part is 75%, with $T_0$ = 320 K it is 73.3%.
+> **Others:** it would become zero only if the surroundings were as hot as the source. It does not become negative as long as the source is the hotter one.
+> **Use:** a power station gives a little less power in summer than in winter, because its condenser is warmer.
+> **Remember:** exergy always needs both values, the temperature of the source and that of the surroundings.
 
 Q. 10 kg of water at 300 K stands in surroundings at 300 K and 1 atm. Its exergy is
 * zero
 - 12,561 kJ
 - 2,257 kJ
 - infinite
-> It is in the dead state. However large the energy is, no work can be gained without a difference.
+> **Given:** water at 300 K in surroundings at 300 K and 1 atm.
+> **Rule:** exergy is the largest work that can be gained until equilibrium is reached. Here equilibrium exists from the beginning (dead state), so the exergy is **zero**.
+> **Trap:** 12,561 is the product 10 × 4.187 × 300. This is no exergy, because it ignores the surroundings. 2,257 kJ is the latent heat of 1 kg of water at 100 °C.
+> **Remember:** the mass does not matter here. Even the whole sea has no exergy if everything around it has the same temperature and pressure.
+> **Compare:** the same water at 360 K would have some exergy, because an engine could work between it and the surroundings.
 
 Q. The Gibbs function G is equal to
 * H − TS
 - U − TS
 - H + TS
 - U + PV
-> U − TS is the Helmholtz function F and U + PV is the enthalpy H. At constant T and P the fall of G is the largest useful work.
+> **Definition:** G = H − TS. As H = U + PV, it can also be written G = U + PV − TS.
+> **Others:** U − TS is the Helmholtz function F. U + PV is the enthalpy H. H + TS has no name and no use.
+> **Meaning:** at constant temperature and pressure the fall of G is the largest useful work, apart from the work of expansion. So it is used for chemical reactions, batteries and fuel cells.
+> **Small change:** dg = v dP − s dT. At constant T and P it is zero, so G stays the same when water boils.
+> **Remember:** **G**ibbs goes with H, **H**elmholtz goes with U.
 
 Q. The Helmholtz function F is equal to
 * U − TS
 - H − TS
 - U + PV
 - U + TS
-> Its fall is the largest work that a closed system can give at constant temperature. It is also called the work function.
+> **Definition:** F = U − TS (many books write A in place of F).
+> **Meaning:** in a process at constant temperature the largest work is equal to the fall of F. U is the energy of the system, and TS is the part that is bound as heat. Therefore F is also called the work function or the free energy.
+> **Others:** H − TS is the Gibbs function, U + PV is the enthalpy. A plus sign before TS is wrong, as entropy reduces the energy that is free for work.
+> **Small change:** df = −s dT − P dv. From it comes the Maxwell relation $\left(\frac{\partial s}{\partial v}\right)_T = \left(\frac{\partial P}{\partial T}\right)_v$.
+> **Remember:** closed vessel (constant T and V) uses F, constant T and P uses G.
 
 Q. A chemical reaction goes on by itself at constant T and P as long as the Gibbs function
 * decreases
 - increases
 - stays constant
 - is zero
-> In equilibrium G has its smallest value.
+> **Rule:** at constant temperature and pressure a system moves by itself only in the direction in which G becomes smaller: $dG \le 0$. This comes from the second law.
+> **Equilibrium:** when G has reached its smallest value, dG = 0 and the reaction stops in its net effect.
+> **Others:** G increases only if work is put in from outside, as in the electrolysis of water. If it stays constant, equilibrium has been reached. The value of G itself need not be zero, only its change counts.
+> **Remember:** ΔG negative: goes by itself. ΔG zero: equilibrium. ΔG positive: does not go by itself.
 
 Q. Water boils at constant temperature and pressure. Which property has the same value per kg in the water and in the steam?
 * Gibbs function
 - Entropy
 - Enthalpy
 - Specific volume
-> $g_f = g_g$ is the condition for the balance of two phases. h, s and v all jump.
+> **Why G:** dg = v dP − s dT. During boiling the pressure and the temperature are constant, dP = 0 and dT = 0, so dg = 0. Water and steam have the same value: $g_f = g_g$.
+> **Check at 100 °C:** water: 419.1 − 373.15 × 1.307 = −68.6 kJ/kg. Steam: 2,675.6 − 373.15 × 7.3545 = −68.7 kJ/kg. The tiny difference comes only from rounding.
+> **Others:** h jumps by the latent heat $h_{fg}$, s jumps by $\frac{h_{fg}}{T}$, and the specific volume of steam is about 1,600 times as large at 1 atm.
+> **Use:** the equality $g_f = g_g$ is the starting point of the Clapeyron equation.
 
 Q. How many Maxwell relations are there?
 * Four
 - Two
 - Three
 - Six
-> They come from the exact differentials of u, h, f and g. They express entropy, which cannot be measured, by P, v and T, which can.
+> **Where they come from:** the four functions u, h, f and g have exact differentials. Each one gives one relation, so there are **four**.
+> **From du and dh:** $\left(\frac{\partial T}{\partial v}\right)_s = -\left(\frac{\partial P}{\partial s}\right)_v$ and $\left(\frac{\partial T}{\partial P}\right)_s = \left(\frac{\partial v}{\partial s}\right)_P$
+> **From df and dg:** $\left(\frac{\partial P}{\partial T}\right)_v = \left(\frac{\partial s}{\partial v}\right)_T$ and $\left(\frac{\partial v}{\partial T}\right)_P = -\left(\frac{\partial s}{\partial P}\right)_T$
+> **Use:** entropy cannot be measured directly. These relations express it by P, v and T, which can be measured.
+> **Do not mix up:** there are two T ds equations, but four Maxwell relations.
 
 Q. Which of these is a Maxwell relation?
 * $\left(\frac{\partial T}{\partial v}\right)_s = -\left(\frac{\partial P}{\partial s}\right)_v$
 - $\left(\frac{\partial T}{\partial v}\right)_s = \left(\frac{\partial P}{\partial s}\right)_v$
 - $\left(\frac{\partial T}{\partial P}\right)_s = -\left(\frac{\partial v}{\partial s}\right)_P$
 - $\left(\frac{\partial P}{\partial T}\right)_v = -\left(\frac{\partial s}{\partial v}\right)_T$
-> It comes from du = T ds − P dv. The other three: $\left(\frac{\partial T}{\partial P}\right)_s = \left(\frac{\partial v}{\partial s}\right)_P$, $\left(\frac{\partial P}{\partial T}\right)_v = \left(\frac{\partial s}{\partial v}\right)_T$ and $\left(\frac{\partial v}{\partial T}\right)_P = -\left(\frac{\partial s}{\partial P}\right)_T$.
+> **Start:** du = T ds − P dv is an exact differential, because u is a property.
+> **Rule:** for dz = M dx + N dy it must be true that $\left(\frac{\partial M}{\partial y}\right)_x = \left(\frac{\partial N}{\partial x}\right)_y$
+> **Put in:** M = T, N = −P, x = s, y = v. This gives $\left(\frac{\partial T}{\partial v}\right)_s = -\left(\frac{\partial P}{\partial s}\right)_v$
+> **Others:** they have the right letters but the wrong sign. The relations from dh and df have a plus sign: $\left(\frac{\partial T}{\partial P}\right)_s = \left(\frac{\partial v}{\partial s}\right)_P$ and $\left(\frac{\partial P}{\partial T}\right)_v = \left(\frac{\partial s}{\partial v}\right)_T$
+> **Remember:** the relations from du and dg have a minus sign, those from dh and df a plus sign.
 
 Q. $\left(\frac{\partial s}{\partial v}\right)_T$ is equal to
 * $\left(\frac{\partial P}{\partial T}\right)_v$
 - $-\left(\frac{\partial P}{\partial T}\right)_v$
 - $\left(\frac{\partial v}{\partial T}\right)_P$
 - $\left(\frac{\partial T}{\partial P}\right)_s$
-> This Maxwell relation comes from the Helmholtz function: df = −s dT − P dv. For an ideal gas both sides are $\frac{R}{v}$.
+> **Start:** the entropy is differentiated at constant T with respect to v. So use the function with the variables T and v, the Helmholtz function: df = −s dT − P dv.
+> **Exactness:** $\left(\frac{\partial s}{\partial v}\right)_T = \left(\frac{\partial P}{\partial T}\right)_v$. Both parts have a minus sign, so the signs cancel out.
+> **Check with an ideal gas:** $P = \frac{RT}{v}$ gives $\left(\frac{\partial P}{\partial T}\right)_v = \frac{R}{v}$. And $s = c_v \ln T + R \ln v$ gives $\frac{R}{v}$ too.
+> **Others:** the form with the minus sign would mean that a gas loses entropy when it expands isothermally, which is wrong. $\left(\frac{\partial v}{\partial T}\right)_P$ belongs to $-\left(\frac{\partial s}{\partial P}\right)_T$.
 
 Q. The small change of enthalpy dh is equal to
 * T ds + v dP
 - T ds − P dv
 - v dP − s dT
 - −s dT − P dv
-> The four in a row: du = T ds − P dv, dh = T ds + v dP, df = −s dT − P dv, dg = v dP − s dT.
+> **Step 1:** h = u + P v, so dh = du + P dv + v dP.
+> **Step 2:** du = T ds − P dv. Put in, the two parts with P dv cancel out.
+> **Result:** **dh = T ds + v dP**
+> **Others:** T ds − P dv is du, v dP − s dT is dg, and −s dT − P dv is df.
+> **Use:** in a pump or an ideal turbine ds = 0, so dh = v dP. At constant pressure dP = 0, so dh = T ds, and the heat added is equal to the change of enthalpy.
+> **Remember:** the two with T ds are u and h, the two with −s dT are f and g.
 
 Q. The small change of the Gibbs function dg is equal to
 * v dP − s dT
 - v dP + s dT
 - T ds + v dP
 - T ds − P dv
-> At constant temperature and pressure both parts are zero. So g does not change when water boils.
+> **Step 1:** g = h − T s, so dg = dh − T ds − s dT.
+> **Step 2:** dh = T ds + v dP. Put in, the two parts with T ds cancel out.
+> **Result:** **dg = v dP − s dT**
+> **Others:** T ds + v dP is dh and T ds − P dv is du. With + s dT the sign is wrong: at constant pressure g falls when the temperature rises, because s is positive.
+> **Use:** at constant temperature and pressure both parts are zero. So g does not change when water boils or ice melts, and this leads to the Clapeyron equation.
 
 Q. The Clapeyron equation gives the slope of the boiling curve on a P–T diagram. It is
 * $\frac{dP}{dT} = \frac{h_{fg}}{T v_{fg}}$
 - $\frac{dP}{dT} = \frac{T v_{fg}}{h_{fg}}$
 - $\frac{dP}{dT} = \frac{h_{fg} v_{fg}}{T}$
 - $\frac{dP}{dT} = \frac{h_{fg}}{v_{fg}}$
-> The latent heat can be found from P, v and T alone. For melting, take the values for melting.
+> **Start:** along the boiling curve water and steam have the same Gibbs function, so $dg_f = dg_g$.
+> **Step 1:** $v_f dP - s_f dT = v_g dP - s_g dT$, and from this $\frac{dP}{dT} = \frac{s_{fg}}{v_{fg}}$
+> **Step 2:** $s_{fg} = \frac{h_{fg}}{T}$, so $\frac{dP}{dT} = \frac{h_{fg}}{T v_{fg}}$
+> **Example at 100 °C:** 2,257 ÷ (373 × 1.67) = 3.6 kPa for each kelvin.
+> **Others:** they are turned round, or v or T is in the wrong place, so the unit is not kPa/K.
+> **Use:** the latent heat can be found from P, v and T alone. T must be in kelvin. The equation holds for melting and sublimation too, with their own values.
 
 Q. For which fluid does a higher pressure lower the melting point of the solid?
 * Water
 - Carbon dioxide
 - Lead
 - Wax
-> Water gets larger when it freezes. So the change of volume in the Clapeyron equation is negative, and the melting line leans to the left.
+> **Reason:** ice takes up more room than the water it turns into. Under a higher pressure the substance prefers the state with the smaller volume, and that is the liquid. So the ice melts at a lower temperature.
+> **Clapeyron equation:** $\frac{dP}{dT} = \frac{L}{T (v_{liquid} - v_{solid})}$. For water the bracket is negative, so the melting line on the P–T diagram leans to the left.
+> **Size:** about 135 bar are needed to lower the melting point by 1 °C.
+> **Others:** carbon dioxide, lead and wax get smaller when they freeze. Their melting point rises with the pressure, as for most substances.
 
 Q. For every substance, $c_p - c_v$ is
 * zero or positive
 - always negative
 - always zero
 - always equal to R
-> $c_p - c_v = \frac{T v \beta^2}{\kappa_T}$, and no factor can make it negative. It is equal to R only for an ideal gas.
+> **General formula:** $c_p - c_v = \frac{T v \beta^2}{\kappa_T}$
+> **Sign:** T, v and the isothermal compressibility $\kappa_T$ are always positive, and β stands as a square. So the result is **zero or positive**, also for a substance with a negative β.
+> **When zero:** if β = 0 (water at 4 °C) or if T goes to 0 K.
+> **Others:** the value R holds only for an ideal gas. For solids and liquids the difference is very small, so one specific heat c is used, but in general it is not zero.
+> **Remember:** $c_p$ is never smaller than $c_v$.
 
 Q. At which temperature are $c_p$ and $c_v$ of water exactly equal?
 * 4 °C
 - 0 °C
 - 100 °C
 - 20 °C
-> The density of water is the largest there, so its expansion coefficient β is zero.
+> **Formula:** $c_p - c_v = \frac{T v \beta^2}{\kappa_T}$. The difference is zero when the expansion coefficient β is zero.
+> **Water:** it has its largest density at about **4 °C** (at 1 atm). At this point the volume has its smallest value, so $\left(\frac{\partial v}{\partial T}\right)_P = 0$ and β = 0.
+> **Others:** between 0 °C and 4 °C water shrinks when it is heated, so β is negative. Above 4 °C β is positive. In both cases $\beta^2$ is larger than zero and $c_p$ is a little larger than $c_v$.
+> **Remember:** the same point explains why ponds freeze from the top: the water of 4 °C is the heaviest and stays at the bottom.
 
 Q. The coefficient of volume expansion β of an ideal gas is equal to
 * $\frac{1}{T}$
 - $\frac{1}{P}$
 - $\frac{R}{T}$
 - T
-> At 300 K the volume grows by $\frac{1}{300}$ for each kelvin. The isothermal compressibility is $\frac{1}{P}$.
+> **Definition:** $\beta = \frac{1}{v} \left(\frac{\partial v}{\partial T}\right)_P$
+> **Step 1:** ideal gas: $v = \frac{RT}{P}$, so $\left(\frac{\partial v}{\partial T}\right)_P = \frac{R}{P}$
+> **Step 2:** $\beta = \frac{1}{v} \times \frac{R}{P} = \frac{R}{Pv} = \frac{1}{T}$
+> **Example:** at 300 K the volume grows by 1/300 = 0.33% for each kelvin.
+> **Others:** $\frac{1}{P}$ is the isothermal compressibility of an ideal gas. T and $\frac{R}{T}$ do not have the unit 1/K.
+> **Use:** in natural convection of air β is taken as 1 ÷ (mean film temperature in kelvin).
 
 Q. The isothermal bulk modulus of an ideal gas is equal to
 * its pressure
 - its density
 - its temperature
 - γ times its pressure
-> γP is the adiabatic bulk modulus. So air is easier to compress slowly than fast.
+> **Definition:** the isothermal bulk modulus is $K_T = -v \left(\frac{\partial P}{\partial v}\right)_T$
+> **Step 1:** $P = \frac{RT}{v}$, so $\left(\frac{\partial P}{\partial v}\right)_T = -\frac{RT}{v^2}$
+> **Step 2:** $K_T = v \times \frac{RT}{v^2} = \frac{RT}{v}$ = **P**, the pressure of the gas.
+> **Others:** γP is the adiabatic bulk modulus. It is larger, because fast compression also makes the gas hotter and raises its pressure. So air is easier to compress slowly than fast. Density and temperature do not have the unit of a pressure.
+> **Remember:** a bulk modulus has the unit of pressure. For air at 1 bar it is only 1 bar (isothermal) or 1.4 bar (adiabatic).
 
 Q. For an ideal gas, $\left(\frac{\partial u}{\partial v}\right)_T$ is equal to
 * zero
 - P
 - $\frac{R}{v}$
 - $c_v$
-> The internal energy depends only on the temperature. For a van der Waals gas the value is $\frac{a}{v^2}$.
+> **Joule's law:** the internal energy of an ideal gas depends only on the temperature. At constant T it does not change, whatever the volume does. So the derivative is **zero**.
+> **Proof:** $\left(\frac{\partial u}{\partial v}\right)_T = T \left(\frac{\partial P}{\partial T}\right)_v - P = T \frac{R}{v} - P = P - P = 0$
+> **Meaning:** the molecules of an ideal gas do not attract each other, so their distance has no influence on the energy.
+> **Others:** for a van der Waals gas the value is $\frac{a}{v^2}$, because of the attraction. $c_v$ is the derivative of u with respect to T, not v. $\frac{R}{v}$ is $\left(\frac{\partial P}{\partial T}\right)_v$.
 
 Q. $\left(\frac{\partial u}{\partial s}\right)_v$ is equal to
 * T
 - P
 - v
 - $c_v$
-> It follows from du = T ds − P dv with dv = 0. In the same way $\left(\frac{\partial h}{\partial P}\right)_s = v$.
+> **Start:** du = T ds − P dv.
+> **Step 1:** at constant volume dv = 0, so du = T ds.
+> **Step 2:** $\left(\frac{\partial u}{\partial s}\right)_v = T$
+> **In the same way:** $\left(\frac{\partial u}{\partial v}\right)_s = -P$, $\left(\frac{\partial h}{\partial s}\right)_P = T$ and $\left(\frac{\partial h}{\partial P}\right)_s = v$
+> **Others:** $c_v$ is $\left(\frac{\partial u}{\partial T}\right)_v$, the derivative with respect to the temperature and not to the entropy.
+> **Check with units:** kJ/kg divided by kJ/kg·K gives K, the unit of a temperature.
 
 Q. The ratio of the isothermal to the adiabatic compressibility of a gas is
 * $\gamma$
 - $\frac{1}{\gamma}$
 - R
 - 1
-> $\kappa_T = \frac{1}{P}$ and $\kappa_s = \frac{1}{\gamma P}$ for an ideal gas. The ratio is $\frac{c_p}{c_v}$ for every substance.
+> **Isothermal compressibility of an ideal gas:** $\kappa_T = \frac{1}{P}$
+> **Adiabatic compressibility:** $\kappa_s = \frac{1}{\gamma P}$
+> **Ratio:** $\frac{\kappa_T}{\kappa_s} = \gamma = \frac{c_p}{c_v}$. It can be shown that this holds for every substance, not only for an ideal gas.
+> **Why larger than 1:** slow (isothermal) compression lets the heat escape, so the gas gives way more easily. Fast compression makes it hot and stiff.
+> **Others:** $\frac{1}{\gamma}$ is the ratio turned round. It is the ratio of the two bulk moduli, isothermal to adiabatic.
+> **Use:** sound is a fast change, so its speed in a gas contains γ: $\sqrt{\gamma R T}$.

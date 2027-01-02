@@ -5,14 +5,22 @@ Q. Which of these is equal to one bar?
 - 10³ N/m²
 - 10⁶ N/m²
 - 760 N/m²
-> It is a little less than one standard atmosphere, which is 1.01325 bar.
+> **Definition:** 1 bar = **10⁵ N/m²** = 100 kPa = 0.1 MPa.
+> **Others:** 10³ N/m² is 1 kPa, and 10⁶ N/m² is 1 MPa = 10 bar. 760 is the height of mercury in mm for one atmosphere, not a pressure in N/m².
+> **Comparison:** 1 standard atmosphere = 1.01325 bar, so the bar is a little smaller. 1 kgf/cm² = 0.981 bar.
+> **Remember:** 1 N/mm² = 1 MPa = 10 bar. This is useful for problems on boilers and thin cylinders.
 
 Q. A closed tank holds air at a gauge pressure of 50 kPa above 2 m of water. What is the gauge pressure at the bottom? (g = 10 m/s²)
 * 70 kPa
 - 50 kPa
 - 20 kPa
 - 30 kPa
-> The pressure of the air acts on the water and adds to that of the water: 50 + 20 = 70 kPa.
+> **Given:** air pressure above the water 50 kPa (gauge), depth of water 2 m, g = 10 m/s².
+> **Rule:** a pressure on the surface is passed on to every point of the liquid (Pascal's law) and adds to ρ g h.
+> **Step 1:** pressure of the water = 1,000 × 10 × 2 = 20,000 N/m² = 20 kPa.
+> **Step 2:** p = 50 + 20 = **70 kPa** (gauge).
+> **Mistake:** 20 kPa holds only for an open tank, 50 kPa only at the surface of the water, and 30 kPa comes out if you subtract.
+> **Remember:** the weight of the air itself is so small that its pressure is taken as the same everywhere in the tank.
 = 50 + 10 * 2 == 70
 
 ## Flow through pipes
@@ -22,28 +30,44 @@ Q. The Darcy–Weisbach equation for the loss of head by friction is (f = fricti
 - $h_f = \frac{f L V}{2 g d}$
 - $h_f = \frac{f d V^2}{2 g L}$
 - $h_f = \frac{2 g d}{f L V^2}$
-> With the coefficient of friction of Fanning, the formula has 4f in place of f.
+> **Formula:** $h_{f} = \frac{f L V^{2}}{2 g d}$, with f = friction factor, L = length, V = mean velocity, d = diameter of the pipe.
+> **What it says:** the loss grows with the length and with the square of the velocity, and it gets smaller when the diameter is larger.
+> **Check by units:** f has no unit, L/d has no unit, and V²/2g is a length in m. So $h_{f}$ is a head in m.
+> **Others:** with V in the place of V² the unit is wrong. With d above and L below the fraction line a longer pipe would lose less, which is impossible. 2gd/(fLV²) is the whole fraction turned round.
+> **Remember:** with the coefficient of friction f' of Fanning the formula is $h_{f} = \frac{4 f' L V^{2}}{2 g d}$
 
 Q. The friction factor f of Darcy and the coefficient of friction f' of Fanning are related by
 * f = 4f'
 - f = f'
 - f = 2f'
 - f = f'/4
-> Always look which one a question gives. A wrong choice makes the answer 4 times too large or too small.
+> **Compare the two formulas:** Darcy: $h_{f} = \frac{f L V^{2}}{2 g d}$. Fanning: $h_{f} = \frac{4 f' L V^{2}}{2 g d}$
+> **Result:** the loss of head is the same in both, so f = 4f'.
+> **Example:** f' = 0.005 is the same as f = 0.02. For laminar flow f = 64/Re and f' = 16/Re.
+> **Others:** if you take f = f', the answer becomes 4 times too large or too small. f = f'/4 is the relation turned round.
+> **Remember:** "friction factor" usually means Darcy's f, "coefficient of friction" means f'. A given value of about 0.02 is mostly f, a value of about 0.005 mostly f'.
 
 Q. In turbulent flow through a rough pipe, the velocity is doubled. The loss of head by friction becomes
 * 4 times
 - 2 times
 - 8 times
 - the same
-> The loss grows with the square of the velocity, and f stays nearly constant.
+> **Formula:** $h_{f} = \frac{f L V^{2}}{2 g d}$
+> **Rough pipe:** in fully turbulent flow through a rough pipe f depends only on the roughness, so it stays constant. L and d do not change either, so $h_{f}$ is proportional to V².
+> **Step:** velocity 2 times, loss 2² = **4 times**.
+> **Others:** 2 times holds for laminar flow, where the loss is proportional to V. 8 times holds for the power lost (ρgQ$h_{f}$), because Q also doubles.
+> **Remember:** laminar: $h_{f}$ ∝ V. Turbulent and rough: $h_{f}$ ∝ V².
 
 Q. The loss of head in a pipe of length L is 5 m. What is it in a pipe of length 3L with the same diameter and velocity?
 * 15 m
 - 5 m
 - 45 m
 - 1.67 m
-> The loss is proportional to the length.
+> **Given:** L₁ = L with h₁ = 5 m, L₂ = 3L, same diameter and velocity.
+> **Formula:** $h_{f} = \frac{f L V^{2}}{2 g d}$. With f, V and d constant the loss is proportional to L.
+> **Step 1:** h₂ = h₁ × (L₂ ÷ L₁) = 5 × 3 = **15 m**.
+> **Mistake:** 45 m comes out if the 3 is squared. The square belongs to the velocity, not to the length. 1.67 m comes out if you divide by 3.
+> **Remember:** the loss for each metre of length (the hydraulic slope i = $h_{f}$/L) is the same in both pipes.
 = 5 * 3 == 15
 
 Q. The same discharge flows through a pipe of half the diameter. With the same f, the loss of head becomes
@@ -51,7 +75,11 @@ Q. The same discharge flows through a pipe of half the diameter. With the same f
 - 2 times
 - 4 times
 - 16 times
-> $h_f = \frac{8 f L Q^2}{\pi^2 g d^5}$, so the loss is proportional to $\frac{1}{d^5}$, and $2^5 = 32$.
+> **Step 1, velocity:** the same Q through half the diameter. The area is 1/4, so V is 4 times and V² is 16 times as large.
+> **Step 2, loss:** in $h_{f} = \frac{f L V^{2}}{2 g d}$ the 16 stands above and d/2 below the fraction line: 16 × 2 = **32 times**.
+> **With the discharge:** $h_{f} = \frac{8 f L Q^{2}}{\pi^{2} g d^{5}}$, so $h_{f}$ is proportional to 1/d⁵ and 2⁵ = 32.
+> **Mistake:** 16 times comes out if the d in the denominator of the formula is forgotten. 2 times would be the result for the same velocity, not for the same discharge.
+> **Remember:** a slightly larger pipe already saves much pumping power.
 = 2 ** 5 == 32
 
 Q. Water flows at 2 m/s in a pipe of 100 m length and 0.2 m diameter. f = 0.02. What is the loss of head? (g = 9.81 m/s²)
@@ -59,7 +87,13 @@ Q. Water flows at 2 m/s in a pipe of 100 m length and 0.2 m diameter. f = 0.02. 
 - 1.02 m
 - 4.08 m
 - 20.4 m
-> 0.02 × 100 × 4 ÷ (2 × 9.81 × 0.2) = 8 ÷ 3.924 = 2.04 m.
+> **Given:** V = 2 m/s, L = 100 m, d = 0.2 m, f = 0.02, g = 9.81 m/s².
+> **Formula:** $h_{f} = \frac{f L V^{2}}{2 g d}$
+> **Step 1:** numerator = 0.02 × 100 × 2² = 8.
+> **Step 2:** denominator = 2 × 9.81 × 0.2 = 3.924.
+> **Step 3:** $h_{f}$ = 8 ÷ 3.924 = **2.04 m**.
+> **Mistake:** 1.02 m comes out if V is not squared, and 4.08 m if the 2 in the denominator is forgotten.
+> **Remember:** f is called friction factor here, so the formula is used without the 4.
 = near(.02 * 100 * 4 / (2 * 9.81 * .2), 2.04)
 
 Q. Chezy's formula for the velocity in a pipe or a channel is
@@ -67,42 +101,67 @@ Q. Chezy's formula for the velocity in a pipe or a channel is
 - $V = C m i$
 - $V = C \sqrt{\frac{m}{i}}$
 - $V = \frac{C}{\sqrt{m i}}$
-> m is the hydraulic mean depth, and i is the loss of head for each metre of length.
+> **Formula:** $V = C \sqrt{m i}$, with C = Chezy's constant, m = hydraulic mean depth (area ÷ wetted perimeter) and i = loss of head for each metre of length = $h_{f}$/L.
+> **Why the root:** in turbulent flow the friction grows with V². So V² is proportional to m × i, and V to the square root.
+> **Others:** without the root V would grow too fast. With m/i or 1/√(mi) a steeper channel would carry slower water, which is impossible.
+> **Link to Darcy:** $C = \sqrt{\frac{8g}{f}}$. C is not a pure number, its unit is √m per second.
+> **Remember:** for a round pipe that runs full m = d/4.
 
 Q. The hydraulic mean depth (hydraulic radius) is
 * wetted area ÷ wetted perimeter
 - wetted perimeter ÷ wetted area
 - volume ÷ wetted area
 - depth ÷ width
-> It is used for pipes that are not round and for open channels.
+> **Definition:** $m = \frac{A}{P}$, the wetted area divided by the wetted perimeter. Its unit is the metre.
+> **Meaning:** the area carries the flow, the wetted wall brakes it. A large m means little wall for much water, so the flow loses less head.
+> **Free surface:** in an open channel the water surface does not count as wetted perimeter, only the bottom and the sides.
+> **Example:** rectangular channel 4 m wide and 2 m deep: A = 8 m², P = 4 + 2 + 2 = 8 m, m = 1 m.
+> **Others:** perimeter ÷ area is the value turned round. Volume ÷ wetted area and depth ÷ width are other quantities and are not used in Chezy's formula.
 
 Q. What is the hydraulic mean depth of a round pipe of diameter d that runs full?
 * $\frac{d}{4}$
 - $\frac{d}{2}$
 - d
 - $\frac{d}{8}$
-> $\frac{\pi d^2 / 4}{\pi d} = \frac{d}{4}$. It has the same value when the pipe runs half full.
+> **Formula:** m = wetted area ÷ wetted perimeter.
+> **Step 1:** area of the full pipe $A = \frac{\pi d^{2}}{4}$, wetted perimeter P = π d.
+> **Step 2:** $m = \frac{\pi d^{2}}{4} \div (\pi d) = \frac{d}{4}$
+> **Half full:** area and perimeter both become half, so m is again d/4.
+> **Mistake:** d/2 is the ordinary radius. The hydraulic radius is only half of it.
+> **Remember:** the hydraulic diameter is 4m. For a full round pipe this gives exactly d, and it is used in the Reynolds number of pipes that are not round.
 
 Q. Which of these is the major loss in a long pipe?
 * Friction
 - Entry to the pipe
 - A bend
 - A valve
-> The others are minor losses. In a short pipe with many fittings they can still be larger than the friction.
+> **Why:** friction acts along the whole length of the pipe, $h_{f} = \frac{f L V^{2}}{2 g d}$. In a long pipe L/d is very large, so this loss is much larger than all others.
+> **Minor losses:** entry, exit, bends, valves, sudden enlargement and contraction act only at one place. Each of them has the form k V²/2g.
+> **Example:** L/d = 1,000 and f = 0.02 give a friction loss of 20 × V²/2g. A sharp entry gives only 0.5 × V²/2g.
+> **Remember:** "minor" does not always mean small. In a short pipe with many fittings these losses can be larger than the friction.
 
 Q. The loss of head at a sudden enlargement is
 * $\frac{(V_1 - V_2)^2}{2g}$
 - $\frac{V_1^2 - V_2^2}{2g}$
 - $\frac{(V_1 + V_2)^2}{2g}$
 - $\frac{V_2^2}{2g}$
-> This is the Borda–Carnot equation. The fast stream makes eddies in the corners.
+> **Formula:** $h_{e} = \frac{(V_{1} - V_{2})^{2}}{2g}$, with V₁ in the small pipe and V₂ in the large pipe. It is called the Borda–Carnot equation.
+> **Cause:** the fast stream cannot follow the sudden corner. It leaves the wall and makes eddies in the corners, which use up energy.
+> **How it is found:** from Bernoulli's equation, the momentum equation and continuity together.
+> **Others:** (V₁² − V₂²)/2g is the whole fall of the velocity head. Only a part of it is lost, the rest becomes pressure. With a plus sign the loss would be larger than the energy of the stream.
+> **Remember:** it is the square of the difference, not the difference of the squares.
 
 Q. Water slows down from 5 m/s to 2 m/s at a sudden enlargement. What is the loss of head? (g = 10 m/s²)
 * 0.45 m
 - 1.05 m
 - 0.90 m
 - 1.25 m
-> (5 − 2)² ÷ 20 = 9 ÷ 20 = 0.45 m.
+> **Given:** V₁ = 5 m/s, V₂ = 2 m/s, g = 10 m/s².
+> **Formula:** $h_{e} = \frac{(V_{1} - V_{2})^{2}}{2g}$
+> **Step 1:** V₁ − V₂ = 5 − 2 = 3 m/s, its square = 9 m²/s².
+> **Step 2:** h = 9 ÷ (2 × 10) = **0.45 m**.
+> **Mistake:** 1.05 m comes out from (25 − 4) ÷ 20, the difference of the squares. 0.90 m comes out if the 2 in 2g is forgotten.
+> **Remember:** the velocity head falls by 1.05 m. 0.45 m of it is lost, and 0.60 m comes back as pressure head.
 = near((5 - 2) ** 2 / 20, .45)
 
 Q. The loss of head at the exit of a pipe into a large tank is
@@ -110,70 +169,105 @@ Q. The loss of head at the exit of a pipe into a large tank is
 - $0.5 \frac{V^2}{2g}$
 - zero
 - $4 \frac{V^2}{2g}$
-> The whole velocity head is lost in the tank.
+> **Why:** the water leaves the pipe with the velocity V. In the large tank it comes to rest, and its kinetic energy is used up in eddies. So the whole velocity head V²/2g is lost.
+> **From the enlargement formula:** the tank is a very large pipe with V₂ = 0. Then $h = \frac{(V - 0)^{2}}{2g} = \frac{V^{2}}{2g}$
+> **Others:** 0.5 V²/2g is the loss at a sharp entrance. Zero would mean that no energy is lost at all. 4V²/2g would be more energy than the stream has.
+> **Remember:** entry 0.5, exit 1.0 times the velocity head. A diverging end (as in a draft tube) makes the exit loss smaller.
 
 Q. The loss of head at a sharp entrance from a tank into a pipe is about
 * $0.5 \frac{V^2}{2g}$
 - $\frac{V^2}{2g}$
 - $2 \frac{V^2}{2g}$
 - $0.05 \frac{V^2}{2g}$
-> A rounded, bell-shaped entrance makes it much smaller, to about 0.05.
+> **Why:** the water comes from all sides into the pipe and cannot turn round the sharp edge. The stream contracts behind the edge (vena contracta) and then spreads again with eddies. This costs about half a velocity head.
+> **Formula:** $h_{i} = 0.5 \frac{V^{2}}{2g}$, with V = velocity in the pipe.
+> **Others:** 1 × V²/2g is the loss at the exit into a tank. 0.05 × V²/2g belongs to a rounded, bell-shaped entrance, where the stream follows the wall. 2 × V²/2g is too much for an entrance.
+> **Remember:** a round edge at the entrance is cheap and makes the loss about ten times smaller.
 
 Q. Why does a sudden contraction lose head?
 * The stream contracts and then spreads again
 - The pressure rises in it
 - The water gets heavier
 - The water stops for a moment
-> The loss comes mostly from the spreading after the vena contracta. It is usually taken as $0.5 \frac{V^2}{2g}$.
+> **What happens:** the stream must enter the smaller pipe. It goes on contracting behind the edge until the vena contracta, and then it spreads to fill the pipe. The spreading makes eddies, just as at a sudden enlargement, and there most of the head is lost.
+> **Formula:** $h_{c} = \left(\frac{1}{C_{c}} - 1\right)^{2} \frac{V_{2}^{2}}{2g}$. If nothing else is given, it is taken as $0.5 \frac{V_{2}^{2}}{2g}$.
+> **Others:** the pressure falls in a contraction, because the velocity rises. The weight of the water does not change, and the water does not stop.
+> **Remember:** the loss is calculated with the velocity V₂ in the small pipe.
 
 Q. For pipes joined in series, which quantity is the same in all of them?
 * The discharge
 - The velocity
 - The loss of head
 - The diameter
-> The losses of head of the pipes add up.
+> **Rule:** in series the pipes lie one behind the other. All the water of the first pipe must also go through the next one, so by continuity Q = A₁V₁ = A₂V₂ = A₃V₃.
+> **Losses add up:** h = h₁ + h₂ + h₃.
+> **Others:** the velocity differs if the diameters differ, it is higher in the narrow pipe. The loss of head differs with length and diameter. The diameter is usually the reason why there are several pipes.
+> **Remember:** it is like an electric circuit. Series: same current (discharge), voltages (losses) add up. Parallel: same voltage (loss), currents (discharges) add up.
 
 Q. For pipes joined in parallel, which quantity is the same in all of them?
 * The loss of head
 - The discharge
 - The velocity
 - The Reynolds number
-> The discharges of the pipes add up. Parallel pipes are laid to carry more water.
+> **Why:** parallel pipes start at the same point and end at the same point. Between two points there is only one difference of head, so it must be the same for every pipe: h₁ = h₂ = h₃.
+> **Discharges add up:** Q = Q₁ + Q₂ + Q₃. The pipe with the larger diameter or the shorter length takes more.
+> **Others:** discharge, velocity and Reynolds number are the same only if the pipes are completely equal.
+> **Mistake:** do not add the losses of parallel pipes. The losses are added only for pipes in series.
+> **Remember:** a second pipe is laid parallel to the old one to carry more water with the same loss of head.
 
 Q. Two equal pipes in parallel carry a total of 0.2 m³/s. What does each of them carry?
 * 0.1 m³/s
 - 0.2 m³/s
 - 0.4 m³/s
 - 0.05 m³/s
-> Equal pipes with the same loss of head carry the same discharge.
+> **Given:** total discharge 0.2 m³/s, two equal pipes in parallel.
+> **Rule 1:** the loss of head is the same in both pipes. As length, diameter and roughness are equal too, the velocity and the discharge are also equal.
+> **Rule 2:** the discharges add up: Q = Q₁ + Q₂ = 2Q₁.
+> **Step:** Q₁ = 0.2 ÷ 2 = **0.1 m³/s**.
+> **Mistake:** 0.2 m³/s in each pipe holds for a connection in series. 0.4 comes out if you multiply by 2 in the place of dividing.
+> **Remember:** in the same pipe half the discharge means only about 1/4 of the loss of head (turbulent flow). That is why a second pipe helps so much.
 
 Q. An equivalent pipe is a pipe that has
 * the same discharge and the same loss of head as the real pipes
 - the same weight as the real pipes
 - the same material as the real pipes
 - the same wall thickness as the real pipes
-> Dupuit's equation gives its size: $\frac{L}{d^5} = \frac{L_1}{d_1^5} + \frac{L_2}{d_2^5} + ...$
+> **Definition:** an equivalent pipe is one single pipe of constant diameter that replaces several pipes. With the same discharge it has the same total loss of head.
+> **Dupuit's equation:** for pipes in series $\frac{L}{d^{5}} = \frac{L_{1}}{d_{1}^{5}} + \frac{L_{2}}{d_{2}^{5}} + ...$ It holds for the same f and without the minor losses.
+> **Why d⁵:** for a given discharge the friction loss is proportional to L/d⁵.
+> **Others:** weight, material and wall thickness do not appear in this definition. It compares only the flow.
+> **Remember:** the length of the equivalent pipe is usually taken as L = L₁ + L₂ + ..., and then d is calculated.
 
 Q. The sudden rise of pressure when a valve is closed fast is called
 * water hammer
 - cavitation
 - siphon action
 - surging of a pump
-> A pressure wave runs through the pipe with the speed of sound in water. It can burst the pipe.
+> **What happens:** the moving column of water is stopped suddenly. Its kinetic energy changes into pressure, and a pressure wave runs through the pipe with the speed of sound in water, with a noise like the blow of a hammer.
+> **Size:** in a rigid pipe $\Delta p = \rho V C$. It can be many times the normal pressure and can burst the pipe.
+> **Others:** cavitation is the forming and collapsing of vapour bubbles at low pressure. Siphon action carries water over a high point. Surging is an unstable flow forwards and backwards in a pump or compressor.
+> **Protection:** slow closing of the valve, a surge tank, an air vessel or a relief valve.
 
 Q. What reduces water hammer in the penstock of a power station?
 * A surge tank
 - A draft tube
 - A smaller pipe
 - A venturimeter
-> The water rises in the open tank when the turbine is shut, so the pressure wave does not go further. Slow closing of valves helps as well.
+> **How it works:** a surge tank is an open tank joined to the penstock near the turbine. When the turbine is shut, the water flows into the tank and its level rises. So the pressure wave does not go on into the long pipe behind it.
+> **Second use:** when the turbine is opened quickly, the tank gives extra water until the flow in the long pipe has become fast enough.
+> **Others:** a draft tube is the widening pipe behind a reaction turbine that wins back kinetic energy. A smaller pipe makes the velocity higher and the water hammer worse. A venturimeter measures the discharge.
+> **Remember:** slow closing of the gates also reduces water hammer.
 
 Q. The pressure rise when a valve closes suddenly in a rigid pipe is (C = speed of the pressure wave)
 * $\rho V C$
 - $\frac{\rho V^2}{2}$
 - $\rho g C$
 - $\frac{V C}{\rho}$
-> With V = 2 m/s and C = 1,400 m/s it is 2.8 MPa, which is like 280 m of water.
+> **Formula:** $\Delta p = \rho V C$, with ρ = density, V = velocity of the water before closing, C = speed of the pressure wave.
+> **How it is found:** the wave stops the mass ρ A C in each second, and its velocity changes by V. Force = ρ A C V, divided by the area A this gives ρ V C.
+> **Example:** V = 2 m/s and C = 1,400 m/s: 1,000 × 2 × 1,400 = 2,800,000 N/m² = 2.8 MPa, the pressure of about 285 m of water.
+> **Others:** ½ρV² is the dynamic pressure and would be only 2 kPa here. ρgC and VC/ρ do not have the unit of a pressure.
+> **Remember:** for a sudden closure the length of the pipe does not count.
 = near(1000 * 2 * 1400 / 1e6, 2.8)
 
 Q. A valve in a pipe of length L counts as closed suddenly if the time of closing is less than
@@ -181,21 +275,33 @@ Q. A valve in a pipe of length L counts as closed suddenly if the time of closin
 - $\frac{L}{C}$
 - $\frac{L}{2C}$
 - $\frac{4L}{C}$
-> It is the time in which the pressure wave runs to the tank and back.
+> **Why 2L/C:** when the valve closes, a pressure wave runs to the tank (distance L) and comes back as a wave that lowers the pressure (distance L again). The time for both ways is 2L/C.
+> **Sudden:** if the valve is closed before the wave is back, the full pressure rise ρVC appears at the valve.
+> **Slow:** if the closing takes longer than 2L/C, the returning wave lowers the pressure, and the rise is about $\frac{\rho L V}{T}$ for a steady closure in the time T.
+> **Others:** L/C is the time for one way only.
+> **Example:** L = 700 m and C = 1,400 m/s: 2 × 700 ÷ 1,400 = 1 s.
 
 Q. The power sent through a pipe is the largest when the loss of head by friction is
 * one-third of the head at the inlet
 - one-half of the head at the inlet
 - two-thirds of the head at the inlet
 - equal to the head at the inlet
-> $h_f = \frac{H}{3}$. Then the efficiency of the pipe is 66.7%.
+> **Power at the outlet:** P = ρ g Q (H − $h_{f}$), where H is the head at the inlet. Q is proportional to V, and $h_{f}$ = k V².
+> **Largest value:** P is proportional to V(H − kV²) = HV − kV³. The derivative must be zero: H − 3kV² = 0, so H = 3$h_{f}$ and $h_{f}$ = H/3.
+> **Efficiency:** (H − H/3) ÷ H = 2/3 = 66.7%.
+> **Others:** if the loss is equal to the head at the inlet, nothing is left for the outlet and the power is zero. Two-thirds is the part that arrives, not the part that is lost.
+> **Remember:** one-third lost, two-thirds used.
 
 Q. What is the largest-power efficiency of a pipe that carries water to a turbine?
 * 66.7%
 - 50%
 - 33.3%
 - 90%
-> $\eta = \frac{H - H/3}{H} = \frac{2}{3}$. In practice pipes are made larger to lose less.
+> **Condition:** the power sent through a pipe is the largest if the friction loss is $h_{f}$ = H/3.
+> **Formula:** $\eta = \frac{H - h_{f}}{H}$
+> **Step 1:** $\eta = \frac{H - H/3}{H} = \frac{2}{3}$ = **66.7%**.
+> **Mistake:** 33.3% is the part that is lost, not the efficiency. 50% is known from other cases of largest power, for example an electric source with its inner resistance, but not from a pipe.
+> **Remember:** largest power does not mean best efficiency. In practice the pipe is made larger, so that much less than one-third of the head is lost.
 = near(2 / 3, .667)
 
 Q. A pipe line lies above the hydraulic grade line at one place. The pressure there is
@@ -203,35 +309,51 @@ Q. A pipe line lies above the hydraulic grade line at one place. The pressure th
 - above the atmospheric pressure
 - equal to the atmospheric pressure
 - zero absolute
-> This is the case at the top of a siphon. Air can come out of the water there.
+> **Rule:** the hydraulic grade line shows pressure head + datum head. The vertical distance from the pipe up to this line is the gauge pressure head.
+> **Above the line:** if the pipe lies higher than the line, this distance is negative. So the gauge pressure is negative, that is, below the atmospheric pressure.
+> **Others:** the pressure is above the atmosphere where the pipe lies below the line. It is equal to the atmosphere where the pipe just touches the line. Zero absolute would be a complete vacuum, and the water would boil long before that.
+> **Example:** the top of a siphon. Air that is dissolved in the water comes out there and can stop the flow.
 
 Q. What does a siphon do?
 * It carries water over a hill to a lower level
 - It carries water to a higher level
 - It measures the discharge
 - It raises the pressure of the water
-> The outlet must be lower than the water level at the inlet. No pump is needed after it has been filled.
+> **How it works:** a siphon is a long bent pipe that leads from an upper tank over a higher point to a lower level. When it is full of water, the atmospheric pressure pushes the water up to the top, because the pressure there is lower. The fall to the outlet keeps the flow going.
+> **Conditions:** the outlet must lie lower than the water level at the inlet, and the pipe must first be filled. The top should not be more than about 7 to 8 m above the upper water level.
+> **Others:** water never flows by itself to a higher level, that needs a pump. The discharge is measured with a venturimeter. The pressure inside the siphon falls at the top, it is not raised.
 
 Q. The friction factor of a fully rough pipe in turbulent flow depends only on
 * the relative roughness
 - the Reynolds number
 - the length of the pipe
 - the pressure of the fluid
-> On the Moody chart the lines are horizontal there. For smooth pipes f depends only on the Reynolds number.
+> **Why:** in fully rough turbulent flow the small bumps of the wall are higher than the thin laminar layer at the wall. Each bump makes eddies, and viscosity no longer matters. So f depends only on the relative roughness k/d (height of the bumps ÷ diameter).
+> **Moody chart:** the lines are horizontal in this region, they do not change with the Reynolds number.
+> **Others:** the Reynolds number alone decides f in laminar flow (f = 64/Re) and in smooth pipes. Length and pressure do not change f. The length enters only the loss of head.
+> **Remember:** between smooth and fully rough there is a region where f depends on both values.
 
 Q. Which chart gives the friction factor of pipes?
 * Moody chart
 - Mollier chart
 - Heisler chart
 - Psychrometric chart
-> It shows f against the Reynolds number for different values of relative roughness.
+> **Moody chart:** it shows the friction factor f against the Reynolds number, with one curve for each relative roughness k/d. So you need Re and k/d, and you read f for the Darcy–Weisbach equation.
+> **Regions:** on the left a straight line for laminar flow (f = 64/Re), then the curves for turbulent flow, which become horizontal on the right.
+> **Others:** the Mollier chart shows enthalpy against entropy, mostly for steam. Heisler charts are used for heating and cooling of bodies with time. The psychrometric chart shows the properties of moist air.
+> **Remember:** in laminar flow the roughness has no influence on f.
 
 Q. The head lost in a pipe is 10 m at a discharge of 0.1 m³/s. What power is lost? (ρg = 10 kN/m³)
 * 10 kW
 - 1 kW
 - 100 kW
 - 0.1 kW
-> P = ρgQh = 10 × 0.1 × 10 = 10 kW.
+> **Given:** h = 10 m, Q = 0.1 m³/s, ρg = 10 kN/m³.
+> **Formula:** P = ρ g Q h
+> **Step 1:** weight of the water per second = 10 × 0.1 = 1 kN/s.
+> **Step 2:** P = 1 × 10 = 10 kN·m/s = **10 kW**.
+> **Mistake:** 1 kW comes out if the head is forgotten, and 100 kW if the discharge is forgotten.
+> **Remember:** the pump must deliver this power only to overcome the friction. If the discharge is doubled, the head lost becomes about 4 times and the power lost about 8 times as large.
 = near(10 * .1 * 10, 10)
 
 Q. A nozzle is fitted at the end of a pipe to
@@ -239,35 +361,52 @@ Q. A nozzle is fitted at the end of a pipe to
 - change the velocity of the water into pressure
 - lower the discharge to zero
 - raise the friction in the pipe
-> Fire hoses and Pelton turbines use nozzles.
+> **Why:** a nozzle is a short converging piece. The area gets smaller, so by continuity the velocity rises, and by Bernoulli's equation the pressure falls to the atmospheric pressure at the exit. So pressure energy is changed into kinetic energy.
+> **Others:** velocity is changed into pressure in a diverging part, for example a diffuser or a draft tube. A nozzle makes the discharge smaller than an open pipe end, but not zero. Friction is not wanted in it, its inside is smooth.
+> **Example:** fire hoses, garden hoses and Pelton turbines need a fast jet.
+> **Remember:** without losses the speed of the jet is √(2gH), where H is the total head just before the nozzle.
 
 Q. The loss of head in a bend or a valve is written as
 * $k \frac{V^2}{2g}$
 - $k \frac{V}{2g}$
 - $\frac{k}{V^2}$
 - $k V$
-> k comes from tests. A gate valve that is fully open has about 0.2, and a globe valve about 10.
+> **Formula:** $h = k \frac{V^{2}}{2g}$. Each minor loss is written as a part or a multiple of the velocity head. The number k has no unit and comes from tests.
+> **Why V²:** the loss comes from eddies and separation in turbulent flow, and this grows with the square of the velocity.
+> **Values:** gate valve fully open about 0.2, globe valve fully open about 10, sharp entrance 0.5, exit 1.0.
+> **Others:** kV/2g, k/V² and kV do not give a length in m if k is a pure number.
+> **Remember:** a valve can also be expressed by an equivalent length of pipe: $L_{e} = \frac{k d}{f}$
 
 Q. An old water pipe carries less water than a new one because
 * rust and deposits make it rough and narrow
 - its length has grown
 - the water has become heavier
 - the pressure of the atmosphere has changed
-> The roughness grows nearly in proportion to the time in use.
+> **Why:** rust and deposits grow on the inner wall with the years. They have two effects: the wall gets rougher, so f is larger, and the free diameter gets smaller.
+> **Effect on the discharge:** for the same loss of head Q is proportional to $\sqrt{\frac{d^{5}}{f}}$. So even a small reduction of the diameter costs much discharge.
+> **Ageing:** the roughness grows nearly in proportion to the time in use: $k = k_{0} + \alpha t$
+> **Others:** the length of a pipe does not grow. The density of water stays the same. The atmospheric pressure acts at both ends and has no influence.
+> **Remember:** designers therefore choose a pipe a little larger than needed for the new state.
 
 Q. Water from a tank flows freely out of a long pipe. The head of the tank is used for
 * the losses and the velocity head at the exit
 - the velocity head at the exit only
 - the losses only
 - the pressure at the exit
-> The pressure at the exit is the atmospheric pressure, so its gauge value is zero.
+> **Bernoulli's equation:** from the water surface in the tank to the free exit of the pipe: $H = h_{losses} + \frac{V^{2}}{2g}$. At both points the pressure is atmospheric, so no pressure head is left at the exit.
+> **Losses:** entry (0.5 V²/2g) and friction along the pipe (fLV²/2gd), and also bends and valves if there are any.
+> **Others:** only the velocity head would hold for an ideal flow without friction. Only the losses would mean that the water leaves with no velocity. The gauge pressure at a free exit is zero.
+> **Remember:** in a very long pipe the friction takes nearly the whole head, and the velocity head is often neglected.
 
 Q. Which material has the smoothest inner wall for a water pipe?
 * PVC
 - Cast iron
 - Concrete
 - Riveted steel
-> The roughness of PVC is about 0.0015 mm, and that of cast iron about 0.26 mm.
+> **Why:** the inner wall is the smoother, the smaller its roughness height k is. PVC has only about 0.0015 mm, it is made in one piece and does not rust.
+> **Others:** cast iron has about 0.26 mm and gets rougher by rust. Concrete has about 0.3 to 3 mm. Riveted steel is rougher still, because the heads of the rivets and the joints stand in the flow.
+> **Effect:** a smooth wall gives a small friction factor, a small loss of head and a smaller pump.
+> **Remember:** it is the relative roughness k/d that counts. The same wall has more effect in a thin pipe than in a wide one.
 
 ## Laminar flow, turbulent flow and boundary layer
 
@@ -276,21 +415,33 @@ Q. The Reynolds number is the ratio of
 - inertia force to gravity force
 - viscous force to gravity force
 - pressure force to inertia force
-> $Re = \frac{\rho V d}{\mu} = \frac{V d}{\nu}$. A small value means that viscosity rules the flow.
+> **Formula:** $Re = \frac{\rho V d}{\mu} = \frac{V d}{\nu}$
+> **Why:** the inertia force grows with $\rho V^2 d^2$ and the viscous force with $\mu V d$. Dividing the two gives $\frac{\rho V d}{\mu}$, a number without unit.
+> **Meaning:** a small value means that viscosity rules and keeps the layers in order (laminar flow). A large value means that inertia rules and the flow becomes turbulent.
+> **Others:** the ratio of inertia force to gravity force leads to the Froude number, $\frac{V}{\sqrt{g L}}$. The ratio of inertia force to pressure force leads to the Euler number.
+> **Remember:** Reynolds: viscous, Froude: gravity, Euler: pressure, Weber: surface tension, Mach: elastic force. The inertia force is always on top.
 
 Q. Flow in a pipe is laminar when the Reynolds number is below about
 * 2,000
 - 500
 - 4,000
 - 100,000
-> Above about 4,000 it is turbulent. Between the two the flow changes from one kind to the other.
+> **Rule:** in a pipe the flow is laminar for Re below about 2,000, in transition between 2,000 and 4,000, and turbulent above about 4,000.
+> **Why:** at a low Reynolds number viscosity is strong enough to damp every small disturbance. Above the limit the disturbances grow into eddies.
+> **Others:** 4,000 is the value above which the flow is normally turbulent, not the end of laminar flow. At 500 the flow is surely laminar, but it is not the limit for a pipe; it is the usual limit for open channels, when the hydraulic radius is used as the length.
+> **Remember:** some books write 2,100 or 2,300 for the pipe. For a flat plate the limit is quite different, about 5 × 10⁵, because there the length is the distance from the front edge.
 
 Q. Water (ν = 10⁻⁶ m²/s) flows at 1 m/s in a pipe of 50 mm diameter. What is the Reynolds number?
 * 50,000
 - 5,000
 - 500
 - 20,000
-> Re = 1 × 0.05 ÷ 10⁻⁶ = 50,000. The flow is turbulent.
+> **Given:** V = 1 m/s, d = 50 mm = 0.05 m, ν = 10⁻⁶ m²/s.
+> **Formula:** $Re = \frac{V d}{\nu}$
+> **Step 1:** V × d = 1 × 0.05 = 0.05 m²/s.
+> **Step 2:** Re = 0.05 ÷ 10⁻⁶ = **50,000** (no unit).
+> **Meaning:** this is far above 4,000, so the flow is turbulent. Water in ordinary pipes is almost always turbulent.
+> **Remember:** use the formula with ν when the kinematic viscosity is given, and the one with ρ and μ when the dynamic viscosity is given. Change mm into m first.
 = near(1 * .05 / 1e-6, 50000)
 
 Q. Oil (μ = 0.1 Pa·s, ρ = 900 kg/m³) flows at 1 m/s in a pipe of 100 mm diameter. The flow is
@@ -298,7 +449,12 @@ Q. Oil (μ = 0.1 Pa·s, ρ = 900 kg/m³) flows at 1 m/s in a pipe of 100 mm diam
 - turbulent, Re = 9,000
 - laminar, Re = 90
 - turbulent, Re = 90,000
-> Re = 900 × 1 × 0.1 ÷ 0.1 = 900.
+> **Given:** ρ = 900 kg/m³, V = 1 m/s, d = 100 mm = 0.1 m, μ = 0.1 Pa·s.
+> **Formula:** $Re = \frac{\rho V d}{\mu}$
+> **Step 1:** ρ × V × d = 900 × 1 × 0.1 = 90.
+> **Step 2:** Re = 90 ÷ 0.1 = **900**.
+> **Step 3:** 900 is less than 2,000, so the flow is **laminar**.
+> **Remember:** thick oils often flow in a laminar way, because μ stands in the denominator. The value 90 comes out if you stop after the product of ρ, V and d and forget to divide by μ.
 = near(900 * 1 * .1 / .1, 900)
 
 Q. The velocity profile of laminar flow in a round pipe is
@@ -306,28 +462,44 @@ Q. The velocity profile of laminar flow in a round pipe is
 - a straight line
 - a logarithmic curve
 - uniform
-> $u = u_{max}\left(1 - \frac{r^2}{R^2}\right)$. In turbulent flow the profile is flatter and follows a logarithmic law.
+> **Formula:** $u = u_{max}\left(1 - \frac{r^2}{R^2}\right)$
+> **Why:** the shear stress grows in a straight line with the radius, and in laminar flow $\tau = -\mu \frac{du}{dr}$. So the slope du/dr grows with r, and adding it up gives a term with r², which is a parabola.
+> **Ends of the curve:** at the centre (r = 0) the velocity is the largest, at the wall (r = R) it is zero because of the no-slip condition.
+> **Others:** a logarithmic curve belongs to turbulent flow, which has a flatter profile. A uniform profile is that of an ideal fluid without viscosity. A straight line is the profile between a fixed and a moving plate without pressure gradient (Couette flow).
+> **Remember:** in laminar pipe flow the velocity is a parabola, but the shear stress is a straight line.
 
 Q. In laminar flow through a round pipe, the largest velocity is
 * 2 times the mean velocity
 - 1.5 times the mean velocity
 - 1.22 times the mean velocity
 - equal to the mean velocity
-> Between two fixed parallel plates it is 1.5 times the mean velocity.
+> **Formula:** $u = u_{max}\left(1 - \frac{r^2}{R^2}\right)$, a parabola turned around the axis of the pipe.
+> **Why 2:** the discharge is the volume of this paraboloid, and a paraboloid has half the volume of the cylinder around it. So $V_{mean} = \frac{u_{max}}{2}$ and the largest velocity is **2 times the mean velocity**.
+> **Others:** 1.5 is the factor for laminar flow between two fixed parallel plates. About 1.22 belongs to turbulent pipe flow. A factor of 1 would mean a uniform profile, as in an ideal fluid.
+> **Remember:** for laminar flow in a pipe the kinetic energy correction factor is also 2, and the momentum correction factor is 4/3.
 
 Q. In laminar flow between two fixed parallel plates, the largest velocity is
 * 1.5 times the mean velocity
 - 2 times the mean velocity
 - 1.33 times the mean velocity
 - 4 times the mean velocity
-> The mean velocity is two-thirds of the largest.
+> **Formula:** between fixed plates with the gap t the profile is a parabola: $u = \frac{1}{2\mu}\left(-\frac{dP}{dx}\right)(t y - y^2)$
+> **Step 1:** in the middle, y = t/2: $u_{max} = \frac{t^2}{8\mu}\left(-\frac{dP}{dx}\right)$
+> **Step 2:** the mean over the gap is $V_{mean} = \frac{t^2}{12\mu}\left(-\frac{dP}{dx}\right)$
+> **Step 3:** the ratio is 12 ÷ 8 = **1.5**. So the mean velocity is two-thirds of the largest.
+> **Others:** the factor 2 is for a round pipe. There more of the area lies near the wall, where the fluid is slow, so the mean is smaller.
+> **Remember:** round pipe 2, parallel plates 1.5.
 
 Q. The mean velocity of laminar flow in a pipe is 0.5 m/s. What is the velocity at the centre?
 * 1.0 m/s
 - 0.5 m/s
 - 0.75 m/s
 - 0.25 m/s
-> $u_{max} = 2 \times 0.5 = 1$ m/s.
+> **Given:** laminar flow in a pipe, mean velocity V = 0.5 m/s.
+> **Rule:** in laminar pipe flow the velocity profile is a parabola, and the largest velocity (at the centre) is twice the mean: $u_{max} = 2 V$
+> **Calculation:** $u_{max}$ = 2 × 0.5 = **1.0 m/s**.
+> **Mistakes:** 0.75 m/s comes out with the factor 1.5, which belongs to flow between parallel plates. 0.25 m/s comes out if you divide by 2 instead of multiplying.
+> **Remember:** a Pitot tube at the centre of a pipe reads the largest velocity. For laminar flow take half of it to find the discharge.
 = 2 * .5 == 1
 
 Q. In laminar flow through a pipe of radius R, the local velocity is equal to the mean velocity at the radius
@@ -335,7 +507,12 @@ Q. In laminar flow through a pipe of radius R, the local velocity is equal to th
 - 0.5 R
 - 0.25 R
 - 0.9 R
-> $2\left(1 - \frac{r^2}{R^2}\right) = 1$ gives $r = \frac{R}{\sqrt{2}}$.
+> **Given:** local velocity $u = u_{max}\left(1 - \frac{r^2}{R^2}\right)$ and $u_{max} = 2V$.
+> **Step 1:** put u = V: $V = 2V\left(1 - \frac{r^2}{R^2}\right)$
+> **Step 2:** $1 - \frac{r^2}{R^2} = \frac{1}{2}$, so $\frac{r^2}{R^2} = \frac{1}{2}$.
+> **Step 3:** $r = \frac{R}{\sqrt{2}}$ = **0.707 R**. This is 0.293 R away from the wall.
+> **Check:** at 0.5 R the velocity is 2V × (1 − 0.25) = 1.5 V, which is still larger than the mean.
+> **Remember:** in turbulent pipe flow the mean velocity is found at about 0.223 R from the wall, that is at about 0.777 R from the centre.
 = near(1 / sqrt(2), .707)
 
 Q. The Hagen–Poiseuille equation for the pressure drop in laminar pipe flow is
@@ -343,21 +520,33 @@ Q. The Hagen–Poiseuille equation for the pressure drop in laminar pipe flow is
 - $\Delta P = \frac{32 \mu V L}{d^4}$
 - $\Delta P = \frac{64 \mu V L}{d}$
 - $\Delta P = \frac{12 \mu V L}{d^2}$
-> The factor 12 belongs to flow between parallel plates.
+> **Formula:** $\Delta P = \frac{32 \mu V L}{d^2}$, where V is the mean velocity. As a head it is $h_f = \frac{32 \mu V L}{\rho g d^2}$.
+> **Where it comes from:** the mean velocity of the parabola is $V = \frac{\Delta P\, d^2}{32 \mu L}$. Solved for ΔP it gives the formula.
+> **With the discharge:** put $V = \frac{4Q}{\pi d^2}$ and you get $\Delta P = \frac{128 \mu Q L}{\pi d^4}$. So d⁴ belongs to the form with Q and the number 128, not to the form with V and 32.
+> **Others:** the number 12 belongs to flow between two fixed parallel plates, $\Delta P = \frac{12 \mu V L}{t^2}$, with the gap t. The number 64 belongs to the friction factor 64/Re.
+> **Remember:** the equation holds only for laminar, steady, fully developed flow.
 
 Q. The friction factor (Darcy) for laminar flow in a pipe is
 * $\frac{64}{Re}$
 - $\frac{16}{Re}$
 - $\frac{0.316}{Re^{1/4}}$
 - $\frac{32}{Re}$
-> The coefficient of Fanning is $\frac{16}{Re}$. The form with the power 1/4 is Blasius' formula for smooth pipes in turbulent flow.
+> **Where it comes from:** the loss by Darcy is $h_f = \frac{f L V^2}{2 g d}$ and by Hagen–Poiseuille $h_f = \frac{32 \mu V L}{\rho g d^2}$.
+> **Step 1:** set them equal: $\frac{f V^2}{2 d} = \frac{32 \mu V}{\rho d^2}$
+> **Step 2:** $f = \frac{64 \mu}{\rho V d} = \frac{64}{Re}$
+> **Others:** $\frac{16}{Re}$ is the coefficient of friction of Fanning, which is one quarter of Darcy's factor. $\frac{0.316}{Re^{1/4}}$ is Blasius' formula for turbulent flow in smooth pipes.
+> **Remember:** in laminar flow f depends only on Re, not on the roughness. Look whether the question uses $\frac{f L V^2}{2 g d}$ (64/Re) or $\frac{4 f L V^2}{2 g d}$ (16/Re).
 
 Q. What is the friction factor (Darcy) for Re = 1,600?
 * 0.04
 - 0.01
 - 0.02
 - 0.4
-> 64 ÷ 1,600 = 0.04.
+> **Given:** Re = 1,600. This is less than 2,000, so the flow is laminar.
+> **Formula:** $f = \frac{64}{Re}$ (Darcy friction factor for laminar flow)
+> **Calculation:** f = 64 ÷ 1,600 = **0.04** (no unit).
+> **Mistakes:** 16 ÷ 1,600 = 0.01 is the coefficient of Fanning, not the factor of Darcy. 32 ÷ 1,600 = 0.02 uses the number 32 of the Hagen–Poiseuille equation in the wrong place.
+> **Remember:** always check first that Re is below 2,000. The formula 64/Re must not be used for turbulent flow.
 = near(64 / 1600, .04)
 
 Q. In laminar flow, the loss of head by friction is proportional to
@@ -365,56 +554,89 @@ Q. In laminar flow, the loss of head by friction is proportional to
 - the square of the velocity
 - the square root of the velocity
 - the cube of the velocity
-> In turbulent flow it grows with about $V^{1.75}$ to $V^2$.
+> **Formula:** $h_f = \frac{32 \mu V L}{\rho g d^2}$ (Hagen–Poiseuille). V stands there with the power 1, so the loss is proportional to the velocity.
+> **Same result from Darcy:** $h_f = \frac{f L V^2}{2 g d}$ contains V², but in laminar flow f = 64/Re falls with 1/V. Together one V remains.
+> **Example:** if the velocity in a laminar flow is doubled, the loss of head is doubled.
+> **Others:** in turbulent flow the loss grows with about $V^{1.75}$ in smooth pipes up to $V^2$ in rough pipes. So the square belongs to fully rough turbulent flow.
+> **Remember:** laminar loss goes with V, turbulent loss with about V².
 
 Q. The shear stress in a pipe flow is
 * zero at the centre and largest at the wall
 - zero at the wall and largest at the centre
 - the same everywhere
 - largest midway between the centre and the wall
-> It grows in a straight line with the radius, in laminar and in turbulent flow. At the wall it is $\frac{\Delta P}{L} \times \frac{R}{2}$.
+> **Formula:** $\tau = \frac{\Delta P}{L} \times \frac{r}{2}$. It comes from the balance of forces on a cylinder of fluid with the radius r: ΔP × πr² = τ × 2πrL.
+> **At the centre:** r = 0, so τ = 0. The velocity is the largest there and its gradient is zero.
+> **At the wall:** r = R, so τ is the largest: $\tau_0 = \frac{\Delta P}{L} \times \frac{R}{2}$
+> **Important:** between the two it grows in a straight line. This comes only from the balance of forces, so it is true for laminar and for turbulent flow.
+> **Remember:** velocity and shear stress are opposite: where the velocity is largest the shear stress is zero, and where the velocity is zero the shear stress is largest.
 
 Q. In laminar flow, the roughness of a pipe has
 * hardly any effect on the loss of head
 - a very large effect on the loss of head
 - more effect than in turbulent flow
 - an effect only at the inlet
-> The slow layer at the wall covers the roughness. So f depends on Re only.
+> **Why:** in laminar flow the fluid moves in smooth layers, and the layer at the wall is at rest or very slow. It covers the small bumps of the wall, and no eddies are formed behind them.
+> **Formula:** $f = \frac{64}{Re}$ contains only the Reynolds number. The relative roughness ε/d does not appear.
+> **On the Moody chart:** the laminar part is one single straight line for all pipes, smooth or rough. The curves for different roughness separate only in turbulent flow.
+> **Others:** the roughness matters in turbulent flow, where the bumps reach through the thin viscous sublayer. In fully rough flow f depends only on ε/d.
+> **Remember:** laminar: f depends on Re only. Fully rough turbulent: f depends on ε/d only.
 
 Q. The thin layer near a wall in which the velocity rises from zero to that of the free stream is called
 * the boundary layer
 - the wake
 - the vena contracta
 - the free vortex
-> Ludwig Prandtl described it in 1904. Viscosity matters inside it. Outside, the flow is nearly ideal.
+> **Why it exists:** a real fluid sticks to the wall (no-slip condition), so its velocity there is zero. Within a thin layer the velocity rises to that of the free stream. This layer is the boundary layer.
+> **Inside and outside:** inside it the velocity gradient and the viscous shear stress are large. Outside it the gradient is almost zero, and the flow can be treated as ideal.
+> **History:** Ludwig Prandtl described it in 1904.
+> **Others:** the wake is the slow, swirling region behind a body. The vena contracta is the narrowest section of a jet after an orifice. A free vortex is a rotating flow with V × r = constant.
+> **Remember:** the friction drag of a body is made in its boundary layer.
 
 Q. The edge of the boundary layer is taken where the velocity is
 * 99% of the free stream velocity
 - 50% of the free stream velocity
 - 90% of the free stream velocity
 - equal to zero
-> The velocity comes nearer and nearer to the free stream value, so a limit must be agreed.
+> **Rule:** the thickness δ of the boundary layer is the distance from the wall at which u = 0.99 U, where U is the velocity of the free stream.
+> **Why a limit is needed:** the velocity comes nearer and nearer to U without a sharp end. So people agreed on 99%.
+> **Others:** the velocity is zero at the wall itself, not at the edge. At 50% or 90% of U you are still inside the layer, and viscosity still matters there.
+> **More exact measures:** the displacement thickness, the momentum thickness and the energy thickness do not depend on such an agreed limit, because they are found by integration over the layer.
+> **Remember:** δ is called the nominal thickness of the boundary layer.
 
 Q. Along a flat plate, the thickness of the boundary layer
 * grows in the direction of flow
 - gets smaller in the direction of flow
 - stays constant
 - is largest at the front edge
-> At the front edge it is zero. More and more fluid is slowed down along the plate.
+> **Why:** the wall slows the fluid next to it, and by viscosity this fluid slows the next layer. The longer the way along the plate, the more fluid is slowed down. So the layer grows in the direction of flow.
+> **Formula:** laminar: $\delta = \frac{5x}{\sqrt{Re_x}}$, so δ grows with $x^{1/2}$. Turbulent: δ grows with about $x^{4/5}$, which is faster.
+> **At the front edge:** x = 0 and δ = 0. So the layer is thinnest there, not thickest.
+> **Shear stress:** as the layer gets thicker, the velocity gradient at the wall gets smaller. So in the laminar part the wall shear stress falls along the plate.
+> **Remember:** a larger velocity of the free stream makes the layer thinner, a larger viscosity makes it thicker.
 
 Q. The thickness of a laminar boundary layer at the distance x from the front edge is (Blasius)
 * $\frac{5x}{\sqrt{Re_x}}$
 - $\frac{5x}{Re_x}$
 - $\frac{0.376 x}{Re_x^{1/5}}$
 - $5x \sqrt{Re_x}$
-> So it is proportional to $\sqrt{x}$. The form with the power 1/5 belongs to a turbulent layer.
+> **Formula:** $\delta = \frac{5x}{\sqrt{Re_x}}$ with $Re_x = \frac{U x}{\nu}$. It is the solution of Blasius for a flat plate. Some books write 4.91 in place of 5.
+> **What follows:** put in Re and you get $\delta = 5 \sqrt{\frac{\nu x}{U}}$. So δ grows with √x and falls with √U.
+> **Others:** $\frac{0.376 x}{Re_x^{1/5}}$ is the thickness of a turbulent layer. With $5x\sqrt{Re_x}$ the layer would get thicker at a higher velocity, which is wrong.
+> **Example:** x = 0.1 m and Re = 10,000 give δ = 5 × 0.1 ÷ 100 = 0.005 m = 5 mm.
+> **Remember:** laminar: power 1/2 of Re, turbulent: power 1/5 of Re. The laminar formula is used up to about Re = 5 × 10⁵.
 
 Q. The thickness of a laminar boundary layer is 2 mm at x = 0.1 m. What is it at x = 0.4 m?
 * 4 mm
 - 8 mm
 - 2 mm
 - 1 mm
-> $\delta \propto \sqrt{x}$, and $\sqrt{4} = 2$.
+> **Given:** δ₁ = 2 mm at x₁ = 0.1 m; to find δ₂ at x₂ = 0.4 m. The layer is laminar.
+> **Rule:** $\delta = 5 \sqrt{\frac{\nu x}{U}}$, so at the same velocity $\delta \propto \sqrt{x}$.
+> **Step 1:** ratio of the distances = 0.4 ÷ 0.1 = 4.
+> **Step 2:** $\frac{\delta_2}{\delta_1} = \sqrt{4} = 2$
+> **Step 3:** δ₂ = 2 × 2 = **4 mm**.
+> **Mistake:** 8 mm comes out if you take δ proportional to x itself and forget the root.
 = near(2 * sqrt(4), 4)
 
 Q. On a flat plate the boundary layer becomes turbulent at a Reynolds number of about
@@ -422,91 +644,141 @@ Q. On a flat plate the boundary layer becomes turbulent at a Reynolds number of 
 - 2 × 10³
 - 5 × 10³
 - 5 × 10⁷
-> Here the length x from the front edge is used in place of the diameter.
+> **Rule:** on a flat plate the boundary layer stays laminar up to about $Re_x = \frac{U x}{\nu}$ = 5 × 10⁵. Then it becomes turbulent.
+> **The length:** x is the distance from the front edge. There is no diameter here, so the number cannot be compared with that of a pipe.
+> **Example:** water with ν = 10⁻⁶ m²/s flows at 1 m/s. The change comes at x = 5 × 10⁵ × 10⁻⁶ ÷ 1 = 0.5 m from the front edge.
+> **Others:** 2 × 10³ is the limit for flow in a pipe, with the diameter as the length.
+> **Remember:** a rough plate or a disturbed stream brings the change earlier. So books give a range of about 3 × 10⁵ to 5 × 10⁵ and more.
 
 Q. The thin layer next to the wall in a turbulent boundary layer, in which viscosity rules, is called
 * the laminar (viscous) sublayer
 - the wake
 - the vena contracta
 - the free stream
-> A wall is called smooth when its roughness lies hidden in this layer.
+> **Why:** at the wall the velocity is zero, and the eddies cannot move freely there. So a very thin layer remains in which viscosity rules, even under a turbulent boundary layer. It is the laminar or viscous sublayer.
+> **In it:** the velocity grows nearly in a straight line with the distance from the wall, and the shear stress is $\tau_0 = \mu \frac{u}{y}$.
+> **Smooth or rough:** if the bumps of the wall are hidden in this layer, the wall is called hydraulically smooth. If they stick out of it, the wall is called rough.
+> **Others:** the wake lies behind a body, the vena contracta is the narrowest part of a jet, and the free stream is the flow outside the boundary layer.
+> **Remember:** a higher velocity makes the sublayer thinner, so the same pipe can be smooth at a low Re and rough at a high Re.
 
 Q. Separation of the boundary layer happens when the pressure
 * rises in the direction of flow
 - falls in the direction of flow
 - stays constant
 - is equal to the vapour pressure
-> This is an adverse pressure gradient. The slow fluid near the wall comes to rest and then flows back.
+> **Rule:** separation needs an adverse pressure gradient: $\frac{dP}{dx} > 0$, which means that the pressure rises in the direction of flow.
+> **Why:** the fluid close to the wall is slow and has little kinetic energy. When it must move against a rising pressure, it comes to rest and then flows back. The stream then leaves the wall.
+> **Others:** a pressure that falls in the direction of flow pushes the slow fluid forward and keeps the layer at the wall. At a constant pressure, as on a flat plate, there is no separation either. The vapour pressure has to do with cavitation.
+> **Example:** in a diffuser the velocity falls and the pressure rises, so the flow separates if the cone is too wide. This is why the diverging cone of a venturimeter has a small angle.
+> **Remember:** it is avoided by streamlining, by sucking the slow fluid away or by blowing fast fluid into the layer.
 
 Q. At the point of separation, the velocity gradient at the wall is
 * zero
 - infinite
 - positive
 - equal to the free stream velocity
-> So the shear stress at the wall is zero there too.
+> **Condition:** at the point of separation $\left(\frac{\partial u}{\partial y}\right)_{y=0} = 0$.
+> **Before the point:** the gradient at the wall is positive, and the fluid near the wall still moves forward.
+> **After the point:** the gradient is negative, and the fluid near the wall flows backward. So exactly between the two the gradient is zero.
+> **Shear stress:** $\tau_0 = \mu \left(\frac{\partial u}{\partial y}\right)_{y=0}$, so the shear stress at the wall is also zero there.
+> **Remember:** positive gradient: attached flow. Zero: just about to separate. Negative: separated flow with back flow.
 
 Q. Why does a golf ball have dimples?
 * They make the boundary layer turbulent, so the wake gets smaller
 - They make the ball lighter
 - They make the boundary layer laminar, so the friction gets smaller
 - They raise the surface tension
-> A turbulent layer has more energy near the wall and separates later. The ball flies about twice as far.
+> **Why:** the drag of a ball is mostly pressure drag, which depends on the size of the wake behind it.
+> **Effect of the dimples:** they disturb the boundary layer and make it turbulent. A turbulent layer mixes fast fluid towards the wall, so it has more energy near the surface and separates later.
+> **Result:** the wake gets narrower, the pressure behind the ball is higher, and the drag falls strongly. The ball flies much farther than a smooth one, about twice as far.
+> **Others:** a laminar layer would have less friction, but it separates early and leaves a wide wake. The weight and the surface tension have nothing to do with it.
+> **Remember:** for a bluff body a turbulent layer lowers the total drag. For a streamlined body a laminar layer is better, because there the friction drag is the main part.
 
 Q. The force of a flowing fluid on a body in the direction of the flow is called
 * drag
 - lift
 - thrust
 - buoyancy
-> The force at a right angle to the flow is the lift. Both are $C \times \frac{1}{2} \rho V^2 A$.
+> **Rule:** the total force of the fluid on a body is split in two parts: the part in the direction of the flow is the drag, the part at a right angle to the flow is the lift.
+> **Formula:** $F_D = C_D \times \frac{1}{2} \rho V^2 A$ and $F_L = C_L \times \frac{1}{2} \rho V^2 A$
+> **Parts of the drag:** friction drag comes from the shear stress on the surface, pressure drag from the difference of pressure between the front and the back.
+> **Others:** thrust is the force of an engine or propeller that drives a body forward. Buoyancy is the upward force of a fluid, equal to the weight of the displaced fluid, and it acts also at rest.
+> **Remember:** a body with the same shape above and below, in line with the stream, has drag but no lift.
 
 Q. A car doubles its speed. The drag force of the air becomes about
 * 4 times
 - 2 times
 - 8 times
 - the same
-> The force grows with V², and the power needed against the air grows with V³, which is 8 times.
+> **Formula:** $F_D = C_D \times \frac{1}{2} \rho V^2 A$. The car and the air stay the same, so $F_D \propto V^2$ (the drag coefficient is nearly constant).
+> **Calculation:** with 2V the force becomes 2² = **4 times** as large.
+> **Power:** power is force × velocity, so the power against the air grows with V³: 2³ = 8 times. This is where the value 8 comes from, but the question asks for the force.
+> **Example:** a drag of 200 N at 50 km/h becomes about 800 N at 100 km/h.
+> **Remember:** drag goes with V², power against the drag with V³. So fast driving needs much more fuel.
 
 Q. A streamlined body has
 * mostly friction drag and little pressure drag
 - mostly pressure drag and little friction drag
 - no drag at all
 - a large wake
-> A flat plate across the flow is a bluff body: its drag is almost only pressure drag.
+> **Why:** the surface of a streamlined body follows the streamlines. The flow stays attached nearly to the end, so the wake is very small and the pressure drag is small. What remains is mostly friction on the long surface.
+> **Others:** a large wake and mostly pressure drag belong to a bluff body, such as a flat plate across the flow, a cylinder or a lorry. No drag at all is possible only in an ideal fluid without viscosity.
+> **Example:** a wing of an aeroplane at a small angle, a fish, a submarine. A thin flat plate along the flow has only friction drag.
+> **Remember:** streamlined body: small wake, friction drag. Bluff body: large wake, pressure drag.
 
 Q. The lift of a wing falls suddenly when the angle of attack gets too large. This is called
 * stall
 - cavitation
 - choking
 - surging
-> The flow separates from the upper side of the wing.
+> **Why:** the lift of a wing grows with the angle of attack, because the pressure on the upper side falls. At a large angle the pressure along the upper side rises so strongly towards the rear that the boundary layer separates.
+> **Result:** a wide wake forms over the wing, the lift falls suddenly and the drag grows. This is stall. For usual wings it happens at about 15°.
+> **Others:** cavitation is the forming and collapse of vapour bubbles in a liquid. Choking is the limit of the mass flow when Mach 1 is reached in the throat, or at the largest flow of a compressor. Surging is the back-and-forth flow in a compressor at a small flow.
+> **Remember:** stalling also happens on the blades of axial flow compressors, for the same reason: separation of the flow.
 
 Q. A very small ball falls slowly in oil. Its drag force is given by Stokes' law as
 * $3 \pi \mu V d$
 - $6 \pi \mu V d$
 - $\pi \mu V d^2$
 - $\frac{1}{2} \rho V^2 d^2$
-> With the radius it is $6 \pi \mu V r$. It holds for a Reynolds number below about 0.2 to 1.
+> **Formula:** $F_D = 3 \pi \mu V d$. With the radius r = d/2 it is the same as $6 \pi \mu V r$.
+> **Mistake:** $6 \pi \mu V d$ mixes the two forms. The number 6 belongs to the radius, the number 3 to the diameter. The mixed form gives twice the true force.
+> **Check by units:** μVd is Pa·s × m/s × m = N. But μVd² would be N·m, so $\pi \mu V d^2$ cannot be a force.
+> **Limits:** it holds only for very slow flow, Re below about 0.2 (often used up to 1). There inertia does not matter, so the force grows with V and not with V².
+> **Remember:** from $F_D = C_D \times \frac{1}{2} \rho V^2 A$ it follows that $C_D = \frac{24}{Re}$ for a sphere in this range.
 
 Q. A falling ball reaches its terminal velocity when
 * its weight is equal to drag plus buoyancy
 - its weight is zero
 - its drag is zero
 - its acceleration is the largest
-> The net force is then zero, so the speed stays constant. The falling-sphere viscometer uses this.
+> **Forces on the ball:** the weight acts downwards, the drag and the buoyancy act upwards.
+> **Why:** at the start the ball is slow and the drag is small, so the ball speeds up. The drag grows with the speed until drag + buoyancy = weight. Then the net force is zero, the acceleration is zero and the speed stays constant. This is the terminal velocity.
+> **Formula (small ball, Stokes):** $V = \frac{g d^2 (\rho_s - \rho_f)}{18 \mu}$
+> **Others:** the weight is never zero, the drag is zero only at rest, and the acceleration is the largest at the start, not at the terminal velocity.
+> **Remember:** the terminal velocity grows with d². The falling-sphere viscometer measures it to find μ.
 
 Q. Turbulent flow has, compared with laminar flow at the same mean velocity,
 * a larger shear stress at the wall
 - a smaller shear stress at the wall
 - no shear stress at the wall
 - a smaller loss of head
-> The eddies mix the layers, and so the velocity gradient at the wall is steeper.
+> **Why:** in turbulent flow the eddies carry fast fluid towards the wall. The profile is flat in the middle and very steep near the wall, so $\tau_0 = \mu \left(\frac{du}{dy}\right)_{y=0}$ is larger than in laminar flow.
+> **Loss of head:** the pressure drop is tied to the wall shear stress, $\Delta P = \frac{4 \tau_0 L}{d}$. So the loss of head is larger too, not smaller.
+> **Others:** no shear stress at the wall would need a fluid without viscosity, or a point of separation.
+> **Heat transfer:** the same mixing that raises the friction also raises the heat transfer. So heat exchangers are often run with turbulent flow.
+> **Remember:** turbulent: flat profile, steep gradient at the wall, more friction. Laminar: parabola, less friction.
 
 Q. The displacement thickness of a boundary layer tells how far
 * the free stream is pushed away from the wall
 - the plate has moved
 - the fluid has fallen
 - the wall is rough
-> It stands for the discharge that is lost in the slow layer.
+> **Formula:** $\delta^* = \int_0^{\delta} \left(1 - \frac{u}{U}\right) dy$
+> **Meaning:** the fluid in the boundary layer is slower than the free stream, so less fluid passes there. The same loss of discharge would arise if the wall were moved into the stream by δ*. So the free stream is pushed away from the wall by this distance.
+> **Others:** the plate itself does not move, nothing falls, and the roughness of the wall is a different length (the height of its bumps).
+> **Example:** for a straight-line profile u/U = y/δ the integral gives δ* = δ/2.
+> **Remember:** displacement thickness: loss of discharge. Momentum thickness: loss of momentum. Energy thickness: loss of kinetic energy. The ratio of displacement to momentum thickness is the shape factor.
 
 ## Notches, weirs and open channels
 
@@ -515,35 +787,52 @@ Q. A notch is used to measure
 - the pressure in a pipe
 - the viscosity of a liquid
 - the velocity at one point
-> It is a cut in the edge of a plate. A weir is a larger structure of concrete or masonry across a river.
+> **Rule:** a notch is an opening in the side of a tank or in a plate across a small channel, with the water surface below its upper edge. The discharge follows from one reading, the head H of the water above the sill.
+> **Example:** a rectangular notch gives $Q = \frac{2}{3} C_d L \sqrt{2g} H^{3/2}$.
+> **Others:** the pressure in a pipe is measured with a manometer or a Bourdon gauge, the viscosity with a viscometer, and the velocity at one point with a Pitot tube or a current meter.
+> **Notch and weir:** a notch is small and cut in a metal plate. A weir is a larger structure of concrete or masonry across a river. The formulas are the same.
 
 Q. The sheet of water that flows over a notch or weir is called
 * the nappe (vein)
 - the crest
 - the vena contracta
 - the wake
-> The edge over which the water flows is the crest or sill.
+> **Rule:** the sheet of water that springs over the sill of a notch or weir is the nappe or vein.
+> **Why it matters:** the space under the nappe must be open to the air. If the air is used up there, the pressure falls below atmospheric, the nappe is drawn to the weir, and the discharge is no longer that of the formula.
+> **Others:** the crest or sill is the edge over which the water flows. The vena contracta is the narrowest section of a jet, where the streamlines are parallel. The wake is the swirling region behind a body.
+> **Remember:** nappe = the water, crest = the edge. The head H is measured from the crest, some distance upstream where the surface is still flat.
 
 Q. The discharge over a rectangular notch is
 * $\frac{2}{3} C_d L \sqrt{2g} H^{3/2}$
 - $\frac{2}{3} C_d L \sqrt{2g} H^{5/2}$
 - $\frac{8}{15} C_d L \sqrt{2g} H^{5/2}$
 - $C_d L \sqrt{2g} H$
-> L is the length of the notch and H the head above the sill.
+> **Step 1:** take a thin strip of the height dh at the depth h below the surface. Its theoretical velocity is √(2gh) and its area is L dh.
+> **Step 2:** $dQ = C_d L \sqrt{2 g h}\, dh$
+> **Step 3:** integrate from 0 to H. The integral of √h is $\frac{2}{3} H^{3/2}$, so $Q = \frac{2}{3} C_d L \sqrt{2g} H^{3/2}$.
+> **Others:** the number 8/15 and the power 5/2 belong to the triangular notch, and there tan(θ/2) stands in place of L. $L H^{5/2}$ would also have the wrong unit.
+> **Remember:** rectangular notch: 2/3 and H to the power 3/2. Triangular notch: 8/15 and H to the power 5/2.
 
 Q. The discharge over a triangular notch is proportional to
 * $H^{5/2}$
 - $H^{3/2}$
 - $H^{1/2}$
 - $H^2$
-> $Q = \frac{8}{15} C_d \sqrt{2g} \tan\frac{\theta}{2} H^{5/2}$.
+> **Formula:** $Q = \frac{8}{15} C_d \sqrt{2g} \tan\frac{\theta}{2} H^{5/2}$, where θ is the angle of the notch.
+> **Why 5/2:** the velocity grows with $H^{1/2}$. The area of the triangle of water grows with H², because both its height and its width grow with H. Together this is $H^{2 + 1/2} = H^{5/2}$.
+> **Others:** $H^{3/2}$ is the law of the rectangular notch, where the width is constant. $H^{1/2}$ is the law of an orifice. $H^2$ is only the area without the velocity.
+> **Example:** a right-angled notch (θ = 90°) with $C_d$ = 0.6 gives about $Q = 1.417 H^{5/2}$ in SI units.
 
 Q. The head over a rectangular notch becomes 4 times as large. The discharge becomes
 * 8 times
 - 4 times
 - 2 times
 - 32 times
-> $4^{3/2} = 8$.
+> **Formula:** $Q = \frac{2}{3} C_d L \sqrt{2g} H^{3/2}$, so for the same notch $Q \propto H^{3/2}$.
+> **Step 1:** $\frac{Q_2}{Q_1} = \left(\frac{H_2}{H_1}\right)^{3/2} = 4^{3/2}$
+> **Step 2:** √4 = 2, and 2³ = 8. The discharge becomes **8 times** as large.
+> **Mistake:** 32 times is the result for a V-notch, where the power is 5/2. 2 times is the result for an orifice, where the power is 1/2.
+> **Remember:** for the power 3/2 take the root first and then the cube. That is easy to do without a calculator.
 = near(4 ** 1.5, 8)
 
 Q. The head over a V-notch becomes 4 times as large. The discharge becomes
@@ -551,7 +840,11 @@ Q. The head over a V-notch becomes 4 times as large. The discharge becomes
 - 8 times
 - 16 times
 - 4 times
-> $4^{5/2} = 32$.
+> **Formula:** $Q = \frac{8}{15} C_d \sqrt{2g} \tan\frac{\theta}{2} H^{5/2}$, so for the same notch $Q \propto H^{5/2}$.
+> **Step 1:** $\frac{Q_2}{Q_1} = \left(\frac{H_2}{H_1}\right)^{5/2} = 4^{5/2}$
+> **Step 2:** √4 = 2, and 2⁵ = 32. The discharge becomes **32 times** as large.
+> **Mistake:** 8 times is the result for a rectangular notch (power 3/2). 16 times comes out if only the area, which grows with H², is counted and the higher velocity is forgotten.
+> **Remember:** a V-notch covers a very wide range of discharges with a small change of the head.
 = near(4 ** 2.5, 32)
 
 Q. Why is a V-notch better than a rectangular notch for small discharges?
@@ -559,21 +852,32 @@ Q. Why is a V-notch better than a rectangular notch for small discharges?
 - It lets more water pass
 - It has no loss of head
 - It needs no measurement of the head
-> A larger head can be read more exactly. Its coefficient of discharge also stays nearly constant.
+> **Why:** in a V-notch the water passes only through the narrow tip when the discharge is small. So the water must stand higher to pass. A larger head can be read with a smaller relative error.
+> **Second reason:** the shape of the stream stays the same at every head, so the coefficient of discharge stays nearly constant.
+> **Others:** it does not let more water pass; for the same head a wide rectangular notch passes much more. Every notch has a loss of head, and the head must always be measured, because Q is calculated from it.
+> **Remember:** V-notch for small discharges, rectangular notch for large ones. But an error in the head counts more in a V-notch: 2.5% for each 1% of head.
 
 Q. An error of 1% in the head of a V-notch gives an error in the discharge of
 * 2.5%
 - 1.5%
 - 1%
 - 5%
-> The exponent of H is 5/2. For a rectangular notch the error is 1.5%.
+> **Formula:** $Q = K H^{5/2}$ for a V-notch, where K contains everything that stays constant.
+> **Step 1:** differentiate: $\frac{dQ}{Q} = \frac{5}{2} \times \frac{dH}{H}$
+> **Step 2:** put in 1%: error of Q = 2.5 × 1% = **2.5%**.
+> **Others:** 1.5% is the result for a rectangular notch, where the exponent is 3/2. For an orifice the exponent is 1/2, so the error would be only 0.5%.
+> **Remember:** the error in the discharge is the exponent of H times the error in the head. This works for small errors.
 
 Q. An error of 2% in the head of a rectangular notch gives an error in the discharge of
 * 3%
 - 2%
 - 5%
 - 1.5%
-> 1.5 × 2% = 3%.
+> **Given:** rectangular notch, error in the head = 2%.
+> **Formula:** $Q = K H^{3/2}$, and from it $\frac{dQ}{Q} = \frac{3}{2} \times \frac{dH}{H}$
+> **Calculation:** error of Q = 1.5 × 2% = **3%**.
+> **Mistakes:** 5% comes out with the exponent 5/2 of a V-notch (2.5 × 2%). 1.5% is the error for a head error of only 1%.
+> **Remember:** the sign stays the same: if the head is read too large, the calculated discharge is too large as well.
 = 1.5 * 2 == 3
 
 Q. A Cipolletti weir is
@@ -581,77 +885,121 @@ Q. A Cipolletti weir is
 - a triangular weir with an angle of 90°
 - a rectangular weir without end contractions
 - a round weir
-> The sloping sides make up for the loss of discharge by the end contractions.
+> **Rule:** the Cipolletti weir is a trapezoidal weir whose sides slope 1 horizontal to 4 vertical. The half angle follows from tan(θ/2) = 1/4, which is about 14°.
+> **Why this slope:** in a rectangular weir the two end contractions make the stream narrower and the discharge smaller. The two small triangles at the sides let just this missing discharge pass.
+> **Use:** so the simple formula of a rectangular weir without end contractions can be used, with L as the length of the crest: $Q = \frac{2}{3} C_d L \sqrt{2g} H^{3/2}$.
+> **Others:** a triangular notch of 90° is called a right-angled V-notch. A rectangular weir over the full width of the channel, without end contractions, is a suppressed weir.
+> **Remember:** Cipolletti: trapezoidal, 1 to 4.
 
 Q. According to Francis, each end contraction shortens the effective length of a weir by
 * 0.1 H
 - 0.2 H
 - 0.5 H
 - H
-> A weir with two end contractions has the effective length L − 0.2H.
+> **Rule:** at each end of the crest the stream curves inwards and gets narrower. Francis found by tests that each end contraction takes away 0.1 H of the length.
+> **Formula:** $Q = 1.84 (L - 0.1 n H) H^{3/2}$ in SI units, where n is the number of end contractions.
+> **Example:** L = 2 m, H = 0.3 m, two end contractions: effective length = 2 − 0.2 × 0.3 = 1.94 m.
+> **Mistake:** 0.2 H is the loss for both ends together of a simple weir, not for each end.
+> **Remember:** a suppressed weir, as wide as the channel, has n = 0. A weir divided by piers has two contractions for each opening.
 
 Q. The velocity with which the water comes to a weir is called
 * velocity of approach
 - critical velocity
 - terminal velocity
 - escape velocity
-> Its velocity head is added to the measured head.
+> **Rule:** the water in the channel already moves when it comes to the weir. This velocity is the velocity of approach: $V_a = \frac{Q}{\text{area of the channel}}$
+> **Effect:** its velocity head $h_a = \frac{V_a^2}{2g}$ is added to the measured head, so the true discharge is a little larger than that found from H alone.
+> **Formula:** $Q = \frac{2}{3} C_d L \sqrt{2g} \left[(H + h_a)^{3/2} - h_a^{3/2}\right]$
+> **Others:** the critical velocity is that at a Froude number of 1 (or the limit of laminar flow in a pipe). The terminal velocity is the constant final speed of a falling body. The escape velocity belongs to rockets that leave the earth.
+> **Remember:** in a large, deep reservoir the velocity of approach is so small that it is left out.
 
 Q. A weir is called broad-crested when the width of its crest is more than about
 * half of the head
 - twice the length
 - one-tenth of the head
 - the depth of the river
-> The water flows over it almost parallel to the crest. The largest discharge is $1.705 C_d L H^{3/2}$.
+> **Rule:** if the width of the crest in the direction of flow is more than half of the head (2 × width larger than H), the weir is broad-crested. If it is less, the weir is narrow-crested.
+> **What happens:** on a broad crest the stream settles and flows almost parallel to the crest, with the depth h.
+> **Largest discharge:** it is reached when h = (2/3) H. Then $Q_{max} = 1.705 C_d L H^{3/2}$ in SI units. The flow on the crest is critical.
+> **Others:** the length of the weir is measured across the river and has nothing to do with this classification. One-tenth of the head would be a thin crest, over which the nappe springs clear.
+> **Remember:** narrow-crested weirs use the same formula as a rectangular weir.
 
 Q. A flow with a free surface at atmospheric pressure is called
 * open channel flow
 - pipe flow
 - potential flow
 - creeping flow
-> Rivers, canals and sewers that are not full are examples. Gravity moves the water.
+> **Rule:** a flow whose upper surface touches the air and is at atmospheric pressure is open channel flow. Gravity moves the water down the slope of the bed.
+> **Compare with a pipe:** pipe flow fills the whole section, and a difference of pressure drives it.
+> **Examples:** rivers, canals, gutters, and sewers that are not full.
+> **Others:** potential flow is an ideal flow without rotation, used in theory. Creeping flow is a very slow flow at a very small Reynolds number, as with a small ball that sinks in oil.
+> **Remember:** in open channels the Froude number rules, because gravity matters. In full pipes the Reynolds number rules. The hydraulic grade line of an open channel is the water surface itself.
 
 Q. Water in a sewer pipe that is only half full flows as
 * open channel flow
 - pipe flow under pressure
 - a free vortex
 - a siphon
-> What counts is the free surface and not the shape of the channel.
+> **Why:** a half full sewer has a free surface at atmospheric pressure, and the water flows only by gravity along the slope. This is the definition of open channel flow. The round shape of the closed pipe does not matter.
+> **Others:** pipe flow under pressure needs a completely filled section. A free vortex is a rotating flow with V × r = constant. A siphon is a full pipe that rises above the level of the tank and runs with a pressure below atmospheric at its summit.
+> **Calculation in practice:** the formulas of Chezy and Manning are used, with the hydraulic mean depth m = area ÷ wetted perimeter. For a half full round pipe m = d/4, the same as for a full one.
+> **Remember:** free surface means open channel flow, whatever the shape.
 
 Q. The Froude number is the ratio of
 * inertia force to gravity force (square root)
 - inertia force to viscous force
 - gravity force to viscous force
 - inertia force to elastic force (square root)
-> $Fr = \frac{V}{\sqrt{g D}}$, with D as the hydraulic depth.
+> **Formula:** $Fr = \frac{V}{\sqrt{g D}}$, where D is the hydraulic depth = area ÷ width of the surface. In a rectangular channel D is the depth y.
+> **Why the root:** the inertia force grows with $\rho V^2 L^2$ and the gravity force with $\rho g L^3$. Their ratio is $\frac{V^2}{g L}$, and its square root is the Froude number.
+> **Others:** inertia force to viscous force is the Reynolds number. Inertia force to elastic force, with the square root, is the Mach number.
+> **Use:** open channels, weirs, spillways, hydraulic jumps, waves and models of ships.
+> **Remember:** Fr less than 1: subcritical, Fr = 1: critical, Fr more than 1: supercritical.
 
 Q. The Froude number of a flow is less than 1. The flow is
 * subcritical (tranquil)
 - supercritical (shooting)
 - critical
 - turbulent
-> It is deep and slow. Waves can run upstream.
+> **Rule:** $Fr = \frac{V}{\sqrt{g y}}$ compares the velocity of the water with the speed √(gy) of a small wave. Fr less than 1 means that the water is slower than the wave.
+> **Meaning:** the flow is deep and slow (subcritical, tranquil or streaming). A wave can run upstream, so a gate or dam downstream changes the water level upstream.
+> **Others:** Fr more than 1 is supercritical or shooting flow, shallow and fast. Fr = 1 is critical flow. Turbulent or laminar is decided by the Reynolds number, not by the Froude number.
+> **Example:** y = 2.5 m and V = 1 m/s give Fr = 1 ÷ √(9.81 × 2.5) = 0.2, which is subcritical.
+> **Remember:** subcritical: depth larger than the critical depth. Supercritical: depth smaller than it.
 
 Q. At the critical depth, the specific energy for a given discharge is
 * the smallest
 - the largest
 - zero
 - infinite
-> The Froude number is 1 there. At every larger energy two depths are possible, the alternate depths.
+> **Formula:** $E = y + \frac{V^2}{2g} = y + \frac{q^2}{2 g y^2}$ for a rectangular channel with the discharge q per metre of width.
+> **Why smallest:** with a large depth the term y is large, with a small depth the velocity head is large. Between the two E has a minimum. Setting dE/dy = 0 gives $y_c^3 = \frac{q^2}{g}$, the critical depth.
+> **At this point:** the Froude number is 1, and in a rectangular channel $E_{min} = 1.5 y_c$. So it is neither zero nor infinite.
+> **Alternate depths:** for every larger energy two depths are possible, one subcritical and one supercritical.
+> **Remember:** the same point seen from the other side: for a given specific energy the discharge is the largest at the critical depth.
 
 Q. The critical depth in a rectangular channel with the discharge q per metre of width is
 * $\left(\frac{q^2}{g}\right)^{1/3}$
 - $\left(\frac{q}{g}\right)^{1/3}$
 - $\left(\frac{q^2}{g}\right)^{1/2}$
 - $\frac{q^2}{g}$
-> The least specific energy is 1.5 times the critical depth.
+> **Step 1:** specific energy per metre of width: $E = y + \frac{q^2}{2 g y^2}$
+> **Step 2:** at the critical depth it is the smallest: $\frac{dE}{dy} = 1 - \frac{q^2}{g y^3} = 0$
+> **Step 3:** $y_c^3 = \frac{q^2}{g}$, so $y_c = \left(\frac{q^2}{g}\right)^{1/3}$
+> **Check by units:** q is in m²/s, so q²/g is m⁴/s² ÷ m/s² = m³. Only its cube root is a length in m. With the square root or without any root the unit is wrong.
+> **Remember:** at this depth the velocity is $V_c = \sqrt{g y_c}$, and the least specific energy is 1.5 times the critical depth.
 
 Q. The critical depth in a rectangular channel is 2 m. What is the least specific energy?
 * 3 m
 - 2 m
 - 4 m
 - 1.33 m
-> $E = \frac{3}{2} y_c$ = 3 m.
+> **Given:** rectangular channel, critical depth $y_c$ = 2 m.
+> **Formula:** $E_{min} = \frac{3}{2} y_c$
+> **Why:** at the critical depth the Froude number is 1, so $V^2 = g y_c$, and the velocity head is $\frac{V^2}{2g} = \frac{y_c}{2}$ = 1 m. Depth plus velocity head = 2 + 1 = 3 m.
+> **Result:** E = 1.5 × 2 = **3 m**.
+> **Mistakes:** 2 m forgets the velocity head. 1.33 m comes out if you multiply by 2/3, which is the way back from E to the critical depth.
+> **Remember:** the factor 1.5 holds for a rectangular channel only. For a triangular one it is 1.25.
 = 1.5 * 2 == 3
 
 Q. What is the critical depth for a discharge of 3.13 m³/s per metre of width? (g = 9.81 m/s²)
@@ -659,7 +1007,13 @@ Q. What is the critical depth for a discharge of 3.13 m³/s per metre of width? 
 - 0.32 m
 - 3.13 m
 - 2.0 m
-> $\left(\frac{3.13^2}{9.81}\right)^{1/3}$ = (1.0)^(1/3) = 1 m.
+> **Given:** q = 3.13 m³/s per metre of width, g = 9.81 m/s².
+> **Formula:** $y_c = \left(\frac{q^2}{g}\right)^{1/3}$ for a rectangular channel.
+> **Step 1:** q² = 3.13² = 9.80.
+> **Step 2:** q² ÷ g = 9.80 ÷ 9.81 = 1.00 m³.
+> **Step 3:** the cube root of 1.00 is **1.0 m**.
+> **Check:** the velocity is 3.13 ÷ 1.0 = 3.13 m/s, and √(9.81 × 1.0) = 3.13 m/s, so Fr = 1.
+> **Mistake:** 0.32 comes out from 3.13 ÷ 9.81, when q is not squared and no root is taken.
 = near((3.13 ** 2 / 9.81) ** (1 / 3), 1)
 
 Q. The specific energy of a flow in a channel is
@@ -667,14 +1021,23 @@ Q. The specific energy of a flow in a channel is
 - $y + z + \frac{V^2}{2g}$
 - $\frac{P}{\rho g} + z$
 - $\frac{V^2}{2g}$ only
-> It is the energy measured from the bed of the channel.
+> **Rule:** the specific energy is the energy per unit weight of the water, measured from the bed of the channel: $E = y + \frac{V^2}{2g}$
+> **Why no z:** z is the height of the bed above a chosen level. The reference level here is the bed itself, so z drops out.
+> **Others:** $y + z + \frac{V^2}{2g}$ is the total energy, measured from any fixed level. $\frac{P}{\rho g} + z$ is the piezometric head, which is the height of the water surface. $\frac{V^2}{2g}$ alone is the velocity head.
+> **Important:** the total energy always falls along the flow because of friction. The specific energy can rise, fall or stay constant. In uniform flow it stays constant.
+> **Remember:** the idea was given by Bakhmeteff. The least value of E is found at the critical depth.
 
 Q. Water flows at 2 m/s with a depth of 1.5 m. What is its specific energy? (g = 10 m/s²)
 * 1.7 m
 - 1.5 m
 - 3.5 m
 - 1.9 m
-> 1.5 + 4 ÷ 20 = 1.7 m.
+> **Given:** V = 2 m/s, y = 1.5 m, g = 10 m/s².
+> **Formula:** $E = y + \frac{V^2}{2g}$
+> **Step 1:** velocity head = 2² ÷ (2 × 10) = 4 ÷ 20 = 0.2 m.
+> **Step 2:** E = 1.5 + 0.2 = **1.7 m**.
+> **Mistakes:** 1.9 m comes out if the 2 in 2g is forgotten (4 ÷ 10 = 0.4). 3.5 m comes out if the velocity itself is added to the depth.
+> **Remember:** Fr = 2 ÷ √(10 × 1.5) = 0.52, so the flow is subcritical. In such a flow the depth is much larger than the velocity head.
 = near(1.5 + 4 / 20, 1.7)
 
 Q. A sudden rise of the water surface from a fast to a slow flow is called
@@ -682,28 +1045,46 @@ Q. A sudden rise of the water surface from a fast to a slow flow is called
 - a water hammer
 - a siphon
 - a drawdown
-> Much energy is lost in its eddies. It is used below dams to protect the river bed.
+> **Why:** when fast, shallow water (supercritical) meets slow, deep water (subcritical), the surface rises suddenly with strong eddies. This is the hydraulic jump, also called standing wave.
+> **Energy:** much energy is turned into heat in the eddies. So the jump is used at the foot of spillways and dams to protect the river bed.
+> **Others:** water hammer is the pressure wave in a pipe when a valve is closed suddenly. A siphon is a pipe that carries water over a height. A drawdown is a falling water surface, for example before a free fall.
+> **More uses:** mixing of chemicals in water treatment, and raising the water level again after a flume.
+> **Remember:** the flow is rapidly varied, and the momentum equation is used for it, because the loss of energy is not known at first.
 
 Q. A hydraulic jump can form only when the flow changes
 * from supercritical to subcritical
 - from subcritical to supercritical
 - from laminar to turbulent
 - from steady to unsteady
-> The Froude number before the jump must be larger than 1.
+> **Condition:** the Froude number before the jump must be larger than 1. After the jump it is smaller than 1. So the flow passes from supercritical to subcritical.
+> **Why not the other way:** a jump from subcritical to supercritical flow would need a gain of energy. This is not possible without adding energy from outside. That change happens smoothly, for example over a spillway crest.
+> **Formula:** $\frac{y_2}{y_1} = \frac{1}{2}\left(\sqrt{1 + 8 Fr_1^2} - 1\right)$. With $Fr_1$ = 1 it gives y₂ = y₁, which means no jump.
+> **Others:** laminar and turbulent are a matter of the Reynolds number. A jump can stand still at one place, so the flow can be steady before and after it.
+> **Remember:** the larger the Froude number before the jump, the higher the jump and the larger the loss.
 
 Q. The loss of energy in a hydraulic jump from the depth $y_1$ to $y_2$ is
 * $\frac{(y_2 - y_1)^3}{4 y_1 y_2}$
 - $\frac{(y_2 - y_1)^2}{4 y_1 y_2}$
 - $\frac{y_2 - y_1}{4}$
 - $\frac{(y_2 + y_1)^3}{4 y_1 y_2}$
-> The two depths are called sequent or conjugate depths.
+> **Formula:** $\Delta E = \frac{(y_2 - y_1)^3}{4 y_1 y_2}$ for a rectangular channel with a level bed.
+> **Where it comes from:** the loss is $E_1 - E_2$. The momentum equation gives $\frac{q^2}{g} = \frac{y_1 y_2 (y_1 + y_2)}{2}$. Put this into the specific energies and the formula follows.
+> **Check by units:** m³ ÷ m² = m, which is right for a head. With the square in the numerator the result would have no unit.
+> **Others:** with $(y_2 + y_1)^3$ there would be a loss even when the two depths are equal, which means without any jump. That cannot be.
+> **Remember:** the depths before and after a jump are the sequent or conjugate depths. They are not the alternate depths, which have the same specific energy.
 
 Q. A jump rises from 0.5 m to 2.5 m. What is the loss of energy head?
 * 1.6 m
 - 2.0 m
 - 0.8 m
 - 3.2 m
-> (2)³ ÷ (4 × 0.5 × 2.5) = 8 ÷ 5 = 1.6 m.
+> **Given:** y₁ = 0.5 m, y₂ = 2.5 m.
+> **Formula:** $\Delta E = \frac{(y_2 - y_1)^3}{4 y_1 y_2}$
+> **Step 1:** y₂ − y₁ = 2.5 − 0.5 = 2 m, and 2³ = 8 m³.
+> **Step 2:** 4 × 0.5 × 2.5 = 5 m².
+> **Step 3:** loss = 8 ÷ 5 = **1.6 m**.
+> **Mistakes:** 2.0 m is only the height of the jump, y₂ − y₁. 0.8 m comes out if the difference is squared instead of cubed.
+> **Remember:** the lost power is ρ × g × Q × ΔE.
 = near(2 ** 3 / (4 * .5 * 2.5), 1.6)
 
 Q. A channel section is the most economical when, for a given area, it has the smallest
@@ -711,21 +1092,34 @@ Q. A channel section is the most economical when, for a given area, it has the s
 - depth
 - width at the top
 - slope of the bed
-> Then the hydraulic mean depth and the discharge are the largest, and the lining costs the least.
+> **Formula:** $Q = A C \sqrt{m i}$ with the hydraulic mean depth $m = \frac{A}{P}$. For a given area A, slope and roughness, Q is the largest when the wetted perimeter P is the smallest.
+> **Why economical:** a small wetted perimeter means less friction and less lining to pay for.
+> **Others:** the depth or the width alone does not decide it. A very small depth or a very small width makes the perimeter long. The slope of the bed is given by the land.
+> **Results:** rectangle: width = 2 × depth. Trapezium: half of a regular hexagon. Triangle: sides at 45°. Best of all shapes: the half circle.
+> **Remember:** smallest P means largest m and largest Q. For the best rectangle and the best trapezium m = y/2.
 
 Q. In the most economical rectangular channel, the width b and the depth y are related by
 * b = 2y
 - b = y
 - b = y/2
 - b = 4y
-> The hydraulic mean depth is then half of the depth.
+> **Step 1:** area A = b × y, so b = A/y. Wetted perimeter P = b + 2y = A/y + 2y.
+> **Step 2:** for the smallest P set dP/dy = 0: $-\frac{A}{y^2} + 2 = 0$, so A = 2y².
+> **Step 3:** b × y = 2y², so **b = 2y**. The width is twice the depth.
+> **Hydraulic mean depth:** $m = \frac{A}{P} = \frac{2y^2}{4y} = \frac{y}{2}$
+> **Example:** for A = 2 m² the best section is 2 m wide and 1 m deep with P = 4 m. A section with b = y = 1.414 m has P = 4.24 m, so it needs more lining.
+> **Remember:** the best rectangle is half of a square.
 
 Q. A rectangular channel has the most economical section with a depth of 1.5 m. What is its width?
 * 3.0 m
 - 1.5 m
 - 0.75 m
 - 6.0 m
-> b = 2y = 3 m.
+> **Given:** depth y = 1.5 m, rectangular channel of the most economical section.
+> **Rule:** the wetted perimeter is the smallest when b = 2y.
+> **Calculation:** b = 2 × 1.5 = **3.0 m**.
+> **More values:** area A = 3 × 1.5 = 4.5 m², wetted perimeter P = 3 + 2 × 1.5 = 6 m, hydraulic mean depth m = 4.5 ÷ 6 = 0.75 m, which is y/2.
+> **Mistake:** 0.75 m comes out if you take the width as half of the depth. It is the value of the hydraulic mean depth, not of the width.
 = 2 * 1.5 == 3
 
 Q. The most economical trapezoidal channel is
@@ -733,35 +1127,55 @@ Q. The most economical trapezoidal channel is
 - half of a square
 - half of a regular octagon
 - an equilateral triangle
-> Its sides slope at 60° to the horizontal.
+> **Rule:** among all trapezoidal sections of the same area, half of a regular hexagon has the smallest wetted perimeter. Its sides slope at 60° to the horizontal, which is 1 horizontal to √3 vertical.
+> **Shape:** the bed and the two sloping sides have the same length. The width at the top is twice the bed width.
+> **Condition for any side slope:** half of the top width = length of one sloping side, and m = y/2.
+> **Others:** half of a square is the best rectangle (b = 2y). A triangular channel is best with sides at 45°, so that the angle at the bottom is 90°, not the 60° of an equilateral triangle.
+> **Remember:** the best sections are those into which a half circle with its centre on the water surface fits exactly.
 
 Q. Which section has the largest discharge of all for a given area, slope and roughness?
 * Half circle
 - Rectangle
 - Triangle
 - Trapezium
-> A half circle has the smallest wetted perimeter. It is hard to build, so a trapezium is used in earth.
+> **Rule:** for a given area, slope and roughness the discharge is the largest when the wetted perimeter is the smallest. Of all shapes, the half circle has the smallest one.
+> **Comparison for the area A (best shape of each kind):** half circle P = 2.51√A, trapezium 2.63√A, rectangle 2.83√A, triangle 2.83√A.
+> **Hydraulic mean depth:** for the half circle m = r/2, half of the depth.
+> **In practice:** a half circle is hard to dig and its steep sides do not stand in earth. So a trapezium is used for canals in earth, and a rectangle in rock or concrete.
+> **Remember:** best of all is the half circle, then the trapezium (half hexagon), then the rectangle and the triangle.
 
 Q. Manning's formula for the velocity in a channel is
 * $\frac{1}{n} m^{2/3} i^{1/2}$
 - $\frac{1}{n} m^{1/2} i^{2/3}$
 - $n\, m^{2/3} i^{1/2}$
 - $\frac{1}{n} m^{1/6} i^{1/2}$
-> n is about 0.012 for smooth concrete and about 0.025 for earth. Chezy's C is $\frac{1}{n} m^{1/6}$.
+> **Formula:** $V = \frac{1}{n} m^{2/3} i^{1/2}$, where m is the hydraulic mean depth in m, i the slope of the bed and n the roughness coefficient of Manning.
+> **Link with Chezy:** $V = C \sqrt{m i}$ with $C = \frac{1}{n} m^{1/6}$. Then $m^{1/6} \times m^{1/2} = m^{2/3}$.
+> **Others:** n must stand in the denominator, because a rough channel has a smaller velocity. The power 1/6 belongs to Chezy's C and not to the velocity.
+> **Values of n:** about 0.012 for smooth concrete, about 0.025 for earth.
+> **Example:** n = 0.012, m = 1 m, i = 1/2,500: V = (1 ÷ 0.012) × 1 × 0.02 = 1.67 m/s.
 
 Q. In a uniform flow in a channel, the slope of the bed is
 * equal to the slope of the water surface and the energy line
 - larger than the slope of the water surface
 - smaller than the slope of the energy line
 - always zero
-> Depth and velocity stay the same along the channel. The fall of the bed just makes up for the friction.
+> **Rule:** uniform flow means that the depth and the velocity stay the same along the channel. So the water surface runs parallel to the bed.
+> **Energy line:** it lies above the surface by the velocity head V²/2g, which is also constant. So the bed, the water surface and the energy line are three parallel lines with the same slope.
+> **Meaning:** the fall of the bed just makes up for the loss by friction. The part of the weight along the slope is equal to the friction force at the bed and the sides.
+> **Others:** if the slopes differ, the depth changes along the channel and the flow is varied (non-uniform). With a slope of zero there is nothing that makes up for the friction, so a uniform flow is not possible.
+> **Remember:** the depth of uniform flow is the normal depth. The formulas of Chezy and Manning hold for it.
 
 Q. Water piles up behind a dam or weir for a long way upstream. This curve of the surface is called
 * a backwater curve
 - a hydraulic jump
 - a drawdown curve
 - a streakline
-> It is a gradually varied flow.
+> **Why:** the dam raises the water level. Upstream the depth grows slowly towards the dam, over many kilometres in a flat river. This long curve of the surface is the backwater curve.
+> **Kind of flow:** it is steady, gradually varied flow, and the friction at the bed matters.
+> **Others:** a hydraulic jump is a short, sudden rise, so it is rapidly varied flow. A drawdown curve is a surface that falls in the direction of flow, for example before a free fall. A streakline is the line of all particles that have passed through one point, as with dye or smoke.
+> **Use:** the length of the backwater tells how much land is flooded behind a dam.
+> **Remember:** depth grows in the direction of flow: backwater. Depth falls: drawdown.
 
 ## Dimensional analysis and model laws
 
@@ -770,56 +1184,91 @@ Q. An equation is dimensionally homogeneous when
 - it has no constants
 - it contains only mass and length
 - all its terms are numbers
-> Such an equation is valid in every system of units.
+> **Rule:** only quantities of the same kind can be added or be equal. So in a correct physical equation both sides, and all terms that are added, must have the same dimensions. This is dimensional homogeneity.
+> **Example:** $h_f = \frac{f L V^2}{2 g d}$: f has no dimensions, and $\frac{L \times L^2 T^{-2}}{L T^{-2} \times L} = L$. The left side is also a length.
+> **Use:** such an equation is valid in every system of units. An equation like Manning's or Chezy's with a fixed number changes this number when the units change, because its coefficient has hidden dimensions.
+> **Others:** constants such as 2 or π may stand in it, the quantities may also contain time or temperature, and its terms need not be pure numbers.
+> **Remember:** the test shows an error in the dimensions, but not a wrong number. ½mv² and mv² have the same dimensions.
 
 Q. What are the dimensions of dynamic viscosity?
 * $M L^{-1} T^{-1}$
 - $M L T^{-1}$
 - $L^2 T^{-1}$
 - $M L^{-2} T^{-2}$
-> Shear stress ÷ velocity gradient = $\frac{M L^{-1} T^{-2}}{T^{-1}}$. $L^2 T^{-1}$ belongs to kinematic viscosity.
+> **Formula:** $\tau = \mu \frac{du}{dy}$, so μ = shear stress ÷ velocity gradient.
+> **Step 1:** shear stress = force ÷ area: $\frac{M L T^{-2}}{L^2} = M L^{-1} T^{-2}$
+> **Step 2:** velocity gradient = velocity ÷ length: $\frac{L T^{-1}}{L} = T^{-1}$
+> **Step 3:** $\mu = \frac{M L^{-1} T^{-2}}{T^{-1}} = M L^{-1} T^{-1}$. The unit is Pa·s or kg/(m·s).
+> **Others:** $L^2 T^{-1}$ is kinematic viscosity (μ ÷ ρ), $M L T^{-1}$ is momentum, $M L^{-2} T^{-2}$ is specific weight.
+> **Remember:** the word kinematic means without mass, so kinematic viscosity has no M in it.
 
 Q. What are the dimensions of surface tension?
 * $M T^{-2}$
 - $M L T^{-2}$
 - $M L^{-1} T^{-2}$
 - $M L^{2} T^{-2}$
-> Force ÷ length = $\frac{M L T^{-2}}{L}$.
+> **Formula:** surface tension σ = force ÷ length along the surface.
+> **Step 1:** force = mass × acceleration = $M L T^{-2}$
+> **Step 2:** $\sigma = \frac{M L T^{-2}}{L} = M T^{-2}$. The unit is N/m, which is the same as kg/s².
+> **Others:** $M L T^{-2}$ is a force, $M L^{-1} T^{-2}$ is a pressure or stress, $M L^2 T^{-2}$ is work or energy.
+> **Remember:** surface tension is also the energy per area: $\frac{M L^2 T^{-2}}{L^2} = M T^{-2}$. The stiffness of a spring (N/m) has the same dimensions.
 
 Q. What are the dimensions of power?
 * $M L^2 T^{-3}$
 - $M L^2 T^{-2}$
 - $M L T^{-2}$
 - $M L^2 T^{-1}$
-> Power = work ÷ time. Work has $M L^2 T^{-2}$.
+> **Formula:** power = work ÷ time.
+> **Step 1:** work = force × distance = $M L T^{-2} \times L = M L^2 T^{-2}$
+> **Step 2:** power = $\frac{M L^2 T^{-2}}{T} = M L^2 T^{-3}$. The unit is the watt = J/s = kg·m²/s³.
+> **Check:** power is also force × velocity = $M L T^{-2} \times L T^{-1} = M L^2 T^{-3}$.
+> **Others:** $M L^2 T^{-2}$ is work, energy or torque. $M L T^{-2}$ is a force. $M L^2 T^{-1}$ is angular momentum.
+> **Remember:** energy has T to the power −2, power has T to the power −3.
 
 Q. What are the dimensions of pressure?
 * $M L^{-1} T^{-2}$
 - $M L T^{-2}$
 - $M L^{2} T^{-2}$
 - $M L^{-3}$
-> Stress, modulus of elasticity and bulk modulus have the same dimensions.
+> **Formula:** pressure = force ÷ area.
+> **Step 1:** force = $M L T^{-2}$
+> **Step 2:** pressure = $\frac{M L T^{-2}}{L^2} = M L^{-1} T^{-2}$. The unit is the pascal = N/m² = kg/(m·s²).
+> **Same dimensions:** stress, modulus of elasticity, modulus of rigidity, bulk modulus, and the dynamic pressure ½ρV².
+> **Others:** $M L T^{-2}$ is a force, $M L^2 T^{-2}$ is work or torque, $M L^{-3}$ is density.
+> **Remember:** pressure can also be seen as energy per volume: $\frac{M L^2 T^{-2}}{L^3} = M L^{-1} T^{-2}$.
 
 Q. Which of these quantities has no dimensions?
 * Specific gravity
 - Specific weight
 - Specific volume
 - Kinematic viscosity
-> Strain, angle, efficiency and friction factor have no dimensions either.
+> **Why:** specific gravity is the density of a liquid divided by the density of water. It is a ratio of two equal quantities, so the dimensions cancel and a pure number remains.
+> **Others:** specific weight = weight ÷ volume has $M L^{-2} T^{-2}$ (N/m³). Specific volume = volume ÷ mass has $M^{-1} L^3$ (m³/kg). Kinematic viscosity has $L^2 T^{-1}$ (m²/s).
+> **More pure numbers:** strain, Poisson's ratio, angle in radians, efficiency, friction factor, coefficient of discharge, Reynolds number.
+> **Remember:** the word specific alone does not tell it. Look whether the quantity is divided by one of the same kind (no dimensions) or by a mass or volume (dimensions remain).
 
 Q. According to Buckingham's π theorem, a problem with n variables and m basic dimensions gives
 * n − m dimensionless groups
 - n + m dimensionless groups
 - m dimensionless groups
 - n × m dimensionless groups
-> In mechanics m is usually 3: mass, length and time.
+> **Rule:** if a problem has n variables and they contain m basic dimensions, it can be written with **n − m** dimensionless groups, called π terms.
+> **Why:** m of the variables are used up as repeating variables to cancel the dimensions. Each of the remaining n − m variables gives one group.
+> **Example:** the drag of a ball depends on d, V, ρ and μ. With the drag F these are 5 variables. With m = 3 there are 5 − 3 = 2 groups: $\frac{F}{\rho V^2 d^2}$ and $\frac{\rho V d}{\mu}$.
+> **Others:** n + m and n × m would give more groups than variables, and the method would be of no use.
+> **Remember:** in mechanics m is usually 3 (M, L, T). With heat the temperature is added, and m is 4.
 
 Q. A problem has 6 variables and 3 basic dimensions. How many π terms are there?
 * 3
 - 6
 - 9
 - 2
-> 6 − 3 = 3.
+> **Given:** n = 6 variables, m = 3 basic dimensions (M, L, T).
+> **Rule:** Buckingham's theorem: number of π terms = n − m
+> **Calculation:** 6 − 3 = **3**.
+> **Meaning:** instead of 6 quantities only 3 groups must be changed in the tests. This saves a great deal of work.
+> **Example:** the pressure drop in a pipe depends on d, V, ρ, μ and the length L. With ΔP these are 6 variables, and the 3 groups are $\frac{\Delta P}{\rho V^2}$, $\frac{\rho V d}{\mu}$ and $\frac{L}{d}$.
+> **Mistake:** 9 comes out if n and m are added.
 = 6 - 3 == 3
 
 Q. Rayleigh's method of dimensional analysis is best when the number of variables is
@@ -827,77 +1276,119 @@ Q. Rayleigh's method of dimensional analysis is best when the number of variable
 - very large
 - exactly 10
 - zero
-> With more variables there are more unknown exponents than equations, so Buckingham's method is used.
+> **The method:** Rayleigh writes the wanted quantity as a product of powers, for example $F = K d^a V^b \rho^c \mu^e$. Comparing the powers of M, L and T on both sides gives three equations.
+> **Why a small number:** three equations can fix only three unknown exponents. With 3 independent variables all are found, with 4 one exponent stays open. With more variables too many stay open, and the method gets clumsy.
+> **Others:** for a large number of variables Buckingham's π method is used. With zero variables there is nothing to find.
+> **Remember:** neither method gives the constant K. It must be found by tests or by theory.
 
 Q. In Buckingham's method, the repeating variables must
 * contain all basic dimensions together
 - be without dimensions
 - include the dependent variable
 - all be lengths
-> Usually one of geometry (length), one of flow (velocity) and one of the fluid (density) are chosen.
+> **Why:** the repeating variables must cancel the dimensions of each other variable. This works only if together they contain all basic dimensions (M, L and T).
+> **Rules for the choice:** their number is equal to the number m of basic dimensions. They must not form a dimensionless group among themselves. The dependent variable must not be one of them, or it would appear in every group.
+> **Usual choice:** one of geometry (diameter d or length), one of the motion (velocity V), one of the fluid (density ρ).
+> **Others:** a variable without dimensions cannot cancel anything; it is already a π term. Three lengths contain only L, so M and T would be missing.
+> **Remember:** d, V, ρ is the normal set.
 
 Q. The Mach number is the ratio of
 * inertia force to elastic force (square root)
 - inertia force to gravity force (square root)
 - inertia force to viscous force
 - pressure force to inertia force
-> It is the speed divided by the speed of sound.
+> **Formula:** $M = \frac{V}{C}$, the speed divided by the speed of sound in the same fluid.
+> **Why forces:** inertia force grows with $\rho V^2 L^2$ and elastic force with $K L^2$, where K is the bulk modulus. The root of their ratio is $\frac{V}{\sqrt{K/\rho}}$, and $\sqrt{K/\rho}$ is the speed of sound C.
+> **Others:** inertia to gravity force (with the root) is the Froude number. Inertia to viscous force is the Reynolds number. Pressure and inertia force belong to the Euler number.
+> **Remember:** the Mach number matters when the fluid is compressed. Below about M = 0.3 a gas flow is treated as incompressible.
 
 Q. The Weber number is the ratio of inertia force to
 * surface tension force (square root)
 - viscous force
 - gravity force (square root)
 - elastic force (square root)
-> It matters for drops, bubbles, sprays and very thin sheets of water.
+> **Formula:** $We = \frac{V}{\sqrt{\sigma / (\rho L)}}$. It is the square root of inertia force ($\rho V^2 L^2$) divided by surface tension force (σL).
+> **Where it matters:** small drops, bubbles, sprays, atomising of fuel, thin sheets of water and a very small head over a weir.
+> **Others:** viscous force gives the Reynolds number, gravity force the Froude number, elastic force the Mach number.
+> **Note:** many newer books leave out the root and write $We = \frac{\rho V^2 L}{\sigma}$. The ratio of forces is the same.
+> **Remember:** a small Weber number means that surface tension holds the liquid together, a large one means that a drop breaks up.
 
 Q. The Euler number is the ratio of inertia force to
 * pressure force (square root)
 - viscous force
 - gravity force (square root)
 - surface tension force (square root)
-> It is used for flows in which pressure differences matter most, as in cavitation.
+> **Formula:** $Eu = \frac{V}{\sqrt{P/\rho}}$. It is the square root of inertia force ($\rho V^2 L^2$) divided by pressure force (P L²).
+> **Where it matters:** flows in which differences of pressure decide, as in cavitation, in flow through orifices and nozzles.
+> **Others:** viscous force belongs to the Reynolds number, gravity force to the Froude number, surface tension force to the Weber number.
+> **Note:** many books use the other form $\frac{\Delta P}{\rho V^2}$. It contains the same two forces.
+> **Remember:** the five numbers by their second force: Reynolds viscous, Froude gravity, Euler pressure, Weber surface tension, Mach elastic.
 
 Q. A model that has the same shape as the prototype, with all lengths in the same ratio, shows
 * geometric similarity
 - kinematic similarity
 - dynamic similarity
 - thermal similarity
-> Kinematic similarity means the same pattern of motion, dynamic similarity the same ratio of forces.
+> **Rule:** geometric similarity means the same shape: every length of the prototype divided by the matching length of the model gives the same ratio $L_r$, and all angles are equal.
+> **What follows:** the ratio of areas is $L_r^2$ and the ratio of volumes is $L_r^3$.
+> **Others:** kinematic similarity means the same pattern of motion, with equal ratios of velocities and accelerations at matching points. Dynamic similarity means equal ratios of forces. Thermal similarity is about temperatures.
+> **Example:** a model of a dam in the scale 1 : 25. A wall 50 m high becomes 2 m high, and its thickness of 5 m becomes 0.2 m.
+> **Remember:** the order is geometry, motion, forces. Each step needs the one before.
 
 Q. Dynamic similarity between a model and its prototype means the same
 * ratio of forces at matching points
 - size
 - weight
 - material
-> It needs geometric and kinematic similarity as well.
+> **Rule:** two flows are dynamically similar when at all matching points the forces of the same kind (inertia, viscous, gravity, pressure) have the same ratio and the same direction.
+> **In practice:** it is reached by making the important dimensionless number equal in model and prototype, for example the Reynolds number for a pipe or the Froude number for a spillway.
+> **Needs:** the shape (geometric similarity) and the pattern of motion (kinematic similarity) must be similar too.
+> **Others:** the size and the weight are normally different, or the model would be of no use. The material may also be different.
+> **Remember:** shape = geometric, motion = kinematic, forces = dynamic.
 
 Q. Which model law is used for a ship and its waves?
 * Froude's law
 - Reynolds' law
 - Mach's law
 - Weber's law
-> Gravity makes the waves. Spillways, weirs, channels and jets from orifices follow the same law.
+> **Why:** a ship lifts the water surface and makes waves, and gravity pulls the surface down again. So gravity is the main force besides inertia, and the Froude number $\frac{V}{\sqrt{g L}}$ must be the same for model and ship.
+> **Same law for:** spillways, weirs, open channels, hydraulic jumps, jets from orifices, waves in a harbour.
+> **Others:** Reynolds' law is for flow ruled by viscosity (pipes, submarines deep under water). Mach's law is for compressible flow. Weber's law is for drops and thin films with surface tension.
+> **In practice:** the friction on the hull follows the Reynolds number. It is calculated separately, because both numbers cannot be kept equal at once in a small model.
+> **Remember:** free surface means Froude.
 
 Q. Which model law is used for a submarine deep under water?
 * Reynolds' law
 - Froude's law
 - Mach's law
 - Weber's law
-> There are no waves at the surface. Viscosity matters most, as in flow through pipes.
+> **Why:** deep under water the submarine makes no waves at the surface, so gravity plays no part in the drag. The fluid is not compressed either. What remains are inertia and viscous forces, and their ratio is the Reynolds number.
+> **Same law for:** flow in full pipes, flow meters, slow aircraft and cars in a wind tunnel, and bodies fully inside a fluid.
+> **Others:** Froude's law would count if the submarine moved at the surface and made waves. Mach's law needs speeds near the speed of sound. Weber's law needs surface tension at a free surface.
+> **Condition:** $\frac{V_m L_m}{\nu_m} = \frac{V_p L_p}{\nu_p}$, so a small model in the same fluid must move faster than the prototype.
+> **Remember:** under water: Reynolds. On the water: Froude.
 
 Q. Which model law is used for a fast aircraft or a rocket?
 * Mach's law
 - Froude's law
 - Weber's law
 - Euler's law
-> At high speed the air is compressed, so elastic forces count.
+> **Why:** near and above the speed of sound the air is strongly compressed and shock waves are formed. The elastic force is then the main force besides inertia, so the Mach number $\frac{V}{C}$ must be the same for model and prototype.
+> **Same law for:** rockets, missiles, shells, tests in a supersonic wind tunnel, and the water hammer in pipes.
+> **Others:** Froude's law is for a free surface with waves. Weber's law is for surface tension. Euler's law is for flows ruled by pressure forces.
+> **Slow aircraft:** below about Mach 0.3 the air is hardly compressed. Then Reynolds' law is used.
+> **Remember:** slow in air: Reynolds. Fast in air: Mach.
 
 Q. A spillway model has the scale 1 : 25. The velocity in the model is 1 m/s. What is it in the prototype?
 * 5 m/s
 - 25 m/s
 - 1 m/s
 - 0.2 m/s
-> Froude's law: $V_r = \sqrt{L_r} = \sqrt{25} = 5$.
+> **Given:** length ratio $L_r$ = 25, velocity in the model $V_m$ = 1 m/s.
+> **Law:** water over a spillway is ruled by gravity, so the Froude number is the same: $\frac{V_p}{\sqrt{g L_p}} = \frac{V_m}{\sqrt{g L_m}}$
+> **Step 1:** $\frac{V_p}{V_m} = \sqrt{L_r} = \sqrt{25} = 5$
+> **Step 2:** $V_p$ = 5 × 1 = **5 m/s**.
+> **Mistakes:** 25 m/s comes out if the root is forgotten. 0.2 m/s comes out if you divide by 5; but under Froude's law the large structure always has the higher velocity.
 = near(sqrt(25), 5)
 
 Q. Under Froude's law, the discharge ratio for the length ratio $L_r$ is
@@ -905,56 +1396,93 @@ Q. Under Froude's law, the discharge ratio for the length ratio $L_r$ is
 - $L_r^{1.5}$
 - $L_r^{0.5}$
 - $L_r^{3}$
-> Area × velocity = $L_r^2 \times L_r^{0.5}$.
+> **Step 1:** area ratio: $A_r = L_r^2$
+> **Step 2:** velocity ratio from Froude's law: $V_r = \sqrt{L_r} = L_r^{0.5}$
+> **Step 3:** $Q_r = A_r \times V_r = L_r^2 \times L_r^{0.5} = L_r^{2.5}$
+> **Others:** $L_r^{0.5}$ is the ratio of the velocities and also of the times. $L_r^3$ is the ratio of the volumes and of the forces.
+> **Check:** volume ÷ time = $\frac{L_r^3}{L_r^{0.5}} = L_r^{2.5}$, the same result.
+> **Remember:** the exponent 2.5 is also that of H in the formula of the V-notch, which is a flow under gravity too.
 
 Q. Under Froude's law, the time ratio for the length ratio $L_r$ is
 * $\sqrt{L_r}$
 - $L_r$
 - $L_r^2$
 - $\frac{1}{L_r}$
-> Time = length ÷ velocity = $\frac{L_r}{\sqrt{L_r}}$.
+> **Step 1:** velocity ratio from Froude's law: $V_r = \sqrt{L_r}$
+> **Step 2:** time = length ÷ velocity: $T_r = \frac{L_r}{\sqrt{L_r}} = \sqrt{L_r}$
+> **Example:** in a model of the scale 1 : 100 everything runs 10 times faster. What takes 10 minutes in nature takes 1 minute in the model.
+> **Acceleration:** $\frac{V_r}{T_r} = 1$. This must be so, because g is the same for the model and the prototype.
+> **Others:** $L_r^2$ is the time ratio under Reynolds' law with the same fluid. $L_r$ alone would need equal velocities in model and prototype.
+> **Remember:** under Froude's law velocity and time both go with the square root of the length.
 
 Q. Under Froude's law with the same fluid, the force ratio is
 * $L_r^3$
 - $L_r^2$
 - $L_r$
 - $L_r^{3.5}$
-> The force goes like the weight ρgL³. The power ratio is $L_r^{3.5}$.
+> **Step 1:** inertia force = ρ × area × V². With the same fluid the density ratio is 1.
+> **Step 2:** $F_r = L_r^2 \times V_r^2 = L_r^2 \times L_r = L_r^3$, because $V_r^2 = L_r$ under Froude's law.
+> **Check:** the weight ρgL³ gives the same: density and g are equal, so only $L_r^3$ remains.
+> **Others:** $L_r$ is the ratio of the pressures (force ÷ area). $L_r^2$ is the ratio of the areas. $L_r^{3.5}$ is the ratio of the powers (force × velocity).
+> **Example:** scale 1 : 10 and a force of 2 N on the model give 2 × 1,000 = 2,000 N on the prototype.
+> **Remember:** Froude's law: V 0.5, T 0.5, Q 2.5, F 3, power 3.5.
 
 Q. A pipe model is 1 : 10 and the same fluid is used. For the same Reynolds number the velocity in the model must be
 * 10 times that of the prototype
 - one-tenth of that of the prototype
 - equal to that of the prototype
 - $\sqrt{10}$ times that of the prototype
-> V × d must be the same, so a small model needs a high speed.
+> **Given:** length ratio 1 : 10, the same fluid, so ν is the same.
+> **Law:** the same Reynolds number: $\frac{V_m d_m}{\nu} = \frac{V_p d_p}{\nu}$, so V × d is the same.
+> **Calculation:** $V_m = V_p \times \frac{d_p}{d_m}$ = **10 times** the velocity in the prototype.
+> **Others:** one-tenth is the ratio turned upside down. Square roots of the length ratio belong to Froude's law, and there the model is slower, not faster.
+> **In practice:** such a high speed is often not possible. So another fluid with a smaller ν is used, or the air in the wind tunnel is put under pressure.
+> **Remember:** Reynolds: the smaller the model, the faster. Froude: the smaller the model, the slower.
 
 Q. A river model has different scales for length and for depth. It is called
 * a distorted model
 - an undistorted model
 - a prototype
 - a full-size model
-> With one scale only, the depth in the model would be so small that surface tension would spoil the results.
+> **Rule:** a model with different scales in different directions is a distorted model. A river model usually has a small scale for length and width and a larger scale for the depth.
+> **Why:** a river may be 500 m wide but only 2 m deep. At the scale 1 : 500 the water in the model would be 4 mm deep. Then surface tension and laminar flow would spoil the results.
+> **Example:** horizontal scale 1 : 500, vertical scale 1 : 50. The depth in the model is then 40 mm.
+> **Others:** an undistorted model has one scale for all lengths. The prototype is the real structure. A full-size model has the scale 1 : 1.
+> **Disadvantage:** the slopes and the velocities in the vertical direction are not similar, so waves and bends are not shown truly.
 
 Q. Difference between the results of models of different size is called
 * scale effect
 - end effect
 - size law
 - surge
-> It comes up because not all ratios of forces can be kept the same at once.
+> **Rule:** if models of different size are made of the same prototype, their results should agree after the conversion. In fact they differ a little. This difference is the scale effect.
+> **Why:** all ratios of forces cannot be the same at once. With water in both, equal Froude numbers need a slow model, equal Reynolds numbers need a fast one. So one law is kept and the other is broken.
+> **Example:** in a small model of a weir, viscosity and surface tension count more than at the real weir.
+> **How to find it:** models of several sizes are tested, and the result is extended to full size.
+> **Others:** a surge is a rise of pressure or water level in a pipe or tank. End effect has to do with the ends of a body and not with its size.
 
 Q. Which is the correct dimensionless number for the drag of a small ball in slow flow?
 * Reynolds number
 - Froude number
 - Mach number
 - Weber number
-> In slow flow only viscous and inertia forces matter.
+> **Why:** a small ball in slow flow is fully inside the fluid. There are no surface waves, no compression and no surface film. Only viscous and inertia forces act, and their ratio is the Reynolds number.
+> **Formula:** $C_D = \frac{24}{Re}$ for a sphere with Re below about 0.2 (often used up to 1). This is Stokes' law written as a drag coefficient, $F_D = 3 \pi \mu V d$.
+> **Others:** the Froude number needs a free surface with waves, the Mach number a speed near that of sound, and the Weber number surface tension.
+> **Example:** Re = 0.1 gives $C_D$ = 240. At large Re the coefficient is much smaller, about 0.4 to 0.5.
+> **Remember:** the falling-sphere viscometer works in this range.
 
 Q. An aircraft flies at 680 m/s where the speed of sound is 340 m/s. What is its Mach number?
 * 2
 - 0.5
 - 1
 - 340
-> 680 ÷ 340 = 2. The flight is supersonic.
+> **Given:** V = 680 m/s, speed of sound C = 340 m/s.
+> **Formula:** $M = \frac{V}{C}$
+> **Calculation:** M = 680 ÷ 340 = **2** (no unit).
+> **Meaning:** M is larger than 1, so the flight is supersonic. The aircraft is faster than its own sound and draws a Mach cone behind it with $\sin \alpha = \frac{1}{M}$ = 0.5, so the half angle is 30°.
+> **Mistake:** 0.5 comes out if the ratio is turned upside down.
+> **Remember:** the speed of sound falls in cold air. So at a great height the same speed gives a larger Mach number.
 = 680 / 340 == 2
 
 Q. A flow with a Mach number of 0.8 is called
@@ -962,14 +1490,22 @@ Q. A flow with a Mach number of 0.8 is called
 - supersonic
 - hypersonic
 - sonic
-> Flows between about 0.8 and 1.2 are also called transonic. Above about 5 they are hypersonic.
+> **Rule:** a Mach number below 1 means that the speed is smaller than the speed of sound. This is subsonic flow. 0.8 is below 1.
+> **Others:** sonic: M = 1. Supersonic: M larger than 1. Hypersonic: M larger than about 5.
+> **Transonic:** the range between about 0.8 and 1.2 is also called transonic, because the local speed at some places of the body may already be above that of sound.
+> **Example:** large passenger aircraft cruise at about M = 0.8 to 0.85.
+> **Remember:** in subsonic flow a disturbance can travel upstream. In supersonic flow it stays inside the Mach cone behind the body.
 
 Q. The speed of sound in a gas depends on its
 * temperature
 - pressure only
 - height above the ground only
 - volume
-> $C = \sqrt{\gamma R T}$. In air at 15 °C it is 340 m/s.
+> **Formula:** $C = \sqrt{\gamma R T}$, with T in kelvin. For a given gas γ and R are constant, so only the temperature counts.
+> **Example:** air at 15 °C: √(1.4 × 287 × 288) = 340 m/s. At 0 °C: √(1.4 × 287 × 273) = 331 m/s.
+> **Why not the pressure:** $C = \sqrt{\frac{\gamma P}{\rho}}$ seems to contain the pressure, but at the same temperature the density grows in the same ratio, so P/ρ stays constant.
+> **Others:** at a great height the speed is smaller, but only because the air is colder there. The volume of the gas does not matter.
+> **Remember:** C grows with the square root of the absolute temperature.
 = near(sqrt(1.4 * 287 * 288), 340)
 
 Q. The group $\frac{V d}{\nu}$ stands for
@@ -977,14 +1513,23 @@ Q. The group $\frac{V d}{\nu}$ stands for
 - Froude number
 - Euler number
 - Weber number
-> V² ÷ (gL) is the square of the Froude number.
+> **Formula:** $Re = \frac{\rho V d}{\mu}$. With the kinematic viscosity $\nu = \frac{\mu}{\rho}$ it becomes $\frac{V d}{\nu}$.
+> **Check by dimensions:** $\frac{L T^{-1} \times L}{L^2 T^{-1}}$ = 1, so it is a pure number.
+> **Others:** Froude number: $\frac{V}{\sqrt{g L}}$. Euler number: $\frac{V}{\sqrt{P/\rho}}$. Weber number: $\frac{V}{\sqrt{\sigma/(\rho L)}}$. None of them contains a viscosity.
+> **Meaning:** it is the ratio of inertia force to viscous force.
+> **Remember:** see which property of the fluid stands in the group: ν or μ means Reynolds, g means Froude, σ means Weber, speed of sound means Mach.
 
 Q. Water flows over a model of a dam at 0.02 m³/s. The scale is 1 : 16. What is the discharge over the real dam?
 * 20.5 m³/s
 - 0.32 m³/s
 - 5.1 m³/s
 - 81.9 m³/s
-> $16^{2.5} = 1024$, and 1,024 × 0.02 = 20.5 m³/s.
+> **Given:** length ratio $L_r$ = 16, discharge of the model = 0.02 m³/s.
+> **Law:** flow over a dam is ruled by gravity, so Froude's law holds: $Q_r = L_r^{2.5}$
+> **Step 1:** $16^{2.5} = (\sqrt{16})^5 = 4^5 = 1024$
+> **Step 2:** Q = 1,024 × 0.02 = 20.48, which is about **20.5 m³/s**.
+> **Mistakes:** 0.32 comes out with the ratio 16, 5.1 with 16² (only the area), and 81.9 with 16³ (the ratio of volumes, without the time).
+> **Remember:** discharge ratio = area ratio × velocity ratio = $L_r^2 \times L_r^{0.5}$.
 = near(16 ** 2.5 * .02, 20.48)
 
 Q. A wave takes 5 s to run along a harbour model of the scale 1 : 100. How long does it take in the real harbour?
@@ -992,7 +1537,13 @@ Q. A wave takes 5 s to run along a harbour model of the scale 1 : 100. How long 
 - 500 s
 - 5 s
 - 0.5 s
-> Froude's law: the time ratio is $\sqrt{100} = 10$.
+> **Given:** length ratio $L_r$ = 100, time in the model = 5 s.
+> **Law:** waves are ruled by gravity, so Froude's law holds: $T_r = \sqrt{L_r}$
+> **Step 1:** time ratio = √100 = 10.
+> **Step 2:** time in the real harbour = 10 × 5 = **50 s**.
+> **Why:** the way is 100 times longer, but the wave is √100 = 10 times faster. 100 ÷ 10 = 10 times the time.
+> **Mistakes:** 500 s comes out if the time is multiplied by the length ratio. 0.5 s comes out if you divide by 10.
+> **Remember:** in a model under Froude's law everything runs faster than in nature.
 = near(5 * sqrt(100), 50)
 
 Q. What is the main reason to test models?
@@ -1000,18 +1551,30 @@ Q. What is the main reason to test models?
 - The model is stronger than the real structure
 - No calculation is needed afterwards
 - The model is used in place of the real structure
-> Ships, dams, turbines and aircraft are all tested as models first.
+> **Why:** a dam, a ship or a turbine costs a great deal and can hardly be changed later. A small model shows cheaply and early how the real structure will behave, so mistakes in the design are found before it is built.
+> **How:** the model is built by the laws of similarity, and the measured values are changed to full size with the scale ratios.
+> **Others:** the model is not stronger and does not replace the real structure. Calculation is still needed, to design the model and to convert its results.
+> **Examples:** aircraft and cars in a wind tunnel, ships in a towing tank, spillways and harbours in a laboratory, turbines on a test stand.
+> **Remember:** model = copy for the test, prototype = the real structure. A model is usually smaller, but it may also be larger, as for a small carburettor.
 
 Q. What are the dimensions of discharge?
 * $L^3 T^{-1}$
 - $L^2 T^{-1}$
 - $L T^{-1}$
 - $M T^{-1}$
-> It is volume per time. $M T^{-1}$ is the mass flow.
+> **Formula:** discharge Q = area × velocity, or volume ÷ time.
+> **Calculation:** $L^2 \times L T^{-1} = L^3 T^{-1}$. The unit is m³/s. There is no mass in it.
+> **Others:** $L^2 T^{-1}$ is kinematic viscosity, and also the discharge per metre of width of a channel. $L T^{-1}$ is a velocity. $M T^{-1}$ is the mass flow in kg/s.
+> **Link:** mass flow = ρ × Q: $M L^{-3} \times L^3 T^{-1} = M T^{-1}$.
+> **Remember:** 1 m³/s = 1,000 litres per second, and it is also called 1 cumec.
 
 Q. What are the dimensions of torque?
 * $M L^2 T^{-2}$
 - $M L T^{-2}$
 - $M L^2 T^{-3}$
 - $M L^{-1} T^{-2}$
-> Torque has the same dimensions as work and energy.
+> **Formula:** torque = force × arm.
+> **Calculation:** $M L T^{-2} \times L = M L^2 T^{-2}$. The unit is N·m.
+> **Same dimensions:** work, energy, heat and bending moment. But they are different things: in work the force and the way have the same direction, in torque the arm is at a right angle to the force. So torque is given in N·m and not in joule.
+> **Others:** $M L T^{-2}$ is a force, $M L^2 T^{-3}$ is power, $M L^{-1} T^{-2}$ is pressure or stress.
+> **Remember:** power = torque × angular speed: $M L^2 T^{-2} \times T^{-1} = M L^2 T^{-3}$.

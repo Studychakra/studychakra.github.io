@@ -5,14 +5,23 @@ Q. A cantilever of length L carries a uniform load w. What is the slope at its f
 - $\frac{wL^3}{24EI}$
 - $\frac{wL^3}{8EI}$
 - $\frac{wL^3}{2EI}$
-> The deflection there is $\frac{wL^4}{8EI}$.
+> **Method:** the slope at the fixed end is zero, so the slope at the free end is the whole area of the M/EI diagram.
+> **Diagram:** the bending moment is $\frac{wx^2}{2}$ at the distance x from the free end, a parabola with the value $\frac{wL^2}{2}$ at the fixed end.
+> **Area:** $\frac{1}{3} \times L \times \frac{wL^2}{2EI} = \frac{wL^3}{6EI}$.
+> **Others:** $\frac{wL^3}{24EI}$ is the slope at the supports of a simply supported beam with a uniform load. The number 8 belongs to the deflection $\frac{wL^4}{8EI}$ of the cantilever.
+> **Remember:** for a cantilever, slope and deflection have the numbers 2 and 3 with a point load at the end, 6 and 8 with a uniform load.
 
 Q. A cantilever is 1 m long and deflects 2 mm under a load at its end. How much does a cantilever of 1.5 m with the same section and load deflect?
 * 6.75 mm
 - 3 mm
 - 4.5 mm
 - 10.1 mm
-> 2 × 1.5³ = 6.75 mm.
+> **Given:** L₁ = 1 m with 2 mm of deflection, L₂ = 1.5 m, same section, same load at the end.
+> **Rule:** $\frac{WL^3}{3EI}$, so the deflection is proportional to L³.
+> **Step 1:** ratio of the lengths = 1.5 ÷ 1 = 1.5.
+> **Step 2:** 1.5³ = 1.5 × 1.5 × 1.5 = 3.375.
+> **Step 3:** 2 × 3.375 = **6.75 mm**.
+> **Typical mistakes:** 2 × 1.5 = 3 mm takes the length without a power, 2 × 1.5² = 4.5 mm takes the square, and 2 × 1.5⁴ = 10.1 mm is the rule for a uniform load per metre.
 = near(2 * 1.5 ** 3, 6.75)
 
 ## Torsion of shafts and springs
@@ -22,35 +31,54 @@ Q. The torsion equation is
 - $\frac{T}{J} = \frac{\tau}{L} = \frac{G \theta}{r}$
 - $\frac{T}{r} = \frac{\tau}{J} = \frac{G \theta}{L}$
 - $\frac{J}{T} = \frac{\tau}{r} = \frac{L}{G \theta}$
-> It holds for round shafts only. Sections of other shapes do not stay plane.
+> **Meaning:** T = torque, J = polar moment of area, τ = shear stress at the radius r, G = modulus of rigidity, θ = angle of twist in radian over the length L.
+> **First part:** $\tau = \frac{T r}{J}$ is used for strength. **Second part:** $\theta = \frac{T L}{G J}$ is used for stiffness.
+> **Check with units:** T/J is N·mm ÷ mm⁴ = N/mm³. τ/r and Gθ/L also give N/mm³. In the wrong forms the units do not fit.
+> **Compare with bending:** $\frac{M}{I} = \frac{\sigma}{y} = \frac{E}{R}$ has the same structure.
+> **Remember:** it holds for round shafts only, solid or hollow. Sections of other shapes do not stay plane when they are twisted.
 
 Q. In a round shaft in torsion, the shear stress is
 * zero at the axis and largest at the surface
 - largest at the axis and zero at the surface
 - the same everywhere
 - zero at the axis and at the surface
-> It grows in a straight line with the radius.
+> **Rule:** $\tau = \frac{T r}{J}$. T and J are the same for the whole section, so the shear stress grows in a straight line with the radius r.
+> **At the axis:** r = 0, so τ = 0. **At the surface:** r is the largest, so τ is the largest.
+> **Why:** when the shaft is twisted, a point at the surface moves the farthest, so the shear strain is the largest there.
+> **Result for design:** the material near the axis is hardly used. That is why hollow shafts save weight.
+> **Typical mistake:** in a beam with shear force the shear stress is zero at the outer fibres and large at the neutral axis. In torsion it is the other way round.
 
 Q. What is the polar moment of area of a solid round shaft of diameter d?
 * $\frac{\pi d^4}{32}$
 - $\frac{\pi d^4}{64}$
 - $\frac{\pi d^3}{16}$
 - $\frac{\pi d^3}{32}$
-> For a hollow shaft it is $\frac{\pi (D^4 - d^4)}{32}$.
+> **Rule:** the polar moment of area is the sum of the two second moments of area: $J = I_x + I_y$.
+> **Calculation:** for a circle both are $\frac{\pi d^4}{64}$, so $J = 2 \times \frac{\pi d^4}{64} = \frac{\pi d^4}{32}$.
+> **Hollow shaft:** $J = \frac{\pi (D^4 - d^4)}{32}$ with the outer diameter D and the inner diameter d.
+> **Others:** $\frac{\pi d^4}{64}$ is the second moment of area for bending, $\frac{\pi d^3}{32}$ the section modulus for bending, and $\frac{\pi d^3}{16}$ the polar section modulus J ÷ (d/2).
+> **Remember:** d⁴ belongs to I and J, d³ to the moduli.
 
 Q. The largest shear stress in a solid shaft of diameter d under the torque T is
 * $\frac{16 T}{\pi d^3}$
 - $\frac{32 T}{\pi d^3}$
 - $\frac{8 T}{\pi d^3}$
 - $\frac{16 T}{\pi d^4}$
-> $\frac{32 M}{\pi d^3}$ is the bending stress of the same shaft under the moment M.
+> **Formula:** $\tau = \frac{T r}{J}$, largest at the surface with r = d/2.
+> **Step 1:** $J = \frac{\pi d^4}{32}$.
+> **Step 2:** $\tau = \frac{T \times d/2}{\pi d^4 / 32} = \frac{32 T d}{2 \pi d^4} = \frac{16 T}{\pi d^3}$.
+> **Others:** the number 32 belongs to bending: $\sigma = \frac{32 M}{\pi d^3}$. A formula with d⁴ below cannot be a stress from a torque, because N·mm ÷ mm⁴ is not N/mm².
+> **Remember:** 16 for torsion, 32 for bending. Turned around, the torque of a shaft is $T = \frac{\pi}{16} \tau d^3$.
 
 Q. The diameter of a solid shaft is doubled. The torque that it can carry becomes
 * 8 times
 - 2 times
 - 4 times
 - 16 times
-> Strength is proportional to d³, and stiffness to d⁴ (16 times).
+> **Rule:** the largest torque is $T = \frac{\pi}{16} \tau d^3$. With the same allowable stress τ it is proportional to d³.
+> **Calculation:** 2³ = 8, so the shaft can carry **8 times** the torque.
+> **Others:** 4 times is the change of the cross-section and of the weight (d²). 16 times is the change of J and of the torsional stiffness (d⁴).
+> **Remember:** weight goes with d², strength with d³, stiffness with d⁴. So a thicker shaft gains strength faster than weight.
 = 2 ** 3 == 8
 
 Q. The diameter of a solid shaft is doubled. Its angle of twist under the same torque becomes
@@ -58,28 +86,45 @@ Q. The diameter of a solid shaft is doubled. Its angle of twist under the same t
 - one-eighth
 - one-fourth
 - one-half
-> $\theta = \frac{T L}{G J}$ and J grows with d⁴.
+> **Formula:** angle of twist $\theta = \frac{T L}{G J}$ with $J = \frac{\pi d^4}{32}$.
+> **Rule:** T, L and G stay the same, so θ is proportional to $\frac{1}{d^4}$.
+> **Calculation:** 2⁴ = 16. J becomes 16 times as large, so the twist becomes one-sixteenth.
+> **Others:** one-eighth is the change of the shear stress, because $\tau = \frac{16 T}{\pi d^3}$ goes with $\frac{1}{d^3}$.
+> **Remember:** the diameter acts on stiffness with the fourth power and on strength with the third power.
 
 Q. The product GJ of a shaft is called
 * torsional rigidity
 - flexural rigidity
 - axial rigidity
 - polar modulus
-> It is the torque that gives a twist of one radian per unit length.
+> **Meaning:** from $\theta = \frac{T L}{G J}$ follows $GJ = \frac{T}{\theta / L}$. So GJ is the torque that gives a twist of one radian per unit length. Its unit is N·m².
+> **Two parts:** G is the resistance of the material to shear, J the resistance of the shape.
+> **Others:** flexural rigidity is EI (bending), axial rigidity is AE (pull and push). The polar modulus is J ÷ R and tells about strength, not about stiffness.
+> **Remember:** torsional stiffness of a shaft of the length L is $\frac{GJ}{L}$, the torque per radian.
 
 Q. The power of a shaft with the torque T at N rpm is
 * $\frac{2 \pi N T}{60}$
 - $\frac{2 \pi N T}{3600}$
 - $\frac{\pi N T}{60}$
 - $2 \pi N T$
-> With T in N·m, the power is in watts.
+> **Rule:** power = torque × angular speed, $P = T \omega$.
+> **Angular speed:** one turn is 2π radian. N turns in a minute are N/60 turns in a second, so $\omega = \frac{2 \pi N}{60}$.
+> **Result:** $P = \frac{2 \pi N T}{60}$ in watts, with T in N·m and N in rpm. For kilowatts divide by 1,000 more: $\frac{2 \pi N T}{60000}$.
+> **Others:** 3,600 would belong to turns per hour. Without the 60 the formula is right only for N in turns per second.
+> **Remember:** for a given power, a slow shaft has a large torque and must be thick.
 
 Q. A shaft gives 50 kW at 500 rpm. What is its torque?
 * 955 N·m
 - 100 N·m
 - 1,910 N·m
 - 478 N·m
-> T = 60 × 50,000 ÷ (2π × 500) = 955 N·m.
+> **Given:** P = 50 kW = 50,000 W, N = 500 rpm.
+> **Formula:** $P = \frac{2 \pi N T}{60}$, so $T = \frac{60 P}{2 \pi N}$
+> **Step 1:** 60 × 50,000 = 3,000,000.
+> **Step 2:** 2π × 500 = 3,141.6.
+> **Step 3:** 3,000,000 ÷ 3,141.6 = **955 N·m**.
+> **Typical mistakes:** 1,910 N·m comes out if the 2 in 2π is forgotten. 100 N·m is only 50,000 ÷ 500, without 2π and 60.
+> **Short way:** T = 9,550 × kW ÷ rpm = 9,550 × 50 ÷ 500 = 955 N·m.
 = near(60 * 50000 / (2 * pi * 500), 955)
 
 Q. A solid shaft of 50 mm diameter carries 1,227 N·m. What is the largest shear stress?
@@ -87,7 +132,12 @@ Q. A solid shaft of 50 mm diameter carries 1,227 N·m. What is the largest shear
 - 100 MPa
 - 25 MPa
 - 200 MPa
-> 16 × 1,227,000 ÷ (π × 125,000) = 50 N/mm².
+> **Given:** d = 50 mm, T = 1,227 N·m = 1,227,000 N·mm.
+> **Formula:** $\tau = \frac{16 T}{\pi d^3}$
+> **Step 1:** 16 × 1,227,000 = 19,632,000 N·mm.
+> **Step 2:** d³ = 50³ = 125,000 mm³, and π × 125,000 = 392,699 mm³.
+> **Step 3:** 19,632,000 ÷ 392,699 = **50 MPa** (N/mm²), at the surface of the shaft.
+> **Typical mistakes:** 100 MPa comes out with the number 32, which belongs to bending. The torque must be changed from N·m to N·mm by the factor 1,000 before it is used with mm.
 = near(16 * 1227000 / (pi * 125000), 50)
 
 Q. A hollow shaft has the inner diameter equal to half of the outer one. Its torsional strength, compared with a solid shaft of the same outer diameter, is
@@ -95,7 +145,12 @@ Q. A hollow shaft has the inner diameter equal to half of the outer one. Its tor
 - 1/2
 - 3/4
 - 7/8
-> 1 − (½)⁴ = 15/16. It has only 3/4 of the weight.
+> **Given:** inner diameter = ½ × outer diameter D, same outer diameter as the solid shaft.
+> **Rule:** the strength is J ÷ R. R is the same for both, so the strengths compare like the values of J: $\frac{D^4 - d^4}{D^4} = 1 - \left(\frac{d}{D}\right)^4$.
+> **Calculation:** 1 − (½)⁴ = 1 − 1/16 = **15/16**, about 94%.
+> **Weight:** 1 − (½)² = 3/4. So 25% of the weight is saved, but only about 6% of the strength is lost.
+> **Typical mistakes:** 3/4 is the ratio of the weights, 7/8 uses the third power.
+> **Remember:** the core of a shaft carries very little.
 = near(1 - .5 ** 4, 15 / 16)
 
 Q. A hollow and a solid shaft have the same weight, length and material. Which one can carry the larger torque?
@@ -103,42 +158,67 @@ Q. A hollow and a solid shaft have the same weight, length and material. Which o
 - The solid shaft
 - Both the same
 - The one that turns faster
-> Its material is farther from the axis, where the stress is high. The material near the axis is used badly.
+> **Why:** the shear stress grows with the distance from the axis. In a solid shaft the inner material has a small stress and a small lever arm, so it carries little torque.
+> **Hollow shaft:** with the same weight it has the same area, but the material lies farther outside. Its J and its modulus J ÷ R are larger.
+> **How much:** with an inner diameter of half the outer diameter, the hollow shaft carries about 1.44 times the torque of the solid shaft of the same weight.
+> **Others:** the speed changes the power, not the strength.
+> **Remember:** the question must be read well. With the same weight the hollow shaft is stronger. With the same outer diameter the solid shaft is a little stronger.
 
 Q. Two shafts are joined in series (end to end). In both of them the same is
 * the torque
 - the angle of twist
 - the shear stress
 - the stiffness
-> The total angle is the sum of the two angles.
+> **Series:** the shafts are joined end to end. What goes into the first shaft must go through the second one too, so both carry the same torque T.
+> **Angles:** each shaft twists by its own $\frac{T L}{G J}$. The total angle is the sum: $\theta = \theta_1 + \theta_2$.
+> **Stress:** $\tau = \frac{16 T}{\pi d^3}$ is different if the diameters are different. The thinner shaft has the larger stress.
+> **Compare:** springs in series have the same force, and electrical resistances in series have the same current.
+> **Remember:** series: same torque, add the angles. Parallel: same angle, add the torques.
 
 Q. Two shafts are joined in parallel (one inside the other). Which quantity is the same?
 * The angle of twist
 - The torque
 - The largest shear stress
 - The polar moment
-> The total torque is the sum of the two torques.
+> **Parallel:** one shaft lies inside the other, for example a steel core in a bronze sleeve, and both are joined firmly at the ends. They must turn together, so the angle of twist is the same.
+> **Torques:** the total torque is the sum $T = T_1 + T_2$.
+> **How it is shared:** with the same length $\frac{T_1}{T_2} = \frac{G_1 J_1}{G_2 J_2}$, so the stiffer shaft takes the larger part.
+> **Others:** the largest shear stress is $\frac{G \theta R}{L}$ and depends on G and on the radius, so it is different in the two shafts.
+> **Remember:** parallel: same angle, add the torques. Series: same torque, add the angles.
 
 Q. A shaft turns twice as fast and gives the same power. Its torque becomes
 * half
 - twice
 - four times
 - the same
-> So fast shafts can be thinner.
+> **Rule:** $P = \frac{2 \pi N T}{60}$, so $T = \frac{60 P}{2 \pi N}$. With the same power, the torque is proportional to $\frac{1}{N}$.
+> **Result:** twice the speed gives half the torque.
+> **Example:** 50 kW at 500 rpm need 955 N·m, at 1,000 rpm only 477 N·m.
+> **Use:** a fast shaft can be thinner, because its diameter depends on the torque. In a gearbox that lowers the speed, the slow output shaft is therefore thicker than the input shaft.
+> **Others:** twice the torque at twice the speed would mean four times the power.
 
 Q. Which assumption is made in the theory of torsion?
 * Plane round sections stay plane and round
 - The shaft has a square section
 - The stress is the same at all points
 - The shaft is loaded beyond its elastic limit
-> A radius also stays straight. That is why the shear strain grows with the distance from the axis.
+> **Main assumption:** a plane round section stays plane and round after twisting, and a radius stays straight. The sections only turn against each other.
+> **What follows:** the shear strain grows in a straight line from the axis to the surface. With Hooke's law the shear stress does the same.
+> **Other assumptions:** the material is the same everywhere and in all directions, the stress stays below the elastic limit, and the torque is the same along the shaft.
+> **Why the others are wrong:** square sections warp and do not stay plane, so the simple formula does not hold for them. The stress is not uniform, it is zero at the axis. Beyond the elastic limit the stress is no longer proportional to the strain.
 
 Q. A solid shaft is 2 m long and carries 1 kN·m. GJ = 50 kN·m². What is the angle of twist?
 * 0.04 rad
 - 0.02 rad
 - 0.1 rad
 - 0.4 rad
-> TL ÷ GJ = 1 × 2 ÷ 50 = 0.04 rad, which is about 2.3°.
+> **Given:** L = 2 m, T = 1 kN·m, GJ = 50 kN·m².
+> **Formula:** $\theta = \frac{T L}{G J}$
+> **Step 1:** T × L = 1 × 2 = 2 kN·m².
+> **Step 2:** 2 ÷ 50 = **0.04 rad**.
+> **In degrees:** 0.04 × 180 ÷ π = 2.3°.
+> **Typical mistake:** 0.02 rad is 1 ÷ 50, the twist per metre. It must still be multiplied by the length of 2 m.
+> **Remember:** the torsion formula always gives the angle in radian. The units kN and m fit together here, so nothing needs to be changed.
 = near(2 / 50, .04)
 
 Q. The shear stress in a thin-walled closed tube in torsion is ($A_m$ = area inside the middle line, t = thickness)
@@ -146,35 +226,55 @@ Q. The shear stress in a thin-walled closed tube in torsion is ($A_m$ = area ins
 - $\frac{T}{A_m t}$
 - $\frac{2T}{A_m t}$
 - $\frac{T t}{2 A_m}$
-> This is Bredt's formula. The product of stress and thickness (shear flow) is constant.
+> **Shear flow:** in a thin closed tube the product q = τ × t is the same all around the wall. So the stress is the largest where the wall is the thinnest.
+> **Torque:** the shear flow along the whole middle line gives the torque $T = 2 A_m q = 2 A_m \tau t$.
+> **Result:** $\tau = \frac{T}{2 A_m t}$. This is Bredt's formula.
+> **Check with a round tube:** mean radius r gives $A_m = \pi r^2$, so $\tau = \frac{T}{2 \pi r^2 t}$. This is the same as force T/r on the wall area 2πrt.
+> **Remember:** $A_m$ is the whole area inside the middle line, not the area of the metal. Any closed shape is allowed, not only the circle.
 
 Q. In a rectangular bar in torsion, the shear stress is zero
 * at the corners
 - in the middle of the long sides
 - in the middle of the short sides
 - nowhere
-> It is the largest in the middle of the long sides. These points are the nearest to the axis.
+> **Why zero at the corners:** at a corner two free surfaces meet. No shear stress acts on a free surface, so the matching shear stress in the section must also be zero in both directions.
+> **Where it is the largest:** in the middle of the long sides. These points of the edge are the nearest to the axis, which is the opposite of what the formula for round shafts would say.
+> **Reason:** the section does not stay plane, it warps. So $\tau = \frac{T r}{J}$ does not hold for a rectangle.
+> **In the middle of the short sides:** the shear stress is smaller than on the long sides, but not zero.
+> **Remember:** for a square, the largest stress is in the middle of all four sides.
 
 Q. A shaft is keyed to a wheel. Compared with a shaft without keyway, its strength is
 * smaller
 - larger
 - the same
 - twice as large
-> Material is missing, and there is a stress concentration at the corners of the slot.
+> **First reason:** the keyway takes material away from the surface, where the shear stress is the largest and the material is the most useful.
+> **Second reason:** the sharp corners of the slot cause a stress concentration. Under changing loads a fatigue crack begins there.
+> **In design:** the usual rule (ASME code) lowers the allowable shear stress by 25% if the shaft has a keyway.
+> **Help:** rounded corners at the bottom of the slot, a slightly thicker shaft at the hub, or splines.
+> **Others:** the key joins the wheel to the shaft, but it does not make the shaft itself stronger.
 
 Q. The stiffness of a spring is
 * load per unit deflection
 - deflection per unit load
 - load × deflection
 - energy per unit length
-> Its unit is N/mm.
+> **Definition:** stiffness $k = \frac{W}{\delta}$, the load that is needed for a unit deflection. The unit is N/mm or N/m.
+> **Example:** a spring with 20 N/mm needs 20 N for each millimetre. 100 N press it together by 5 mm.
+> **Others:** deflection per unit load is the opposite, the flexibility. Load × deflection has the unit of energy; half of it is the energy stored in the spring.
+> **Remember:** a hard spring has a large k, a soft spring a small k. In the diagram of load against deflection, k is the slope of the straight line.
 
 Q. A spring is compressed by 20 mm under 400 N. What is its stiffness?
 * 20 N/mm
 - 8,000 N/mm
 - 0.05 N/mm
 - 200 N/mm
-> 400 ÷ 20 = 20 N/mm.
+> **Given:** load W = 400 N, deflection δ = 20 mm.
+> **Formula:** $k = \frac{W}{\delta}$
+> **Calculation:** 400 ÷ 20 = **20 N/mm**.
+> **Check:** 20 N for each millimetre, times 20 mm, gives the 400 N again.
+> **Typical mistakes:** 8,000 is 400 × 20, which is a product of load and deflection and no stiffness. 0.05 is 20 ÷ 400, the deflection in mm for one newton.
+> **Remember:** the same value in N/m is 20,000, because one metre has 1,000 mm.
 = 400 / 20 == 20
 
 Q. The wire of a close-coiled helical spring under an axial load is mainly in
@@ -182,49 +282,81 @@ Q. The wire of a close-coiled helical spring under an axial load is mainly in
 - bending
 - tension
 - compression
-> The load acts at the mean radius R and twists the wire with T = W R.
+> **Why torsion:** the axial load W acts along the axis of the coil, and the wire lies at the mean radius R = D/2. So W twists the wire at every section with the torque T = W × R.
+> **Close-coiled:** the coils are nearly at a right angle to the axis of the spring. So the bending of the wire is so small that it is left out.
+> **Small extra:** the load also gives a direct shear stress, but it is much smaller than the stress from torsion.
+> **Others:** the spring as a whole is pressed or pulled, but the wire itself is not in tension or compression. Bending is the main effect if an axial couple acts on the spring.
+> **Remember:** axial load: torsion. Axial couple: bending.
 
 Q. The wire of a close-coiled helical spring that is loaded by an axial couple is mainly in
 * bending
 - torsion
 - tension
 - direct shear
-> The springs of clothes pegs and mouse traps work this way.
+> **What an axial couple is:** a turning moment M about the axis of the coil. It winds the spring up or opens it.
+> **Why bending:** the couple acts in the plane of the coils. At every section it tries to change the curvature of the wire, and a change of curvature is bending. The bending moment is the same along the whole wire.
+> **Stress:** for a round wire about $\sigma = \frac{32 M}{\pi d^3}$.
+> **Examples:** clothes pegs, mouse traps, door hinges with a spring.
+> **Typical mistake:** such a spring is called a "torsion spring" because it is turned, but its wire is in bending. Under an axial load the wire is in torsion.
 
 Q. The deflection of a close-coiled helical spring is (D = coil diameter, d = wire diameter, n = number of coils)
 * $\frac{8 W D^3 n}{G d^4}$
 - $\frac{8 W D^2 n}{G d^3}$
 - $\frac{16 W D^3 n}{G d^4}$
 - $\frac{8 W D^4 n}{G d^3}$
-> So the stiffness is $\frac{G d^4}{8 D^3 n}$.
+> **Given by the spring:** torque in the wire T = W × D/2, length of the wire L = πDn, $J = \frac{\pi d^4}{32}$.
+> **Step 1:** twist of the wire $\theta = \frac{T L}{G J} = \frac{(WD/2)(\pi D n) \times 32}{G \pi d^4} = \frac{16 W D^2 n}{G d^4}$.
+> **Step 2:** deflection = θ × D/2 = $\frac{8 W D^3 n}{G d^4}$.
+> **Stiffness:** $k = \frac{W}{\delta} = \frac{G d^4}{8 D^3 n}$.
+> **Check with units:** N × mm³ ÷ (N/mm² × mm⁴) = mm. The form with D⁴ and d³ gives mm² and cannot be right.
+> **Remember:** D³ above, d⁴ below, and the number 8.
 
 Q. The wire diameter of a helical spring is doubled and all else stays the same. Its stiffness becomes
 * 16 times
 - 8 times
 - 4 times
 - 2 times
-> It is proportional to d⁴.
+> **Formula:** $k = \frac{G d^4}{8 D^3 n}$, where d is the wire diameter.
+> **Rule:** G, D and n stay the same, so k is proportional to d⁴.
+> **Calculation:** 2⁴ = 16, so the spring becomes **16 times** as stiff. Under the same load it moves only 1/16 as much.
+> **Why so much:** the wire works like a shaft in torsion, and its polar moment $J = \frac{\pi d^4}{32}$ grows with the fourth power.
+> **Others:** 8 times is the change of the strength: $\tau = \frac{8 W D}{\pi d^3}$ goes with d³.
 
 Q. The mean coil diameter of a helical spring is doubled. Its stiffness becomes
 * one-eighth
 - one-fourth
 - one-half
 - one-sixteenth
-> It is proportional to $\frac{1}{D^3}$.
+> **Formula:** $k = \frac{G d^4}{8 D^3 n}$, where D is the mean coil diameter.
+> **Rule:** G, d and n stay the same, so k is proportional to $\frac{1}{D^3}$.
+> **Calculation:** 2³ = 8, so the stiffness becomes one-eighth. Under the same load the spring moves 8 times as much.
+> **Why the third power:** with 2D the torque in the wire is doubled, the wire is twice as long, and the lever arm that turns the twist into deflection is doubled: 2 × 2 × 2 = 8.
+> **Others:** one-sixteenth would be the result if the wire diameter were halved.
 
 Q. A helical spring is cut into two equal halves. The stiffness of each half is
 * twice that of the whole spring
 - half of that of the whole spring
 - the same as that of the whole spring
 - four times that of the whole spring
-> Half as many coils give half the deflection under the same load.
+> **Formula:** $k = \frac{G d^4}{8 D^3 n}$, so the stiffness is proportional to $\frac{1}{n}$.
+> **Result:** each half has n/2 coils, so its stiffness is 2k, twice that of the whole spring.
+> **Why:** the same load twists the wire by the same amount in every coil. Half as many coils give half the deflection, and load ÷ half the deflection is twice the stiffness.
+> **Check:** both halves in series must give the whole spring again: $\frac{1}{2k} + \frac{1}{2k} = \frac{1}{k}$.
+> **Typical mistake:** many think that a shorter spring is softer. It is harder.
+> **Remember:** a spring cut into n equal parts gives parts of stiffness n × k.
 
 Q. Two springs of stiffness 40 N/mm and 60 N/mm are joined in series. What is the stiffness of both together?
 * 24 N/mm
 - 100 N/mm
 - 50 N/mm
 - 20 N/mm
-> 40 × 60 ÷ (40 + 60) = 24.
+> **Given:** k₁ = 40 N/mm, k₂ = 60 N/mm, in series (one behind the other).
+> **Rule:** both springs carry the same load, and the deflections are added. So $\frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2}$, or $k = \frac{k_1 k_2}{k_1 + k_2}$.
+> **Step 1:** 40 × 60 = 2,400.
+> **Step 2:** 40 + 60 = 100.
+> **Step 3:** 2,400 ÷ 100 = **24 N/mm**.
+> **Check:** the result must be smaller than the softer spring, and 24 is less than 40.
+> **Typical mistake:** 100 N/mm is the sum, which is right for springs in parallel. 50 N/mm is the mean.
 = near(40 * 60 / 100, 24)
 
 Q. Two springs of stiffness 40 N/mm and 60 N/mm stand side by side under one plate. What is the stiffness of both together?
@@ -232,7 +364,12 @@ Q. Two springs of stiffness 40 N/mm and 60 N/mm stand side by side under one pla
 - 24 N/mm
 - 50 N/mm
 - 2,400 N/mm
-> In parallel the stiffness values are added.
+> **Given:** k₁ = 40 N/mm, k₂ = 60 N/mm, side by side under one plate (parallel).
+> **Rule:** the plate presses both springs by the same amount, and the loads are added. So $k = k_1 + k_2$.
+> **Calculation:** 40 + 60 = **100 N/mm**.
+> **Check:** for 1 mm the first spring needs 40 N and the second 60 N, together 100 N.
+> **Typical mistake:** 24 N/mm is the value for springs in series, $\frac{k_1 k_2}{k_1 + k_2}$. 2,400 is only the product.
+> **Remember:** parallel makes the system harder than the harder spring, series makes it softer than the softer one.
 = 40 + 60 == 100
 
 Q. A spring of stiffness k is cut into two equal parts, and both parts are put in parallel. The new stiffness is
@@ -240,7 +377,11 @@ Q. A spring of stiffness k is cut into two equal parts, and both parts are put i
 - 2k
 - k
 - k/4
-> Each half has 2k, and side by side they give 4k.
+> **Step 1, cutting:** the stiffness is proportional to $\frac{1}{n}$ (n = number of coils). Each half has half of the coils, so each half has the stiffness 2k.
+> **Step 2, parallel:** side by side the stiffness values are added: 2k + 2k = **4k**.
+> **Check with a load:** each half carries W/2 and has half of the coils, so it moves ½ × ½ = ¼ of the old deflection. A quarter of the deflection means 4 times the stiffness.
+> **Typical mistakes:** 2k is the stiffness of one half alone. k comes out if both halves are put in series again.
+> **Remember:** n equal parts in parallel give n² × k.
 = 2 + 2 == 4
 
 Q. The spring index is
@@ -248,21 +389,35 @@ Q. The spring index is
 - wire diameter ÷ mean coil diameter
 - free length ÷ coil diameter
 - number of coils ÷ length
-> It is usually 5 to 10. A small index means a strongly curved wire, which is hard to coil and has a high stress inside.
+> **Definition:** spring index $C = \frac{D}{d}$, mean coil diameter ÷ wire diameter. It has no unit.
+> **Usual values:** about 5 to 10.
+> **Small index:** the wire is strongly curved. It is hard to coil, and the stress on the inner side of the coil is high (Wahl's factor is large).
+> **Large index:** the spring is soft and wobbly and gets tangled easily.
+> **Example:** D = 40 mm and d = 5 mm give C = 8.
+> **Others:** wire diameter ÷ coil diameter is the same ratio upside down. It would always be smaller than 1. The free length has to do with buckling of the spring, not with the index.
 
 Q. Wahl's factor takes into account
 * the curvature of the wire and the direct shear
 - the weight of the spring
 - the friction between the coils
 - the temperature
-> The stress is the largest on the inner side of the coil.
+> **Simple formula:** $\tau = \frac{8 W D}{\pi d^3}$ looks only at the torsion of a straight wire.
+> **What it leaves out:** the load W also gives a direct shear stress in the wire. And the wire is curved, so the fibres on the inner side are shorter and have a higher stress.
+> **Wahl's factor:** $K = \frac{4C - 1}{4C - 4} + \frac{0.615}{C}$, where C is the spring index. The real largest stress is $K \times \frac{8 W D}{\pi d^3}$, on the inner side of the coil.
+> **Example:** C = 8 gives K = 31/28 + 0.615/8 = 1.18, so the stress is 18% higher.
+> **Others:** weight, friction between the coils and temperature do not appear in it. A small index gives a large factor.
 
 Q. What energy is stored in a spring of 10 N/mm that is compressed by 40 mm?
 * 8 J
 - 16 J
 - 400 J
 - 0.4 J
-> ½ × 10 × 40² = 8,000 N·mm = 8 J.
+> **Given:** k = 10 N/mm, x = 40 mm.
+> **Formula:** $U = \frac{1}{2} k x^2$
+> **Step 1:** x² = 40² = 1,600 mm².
+> **Step 2:** ½ × 10 × 1,600 = 8,000 N·mm.
+> **Step 3:** 1 J = 1 N·m = 1,000 N·mm, so 8,000 ÷ 1,000 = **8 J**.
+> **Typical mistakes:** 16 J forgets the ½. The load grows from zero to 400 N, so only its mean value of 200 N counts: 200 N × 0.04 m = 8 J. The number 400 is the end force in newton, not the energy.
 = near(.5 * 10 * 1600 / 1000, 8)
 
 Q. The leaves of a laminated spring are mainly stressed in
@@ -270,42 +425,65 @@ Q. The leaves of a laminated spring are mainly stressed in
 - torsion
 - tension
 - compression
-> Lorries and railway wagons use them. The friction between the leaves also damps the movement.
+> **How it works:** a laminated (leaf) spring is a beam on two supports, or for each half a cantilever, made of several flat plates. The load in the middle bends all plates.
+> **Why many thin leaves:** thin plates can bend far without too much stress, and the plates of different length give nearly the same bending stress along the spring. So the material is used well.
+> **Extra effect:** the leaves rub on each other, and this friction damps the movement.
+> **Use:** lorries, railway wagons, carts.
+> **Others:** torsion is the main stress in the wire of a helical spring under an axial load, and in a torsion bar.
 
 Q. Which spring gives a known force in a spring balance?
 * A helical tension spring
 - A leaf spring
 - A disc spring
 - A rubber ring
-> The elongation is proportional to the load, so the scale has equal steps.
+> **Why:** a close-coiled helical spring follows Hooke's law very well. Its elongation is proportional to the load, so the scale has equal steps, and it returns to zero.
+> **Large movement:** many coils give a large elongation for a small load. So the scale is easy to read.
+> **Others:** a leaf spring has friction between its leaves, so it shows different values when loading and unloading. A disc spring is very stiff and moves only a little. Rubber does not follow a straight line and slowly stretches further under a constant load.
+> **Remember:** a spring balance measures a force (weight), a beam balance compares masses.
 
 Q. The spring of a mechanical watch is
 * a flat spiral spring
 - a leaf spring
 - a helical compression spring
 - a disc spring
-> It is wound up by turning, and gives its energy back slowly.
+> **Flat spiral spring:** a long thin steel strip that is wound in one plane. Turning the crown winds it up, and it slowly gives the stored energy back to the wheels.
+> **Stress:** the strip is mainly in bending, because winding changes its curvature.
+> **Why this form:** it stores much energy in a flat space and gives a turning moment, which the wheels of the watch need.
+> **Others:** leaf springs carry vehicles. Helical compression springs take axial loads, as in valves. Disc springs carry large loads with a small movement, as under bolts.
+> **Also used in:** wind-up toys, clocks and steel tape measures.
 
 Q. The largest shear stress in a close-coiled helical spring, without the curvature effect, is
 * $\frac{8 W D}{\pi d^3}$
 - $\frac{16 W D}{\pi d^3}$
 - $\frac{4 W D}{\pi d^3}$
 - $\frac{8 W D}{\pi d^2}$
-> Put T = WD/2 into $\frac{16T}{\pi d^3}$.
+> **Torque in the wire:** the load W acts at the mean radius D/2, so $T = \frac{W D}{2}$.
+> **Shear stress of a round wire:** $\tau = \frac{16 T}{\pi d^3}$.
+> **Put in:** $\tau = \frac{16}{\pi d^3} \times \frac{W D}{2} = \frac{8 W D}{\pi d^3}$.
+> **Typical mistake:** $\frac{16 W D}{\pi d^3}$ takes the coil diameter as the lever arm in place of the radius. With d² below, the unit would be N/mm and not N/mm².
+> **Remember:** for the real stress on the inner side of the coil multiply by Wahl's factor. The number 8 also stands in the deflection $\frac{8 W D^3 n}{G d^4}$.
 
 Q. A shaft and a hub are joined, and the shaft carries the torque through a flange coupling with 4 bolts. The bolts are mainly in
 * shear
 - tension
 - bending
 - torsion
-> Each bolt carries the force T ÷ (4 × radius of the bolt circle).
+> **How the torque passes:** one flange turns and pushes the other one through the bolts. At the contact face of the two flanges each bolt is cut across its section, so it is in (single) shear.
+> **Force on one bolt:** $F = \frac{T}{n \times R}$ with n = number of bolts and R = radius of the bolt circle. Here n = 4.
+> **Shear stress:** $\tau = \frac{F}{\pi d^2 / 4}$ with the bolt diameter d. The bolts are also checked for crushing in their holes.
+> **Others:** tightening the nuts gives tension, but the torque is not carried by this tension when the bolts are fitted exactly. Torsion is the load of the shaft, not of the bolts.
 
 Q. A torque of 800 N·m goes through 4 bolts on a circle of 200 mm diameter. What is the shear force on each bolt?
 * 2 kN
 - 4 kN
 - 1 kN
 - 8 kN
-> 800 ÷ (4 × 0.1) = 2,000 N.
+> **Given:** T = 800 N·m, 4 bolts, diameter of the bolt circle 200 mm, so the radius is R = 100 mm = 0.1 m.
+> **Formula:** T = number of bolts × F × R, so $F = \frac{T}{n R}$
+> **Step 1:** total force at the bolt circle = 800 ÷ 0.1 = 8,000 N.
+> **Step 2:** for one bolt 8,000 ÷ 4 = 2,000 N = **2 kN**.
+> **Typical mistakes:** 1 kN comes out if the diameter of 0.2 m is used as the lever arm. 8 kN is the force of all 4 bolts together.
+> **Remember:** the lever arm is the radius of the bolt circle, not its diameter.
 = near(800 / (4 * .1), 2000)
 
 ## Columns and struts
@@ -315,42 +493,64 @@ Q. A long thin bar under compression fails by
 - crushing
 - shear
 - tension
-> It bends suddenly to the side, often at a stress far below the yield stress.
+> **What happens:** up to a certain load the long bar stays straight. At the critical load it suddenly bends to the side, and then the load has a lever arm and bends it still more. This is buckling.
+> **Stress:** it often happens at a stress far below the yield stress. So the strength of the material is never fully used.
+> **What decides:** E, the smallest I of the section, the length and the way the ends are held.
+> **Others:** crushing is the failure of short thick columns. Shear and tension are not the cause, as the load is a pressure along the axis.
+> **Example:** press a thin plastic ruler at its two ends. It bends out at once.
 
 Q. A short thick column fails mainly by
 * crushing
 - buckling
 - torsion
 - fatigue
-> Its load is stress × area. Columns of middle length fail by both effects together.
+> **Why:** a short thick column is too stiff to bend to the side. The load can grow until the stress reaches the crushing (or yield) stress of the material.
+> **Formula:** crushing load $P_c = \sigma_c \times A$. Only the area and the strength count, the length does not appear.
+> **Others:** buckling is the failure of long thin columns. Torsion would need a twisting moment, and fatigue a load that changes many thousand times.
+> **Remember:** short: crushing, $\sigma_c A$. Long: buckling, Euler. Columns of middle length fail by both together, and for them Rankine's formula is used.
 
 Q. Euler's critical load of a column with both ends hinged is
 * $\frac{\pi^2 E I}{L^2}$
 - $\frac{\pi^2 E I}{4L^2}$
 - $\frac{4\pi^2 E I}{L^2}$
 - $\frac{\pi E I}{L^2}$
-> In general it is $\frac{\pi^2 E I}{L_e^2}$ with the effective length $L_e$.
+> **Start:** if the column bends to the side by y, the load P gives the bending moment P × y. So $EI \frac{d^2y}{dx^2} = -P y$.
+> **Solution:** the bent shape is a sine curve. With y = 0 at both hinged ends, the smallest possible load is $P_E = \frac{\pi^2 E I}{L^2}$.
+> **General form:** $P_E = \frac{\pi^2 E I}{L_e^2}$ with the effective length $L_e$. With hinged ends $L_e$ = L.
+> **Others:** the 4 below belongs to one end fixed and the other free ($L_e$ = 2L). The 4 above belongs to both ends fixed ($L_e$ = L/2).
+> **Remember:** π appears with the square. I is the smallest second moment of area of the section.
 
 Q. What is the effective length of a column with both ends fixed?
 * 0.5 L
 - L
 - 2 L
 - 0.7 L
-> It is the distance between the two points of contraflexure.
+> **Effective length:** the length of a hinged column that buckles at the same load. It is the distance between two points of contraflexure, where the bending moment is zero.
+> **Both ends fixed:** the ends cannot turn. The points of contraflexure lie L/4 from each end, so the part between them is L/2 = 0.5 L.
+> **Load:** $\frac{\pi^2 E I}{(L/2)^2} = \frac{4 \pi^2 E I}{L^2}$, 4 times that of hinged ends. It is the strongest case.
+> **Others:** L: both ends hinged. 2L: one fixed, the other free. 0.7L: one fixed, the other hinged.
 
 Q. What is the effective length of a column with one end fixed and the other free?
 * 2 L
 - L
 - 0.5 L
 - 0.7 L
-> A flag pole is an example. It is the weakest case.
+> **Shape:** the free end moves to the side, the fixed end stays upright. The bent column is only half of the half wave of a hinged column. Its mirror image below the fixed end completes it, so $L_e$ = 2L.
+> **Load:** $\frac{\pi^2 E I}{(2L)^2} = \frac{\pi^2 E I}{4L^2}$, one-fourth of the load with hinged ends. It is the weakest case.
+> **Examples:** a flag pole, a lamp post, a post that stands in the ground and carries a load at its top.
+> **Others:** L: both ends hinged. 0.5L: both ends fixed. 0.7L: one fixed, the other hinged.
+> **Remember:** the more freely the ends can move, the longer the effective length.
 
 Q. What is the effective length of a column with one end fixed and the other hinged?
 * 0.7 L
 - 0.5 L
 - L
 - 2 L
-> Exactly it is $\frac{L}{\sqrt{2}}$ in the usual approximation.
+> **Value:** $L_e = \frac{L}{\sqrt{2}} = 0.707 L$, in short 0.7 L.
+> **Why between:** one fixed end makes the column stiffer than two hinges (L), but not as stiff as two fixed ends (0.5 L). So the value must lie between 0.5 L and L.
+> **Load:** $\frac{\pi^2 E I}{(L/\sqrt{2})^2} = \frac{2 \pi^2 E I}{L^2}$, twice that of hinged ends.
+> **Others:** 2L belongs to one end fixed and the other free. There the free end can move to the side, here the hinge holds it in place.
+> **Remember:** loads compared with hinged ends: fixed and free ¼, hinged 1, fixed and hinged 2, both fixed 4.
 = near(1 / sqrt(2), .707)
 
 Q. What is the effective length of a column with both ends hinged?
@@ -358,14 +558,21 @@ Q. What is the effective length of a column with both ends hinged?
 - 0.5 L
 - 2 L
 - 0.7 L
-> This is the basic case to which the others are compared.
+> **Basic case:** both ends can turn but cannot move to the side. The column buckles in one half wave of a sine curve over its whole length, so $L_e$ = L.
+> **Why:** the bending moment is zero at both hinges. These are the two points between which the effective length is measured.
+> **Load:** $P_E = \frac{\pi^2 E I}{L^2}$. All other cases are compared with this one by putting $L_e$ in place of L.
+> **Others:** both ends fixed 0.5 L, one fixed and the other hinged 0.7 L, one fixed and the other free 2 L.
 
 Q. Compared with a column with hinged ends, the Euler load of the same column with both ends fixed is
 * 4 times
 - 2 times
 - 8 times
 - 16 times
-> The effective length is halved, and the load goes with $\frac{1}{L_e^2}$.
+> **Rule:** $P_E = \frac{\pi^2 E I}{L_e^2}$, so the load is proportional to $\frac{1}{L_e^2}$.
+> **Effective lengths:** hinged ends L, both ends fixed 0.5 L.
+> **Calculation:** ratio = (L ÷ 0.5 L)² = 2² = **4 times**.
+> **Typical mistake:** 2 times comes out if the square is forgotten. 2 times is also the value for one end fixed and the other hinged. 16 is the ratio of both ends fixed to one end fixed and the other free.
+> **Remember:** in practice no end is perfectly fixed, so designers take an effective length a little larger than 0.5 L.
 = 1 / .5 ** 2 == 4
 
 Q. Compared with a column with hinged ends, the Euler load of the same column with one end fixed and the other free is
@@ -373,7 +580,11 @@ Q. Compared with a column with hinged ends, the Euler load of the same column wi
 - one-half
 - 4 times
 - one-eighth
-> The effective length is 2L.
+> **Rule:** $P_E = \frac{\pi^2 E I}{L_e^2}$, so the load is proportional to $\frac{1}{L_e^2}$.
+> **Effective lengths:** hinged ends L, one end fixed and the other free 2L.
+> **Calculation:** ratio = (L ÷ 2L)² = (½)² = **one-fourth**.
+> **Typical mistakes:** one-half forgets the square. 4 times is the value for both ends fixed.
+> **Remember:** a post with a free top is the weakest case. A simple bracing that holds its top makes it much stronger, because then the top cannot move to the side.
 = 1 / 2 ** 2 == .25
 
 Q. The ratio of the Euler load with both ends fixed to that with one end fixed and the other free is
@@ -381,7 +592,11 @@ Q. The ratio of the Euler load with both ends fixed to that with one end fixed a
 - 4
 - 8
 - 2
-> (2L ÷ 0.5L)² = 16.
+> **Rule:** the Euler load is proportional to $\frac{1}{L_e^2}$.
+> **Effective lengths:** both ends fixed 0.5 L, one end fixed and the other free 2 L.
+> **Calculation:** ratio = (2 L ÷ 0.5 L)² = 4² = **16**.
+> **Check with the hinged column:** both ends fixed gives 4 times, fixed and free gives ¼. So 4 ÷ ¼ = 16.
+> **Typical mistake:** 4 is the ratio of the effective lengths. It must still be squared. 4 is also the ratio of fixed ends to hinged ends.
 = (2 / .5) ** 2 == 16
 
 Q. The slenderness ratio of a column is
@@ -389,21 +604,34 @@ Q. The slenderness ratio of a column is
 - length ÷ largest radius of gyration
 - area ÷ length
 - length ÷ width
-> A large ratio means that the column buckles easily.
+> **Definition:** $\lambda = \frac{L_e}{k}$ with the least radius of gyration $k = \sqrt{\frac{I_{min}}{A}}$. It is a pure number without a unit.
+> **Why the least k:** the column bends to its weakest side, where I and k are the smallest. The largest k would give a value that is too safe.
+> **Why the effective length:** the ends count as much as the length itself. The same bar with fixed ends is only half as slender as with hinged ends.
+> **Meaning:** small λ: short column, crushing. Large λ: long column, buckling.
+> **Example:** $L_e$ = 2.5 m and k = 25 mm give λ = 100.
 
 Q. The radius of gyration of a section is
 * $\sqrt{\frac{I}{A}}$
 - $\frac{I}{A}$
 - $\sqrt{I A}$
 - $\frac{I}{y}$
-> The smallest I of the section is used, as the column bends to its weakest side.
+> **Definition:** $I = A k^2$, so $k = \sqrt{\frac{I}{A}}$. k is the distance from the axis at which the whole area could be put to give the same I.
+> **Check with units:** mm⁴ ÷ mm² = mm², and the root gives mm. I ÷ A without the root would give mm², so it is not a length.
+> **For columns:** the smallest I of the section is used, because the column bends about its weakest axis.
+> **Others:** $\frac{I}{y}$ is the section modulus Z, used for bending stress.
+> **Examples:** solid round bar: k = d/4. Rectangle: k = b/√12 with the thinner side b.
 
 Q. What is the radius of gyration of a solid round section of diameter d?
 * $\frac{d}{4}$
 - $\frac{d}{2}$
 - $\frac{d}{8}$
 - $\frac{d}{\sqrt{12}}$
-> $\sqrt{\frac{\pi d^4 / 64}{\pi d^2 / 4}} = \frac{d}{4}$. For a rectangle it is $\frac{b}{\sqrt{12}}$.
+> **Formula:** $k = \sqrt{\frac{I}{A}}$
+> **Step 1:** $I = \frac{\pi d^4}{64}$ and $A = \frac{\pi d^2}{4}$.
+> **Step 2:** $\frac{I}{A} = \frac{4 d^4}{64 d^2} = \frac{d^2}{16}$.
+> **Step 3:** $k = \sqrt{\frac{d^2}{16}} = \frac{d}{4}$.
+> **Others:** $\frac{d}{\sqrt{12}}$ is the value for a square or for the thin side of a rectangle. $\frac{d}{2}$ is the radius of the circle itself. $\frac{d}{8}$ is the limit of the eccentricity for no tension.
+> **Example:** a round column of 100 mm has k = 25 mm.
 = near(sqrt((pi / 64) / (pi / 4)), .25)
 
 Q. A round column of 100 mm diameter has an effective length of 2.5 m. What is its slenderness ratio?
@@ -411,7 +639,12 @@ Q. A round column of 100 mm diameter has an effective length of 2.5 m. What is i
 - 25
 - 50
 - 250
-> k = 25 mm, and 2,500 ÷ 25 = 100.
+> **Given:** d = 100 mm, $L_e$ = 2.5 m = 2,500 mm.
+> **Formula:** $\lambda = \frac{L_e}{k}$ with $k = \frac{d}{4}$ for a solid round section.
+> **Step 1:** k = 100 ÷ 4 = 25 mm.
+> **Step 2:** λ = 2,500 ÷ 25 = **100**.
+> **Typical mistakes:** 25 is 2,500 ÷ 100, length ÷ diameter. 50 is 2,500 ÷ 50, length ÷ radius. The radius of gyration is neither the diameter nor the radius.
+> **Meaning:** λ = 100 is a long column for mild steel, so Euler's formula may be used.
 = 2500 / 25 == 100
 
 Q. The length of a long column is doubled. Its Euler load becomes
@@ -419,28 +652,43 @@ Q. The length of a long column is doubled. Its Euler load becomes
 - one-half
 - one-eighth
 - twice
-> It is proportional to $\frac{1}{L^2}$.
+> **Rule:** $P_E = \frac{\pi^2 E I}{L_e^2}$. E, I and the ends stay the same, so the load is proportional to $\frac{1}{L^2}$.
+> **Calculation:** (½)² = ¼, so the Euler load becomes one-fourth.
+> **Example:** a hinged column that buckles at 400 kN buckles at 100 kN when it is twice as long.
+> **Others:** one-half forgets the square. One-eighth would need the third power, as in the stiffness of a beam.
+> **Remember:** this is why long columns are held at the sides by bracing. A support in the middle halves the length and gives 4 times the load.
 
 Q. The diameter of a long round column is doubled. Its Euler load becomes
 * 16 times
 - 4 times
 - 8 times
 - 2 times
-> I is proportional to d⁴.
+> **Rule:** $P_E = \frac{\pi^2 E I}{L_e^2}$ with $I = \frac{\pi d^4}{64}$. Length and material stay the same, so the load is proportional to d⁴.
+> **Calculation:** 2⁴ = 2 × 2 × 2 × 2 = **16 times**.
+> **Others:** 4 times is the change of the area and so of the crushing load of a short column (d²). 8 times is the change of the section modulus (d³).
+> **Condition:** the column must still be a long one. With a much thicker section a column can become short, and then crushing decides.
+> **Remember:** buckling goes with I (d⁴), crushing with A (d²).
 
 Q. On which property of the material does Euler's load depend?
 * Modulus of elasticity
 - Yield stress
 - Ultimate stress
 - Hardness
-> So a column of high-strength steel buckles at the same load as one of mild steel, if it is long.
+> **Formula:** $P_E = \frac{\pi^2 E I}{L_e^2}$. The only value of the material in it is the modulus of elasticity E.
+> **Why:** buckling is a question of stiffness, not of strength. The column bends out while the stress is still in the elastic range.
+> **Example:** mild steel and high-strength steel both have E of about 200 GPa. So long columns of both buckle at the same load. An aluminium column with E = 70 GPa buckles at about one-third of it.
+> **Others:** yield stress and ultimate stress decide for short columns, which are crushed. Hardness has no part in it.
 
 Q. Euler's formula is valid for mild steel columns with a slenderness ratio above about
 * 80 to 100
 - 10
 - 30
 - 500
-> Below that, the Euler stress would be larger than the yield stress.
+> **Idea:** Euler's formula holds only as long as the stress at buckling is below the yield stress.
+> **Formula:** $\frac{\pi^2 E}{\lambda^2} = \sigma_y$, so $\lambda = \sqrt{\frac{\pi^2 E}{\sigma_y}}$.
+> **Calculation:** with E = 200,000 MPa and a yield stress of 250 MPa: √(1,973,921 ÷ 250) = √7,896 = 89.
+> **Result:** the limit for mild steel is about **80 to 100**, depending on the grade.
+> **Below it:** Euler gives a stress larger than the yield stress, which is impossible. For λ = 30 it would be about 2,190 MPa. There Rankine's formula is used.
 = near(sqrt(pi ** 2 * 200000 / 250), 88.9)
 
 Q. Rankine's formula for columns can be used for
@@ -448,14 +696,24 @@ Q. Rankine's formula for columns can be used for
 - only short columns
 - only long columns
 - only hollow columns
-> $\frac{1}{P} = \frac{1}{P_c} + \frac{1}{P_E}$ joins the crushing load and the Euler load.
+> **Formula:** $\frac{1}{P} = \frac{1}{P_c} + \frac{1}{P_E}$, with the crushing load $P_c = \sigma_c A$ and the Euler load $P_E$.
+> **Short column:** $P_E$ is very large, so $\frac{1}{P_E}$ is nearly zero and P is nearly $P_c$.
+> **Long column:** $P_E$ is small and much below $P_c$, so P is nearly $P_E$.
+> **Result:** the formula is good at both ends and gives useful values for the columns of middle length in between. That is why it is used for all columns.
+> **Others:** Euler's formula is for long columns only, the simple crushing formula for short columns only. The shape of the section, hollow or solid, does not matter for Rankine.
 
 Q. The crushing load of a column is 600 kN and its Euler load is 300 kN. What is Rankine's load?
 * 200 kN
 - 900 kN
 - 450 kN
 - 300 kN
-> 600 × 300 ÷ 900 = 200 kN. It is always smaller than both.
+> **Given:** crushing load $P_c$ = 600 kN, Euler load $P_E$ = 300 kN.
+> **Formula:** $\frac{1}{P} = \frac{1}{P_c} + \frac{1}{P_E}$, so $P = \frac{P_c P_E}{P_c + P_E}$
+> **Step 1:** 600 × 300 = 180,000.
+> **Step 2:** 600 + 300 = 900.
+> **Step 3:** 180,000 ÷ 900 = **200 kN**.
+> **Typical mistakes:** 900 kN is the sum and 450 kN the mean of the two loads. 300 kN takes only the smaller one.
+> **Remember:** Rankine's load is always smaller than both loads, because crushing and buckling act together.
 = near(600 * 300 / 900, 200)
 
 Q. Rankine's constant for mild steel with hinged ends is
@@ -463,14 +721,23 @@ Q. Rankine's constant for mild steel with hinged ends is
 - 1/1600
 - 1/750
 - 1/9000
-> It is 1/1600 for cast iron and 1/9000 for wrought iron.
+> **Formula:** Rankine's load is $P = \frac{\sigma_c A}{1 + a \lambda^2}$, where a is Rankine's constant.
+> **Meaning:** in theory $a = \frac{\sigma_c}{\pi^2 E}$, so it depends on the material only. The values in the tables come from tests.
+> **Values for hinged ends:** mild steel 1/7500, cast iron 1/1600, wrought iron 1/9000, timber 1/750.
+> **How to remember:** the constant is small for the steels and larger for cast iron and timber. Cast iron has a high crushing stress but a lower E, so its constant is larger.
+> **Other ends:** use the effective length in λ, then the same constant holds.
 
 Q. A column with a rectangular section of 50 mm × 100 mm can bend freely to all sides. It buckles about the axis
 * that is parallel to the 100 mm side
 - that is parallel to the 50 mm side
 - along the diagonal
 - of its length
-> I = 100 × 50³ ÷ 12 is the smaller value, so it bends in the direction of its thin side.
+> **Rule:** a column buckles about the axis with the smallest I.
+> **Axis parallel to the 100 mm side:** I = 100 × 50³ ÷ 12 = 1,041,667 mm⁴.
+> **Axis parallel to the 50 mm side:** I = 50 × 100³ ÷ 12 = 4,166,667 mm⁴, 4 times as large.
+> **Result:** it bends about the axis parallel to the 100 mm side, so it moves in the direction of its thin side of 50 mm.
+> **Picture:** a flat ruler that is pressed at its ends bends in the direction of its thickness, never in the direction of its width.
+> **Remember:** the height in the direction of bending counts with the third power.
 = 100 * 50 ** 3 < 50 * 100 ** 3
 
 Q. Which section is the best for a column of a given weight that can bend to all sides?
@@ -478,28 +745,48 @@ Q. Which section is the best for a column of a given weight that can bend to all
 - A solid round bar
 - A flat bar
 - A solid square bar
-> It has the same I in all directions, and its material is far from the axis.
+> **First reason:** a tube has the same I about every axis through its centre. So it has no weak side.
+> **Second reason:** its material is far from the axis, so I and the radius of gyration are large for the same weight. The slenderness ratio is small and the buckling load high.
+> **Solid round bar:** also no weak side, but much material lies near the axis, where it adds little to I.
+> **Solid square bar:** also equal I in all directions and a little better than the round bar, but much weaker than a tube.
+> **Flat bar:** it buckles at once about its thin side.
+> **Limit:** the wall must not be too thin, or it gets local folds.
+> **Examples:** scaffold tubes, bicycle frames.
 
 Q. Two channels are placed back to back with a gap in a column. The gap is chosen so that
 * the second moments of area about both axes are equal
 - the weight is the least
 - the column can be painted
 - the column becomes shorter
-> Then the column has no weak side. Lacing bars join the two channels.
+> **Rule:** a column always buckles about its weakest axis. Material that makes only one axis strong is wasted.
+> **One channel:** I is large about one axis and small about the other one.
+> **Two channels with a gap:** a wider gap leaves one value of I unchanged, but makes the other one larger, because the material moves away from that axis (parallel axis theorem, A × h²). The gap is chosen so that both values are equal.
+> **Result:** the column has no weak side and carries the largest load for its weight.
+> **Lacing bars or batten plates** join the two channels, so that they work as one column.
+> **Others:** the gap changes neither the length nor the weight of the channels.
 
 Q. A load that does not act along the axis of a column
 * causes bending in addition to compression
 - causes only compression
 - causes only tension
 - makes the column stronger
-> The stress is $\frac{P}{A} \pm \frac{P e}{Z}$, where e is the eccentricity.
+> **Why:** a load P at the distance e from the axis is the same as a central load P plus a bending moment M = P × e.
+> **Stress:** $\sigma = \frac{P}{A} \pm \frac{P e}{Z}$. The plus sign holds on the side of the load, the minus sign on the other side.
+> **Result:** the compression is larger on one side. On the other side it is smaller and can even become tension.
+> **Others:** only compression without bending appears when the load acts exactly along the axis. The column never becomes stronger by this, as the largest stress grows.
+> **Examples:** a column with a crane bracket, a wall with a floor on one side, the frame of a press or a G-clamp.
 
 Q. No tension appears in a rectangular column section of width b if the load lies within
 * the middle third
 - the middle fourth
 - the middle half
 - the outer third
-> e must not be more than b/6 on each side. This rule is important for dams and walls.
+> **Condition:** the stress on the far side, $\frac{P}{A} - \frac{P e}{Z}$, must not become negative. So e may be at most $\frac{Z}{A}$.
+> **Rectangle:** $Z = \frac{h b^2}{6}$ and A = bh, so $e \le \frac{b}{6}$.
+> **Result:** the load may move b/6 to each side of the centre. Together this is b/3, the middle third of the width.
+> **At the limit:** with e = b/6 the stress is zero on one side and twice the mean stress on the other.
+> **Others:** the middle fourth is the rule for a solid round section.
+> **Use:** dams, retaining walls and brick chimneys, because masonry and concrete are weak in tension.
 = near(1 / 6 * 2, 1 / 3)
 
 Q. No tension appears in a solid round section of diameter d if the eccentricity is at most
@@ -507,14 +794,24 @@ Q. No tension appears in a solid round section of diameter d if the eccentricity
 - $\frac{d}{4}$
 - $\frac{d}{6}$
 - $\frac{d}{3}$
-> The core of the section is a circle of diameter d/4. This is the middle fourth rule.
+> **Condition:** no tension means $\frac{P}{A} \ge \frac{P e}{Z}$, so $e \le \frac{Z}{A}$.
+> **Step 1:** $Z = \frac{\pi d^3}{32}$ and $A = \frac{\pi d^2}{4}$.
+> **Step 2:** $\frac{Z}{A} = \frac{4 d^3}{32 d^2} = \frac{d}{8}$.
+> **Result:** the load must stay inside a circle with the radius d/8, that is the diameter d/4. This is the middle fourth rule, and the circle is the core (kern) of the section.
+> **Others:** $\frac{d}{6}$ is the value for a rectangle (middle third rule). $\frac{d}{4}$ is the diameter of the core, not the eccentricity, and also the radius of gyration.
 
 Q. A short column of 200 mm × 200 mm carries 400 kN with an eccentricity of 100/3 mm. What is the largest compressive stress?
 * 20 MPa
 - 10 MPa
 - 30 MPa
 - 40 MPa
-> e = b/6, so the stress is 2 × 400,000 ÷ 40,000 = 20 MPa on one side and zero on the other.
+> **Given:** side b = 200 mm, P = 400 kN = 400,000 N, e = 100/3 = 33.3 mm.
+> **Formula:** $\sigma_{max} = \frac{P}{A} + \frac{P e}{Z}$
+> **Step 1:** A = 200 × 200 = 40,000 mm², so P/A = 400,000 ÷ 40,000 = 10 MPa.
+> **Step 2:** Z = 200³ ÷ 6 = 1,333,333 mm³ and P × e = 400,000 × 33.3 = 13,333,333 N·mm, so the bending stress is 10 MPa.
+> **Step 3:** 10 + 10 = **20 MPa**. On the other side 10 − 10 = 0.
+> **Short way:** e = 200 ÷ 6 = b/6 is the limit of the middle third. There the largest stress is always twice the mean stress.
+> **Typical mistake:** 10 MPa is only the direct stress without bending.
 = near(400000 / 40000 + 400000 * (100 / 3) / (200 ** 3 / 6), 20)
 
 Q. Which assumption is NOT made in Euler's theory?
@@ -522,21 +819,35 @@ Q. Which assumption is NOT made in Euler's theory?
 - The column is perfectly straight
 - The load acts exactly along the axis
 - The material follows Hooke's law
-> The theory is for long columns, and it leaves out the direct compression.
+> **Euler's theory is for long columns:** the wrong statement is that the column is short. A short column is crushed before it can buckle.
+> **Assumptions that are made:** the column is perfectly straight, the load acts exactly along the axis, the material is the same everywhere and follows Hooke's law, the section is the same over the whole length, and the weight of the column is left out.
+> **Also left out:** the small shortening by the direct compression. This is allowed only for long columns, which fail by bending alone.
+> **Remember:** no real column is perfectly straight, so real columns fail a little below the Euler load. The factor of safety covers this.
 
 Q. The Euler stress of a column is
 * $\frac{\pi^2 E}{\lambda^2}$
 - $\frac{\pi^2 E}{\lambda}$
 - $\frac{\pi E}{\lambda^2}$
 - $\frac{E}{\lambda^2}$
-> λ is the slenderness ratio. The curve of this stress against λ is a hyperbola of the second degree.
+> **Step 1:** Euler load $P_E = \frac{\pi^2 E I}{L_e^2}$.
+> **Step 2:** put $I = A k^2$ and divide by the area A: $\sigma_E = \frac{\pi^2 E k^2}{L_e^2}$.
+> **Step 3:** the slenderness ratio is $\lambda = \frac{L_e}{k}$, so $\sigma_E = \frac{\pi^2 E}{\lambda^2}$.
+> **Meaning:** the stress at buckling depends only on E and λ. Twice the slenderness gives one-fourth of the stress.
+> **Others:** the forms with λ in the first power or with π without the square come from slips in this calculation.
+> **Limit:** the curve is used only where it lies below the yield stress, for mild steel above λ of about 80 to 100.
 
 Q. What is the Euler stress of a steel column with a slenderness ratio of 100? (E = 200 GPa)
 * 197 MPa
 - 20 MPa
 - 628 MPa
 - 2,000 MPa
-> π² × 200,000 ÷ 100² = 197 MPa.
+> **Given:** λ = 100, E = 200 GPa = 200,000 MPa.
+> **Formula:** $\sigma_E = \frac{\pi^2 E}{\lambda^2}$
+> **Step 1:** π² = 9.87, and 9.87 × 200,000 = 1,973,921 MPa.
+> **Step 2:** λ² = 100² = 10,000.
+> **Step 3:** 1,973,921 ÷ 10,000 = **197 MPa**.
+> **Typical mistakes:** 20 MPa comes out without π²: 200,000 ÷ 10,000. 2,000 MPa is E ÷ λ, without π² and without the square.
+> **Meaning:** 197 MPa is below the yield stress of mild steel (about 250 MPa). So this column buckles before it yields, and Euler's formula is valid.
 = near(pi ** 2 * 200000 / 10000, 197.4)
 
 Q. A hinged column has EI = 1,000 kN·m² and a length of 3.14 m. What is its Euler load?
@@ -544,7 +855,12 @@ Q. A hinged column has EI = 1,000 kN·m² and a length of 3.14 m. What is its Eu
 - 318 kN
 - 3,140 kN
 - 100 kN
-> π² ÷ 3.14² = 1, so the load is 1,000 kN.
+> **Given:** both ends hinged, so $L_e$ = L = 3.14 m, and EI = 1,000 kN·m².
+> **Formula:** $P_E = \frac{\pi^2 E I}{L^2}$
+> **Step 1:** 3.14² = 9.86 m², and π² = 9.87. They cancel: π² ÷ L² = 1 per m².
+> **Step 2:** 1 × 1,000 = **1,000 kN**.
+> **Typical mistakes:** 318 kN is 1,000 ÷ 3.14 and 3,140 kN is 1,000 × 3.14. In both, the two squares were not cancelled correctly.
+> **Remember:** if the length is given as 3.14 m (that is π), the answer is simply the number of EI. Otherwise π² may be taken as 10 for a quick check.
 = near(pi ** 2 * 1000 / 3.14 ** 2, 1000)
 
 Q. A support is put in the middle of a hinged column, so that it cannot move to the side there. Its Euler load becomes
@@ -552,42 +868,65 @@ Q. A support is put in the middle of a hinged column, so that it cannot move to 
 - 2 times
 - 8 times
 - the same
-> Each half has the effective length L/2. Scaffolds are braced for this reason.
+> **What changes:** the middle cannot move to the side any more. The column must now buckle in two half waves, one above and one below the support.
+> **Effective length:** each half is a hinged column of the length L/2.
+> **Load:** $\frac{\pi^2 E I}{(L/2)^2} = \frac{4 \pi^2 E I}{L^2}$, so **4 times** the old load.
+> **Typical mistake:** 2 times forgets that the length acts with its square.
+> **Remember:** the support carries almost no force, but the gain is large. So scaffolds, towers and long columns are braced at the sides. Two supports at the third points would give 9 times.
 
 Q. What is a strut?
 * A member of a structure that carries compression
 - A member that carries tension
 - A member that carries torsion
 - A support of a beam
-> A member in tension is a tie. Struts may be inclined; a vertical strut is a column.
+> **Definition:** a strut is a member of a structure that is pressed along its length. It may be vertical, inclined or horizontal.
+> **Danger:** long struts fail by buckling, so they need a section with a large smallest I, for example a tube or an angle pair.
+> **Others:** a member in tension is a tie. It cannot buckle, so a thin rod or a rope is enough. A member that carries torsion is a shaft. A support of a beam is a hinge, a roller or a fixed end.
+> **Examples:** the sloping members of a roof truss, the jib of a crane, the connecting rod of an engine during the power stroke.
+> **Remember:** a vertical member in compression is usually called a column.
 
 Q. The connecting rod of an engine is checked for buckling because it
 * is a long member under compression
 - gets hot
 - is always in tension
 - is made of cast iron
-> Its I-section is made so that it is equally strong in both planes: $I_x = 4 I_y$.
+> **Load:** the gas pressure on the piston presses the rod along its length. The rod is long compared with its section, so it can buckle and is checked as a strut, usually with Rankine's formula.
+> **Two planes:** in the plane of motion both ends are like hinges, $L_e$ = L. At a right angle to it the pins hold the ends nearly fixed, $L_e$ = L/2, so the rod is 4 times as strong there.
+> **Equal strength:** $I_x = 4 I_y$ makes the buckling load equal in both planes. An I-section does this with little weight.
+> **Others:** the rod is not always in tension, the power stroke presses it. It is usually made of forged steel, not of cast iron. Heat is not the reason.
 
 Q. The factor of safety of columns is usually larger than that of ties because
 * real columns are never perfectly straight and centrally loaded
 - steel is weaker in compression
 - columns are heavier
 - columns are always made of concrete
-> Buckling is also sudden and gives no warning.
+> **Ties:** a bar in tension is pulled straight by its load. Its stress is simply P/A and is known well.
+> **Columns:** a real column is a little bent from the beginning, the load never acts exactly along the axis, and the ends are never perfectly hinged or fixed. All this causes extra bending which the simple formula does not contain.
+> **Danger:** buckling comes suddenly and without warning. A tie of ductile steel stretches visibly first.
+> **Others:** steel has about the same yield stress in tension and compression. Weight and the use of concrete have nothing to do with it.
+> **Remember:** a larger uncertainty and a more dangerous failure need a larger factor of safety.
 
 Q. Which of these raises the buckling load of a steel column?
 * Fixing its ends firmly
 - Using a steel with a higher yield stress only
 - Making it longer
 - Drilling holes in it
-> This halves the effective length at best. A larger I helps as well.
+> **Formula:** $P_E = \frac{\pi^2 E I}{L_e^2}$. The load becomes larger with a larger E or I, or with a smaller effective length.
+> **Fixing the ends:** it lowers $L_e$ from L to 0.5 L at best, and this gives up to 4 times the load of hinged ends.
+> **Higher yield stress:** it does not appear in the formula. E is about 200 GPa for all steels, so a long column gains nothing.
+> **Longer column:** the load falls with $\frac{1}{L^2}$.
+> **Holes:** they make I and A smaller, so the load falls.
+> **Remember:** other good ways are a support at the side in the middle, and a section with its material far from the axis, such as a tube.
 
 Q. In which mode does a real column with hinged ends first buckle?
 * In one half wave of a sine curve
 - In two half waves
 - In a circle
 - In a straight line to one side
-> The next mode with two half waves needs 4 times the load.
+> **Theory:** a hinged column can bend in 1, 2, 3 ... half waves. The load for n half waves is $P = \frac{n^2 \pi^2 E I}{L^2}$.
+> **The smallest load decides:** n = 1 gives $\frac{\pi^2 E I}{L^2}$, which is Euler's load. The column buckles here first, in one half wave of a sine curve.
+> **Two half waves:** n = 2 needs 4 times this load. It happens only if the middle is held at the side.
+> **Others:** a circle would need a constant bending moment. Here the moment is P × y, zero at the ends and the largest in the middle, which gives a sine curve. In a straight line no bending and so no buckling happens.
 
 ## Thin and thick cylinders
 
@@ -596,49 +935,79 @@ Q. A cylinder is called thin if the ratio of its thickness to its inner diameter
 - 1/5
 - 1/2
 - 1/100
-> The hoop stress is then nearly uniform over the thickness. Some books use 1/10 to 1/15.
+> **Rule:** thickness ÷ inner diameter less than about 1/20 means a thin cylinder. Above it the cylinder is treated as thick.
+> **Why this limit:** in a thin wall the hoop stress is nearly the same over the whole thickness, and the radial stress is small. So the simple formula $\frac{p d}{2t}$ is exact enough.
+> **Example:** a boiler with d = 1,000 mm and t = 10 mm has t/d = 1/100, so it is thin. A cylinder of a hydraulic press with d = 100 mm and t = 25 mm has 1/4, so it is thick.
+> **Others:** 1/5 and 1/2 are clearly thick, and 1/100 is much stricter than needed.
+> **Remember:** some books put the limit at 1/10 to 1/15. In objective exams 1/20 is the usual value.
 
 Q. The hoop (circumferential) stress in a thin cylinder is
 * $\frac{p d}{2t}$
 - $\frac{p d}{4t}$
 - $\frac{p d}{t}$
 - $\frac{p t}{2d}$
-> The force p·d·L on half of the cylinder is held by two walls of the area t·L each.
+> **Idea:** cut the cylinder along its length into two halves and look at one half of the length L.
+> **Bursting force:** pressure × projected area = p × d × L.
+> **Holding force:** two walls, each with the area t × L, so σ × 2tL.
+> **Equal:** $\sigma \times 2 t L = p d L$, so $\sigma = \frac{p d}{2t}$.
+> **Others:** $\frac{p d}{4t}$ is the longitudinal stress. $\frac{p d}{t}$ forgets that two walls hold the force. The form with t above and d below would mean that a thicker wall has a larger stress, which is impossible.
+> **Remember:** the hoop stress acts along the circumference, and it is the larger one of the two stresses.
 
 Q. The longitudinal stress in a thin closed cylinder is
 * $\frac{p d}{4t}$
 - $\frac{p d}{2t}$
 - $\frac{p d}{8t}$
 - $\frac{p d}{t}$
-> It is half of the hoop stress.
+> **Idea:** cut the cylinder across its axis. The pressure on the closed end tries to pull the two parts away from each other.
+> **Force of the pressure:** $p \times \frac{\pi d^2}{4}$
+> **Holding area:** the ring of the wall, πd × t.
+> **Equal:** $\sigma \times \pi d t = p \times \frac{\pi d^2}{4}$, so $\sigma = \frac{p d}{4t}$.
+> **Others:** $\frac{p d}{2t}$ is the hoop stress, twice as large. $\frac{p d}{8t}$ is the largest shear stress in the plane of the wall.
+> **Remember:** it exists only if the ends are closed and fastened to the cylinder.
 
 Q. The stress in the wall of a thin sphere is
 * $\frac{p d}{4t}$ in all directions
 - $\frac{p d}{2t}$ in all directions
 - $\frac{p d}{4t}$ in one and $\frac{p d}{2t}$ in the other direction
 - $\frac{p d}{8t}$ in all directions
-> So a sphere needs only half of the thickness of a cylinder. Gas tanks are often balls.
+> **Idea:** cut the sphere into two equal halves. Every cut through the centre looks the same, so the stress is the same in all directions.
+> **Force of the pressure:** $p \times \frac{\pi d^2}{4}$. **Holding area:** ring πd × t.
+> **Equal:** $\sigma = \frac{p d}{4t}$.
+> **Others:** the pair $\frac{p d}{4t}$ and $\frac{p d}{2t}$ belongs to a cylinder (longitudinal and hoop stress). In a sphere there is no long direction, so the two stresses cannot be different.
+> **Remember:** for the same pressure, diameter and allowable stress, a sphere needs only half of the wall thickness of a cylinder. That is why large gas tanks are often balls. They are more difficult to make.
 
 Q. A thin cylinder under too much pressure bursts
 * along its length
 - around its circumference
 - at 45°
 - at its ends only
-> The hoop stress is twice the longitudinal stress, so a crack opens along the length. A sausage in hot water shows it.
+> **Stresses:** the hoop stress is $\frac{p d}{2t}$, the longitudinal stress only $\frac{p d}{4t}$. So the wall reaches its strength first in the hoop direction.
+> **Direction of the crack:** a crack opens at a right angle to the largest tension. The hoop stress pulls around the circumference, so the crack runs along the length.
+> **Example:** a sausage in hot water splits along its length, never around.
+> **Others:** a crack around the circumference would need a longitudinal stress larger than the hoop stress.
+> **Remember:** the hoop stress acts on the longitudinal section. So the longitudinal joint of a boiler is the critical one.
 
 Q. In a boiler, which riveted joint must be stronger?
 * The longitudinal joint
 - The circumferential joint
 - Both equally
 - No joint, as there is no stress
-> It carries the hoop stress. So it is made as a butt joint with more rivets.
+> **Longitudinal joint:** it runs along the length of the boiler and is pulled open by the hoop stress $\frac{p d}{2t}$.
+> **Circumferential joint:** it runs around the boiler and is pulled by the longitudinal stress $\frac{p d}{4t}$, only half as large.
+> **Result:** the longitudinal joint needs the higher efficiency. It is usually made as a butt joint with two cover plates and more rows of rivets. For the circumferential joint a lap joint is enough.
+> **Typical mistake:** the names are easily mixed up. The longitudinal joint does not carry the longitudinal stress, it carries the hoop stress.
 
 Q. A thin cylinder of 1 m diameter and 10 mm thickness holds a pressure of 2 MPa. What is the hoop stress?
 * 100 MPa
 - 50 MPa
 - 200 MPa
 - 20 MPa
-> 2 × 1,000 ÷ (2 × 10) = 100 MPa.
+> **Given:** d = 1 m = 1,000 mm, t = 10 mm, p = 2 MPa = 2 N/mm².
+> **Check:** t/d = 1/100, so the cylinder is thin.
+> **Formula:** hoop stress $\sigma = \frac{p d}{2t}$
+> **Step 1:** p × d = 2 × 1,000 = 2,000 N/mm.
+> **Step 2:** 2t = 20 mm, and 2,000 ÷ 20 = **100 MPa**.
+> **Typical mistakes:** 50 MPa is the longitudinal stress with 4t. 200 MPa forgets the 2 in the formula. The diameter must be put in, not the radius.
 = 2 * 1000 / 20 == 100
 
 Q. A thin cylinder of 1 m diameter and 10 mm thickness holds a pressure of 2 MPa. What is the longitudinal stress?
@@ -646,7 +1015,12 @@ Q. A thin cylinder of 1 m diameter and 10 mm thickness holds a pressure of 2 MPa
 - 100 MPa
 - 25 MPa
 - 200 MPa
-> 2 × 1,000 ÷ (4 × 10) = 50 MPa.
+> **Given:** d = 1 m = 1,000 mm, t = 10 mm, p = 2 MPa = 2 N/mm², closed ends.
+> **Formula:** longitudinal stress $\sigma = \frac{p d}{4t}$
+> **Step 1:** p × d = 2 × 1,000 = 2,000 N/mm.
+> **Step 2:** 4t = 40 mm, and 2,000 ÷ 40 = **50 MPa**.
+> **Typical mistakes:** 100 MPa is the hoop stress $\frac{p d}{2t}$ of the same cylinder. 25 MPa is the largest shear stress in the plane of the wall, (100 − 50) ÷ 2.
+> **Remember:** the longitudinal stress is always half of the hoop stress.
 = 2 * 1000 / 40 == 50
 
 Q. A pipe of 500 mm diameter carries water at 1.6 MPa. The allowable stress is 80 MPa. What thickness is needed?
@@ -654,7 +1028,13 @@ Q. A pipe of 500 mm diameter carries water at 1.6 MPa. The allowable stress is 8
 - 10 mm
 - 2.5 mm
 - 20 mm
-> t = pd ÷ 2σ = 1.6 × 500 ÷ 160 = 5 mm.
+> **Given:** d = 500 mm, p = 1.6 MPa = 1.6 N/mm², allowable stress σ = 80 MPa.
+> **Formula:** the hoop stress decides, as it is the largest: $\sigma = \frac{p d}{2t}$, so $t = \frac{p d}{2 \sigma}$.
+> **Step 1:** 1.6 × 500 = 800 N/mm.
+> **Step 2:** 2 × 80 = 160 N/mm², and 800 ÷ 160 = **5 mm**.
+> **Check:** t/d = 5/500 = 1/100, so the formula for thin walls was right.
+> **Typical mistakes:** 10 mm forgets the 2. 2.5 mm comes from the longitudinal stress, and with it the hoop stress would be 160 MPa, twice the allowed value.
+> **In practice:** something is added for rust and for the joint.
 = near(1.6 * 500 / 160, 5)
 
 Q. The largest shear stress in the plane of the wall of a thin cylinder is
@@ -662,7 +1042,12 @@ Q. The largest shear stress in the plane of the wall of a thin cylinder is
 - $\frac{p d}{4t}$
 - $\frac{p d}{2t}$
 - $\frac{p d}{16t}$
-> Half of the difference between $\frac{pd}{2t}$ and $\frac{pd}{4t}$.
+> **Principal stresses in the wall:** hoop stress $\frac{p d}{2t}$ and longitudinal stress $\frac{p d}{4t}$.
+> **Formula:** $\tau = \frac{\sigma_1 - \sigma_2}{2}$
+> **Step 1:** difference: $\frac{p d}{2t} - \frac{p d}{4t} = \frac{p d}{4t}$.
+> **Step 2:** half of it: $\tau = \frac{p d}{8t}$, on planes at 45° to the axis.
+> **Typical mistake:** $\frac{p d}{4t}$ is the difference without dividing by 2.
+> **Remember:** through the thickness the third principal stress is nearly zero. So the absolute largest shear stress is $\frac{1}{2} \times \frac{p d}{2t} = \frac{p d}{4t}$. The words "in the plane of the wall" decide the answer.
 = near((1 / 2 - 1 / 4) / 2, 1 / 8)
 
 Q. What is the shear stress in the plane of the wall of a thin sphere under inner pressure?
@@ -670,21 +1055,34 @@ Q. What is the shear stress in the plane of the wall of a thin sphere under inne
 - $\frac{p d}{8t}$
 - $\frac{p d}{4t}$
 - $\frac{p d}{2t}$
-> The stresses are the same in both directions, so Mohr's circle is a point.
+> **Principal stresses:** in a thin sphere both stresses in the wall are $\frac{p d}{4t}$.
+> **Formula:** $\tau = \frac{\sigma_1 - \sigma_2}{2} = 0$, because the two stresses are equal.
+> **Mohr's circle:** its radius is zero, so it is only a point. No direction in the wall has a shear stress.
+> **Others:** $\frac{p d}{8t}$ is the value in the plane of the wall of a cylinder. $\frac{p d}{4t}$ is the normal stress of the sphere, and $\frac{p d}{2t}$ the hoop stress of a cylinder.
+> **Remember:** through the thickness there is still a shear stress, because the radial stress is nearly zero: $\frac{1}{2} \times \frac{p d}{4t} = \frac{p d}{8t}$.
 
 Q. The hoop strain of a thin cylinder is
 * $\frac{p d}{4tE}(2 - \mu)$
 - $\frac{p d}{4tE}(1 - 2\mu)$
 - $\frac{p d}{2tE}(2 - \mu)$
 - $\frac{p d}{4tE}(2 + \mu)$
-> Hoop stress minus μ times the longitudinal stress, divided by E.
+> **Rule:** each strain is caused by its own stress, minus μ times the stress at a right angle to it, divided by E.
+> **Stresses:** hoop $\frac{p d}{2t}$, longitudinal $\frac{p d}{4t}$.
+> **Calculation:** $\epsilon_h = \frac{1}{E}\left(\frac{p d}{2t} - \mu \frac{p d}{4t}\right) = \frac{p d}{4tE}(2 - \mu)$.
+> **Others:** $\frac{p d}{4tE}(1 - 2\mu)$ is the longitudinal strain. A plus sign before μ would be wrong, because the longitudinal tension makes the circumference smaller.
+> **Remember:** the hoop strain is also the strain of the diameter, so the increase of the diameter is $\epsilon_h \times d$.
 
 Q. The longitudinal strain of a thin cylinder is
 * $\frac{p d}{4tE}(1 - 2\mu)$
 - $\frac{p d}{4tE}(2 - \mu)$
 - $\frac{p d}{2tE}(1 - \mu)$
 - $\frac{p d}{4tE}(1 + 2\mu)$
-> With μ = 0.3, it is less than one-fourth of the hoop strain.
+> **Rule:** the strain is its own stress, minus μ times the stress at a right angle to it, divided by E.
+> **Stresses:** longitudinal $\frac{p d}{4t}$, hoop $\frac{p d}{2t}$.
+> **Calculation:** $\epsilon_l = \frac{1}{E}\left(\frac{p d}{4t} - \mu \frac{p d}{2t}\right) = \frac{p d}{4tE}(1 - 2\mu)$.
+> **Others:** $\frac{p d}{4tE}(2 - \mu)$ is the hoop strain.
+> **Size:** with μ = 0.3 the brackets are 0.4 and 1.7. So the longitudinal strain is less than one-fourth of the hoop strain, although the stress is one-half.
+> **Remember:** the increase of the length is $\epsilon_l \times L$. With μ = 0.5 the length would not change at all.
 = near((1 - .6) / (2 - .3), .235)
 
 Q. The volumetric strain of a thin cylinder is
@@ -692,14 +1090,25 @@ Q. The volumetric strain of a thin cylinder is
 - $\frac{p d}{4tE}(4 - 5\mu)$
 - $\frac{p d}{4tE}(3 - 2\mu)$
 - $\frac{3p d}{4tE}(1 - \mu)$
-> Twice the hoop strain plus the longitudinal strain. $\frac{3pd}{4tE}(1 - \mu)$ belongs to a sphere.
+> **Rule:** the volume is $\frac{\pi}{4} d^2 L$. The diameter counts twice and the length once, so $\epsilon_v = 2 \epsilon_h + \epsilon_l$.
+> **Step 1:** $2 \epsilon_h = \frac{p d}{4tE}(4 - 2\mu)$.
+> **Step 2:** $\epsilon_l = \frac{p d}{4tE}(1 - 2\mu)$.
+> **Step 3:** sum: 4 − 2μ + 1 − 2μ = 5 − 4μ, so $\epsilon_v = \frac{p d}{4tE}(5 - 4\mu)$.
+> **Others:** $\frac{3 p d}{4tE}(1 - \mu)$ belongs to a thin sphere. The bracket 4 − 5μ has the two numbers mixed up. A typical slip is to count the hoop strain only once, although the diameter has the square in the volume.
+> **Use:** the increase of the volume is $\epsilon_v \times V$. It tells how much more liquid can be pumped into the full cylinder.
 
 Q. The ratio of the hoop strain to the longitudinal strain of a thin cylinder with μ = 0.25 is
 * 3.5
 - 2
 - 4
 - 1.5
-> (2 − 0.25) ÷ (1 − 0.5) = 3.5.
+> **Given:** thin closed cylinder, μ = 0.25.
+> **Hoop strain:** $\frac{p d}{4tE}(2 - \mu)$. **Longitudinal strain:** $\frac{p d}{4tE}(1 - 2\mu)$.
+> **Ratio:** the first factor cancels, and $\frac{2 - \mu}{1 - 2\mu}$ is left.
+> **Step 1:** 2 − 0.25 = 1.75.
+> **Step 2:** 1 − 2 × 0.25 = 0.5.
+> **Step 3:** 1.75 ÷ 0.5 = **3.5**.
+> **Typical mistake:** 2 is the ratio of the stresses. The ratio of the strains is different, because each stress also changes the strain in the other direction. Only with μ = 0 would it be 2. 4 comes out if μ is forgotten in the upper bracket: 2 ÷ 0.5.
 = near((2 - .25) / (1 - .5), 3.5)
 
 Q. The efficiency of the longitudinal joint of a boiler is η. The hoop stress is then
@@ -707,42 +1116,68 @@ Q. The efficiency of the longitudinal joint of a boiler is η. The hoop stress i
 - $\frac{p d \eta}{2t}$
 - $\frac{p d}{4 t \eta}$
 - $\frac{p d}{2t}$
-> The joint is weaker than the plate, so the stress there is larger.
+> **Efficiency of a joint:** strength of the joint ÷ strength of the full plate. Rivet holes take material away, so η is smaller than 1.
+> **Formula:** only the part t × η of the thickness is effective, so $\sigma = \frac{p d}{2 t \eta}$.
+> **Example:** p = 2 MPa, d = 1,000 mm, t = 10 mm give 100 MPa in the full plate. With η = 0.8 it is 100 ÷ 0.8 = 125 MPa at the joint.
+> **Others:** with η above the line, a poor joint would make the stress smaller, which is impossible. $\frac{p d}{4 t \eta}$ is the longitudinal stress with the efficiency of the circumferential joint. $\frac{p d}{2t}$ holds for a seamless cylinder.
+> **Remember:** the longitudinal joint goes with the hoop stress, the circumferential joint with the longitudinal stress.
 
 Q. In a thick cylinder under inner pressure, the hoop stress is the largest
 * at the inner surface
 - at the outer surface
 - in the middle of the wall
 - at the ends
-> It falls towards the outside. So much of the outer material is used badly.
+> **Lame's formula:** hoop stress = $\frac{b}{r^2} + a$. The smaller the radius r, the larger the stress. So it is the largest at the inner surface and falls towards the outside.
+> **Example:** inner radius 100 mm, outer radius 200 mm, pressure 60 MPa: 100 MPa inside and only 40 MPa outside.
+> **Result for design:** the outer material is used badly. A still thicker wall helps only little. Better ways are compound cylinders, wire winding and autofrettage.
+> **Compare:** in a thin cylinder the hoop stress is taken as uniform over the wall.
+> **Remember:** with outer pressure only, the largest hoop stress is also at the inner surface, but it is compressive.
 
 Q. In a thick cylinder under inner pressure p, the radial stress at the inner surface is
 * p, compressive
 - p, tensile
 - zero
 - p/2, compressive
-> At the outer surface it is zero.
+> **At the inner surface:** the fluid presses directly on the wall with p. So the radial stress there is equal to the pressure, and it is compressive.
+> **At the outer surface:** nothing presses there (only the air), so the radial stress is zero.
+> **In between:** it falls from p to zero along a curve, $\frac{b}{r^2} - a$.
+> **Others:** it can never be tensile, because a fluid can only press and not pull. Zero holds for the outer surface. p/2 is not the value at either surface.
+> **Use:** these two values, p inside and 0 outside, are the conditions from which Lame's constants a and b are found.
 
 Q. Lame's equations are used for
 * thick cylinders
 - thin spheres only
 - long columns
 - leaf springs
-> Hoop stress: $\frac{b}{r^2} + a$, radial pressure: $\frac{b}{r^2} - a$.
+> **Lame's equations:** hoop stress $\sigma_h = \frac{b}{r^2} + a$ and radial pressure $p_r = \frac{b}{r^2} - a$. They give the stresses at every radius r of a thick wall.
+> **Constants:** a and b come from the known pressures at the inner and the outer surface.
+> **Why needed:** in a thick wall the hoop stress is not uniform and the radial stress is not small. So $\frac{p d}{2t}$ is no longer good enough.
+> **Others:** thin spheres need only $\frac{p d}{4t}$. Long columns are calculated with Euler's or Rankine's formula, leaf springs with the bending formula.
+> **Examples:** hydraulic cylinders, gun barrels, high-pressure pipes, and shrink fits of a hub on a shaft.
 
 Q. According to Lame's theory, the hoop stress at the inner surface of a thick cylinder is
 * $\frac{p (R^2 + r^2)}{R^2 - r^2}$
 - $\frac{p (R^2 - r^2)}{R^2 + r^2}$
 - $\frac{2 p r^2}{R^2 - r^2}$
 - $\frac{p r}{R - r}$
-> $\frac{2 p r^2}{R^2 - r^2}$ is the hoop stress at the outer surface. R is the outer and r the inner radius.
+> **Start:** radial pressure $\frac{b}{r^2} - a$ is p at the inner radius r, and zero at the outer radius R.
+> **Constants:** these two conditions give $a = \frac{p r^2}{R^2 - r^2}$ and $b = a R^2$.
+> **Inner surface:** hoop stress = $\frac{b}{r^2} + a = \frac{p R^2 + p r^2}{R^2 - r^2} = \frac{p (R^2 + r^2)}{R^2 - r^2}$.
+> **Outer surface:** $\frac{b}{R^2} + a = 2a = \frac{2 p r^2}{R^2 - r^2}$.
+> **Others:** $\frac{p r}{R - r}$ is the thin formula $\frac{p d}{2t}$, which is too small here. The fraction with the plus sign below is smaller than p, but the inner hoop stress is always larger than p.
+> **Check:** inner hoop stress − outer hoop stress = p.
 
 Q. A thick cylinder has the inner radius 100 mm and the outer radius 200 mm. The inner pressure is 60 MPa. What is the hoop stress at the inner surface?
 * 100 MPa
 - 60 MPa
 - 40 MPa
 - 300 MPa
-> 60 × (4 + 1) ÷ (4 − 1) = 100 MPa.
+> **Given:** r = 100 mm, R = 200 mm, p = 60 MPa.
+> **Formula:** hoop stress inside = $\frac{p (R^2 + r^2)}{R^2 - r^2}$
+> **Step 1:** R² = 40,000 mm² and r² = 10,000 mm². In the ratio this is 4 and 1.
+> **Step 2:** (4 + 1) ÷ (4 − 1) = 5/3.
+> **Step 3:** 60 × 5 ÷ 3 = **100 MPa** (tension).
+> **Typical mistakes:** 60 MPa comes out with the thin formula: 60 × 200 ÷ (2 × 100). It is much too small for a thick wall. 40 MPa is the hoop stress at the outer surface. 300 MPa is 60 × 5, without dividing by 3.
 = near(60 * 5 / 3, 100)
 
 Q. The same thick cylinder (radii 100 mm and 200 mm, 60 MPa inside) has what hoop stress at the outer surface?
@@ -750,7 +1185,13 @@ Q. The same thick cylinder (radii 100 mm and 200 mm, 60 MPa inside) has what hoo
 - 100 MPa
 - 60 MPa
 - 20 MPa
-> 2 × 60 × 1 ÷ (4 − 1) = 40 MPa.
+> **Given:** r = 100 mm, R = 200 mm, p = 60 MPa inside, no pressure outside.
+> **Formula:** hoop stress outside = $\frac{2 p r^2}{R^2 - r^2}$
+> **Step 1:** in the ratio r² = 1 and R² = 4.
+> **Step 2:** 2 × 60 × 1 = 120.
+> **Step 3:** 120 ÷ (4 − 1) = **40 MPa** (tension).
+> **Check:** the hoop stress inside is larger than outside by exactly the pressure: 100 − 60 = 40 MPa.
+> **Typical mistakes:** 100 MPa is the value at the inner surface. 20 MPa forgets the 2. It is the longitudinal stress if the ends are closed: 60 × 1 ÷ 3.
 = near(2 * 60 / 3, 40)
 
 Q. Which assumption is made in Lame's theory?
@@ -758,70 +1199,110 @@ Q. Which assumption is made in Lame's theory?
 - The wall is very thin
 - The hoop stress is uniform
 - The radial stress is zero
-> So the longitudinal strain is the same at all points of the wall.
+> **Assumption:** a plane cross-section stays plane under pressure. So the longitudinal strain is the same at all points of the wall.
+> **What follows:** from this the difference of hoop stress and radial pressure is constant, and this leads to Lame's two equations.
+> **Other assumptions:** the material is the same everywhere and in all directions and follows Hooke's law.
+> **Why the others are wrong:** a very thin wall, a uniform hoop stress and no radial stress are the assumptions for thin cylinders. Lame's theory is made exactly for walls where these are no longer true.
+> **Remember:** in a thick cylinder the hoop stress falls from the inside to the outside, and the radial stress falls from p to zero.
 
 Q. Why are gun barrels made as compound cylinders, with one tube shrunk on another?
 * The inner tube gets a compressive hoop stress before use
 - They become lighter
 - The outer tube carries no stress
 - They can be taken apart easily
-> The pressure of the gas must first overcome this compression. So the largest stress becomes smaller and more even.
+> **Problem:** in one thick tube the hoop stress is the largest at the inner surface, and the outer material is used badly.
+> **Shrinking:** the outer tube is made a little too small, heated, and pushed over the inner tube. When it cools it presses on the inner tube. So the inner tube gets a compressive hoop stress, and the outer tube a tensile one, before any pressure acts.
+> **In use:** the gas pressure must first cancel the compression inside. So the largest tension is smaller, and the stress is spread more evenly over the wall.
+> **Others:** the outer tube does carry stress, it takes a larger part than before. A shrink fit cannot be taken apart easily. The aim is more pressure or less stress, not ease of making.
 
 Q. A cylinder is pressed so strongly that its inner part yields, and then the pressure is taken away. This is called
 * autofrettage
 - annealing
 - wire winding
 - shrink fitting
-> It leaves compression at the inner surface, as in a compound cylinder.
+> **How it works:** a very high pressure makes the inner part of the wall yield, while the outer part stays elastic. When the pressure is taken away, the outer part wants to go back to its old size and presses on the inner part, which has become too large.
+> **Result:** a compressive hoop stress stays at the inner surface. In use it must be overcome first, so the cylinder holds more pressure and resists fatigue better.
+> **Others:** annealing is heating and slow cooling to make steel soft. Wire winding and shrink fitting give the same useful compression, but with a wire or with a second tube.
+> **Use:** gun barrels, pipes of fuel injection systems. The word is French and means "self-hooping".
 
 Q. A thin cylinder is wound tightly with steel wire. What is the reason?
 * To put the cylinder under compression, so that it can hold more pressure
 - To keep it warm
 - To lower the longitudinal stress
 - To make it look better
-> The wire takes a part of the hoop tension.
+> **How it works:** the wire is wound with tension. It presses the cylinder together, so the wall has a compressive hoop stress before any pressure acts.
+> **Under pressure:** the hoop tension from the pressure must first cancel this compression. The wire also takes a part of the bursting force. So the wall has less tension and the cylinder holds more pressure.
+> **Longitudinal stress:** the wire runs around the cylinder, so it hardly helps in the direction of the length. This is no great harm, as the longitudinal stress is only half of the hoop stress.
+> **Others:** keeping warm is the work of an insulation.
+> **Remember:** the same idea is used in compound cylinders and in autofrettage.
 
 Q. In a thin cylinder, the radial stress is usually left out because it is
 * small compared with the hoop stress
 - exactly zero everywhere
 - larger than the hoop stress
 - equal to the longitudinal stress
-> It lies between p and zero, while the hoop stress is p·d/2t, at least 10 times as much.
+> **Radial stress:** it is equal to p at the inner surface and zero at the outer surface.
+> **Hoop stress:** $\frac{p d}{2t}$. In a thin cylinder d/t is at least 20, so the hoop stress is at least 10 times p.
+> **Example:** d = 1,000 mm, t = 10 mm, p = 2 MPa: the hoop stress is 100 MPa, the radial stress at most 2 MPa, only 2%.
+> **Others:** it is not exactly zero everywhere, only at the outer surface. The longitudinal stress is $\frac{p d}{4t}$, at least 5 times p, so it may not be left out.
+> **Remember:** in thick cylinders the radial stress is of the same order as the hoop stress and must be taken into account.
 
 Q. The pressure and the thickness of a thin cylinder are both doubled. The hoop stress
 * stays the same
 - becomes 2 times
 - becomes 4 times
 - becomes half
-> $\sigma = \frac{pd}{2t}$.
+> **Formula:** hoop stress $\sigma = \frac{p d}{2t}$
+> **Put in:** with 2p and 2t it is $\frac{2p \times d}{2 \times 2t} = \frac{p d}{2t}$. The two factors of 2 cancel, so the stress stays the same.
+> **Example:** d = 1,000 mm. With 2 MPa and 10 mm it is 100 MPa. With 4 MPa and 20 mm it is again 100 MPa.
+> **Others:** 2 times is the result if only the pressure is doubled. Half is the result if only the thickness is doubled. 4 times needs the pressure doubled and the thickness halved.
+> **Remember:** for a given diameter and allowable stress, the wall thickness must grow in the same ratio as the pressure.
 
 Q. Two thin cylinders hold the same gas pressure with the same wall thickness. One has twice the diameter. Its hoop stress is
 * twice as large
 - half as large
 - four times as large
 - the same
-> That is why thin pipes can hold very high pressures.
+> **Formula:** hoop stress $\sigma = \frac{p d}{2t}$. With the same p and t it is proportional to d.
+> **Result:** twice the diameter gives twice the hoop stress.
+> **Why:** the bursting force p × d × L grows with the diameter, but the two walls that hold it stay the same.
+> **Example:** at 2 MPa with a wall of 5 mm, a pipe of 200 mm has 40 MPa, and one of 400 mm has 80 MPa.
+> **Typical mistake:** the area of the circle grows 4 times, but for the hoop stress the projected area d × L counts.
+> **Remember:** that is why narrow pipes hold very high pressures with a small wall, and large boilers need thick plates.
 
 Q. A tank is open at the top and filled with water. The hoop stress is the largest
 * near the bottom
 - at the top
 - at half of the height
 - the same everywhere
-> The pressure grows with depth. So the lower plates of big tanks are thicker.
+> **Pressure of the water:** p = ρ g h. It is zero at the surface and grows with the depth h.
+> **Hoop stress:** $\sigma = \frac{p d}{2t}$, so with the same thickness it is proportional to the depth and is the largest near the bottom.
+> **Example:** at a depth of 10 m the pressure is about 0.098 MPa. In a tank of 10 m diameter with 10 mm plates the hoop stress is 0.098 × 10,000 ÷ 20 = 49 MPa.
+> **In practice:** the lower plates of large tanks are thicker than the upper ones. The same is true for the walls of dams.
+> **Others:** the same stress everywhere would need the same pressure everywhere, as in a closed gas tank.
 
 Q. A cylinder with open ends and a sliding piston on each side has a longitudinal stress of
 * zero
 - $\frac{p d}{4t}$
 - $\frac{p d}{2t}$
 - p
-> The pistons take the force of the pressure, not the wall.
+> **Where the longitudinal stress comes from:** in a closed cylinder the pressure pushes on the two ends, and the wall must hold the ends together.
+> **Here:** the ends are sliding pistons. The pressure pushes on the pistons, and their rods carry this force to the outside. The pistons slide, so they cannot pull on the wall.
+> **Result:** no force acts along the wall, so the longitudinal stress is zero. The hoop stress $\frac{p d}{2t}$ is there as usual.
+> **Others:** $\frac{p d}{4t}$ holds only for closed ends that are fastened to the wall. p is the radial stress at the inner surface.
+> **Example:** pipes with expansion joints that can slide.
 
 Q. A thin sphere of 2 m diameter with a 10 mm wall holds 1 MPa. What is the stress?
 * 50 MPa
 - 100 MPa
 - 25 MPa
 - 200 MPa
-> 1 × 2,000 ÷ (4 × 10) = 50 MPa.
+> **Given:** d = 2 m = 2,000 mm, t = 10 mm, p = 1 MPa = 1 N/mm².
+> **Formula:** thin sphere $\sigma = \frac{p d}{4t}$, the same in all directions.
+> **Step 1:** p × d = 1 × 2,000 = 2,000 N/mm.
+> **Step 2:** 4t = 40 mm, and 2,000 ÷ 40 = **50 MPa**.
+> **Typical mistakes:** 100 MPa is $\frac{p d}{2t}$, the hoop stress of a cylinder of the same size. 25 MPa comes out if the radius is put in place of the diameter.
+> **Remember:** a sphere has half of the largest stress of a cylinder with the same d, t and p.
 = 1 * 2000 / 40 == 50
 
 Q. Which ends are the best for a cylindrical pressure vessel?
@@ -829,14 +1310,22 @@ Q. Which ends are the best for a cylindrical pressure vessel?
 - Flat ends
 - Conical ends with a sharp tip
 - Square ends
-> Flat ends bend and need to be very thick. A hemisphere has the lowest stress.
+> **Hemispherical ends:** the wall is stretched equally in all directions and hardly bends. The stress is only $\frac{p d}{4t}$, half of the hoop stress of the cylinder. So they can be thinner than the cylinder.
+> **Flat ends:** the pressure bends them like a plate. So they need a great thickness or stays.
+> **Conical ends with a sharp tip and square ends:** there is a stress concentration at the tip and at the corners.
+> **In practice:** hemispheres are expensive to make. So many tanks have dished (elliptical or torispherical) ends, which lie between flat and hemispherical.
+> **Remember:** round shapes carry pressure by tension, flat shapes by bending. Tension uses the whole wall, bending mainly the outer fibres.
 
 Q. A cylinder with hemispherical ends of the same material is to have the same hoop strain at the joint. With μ = 0.3, the thickness of the ends compared with the cylinder is
 * smaller, about 0.41 times
 - equal
 - larger, about 2.4 times
 - exactly half
-> (1 − μ) ÷ (2 − μ) = 0.7 ÷ 1.7 = 0.41.
+> **Condition:** the cylinder and the ends must widen by the same amount at the joint, otherwise extra bending appears there.
+> **Hoop strain of the cylinder:** $\frac{p d}{4 t_1 E}(2 - \mu)$. **Of the hemisphere:** $\frac{p d}{4 t_2 E}(1 - \mu)$.
+> **Equal:** $\frac{2 - \mu}{t_1} = \frac{1 - \mu}{t_2}$, so $\frac{t_2}{t_1} = \frac{1 - \mu}{2 - \mu}$.
+> **Calculation:** (1 − 0.3) ÷ (2 − 0.3) = 0.7 ÷ 1.7 = **0.41**.
+> **Typical mistakes:** 2.4 is the ratio upside down, 1.7 ÷ 0.7. Exactly half is the result for equal hoop stress, not for equal hoop strain.
 = near(.7 / 1.7, .412)
 
 Q. In a thick cylinder with outer pressure only, the hoop stress at the inner surface is
@@ -844,11 +1333,20 @@ Q. In a thick cylinder with outer pressure only, the hoop stress at the inner su
 - tensile and the largest there
 - zero
 - compressive and the smallest there
-> Deep-sea vessels have this load. Long thin tubes can also buckle inwards.
+> **Formula at the inner surface:** with outer pressure p only, the hoop stress is $\frac{2 p R^2}{R^2 - r^2}$, compressive.
+> **At the outer surface:** it is $\frac{p (R^2 + r^2)}{R^2 - r^2}$, also compressive. This is smaller, because R² + r² is less than 2R².
+> **Example:** r = 100 mm, R = 200 mm, p = 60 MPa: inside 2 × 60 × 4 ÷ 3 = 160 MPa, outside 60 × 5 ÷ 3 = 100 MPa.
+> **Why compression:** the outer pressure tries to make the tube smaller, so the wall is pressed together along the circumference.
+> **Remember:** the inner surface always has the largest hoop stress, tensile under inner pressure, compressive under outer pressure. Thin tubes can also buckle inwards.
 
 Q. Why does a bicycle tube burst more easily where it bulges out?
 * The diameter there is larger, and the wall thinner
 - The pressure there is lower
 - The rubber there is harder
 - The air there is hotter
-> $\frac{pd}{2t}$ grows in both ways.
+> **Formula:** hoop stress $\sigma = \frac{p d}{2t}$. The pressure of the air is the same everywhere in the tube.
+> **Where it bulges:** the diameter d is larger and the stretched rubber is thinner. Both make the stress larger.
+> **It gets worse by itself:** more stress stretches the rubber more, so the bulge grows, the wall gets still thinner, and at last it bursts there.
+> **Others:** the pressure is not lower in the bulge, it is equal in the whole tube. Neither hardness nor temperature is the reason.
+> **Example:** a long balloon or an old water hose shows the same: it bursts where it is already swollen.
+> **Remember:** in use the tyre holds the tube and stops such bulges. So a cut in the tyre is dangerous for the tube.

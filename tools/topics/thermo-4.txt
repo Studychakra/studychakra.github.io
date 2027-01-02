@@ -5,21 +5,33 @@ Q. A pure substance has
 - only one phase
 - only one kind of atom
 - the same density in all its phases
-> Water with its steam is a pure substance. Liquid air with its vapour is not, because the vapour has more nitrogen than the liquid.
+> **Definition:** a pure substance has the same chemical composition everywhere and in all its phases. It may be solid, liquid, vapour or a mixture of these phases.
+> **Example:** water together with its steam is a pure substance, because both are H₂O.
+> **Counter-example:** liquid air together with its vapour is not. Nitrogen boils more easily than oxygen, so the vapour has more nitrogen than the liquid.
+> **Others:** several phases are allowed. Several kinds of atom are allowed too, water has hydrogen and oxygen. The density is different in each phase: 1 kg of steam at 1 atm takes up about 1,600 times the volume of 1 kg of water.
+> **Remember:** the word "pure" is about the composition, not about the number of phases.
 
 Q. The phase rule of Gibbs is (F = degrees of freedom, C = components, P = phases)
 * F = C − P + 2
 - F = C + P − 2
 - F = P − C + 2
 - F = C − P + 1
-> For superheated steam: F = 1 − 1 + 2 = 2, so pressure and temperature can be chosen freely.
+> **Gibbs phase rule:** F = C − P + 2. C is the number of components, P the number of phases, and F the number of intensive properties that can be chosen freely.
+> **The 2:** it stands for pressure and temperature.
+> **Superheated steam:** F = 1 − 1 + 2 = 2, so pressure and temperature can be chosen freely.
+> **Water with steam:** F = 1 − 2 + 2 = 1. **Triple point:** F = 1 − 3 + 2 = 0.
+> **Others:** more phases must lower the freedom, so P has a minus sign, and more components raise it, so C has a plus sign. The form with + 1 is used for metals when the pressure is fixed, not in general.
 
 Q. How many degrees of freedom does water have at its triple point?
 * Zero
 - One
 - Two
 - Three
-> F = 1 − 3 + 2 = 0. Three phases together are possible only at 0.01 °C and 0.611 kPa.
+> **Given:** water is one component, C = 1. At the triple point ice, water and steam are together, P = 3.
+> **Phase rule:** F = C − P + 2 = 1 − 3 + 2 = **0**.
+> **Meaning:** nothing can be chosen. All three phases are in equilibrium only at 0.01 °C and 0.611 kPa. If the pressure or the temperature changes even a little, one phase disappears.
+> **Others:** one degree of freedom belongs to two phases together, for example boiling water. Two degrees belong to a single phase. Three are not possible for one component.
+> **Use:** as it is so exactly fixed, the triple point (273.16 K) served as the fixed point of the Kelvin scale.
 = 1 - 3 + 2 == 0
 
 Q. Water and steam are together in equilibrium. How many degrees of freedom are there?
@@ -27,7 +39,11 @@ Q. Water and steam are together in equilibrium. How many degrees of freedom are 
 - Zero
 - Two
 - Three
-> F = 1 − 2 + 2 = 1. When the pressure is fixed, the boiling temperature is fixed too.
+> **Given:** one component, C = 1. Water and steam are two phases, P = 2.
+> **Phase rule:** F = C − P + 2 = 1 − 2 + 2 = **1**.
+> **Meaning:** only one of the two values, pressure or temperature, can be chosen. When the pressure is 1 atm, the boiling temperature is fixed at 100 °C.
+> **Others:** zero belongs to the triple point with three phases. Two belongs to a single phase, such as superheated steam.
+> **Remember:** the phase rule counts only intensive properties. How much water and how much steam there is (the dryness fraction) is not counted, so x must be given in addition.
 = 1 - 2 + 2 == 1
 
 Q. The dryness fraction of wet steam is
@@ -35,14 +51,23 @@ Q. The dryness fraction of wet steam is
 - the mass of water ÷ the total mass
 - the mass of dry steam ÷ the mass of water
 - the volume of water ÷ the total volume
-> It is also called quality. It is 0 for saturated water and 1 for dry saturated steam.
+> **Definition:** $x = \frac{m_g}{m_g + m_f}$, the mass of dry steam divided by the total mass of the wet steam.
+> **Limits:** x = 0 is saturated water, x = 1 is dry saturated steam. It is also called the quality.
+> **Others:** mass of water ÷ total mass is the wetness fraction, 1 − x. Mass of dry steam ÷ mass of water can be larger than 1, so it is no fraction. Volumes are not used at all, because the water takes up almost no room.
+> **Example:** x = 0.9 means that 1 kg of wet steam has 0.9 kg of dry steam and 0.1 kg of water drops.
+> **Use:** $h = h_f + x h_{fg}$ and $s = s_f + x s_{fg}$.
 
 Q. Wet steam contains 4 kg of dry steam and 1 kg of water. What is its dryness fraction?
 * 0.80
 - 0.25
 - 0.20
 - 4.00
-> 4 ÷ (4 + 1) = 0.8.
+> **Given:** dry steam $m_g$ = 4 kg, water $m_f$ = 1 kg.
+> **Formula:** $x = \frac{m_g}{m_g + m_f}$
+> **Step 1:** total mass = 4 + 1 = 5 kg.
+> **Step 2:** x = 4 ÷ 5 = **0.80**.
+> **Typical mistakes:** 0.20 is the wetness fraction (1 ÷ 5). 0.25 is water ÷ dry steam (1 ÷ 4), and 4.00 is dry steam ÷ water.
+> **Remember:** the total mass stands below the line, and x can never be larger than 1.
 = 4 / 5 == .8
 
 Q. What is the critical temperature of water?
@@ -50,7 +75,10 @@ Q. What is the critical temperature of water?
 - About 100 °C
 - About 221 °C
 - About 647 °C
-> The critical pressure is about 221 bar. 647 is the critical temperature in kelvin.
+> **Critical point of water:** temperature **about 374 °C** (647 K), pressure about 221 bar.
+> **Meaning:** above this temperature there is no liquid water, however high the pressure is. At the critical point water and steam have the same density, and the latent heat is zero.
+> **Others:** 100 °C is the boiling point at 1 atm. 221 is the critical pressure in bar. 647 is the critical temperature in kelvin: 374 + 273 = 647.
+> **Remember the pair:** 374 °C and 221 bar. Compare carbon dioxide with 31 °C and about 74 bar.
 = near(374 + 273, 647)
 
 Q. Above the critical pressure, water that is heated
@@ -58,21 +86,32 @@ Q. Above the critical pressure, water that is heated
 - boils at 374 °C
 - never turns into steam
 - freezes first
-> There is no mixture of water and steam any more, and no latent heat. Supercritical boilers use this and need no steam drum.
+> **Why:** the two lines of saturated water and dry saturated steam meet at the critical point (221 bar, 374 °C). Above this pressure there is no wet region. The water becomes lighter and lighter without bubbles and passes smoothly into steam.
+> **Latent heat:** it is zero at the critical pressure, and above it the word has no meaning.
+> **Others:** boiling at 374 °C would need two phases side by side, and these do not exist here. Water does turn into steam, only without boiling. Heating cannot freeze it.
+> **Use:** supercritical boilers need no steam drum, because there are no drops to separate. They are built as once-through boilers.
 
 Q. When the pressure on water rises, its boiling point
 * rises
 - falls
 - stays the same
 - first falls and then rises
-> In a pressure cooker at about 2 bar water boils at 120 °C. On a high mountain it boils below 100 °C, and food takes longer to cook.
+> **Why:** water boils when its vapour pressure is as large as the pressure on it. A higher pressure needs a higher vapour pressure, and for this the water must be hotter. So the boiling point **rises**.
+> **Examples:** 1 atm: 100 °C. 2 bar (pressure cooker): 120 °C. 10 bar: 180 °C. 0.1 bar (condenser): about 46 °C.
+> **Formula:** the Clapeyron equation $\frac{dP}{dT} = \frac{h_{fg}}{T v_{fg}}$ is always positive here, because steam has the larger volume.
+> **On a mountain:** the air pressure is lower, water boils below 100 °C, and food takes longer to cook.
+> **Remember:** the curve ends at the critical point, 374 °C and 221 bar.
 
 Q. Steam at 10 bar has a temperature of 250 °C. The saturation temperature at 10 bar is 180 °C. What is the degree of superheat?
 * 70 °C
 - 430 °C
 - 180 °C
 - 250 °C
-> Degree of superheat = actual temperature − saturation temperature at the same pressure.
+> **Given:** steam temperature 250 °C, saturation temperature at 10 bar 180 °C.
+> **Formula:** degree of superheat = $T_{sup} - T_{sat}$, both at the same pressure.
+> **Calculation:** 250 − 180 = **70 °C**.
+> **Typical mistakes:** 430 comes from adding the two values. 250 °C is the temperature of the steam itself, and 180 °C is the boiling temperature at this pressure.
+> **Remember:** a difference of 70 °C is also 70 K. Dry saturated steam has a degree of superheat of zero.
 = 250 - 180 == 70
 
 Q. Wet steam at 10 bar has x = 0.9. What is its enthalpy? ($h_f$ = 763, $h_{fg}$ = 2,015 kJ/kg)
@@ -80,7 +119,12 @@ Q. Wet steam at 10 bar has x = 0.9. What is its enthalpy? ($h_f$ = 763, $h_{fg}$
 - 2,778 kJ/kg
 - 2,500 kJ/kg
 - 1,814 kJ/kg
-> 763 + 0.9 × 2,015 = 763 + 1,813.5 = 2,576.5 kJ/kg. Dry steam has 2,778 kJ/kg.
+> **Given:** x = 0.9, $h_f$ = 763 kJ/kg, $h_{fg}$ = 2,015 kJ/kg.
+> **Formula:** $h = h_f + x h_{fg}$
+> **Step 1:** x $h_{fg}$ = 0.9 × 2,015 = 1,813.5 kJ/kg.
+> **Step 2:** h = 763 + 1,813.5 = 2,576.5, so about **2,576 kJ/kg**.
+> **Typical mistakes:** 2,778 is dry steam (763 + 2,015). 2,500 is 0.9 × 2,778, but x must be multiplied only with the latent heat. 1,814 forgets $h_f$.
+> **Remember:** all of the wet steam, the drops too, has the heat $h_f$. Only the part x has the latent heat as well.
 = near(763 + .9 * 2015, 2576.5) and 763 + 2015 == 2778
 
 Q. The specific volume of wet steam with the dryness fraction x is nearly
@@ -88,98 +132,145 @@ Q. The specific volume of wet steam with the dryness fraction x is nearly
 - $v_g$
 - $\frac{v_g}{x}$
 - $(1 - x) v_g$
-> The water drops take up almost no room. The exact formula is $(1 - x) v_f + x v_g$.
+> **Exact formula:** $v = (1 - x) v_f + x v_g$, the volume of the water plus that of the dry steam.
+> **Why the first part can be left out:** at 1 atm water has 0.00104 m³/kg and steam 1.67 m³/kg. So the drops take up almost no room, and $v \approx x v_g$.
+> **Example:** x = 0.9 at 1 atm: 0.9 × 1.67 = 1.50 m³/kg. The water adds only 0.0001 m³/kg.
+> **Others:** $v_g$ is the volume of dry steam. $\frac{v_g}{x}$ would be larger than that of dry steam, which is impossible. $(1 - x) v_g$ uses the share of the water.
+> **Remember:** near the critical pressure or for very small x the exact formula must be used.
 
 Q. On which axes is the Mollier diagram of steam drawn?
 * Enthalpy and entropy
 - Temperature and entropy
 - Pressure and volume
 - Pressure and enthalpy
-> The work of an ideal turbine can be read as a vertical distance. The P–h diagram is used for refrigerants.
+> **Mollier diagram:** the **enthalpy** h is on the vertical axis and the **entropy** s on the horizontal axis. Richard Mollier introduced it for steam.
+> **Use:** the work of an ideal turbine, $h_1 - h_2$, can be read as a vertical distance. Throttling is a horizontal line. So it is handy for turbines and nozzles.
+> **Others:** temperature and entropy: T–s diagram, where areas are heat. Pressure and volume: P–V diagram, where areas are work. Pressure and enthalpy: P–h diagram for refrigerants.
+> **Remember:** lines of constant pressure, constant temperature and constant dryness are drawn in the Mollier diagram.
 
 Q. Throttling is drawn on the Mollier (h–s) diagram as
 * a horizontal line
 - a vertical line
 - a curve of constant pressure
 - a line that falls to the left
-> h stays constant and s grows. An isentropic expansion in a turbine is a vertical line.
+> **Throttling:** no heat and no work, and the kinetic energy hardly changes. The first law then gives $h_1 = h_2$.
+> **On the h–s diagram:** h stands on the vertical axis, so constant h is a **horizontal line**. It runs to the right, because throttling is irreversible and the entropy grows.
+> **Others:** a vertical line is an isentropic expansion in an ideal turbine. Along a line of constant pressure runs the heating in a boiler. A line to the left would mean that the entropy falls, and this is impossible in an adiabatic process.
+> **Use:** in a throttling calorimeter wet steam moves along this horizontal line into the superheated region.
 
 Q. In the wet region of the Mollier diagram, the lines of constant pressure are
 * straight lines
 - circles
 - horizontal lines
 - vertical lines
-> Their slope is $\left(\frac{\partial h}{\partial s}\right)_P = T$. The temperature is constant in the wet region, so the slope is constant as well.
+> **Slope:** from T ds = dh − v dP with dP = 0 it follows that $\left(\frac{\partial h}{\partial s}\right)_P = T$
+> **Wet region:** at constant pressure the temperature is constant as well, so the slope is constant. A line with a constant slope is a **straight line**.
+> **Superheated region:** there T rises along the line, so the line bends upwards.
+> **Others:** the lines are not horizontal, because the slope T is never zero. Horizontal lines have constant h (throttling), vertical lines have constant s.
+> **Remember:** a higher pressure means a higher boiling temperature and so a steeper line. The lines of constant pressure spread out like a fan.
 
 Q. Dry ice changes straight from solid to gas at normal pressure. Why does it not melt?
 * The triple point of carbon dioxide lies above 1 atm
 - The critical point of carbon dioxide lies below 1 atm
 - Carbon dioxide has no liquid state
 - Carbon dioxide has no latent heat
-> Its triple point is at 5.2 bar and −57 °C. Liquid carbon dioxide needs at least this pressure, as in a fire extinguisher.
+> **Rule:** a liquid can exist only at a pressure above that of the triple point.
+> **Carbon dioxide:** its triple point lies at about 5.2 bar and −57 °C. Normal air has only 1 bar, so there is no liquid, and the solid goes straight into gas at about −78 °C.
+> **Others:** its critical point lies at about 74 bar and 31 °C, far above 1 atm. The liquid state does exist, for example under pressure in a fire extinguisher. Sublimation needs a lot of latent heat, and this is why dry ice cools so well.
+> **Compare:** the triple point of water lies at 0.006 bar, far below 1 atm. So ice melts.
 
 Q. The direct change from solid to vapour is called
 * sublimation
 - evaporation
 - condensation
 - fusion
-> Camphor and dry ice do this. For water it happens below 0.611 kPa. Freeze-dried coffee is made in this way.
+> **Sublimation:** a solid turns into vapour without becoming liquid first. It happens below the pressure of the triple point.
+> **Examples:** dry ice (solid carbon dioxide) at 1 atm, camphor and naphthalene balls. Water does it below 0.611 kPa, and freeze-dried coffee is made in this way.
+> **Others:** evaporation is from liquid to vapour, condensation from vapour to liquid, and fusion is melting, from solid to liquid.
+> **Latent heat:** at the triple point the heat of sublimation is the sum of the heat of fusion and the heat of vaporisation.
+> **Remember:** the opposite change, from vapour to solid, is called deposition.
 
 Q. In which region are the pressure and the temperature of steam NOT independent of each other?
 * Wet region
 - Superheated region
 - Subcooled liquid region
 - Supercritical region
-> Each pressure has its own saturation temperature there. So a second property, such as the dryness fraction, must be known.
+> **Phase rule:** in the wet region there are two phases, F = 1 − 2 + 2 = 1. Only one of the two values can be chosen. The other one follows from the saturation curve, so they are not independent.
+> **Example:** wet steam at 10 bar always has 180 °C, whether it is almost dry or very wet.
+> **So:** a second property is needed to fix the state, for example the dryness fraction x, the specific volume or the enthalpy.
+> **Others:** superheated steam, subcooled water and the supercritical fluid are single phases with F = 2. There pressure and temperature can be chosen freely and fix the state.
+> **Remember:** P and T together are enough everywhere except in the wet region.
 
 Q. Water has a temperature below the saturation temperature of its pressure. It is called
 * subcooled (compressed) liquid
 - saturated liquid
 - wet steam
 - superheated steam
-> The water that the feed pump delivers to the boiler is subcooled.
+> **Definition:** water below its boiling temperature at the given pressure is called **subcooled**. Seen the other way, its pressure is higher than the saturation pressure for its temperature, so it is also called compressed liquid.
+> **Example:** water of 25 °C at 1 atm is subcooled by 75 °C.
+> **Others:** saturated liquid has just the boiling temperature, and any more heat makes steam. Wet steam has the same temperature but contains drops and vapour. Superheated steam is hotter than the saturation temperature.
+> **Use:** the water that the feed pump delivers to the boiler is subcooled. Its properties are nearly those of saturated water at the same temperature.
 
 Q. A throttling calorimeter can measure the dryness fraction of steam only if the steam is
 * nearly dry
 - very wet
 - superheated
 - supercritical
-> After throttling the steam must be superheated, so that pressure and temperature fix its state. For very wet steam a separating calorimeter stands before it.
+> **Principle:** the steam is throttled to a low pressure, h stays constant: $h_f + x h_{fg} = h_2$. So x can be found if $h_2$ is known.
+> **Condition:** after the valve the steam must be superheated. Only then do pressure and temperature, which are measured, fix $h_2$. This works only for **nearly dry** steam, with x above about 0.95.
+> **Others:** very wet steam would still be wet after the valve, and then P and T do not fix its state. Superheated steam has no dryness fraction that could be measured, and supercritical steam has none either.
+> **For wetter steam:** a separating calorimeter is put before it, which takes out most of the water.
 
 Q. Which point is at the top of the saturation dome on a T–s diagram?
 * Critical point
 - Triple point
 - Boiling point at 1 atm
 - Ice point
-> The line of saturated liquid comes from the left and that of dry saturated steam from the right. They meet there.
+> **Shape of the dome:** the line of saturated liquid forms the left side, the line of dry saturated steam the right side. Inside is the wet region.
+> **Top:** the higher the pressure, the closer the two lines come. They meet at the **critical point**, for water at 374 °C and 221 bar. There the latent heat, the width of the dome, is zero.
+> **Others:** the triple point belongs to the bottom of the dome (0.01 °C). The boiling point at 1 atm (100 °C) is a level somewhere in the middle. The ice point (0 °C) is also near the bottom.
+> **Remember:** width of the dome × T = latent heat. It becomes smaller when the pressure rises.
 
 Q. Wet steam is heated at constant pressure until the last drop has gone. During this heating
 * the temperature stays constant
 - the temperature rises steadily
 - the enthalpy stays constant
 - the volume stays constant
-> Only after the steam is dry does its temperature rise. Then it is superheated.
+> **Why:** the heat is used only to change water into steam (latent heat). The boiling temperature depends only on the pressure, and the pressure is constant. So the **temperature stays constant**.
+> **What changes:** the dryness fraction rises to 1. The enthalpy rises by the latent heat that is taken up. The volume grows greatly, because steam takes up much more room than water.
+> **Others:** the temperature rises steadily only in single phases, before the boiling begins and after the last drop has gone.
+> **Remember:** dry saturated steam that is heated further at the same pressure becomes superheated, and only then does a thermometer show more.
 
 Q. Steam that is just dry has the dryness fraction
 * 1
 - 0
 - 0.5
 - 100
-> Saturated water has 0. For superheated steam and subcooled water the dryness fraction has no meaning.
+> **Definition:** $x = \frac{\text{mass of dry steam}}{\text{total mass}}$
+> **Just dry:** there is no water left, so the mass of dry steam is equal to the total mass and x = **1**.
+> **Others:** x = 0 is saturated water without any steam. x = 0.5 is a mixture with half of its mass as water. 100 would be right only as a percentage, and as a fraction x cannot be larger than 1.
+> **Remember:** x is used only in the wet region, from 0 to 1. For subcooled water and superheated steam it has no meaning, and the temperature is used in its place.
 
 Q. Dry saturated steam expands isentropically in a turbine. It becomes
 * wet
 - superheated
 - dry saturated
 - supercritical
-> The vertical line on the T–s diagram runs into the dome. Therefore steam is superheated before it enters the turbine.
+> **On the T–s diagram:** the line of dry saturated steam leans to the right when the temperature falls. An isentropic expansion is a vertical line downwards. Starting on this line, it runs into the dome, so the steam becomes **wet**.
+> **Reason:** the steam gives off energy as work and cools down. A part of it condenses to small drops.
+> **Others:** to become superheated or to stay dry, the steam would have to gain entropy, and in an isentropic process it does not. Supercritical steam needs more than 221 bar, but the pressure falls here.
+> **Use:** steam is superheated before it enters the turbine. Then the outlet is drier, and the blades are not worn away by drops.
 
 Q. 2 kg of wet steam contains 0.1 kg of water. What is its dryness fraction?
 * 0.95
 - 0.90
 - 0.05
 - 0.10
-> (2 − 0.1) ÷ 2 = 0.95.
+> **Given:** total mass 2 kg, water 0.1 kg. The 2 kg are the whole wet steam, so the water is already included.
+> **Step 1:** mass of dry steam = 2 − 0.1 = 1.9 kg.
+> **Step 2:** x = 1.9 ÷ 2 = **0.95**.
+> **Typical mistakes:** 0.05 is the wetness fraction (0.1 ÷ 2). 0.10 is the mass of the water in kg, and 0.90 is 1 − 0.1, which would be right only for a total of 1 kg.
+> **Remember:** dryness fraction + wetness fraction = 1. Here 0.95 + 0.05 = 1.
 = near(1.9 / 2, .95)
 
 Q. The total heat of superheated steam at the temperature $T_{sup}$ is
@@ -187,14 +278,24 @@ Q. The total heat of superheated steam at the temperature $T_{sup}$ is
 - $h_f + c_p (T_{sup} - T_{sat})$
 - $h_{fg} + c_p (T_{sup} - T_{sat})$
 - $h_g - c_p (T_{sup} - T_{sat})$
-> $h_g = h_f + h_{fg}$ is the enthalpy of dry saturated steam. $c_p$ of superheated steam is about 2.1 kJ/kg·K or a little more.
+> **Three steps of heating at constant pressure:** water up to the boiling point ($h_f$), turning it into steam ($h_{fg}$), superheating.
+> **Dry saturated steam:** $h_g = h_f + h_{fg}$
+> **Superheating:** the temperature rises from $T_{sat}$ to $T_{sup}$, which needs $c_p (T_{sup} - T_{sat})$.
+> **Sum:** $h = h_g + c_p (T_{sup} - T_{sat})$
+> **Others:** with $h_f$ the latent heat is missing, with $h_{fg}$ the heat of the water is missing. With a minus sign superheated steam would have less heat than dry steam.
+> **Remember:** $c_p$ of superheated steam is about 2.1 kJ/kg·K or a little more, about half that of water.
 
 Q. Steam at 10 bar and 280 °C: $h_g$ = 2,778 kJ/kg, $T_{sat}$ = 180 °C, $c_p$ = 2.3 kJ/kg·K. What is its enthalpy?
 * 3,008 kJ/kg
 - 2,778 kJ/kg
 - 3,422 kJ/kg
 - 2,548 kJ/kg
-> 2,778 + 2.3 × 100 = 3,008 kJ/kg.
+> **Given:** $h_g$ = 2,778 kJ/kg, $T_{sup}$ = 280 °C, $T_{sat}$ = 180 °C, $c_p$ = 2.3 kJ/kg·K.
+> **Formula:** $h = h_g + c_p (T_{sup} - T_{sat})$
+> **Step 1:** degree of superheat = 280 − 180 = 100 K.
+> **Step 2:** heat of superheating = 2.3 × 100 = 230 kJ/kg.
+> **Step 3:** h = 2,778 + 230 = **3,008 kJ/kg**.
+> **Typical mistakes:** 3,422 uses the whole 280 in place of the difference 100. 2,548 subtracts the 230, and 2,778 leaves out the superheat.
 = near(2778 + 2.3 * 100, 3008)
 
 Q. In the steam tables, which state has the internal energy and the entropy zero?
@@ -202,14 +303,21 @@ Q. In the steam tables, which state has the internal energy and the entropy zero
 - Dry steam at 100 °C
 - Ice at 0 K
 - Water at 25 °C
-> Only differences count in calculations, so the zero point can be chosen. It lies at 0.01 °C.
+> **Rule:** calculations need only differences of u, h and s. So the zero point can be chosen freely.
+> **Choice for steam tables:** for **saturated water at the triple point** (0.01 °C, 0.611 kPa) the internal energy and the entropy are set to zero.
+> **Enthalpy there:** h = u + Pv = 0 + 0.611 × 0.001 = 0.0006 kJ/kg, practically zero too.
+> **Others:** dry steam at 100 °C has s = 7.35 kJ/kg·K and h = 2,676 kJ/kg. Ice has negative values in these tables. 0 K is the zero point of the third law and not that of the steam tables. 25 °C is a usual reference for chemical reactions.
 
 Q. 1 kg of water at 100 °C and 1 atm turns into steam. Its volume becomes about
 * 1,600 times as large
 - 16 times as large
 - 100 times as large
 - 2 times as large
-> From 0.00104 m³ to 1.67 m³. This is why a boiler that bursts is so dangerous.
+> **Given (steam tables at 100 °C):** $v_f$ = 0.00104 m³/kg, $v_g$ = 1.67 m³/kg.
+> **Calculation:** 1.67 ÷ 0.00104 is about **1,600**.
+> **Meaning:** 1 litre of water gives about 1.6 m³ of steam at 1 atm.
+> **Danger:** when a boiler bursts, the hot water comes suddenly under normal pressure, a part of it turns into steam, and this great growth of the volume acts like an explosion.
+> **Remember:** at a higher pressure the factor is smaller. At the critical point it is 1, because both volumes are equal.
 = near(1.673 / .001043, 1604)
 
 Q. At 1 atm, what part of the latent heat of water does work against the atmosphere? ($v_{fg}$ = 1.67 m³/kg, $h_{fg}$ = 2,257 kJ/kg)
@@ -217,7 +325,12 @@ Q. At 1 atm, what part of the latent heat of water does work against the atmosph
 - About 50%
 - About 25%
 - About 92%
-> $P v_{fg} = 101.3 \times 1.67 = 169$ kJ/kg, and 169 ÷ 2,257 = 7.5%. The rest separates the molecules from each other.
+> **Given:** P = 101.3 kPa, $v_{fg}$ = 1.67 m³/kg, $h_{fg}$ = 2,257 kJ/kg.
+> **Step 1:** work against the atmosphere = $P v_{fg}$ = 101.3 × 1.67 = 169 kJ/kg.
+> **Step 2:** share = 169 ÷ 2,257 = 0.075 = **7.5%**.
+> **Rest:** 2,257 − 169 = 2,088 kJ/kg, or about 92%, raises the internal energy. It separates the molecules from each other. This is why 92% stands among the wrong answers.
+> **Formula behind it:** $h_{fg} = u_{fg} + P v_{fg}$
+> **Remember:** most of the latent heat is stored in the steam and is given back when it condenses.
 = near(101.325 * 1.672 / 2257, .075)
 
 Q. At low pressure, steam turns directly into ice on a cold surface. What is this called?
@@ -225,49 +338,77 @@ Q. At low pressure, steam turns directly into ice on a cold surface. What is thi
 - Condensation
 - Fusion
 - Evaporation
-> Frost in a freezer forms in this way. It is the opposite of sublimation.
+> **Deposition:** vapour turns directly into solid, without becoming liquid. This happens when the vapour pressure is below that of the triple point, for water below 0.611 kPa.
+> **Examples:** frost in a freezer, hoar frost on grass and the growth of snow crystals in clouds.
+> **Others:** condensation is from vapour to liquid, fusion (melting) from solid to liquid, evaporation from liquid to vapour.
+> **Heat:** the heat of sublimation is given off, more than in normal condensation, because the heat of fusion is set free too.
+> **Remember:** deposition is the opposite of sublimation. Frost on the coils of a freezer hinders the heat transfer, so it must be thawed.
 
 Q. Which curve on a P–T diagram ends at the critical point?
 * Vaporisation curve
 - Fusion curve
 - Sublimation curve
 - All three curves
-> It starts at the triple point and ends at the critical point, because above it liquid and gas cannot be told apart. The fusion curve has no such end.
+> **Three curves:** on the P–T diagram three curves meet at the triple point: fusion, sublimation and vaporisation.
+> **Vaporisation curve:** it starts at the triple point (0.01 °C for water) and ends at the critical point (374 °C, 221 bar). Above it liquid and gas have the same properties and cannot be told apart, so there is no boundary any more.
+> **Others:** the fusion curve goes up to very high pressures, and no critical point has been found on it. The sublimation curve lies below the triple point, runs towards 0 K and never reaches the critical point.
+> **Remember:** between liquid and gas one can go round the critical point without boiling, between solid and liquid one cannot.
 
 Q. In a closed rigid vessel, wet steam is heated until it is dry saturated. What happens to its pressure?
 * It rises
 - It falls
 - It stays constant
 - It becomes zero
-> The volume and the mass are fixed, so the specific volume is fixed. The dry state with the same v lies at a higher pressure.
+> **Given:** closed vessel, so m is constant. Rigid vessel, so V is constant. So the specific volume v = V ÷ m is constant too.
+> **On the P–V diagram:** the process is a vertical line upwards from the wet region to the line of dry saturated steam. So the pressure **rises**.
+> **Reason:** more water turns into steam in the same space, and the temperature rises as well.
+> **Others:** the pressure stays constant only if the volume can grow, as under a movable piston. It falls when the vessel is cooled, and it never becomes zero.
+> **Remember:** at the end $v_g$ at the new pressure is equal to the first v = x $v_g$ at the old pressure.
 
 Q. Flash steam forms when
 * hot water under pressure passes to a lower pressure
 - cold water is pumped to a higher pressure
 - steam is cooled at constant pressure
 - steam is superheated
-> The water holds more heat than it can have at the lower pressure. The extra heat turns a part of it into steam. Geothermal power stations use this.
+> **Why:** hot water under pressure may be hotter than the boiling point at the lower pressure. When the pressure falls, it holds more heat than water can have there. The extra heat turns a part of the water into steam at once.
+> **Share of steam:** the enthalpy stays constant, so $x = \frac{h_{f1} - h_{f2}}{h_{fg2}}$
+> **Example:** water of 180 °C at 10 bar ($h_f$ = 763) let out to 1 atm ($h_f$ = 419, $h_{fg}$ = 2,257): x = 344 ÷ 2,257 = 15%.
+> **Others:** a higher pressure makes boiling harder. Steam that is cooled condenses, and superheating only makes existing steam hotter.
+> **Use:** geothermal power stations and the use of hot condensate in factories.
 
 Q. Which of these is the correct order when ice at −20 °C is heated at 1 atm?
 * Sensible heat, latent heat, sensible heat, latent heat
 - Latent heat, sensible heat, latent heat, sensible heat
 - Sensible heat, sensible heat, latent heat, latent heat
 - Latent heat, latent heat, sensible heat, sensible heat
-> The ice warms up to 0 °C, melts, the water warms up to 100 °C, and then it boils.
+> **Step 1:** the ice warms up from −20 °C to 0 °C: sensible heat.
+> **Step 2:** the ice melts at 0 °C: latent heat (335 kJ/kg).
+> **Step 3:** the water warms up from 0 °C to 100 °C: sensible heat (about 419 kJ/kg).
+> **Step 4:** the water boils at 100 °C: latent heat (2,257 kJ/kg).
+> **Others:** latent heat cannot come first, because at −20 °C the ice is still below its melting point. Two kinds of the same heat do not follow each other, as heating and change of phase take turns.
+> **Remember:** sensible heat changes the temperature, latent heat changes the phase at constant temperature.
 
 Q. At the critical point, the saturated liquid and the saturated vapour have
 * the same specific volume
 - different densities
 - different enthalpies
 - a large latent heat between them
-> All their properties are equal. So the latent heat and the surface tension are zero.
+> **Why:** towards the critical point the water expands and the steam becomes denser. At the critical point both have **the same specific volume**, for water about 0.0031 m³/kg, and the two phases cannot be told apart.
+> **Equal too:** density, enthalpy, entropy and internal energy. So the latent heat and the surface tension are zero.
+> **Others:** different densities and enthalpies and a large latent heat belong to low pressures. At 1 atm the volumes differ by the factor 1,600 and the latent heat is 2,257 kJ/kg.
+> **Remember:** the boundary between liquid and vapour disappears at the critical point.
 
 Q. 3 kg of steam with x = 0.8 is mixed with 1 kg of dry saturated steam at the same pressure. What is the dryness fraction of the mixture?
 * 0.85
 - 0.90
 - 0.80
 - 0.95
-> Dry steam: 3 × 0.8 + 1 = 3.4 kg out of 4 kg, so x = 0.85.
+> **Given:** 3 kg with x = 0.8 and 1 kg with x = 1, both at the same pressure and so at the same temperature.
+> **Step 1:** dry steam in the first part = 3 × 0.8 = 2.4 kg.
+> **Step 2:** dry steam together = 2.4 + 1 = 3.4 kg.
+> **Step 3:** total mass = 3 + 1 = 4 kg, so x = 3.4 ÷ 4 = **0.85**.
+> **Typical mistake:** 0.90 is the simple mean of 0.8 and 1. It would be right only for equal masses.
+> **Remember:** mix by mass. At the same pressure no steam condenses and no water boils away during the mixing, because both parts have the same temperature.
 = near((3 * .8 + 1) / 4, .85)
 
 Q. What is the approximate boiling point of water at 10 bar?
@@ -275,7 +416,10 @@ Q. What is the approximate boiling point of water at 10 bar?
 - 100 °C
 - 250 °C
 - 311 °C
-> 311 °C belongs to 100 bar. As a rough rule, $T = 100 \sqrt[4]{P}$ in °C with P in bar: $100 \times 1.78 = 178$.
+> **From the steam tables:** at 10 bar water boils at **180 °C** (exactly 179.9 °C).
+> **Rule of thumb:** temperature in °C = 100 × (fourth root of the pressure in bar). For 10 bar the fourth root is 1.78, so this gives 178 °C.
+> **Others:** 100 °C belongs to 1 atm. 250 °C belongs to about 40 bar, and 311 °C to 100 bar. The rule gives for 100 bar 100 × 3.16 = 316 °C, which is also near.
+> **Remember some pairs:** 1 bar: 100 °C, 2 bar: 120 °C, 5 bar: 152 °C, 10 bar: 180 °C, 100 bar: 311 °C, 221 bar: 374 °C.
 = near(100 * 10 ** .25, 178)
 
 Q. Which device separates drops of water from steam before it goes to the turbine?
@@ -283,14 +427,20 @@ Q. Which device separates drops of water from steam before it goes to the turbin
 - Economiser
 - Feed pump
 - Condenser
-> It throws the heavy drops out of the stream. Drops would wear away the blades of the turbine.
+> **Steam separator:** it makes the steam turn sharply or whirl round. The heavy drops cannot follow and are thrown to the wall, where they collect and run off. It is placed in the pipe shortly before the turbine or engine.
+> **Why needed:** drops hit the blades at high speed and wear them away. They also lower the efficiency.
+> **Others:** the economiser warms the feed water with flue gas. The feed pump brings the water to the boiler pressure. The condenser turns the exhaust steam into water after the turbine.
+> **Do not mix up:** the steam trap lets condensed water out of a pipe or heater without losing steam.
 
 Q. Superheated steam is preferred to saturated steam in turbines mainly because
 * it does more work and keeps the blades dry
 - it has a lower temperature
 - it needs no boiler
 - it has a smaller volume
-> Each kilogram brings more enthalpy, and the expansion ends with less water in the steam.
+> **More work:** superheated steam has a higher enthalpy, so each kilogram gives more work, and less steam is needed for each kWh. The mean temperature of heat addition is higher too, and this raises the efficiency.
+> **Dry blades:** the expansion starts farther to the right on the T–s diagram and ends with fewer drops in the steam. This prevents erosion of the last blades.
+> **Others:** superheated steam has a higher, not a lower temperature. It still needs a boiler and in addition a superheater. Its specific volume is larger than that of saturated steam at the same pressure.
+> **Limit:** the metal of the tubes and blades allows about 600 °C.
 
 ## Ideal gases, real gases and mixtures
 
@@ -299,49 +449,77 @@ Q. Which assumption is made for the molecules of an ideal gas?
 - They attract each other strongly
 - They do not move
 - They lose energy in every collision
-> Real gases come near to this when the molecules are far apart.
+> **Model of the ideal gas:** the molecules are treated as tiny points. They do not attract each other, and their own volume is so small against the vessel that it is left out.
+> **Collisions:** they move all the time and in all directions. When they hit each other or the wall, no kinetic energy is lost (elastic collisions). If they lost energy in each collision, a gas would cool down by itself.
+> **Result:** from these assumptions follows the law PV = mRT.
+> **Others:** a strong attraction is found in liquids. Molecules that do not move would be at 0 K and would have no pressure.
+> **Remember:** the van der Waals equation corrects just these two points: the constant a stands for the attraction, the constant b for the volume of the molecules.
 
 Q. A real gas behaves most like an ideal gas at
 * low pressure and high temperature
 - high pressure and low temperature
 - high pressure and high temperature
 - low pressure and low temperature
-> Then the molecules are far apart and fast, so that their own size and their attraction hardly matter.
+> **Low pressure:** the molecules are far apart. Their own volume is then small against the space between them, and the attraction is weak.
+> **High temperature:** the molecules are fast, so the attraction can hardly change their path.
+> **So:** both assumptions of the ideal gas are nearly fulfilled, and Z is close to 1.
+> **Others:** at high pressure and low temperature the gas is close to becoming liquid, and here the error is the largest. In the two mixed cases only one of the two conditions is fulfilled.
+> **Example:** air at 1 bar and 300 K can be treated as ideal without a noticeable error, but steam at 100 bar cannot.
 
 Q. The compressibility factor Z is equal to
 * $\frac{Pv}{RT}$
 - $\frac{RT}{Pv}$
 - $\frac{PT}{Rv}$
 - $\frac{P}{\rho g}$
-> It shows how far a real gas is from an ideal gas.
+> **Definition:** $Z = \frac{Pv}{RT}$. It compares the real specific volume with that of an ideal gas at the same pressure and temperature: $Z = \frac{v_{real}}{v_{ideal}}$
+> **Meaning:** Z = 1 is an ideal gas. Z less than 1 means that the attraction makes the volume smaller. Z larger than 1 means that the size of the molecules makes the volume larger.
+> **Others:** $\frac{RT}{Pv}$ is the fraction turned round. $\frac{P}{\rho g}$ is the pressure head of a liquid in metres. $\frac{PT}{Rv}$ has a unit, but Z must be a pure number.
+> **Use:** the gas equation for real gases is Pv = ZRT.
 
 Q. What is the compressibility factor of an ideal gas?
 * 1
 - 0
 - 0.375
 - 1.4
-> Real gases have Z = 1 only at very low pressure. Near the critical point Z is about 0.23 to 0.3.
+> **Reason:** an ideal gas follows Pv = RT at every pressure and temperature. So $Z = \frac{Pv}{RT}$ = **1**, always.
+> **Others:** 0.375 is the critical value of a van der Waals gas (3 ÷ 8). 1.4 is the ratio of the specific heats γ of air. Z = 0 would mean a gas without any volume.
+> **Real gases:** Z comes to 1 when the pressure goes to zero. At the critical point it is only about 0.23 to 0.3.
+> **Remember:** Z = 1 does not prove that a gas is ideal. A real gas can have Z = 1 at one single state, where attraction and size just balance each other.
 
 Q. The van der Waals equation is
 * $\left(P + \frac{a}{v^2}\right)(v - b) = RT$
 - $\left(P - \frac{a}{v^2}\right)(v + b) = RT$
 - $\left(P + \frac{a}{v}\right)(v - b) = RT$
 - $\left(P + \frac{b}{v^2}\right)(v - a) = RT$
-> It corrects the ideal gas law twice: for the attraction of the molecules and for their own volume.
+> **Starting point:** the ideal gas law Pv = RT.
+> **Correction of the pressure:** the molecules attract each other and hit the wall with less force. So the measured P is too small, and $\frac{a}{v^2}$ is **added**.
+> **Correction of the volume:** the molecules themselves take up room. Only the free space v − b is left for their motion, so b is **subtracted**.
+> **Result:** $\left(P + \frac{a}{v^2}\right)(v - b) = RT$
+> **Others:** they have wrong signs, a and b in the wrong places, or v without the square. The square is needed because the attraction grows with the density twice.
+> **Check:** for very large v both corrections vanish and Pv = RT is left.
 
 Q. What does the constant a of the van der Waals equation stand for?
 * Attraction between the molecules
 - Volume of the molecules
 - Mass of the molecules
 - Speed of the molecules
-> The attraction lowers the pressure on the wall, so $\frac{a}{v^2}$ is added to P. The constant b stands for the volume of the molecules.
+> **Constant a:** it stands for the **attraction** between the molecules. They pull each other back before they hit the wall, so the pressure on the wall is smaller than in an ideal gas. Therefore $\frac{a}{v^2}$ is added to P.
+> **Constant b:** it stands for the volume of the molecules (excluded volume) and is subtracted from v.
+> **Others:** mass and speed of the molecules are already contained in R and T.
+> **Example:** gases that are easy to make liquid, such as steam, ammonia and carbon dioxide, have a large a. Helium has a very small one and becomes liquid only near 4 K.
+> **Remember:** **a** as in **a**ttraction, **b** as in **b**ulk.
 
 Q. What is the critical compressibility factor of a van der Waals gas?
 * 0.375
 - 1
 - 0.27
 - 0.5
-> $Z_c = \frac{P_c v_c}{R T_c} = \frac{3}{8}$. Real gases have smaller values, water for example 0.23.
+> **Values at the critical point:** $v_c = 3b$, $T_c = \frac{8a}{27Rb}$, $P_c = \frac{a}{27b^2}$
+> **Step 1:** $P_c v_c = \frac{a}{27b^2} \times 3b = \frac{a}{9b}$
+> **Step 2:** $R T_c = \frac{8a}{27b}$
+> **Step 3:** $Z_c = \frac{a}{9b} \times \frac{27b}{8a} = \frac{27}{72} = \frac{3}{8}$ = **0.375**.
+> **Meaning:** a and b cancel out, so the value is the same for every van der Waals gas.
+> **Others:** 1 belongs to the ideal gas. About 0.27 is a typical value of real gases, and water has only 0.23. So the van der Waals equation is not exact near the critical point.
 = 3 / 8 == .375
 
 Q. In terms of the van der Waals constant b, the critical specific volume is
@@ -349,7 +527,12 @@ Q. In terms of the van der Waals constant b, the critical specific volume is
 - b
 - 2b
 - 8b
-> Also $T_c = \frac{8a}{27Rb}$ and $P_c = \frac{a}{27b^2}$.
+> **Conditions:** at the critical point the first and the second derivative of P with respect to v are zero, with $P = \frac{RT}{v - b} - \frac{a}{v^2}$
+> **Step 1:** first derivative zero: $\frac{RT}{(v-b)^2} = \frac{2a}{v^3}$
+> **Step 2:** second derivative zero: $\frac{2RT}{(v-b)^3} = \frac{6a}{v^4}$
+> **Step 3:** divide the first by the second: $\frac{v - b}{2} = \frac{v}{3}$, so 3v − 3b = 2v and $v_c$ = **3b**.
+> **Also:** $T_c = \frac{8a}{27Rb}$ and $P_c = \frac{a}{27b^2}$
+> **Others:** v = b would leave no free space at all, and the pressure would be infinite.
 = near((1 / 27) * 3 / (8 / 27), 3 / 8)
 
 Q. At the critical point the critical isotherm on a P–v diagram has
@@ -357,21 +540,34 @@ Q. At the critical point the critical isotherm on a P–v diagram has
 - a vertical tangent
 - a maximum
 - a minimum
-> $\left(\frac{\partial P}{\partial v}\right)_T = 0$ and $\left(\frac{\partial^2 P}{\partial v^2}\right)_T = 0$. The constants a and b are found from these two conditions.
+> **Below the critical temperature:** each isotherm has a horizontal part in the wet region, where the gas becomes liquid. This part gets shorter when the temperature rises.
+> **Critical isotherm:** the horizontal part has shrunk to one point. Here the curve is flat (**horizontal tangent**) and changes its curvature (**point of inflection**).
+> **Formulas:** $\left(\frac{\partial P}{\partial v}\right)_T = 0$ and $\left(\frac{\partial^2 P}{\partial v^2}\right)_T = 0$
+> **Others:** it is no maximum and no minimum, because the pressure falls with growing volume on both sides of the point. A vertical tangent would mean a fluid that cannot be compressed.
+> **Use:** the two conditions give the van der Waals constants a and b from $T_c$ and $P_c$.
 
 Q. Different gases at the same reduced pressure and reduced temperature have nearly the same Z. This is the law of
 * corresponding states
 - partial pressures
 - partial volumes
 - equal volumes
-> So one chart of Z can be used for many gases.
+> **Reduced values:** $P_r = \frac{P}{P_c}$ and $T_r = \frac{T}{T_c}$. They tell how far a gas is from its own critical point.
+> **Law of corresponding states:** gases with the same $P_r$ and $T_r$ have nearly the same compressibility factor Z. They behave alike.
+> **Use:** one single chart (the generalised compressibility chart) is enough for many gases.
+> **Others:** the law of partial pressures is Dalton's law and that of partial volumes is Amagat's law. Both are about mixtures. Equal volumes with equal numbers of molecules belong to Avogadro's law.
+> **Remember:** the reduced temperature must be calculated with kelvin.
 
 Q. Steam has a pressure of 110.5 bar. The critical pressure is 221 bar. What is its reduced pressure?
 * 0.5
 - 2
 - 110.5
 - 331.5
-> Reduced pressure = pressure ÷ critical pressure. The reduced temperature is made in the same way, in kelvin.
+> **Given:** P = 110.5 bar, $P_c$ = 221 bar.
+> **Formula:** reduced pressure $P_r = \frac{P}{P_c}$
+> **Calculation:** $P_r$ = 110.5 ÷ 221 = **0.5**. It has no unit.
+> **Typical mistakes:** 2 comes from turning the fraction round, and 331.5 from adding the two pressures. 110.5 is the pressure itself.
+> **Meaning:** the steam is at half of its critical pressure. At $P_r$ = 1 it would be at the critical pressure.
+> **Remember:** the reduced temperature is made in the same way, T ÷ $T_c$, but both must be in kelvin. For steam $T_c$ = 647 K.
 = 110.5 / 221 == .5
 
 Q. Dalton's law says that the pressure of a mixture of ideal gases is
@@ -379,21 +575,34 @@ Q. Dalton's law says that the pressure of a mixture of ideal gases is
 - the product of the partial pressures
 - the mean of the partial pressures
 - the largest of the partial pressures
-> Each gas behaves as if it were alone in the whole volume.
+> **Dalton's law:** $P = p_1 + p_2 + p_3 + \dots$ The partial pressure is the pressure that a gas would have if it were alone in the whole volume at the same temperature.
+> **Why a sum:** the molecules of ideal gases do not influence each other. Each kind hits the wall as if the others were not there, and the forces add up.
+> **Example:** air at 100 kPa: nitrogen and the rest 79 kPa, oxygen 21 kPa.
+> **Others:** a product of pressures would not even have the unit of a pressure. The mean and the largest value would both be smaller than the real total.
+> **Use:** partial pressure = mole fraction × total pressure. Moist air is treated as dry air + vapour.
 
 Q. Amagat's law of gas mixtures is about adding up
 * partial volumes
 - partial pressures
 - temperatures
 - specific heats
-> Each partial volume is the volume of one gas at the pressure and temperature of the mixture.
+> **Amagat's law:** the volume of a mixture is the sum of the **partial volumes**: $V = V_1 + V_2 + \dots$
+> **Partial volume:** the volume that one gas would have alone at the pressure and the temperature of the mixture.
+> **Others:** adding up partial pressures is Dalton's law. Temperatures are never added, because all parts of the mixture have the same one. Specific heats are averaged with the masses, they are not simply added.
+> **Compare:** Dalton: same V and T, the pressures are added. Amagat: same P and T, the volumes are added.
+> **Remember:** for ideal gases both laws are exact, and volume fraction = mole fraction.
 
 Q. The mole fraction of oxygen in air is 0.21. What is its partial pressure at 100 kPa?
 * 21 kPa
 - 79 kPa
 - 23 kPa
 - 100 kPa
-> Partial pressure = mole fraction × total pressure. On high mountains the total pressure is lower, and so climbers get less oxygen.
+> **Given:** mole fraction of oxygen y = 0.21, total pressure P = 100 kPa.
+> **Formula:** partial pressure $p = y P$ (Dalton's law for ideal gases).
+> **Calculation:** p = 0.21 × 100 = **21 kPa**.
+> **Typical mistakes:** 79 kPa is the share of nitrogen and the other gases. 23 kPa uses the mass fraction of oxygen (23%) in place of the mole fraction.
+> **Example:** on a high mountain the total pressure is lower. The share of oxygen is still 21%, but its partial pressure is smaller, so climbers get less oxygen.
+> **Remember:** mole fraction goes with pressure and volume, mass fraction does not.
 = near(.21 * 100, 21)
 
 Q. A mixture has 2 kmol of nitrogen (M = 28) and 3 kmol of carbon dioxide (M = 44). What is its molar mass?
@@ -401,7 +610,13 @@ Q. A mixture has 2 kmol of nitrogen (M = 28) and 3 kmol of carbon dioxide (M = 4
 - 36 kg/kmol
 - 34.4 kg/kmol
 - 72 kg/kmol
-> (2 × 28 + 3 × 44) ÷ 5 = 188 ÷ 5 = 37.6.
+> **Given:** 2 kmol of nitrogen (M = 28) and 3 kmol of carbon dioxide (M = 44).
+> **Formula:** molar mass = total mass ÷ total number of kmol.
+> **Step 1:** mass of nitrogen = 2 × 28 = 56 kg, mass of carbon dioxide = 3 × 44 = 132 kg.
+> **Step 2:** total mass = 188 kg, total amount = 5 kmol.
+> **Step 3:** M = 188 ÷ 5 = **37.6 kg/kmol**.
+> **Typical mistakes:** 36 is the simple mean of 28 and 44. 34.4 takes the two amounts the wrong way round (3 × 28 + 2 × 44). 72 is only the sum 28 + 44.
+> **Remember:** the result must lie between 28 and 44, and nearer to the gas with more kmol.
 = near((56 + 132) / 5, 37.6)
 
 Q. In a mixture of ideal gases, the volume fraction of each gas is equal to its
@@ -409,14 +624,23 @@ Q. In a mixture of ideal gases, the volume fraction of each gas is equal to its
 - mass fraction
 - density
 - specific heat
-> At the same pressure and temperature, equal volumes hold equal numbers of molecules.
+> **Avogadro's law:** at the same pressure and temperature equal volumes of ideal gases hold equal numbers of molecules.
+> **So:** $\frac{V_i}{V} = \frac{n_i}{n}$, the volume fraction is equal to the **mole fraction**.
+> **Third equal value:** $\frac{p_i}{P}$, the share of the pressure, is the same number too.
+> **Others:** the mass fraction is different, because the molecules have different masses: air has 21% oxygen by volume but 23% by mass. Density and specific heat are no fractions, they have units.
+> **Use:** a gas analysis by volume (as with the Orsat apparatus) gives the mole fractions directly.
 
 Q. What share of the mass of dry air is oxygen?
 * About 23%
 - About 21%
 - About 79%
 - About 32%
-> 21% is its share by volume. By mass it is 0.21 × 32 ÷ 29 = 23%, because oxygen is heavier than nitrogen.
+> **Given:** share of oxygen by volume (mole fraction) = 0.21, M of oxygen = 32, M of air = 29 kg/kmol.
+> **Formula:** mass fraction = mole fraction × $\frac{M_{O_2}}{M_{air}}$
+> **Calculation:** 0.21 × 32 ÷ 29 = 0.23 = **about 23%**.
+> **Why more than 21%:** an oxygen molecule (32) is heavier than the mean molecule of air (29).
+> **Others:** 21% is the share by volume, and 79% is the share of nitrogen and the rest by volume. 32 is the molar mass of oxygen and not a percentage.
+> **Use:** combustion: for 1 kg of oxygen 100 ÷ 23 = 4.35 kg of air are needed.
 = near(.21 * 32 / 28.97, .232)
 
 Q. What is the molar mass of dry air?
@@ -424,7 +648,10 @@ Q. What is the molar mass of dry air?
 - About 18 kg/kmol
 - About 32 kg/kmol
 - About 44 kg/kmol
-> So its gas constant is 8.314 ÷ 28.97 = 0.287 kJ/kg·K.
+> **Calculation:** air has about 21% oxygen (32) and 79% nitrogen (28) by volume. M = 0.21 × 32 + 0.79 × 28 = 6.72 + 22.12 = 28.8 kg/kmol. With the small part of argon (40) it is 28.97, so **about 29**.
+> **Use:** gas constant of air: R = 8.314 ÷ 28.97 = 0.287 kJ/kg·K.
+> **Others:** 18 is the molar mass of water, 32 that of oxygen and 44 that of carbon dioxide.
+> **Remember:** gases with M less than 29 (hydrogen 2, helium 4, methane 16, water vapour 18) are lighter than air and rise. Carbon dioxide (44) is heavier and collects near the floor.
 = near(8.314 / 28.97, .287)
 
 Q. Moist air has a lower density than dry air at the same temperature and pressure. Why?
@@ -432,14 +659,23 @@ Q. Moist air has a lower density than dry air at the same temperature and pressu
 - Water vapour is colder than air
 - Water vapour has a higher pressure
 - Water vapour takes up no room
-> Each molecule of vapour replaces a heavier molecule of air.
+> **Rule:** at the same pressure and temperature equal volumes hold equal numbers of molecules. So each molecule of vapour takes the place of one molecule of air.
+> **Masses:** the vapour molecule has M = 18, the air molecule on average 29. The same volume becomes lighter, so the density falls.
+> **Example:** with 4% of vapour the molar mass is 0.96 × 29 + 0.04 × 18 = 28.6 in place of 29.
+> **Others:** the vapour has the same temperature as the air. Its partial pressure is much lower, not higher. Like every gas it fills the whole room.
+> **Remember:** in daily life we say that damp air is "heavy", but in fact it is lighter than dry air.
 
 Q. A rigid tank holds 1 kg of a gas with R = 0.2 and 1 kg of a gas with R = 0.4 kJ/kg·K. What is R of the mixture?
 * 0.3 kJ/kg·K
 - 0.6 kJ/kg·K
 - 0.2 kJ/kg·K
 - 0.13 kJ/kg·K
-> R of a mixture is the mean by mass: (1 × 0.2 + 1 × 0.4) ÷ 2 = 0.3.
+> **Given:** $m_1$ = 1 kg with $R_1$ = 0.2, $m_2$ = 1 kg with $R_2$ = 0.4 kJ/kg·K.
+> **Formula:** $R = \frac{m_1 R_1 + m_2 R_2}{m_1 + m_2}$
+> **Step 1:** 1 × 0.2 + 1 × 0.4 = 0.6 kJ/K.
+> **Step 2:** R = 0.6 ÷ 2 = **0.3 kJ/kg·K**.
+> **Typical mistakes:** 0.6 forgets to divide by the total mass of 2 kg. 0.13 comes from product ÷ sum, as if it were two resistances in parallel.
+> **Remember:** R, $c_p$ and $c_v$ of a mixture are means weighted with the **mass**. The molar mass M is a mean weighted with the **moles**.
 = near((.2 + .4) / 2, .3)
 
 Q. Z of a gas is 0.8 at a certain state. Compared with an ideal gas at the same P and T, its volume is
@@ -447,28 +683,44 @@ Q. Z of a gas is 0.8 at a certain state. Compared with an ideal gas at the same 
 - 20% larger
 - 80% smaller
 - the same
-> The attraction pulls the molecules closer together. At very high pressure Z becomes larger than 1, because the molecules themselves take up room.
+> **Given:** Z = 0.8.
+> **Rule:** $Z = \frac{v_{real}}{v_{ideal}}$ at the same P and T. So $v_{real} = 0.8 v_{ideal}$
+> **Result:** the volume is 1 − 0.8 = 0.2 = **20% smaller** than that of an ideal gas.
+> **Reason:** the attraction pulls the molecules closer together.
+> **Typical mistake:** 80% smaller. 80% is what is left and not what is missing. 20% larger would belong to Z = 1.2.
+> **Remember:** the density is then larger by the factor 1 ÷ 0.8 = 1.25. At very high pressure Z rises above 1, because the molecules themselves need room.
 
 Q. At the Boyle temperature a real gas
 * follows Boyle's law over a range of pressures
 - turns into a liquid
 - has no pressure
 - has the largest attraction
-> For a van der Waals gas it is $\frac{a}{Rb}$. At this temperature attraction and size balance each other.
+> **Two effects:** the attraction makes the volume of a real gas smaller, the size of the molecules makes it larger. At the Boyle temperature the two effects balance each other at low and moderate pressure.
+> **Result:** Pv stays nearly constant over a range of pressures, just as **Boyle's law** says, and Z is about 1.
+> **Van der Waals gas:** $T_B = \frac{a}{Rb}$. Compare $T_c = \frac{8a}{27Rb}$, so the Boyle temperature is 27 ÷ 8 = 3.4 times the critical temperature.
+> **Others:** the gas cannot turn into liquid there, because it is far above the critical temperature. It has a normal pressure. The attraction has no largest value at this point.
 
 Q. A gas cannot be made liquid by pressure alone when it is above its
 * critical temperature
 - Boyle temperature
 - triple point temperature
 - inversion temperature
-> Nitrogen has a critical temperature of −147 °C, so it must be cooled first. Propane and butane (LPG) turn liquid at room temperature.
+> **Critical temperature:** the highest temperature at which a gas can be made liquid by pressure. Above it the molecules are too fast to stay together, however strongly they are pressed.
+> **Examples:** nitrogen −147 °C, so it must first be cooled below this value. Carbon dioxide 31 °C. Propane and butane (LPG) about 97 °C and 152 °C, so they become liquid under pressure at room temperature.
+> **Others:** at the Boyle temperature a gas follows Boyle's law. At the triple point three phases are together. Below the inversion temperature throttling cools a gas.
+> **Remember:** a fluid below its critical temperature is often called vapour, above it gas.
 
 Q. What is the volume of 2 kg of nitrogen at 100 kPa and 300 K? (R = 0.297 kJ/kg·K)
 * 1.78 m³
 - 0.89 m³
 - 3.56 m³
 - 0.56 m³
-> V = mRT ÷ P = 2 × 0.297 × 300 ÷ 100 = 1.78 m³.
+> **Given:** m = 2 kg, P = 100 kPa, T = 300 K, R = 0.297 kJ/kg·K.
+> **Formula:** PV = mRT, so $V = \frac{mRT}{P}$
+> **Step 1:** mRT = 2 × 0.297 × 300 = 178.2 kJ.
+> **Step 2:** V = 178.2 ÷ 100 = **1.78 m³**.
+> **Typical mistakes:** 0.89 is the volume of 1 kg only. 3.56 takes the mass twice. 0.56 is the fraction turned round, 100 ÷ 178.2.
+> **Units:** kJ ÷ kPa = m³, because 1 kJ = 1 kPa·m³. So with R in kJ the pressure must be in kPa.
 = near(2 * .297 * 300 / 100, 1.782)
 
 Q. The characteristic gas constant of a gas is 0.189 kJ/kg·K. What is its molar mass?
@@ -476,7 +728,11 @@ Q. The characteristic gas constant of a gas is 0.189 kJ/kg·K. What is its molar
 - 28 kg/kmol
 - 32 kg/kmol
 - 18 kg/kmol
-> M = 8.314 ÷ 0.189 = 44. The gas is carbon dioxide.
+> **Given:** R = 0.189 kJ/kg·K, universal gas constant $\bar{R}$ = 8.314 kJ/kmol·K.
+> **Formula:** $R = \frac{\bar{R}}{M}$, so $M = \frac{\bar{R}}{R}$
+> **Calculation:** M = 8.314 ÷ 0.189 = **44 kg/kmol**. The gas can be carbon dioxide: 12 + 2 × 16 = 44.
+> **Others:** 28 is nitrogen (R = 0.297), 32 is oxygen (R = 0.260), 18 is water vapour (R = 0.462).
+> **Remember:** a heavy gas has a small gas constant, a light gas a large one. Hydrogen with M = 2 has R = 4.16 kJ/kg·K.
 = near(8.314 / .189, 44)
 
 Q. A cylinder has gas at 300 K and 10 bar. Half of the mass is let out and the gas is again at 300 K. What is the pressure?
@@ -484,14 +740,25 @@ Q. A cylinder has gas at 300 K and 10 bar. Half of the mass is let out and the g
 - 10 bar
 - 2.5 bar
 - 20 bar
-> At the same volume and temperature, the pressure is proportional to the mass.
+> **Given:** $P_1$ = 10 bar, T = 300 K at the beginning and at the end, V constant, $m_2 = \frac{m_1}{2}$
+> **Formula:** $P = \frac{mRT}{V}$. With the same V, T and R the pressure is proportional to the mass.
+> **Calculation:** $P_2$ = 10 × 1/2 = **5 bar**.
+> **Typical mistakes:** 10 bar would need the whole mass. 20 bar would need twice the mass. 2.5 bar would be a quarter of the mass.
+> **Note:** directly after the gas is let out it is colder, and the pressure is then below 5 bar. It rises to 5 bar when the gas has warmed up to 300 K again.
+> **Remember:** the pressure used here is the absolute pressure.
 
 Q. Two rigid tanks with the same gas at the same temperature are connected: 1 m³ at 5 bar and 4 m³ at 1 bar. What is the final pressure at the same temperature?
 * 1.8 bar
 - 3 bar
 - 6 bar
 - 2.5 bar
-> The mass stays the same: $P = \frac{5 \times 1 + 1 \times 4}{5} = 1.8$ bar.
+> **Given:** tank 1: 1 m³ at 5 bar, tank 2: 4 m³ at 1 bar, the same gas and the same temperature.
+> **Rule:** the mass stays the same: $m = m_1 + m_2$. With $m = \frac{PV}{RT}$ and the same RT it follows that $P_1 V_1 + P_2 V_2 = P (V_1 + V_2)$
+> **Step 1:** 5 × 1 + 1 × 4 = 9 bar·m³.
+> **Step 2:** total volume = 1 + 4 = 5 m³.
+> **Step 3:** P = 9 ÷ 5 = **1.8 bar**.
+> **Typical mistakes:** 3 bar is the simple mean, right only for tanks of equal size. 6 bar is the sum of the pressures.
+> **Remember:** the result lies nearer to the pressure of the larger tank.
 = near((5 + 4) / 5, 1.8)
 
 Q. Steam in the air of a room can be treated as an ideal gas because
@@ -499,35 +766,54 @@ Q. Steam in the air of a room can be treated as an ideal gas because
 - its temperature is very high
 - it is always superheated to 200 °C
 - it has no mass
-> It is only about 1 to 4 kPa. In a boiler at 100 bar steam is far from ideal.
+> **Why:** a gas behaves like an ideal gas when its molecules are far apart, that is at low pressure. The vapour in the air of a room has a partial pressure of only about 1 to 4 kPa, so it is very thin.
+> **Use:** in air conditioning Pv = RT is used for the vapour with R = 8.314 ÷ 18 = 0.462 kJ/kg·K. From this comes the humidity ratio $\omega = 0.622 \frac{p_v}{P - p_v}$
+> **Others:** the temperature of a room is low, not high. The vapour is superheated only slightly, or saturated when the air is at its dew point. Vapour does have mass.
+> **Remember:** steam in a boiler at 100 bar is far from ideal, and there the steam tables are used.
 
 Q. In a mixture of ideal gases, the internal energy is
 * the sum of the internal energies of the gases
 - the product of the internal energies of the gases
 - equal to that of the lightest gas
 - always zero
-> This is the Gibbs–Dalton law. Each gas acts as if it were alone, so U, H and S can be added.
+> **Gibbs–Dalton law:** in a mixture of ideal gases each gas behaves as if it were alone in the whole volume at the temperature of the mixture. So U, H and S of the mixture are the **sums** of the values of the gases.
+> **Formula:** $U = m_1 u_1 + m_2 u_2 + \dots$ and so $c_v = \frac{m_1 c_{v1} + m_2 c_{v2}}{m_1 + m_2}$
+> **Why:** the molecules of ideal gases do not attract each other, so mixing adds no energy of its own.
+> **Others:** a product of energies has no meaning. All gases count, not only the lightest one.
+> **Remember:** for the entropy each gas must be taken at its partial pressure, not at the total pressure.
 
 Q. Why does the temperature stay the same when two ideal gases at the same temperature mix in an insulated tank?
 * Their internal energy does not change
 - Their entropy does not change
 - Their volume becomes zero
 - They react with each other
-> Q = 0 and W = 0, so ΔU = 0. For ideal gases this means that T stays the same. Only the entropy rises.
+> **First law:** the tank is insulated, Q = 0. It is rigid and has no shaft, W = 0. So ΔU = 0, the **internal energy does not change**.
+> **Ideal gas:** U depends only on the temperature. When U stays the same, T stays the same.
+> **Others:** the entropy does change, it increases, because mixing is irreversible. The volume of the tank is not zero. Gases that react would give off or take up heat, and the temperature would change.
+> **Real gases:** here the attraction between the molecules plays a part, and a small change of temperature is possible.
+> **Remember:** mixing at the same T and P: U, H and T are constant, only S rises.
 
 Q. The average kinetic energy of the molecules of an ideal gas depends only on
 * the absolute temperature
 - the pressure
 - the volume
 - the kind of gas
-> It is $\frac{3}{2}kT$ for the motion from place to place. Light molecules must therefore move faster than heavy ones at the same temperature.
+> **Kinetic theory:** the mean kinetic energy of a molecule for the motion from place to place is $\frac{3}{2} k T$, where k is the Boltzmann constant. Only the **absolute temperature** appears in it.
+> **Meaning:** temperature is a measure of the motion of the molecules. At twice the absolute temperature they have twice the energy.
+> **Others:** pressure and volume may change without a change of this energy, as in an isothermal expansion. The kind of gas has no influence either: at the same temperature light and heavy molecules have the same mean energy.
+> **Remember:** equal energy does not mean equal speed. From $\frac{1}{2} m V^2$ it follows that light molecules are faster.
 
 Q. At the same temperature, hydrogen (M = 2) molecules move faster than oxygen (M = 32) molecules by the factor
 * 4
 - 16
 - 2
 - 8
-> The speed is proportional to $\frac{1}{\sqrt{M}}$, and $\sqrt{32 \div 2} = 4$.
+> **Rule:** at the same temperature all molecules have the same mean kinetic energy. So the speed is proportional to $\frac{1}{\sqrt{M}}$
+> **Formula:** $\frac{V_{H_2}}{V_{O_2}} = \sqrt{\frac{M_{O_2}}{M_{H_2}}}$
+> **Step 1:** ratio of the molar masses = 32 ÷ 2 = 16.
+> **Step 2:** square root of 16 = **4**.
+> **Typical mistake:** 16 comes from forgetting the square root, and 8 is half of it.
+> **Compare:** at 300 K the root mean square speed is about 1,930 m/s for hydrogen and 480 m/s for oxygen. This is also why hydrogen leaks so easily.
 = near(sqrt(32 / 2), 4)
 
 Q. Which law says that the rate of diffusion of a gas is inversely proportional to the square root of its density?
@@ -535,21 +821,30 @@ Q. Which law says that the rate of diffusion of a gas is inversely proportional 
 - Boyle's law
 - Dalton's law
 - Henry's law
-> So a light gas such as hydrogen spreads and leaks faster than a heavy one.
+> **Graham's law:** rate of diffusion $\propto \frac{1}{\sqrt{\rho}}$. At the same pressure and temperature the density is proportional to the molar mass, so it is also $\propto \frac{1}{\sqrt{M}}$
+> **Example:** hydrogen (M = 2) spreads $\sqrt{32 \div 2}$ = 4 times as fast as oxygen (M = 32).
+> **Others:** Boyle's law: PV is constant at constant temperature. Dalton's law: the partial pressures add up to the total pressure. Henry's law: the amount of gas dissolved in a liquid is proportional to its partial pressure above the liquid.
+> **Use:** light gases leak through small holes faster than heavy ones.
 
 Q. Air is a mixture. Why can it be treated as a pure substance in an engine cycle?
 * Its composition stays the same while it is a gas
 - It contains only nitrogen
 - It has only one kind of molecule
 - It is always an isolated system
-> As soon as air begins to turn liquid, the composition of liquid and vapour is different, and this no longer holds.
+> **Definition:** for a pure substance only one thing counts: the composition must be the same everywhere and must not change.
+> **Air in an engine cycle:** it stays a gas all the time. Nitrogen, oxygen and the rest stay evenly mixed, so the **composition is constant**, and two properties such as P and T fix the state.
+> **Limit:** when air becomes liquid, the liquid has more oxygen and the vapour more nitrogen. Then air can no longer be treated as a pure substance.
+> **Others:** air is not only nitrogen, it has about 21% oxygen and a little argon, so it has several kinds of molecules. Whether a system is isolated has nothing to do with the substance.
 
 Q. The product PV of an ideal gas at a given temperature, drawn against P, is
 * a horizontal line
 - a vertical line
 - a parabola
 - a line through the origin
-> PV = mRT does not depend on P. Real gases first fall below the line and then rise above it.
+> **Ideal gas:** PV = mRT. At a given temperature the right side is constant, so PV has the same value at every pressure. Drawn against P this is a **horizontal line**.
+> **Others:** a line through the origin is V drawn against T at constant pressure, or P against T at constant volume. A vertical line would mean one single pressure. P drawn against V is a hyperbola and not a parabola.
+> **Real gases:** below the Boyle temperature the curve first falls below the line (attraction) and then rises above it at high pressure (size of the molecules).
+> **Remember:** at a higher temperature the line lies higher. All real gases come back to the ideal value when P goes to zero.
 
 ## Gas power cycles: Otto, Diesel, Dual and Brayton
 
@@ -558,35 +853,53 @@ Q. The Otto cycle is made up of
 - two isentropic and two constant pressure processes
 - two isothermal and two constant volume processes
 - two isothermal and two isentropic processes
-> It is the ideal cycle of the petrol engine. The spark burns the fuel so fast that the piston hardly moves.
+> **The four processes of the Otto cycle:** isentropic compression, heat added at constant volume, isentropic expansion, heat rejected at constant volume.
+> **Why constant volume:** it is the ideal cycle of the petrol engine. The spark burns the mixture so fast that the piston hardly moves in this time.
+> **Others:** two isentropic and two constant pressure processes make the Brayton cycle of the gas turbine. Two isothermal and two constant volume processes make the Stirling cycle. Two isothermal and two isentropic processes make the Carnot cycle.
+> **Remember:** Otto, Diesel, Dual and Brayton all have two isentropic processes. They differ only in the way heat is added and rejected.
 
 Q. In the Diesel cycle, heat is added at
 * constant pressure and rejected at constant volume
 - constant volume and rejected at constant pressure
 - constant pressure and rejected at constant pressure
 - constant volume and rejected at constant volume
-> The fuel is sprayed in while the piston moves down. So the volume grows and the pressure stays nearly the same.
+> **Heat added at constant pressure:** the fuel is sprayed in over a certain time, while the piston already moves down. The burning would raise the pressure, the growing volume would lower it, so the pressure stays nearly the same.
+> **Heat rejected at constant volume:** when the exhaust valve opens at the end of the stroke, the pressure falls suddenly, and the piston hardly moves.
+> **Others:** constant volume for both is the Otto cycle. Constant pressure for both is the Brayton cycle. Heat added at constant volume and rejected at constant pressure belongs to the Atkinson cycle.
+> **Remember:** the Otto and the Diesel cycle differ in only one process, the addition of heat.
 
 Q. In the Dual cycle, heat is added
 * partly at constant volume and partly at constant pressure
 - only at constant volume
 - only at constant pressure
 - at constant temperature
-> Fast diesel engines come closest to it. It is also called the Sabathe or limited pressure cycle.
+> **Dual cycle:** a first part of the heat is added at constant volume, the rest at constant pressure. It has five processes: isentropic compression, heat at constant volume, heat at constant pressure, isentropic expansion, heat rejected at constant volume.
+> **Why:** in a fast diesel engine the fuel sprayed in first burns suddenly (constant volume), and the fuel that follows burns while the piston moves down (constant pressure).
+> **Others:** only constant volume is the Otto cycle, only constant pressure the Diesel cycle. Constant temperature belongs to the Carnot, Stirling and Ericsson cycles.
+> **Remember:** it is also called the mixed, limited pressure or Sabathe cycle. For the same compression ratio and heat its efficiency lies between those of Otto and Diesel.
 
 Q. The efficiency of the air-standard Otto cycle depends on
 * the compression ratio and γ
 - the heat added
 - the highest temperature
 - the size of the engine
-> $\eta = 1 - \frac{1}{r^{\gamma - 1}}$. More fuel gives more work but no better efficiency in this cycle.
+> **Formula:** $\eta = 1 - \frac{1}{r^{\gamma - 1}}$. It contains only the **compression ratio** r and the ratio of the specific heats **γ**.
+> **Example:** air with γ = 1.4: r = 8 gives 56.5%, r = 10 gives 60.2%.
+> **Others:** more heat raises the highest temperature and the work, but the heat rejected grows in the same proportion. So the efficiency stays the same. The size of the engine changes only the power.
+> **In practice:** r cannot be raised as one likes, because the petrol engine begins to knock.
+> **Remember:** the Diesel cycle needs the cut-off ratio as a third value.
 
 Q. An engine has a swept volume of 700 cm³ and a clearance volume of 100 cm³. What is the compression ratio?
 * 8
 - 7
 - 6
 - 0.14
-> $r = \frac{700 + 100}{100} = 8$. Forgetting the clearance volume in the sum gives the wrong answer 7.
+> **Given:** swept volume $V_s$ = 700 cm³, clearance volume $V_c$ = 100 cm³.
+> **Formula:** $r = \frac{V_s + V_c}{V_c}$, the largest volume divided by the smallest volume.
+> **Step 1:** largest volume = 700 + 100 = 800 cm³.
+> **Step 2:** r = 800 ÷ 100 = **8**.
+> **Typical mistakes:** 7 is only 700 ÷ 100, the clearance volume is forgotten in the sum. 0.14 is 100 ÷ 700, and 6 would come from subtracting (700 − 100).
+> **Remember:** the swept volume is the volume between the two dead centres. The clearance volume is what is left above the piston at top dead centre.
 = (700 + 100) / 100 == 8
 
 Q. The compression ratio of an engine is 11 and its swept volume is 500 cm³. What is the clearance volume?
@@ -594,7 +907,12 @@ Q. The compression ratio of an engine is 11 and its swept volume is 500 cm³. Wh
 - 45.5 cm³
 - 55 cm³
 - 5.5 cm³
-> $r - 1 = \frac{V_s}{V_c}$, so $V_c = \frac{500}{10} = 50$ cm³.
+> **Given:** r = 11, swept volume $V_s$ = 500 cm³.
+> **Formula:** $r = \frac{V_s + V_c}{V_c} = 1 + \frac{V_s}{V_c}$, so $V_c = \frac{V_s}{r - 1}$
+> **Step 1:** r − 1 = 11 − 1 = 10.
+> **Step 2:** $V_c$ = 500 ÷ 10 = **50 cm³**.
+> **Check:** (500 + 50) ÷ 50 = 11.
+> **Typical mistake:** 45.5 comes from 500 ÷ 11. This forgets that the clearance volume is also a part of the whole volume. 55 is 1/10 of the whole volume 550, and not the clearance.
 = near(500 / 10, 50)
 
 Q. In an Otto cycle the air is at 300 K before and at 750 K after the compression. What is the efficiency?
@@ -602,7 +920,12 @@ Q. In an Otto cycle the air is at 300 K before and at 750 K after the compressio
 - 40%
 - 75%
 - 25%
-> $\eta = 1 - \frac{T_1}{T_2} = 1 - \frac{300}{750} = 0.6$.
+> **Given:** before compression $T_1$ = 300 K, after compression $T_2$ = 750 K.
+> **Formula:** $\eta = 1 - \frac{1}{r^{\gamma - 1}}$. For the isentropic compression $r^{\gamma - 1} = \frac{T_2}{T_1}$, so $\eta = 1 - \frac{T_1}{T_2}$
+> **Step 1:** 300 ÷ 750 = 0.4.
+> **Step 2:** η = 1 − 0.4 = 0.6 = **60%**.
+> **Typical mistake:** 40% is only the quotient 300 ÷ 750, the share of the heat that is rejected.
+> **Remember:** this looks like the Carnot formula, but $T_2$ is the temperature after the compression and not the highest temperature of the cycle. So the Carnot efficiency is higher.
 = near(1 - 300 / 750, .6)
 
 Q. The cut-off ratio of a Diesel cycle is the ratio of the volumes
@@ -610,49 +933,78 @@ Q. The cut-off ratio of a Diesel cycle is the ratio of the volumes
 - before and after the compression
 - of the cylinder and the clearance
 - after and before the expansion
-> It tells how long the fuel is sprayed in. At full load it is larger than at part load.
+> **Definition:** cut-off ratio $\rho = \frac{V_3}{V_2}$, the volume **after** the heat addition divided by the volume **before** it.
+> **Meaning:** it tells how far the piston has moved when the supply of fuel is cut off. More fuel means a later cut-off and a larger ρ. At full load it is larger than at part load.
+> **Others:** the volumes before and after the compression give the compression ratio. After and before the expansion gives the expansion ratio. Cylinder and clearance are again the compression ratio.
+> **At constant pressure:** $\rho = \frac{T_3}{T_2}$ too.
+> **Remember:** compression ratio = cut-off ratio × expansion ratio.
 
 Q. The cut-off ratio of a Diesel cycle is made larger. Its air-standard efficiency
 * falls
 - rises
 - stays the same
 - becomes that of the Otto cycle
-> When the cut-off ratio goes to 1, the efficiency becomes that of the Otto cycle with the same compression ratio. So diesel engines are good at part load.
+> **Formula:** $\eta = 1 - \frac{1}{r^{\gamma - 1}} \times \frac{\rho^{\gamma} - 1}{\gamma (\rho - 1)}$
+> **Effect of ρ:** the second fraction is 1 for ρ = 1 and grows with ρ. So a larger cut-off ratio makes the efficiency **fall**.
+> **Example with r = 18, γ = 1.4:** ρ = 1.5: 65.6%, ρ = 2: 63.2%, ρ = 3: 58.9%.
+> **Reason:** the heat that is added late is followed by only a short expansion, so less of it is turned into work.
+> **Others:** the efficiency of the Otto cycle is reached when ρ goes down to 1, not when it grows.
+> **Use:** at part load the cut-off is early. So diesel engines are good at part load.
 
 Q. For the same highest pressure and highest temperature, which cycle has the best efficiency?
 * Diesel
 - Otto
 - Dual
 - All three are equal
-> Then the order is Diesel > Dual > Otto. For the same compression ratio and heat it is the other way round.
+> **Picture:** draw the cycles on one T–s diagram. With the same highest pressure and temperature the expansion begins at the same point, and the heat rejected is the same for all three.
+> **Heat added:** the Diesel cycle has the highest compression ratio here, so its line of heat addition lies highest. The area under it is the largest: it takes in the most heat and rejects the same.
+> **Result:** $\eta = 1 - \frac{Q_2}{Q_1}$ is best for the **Diesel** cycle: Diesel, then Dual, then Otto.
+> **Trap:** for the same compression ratio and the same heat the order is the other way round: Otto, then Dual, then Diesel.
+> **Remember:** always read first which values are kept the same.
 
 Q. What is the usual compression ratio of a diesel engine?
 * 14 to 22
 - 2 to 4
 - 6 to 11
 - 40 to 60
-> The air must get so hot that the fuel burns without a spark. Petrol engines have about 6 to 11, because a higher value makes them knock.
+> **Why so high:** a diesel engine has no spark plug. The air alone must become so hot by compression that the fuel burns by itself. With a ratio of 18 air of 300 K reaches about 950 K in the ideal case.
+> **Others:** 6 to 11 is usual for petrol engines. They compress the mixture of air and fuel, and a higher ratio would make them knock. With 2 to 4 the air would stay too cold. 40 to 60 would give such high pressures that the engine would be too heavy.
+> **Remember:** petrol engine: spark ignition and constant volume. Diesel engine: compression ignition and constant pressure. The higher ratio is the main reason for the better efficiency of the diesel engine.
 
 Q. The Brayton (Joule) cycle is made up of
 * two isentropic and two constant pressure processes
 - two isentropic and two constant volume processes
 - two isothermal and two constant pressure processes
 - two isothermal and two constant volume processes
-> It is the ideal cycle of the gas turbine and of the jet engine: compressor, combustion chamber, turbine.
+> **The four processes of the Brayton cycle:** isentropic compression (compressor), heat added at constant pressure (combustion chamber), isentropic expansion (turbine), heat rejected at constant pressure.
+> **Why constant pressure:** the gas flows through the combustion chamber steadily. It is open at both ends, so the pressure does not rise.
+> **Others:** two isentropic and two constant volume processes: Otto. Two isothermal and two constant pressure processes: Ericsson. Two isothermal and two constant volume processes: Stirling.
+> **Use:** gas turbines and jet engines. It is also called the Joule cycle.
+> **Remember:** the Rankine cycle has the same four kinds of processes, but its fluid changes between water and steam.
 
 Q. The efficiency of the ideal Brayton cycle with the pressure ratio $r_p$ is
 * $1 - \frac{1}{r_p^{(\gamma - 1)/\gamma}}$
 - $1 - \frac{1}{r_p^{\gamma - 1}}$
 - $1 - \frac{1}{r_p^{\gamma}}$
 - $1 - r_p^{(\gamma - 1)/\gamma}$
-> The Otto formula has the compression ratio with the exponent γ − 1. Do not mix up the two exponents.
+> **Start:** for constant $c_p$ the efficiency is $\eta = 1 - \frac{T_1}{T_2}$, with $T_1$ before and $T_2$ after the compressor.
+> **Isentropic compression:** $\frac{T_2}{T_1} = r_p^{(\gamma - 1)/\gamma}$
+> **Result:** $\eta = 1 - \frac{1}{r_p^{(\gamma - 1)/\gamma}}$
+> **Example:** for air the exponent is 0.4 ÷ 1.4 = 0.286. A pressure ratio of 10 gives 48.2%.
+> **Others:** the exponent γ − 1 belongs to the **compression ratio** of the Otto cycle (volumes). The form without the fraction 1/... would give a negative value.
+> **Remember:** volumes: γ − 1, pressures: (γ − 1)/γ.
 
 Q. In an ideal Brayton cycle the air is heated from 300 K to 600 K in the compressor. What is the efficiency?
 * 50%
 - 33%
 - 67%
 - 100%
-> $\eta = 1 - \frac{T_1}{T_2} = 1 - \frac{300}{600} = 0.5$.
+> **Given:** before the compressor $T_1$ = 300 K, after the compressor $T_2$ = 600 K.
+> **Formula:** ideal Brayton cycle: $\eta = 1 - \frac{T_1}{T_2}$
+> **Calculation:** η = 1 − 300 ÷ 600 = 1 − 0.5 = **50%**.
+> **Others:** 33% is 300 ÷ 900 and 67% is 600 ÷ 900, but the sum of the two temperatures has no meaning here. 100% is not possible for any heat engine.
+> **Remember:** the temperature before the turbine is not needed. It changes the work per kilogram, but not the efficiency of the ideal cycle.
+> **Check:** the pressure ratio belonging to it is $2^{3.5}$ = 11.3, a usual value.
 = near(1 - 300 / 600, .5)
 
 Q. A regenerator in a gas turbine plant
@@ -660,35 +1012,55 @@ Q. A regenerator in a gas turbine plant
 - cools the air between two compressors
 - heats the gas between two turbines
 - cools the exhaust gas with sea water
-> Less fuel is needed for the same temperature. So the efficiency rises, while the work stays the same.
+> **Regenerator:** a heat exchanger between the compressor and the combustion chamber. The exhaust gas of the turbine is still hot and **heats the compressed air**.
+> **Effect:** less fuel is needed to reach the same temperature before the turbine. The work of turbine and compressor stays the same in the ideal case, so the efficiency rises.
+> **Condition:** the exhaust gas must be hotter than the air after the compressor. At a very high pressure ratio this is no longer so, and a regenerator is useless.
+> **Others:** cooling between two compressors is intercooling, heating between two turbines is reheating. Cooling the exhaust gas with sea water would only waste its heat.
 
 Q. Intercooling between two compressors of a gas turbine plant
 * lowers the work of compression
 - raises the work of compression
 - lowers the work of the turbine
 - raises the temperature of the air
-> Cool air has a small volume, and $\int v\,dP$ gets smaller. Alone it does not raise the efficiency, because more fuel is needed to heat the colder air.
+> **Why:** the work of a compressor per kg is $\int v\,dP$. Cooling the air between the two stages makes its volume smaller, so the second stage needs **less work**.
+> **Efficiency:** intercooling alone does not raise the efficiency of the ideal cycle. The air enters the combustion chamber colder, so more fuel is needed. Together with a regenerator the efficiency does rise.
+> **Others:** the work of the turbine does not change. The temperature of the air falls and does not rise.
+> **Best pressure between the stages:** $P_i = \sqrt{P_1 P_2}$, when the air is cooled back to its first temperature.
+> **Remember:** less compressor work means more net work from each kilogram of air.
 
 Q. Reheating between two turbines of a gas turbine plant raises mainly
 * the work of the turbines
 - the work of the compressor
 - the compression ratio
 - the mass of the air
-> The gas has a larger volume in the second turbine. Reheating helps the efficiency only together with a regenerator.
+> **Reheating:** the gas expands in a first turbine, is heated again at constant pressure and expands in a second turbine.
+> **Why more work:** the work of a flow machine per kg is $\int v\,dP$. The reheated gas is hotter and has a larger volume, so the second stage gives **more work**.
+> **Efficiency:** reheating alone lowers the efficiency of the ideal cycle, because the extra heat is added at a low pressure ratio. Together with a regenerator it helps, as the exhaust gas is hotter.
+> **Others:** the compressor, its ratio and the mass of the air are not changed by something that happens after them.
+> **Remember:** intercooling lowers the compressor work, reheating raises the turbine work. Both raise the net work.
 
 Q. The back work ratio of a gas turbine plant is
 * compressor work ÷ turbine work
 - turbine work ÷ compressor work
 - net work ÷ heat added
 - heat rejected ÷ heat added
-> It is often 40% to 60%. In a steam plant it is only about 1%, because a pump moves a liquid.
+> **Definition:** back work ratio = $\frac{W_{compressor}}{W_{turbine}}$. It tells what part of the turbine work is used up by the plant's own compressor.
+> **Size:** often 40% to 60% in a gas turbine plant. In a steam plant it is only about 1%, because the pump moves water, whose volume is very small.
+> **Example:** turbine 600 kJ/kg, compressor 350 kJ/kg: 350 ÷ 600 = 58%.
+> **Others:** net work ÷ heat added is the efficiency. Heat rejected ÷ heat added is 1 − η. Turbine work ÷ compressor work is the value turned round and is larger than 1.
+> **Remember:** because of the high back work ratio a bad compressor does great harm to a gas turbine.
 
 Q. A gas turbine gives 600 kJ/kg and its compressor takes 350 kJ/kg. The heat added is 1,000 kJ/kg. What is the efficiency?
 * 25%
 - 60%
 - 35%
 - 95%
-> Net work = 600 − 350 = 250 kJ/kg, and 250 ÷ 1,000 = 25%.
+> **Given:** turbine work 600 kJ/kg, compressor work 350 kJ/kg, heat added 1,000 kJ/kg.
+> **Step 1:** net work = 600 − 350 = 250 kJ/kg.
+> **Step 2:** η = 250 ÷ 1,000 = **25%**.
+> **Typical mistakes:** 60% uses the turbine work alone and forgets the compressor. 35% uses only the compressor work. 95% adds the two works.
+> **First law:** heat rejected = 1,000 − 250 = 750 kJ/kg.
+> **Remember:** the turbine drives the compressor. Only what is left over goes to the generator.
 = (600 - 350) / 1000 == .25
 
 Q. For the largest net work of an ideal Brayton cycle between 300 K and 1,200 K, the air should leave the compressor at
@@ -696,7 +1068,12 @@ Q. For the largest net work of an ideal Brayton cycle between 300 K and 1,200 K,
 - 750 K
 - 900 K
 - 450 K
-> $T_2 = \sqrt{T_1 T_3} = \sqrt{300 \times 1200} = 600$ K. The turbine exhaust then has 600 K too.
+> **Given:** lowest temperature $T_1$ = 300 K, highest temperature $T_3$ = 1,200 K.
+> **Formula:** net work $w = c_p \left(T_3 - \frac{T_1 T_3}{T_2} - T_2 + T_1\right)$. Its largest value is where $\frac{dw}{dT_2} = 0$, and this gives $T_2 = \sqrt{T_1 T_3}$
+> **Calculation:** 300 × 1,200 = 360,000, and the square root is **600 K**.
+> **Check:** the turbine outlet has $T_4$ = 300 × 1,200 ÷ 600 = 600 K too. So at the best ratio $T_2 = T_4$.
+> **Typical mistakes:** 750 K is the ordinary mean of 300 and 1,200. 900 K is their difference.
+> **Remember:** the efficiency here is 1 − 300 ÷ 600 = 50%. Largest work is not the same as best efficiency.
 = near(sqrt(300 * 1200), 600)
 
 Q. The Stirling cycle is made up of
@@ -704,35 +1081,55 @@ Q. The Stirling cycle is made up of
 - two isothermal and two constant pressure processes
 - two isentropic and two constant volume processes
 - two isothermal and two isentropic processes
-> Two isothermal and two constant pressure processes make the Ericsson cycle.
+> **Stirling cycle:** isothermal compression, heating at constant volume, isothermal expansion, cooling at constant volume. So it has **two isothermal and two constant volume** processes.
+> **Regenerator:** the heat given off in the cooling at constant volume is stored and used again for the heating at constant volume.
+> **Others:** two isothermal and two constant pressure processes: Ericsson cycle. Two isentropic and two constant volume: Otto cycle. Two isothermal and two isentropic: Carnot cycle.
+> **Use:** Stirling engines work with a heat source from outside. Driven the other way round they cool to very low temperatures.
+> **Remember:** **S**tirling: volume, **E**ricsson: pressure.
 
 Q. Which cycles reach the Carnot efficiency when they have an ideal regenerator?
 * Stirling and Ericsson
 - Otto and Diesel
 - Brayton and Dual
 - Otto and Brayton
-> The regenerator stores the heat of one process and gives it back in the other. So heat from outside comes only at the highest temperature.
+> **Carnot efficiency needs:** all heat from outside is taken in at the highest temperature and rejected at the lowest temperature.
+> **Stirling and Ericsson:** heat is taken in and given off in the two isothermal processes. The heat for the two other processes only goes back and forth in the regenerator. So with an ideal regenerator $\eta = 1 - \frac{T_2}{T_1}$.
+> **Others:** in the Otto, Diesel, Dual and Brayton cycles the heat is added while the temperature rises. Its mean temperature is lower than the highest one, so the efficiency stays below the Carnot value.
+> **Remember:** in practice no regenerator is ideal, and isothermal processes would be very slow.
 
 Q. In the Atkinson cycle
 * the expansion is longer than the compression
 - the compression is longer than the expansion
 - there is no compression
 - heat is added at constant temperature
-> More work is taken out of the hot gas. Many hybrid cars have engines of this kind.
+> **Idea:** in an Otto engine the gas still has some pressure when the exhaust valve opens, and this work is lost. In the Atkinson cycle the **expansion is longer** than the compression, so the gas gives more of its energy to the piston.
+> **Ideal cycle:** isentropic compression, heat added at constant volume, isentropic expansion down to the outside pressure, heat rejected at constant pressure.
+> **In cars:** the intake valve is closed late. A part of the charge is pushed back, so the real compression is shorter than the expansion.
+> **Others:** without compression the efficiency would be poor. Heat at constant temperature belongs to the Carnot, Stirling and Ericsson cycles.
+> **Use:** many hybrid cars, because the efficiency is better, although the power is smaller for the same size.
 
 Q. The mean effective pressure of an engine is
 * net work ÷ swept volume
 - net work ÷ clearance volume
 - highest pressure ÷ 2
 - net work ÷ total volume
-> It is the constant pressure that would do the same work in one stroke. It lets us compare engines of different size.
+> **Definition:** $p_m = \frac{W_{net}}{V_s}$, with the swept volume $V_s$.
+> **Meaning:** it is the constant pressure that would do the same net work during one single stroke. On the P–V diagram the area of the cycle is turned into a rectangle with the same width.
+> **Use:** engines of different size can be compared. A high value means that the cylinder is used well.
+> **Others:** the clearance volume or the total volume is wrong, because the piston sweeps only through $V_s$. Half of the highest pressure is no definition.
+> **Remember the power:** P = $p_m$ × L × A × N × (number of cylinders), where N is the number of working strokes per second.
 
 Q. An engine gives 1 kJ in each cycle. Its swept volume is 1 litre. What is the mean effective pressure?
 * 10 bar
 - 1 bar
 - 100 bar
 - 0.1 bar
-> 1 kJ ÷ 0.001 m³ = 1,000 kPa = 10 bar.
+> **Given:** net work W = 1 kJ, swept volume $V_s$ = 1 litre = 0.001 m³.
+> **Formula:** $p_m = \frac{W}{V_s}$
+> **Step 1:** $p_m$ = 1 kJ ÷ 0.001 m³ = 1,000 kJ/m³ = 1,000 kPa.
+> **Step 2:** 1 bar = 100 kPa, so 1,000 kPa = **10 bar**.
+> **Typical mistakes:** the other values have the same digit and a wrong power of ten. They come from a slip with litres or with kPa and bar.
+> **Remember:** 1 kJ per litre is always 10 bar. This is a usual value for car engines.
 = near(1 / .001 / 100, 10)
 
 Q. Which assumption is made in an air-standard cycle?
@@ -740,35 +1137,54 @@ Q. Which assumption is made in an air-standard cycle?
 - The specific heats rise with temperature
 - Fresh air enters in each cycle
 - Friction slows down the piston
-> The working fluid is a fixed mass of air, an ideal gas with constant specific heats. All processes are reversible.
+> **Air-standard assumptions:** the working fluid is a fixed mass of air that goes round in a closed cycle. Air is an ideal gas with constant specific heats. Compression and expansion are reversible and adiabatic.
+> **Burning:** it is replaced by **heat added from outside**, and the exhaust is replaced by heat rejected to the outside.
+> **Others:** constant, not rising, specific heats are assumed. No fresh air comes in, the same air is used again and again. Friction is left out.
+> **Result:** simple formulas with the right tendency, but the values are higher than those of real engines.
+> **Remember:** when the constant specific heats are taken at room temperature (25 °C), the model is called the cold-air-standard assumption.
 
 Q. Why is the efficiency of a real petrol engine much lower than the air-standard value?
 * Specific heats rise, heat is lost and fuel burns slowly
 - The first law does not hold for it
 - Its compression ratio is always 1
 - It works in an open cycle with a pump
-> At high temperature a part of the gases also breaks up (dissociation), which takes up heat. Real values are around 25% to 35%.
+> **Specific heats rise:** hot gas needs more heat for each degree, so the highest temperature and pressure are lower than calculated.
+> **Heat loss:** the cylinder is cooled, and a part of the heat goes into the cooling water.
+> **Slow burning:** the fuel needs some time, and the piston moves during it. So the heat is not added at exactly constant volume.
+> **More losses:** dissociation of the gases at high temperature, friction, and the work for the exchange of the gas. Real values are around 25% to 35%, while the air-standard value for r = 8 is 56.5%.
+> **Others:** the first law holds for every engine. With a ratio of 1 no engine would give work. An open cycle with a pump is not the cause.
 
 Q. On which cycle does a jet engine work?
 * Brayton
 - Otto
 - Diesel
 - Rankine
-> Its turbine only drives the compressor. The rest of the energy makes a fast jet in the nozzle.
+> **Parts of a jet engine:** diffuser and compressor, combustion chamber, turbine, nozzle. Heat is added at constant pressure between two isentropic processes, and this is the **Brayton** cycle.
+> **Difference to a power plant:** the turbine gives only as much work as the compressor needs. The rest of the expansion takes place in the nozzle and makes a fast jet, which pushes the aircraft forward.
+> **Others:** Otto and Diesel are cycles of piston engines. The Rankine cycle works with water and steam in power stations.
+> **Remember:** the thrust comes from the change of momentum of the gas, mass flow × (jet speed − flight speed), when the pressure at the nozzle outlet is that of the air.
 
 Q. Two Otto engines have the same compression ratio. One works with air (γ = 1.4) and one with helium (γ = 1.67). The better air-standard efficiency belongs to
 * the helium engine
 - the air engine
 - both equally
 - the larger engine
-> A larger γ makes $r^{\gamma - 1}$ larger. Helium engines are not used in cars, as helium is rare and cannot burn.
+> **Formula:** $\eta = 1 - \frac{1}{r^{\gamma - 1}}$. With the same r a larger γ makes $r^{\gamma - 1}$ larger and the efficiency higher.
+> **Example with r = 8:** air (γ = 1.4): 56.5%. Helium (γ = 1.67): 75.2%.
+> **Why:** a gas with one atom in the molecule has no rotation or vibration. The heat goes completely into the motion from place to place, so temperature and pressure rise more strongly.
+> **Others:** they could be equal only for the same γ. The size does not appear in the formula.
+> **Remember:** in practice helium is rare and cannot burn, so this is only a comparison of gases.
 
 Q. In an Otto cycle 1,000 kJ/kg of heat is added and the efficiency is 56.5%. How much heat is rejected?
 * 435 kJ/kg
 - 565 kJ/kg
 - 1,000 kJ/kg
 - 217 kJ/kg
-> Heat rejected = 1,000 × (1 − 0.565) = 435 kJ/kg.
+> **Given:** heat added $q_1$ = 1,000 kJ/kg, η = 56.5% = 0.565.
+> **Step 1:** net work = 0.565 × 1,000 = 565 kJ/kg.
+> **Step 2:** first law for a cycle: $q_2 = q_1 - w$ = 1,000 − 565 = **435 kJ/kg**.
+> **Typical mistake:** 565 is the net work and not the heat rejected. 1,000 would mean that no work is done at all.
+> **Remember:** heat rejected = $q_1 (1 - \eta)$. The efficiency of 56.5% belongs to a compression ratio of 8 with air.
 = near(1000 * (1 - .565), 435)
 
 Q. The expansion ratio of a Diesel cycle is
@@ -776,14 +1192,23 @@ Q. The expansion ratio of a Diesel cycle is
 - larger than its compression ratio
 - equal to its compression ratio
 - equal to 1
-> The expansion begins only after the fuel has been cut off. Compression ratio = expansion ratio × cut-off ratio.
+> **Compression ratio:** $r = \frac{V_1}{V_2}$, over the whole stroke.
+> **Expansion ratio:** $r_e = \frac{V_4}{V_3}$ with $V_4 = V_1$. The expansion begins only at $V_3$, when the fuel has been cut off, and $V_3$ is larger than $V_2$. So $r_e$ is **smaller** than r.
+> **Relation:** $r = r_e \times \rho$, with the cut-off ratio $\rho = \frac{V_3}{V_2}$ larger than 1.
+> **Others:** both are equal in the Otto cycle, where the heat is added at constant volume. A larger expansion ratio belongs to the Atkinson cycle. A ratio of 1 would mean no expansion.
+> **Example:** r = 18 and ρ = 2 give $r_e$ = 9.
 
 Q. A Diesel cycle has a compression ratio of 18 and a cut-off ratio of 2. What is its expansion ratio?
 * 9
 - 36
 - 20
 - 16
-> 18 ÷ 2 = 9.
+> **Given:** compression ratio r = 18, cut-off ratio ρ = 2.
+> **Formula:** $r = \frac{V_1}{V_2}$, $\rho = \frac{V_3}{V_2}$, $r_e = \frac{V_1}{V_3}$. Dividing the first two gives $r_e = \frac{r}{\rho}$
+> **Calculation:** $r_e$ = 18 ÷ 2 = **9**.
+> **Typical mistakes:** 36 multiplies the two values, 20 adds them and 16 subtracts them.
+> **Check:** the expansion ratio of a Diesel cycle must be smaller than its compression ratio, and 9 is smaller than 18.
+> **Remember:** compression ratio = expansion ratio × cut-off ratio.
 = 18 / 2 == 9
 
 Q. The ideal efficiency of a gas turbine at a fixed pressure ratio does not depend on the turbine inlet temperature. What does a higher inlet temperature bring?
@@ -791,42 +1216,66 @@ Q. The ideal efficiency of a gas turbine at a fixed pressure ratio does not depe
 - Less work from each kilogram of air
 - A lower exhaust temperature
 - A lower pressure ratio
-> In a real plant with friction the efficiency rises too. The blades set the limit, so they are cooled and coated.
+> **Efficiency:** $\eta = 1 - \frac{1}{r_p^{(\gamma - 1)/\gamma}}$ has no turbine inlet temperature $T_3$ in it.
+> **Work:** the turbine work is $c_p T_3 \left(1 - \frac{1}{r_p^{(\gamma - 1)/\gamma}}\right)$ and grows with $T_3$, while the compressor work stays the same. So **each kilogram of air gives more net work**, and a smaller machine is enough for the same power.
+> **Others:** the exhaust becomes hotter and not colder, because all temperatures of the expansion are higher. The pressure ratio is set by the compressor.
+> **In a real plant:** the losses count less when the net work is larger, so the efficiency rises too.
+> **Limit:** the turbine blades. They are cooled from inside and coated.
 
 Q. In a closed-cycle gas turbine
 * the same gas goes round again and again
 - fresh air enters all the time
 - the exhaust goes to the chimney
 - no heat is rejected
-> The heat comes through a heat exchanger, so any fuel can be used and helium can be the working gas.
+> **Closed cycle:** the gas leaves the turbine, is cooled in a heat exchanger and returns to the compressor. So **the same gas** is used again and again.
+> **Heat:** it comes through the wall of a heater and not from burning inside. So cheap solid fuel can be used, and the blades stay clean.
+> **Working gas:** helium or another gas with good properties can be chosen, and the whole circuit can work at a higher pressure.
+> **Others:** fresh air all the time and exhaust to the chimney belong to the open cycle. Heat must be rejected in every cycle, otherwise the second law would be broken.
+> **Drawback:** it needs large heat exchangers and cooling water.
 
 Q. The knocking of a petrol engine limits its
 * compression ratio
 - number of cylinders
 - speed
 - cooling water
-> A high compression makes the mixture so hot that it burns by itself. A fuel with a higher octane number allows a higher ratio.
+> **Knocking:** the last part of the mixture ignites by itself before the flame from the spark reaches it. This gives sharp pressure waves, noise and heat, and it can damage the piston.
+> **Connection:** a higher **compression ratio** makes the mixture hotter at the end of the compression, so knocking begins. Therefore petrol engines stay at about 6 to 11.
+> **Others:** the number of cylinders does not matter for it. A higher speed rather reduces knocking, because there is less time for self-ignition. Good cooling also reduces it.
+> **Remedy:** a fuel with a higher octane number allows a higher ratio and so a better efficiency.
+> **Remember:** the diesel engine compresses only air, so it does not have this limit.
 
 Q. Which cycle has the highest efficiency between the same highest and lowest temperatures?
 * Carnot
 - Otto
 - Diesel
 - Brayton
-> In the others heat is taken in at changing temperatures. So their mean temperature of heat addition is lower.
+> **Carnot's theorem:** no engine between two given temperatures can be better than a reversible engine that takes in all heat at the highest and rejects all heat at the lowest temperature: $\eta = 1 - \frac{T_2}{T_1}$
+> **Others:** in the Otto, Diesel and Brayton cycles the heat is added while the gas gets hotter, and it is rejected while the gas cools down. The mean temperature of heat addition is lower than the highest one, and that of heat rejection is higher than the lowest one. So their efficiency is smaller.
+> **Example:** Brayton cycle with 300 K and 1,200 K at the best work: 50%. Carnot: 1 − 300 ÷ 1,200 = 75%.
+> **Remember:** the Carnot cycle is the measure for all others, but it is not built as an engine.
 
 Q. An ideal Otto and an ideal Diesel cycle have the same compression ratio. The Diesel cycle has
 * a lower efficiency
 - a higher efficiency
 - the same efficiency
 - an efficiency of zero
-> Real diesel engines are still better than petrol engines, because their compression ratio is about twice as high.
+> **Formulas:** Otto: $\eta = 1 - \frac{1}{r^{\gamma - 1}}$. Diesel: $\eta = 1 - \frac{1}{r^{\gamma - 1}} \times \frac{\rho^{\gamma} - 1}{\gamma (\rho - 1)}$
+> **Compare:** the additional factor is larger than 1 for every cut-off ratio ρ larger than 1. So more is subtracted, and the Diesel cycle has the **lower efficiency**.
+> **Example with r = 18, ρ = 2:** Otto 68.5%, Diesel 63.2%.
+> **Others:** both are equal only in the limit ρ = 1.
+> **In practice:** petrol engines cannot use a ratio of 18, because they would knock. With about 9 against 18 the diesel engine is the better one: 58.5% against 63.2%.
 
 Q. Air at 1 bar and 300 K is compressed in an Otto cycle with r = 8. What is the pressure after the compression? ($8^{1.4} = 18.4$)
 * 18.4 bar
 - 8 bar
 - 2.3 bar
 - 40 bar
-> $P_2 = P_1 r^{\gamma} = 18.4$ bar. The temperature is $300 \times 8^{0.4} = 689$ K.
+> **Given:** $P_1$ = 1 bar, $T_1$ = 300 K, r = 8, γ = 1.4.
+> **Formula:** isentropic compression: $P_1 V_1^{\gamma} = P_2 V_2^{\gamma}$, so $P_2 = P_1 r^{\gamma}$
+> **Calculation:** $P_2$ = 1 × $8^{1.4}$ = **18.4 bar**.
+> **Temperature:** $T_2 = T_1 r^{\gamma - 1}$ = 300 × 2.3 = 689 K.
+> **Typical mistakes:** 8 bar would be isothermal compression, which has the exponent 1. 2.3 is $8^{0.4}$, the ratio of the temperatures and not of the pressures.
+> **Check:** $\frac{P_2}{P_1} = r \times \frac{T_2}{T_1}$ = 8 × 2.3 = 18.4.
 = near(8 ** 1.4, 18.4) and near(300 * 8 ** .4, 689)
 
 Q. Which of these cycles has an external heat source?
@@ -834,14 +1283,22 @@ Q. Which of these cycles has an external heat source?
 - Otto
 - Diesel
 - Dual
-> A Stirling engine can use sunlight, wood or waste heat. In the others the fuel burns inside the cylinder.
+> **Stirling engine:** the working gas is shut in and never burns. The heat comes through the wall from outside, so the source may be anything hot: sunlight, wood, waste heat.
+> **Others:** the Otto, Diesel and Dual cycles belong to internal combustion engines. Their fuel burns inside the cylinder, in the working gas itself.
+> **Good points:** quiet running, any fuel, clean burning. **Bad points:** heavy and costly heat exchangers and a slow change of the power.
+> **Also with an external source:** the steam plant (Rankine), the Ericsson engine and the closed-cycle gas turbine.
+> **Trap:** in the ideal air-standard cycle the heat is always "added from outside". The question is about the real engines.
 
 Q. The pressure ratio of a gas turbine plant is raised more and more at a fixed highest temperature. The net work
 * first rises and then falls
 - rises all the time
 - falls all the time
 - stays the same
-> At a ratio of 1 and at the highest possible ratio the net work is zero. Between them there is a best value.
+> **At the ratio 1:** there is no compression and no expansion, so the net work is zero.
+> **At the highest possible ratio:** the compressor alone already heats the air to the highest temperature. No heat can be added, and the net work is zero again.
+> **Between:** there must be a largest value, so the net work **first rises and then falls**. It is largest when $T_2 = \sqrt{T_1 T_3}$
+> **Example with 300 K and 1,200 K:** $T_2$ = 450 K gives 250 × $c_p$, 600 K gives 300 × $c_p$, 900 K gives 200 × $c_p$.
+> **Do not mix up:** the efficiency of the ideal cycle keeps rising with the pressure ratio. Only the work has a best value in between.
 
 ## Steam power cycles: Rankine, reheat and regeneration
 
@@ -850,56 +1307,86 @@ Q. The ideal Rankine cycle is made up of
 - two isentropic and two constant volume processes
 - two isothermal and two isentropic processes
 - two isothermal and two constant pressure processes
-> Pump and turbine work isentropically, boiler and condenser at constant pressure. The Brayton cycle has the same four kinds, but its fluid is always a gas.
+> **The four processes of the Rankine cycle:** pump: isentropic compression of the water. Boiler: heat added at constant pressure. Turbine: isentropic expansion of the steam. Condenser: heat rejected at constant pressure.
+> **Why constant pressure:** water and steam flow steadily through boiler and condenser, and no work is done there.
+> **Others:** two isentropic and two constant volume processes: Otto cycle. Two isothermal and two isentropic: Carnot cycle. Two isothermal and two constant pressure: Ericsson cycle.
+> **Compare:** the Brayton cycle has the same four kinds of processes, but its fluid is always a gas. In the Rankine cycle the fluid changes its phase.
 
 Q. In which order does the water or steam flow through a steam power plant?
 * Pump, boiler, turbine, condenser
 - Pump, turbine, boiler, condenser
 - Boiler, condenser, turbine, pump
 - Boiler, pump, turbine, condenser
-> The pump brings the water to the boiler pressure, and the condenser turns the exhaust steam into water again.
+> **Pump:** takes water from the condenser and brings it to the boiler pressure.
+> **Boiler:** heats the water, turns it into steam and superheats it.
+> **Turbine:** the steam expands and drives the generator.
+> **Condenser:** turns the exhaust steam into water again, and the circuit is closed.
+> **Others:** if the steam went from the boiler to the condenser first, its heat would be lost without any work. A turbine directly after the pump would get only cold water.
+> **Remember:** pump and turbine change the pressure, boiler and condenser add and remove the heat.
 
 Q. Which change raises the efficiency of a Rankine cycle?
 * A lower condenser pressure
 - A lower boiler pressure
 - A lower steam temperature
 - A higher condenser temperature
-> Heat is then rejected at a lower temperature. A higher boiler pressure and more superheat also help.
+> **Rule:** $\eta = 1 - \frac{T_2}{T_m}$, with $T_2$ for heat rejection and $T_m$ for the mean temperature of heat addition. The efficiency rises when $T_2$ falls or $T_m$ rises.
+> **Lower condenser pressure:** the steam condenses at a lower temperature, so $T_2$ falls and the efficiency **rises**. Example: at 0.1 bar the steam condenses at 46 °C, at 0.05 bar at 33 °C.
+> **Others:** a lower boiler pressure and a lower steam temperature make $T_m$ smaller. A higher condenser temperature makes $T_2$ larger. All three lower the efficiency.
+> **Remember the good measures:** lower condenser pressure, higher boiler pressure, more superheat, reheating with a high boiler pressure, regeneration.
 
 Q. What is a bad effect of a very low condenser pressure?
 * The steam at the turbine outlet gets wetter
 - The steam at the turbine outlet gets superheated
 - The efficiency falls
 - The boiler pressure rises
-> Water drops wear away the last blades. Air can also leak into the condenser.
+> **Why wetter:** on the T–s diagram the expansion is a vertical line downwards. With a lower condenser pressure it goes deeper into the wet region, so the dryness fraction at the **turbine outlet** falls.
+> **Harm:** the drops wear away the last blades and lower the efficiency of these stages.
+> **More drawbacks:** air can leak into the condenser, because the pressure inside is below that of the atmosphere. The steam has a very large volume and needs long blades.
+> **Others:** a longer expansion cannot end in superheated steam. The efficiency of the cycle rises with a lower condenser pressure. The boiler pressure is set by the pump and boiler.
+> **Limit:** the steam cannot condense below the temperature of the cooling water.
 
 Q. Water drops in the last stages of a turbine cause
 * erosion of the blades
 - a higher boiler pressure
 - a better efficiency
 - a higher speed of the rotor
-> As a rule the dryness fraction at the outlet should not be below about 0.88.
+> **Why:** the blades move very fast in the last stages. The drops are heavy and slow, so the blades hit them with great force again and again. Small pieces of metal break away: **erosion**, mostly at the leading edge near the tip.
+> **Rule for the design:** the dryness fraction at the outlet should not be below about 0.88, so the steam should not have more than about 12% of water.
+> **Others:** the efficiency becomes worse, as the drops brake the rotor. So they do not raise the speed either. The boiler is far away from this place, and its pressure is not influenced.
+> **Remedies:** superheating, reheating, grooves that drain the water, and hard strips on the blade edges.
 
 Q. What is the main purpose of reheating the steam?
 * Drier steam at the turbine outlet
 - A lower boiler pressure
 - A smaller pump
 - A colder condenser
-> Steam leaves the high-pressure turbine, is heated again in the boiler and goes to the low-pressure turbine. The work per kilogram also rises.
+> **How it works:** the steam expands in the high-pressure turbine, goes back to the boiler, is heated again at constant pressure and then expands in the low-pressure turbine.
+> **Purpose:** the second expansion starts farther to the right on the T–s diagram. So it ends with **drier steam**, and the blades are protected.
+> **Gain:** the work per kilogram rises, and the efficiency rises a little too, if the pressure of reheating is well chosen.
+> **Others:** the boiler pressure is not lowered. On the contrary, only reheating makes a very high boiler pressure possible. The pump needs the same work per kilogram, and the condenser is not made colder.
+> **Remember:** reheating is for dryness, regeneration is for efficiency.
 
 Q. In a regenerative Rankine cycle the feed water is heated by
 * steam taken from the turbine
 - flue gas from the chimney only
 - an electric heater
 - water from the condenser pump
-> Some steam is "bled" between the stages. The boiler then gets warmer water, so heat is added at a higher mean temperature.
+> **Regeneration:** a part of the steam is taken out (bled) between the stages of the **turbine** and gives its latent heat to the feed water in a heater.
+> **Why it helps:** the boiler gets warmer water. So the heat from the fuel is added at a higher mean temperature, and the efficiency rises.
+> **Others:** heating with flue gas is done in the economiser. It saves fuel too, but is not what the word regenerative means here. An electric heater would waste high-grade energy. The water from the condenser is the cold feed water itself.
+> **Drawback:** the bled steam does less work, so more steam is needed for each kWh.
 
 Q. Steam enters the turbine with 3,200 kJ/kg and leaves with 2,200 kJ/kg. The feed water has 200 kJ/kg. What is the efficiency without pump work?
 * 33.3%
 - 31.3%
 - 45.5%
 - 68.8%
-> $\eta = \frac{3200 - 2200}{3200 - 200} = \frac{1000}{3000}$.
+> **Given:** turbine inlet $h_1$ = 3,200, turbine outlet $h_2$ = 2,200, feed water $h_f$ = 200 kJ/kg, no pump work.
+> **Step 1:** turbine work = 3,200 − 2,200 = 1,000 kJ/kg.
+> **Step 2:** heat added in the boiler = 3,200 − 200 = 3,000 kJ/kg.
+> **Step 3:** η = 1,000 ÷ 3,000 = 0.333 = **33.3%**.
+> **Typical mistakes:** 31.3% comes from dividing by 3,200, so the heat already in the feed water is forgotten. 45.5% divides by 2,200, and 68.8% is 2,200 ÷ 3,200.
+> **Check:** heat rejected = 2,200 − 200 = 2,000 kJ/kg, and 3,000 − 2,000 = 1,000 kJ/kg.
 = near(1000 / 3000, .333)
 
 Q. The net work of a steam plant is 900 kJ/kg. What is its specific steam consumption?
@@ -907,7 +1394,12 @@ Q. The net work of a steam plant is 900 kJ/kg. What is its specific steam consum
 - 0.25 kg/kWh
 - 9 kg/kWh
 - 3.6 kg/kWh
-> $\frac{3600}{900} = 4$ kg/kWh. A small value means a small turbine and boiler.
+> **Definition:** the specific steam consumption (steam rate) is the mass of steam for 1 kWh of work.
+> **Step 1:** 1 kWh = 1 kW × 3,600 s = 3,600 kJ.
+> **Step 2:** each kilogram gives 900 kJ. So 3,600 ÷ 900 = **4 kg/kWh**.
+> **Typical mistakes:** 0.25 is the fraction turned round (900 ÷ 3,600). 3.6 and 9 are only parts of the numbers in the question.
+> **Meaning:** a small steam consumption means that turbine, boiler and condenser can be small for the same power.
+> **Remember:** specific steam consumption = 3,600 ÷ (net work in kJ/kg).
 = 3600 / 900 == 4
 
 Q. A power station has an efficiency of 36%. What is its heat rate?
@@ -915,7 +1407,12 @@ Q. A power station has an efficiency of 36%. What is its heat rate?
 - 3,600 kJ/kWh
 - 1,296 kJ/kWh
 - 36,000 kJ/kWh
-> Heat rate = 3,600 ÷ 0.36 = 10,000 kJ for each kilowatt-hour. The smaller the heat rate, the better the plant.
+> **Definition:** the heat rate is the heat that the plant needs for 1 kWh of electricity.
+> **Formula:** heat rate = $\frac{3600}{\eta}$ in kJ/kWh, because 1 kWh = 3,600 kJ.
+> **Calculation:** 3,600 ÷ 0.36 = **10,000 kJ/kWh**.
+> **Typical mistakes:** 1,296 comes from multiplying 3,600 by 0.36. 3,600 would need an efficiency of 100%. 36,000 would mean an efficiency of only 10%.
+> **Check:** the heat rate can never be smaller than 3,600 kJ/kWh.
+> **Remember:** the smaller the heat rate, the better the plant.
 = near(3600 / .36, 10000)
 
 Q. Why is the Rankine cycle used for steam and not the Carnot cycle?
@@ -923,21 +1420,34 @@ Q. Why is the Rankine cycle used for steam and not the Carnot cycle?
 - The Carnot cycle has a lower efficiency
 - The Carnot cycle needs no condenser
 - Steam cannot be condensed completely
-> In the Rankine cycle the steam is condensed completely, and a small pump moves only water.
+> **Carnot cycle with steam:** the condensation would have to stop in the middle, and a **wet mixture** of water and steam would have to be compressed. This needs a large machine and much work, the drops harm it, and it is difficult to stop the condensation at just the right point.
+> **Rankine cycle:** the steam is condensed completely. A small pump then moves only water, and this takes about 1% of the turbine work.
+> **Others:** the Carnot cycle has the highest efficiency between two temperatures, not a lower one. It needs a condenser too, because heat must be rejected. Steam can be condensed completely without any trouble.
+> **Also:** superheating at constant temperature, as Carnot would need it, is hardly possible in a real boiler.
 
 Q. The efficiency of a Rankine cycle depends on the mean temperature of heat addition $T_m$ and the temperature of heat rejection $T_2$. It is
 * $1 - \frac{T_2}{T_m}$
 - $1 - \frac{T_m}{T_2}$
 - $\frac{T_2}{T_m}$
 - $\frac{T_m - T_2}{T_2}$
-> Superheating, a higher boiler pressure, reheating and regeneration all work by raising $T_m$.
+> **Step 1:** heat added for 1 kg: $q_1 = T_m \Delta s$. The mean temperature $T_m$ is defined in this way.
+> **Step 2:** heat rejected in the condenser: $q_2 = T_2 \Delta s$, with the same Δs.
+> **Step 3:** $\eta = 1 - \frac{q_2}{q_1} = 1 - \frac{T_2}{T_m}$
+> **Meaning:** it looks like the Carnot formula, but with the mean temperature in place of the highest one.
+> **Others:** $\frac{T_2}{T_m}$ is the share that is rejected. With $\frac{T_m}{T_2}$ the result would be negative. $\frac{T_m - T_2}{T_2}$ has the wrong temperature below the line.
+> **Use:** superheating, a higher boiler pressure and regeneration all work by raising $T_m$.
 
 Q. What is the mean temperature of heat addition when 3,000 kJ/kg of heat raises the entropy by 6 kJ/kg·K?
 * 500 K
 - 18,000 K
 - 300 K
 - 600 K
-> $T_m = \frac{3000}{6} = 500$ K. With a condenser at 300 K the efficiency is 40%.
+> **Given:** heat added $q_1$ = 3,000 kJ/kg, rise of entropy Δs = 6 kJ/kg·K.
+> **Formula:** $q_1 = T_m \Delta s$, so $T_m = \frac{q_1}{\Delta s}$
+> **Calculation:** $T_m$ = 3,000 ÷ 6 = **500 K**.
+> **Use:** with a condenser at 300 K the efficiency is 1 − 300 ÷ 500 = 0.4 = 40%.
+> **Typical mistake:** 18,000 comes from multiplying the two values, and no boiler is as hot as this. 300 K would be the temperature of the condenser.
+> **Remember:** the mean temperature is much lower than the highest steam temperature, because a large part of the heat goes into water that is still cold or boiling.
 = 3000 / 6 == 500 and near(1 - 300 / 500, .4)
 
 Q. In a combined cycle plant, the steam is made with
@@ -945,14 +1455,23 @@ Q. In a combined cycle plant, the steam is made with
 - the cooling water of the condenser
 - solar heat only
 - the heat of a nuclear reactor
-> The gas turbine works at the hot end and the steam turbine at the cold end. Such plants reach about 60%.
+> **Combined cycle:** a gas turbine (Brayton cycle) works at the hot end. Its exhaust gas still has about 500 °C to 600 °C. It goes to a heat recovery steam generator and makes steam for a steam turbine (Rankine cycle).
+> **Gain:** the same fuel gives work twice. Such plants reach an efficiency of about 60%, each part alone only about 35% to 45%.
+> **Others:** the cooling water of the condenser is only slightly warm and cannot make steam. Solar heat and nuclear reactors are sources for other kinds of power stations.
+> **Formula:** $\eta = \eta_1 + \eta_2 - \eta_1 \eta_2$
+> **Remember:** topping cycle = gas turbine, bottoming cycle = steam turbine.
 
 Q. A gas turbine has an efficiency of 40%. Its exhaust heat goes completely to a steam plant with 30%. What is the combined efficiency?
 * 58%
 - 70%
 - 12%
 - 35%
-> $\eta = \eta_1 + \eta_2 - \eta_1 \eta_2$ = 0.4 + 0.3 − 0.12 = 0.58.
+> **Given:** $\eta_1$ = 0.40 (gas turbine), $\eta_2$ = 0.30 (steam plant). Take 100 kJ of fuel heat.
+> **Step 1:** work of the gas turbine = 0.40 × 100 = 40 kJ. Exhaust heat = 60 kJ.
+> **Step 2:** work of the steam plant = 0.30 × 60 = 18 kJ.
+> **Step 3:** together 40 + 18 = 58 kJ out of 100 kJ, so η = **58%**.
+> **Formula:** $\eta = \eta_1 + \eta_2 - \eta_1 \eta_2$ = 0.4 + 0.3 − 0.12 = 0.58.
+> **Typical mistakes:** 70% is the simple sum. It forgets that the steam plant gets only the 60 kJ that are left. 12% is the product and 35% the mean.
 = near(.4 + .3 - .12, .58)
 
 Q. A plant that gives electricity and useful heat from the same fuel is called
@@ -960,98 +1479,148 @@ Q. A plant that gives electricity and useful heat from the same fuel is called
 - a binary vapour plant
 - a pumped storage plant
 - a peak load plant
-> Sugar mills burn bagasse in such plants. More than 80% of the energy of the fuel can be used.
+> **Cogeneration (combined heat and power):** high-pressure steam first drives a turbine and makes electricity. After that its heat is used for a factory or for heating. Both come from the same fuel.
+> **Gain:** the heat that a normal plant gives to the cooling water is used here. More than 80% of the energy of the fuel can be used.
+> **Example:** sugar mills burn bagasse and need both electricity and process steam. Paper and chemical factories do the same.
+> **Others:** a binary vapour plant uses two working fluids, but it gives only electricity. A pumped storage plant stores energy with water. A peak load plant runs only in the hours of high demand.
 
 Q. Which pair of fluids was used in the classic binary vapour cycle?
 * Mercury and water
 - Air and water
 - Helium and oil
 - Ammonia and air
-> Mercury boils at a high temperature with a low pressure. Its condensing heat makes the steam for the lower cycle.
+> **Binary vapour cycle:** two fluids work in two cycles, one above the other. The condenser of the upper cycle is the boiler of the lower one.
+> **Mercury (upper cycle):** it boils at a high temperature with a low pressure, so the heat is added at a high temperature without thick walls.
+> **Water (lower cycle):** the condensing heat of the mercury makes the steam. Water has a suitable vapour pressure at low temperatures.
+> **Others:** air and helium do not condense at usual temperatures, so they cannot be used for a vapour cycle.
+> **Drawbacks:** mercury is poisonous and costly, so such plants are not built any more. Today gas turbine and steam turbine do the same job in the combined cycle.
 
 Q. A boiler that works above 221 bar
 * needs no steam drum
 - needs two steam drums
 - makes only wet steam
 - cannot make superheated steam
-> Water turns into steam there without bubbles. India builds many supercritical units of 660 MW and 800 MW.
+> **Critical pressure of water:** 221 bar. Above it water turns into steam without bubbles, and there is no mixture of water and steam.
+> **Steam drum:** its task is to separate steam from boiling water. As there is nothing to separate, it is **not needed**. Such boilers are once-through boilers: water goes in at one end, superheated steam comes out at the other.
+> **Others:** two drums make even less sense. Wet steam does not exist above the critical pressure. Superheated steam of about 600 °C is just what these boilers make.
+> **Example:** India builds many supercritical units of 660 MW and 800 MW. They need less coal for each kWh.
 
 Q. Compared with the turbine work, the pump work of a steam plant is
 * very small, about 1%
 - about half
 - equal to it
 - larger than it
-> Water has a small specific volume. That is why it is often left out in calculations.
+> **Why so small:** the work of a flow machine per kg is $\int v\,dP$. Water has a very small specific volume, about 0.001 m³/kg.
+> **Example:** raising the pressure by 100 bar = 10,000 kPa takes 0.001 × 10,000 = 10 kJ/kg. The turbine gives about 1,000 kJ/kg, so the pump needs **about 1%**.
+> **Others:** about half is the value for the compressor of a gas turbine plant, because gas has a large volume. If the pump work were equal to or larger than the turbine work, the plant would give nothing.
+> **Remember:** this is the great advantage of the Rankine cycle. In many calculations the pump work is left out.
 
 Q. What does a deaerator in a steam plant do?
 * It removes dissolved oxygen from the feed water
 - It removes ash from the flue gas
 - It removes salt from the steam
 - It removes water from the coal
-> Oxygen would rust the boiler tubes. The deaerator is also an open feed water heater: steam and water mix in it.
+> **Task:** the deaerator removes **dissolved oxygen** and also carbon dioxide from the feed water. Oxygen would corrode (rust) the boiler tubes and make small deep holes in them.
+> **How:** steam heats the water to its boiling temperature. Hot water can hold less gas, and at the boiling point the solubility is nearly zero. So the gases leave and are let out at the top.
+> **Others:** ash is removed from the flue gas by an electrostatic precipitator. Salt in the steam is prevented by good feed water and by the steam drum. Water in the coal is dried out in the coal mill.
+> **Remember:** the deaerator is also an open feed water heater and a store of water before the feed pump.
 
 Q. In an open feed water heater
 * steam and feed water mix directly
 - steam and feed water stay in separate pipes
 - the water is heated by flue gas
 - the water is cooled by air
-> Both must have the same pressure. In a closed heater the steam condenses outside the tubes.
+> **Open heater (direct contact):** the bled steam and the feed water **mix directly**. The steam condenses in the water and gives it all its heat, so the water can reach the saturation temperature.
+> **Condition:** both must have the same pressure. So a separate pump is needed after each open heater.
+> **Others:** separate pipes are the sign of a closed heater: the water flows in tubes and the steam condenses outside. Flue gas heats the water in the economiser. Air would cool the water and not heat it.
+> **Compare:** the open heater is simple, cheap and heats well. The closed heater needs only few pumps, but it is costly and heats less well.
+> **Example:** the deaerator is an open heater.
 
 Q. Why does a steam turbine plant have a condenser?
 * It gives a low pressure at the turbine outlet
 - It raises the pressure of the steam
 - It superheats the steam
 - It cleans the flue gas
-> The steam can expand to about 0.05 to 0.1 bar, and that gives more work. Pure water also comes back to the boiler.
+> **Why:** in the condenser steam turns into water. The volume becomes many thousand times smaller, and so a **low pressure** of about 0.05 to 0.1 bar arises. The steam can expand down to this pressure in place of 1 bar and gives much more work.
+> **Second gain:** the clean water is used again in the boiler.
+> **Others:** the feed pump raises the pressure of the water, the superheater superheats the steam, and the electrostatic precipitator cleans the flue gas.
+> **Limit:** the temperature of the cooling water. At 0.1 bar steam condenses at 46 °C, at 0.05 bar at 33 °C.
+> **Remember:** an air pump or ejector is needed to take out the air that leaks in.
 
 Q. Superheating of the steam in a Rankine cycle
 * raises the efficiency and the dryness at the outlet
 - raises the efficiency but makes the outlet steam wetter
 - lowers the efficiency
 - raises the pressure of the condenser
-> Heat is added at a higher mean temperature. The metal of the tubes sets the limit at about 600 °C.
+> **Efficiency:** in the superheater heat is added at a temperature above the boiling point. So the mean temperature of heat addition $T_m$ rises, and $\eta = 1 - \frac{T_2}{T_m}$ **rises**.
+> **Dryness:** the expansion begins farther to the right on the T–s diagram, so it ends with a **higher dryness fraction**. The blades are protected.
+> **Others:** superheating never makes the outlet wetter. Wetter steam comes from a higher boiler pressure or a lower condenser pressure. The pressure of the condenser depends on the cooling water.
+> **Limit:** the metal of the tubes and blades allows about 600 °C.
+> **Remember:** superheating improves both values at the same time. A higher boiler pressure alone improves only the efficiency.
 
 Q. The boiler pressure is raised at the same steam temperature and condenser pressure. The steam at the turbine outlet
 * gets wetter
 - gets drier
 - keeps its dryness
 - gets superheated
-> The expansion line on the T–s diagram moves to the left. Therefore plants with a high pressure need reheating.
+> **On the T–s diagram:** at a higher pressure and the same temperature the steam has a smaller entropy. The vertical expansion line moves to the left and meets the condenser pressure at a smaller dryness fraction. So the outlet steam **gets wetter**.
+> **Efficiency:** it rises all the same, because the mean temperature of heat addition is higher.
+> **Others:** the steam gets drier when the steam temperature is raised or when it is reheated. Superheated steam at the outlet would need an expansion line much farther to the right.
+> **Use:** plants with a high boiler pressure need reheating, otherwise the last blades would be worn away.
+> **Remember:** higher pressure: better efficiency, wetter steam. Higher temperature: better efficiency, drier steam.
 
 Q. Where is the most heat lost in a steam power plant?
 * In the condenser
 - In the turbine
 - In the pump
 - In the generator
-> More than half of the heat of the steam goes to the cooling water. The second law does not allow us to avoid it.
+> **Heat balance:** of 100 units of heat in the steam about 40 become work. The other 60, more than half, are given to the cooling water **in the condenser**.
+> **Why it cannot be avoided:** the second law demands that every heat engine rejects heat to a cold body (Kelvin–Planck statement).
+> **Others:** the turbine is well insulated, and friction in it only makes the steam a little warmer. The pump needs about 1% of the turbine work. A large generator loses only 1% to 2%.
+> **Do not mix up:** by the second law the largest loss of available energy lies in the boiler, because the hot gas gives its heat to much colder steam. The heat in the condenser is large in amount but of little value.
 
 Q. Which part of a steam plant heats the feed water with the flue gas?
 * Economiser
 - Superheater
 - Air preheater
 - Condenser
-> It saves fuel, as its name says. The air preheater comes after it and warms the air for the fire.
+> **Economiser:** it lies in the path of the flue gas behind the boiler and the superheater. The gas is still hot there and **warms the feed water**. So less fuel is needed, and this explains the name.
+> **Others:** the superheater makes steam hotter, not water. The air preheater warms the air for the fire and comes after the economiser. The condenser cools the exhaust steam of the turbine with water.
+> **Path of the gas:** furnace, superheater, economiser, air preheater, dust filter, chimney.
+> **Limit:** the gas must not become too cold, otherwise acid water condenses from it and eats the metal (dew point of sulphuric acid).
 
 Q. An ideal regenerative cycle with very many heaters would reach
 * the Carnot efficiency between its temperatures
 - an efficiency of 100%
 - half the efficiency of the simple cycle
 - the efficiency of an Otto cycle
-> Heat from outside would then come only at the highest temperature. Real plants use about 5 to 9 heaters.
+> **Ideal regeneration:** with very many heaters the feed water is warmed in very small steps by steam that is only a little hotter. At the end it has the boiling temperature when it enters the boiler.
+> **So:** heat from outside is added only at the highest temperature and rejected only at the lowest. The efficiency becomes $1 - \frac{T_2}{T_1}$, that of **Carnot** (for saturated steam without superheating).
+> **Others:** 100% is forbidden by the second law. Regeneration raises the efficiency of the simple cycle and never halves it. The Otto cycle has nothing to do with steam.
+> **In practice:** each further heater brings less gain but costs money, so real plants use about 5 to 9 heaters.
 
 Q. Bleeding steam from the turbine for feed water heating
 * lowers the work per kg but raises the efficiency
 - raises the work per kg and the efficiency
 - lowers the work per kg and the efficiency
 - raises the work per kg but lowers the efficiency
-> The bled steam does not finish its expansion. But the boiler needs much less heat, and less steam goes to the condenser.
+> **Work falls:** the bled steam leaves the turbine before its expansion is finished. So 1 kg of steam from the boiler gives **less work**.
+> **Efficiency rises:** the bled steam gives its latent heat to the feed water and not to the cooling water. The boiler needs much less heat, and this saving is larger than the loss of work.
+> **Others:** more work for each kilogram comes from reheating and superheating, not from bleeding. If the efficiency fell, nobody would build feed water heaters.
+> **Result:** the steam consumption (kg/kWh) rises, the heat rate (kJ/kWh) falls.
+> **Good side effect:** less steam flows through the last stages and the condenser, so both can be smaller.
 
 Q. A steam plant makes 500 MW of electricity with an efficiency of 40%. How much heat does the boiler have to supply?
 * 1,250 MW
 - 200 MW
 - 750 MW
 - 900 MW
-> 500 ÷ 0.4 = 1,250 MW. The other 750 MW are rejected.
+> **Given:** electric power P = 500 MW, η = 40% = 0.4.
+> **Formula:** $\eta = \frac{P}{Q_1}$, so $Q_1 = \frac{P}{\eta}$
+> **Calculation:** $Q_1$ = 500 ÷ 0.4 = **1,250 MW**.
+> **Heat rejected:** 1,250 − 500 = 750 MW, mostly in the condenser.
+> **Typical mistakes:** 200 MW multiplies 500 by 0.4. 750 MW is the heat that is lost. 900 MW would give an efficiency of 56%.
+> **Check:** the heat supplied must always be larger than the power.
 = near(500 / .4, 1250)
 
 Q. 10 kg/s of steam gives 1,000 kJ/kg of net work. What is the power of the plant?
@@ -1059,7 +1628,12 @@ Q. 10 kg/s of steam gives 1,000 kJ/kg of net work. What is the power of the plan
 - 1 MW
 - 100 MW
 - 100 kW
-> 10 × 1,000 = 10,000 kW.
+> **Given:** mass flow $\dot{m}$ = 10 kg/s, net work w = 1,000 kJ/kg.
+> **Formula:** $P = \dot{m} w$
+> **Step 1:** P = 10 × 1,000 = 10,000 kJ/s.
+> **Step 2:** 1 kJ/s = 1 kW, so P = 10,000 kW = **10 MW**.
+> **Typical mistakes:** the other values have a wrong power of ten. 1 MW = 1,000 kW, so 10,000 kW cannot be 1 MW or 100 MW. 100 kW comes from dividing 1,000 by 10.
+> **Remember:** the heat in the boiler is calculated in the same way: mass flow × rise of the enthalpy.
 = 10 * 1000 == 10000
 
 Q. The organic Rankine cycle works with a fluid such as pentane because it
@@ -1067,33 +1641,54 @@ Q. The organic Rankine cycle works with a fluid such as pentane because it
 - burns in the boiler
 - has no latent heat
 - freezes at 0 °C
-> It can use heat of 80 °C to 200 °C from hot springs, the sun or factories.
+> **Organic Rankine cycle (ORC):** it has the same parts as a steam plant (pump, boiler, turbine, condenser), but the fluid is an organic one such as pentane or a refrigerant.
+> **Why:** it **boils at a low temperature**. Pentane boils at about 36 °C at 1 atm. So heat of only 80 °C to 200 °C is enough to make vapour with a useful pressure.
+> **Others:** the fluid does not burn, it goes round in a closed circuit. It does have a latent heat, though smaller than that of water. The freezing point of 0 °C is that of water and is no advantage.
+> **Use:** hot springs, solar heat and waste heat of factories.
+> **Drawback:** the efficiency is small, often 10% to 20%, because the temperature of the source is low.
 
 Q. What is the work ratio of a power cycle?
 * Net work ÷ turbine work
 - Pump work ÷ turbine work
 - Net work ÷ heat added
 - Turbine work ÷ heat added
-> A Rankine cycle has a work ratio of nearly 1, a gas turbine about 0.5. A high value means that friction does less harm.
+> **Definition:** work ratio = $\frac{W_{turbine} - W_{pump}}{W_{turbine}}$, the **net work divided by the turbine work**.
+> **Size:** in a Rankine cycle nearly 1 (about 0.99), because the pump needs only about 1%. In a gas turbine plant about 0.5, as the compressor takes about half.
+> **Others:** pump work ÷ turbine work is the back work ratio, and work ratio = 1 − back work ratio. Net work ÷ heat added is the efficiency.
+> **Meaning:** with a high work ratio friction in the machines does less harm to the net work.
+> **Example:** turbine 1,000 kJ/kg, pump 10 kJ/kg: 990 ÷ 1,000 = 0.99.
 
 Q. In the T–s diagram of a Rankine cycle, the net work is shown by
 * the enclosed area
 - the area below the condenser line
 - the height of the diagram
 - the length of the boiler line
-> The area below the boiler line is the heat added, and the area below the condenser line is the heat rejected. Their difference is the work.
+> **Rule:** for a reversible process the area under the line on the T–s diagram is the heat.
+> **Boiler line:** the area below it is the heat added $q_1$. **Condenser line:** the area below it is the heat rejected $q_2$.
+> **Net work:** by the first law $w = q_1 - q_2$. The difference of the two areas is the **enclosed area** of the cycle.
+> **Others:** the area below the condenser line alone is the heat that is lost. Heights are differences of temperature, and the length of a line has no meaning of energy.
+> **Use:** every measure that makes the enclosed area larger without making the lost area larger in the same proportion raises the efficiency.
 
 Q. Cooling water in the condenser is colder in winter. The efficiency of the plant is then
 * a little higher
 - a little lower
 - exactly the same
 - zero
-> The steam condenses at a lower temperature and pressure, so the turbine gives more work.
+> **Chain of effects:** colder cooling water lets the steam condense at a lower temperature. To this belongs a lower pressure in the condenser. The steam expands farther, and the turbine gives more work from the same steam.
+> **Formula:** $\eta = 1 - \frac{T_2}{T_m}$. A smaller $T_2$ makes the efficiency **a little higher**.
+> **Example:** with $T_m$ = 500 K and the condenser at 310 K the efficiency is 38%, with the condenser at 300 K it is 40%.
+> **Others:** it would be lower with warmer water, as in summer. It would stay the same only if the condenser temperature did not change. Zero would need $T_2 = T_m$.
+> **Remember:** this is why power stations stand at the sea or at a river if possible.
 
 Q. The coal of a plant has a calorific value of 20 MJ/kg, and the plant needs 10,000 kJ for 1 kWh. How much coal is burnt for 1 kWh?
 * 0.5 kg
 - 2 kg
 - 0.2 kg
 - 5 kg
-> 10,000 ÷ 20,000 = 0.5 kg.
+> **Given:** calorific value of the coal 20 MJ/kg = 20,000 kJ/kg, heat rate 10,000 kJ/kWh.
+> **Formula:** specific coal consumption = heat rate ÷ calorific value.
+> **Calculation:** 10,000 ÷ 20,000 = **0.5 kg** of coal for 1 kWh.
+> **Typical mistakes:** 2 kg is the fraction turned round (20,000 ÷ 10,000). Another frequent slip is to leave the 20 in MJ while the heat rate is in kJ.
+> **Meaning:** the efficiency of this plant is 3,600 ÷ 10,000 = 36%.
+> **Example:** a plant of 500 MW burns 500,000 × 0.5 = 250,000 kg = 250 t of coal in one hour.
 = 10000 / 20000 == .5
