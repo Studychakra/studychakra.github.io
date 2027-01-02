@@ -1,0 +1,1026 @@
+## Boiling and condensation
+
+Q. Boiling happens when a liquid touches a surface that is
+* hotter than the saturation temperature of the liquid
+- colder than the saturation temperature of the liquid
+- at the same temperature as the liquid
+- hotter than the critical temperature
+> The difference $T_s - T_{sat}$ is called the excess temperature.
+
+Q. The difference between evaporation and boiling is that evaporation
+* happens only at the free surface and at any temperature
+- makes bubbles inside the liquid
+- needs a heater
+- happens only at 100 °C
+> Wet clothes dry without boiling. Boiling makes vapour bubbles at a hot surface.
+
+Q. Boiling of a still liquid in a vessel, such as water in a pan, is called
+* pool boiling
+- flow boiling
+- film condensation
+- flash boiling
+> In the tubes of a water-tube boiler, flow (forced convection) boiling takes place.
+
+Q. Which is the right order on the boiling curve when the surface gets hotter and hotter?
+* Free convection, nucleate boiling, transition boiling, film boiling
+- Nucleate boiling, free convection, film boiling, transition boiling
+- Film boiling, transition boiling, nucleate boiling, free convection
+- Free convection, film boiling, nucleate boiling, transition boiling
+> The curve was first measured by Nukiyama in 1934 with a heated wire.
+
+Q. In nucleate boiling, the heat transfer is good because
+* rising bubbles stir the liquid at the surface
+- a film of vapour covers the surface
+- the liquid does not move
+- the surface is cold
+> Most boilers and evaporators work in this region.
+
+Q. In film boiling, the surface is covered by
+* a film of vapour
+- a film of liquid
+- scale
+- ice
+> Vapour conducts heat badly. At very high temperature, radiation through the film becomes important.
+
+Q. The point of the largest heat flux in nucleate boiling is called
+* critical heat flux (burnout point)
+- triple point
+- Leidenfrost point
+- dew point
+> If the heat supply goes on above it, the surface temperature jumps up and the metal may melt.
+
+Q. For water at 1 atm, the critical heat flux is about
+* 1 MW/m²
+- 1 kW/m²
+- 10 W/m²
+- 100 MW/m²
+> It is reached at an excess temperature of about 30 °C.
+
+Q. The point with the lowest heat flux in film boiling is called
+* Leidenfrost point
+- burnout point
+- boiling point
+- critical point
+> Drops of water dance on a pan at this temperature, on a cushion of their own vapour.
+
+Q. Why must the burnout point not be passed in a nuclear reactor or a boiler tube?
+* The surface temperature would rise suddenly and damage the metal
+- The pressure would fall to zero
+- The water would freeze
+- The heat flow would stop completely
+> With an electric heater or nuclear fuel, the heat flux is fixed. So the temperature must rise until the heat can pass the vapour film.
+
+Q. In nucleate boiling, the heat flux grows with the excess temperature ΔT about as
+* $\Delta T^3$
+- $\Delta T$
+- $\sqrt{\Delta T}$
+- $\frac{1}{\Delta T}$
+> This is Rohsenow's equation. A small rise of the surface temperature gives much more heat flow.
+
+Q. Two boilers work in nucleate boiling. In the second one, the excess temperature is twice as large. Its heat flux is about
+* 8 times as large
+- 2 times as large
+- 4 times as large
+- 16 times as large
+> The heat flux grows with the third power of the excess temperature.
+= 2 ** 3 == 8
+
+Q. Why are small scratches on a heating surface helpful for boiling?
+* They hold gas and vapour, from which bubbles start
+- They lower the pressure
+- They cool the surface
+- They stop the bubbles
+> A bubble needs a place to begin. On a very smooth surface the liquid can become superheated.
+
+Q. Inside a small vapour bubble in a liquid, the pressure is larger than outside because of
+* surface tension
+- gravity
+- viscosity
+- radiation
+> $\Delta p = \frac{2\sigma}{r}$. So the liquid around a growing bubble must be slightly superheated.
+
+Q. If the bulk of the liquid is colder than its saturation temperature while bubbles form at the heater, the boiling is called
+* subcooled (local) boiling
+- saturated boiling
+- film boiling
+- flash evaporation
+> The bubbles collapse again in the colder liquid. This makes the singing sound of a kettle.
+
+Q. Water boils at a lower temperature on a high mountain because
+* the air pressure is lower there
+- the air is colder there
+- the water is purer there
+- gravity is larger there
+> In a pressure cooker the pressure is higher, and water boils at about 120 °C.
+
+Q. Condensation happens when vapour touches a surface that is
+* colder than its saturation temperature
+- hotter than its saturation temperature
+- at its saturation temperature
+- wet
+> Drops on a cold glass of water are an example.
+
+Q. In filmwise condensation, the main resistance to heat flow is
+* the film of liquid on the surface
+- the vapour
+- the metal wall
+- the latent heat
+> The heat must pass through it by conduction.
+
+Q. Dropwise condensation takes place on a surface that
+* is not wetted by the liquid
+- is wetted well by the liquid
+- is very hot
+- is porous
+> The drops roll off and leave free metal. Its heat transfer coefficient is about 5 to 10 times that of a film, or even more.
+
+Q. Why is dropwise condensation seldom used in practice?
+* The coating on the surface does not last long
+- It gives a low heat transfer
+- It needs a high pressure
+- It works only with oil
+> So condensers are designed for filmwise condensation, which is also on the safe side.
+
+Q. Who first calculated the laminar film condensation on a vertical plate?
+* Nusselt
+- Fourier
+- Stefan
+- Carnot
+> He did it in 1916. His result gives $h \propto \left(\frac{1}{L \Delta T}\right)^{1/4}$.
+
+Q. In laminar film condensation on a vertical plate, the thickness of the film
+* grows towards the bottom
+- is largest at the top
+- is constant
+- is zero at the bottom
+> More and more liquid flows down. So the local heat transfer coefficient is the largest at the top.
+
+Q. In laminar film condensation on a vertical plate, the thickness of the film at the distance x from the top grows as
+* $x^{1/4}$
+- $x^{1/2}$
+- $x$
+- $x^{1/5}$
+> The local coefficient is $\frac{k}{\delta}$, so it falls with $x^{-1/4}$.
+
+Q. The mean heat transfer coefficient over a vertical plate of height L in laminar film condensation is how many times the local value at its lower end?
+* 4/3
+- 2
+- 3/4
+- 1
+> $h_x \propto x^{-1/4}$, and the mean is $\frac{1}{1 - 1/4}$ times the value at L.
+= near(1 / (1 - 1 / 4), 4 / 3)
+
+Q. The film of condensate on a vertical plate becomes turbulent at a film Reynolds number of about
+* 1,800
+- 100
+- 10⁵
+- 30
+> Waves appear much earlier, at about 30.
+
+Q. Steam condenses on a tube. Which of these lowers the heat transfer?
+* A small amount of air in the steam
+- A lower temperature of the cooling water
+- Removing the liquid quickly
+- Short tubes lying horizontally
+> The air gathers at the cold surface, and the steam must diffuse through it. Air pumps or ejectors remove it.
+
+Q. Condensing steam gives a very high heat transfer coefficient because
+* it gives up its latent heat at the surface
+- it is a good conductor
+- it is very light
+- its specific heat is zero
+> For this reason a burn by steam at 100 °C is worse than one by water at 100 °C.
+
+Q. Horizontal tubes lie below each other in a condenser. The lower tubes have
+* a smaller heat transfer coefficient, as liquid drips on them
+- a larger heat transfer coefficient
+- the same heat transfer coefficient
+- no condensation
+> So the tubes are often placed in staggered rows.
+
+Q. Steam gives up 2,257 kJ/kg when it condenses at 100 °C. How much steam must condense each second for 1,128 kW?
+* 0.5 kg/s
+- 2 kg/s
+- 1 kg/s
+- 0.05 kg/s
+> 1,128 ÷ 2,257 = 0.5 kg/s.
+= near(1128 / 2257, .5)
+
+Q. How much heat flux does a surface with h = 10,000 W/m²·K give to condensate at a temperature difference of 20 °C?
+* 200 kW/m²
+- 20 kW/m²
+- 2 MW/m²
+- 500 W/m²
+> 10,000 × 20 = 200,000 W/m².
+= 10000 * 20 == 200000
+
+Q. The evaporator of a refrigerator takes up heat by
+* boiling of the refrigerant
+- condensation of the refrigerant
+- freezing of the refrigerant
+- radiation only
+> In the condenser at the back the refrigerant gives the heat off again.
+
+Q. What does a heat pipe use to carry much heat with a small temperature difference?
+* Evaporation at one end and condensation at the other
+- A solid rod of copper
+- A pump and cold water
+- A vacuum only
+> The liquid comes back through a wick by capillary action. Laptops and satellites use heat pipes.
+
+Q. The heat flux in film boiling increases again at very high surface temperature mainly because of
+* radiation
+- conduction in the liquid
+- surface tension
+- free convection of the liquid
+> It grows with the fourth power of the absolute temperature.
+
+Q. The ratio of sensible heat to latent heat, used in boiling and condensation, is the
+* Jakob number
+- Mach number
+- Biot number
+- Froude number
+> $Ja = \frac{c_p \Delta T}{h_{fg}}$.
+
+Q. Dew forms on grass in clear nights mainly because
+* the grass loses heat by radiation and gets colder than the dew point
+- the ground sends out water
+- the air pressure rises
+- the grass makes water vapour
+> Under clouds or a roof it gets less cold, so there is less dew.
+
+Q. In the transition region of boiling, the heat flux
+* falls while the surface gets hotter
+- rises while the surface gets hotter
+- stays constant
+- is zero
+> Vapour and liquid touch the surface in turn. This region is not stable.
+
+## Laws of radiation and surface properties
+
+Q. Thermal radiation travels as
+* electromagnetic waves
+- sound waves
+- flow of hot air
+- flow of electrons in a wire
+> It has the speed of light, 3 × 10⁸ m/s in vacuum.
+
+Q. Thermal radiation lies in the range of wavelength of about
+* 0.1 to 100 µm
+- 1 to 100 m
+- 0.01 to 0.1 nm
+- 1 to 10 mm
+> It includes a part of the ultraviolet, all of the visible light and the infrared.
+
+Q. What is the value of the Stefan–Boltzmann constant?
+* 5.67 × 10⁻⁸ W/m²·K⁴
+- 5.67 × 10⁻⁸ W/m²·K
+- 6.67 × 10⁻¹¹ W/m²·K⁴
+- 1.38 × 10⁻²³ W/m²·K⁴
+> The temperature must be put in kelvin.
+
+Q. The absolute temperature of a black body is doubled. Its emissive power becomes
+* 16 times
+- 4 times
+- 8 times
+- 2 times
+> $E_b = \sigma T^4$ and $2^4 = 16$.
+= 2 ** 4 == 16
+
+Q. For an incident radiation, absorptivity α, reflectivity ρ and transmissivity τ are connected by
+* α + ρ + τ = 1
+- α + ρ = τ
+- α ρ τ = 1
+- α = ρ + τ
+> An opaque body has τ = 0, so α + ρ = 1.
+
+Q. A black body has an absorptivity of
+* 1
+- 0
+- 0.5
+- 0.9
+> It takes in all radiation that falls on it, and it sends out more than any other body at the same temperature.
+
+Q. A body that reflects all radiation is called
+* a white body
+- a black body
+- a grey body
+- a transparent body
+> Its reflectivity is 1. A body that lets all radiation through has τ = 1, like thin dry air.
+
+Q. The emissivity of a surface is the ratio of
+* its emissive power to that of a black body at the same temperature
+- its emissive power to its reflectivity
+- its absorbed to its reflected radiation
+- its temperature to that of a black body
+> It lies between 0 and 1. Polished silver has about 0.02, and black paint about 0.95.
+
+Q. Kirchhoff's law says that, in thermal equilibrium,
+* emissivity is equal to absorptivity
+- emissivity is equal to reflectivity
+- emissivity + absorptivity = 1
+- emissivity is always 1
+> A good absorber is also a good emitter.
+
+Q. Wien's displacement law gives
+* the wavelength at which a black body radiates most strongly
+- the total energy that a black body sends out
+- the direction of radiation
+- the emissivity of a metal
+> $\lambda_{max} T = 2898$ µm·K.
+
+Q. At what wavelength does a black body at 1,449 K radiate most strongly?
+* 2 µm
+- 0.5 µm
+- 4 µm
+- 20 µm
+> 2,898 ÷ 1,449 = 2 µm. This is infrared.
+= near(2898 / 1449, 2)
+
+Q. A piece of iron is heated more and more. Its colour goes from
+* dark red to orange to yellow to white
+- white to yellow to red
+- blue to red to white
+- yellow to dark red to white
+> The wavelength of the strongest radiation gets shorter at a higher temperature (Wien's law).
+
+Q. The distribution of black-body radiation over the wavelengths is given by
+* Planck's law
+- Fourier's law
+- Newton's law
+- Fick's law
+> Its area gives Stefan–Boltzmann's law, and its highest point gives Wien's law.
+
+Q. A grey body is a body whose
+* emissivity is the same at all wavelengths
+- emissivity is zero
+- colour is grey
+- absorptivity is 1
+> Its value is less than 1. Many calculations treat real surfaces as grey.
+
+Q. The energy that leaves a surface in total, emitted and reflected, per unit area and time, is called
+* radiosity
+- irradiation
+- emissivity
+- intensity
+> The radiation that falls on the surface is the irradiation.
+
+Q. The radiosity J of an opaque grey surface is (G = irradiation)
+* $\varepsilon E_b + (1 - \varepsilon) G$
+- $\varepsilon E_b + \varepsilon G$
+- $E_b + G$
+- $(1 - \varepsilon) E_b + \varepsilon G$
+> For a black surface it is simply $E_b$.
+
+Q. The total emissive power of a diffuse black surface is connected with its intensity I by
+* $E_b = \pi I$
+- $E_b = 2\pi I$
+- $E_b = 4\pi I$
+- $E_b = \frac{I}{\pi}$
+> The factor is π and not 2π, because of the cosine law.
+
+Q. What is the emissive power of a grey surface with ε = 0.5 at 400 K?
+* About 726 W/m²
+- About 1,452 W/m²
+- About 2,903 W/m²
+- About 181 W/m²
+> 0.5 × 5.67 × 10⁻⁸ × 400⁴ = 726 W/m².
+= near(.5 * 5.67e-8 * 400 ** 4, 725.8)
+
+Q. Two bodies of the same size have the temperatures 27 °C and 327 °C. Both are black. The hotter one sends out
+* 16 times as much energy
+- 12 times as much energy
+- 2 times as much energy
+- 146 times as much energy
+> 300 K and 600 K: the ratio is 2⁴.
+= (600 / 300) ** 4 == 16
+
+Q. Which surface has the lowest emissivity?
+* Polished aluminium
+- Oxidised steel
+- White paint
+- Human skin
+> It has about 0.05. Oxidation raises it strongly. White paint has about 0.9 for infrared, although it reflects sunlight.
+
+Q. The human body radiates most strongly in
+* the infrared, at about 10 µm
+- the visible light
+- the ultraviolet
+- the range of radio waves
+> T is about 305 K, and 2,898 ÷ 305 = 9.5 µm. Thermal cameras use this.
+= near(2898 / 305, 9.5)
+
+Q. Houses in hot countries are often painted white, because white paint
+* absorbs little sunlight and still sends out infrared well
+- absorbs much sunlight
+- sends out no radiation
+- is a good conductor
+> Its absorptivity for sunlight is about 0.2, and its emissivity at room temperature about 0.9.
+
+Q. Glass of a greenhouse
+* lets sunlight in but holds back the infrared from inside
+- lets all wavelengths through
+- stops sunlight
+- makes heat by itself
+> It also stops the warm air from leaving. Carbon dioxide and water vapour act in a similar way in the air of the earth.
+
+Q. Which gases take part in radiation in a furnace?
+* Carbon dioxide and water vapour
+- Oxygen and nitrogen
+- Hydrogen and nitrogen
+- Helium and argon
+> They radiate and absorb in certain bands of wavelength. Gases with molecules of two equal atoms do not.
+
+Q. A surface that sends out the same intensity in all directions is called
+* diffuse
+- specular
+- black only
+- transparent
+> Its emissive power in a direction follows Lambert's cosine law. A mirror reflects in one direction only (specular).
+
+Q. A cup with a shiny metal surface and a cup with a dull black surface are filled with hot tea. Which one cools more slowly?
+* The shiny one
+- The black one
+- Both equally
+- The one with more surface
+> Its emissivity is small, so it loses less by radiation.
+
+Q. The solar constant, the energy of the sun outside the atmosphere, is about
+* 1,361 W/m²
+- 136 W/m²
+- 13,610 W/m²
+- 100 W/m²
+> On the ground at noon about 1,000 W/m² are left.
+
+Q. Which instrument measures high temperature by radiation without touching the body?
+* Pyrometer
+- Barometer
+- Mercury thermometer
+- Hygrometer
+> It is used for furnaces and molten steel.
+
+Q. An opaque surface absorbs 700 W/m² out of 1,000 W/m². What is its reflectivity?
+* 0.3
+- 0.7
+- 1.0
+- 0
+> ρ = 1 − 0.7.
+= near(1 - 700 / 1000, .3)
+
+Q. A surface gets 1,000 W/m². It reflects 200 W/m² and lets 300 W/m² through. What is its absorptivity?
+* 0.5
+- 0.8
+- 0.7
+- 0.2
+> (1,000 − 200 − 300) ÷ 1,000 = 0.5.
+= near((1000 - 200 - 300) / 1000, .5)
+
+Q. The ratio of emissive power to absorptivity is the same for all bodies at the same temperature. This is
+* Kirchhoff's law
+- Wien's law
+- Lambert's law
+- Planck's law
+> The ratio is equal to the emissive power of a black body.
+
+Q. A spacecraft in space can lose heat only by
+* radiation
+- convection
+- conduction to the air
+- evaporation of its walls
+> It has large radiators with a high emissivity.
+
+Q. Radiation does not need a medium, but its intensity from a small source falls with the distance r as
+* $\frac{1}{r^2}$
+- $\frac{1}{r}$
+- $\frac{1}{r^4}$
+- $e^{-r}$
+> The same energy is spread over the area $4 \pi r^2$.
+
+Q. A steel ball at 1,000 K cools in a cold vacuum. At 500 K its loss by radiation is, compared with the first one,
+* one-sixteenth
+- half
+- one-fourth
+- one-eighth
+> (500 ÷ 1,000)⁴ = 1/16.
+= (500 / 1000) ** 4 == 1 / 16
+
+## Radiation exchange and shape factors
+
+Q. The shape factor $F_{12}$ is the part of the radiation leaving surface 1 that
+* reaches surface 2 directly
+- is absorbed by surface 1
+- comes back to surface 1
+- leaves surface 2
+> It depends only on the size, shape and position of the two surfaces.
+
+Q. The reciprocity theorem for shape factors is
+* $A_1 F_{12} = A_2 F_{21}$
+- $A_1 F_{21} = A_2 F_{12}$
+- $F_{12} = F_{21}$
+- $F_{12} + F_{21} = 1$
+> The two factors are equal only if the areas are equal.
+
+Q. In a closed space, the sum of all shape factors of one surface, including to itself, is
+* 1
+- 0
+- the number of surfaces
+- π
+> All radiation must reach some surface.
+
+Q. The shape factor of a surface to itself is not zero if the surface is
+* concave
+- flat
+- convex
+- black
+> A concave surface sees itself. For flat and convex surfaces $F_{11} = 0$.
+
+Q. Two large parallel plates stand close together. The shape factor of one to the other is
+* 1
+- 0
+- 0.5
+- 2
+> Almost no radiation goes past the other plate.
+
+Q. A small ball is inside a large hollow ball. The shape factor of the small ball to the large one is
+* 1
+- equal to the ratio of the areas
+- 0
+- 0.5
+> All of its radiation hits the outer ball. The factor from the large to the small ball is $\frac{A_1}{A_2}$.
+
+Q. A ball of 10 cm diameter is inside a hollow ball of 20 cm diameter. What is the shape factor of the outer ball to itself?
+* 0.75
+- 0.25
+- 0.5
+- 1
+> $F_{21} = (10/20)^2 = 0.25$, and the rest goes back to the outer ball.
+= near(1 - (10 / 20) ** 2, .75)
+
+Q. The net heat flow by radiation between two black surfaces is
+* $\sigma A_1 F_{12} (T_1^4 - T_2^4)$
+- $\sigma A_1 F_{12} (T_1 - T_2)^4$
+- $\sigma A_1 F_{12} (T_1^4 + T_2^4)$
+- $h A_1 (T_1 - T_2)$
+> The fourth powers must be calculated first and then subtracted.
+
+Q. The heat flux between two large parallel grey plates is $\sigma (T_1^4 - T_2^4)$ multiplied by
+* $\frac{1}{\frac{1}{\varepsilon_1} + \frac{1}{\varepsilon_2} - 1}$
+- $\frac{1}{\frac{1}{\varepsilon_1} + \frac{1}{\varepsilon_2}}$
+- $\varepsilon_1 \varepsilon_2$
+- $\frac{\varepsilon_1 + \varepsilon_2}{2}$
+> With both emissivities equal to 1, the factor is 1.
+
+Q. Two large parallel plates have emissivities of 0.5 each. What is their equivalent emissivity?
+* 0.33
+- 0.25
+- 0.5
+- 1.0
+> 1 ÷ (2 + 2 − 1) = 1/3.
+= near(1 / (1 / .5 + 1 / .5 - 1), 1 / 3)
+
+Q. A small grey body 1 is inside a very large room 2. The heat flow by radiation is
+* $\varepsilon_1 \sigma A_1 (T_1^4 - T_2^4)$
+- $\varepsilon_2 \sigma A_2 (T_1^4 - T_2^4)$
+- $\varepsilon_1 \varepsilon_2 \sigma A_1 (T_1^4 - T_2^4)$
+- $\sigma A_2 (T_1^4 - T_2^4)$
+> The emissivity of the room does not matter, as it acts like a black body.
+
+Q. The surface resistance to radiation of a grey surface is
+* $\frac{1 - \varepsilon}{A \varepsilon}$
+- $\frac{1}{A \varepsilon}$
+- $\frac{\varepsilon}{A (1 - \varepsilon)}$
+- $\frac{1 - \varepsilon}{\varepsilon}$
+> It is zero for a black surface.
+
+Q. The space resistance to radiation between two surfaces is
+* $\frac{1}{A_1 F_{12}}$
+- $A_1 F_{12}$
+- $\frac{F_{12}}{A_1}$
+- $\frac{1 - F_{12}}{A_1}$
+> In the electrical network it stands between the radiosities of the two surfaces.
+
+Q. What is the use of a radiation shield?
+* It lowers the heat flow by radiation between two surfaces
+- It raises the heat flow by radiation
+- It cools the surface with water
+- It stops conduction in a wall
+> It is a thin sheet with a low emissivity. It neither gives nor takes heat in the steady state.
+
+Q. One shield with the same emissivity is put between two large parallel plates. The heat flow by radiation becomes
+* half
+- one-fourth
+- one-third
+- zero
+> With n such shields it becomes $\frac{1}{n + 1}$.
+
+Q. Four shields of the same emissivity are put between two large parallel plates of this emissivity. What part of the heat flow is left?
+* 20%
+- 25%
+- 50%
+- 75%
+> 1 ÷ (4 + 1) = 0.2.
+= near(1 / 5, .2)
+
+Q. How many shields of equal emissivity are needed to cut the radiation between two large plates to 10%?
+* 9
+- 10
+- 5
+- 90
+> 1 ÷ (n + 1) = 0.1 gives n = 9.
+= 1 / .1 - 1 == 9
+
+Q. Which surface is best for a radiation shield?
+* A polished metal foil
+- A black painted sheet
+- A rough brick
+- A sheet of glass
+> Aluminium foil has an emissivity of about 0.05. Spacecraft and cryogenic tanks are wrapped in many layers of such foil.
+
+Q. Two black bodies at 400 K and 300 K face each other. The heat exchange by radiation is zero when
+* both reach the same temperature
+- one of them is painted white
+- the distance is doubled
+- one of them is insulated at the back
+> Each body still sends out radiation, but it gets back the same amount.
+
+Q. The heat exchange by radiation between two bodies at 600 K and 300 K is Q. If the hot body is at 1,200 K and the cold one at 600 K, the exchange is
+* 16 Q
+- 2 Q
+- 4 Q
+- 8 Q
+> Both temperatures are doubled, so the difference of the fourth powers is 2⁴ times as large.
+= (1200 ** 4 - 600 ** 4) / (600 ** 4 - 300 ** 4) == 16
+
+Q. What is the heat flux between two large black parallel plates at 600 K and 400 K? (σ = 5.67 × 10⁻⁸ W/m²·K⁴)
+* 5.9 kW/m²
+- 7.3 kW/m²
+- 1.45 kW/m²
+- 59 kW/m²
+> 5.67 × (6⁴ − 4⁴) = 5.67 × 1,040 = 5,897 W/m².
+= near(5.67 * (6 ** 4 - 4 ** 4), 5897)
+
+Q. A long half-round groove (half cylinder) is open on its flat side. What is the shape factor of its curved surface to itself?
+* 0.36
+- 0.64
+- 0.5
+- 0
+> $1 - \frac{2}{\pi} = 0.36$, because the flat opening has the area 2R and the curved surface πR.
+= near(1 - 2 / pi, .363)
+
+Q. A cube is a closed space of 6 black surfaces. The sum of the shape factors of the floor to the other five is
+* 1
+- 5
+- 6
+- 1/6
+> The floor is flat, so it does not see itself.
+
+Q. Three long flat surfaces form a triangular duct with the widths a, b and c. The shape factor from a to b is
+* $\frac{a + b - c}{2a}$
+- $\frac{a + b + c}{2a}$
+- $\frac{a + c - b}{2a}$
+- $\frac{b}{a + c}$
+> This comes from Hottel's method of crossed strings.
+
+Q. A triangular duct has the widths 3, 4 and 5 m. What is the shape factor from the 3 m side to the 4 m side?
+* 0.33
+- 0.67
+- 0.5
+- 0.75
+> (3 + 4 − 5) ÷ (2 × 3) = 1/3.
+= near((3 + 4 - 5) / 6, 1 / 3)
+
+Q. In the electrical network for radiation, the emissive power $E_b$ stands for
+* voltage
+- current
+- resistance
+- charge
+> The heat flow stands for the current.
+
+Q. The shape factor between two surfaces gets smaller when
+* the distance between them gets larger
+- their temperature rises
+- their emissivity gets smaller
+- they are painted black
+> It is only a matter of geometry.
+
+Q. Why does a thermometer without a shield show a wrong air temperature in the sun?
+* It takes in radiation in addition to the heat of the air
+- The air does not touch it
+- Mercury does not expand in the sun
+- It conducts no heat
+> Weather stations have a white box with slits (Stevenson screen), which lets the air through and keeps the sun out.
+
+Q. A steam pipe has a surface at 400 K with ε = 0.8 in a large room at 300 K. What is the loss by radiation per square metre?
+* 794 W/m²
+- 992 W/m²
+- 1,161 W/m²
+- 45 W/m²
+> 0.8 × 5.67 × (4⁴ − 3⁴) = 0.8 × 5.67 × 175 = 794.
+= near(.8 * 5.67 * 175, 793.8)
+
+Q. What is the heat transfer coefficient of radiation between a small black body and its surroundings?
+* $\sigma (T_1 + T_2)(T_1^2 + T_2^2)$
+- $\sigma (T_1 - T_2)^3$
+- $\sigma (T_1^4 - T_2^4)$
+- $4 \sigma (T_1 - T_2)$
+> Multiplied by $(T_1 - T_2)$ it gives $\sigma (T_1^4 - T_2^4)$.
+
+Q. Between two large plates, a shield has the emissivity 0.05 in place of 0.8. The heat flow becomes
+* much smaller
+- much larger
+- the same
+- zero
+> The surface resistance $\frac{1 - \varepsilon}{\varepsilon}$ is 19 in place of 0.25.
+= near(.95 / .05, 19) and near(.2 / .8, .25)
+
+Q. Two long tubes, one inside the other, exchange heat by radiation. The factor for the heat flow is $\frac{1}{\frac{1}{\varepsilon_1} + \frac{A_1}{A_2}\left(\frac{1}{\varepsilon_2} - 1\right)}$. If the outer tube is very large, it becomes
+* $\varepsilon_1$
+- $\varepsilon_2$
+- 1
+- $\varepsilon_1 \varepsilon_2$
+> The ratio of the areas goes to zero.
+
+Q. Two equal black discs face each other. Half of the radiation of disc 1 reaches disc 2. What is the shape factor of disc 2 to disc 1?
+* 0.5
+- 0.25
+- 1
+- 2
+> The areas are equal, so $F_{21} = F_{12}$.
+
+Q. Surface 1 has an area of 1 m² and surface 2 of 4 m². $F_{12}$ is 0.8. What is $F_{21}$?
+* 0.2
+- 0.8
+- 3.2
+- 0.4
+> 1 × 0.8 ÷ 4 = 0.2.
+= near(.8 / 4, .2)
+
+Q. Why is a fire screen of metal in front of an open fire useful?
+* It takes in the radiation and sends out only a part of it to the room
+- It makes the fire hotter
+- It stops the smoke
+- It conducts the heat to the floor only
+> It works as a radiation shield.
+
+Q. A very small opening in the wall of a hollow furnace at 1,000 K sends out about
+* 56.7 kW/m²
+- 5.67 kW/m²
+- 567 kW/m²
+- 28 kW/m²
+> It acts as a black body: 5.67 × 10⁻⁸ × 1,000⁴.
+= near(5.67e-8 * 1000 ** 4 / 1000, 56.7)
+
+## Heat exchangers
+
+Q. A heat exchanger is a device that
+* passes heat from one fluid to another at a different temperature
+- changes heat into work
+- changes work into heat
+- stores cold water
+> Radiators, condensers, evaporators and economisers are examples.
+
+Q. In a parallel-flow heat exchanger, the two fluids
+* enter at the same end and flow in the same direction
+- enter at opposite ends
+- flow at a right angle to each other
+- mix with each other
+> In counter-flow they enter at opposite ends. In cross-flow they move at a right angle.
+
+Q. In which heat exchanger can the cold fluid leave hotter than the outlet of the hot fluid?
+* Counter-flow
+- Parallel-flow
+- Both
+- None
+> In parallel flow both outlet temperatures come close to each other, but they never cross.
+
+Q. The logarithmic mean temperature difference is
+* $\frac{\Delta T_1 - \Delta T_2}{\ln \frac{\Delta T_1}{\Delta T_2}}$
+- $\frac{\Delta T_1 + \Delta T_2}{2}$
+- $\frac{\Delta T_1 - \Delta T_2}{\Delta T_1 + \Delta T_2}$
+- $\frac{\ln \frac{\Delta T_1}{\Delta T_2}}{\Delta T_1 - \Delta T_2}$
+> $\Delta T_1$ and $\Delta T_2$ are the differences at the two ends.
+
+Q. The temperature differences at the two ends of a heat exchanger are 54.4 °C and 20 °C. What is the LMTD? (ln 2.72 = 1)
+* 34.4 °C
+- 37.2 °C
+- 74.4 °C
+- 17.2 °C
+> (54.4 − 20) ÷ 1 = 34.4 °C.
+= near((54.4 - 20) / ln(54.4 / 20), 34.4)
+
+Q. The temperature differences at both ends are equal, 30 °C. What is the LMTD?
+* 30 °C
+- 0 °C
+- 60 °C
+- 15 °C
+> The formula gives 0/0, and its limit is the common value. It happens in counter-flow with equal capacity rates.
+
+Q. The heat flow in a heat exchanger is
+* $U A \, \Delta T_{lm}$
+- $\frac{U A}{\Delta T_{lm}}$
+- $\frac{\Delta T_{lm}}{U A}$
+- $U + A + \Delta T_{lm}$
+> U is the overall heat transfer coefficient.
+
+Q. A heat exchanger has U = 500 W/m²·K, an area of 10 m² and an LMTD of 40 °C. What is its heat flow?
+* 200 kW
+- 20 kW
+- 125 kW
+- 2,000 kW
+> 500 × 10 × 40 = 200,000 W.
+= 500 * 10 * 40 == 200000
+
+Q. A heat exchanger must pass 300 kW with U = 1,000 W/m²·K and an LMTD of 30 °C. What area does it need?
+* 10 m²
+- 100 m²
+- 1 m²
+- 9 m²
+> 300,000 ÷ (1,000 × 30) = 10 m².
+= 300000 / 30000 == 10
+
+Q. For the same temperatures and the same U, compared with parallel flow, a counter-flow heat exchanger needs
+* a smaller area
+- a larger area
+- the same area
+- twice the area
+> Its LMTD is larger.
+
+Q. The effectiveness of a heat exchanger is the ratio of
+* the actual heat flow to the largest possible heat flow
+- the largest possible to the actual heat flow
+- the area to the heat flow
+- the hot to the cold mass flow
+> The largest possible heat flow is $C_{min} (T_{h1} - T_{c1})$.
+
+Q. NTU stands for
+* number of transfer units
+- normal temperature unit
+- net thermal use
+- nominal tube units
+> It is $\frac{UA}{C_{min}}$ and tells how large the exchanger is for its flow.
+
+Q. In a condenser or an evaporator, the ratio of capacity rates $\frac{C_{min}}{C_{max}}$ is
+* 0
+- 1
+- 0.5
+- infinite
+> The fluid that changes its phase keeps its temperature, so its capacity rate is infinite.
+
+Q. The effectiveness of any heat exchanger with $\frac{C_{min}}{C_{max}} = 0$ is
+* $1 - e^{-NTU}$
+- $\frac{NTU}{1 + NTU}$
+- $\frac{1 - e^{-2NTU}}{2}$
+- $e^{-NTU}$
+> The direction of flow does not matter here.
+
+Q. The effectiveness of a counter-flow heat exchanger with equal capacity rates is
+* $\frac{NTU}{1 + NTU}$
+- $1 - e^{-NTU}$
+- $\frac{1 - e^{-2NTU}}{2}$
+- $\frac{1 + NTU}{NTU}$
+> With NTU = 4 it is 0.8.
+= near(4 / 5, .8)
+
+Q. What is the largest possible effectiveness of a parallel-flow heat exchanger with equal capacity rates?
+* 50%
+- 100%
+- 63%
+- 75%
+> Both fluids come to the mean of the two inlet temperatures at best.
+
+Q. The hot fluid enters at 100 °C and the cold one at 20 °C. The fluid with the smaller capacity rate is the cold one and leaves at 68 °C. What is the effectiveness?
+* 0.6
+- 0.4
+- 0.68
+- 0.85
+> (68 − 20) ÷ (100 − 20) = 0.6.
+= near(48 / 80, .6)
+
+Q. A fluid with 2 kg/s and a specific heat of 4.2 kJ/kg·K is heated by 10 °C. What is the heat flow?
+* 84 kW
+- 8.4 kW
+- 42 kW
+- 21 kW
+> 2 × 4.2 × 10 = 84 kW.
+= near(2 * 4.2 * 10, 84)
+
+Q. Deposits such as scale on the tubes of a heat exchanger are called
+* fouling
+- priming
+- quenching
+- finning
+> They add a resistance. $R_f = \frac{1}{U_{dirty}} - \frac{1}{U_{clean}}$.
+
+Q. A heat exchanger with separate fluids divided by a wall is called
+* a recuperator
+- a regenerator
+- a direct contact heat exchanger
+- a cooling tower
+> In a regenerator the hot and the cold fluid flow in turn over the same mass, which stores the heat.
+
+Q. In which heat exchanger do the hot and the cold fluid pass through the same space one after the other?
+* Regenerator
+- Recuperator
+- Shell-and-tube heat exchanger
+- Double-pipe heat exchanger
+> The blast furnace stove and the matrix of a Stirling engine are examples.
+
+Q. A cooling tower is an example of
+* a direct contact heat exchanger
+- a regenerator
+- a shell-and-tube heat exchanger
+- a plate heat exchanger
+> Warm water falls through rising air. A small part of it evaporates and cools the rest.
+
+Q. A car radiator is an example of
+* a cross-flow heat exchanger
+- a parallel-flow heat exchanger
+- a direct contact heat exchanger
+- a regenerator
+> Water flows in the tubes, and air flows at a right angle between the fins.
+
+Q. What are baffles in a shell-and-tube heat exchanger used for?
+* To lead the shell fluid across the tubes and to support the tubes
+- To close the shell
+- To mix both fluids
+- To lower the heat transfer
+> Cross-flow and turbulence raise the heat transfer coefficient, but also the pressure loss.
+
+Q. In a 1-2 shell-and-tube heat exchanger, the tube fluid passes through the shell
+* twice
+- once
+- three times
+- four times
+> The first number is for the shell passes, and the second for the tube passes.
+
+Q. Milk is pasteurised in dairies mostly with
+* plate heat exchangers
+- double-pipe heat exchangers
+- cooling towers
+- open pans only
+> They are compact and can be opened and cleaned easily.
+
+Q. Which heat exchanger in a boiler plant heats the feed water with flue gas?
+* Economiser
+- Superheater
+- Condenser
+- Air preheater
+> The superheater heats the steam, and the air preheater the air for the fire.
+
+Q. Hot water flows in the inner tube and cold water in the outer tube, in opposite directions. This is
+* a double-pipe counter-flow heat exchanger
+- a regenerator
+- a cross-flow heat exchanger
+- a shell-and-tube heat exchanger with two passes
+> It is the simplest type and is good for small heat flows.
+
+Q. In the heat balance of a well-insulated heat exchanger, the heat given by the hot fluid is
+* equal to the heat taken by the cold fluid
+- larger than the heat taken by the cold fluid
+- smaller than the heat taken by the cold fluid
+- zero
+> $m_h c_h (T_{h1} - T_{h2}) = m_c c_c (T_{c2} - T_{c1})$.
+
+Q. The fluid with the smaller capacity rate $m c$ has
+* the larger change of temperature
+- the smaller change of temperature
+- no change of temperature
+- the same change of temperature as the other fluid
+> Both exchange the same heat.
+
+Q. Oil with 1 kg/s and c = 2 kJ/kg·K cools by 42 °C. Water with c = 4.2 kJ/kg·K is heated by 10 °C. How much water flows?
+* 2 kg/s
+- 1 kg/s
+- 4.2 kg/s
+- 0.5 kg/s
+> 84 kW ÷ (4.2 × 10) = 2 kg/s.
+= near(1 * 2 * 42 / (4.2 * 10), 2)
+
+Q. A designer wants the end temperatures of the wall to change as little as possible, so that a sensitive fluid is not overheated at the inlet. Which flow is used?
+* Parallel flow
+- Counter flow
+- Cross flow only
+- No flow
+> The coldest fluid meets the hottest at the inlet, so the wall has a middle temperature all along.
+
+Q. The effectiveness–NTU method is easier than the LMTD method when
+* the outlet temperatures are not known
+- all four temperatures are known
+- there is no heat flow
+- the area is zero
+> With LMTD the outlet temperatures would have to be guessed and corrected again and again.
+
+Q. What happens to the effectiveness when the NTU gets larger and larger?
+* It rises at first quickly and then comes close to a limit
+- It rises without limit
+- It falls to zero
+- It stays constant
+> Above NTU = 3 to 5, more area brings little heat and only raises the cost.
+
+Q. Steam at 100 °C condenses and heats water from 20 °C to 60 °C. What are the temperature differences at the two ends?
+* 80 °C and 40 °C
+- 100 °C and 20 °C
+- 60 °C and 20 °C
+- 40 °C and 40 °C
+> 100 − 20 and 100 − 60. The LMTD is 40 ÷ ln 2 = 57.7 °C.
+= 100 - 20 == 80 and 100 - 60 == 40 and near(40 / ln(2), 57.7)
