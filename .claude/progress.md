@@ -30,7 +30,28 @@ Nothing is unfinished. Only if the owner asks:
 How to change the open talk: text `tools/english/free.txt`, then `node tools/english.mjs`; engine `assets/js/english-partner.js`, screen `assets/js/english-free.js`, call `assets/js/english-phone.js`. New spoken lines need recordings: `tools/voice/list.mjs`, `sounds.mjs`, `make.py speak`, `make.py pack`.
 The browser tests and test sentences were in `tools/drafts/` of the work branch, see commit `eb96963`.
 
+## Railway calendar 2027 (own thread, branch `claude/project-thread-gji1yo`)
+The owner asked for only a calendar page: `railway-calendar-2027.html`, two catalog entries (`railway-calendar-2027`, `-odisha`), sitemap. The owner said yes: **live** with PR 1. The letter was not yet seen on an official railway site; the page says so.
+
 ## Live already (1 January 2027)
 - English course, Heat Transfer tests (`heat-transfer-practice-1`, `heat-expected-1` to `-4`), new Mech Study password.
 - 840 questions checked, `industrial-practice-1`, five open English tests, new password of the Owner desk.
 - In the mock tests the topic "Expected questions" of any subject gets a folder of its own at the top (`assets/js/folders.js`): give its tests this topic and add the topic to the group in `content/catalog.json`.
+
+# RRB JE CBT 1 (another session, branch `claude/eloquent-heisenberg-umwb6n`)
+
+Asked on 1 January 2027: read the previous-year CBT 1 papers of all shifts (owner's Mech Study folder), find the exact pattern, and make expected questions for CBT 1 on the same pattern: Mathematics, Reasoning, General awareness and General science as separate sections, maths topics mixed. Full mocks as well. The owner said yes for going live on 1 January 2027 ("when everything is made, publish it directly"): push to `main` when it is finished and checked.
+
+- Pattern (100 questions, 90 minutes, +1, −1/3) in every shift: Mathematics 30, Reasoning 25, General awareness 15, General science 30.
+- The real questions are private. Only new questions go into this repository.
+- Plan: group `rrb-je-cbt1` in the section `mechanical`; 6 full mocks and 5 sets for each section. Source and generator in `tools/rrb-je/`.
+
+- Written: `tools/rrb-je/kit.py` (helpers), `maths1.py` to `maths3.py` (188 writers), `reasoning.py` (36 writers), `science1.txt` to `science3.txt` (334 questions), `awareness1.txt` to `awareness3.txt` (249 questions).
+- Built: `python3 tools/rrb-je/build.py` writes the 26 tests (1,175 questions), the group and entries in `content/catalog.json`, `version` and the sitemap lines (`--check` only checks, it can be run again after a merge). `node tools/rrb-je/check.mjs` reads the tests the way the site does. Both: 0 problems.
+- Small tables in questions: lines `|a|b|` in the text, see `TABLE` in `assets/js/math.js` and `.qtab` in `site.css`.
+- All 330 maths and all 275 reasoning questions were read and solved again, and all written questions were read.
+
+- Checked in the browser (phone 320 and 390 px, computer): folders, start page, both test screens, tables, score, every question fits the width. All older texts of the website look the same as before.
+- **Live** on `main` since 1 January 2027.
+
+Nothing is unfinished here. To change or add questions: edit the text or the writers in `tools/rrb-je/`, run `python3 tools/rrb-je/build.py`, then `node tools/rrb-je/check.mjs`. Spare questions stand at the end of some chapters in the text files.

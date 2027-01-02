@@ -1,0 +1,772 @@
+## Motion and force
+
+Q. A cyclist starts from rest and reaches a speed of 9 m/s in 6 s with uniform acceleration. What distance does the cyclist cover in this time?
+* 27 m
+- 54 m
+- 18 m
+- 36 m
+> Average speed = (0 + 9) ÷ 2 = 4.5 m/s. Distance = 4.5 × 6 = 27 m.
+
+Q. A force of 24 N gives a block an acceleration of 3 m/s². What force is needed to give the same block an acceleration of 5 m/s²?
+* 40 N
+- 32 N
+- 30 N
+- 45 N
+> Mass = 24 ÷ 3 = 8 kg. Force = 8 × 5 = 40 N.
+
+Q. What does the slope of a velocity–time graph of a moving body represent?
+* Its acceleration
+- Its displacement
+- Its average speed
+- Its momentum
+> Slope = change in velocity ÷ time, which is the acceleration. The area under the graph gives the displacement.
+
+Q. A passenger standing in a bus falls backwards when the bus starts suddenly. Which explanation is correct?
+* The feet move with the bus, but the upper body tends to stay at rest
+- The bus pushes the upper part of the passenger's body backwards
+- The weight of the passenger increases when the bus starts
+- The air inside the bus moves back and pushes the passenger
+> This is inertia of rest. The feet are in contact with the floor and start moving, while the upper body tends to stay where it was.
+
+Q. While catching a fast-moving cricket ball, a fielder pulls the hands backwards along with the ball. This reduces the chance of injury because it:
+* increases the stopping time and so reduces the force on the hands
+- increases the momentum of the ball before it stops
+- decreases the mass of the ball at the moment of catching
+- increases the rate of change of momentum of the ball in the hands
+> The change in momentum is the same, but it takes a longer time. Force = change in momentum ÷ time, so the force becomes smaller.
+
+Q. A 50 kg girl runs at 4 m/s and jumps onto a stationary 30 kg trolley that can move without friction. With what common velocity do the girl and the trolley move?
+* 2.5 m/s
+- 4 m/s
+- 1.5 m/s
+- 2 m/s
+> Momentum is conserved: 50 × 4 = (50 + 30) × v, so v = 200 ÷ 80 = 2.5 m/s.
+
+Q. Which of the following has the greatest inertia?
+* A loaded goods train standing at a station
+- A car moving at 120 km/h on a highway
+- A bullet moving at 800 m/s towards its target
+- A cricket ball bowled at 150 km/h
+> Inertia depends only on mass, not on speed. The loaded goods train has the largest mass.
+
+Q. A ball is thrown vertically upwards with a velocity of 19.6 m/s. How long does it take to reach the highest point? (g = 9.8 m/s²)
+* 2 s
+- 4 s
+- 1 s
+- 9.8 s
+> At the highest point v = 0. Time = u ÷ g = 19.6 ÷ 9.8 = 2 s.
+
+Q. An athlete runs one and a half rounds of a circular track of diameter 140 m. What is the magnitude of the athlete's displacement?
+* 140 m
+- 660 m
+- 220 m
+- 0 m
+> After one and a half rounds the athlete is at the opposite end of a diameter. The displacement is the diameter, 140 m. (660 m is the distance.)
+
+Q. A stone tied to a thread is whirled in a circle at constant speed. Which statement about its motion is correct?
+* Its velocity changes at every point because its direction changes
+- Its velocity stays constant because its speed is constant
+- It has no acceleration because its speed stays constant all the time
+- No force acts on it while it moves in the circle
+> Velocity has direction as well. In uniform circular motion the direction changes at every point, so the motion is accelerated.
+
+Q. One newton is equal to:
+* 1 kg m/s²
+- 1 kg m²/s²
+- 1 kg m/s
+- 1 g cm/s²
+> Force = mass × acceleration, so 1 N = 1 kg × 1 m/s² = 1 kg m/s².
+
+Q. The mass of a person on the Earth is 60 kg. What will be the mass and weight of this person on the Moon? (g on the Moon is one-sixth of 9.8 m/s²)
+* 60 kg and 98 N
+- 10 kg and 98 N
+- 60 kg and 588 N
+- 10 kg and 588 N
+> Mass does not change, so it is 60 kg. Weight = 60 × 9.8 ÷ 6 = 98 N.
+
+Q. If the distance between two bodies is doubled while their masses stay the same, the gravitational force between them becomes:
+* one-fourth of the earlier force
+- half of the earlier force
+- twice the earlier force
+- four times the earlier force
+> The force is inversely proportional to the square of the distance: 1 ÷ 2² = 1/4.
+
+Q. A feather and a coin are dropped together from the same height in a glass tube from which the air has been removed. What will be observed?
+* Both reach the bottom at the same time
+- The coin reaches first because it is heavier
+- The feather reaches first because it is lighter
+- Neither of them falls because there is no air
+> The acceleration due to gravity does not depend on mass. Without air resistance both fall together.
+
+Q. At which of these places on the Earth's surface is the value of g the greatest?
+* At the poles
+- At the equator
+- At 45° latitude
+- It is exactly the same everywhere
+> The Earth is slightly flattened at the poles, so the poles are nearer to its centre and g is greatest there.
+
+Q. The rate of change of momentum of a body is directly proportional to the:
+* applied unbalanced force
+- velocity of the body
+- inertia of the body
+- distance covered by the body
+> This is Newton's second law of motion. The change takes place in the direction of the force.
+
+Q. A car moving at 72 km/h is brought to rest in 4 s by applying the brakes. What is its retardation?
+* 5 m/s²
+- 18 m/s²
+- 4 m/s²
+- 2.5 m/s²
+> 72 km/h = 20 m/s. Retardation = 20 ÷ 4 = 5 m/s².
+
+Q. A train starts from rest and reaches 20 m/s in 10 s. It runs at this speed for 30 s and then comes to rest uniformly in 20 s. What is the total distance covered?
+* 900 m
+- 1,200 m
+- 800 m
+- 700 m
+> Area under the velocity–time graph = ½ × 10 × 20 + 30 × 20 + ½ × 20 × 20 = 100 + 600 + 200 = 900 m.
+
+Q. A swimmer pushes the water backwards with the hands and moves forward. The forward push on the swimmer is exerted by:
+* the water, as a reaction force
+- the swimmer's own weight
+- the friction of the swimmer's hands
+- the buoyant force of the water
+> By Newton's third law, the water pushes the swimmer forward with an equal and opposite force.
+
+Q. A block of wood of density 0.6 g/cm³ is placed gently in water of density 1 g/cm³. What will happen?
+* It floats with 60% of its volume under water
+- It floats with 40% of its volume under water
+- It sinks to the bottom of the water
+- It stays fully inside the water without touching the bottom
+> A floating body displaces water equal to its own weight. The fraction under water = 0.6 ÷ 1 = 60%.
+
+Q. School bags are made with wide shoulder straps because wide straps:
+* reduce the pressure on the shoulders
+- reduce the weight of the bag
+- increase the force on the shoulders
+- increase the pressure on the shoulders
+> Pressure = force ÷ area. The same weight acts on a larger area, so the pressure is less.
+
+Q. A stone is thrown vertically upwards. At its highest point:
+* its velocity is zero, but its acceleration is 9.8 m/s² downwards
+- both its velocity and its acceleration are zero
+- its velocity is the greatest and its acceleration is zero
+- its acceleration is 9.8 m/s² upwards
+> The stone stops for a moment, but gravity keeps acting on it all the time.
+
+Q. Equal forces act on two bodies of mass 2 kg and 6 kg. The ratio of their accelerations is:
+* 3 : 1
+- 1 : 3
+- 2 : 3
+- 1 : 1
+> For the same force, acceleration is inversely proportional to mass. So the ratio is 6 : 2 = 3 : 1.
+
+Q. The distance–time graph of a body is a straight line parallel to the time axis. The body is:
+* at rest
+- moving with constant speed
+- moving with increasing speed
+- moving with decreasing speed
+> The distance does not change as time passes, so the body is at rest.
+
+## Work, energy and power
+
+Q. A porter carries a 20 kg load on the head and walks 15 m along a level platform at a steady speed. The work done by the porter against gravity is:
+* 0 J
+- 300 J
+- 2,940 J
+- 1,470 J
+> The force on the load is vertical and the displacement is horizontal. The angle between them is 90°, so the work done is zero.
+
+Q. If the speed of a moving body becomes three times, its kinetic energy becomes:
+* 9 times
+- 3 times
+- 6 times
+- 27 times
+> Kinetic energy = ½mv². It is proportional to the square of the speed: 3² = 9.
+
+Q. A motor of power 2 kW pumps water to a height of 10 m. How much water can it raise in one minute? (g = 10 m/s², no loss of energy)
+* 1,200 kg
+- 600 kg
+- 2,000 kg
+- 120 kg
+> Energy in one minute = 2,000 × 60 = 1,20,000 J. Mass = 1,20,000 ÷ (10 × 10) = 1,200 kg.
+
+Q. One kilowatt hour (1 kWh) is equal to:
+* 3.6 × 10⁶ J
+- 3.6 × 10³ J
+- 1,000 J
+- 3.6 × 10⁵ J
+> 1 kWh = 1,000 W × 3,600 s = 36,00,000 J = 3.6 × 10⁶ J.
+
+Q. A stone falls freely from a height. If air resistance is ignored, what happens to its total mechanical energy as it falls?
+* It remains constant
+- It keeps increasing
+- It keeps decreasing
+- It becomes zero halfway down
+> Potential energy changes into kinetic energy, but their sum stays the same. This is conservation of energy.
+
+Q. The potential energy stored in the wound spring of a toy car is called:
+* elastic potential energy
+- chemical energy
+- gravitational potential energy
+- kinetic energy
+> Work done in winding the spring changes its shape and is stored as elastic potential energy.
+
+Q. The speed of a 1,500 kg car increases from 36 km/h to 54 km/h. How much work is done on the car?
+* 93,750 J
+- 1,50,000 J
+- 75,000 J
+- 1,87,500 J
+> 36 km/h = 10 m/s and 54 km/h = 15 m/s. Work = ½ × 1,500 × (15² − 10²) = 750 × 125 = 93,750 J.
+
+Q. Two workers, A and B, lift identical boxes to the same height. A takes 10 s and B takes 15 s. Which statement is correct?
+* Both do equal work, but A has more power
+- A does more work than B
+- B does more work because B takes more time
+- Both do equal work and have equal power
+> The work mgh is the same for both. Power = work ÷ time, so A, who takes less time, has more power.
+
+Q. A force of 50 N acts on a box at an angle of 60° with the direction in which the box moves. If the box moves 8 m, the work done by the force is:
+* 200 J
+- 400 J
+- 346 J
+- 100 J
+> Work = F s cos θ = 50 × 8 × cos 60° = 400 × ½ = 200 J.
+
+Q. An artificial satellite moves around the Earth in a circular orbit. The work done by the force of gravity on the satellite is:
+* zero
+- positive
+- negative
+- equal to its kinetic energy
+> Gravity acts towards the centre of the Earth, at 90° to the direction of motion at every point. So the work done is zero.
+
+Q. A ball held at a height h above the ground has 300 J of potential energy. It is dropped. Its kinetic energy when it is at a height h/3 above the ground is:
+* 200 J
+- 100 J
+- 300 J
+- 150 J
+> At the height h/3 the potential energy is 300 ÷ 3 = 100 J. The remaining 300 − 100 = 200 J is kinetic energy.
+
+Q. At the extreme position of its swing, the bob of a simple pendulum has:
+* maximum potential energy and zero kinetic energy
+- maximum kinetic energy and zero potential energy
+- equal kinetic and potential energy
+- neither kinetic nor potential energy
+> The bob stops for a moment at the extreme position, where its height is the greatest.
+
+Q. In a hydroelectric power plant, the energy of the water stored in the dam changes in which order?
+* Potential energy → kinetic energy → electrical energy
+- Kinetic energy → potential energy → electrical energy
+- Chemical energy → heat energy → electrical energy
+- Heat energy → kinetic energy → electrical energy
+> Stored water has potential energy. The falling water has kinetic energy, which turns the turbine and the generator.
+
+Q. A 30 kg child sits 2 m from the fulcrum of a see-saw. At what distance from the fulcrum, on the other side, should a 40 kg child sit to balance it?
+* 1.5 m
+- 2.5 m
+- 2 m
+- 1 m
+> For balance, 30 × 2 = 40 × d, so d = 60 ÷ 40 = 1.5 m.
+
+Q. In which of the following cases is the work done by the force negative?
+* The pull of gravity on a ball that is moving upwards
+- The pull of gravity on a stone that is falling
+- The pull of an engine on the coaches of a moving train
+- The push of a boy on a box that moves forward
+> Gravity acts downwards while the ball moves upwards. Force and displacement are opposite, so the work is negative.
+
+Q. An electric motor takes in 1,500 W of power and gives out 1,200 W of useful power. Its efficiency is:
+* 80%
+- 75%
+- 125%
+- 20%
+> Efficiency = 1,200 ÷ 1,500 × 100 = 80%.
+
+Q. If the momentum of a body is doubled while its mass stays the same, its kinetic energy becomes:
+* four times
+- two times
+- half
+- eight times
+> Kinetic energy = p² ÷ 2m, so doubling p makes the kinetic energy 2² = 4 times.
+
+Q. A 20 g bullet moving at 200 m/s enters a wooden block and stops after moving 10 cm inside it. The average resisting force of the wood is:
+* 4,000 N
+- 400 N
+- 40,000 N
+- 2,000 N
+> Kinetic energy = ½ × 0.02 × 200² = 400 J. Force = 400 ÷ 0.1 = 4,000 N.
+
+Q. Which of the following has both kinetic energy and gravitational potential energy?
+* An aeroplane flying at a height
+- Water stored in an overhead tank
+- A car moving on a level road at ground level
+- A book lying on a high shelf
+> The aeroplane is moving (kinetic energy) and is above the ground (potential energy).
+
+Q. The power of electric motors is often given in horsepower (HP). One horsepower is about:
+* 746 W
+- 1,000 W
+- 476 W
+- 100 W
+> 1 HP ≈ 746 W.
+
+Q. A ball dropped from a height of 10 m rebounds to a height of 6 m. What percentage of its energy is lost in the collision with the ground?
+* 40%
+- 60%
+- 16%
+- 4%
+> Energy is proportional to height. Loss = (10 − 6) ÷ 10 × 100 = 40%.
+
+Q. A 40 W tube light is used for 10 hours a day. How many units of electricity does it use in 30 days?
+* 12 units
+- 120 units
+- 1.2 units
+- 40 units
+> Energy = 40 W × 10 h × 30 = 12,000 Wh = 12 kWh = 12 units.
+
+## Sound
+
+Q. A ship sends an ultrasonic signal to the sea bed and receives it back after 4 s. If the speed of sound in sea water is 1,500 m/s, how deep is the sea at that place?
+* 3,000 m
+- 6,000 m
+- 1,500 m
+- 375 m
+> The signal goes down and comes back: 2 × depth = 1,500 × 4, so depth = 3,000 m. This method is called SONAR.
+
+Q. Through which of the following does sound travel the fastest?
+* Steel
+- Sea water
+- Air
+- Vacuum
+> Sound travels fastest in solids, slower in liquids and slowest in gases. It cannot travel through vacuum.
+
+Q. A whistle produces a sound of frequency 30,000 Hz. Who can hear this sound?
+* A dog, but not a human being
+- A human being, but not a dog
+- Both a dog and a human being
+- Neither a dog nor a human being
+> Human beings hear from 20 Hz to 20,000 Hz. Dogs can hear up to about 50,000 Hz.
+
+Q. The pitch of a sound depends mainly on its:
+* frequency
+- amplitude
+- speed
+- loudness
+> The higher the frequency, the higher the pitch. The amplitude decides the loudness.
+
+Q. The least distance needed between a person and a wall to hear a clear echo, when the speed of sound in air is 344 m/s, is:
+* 17.2 m
+- 34.4 m
+- 8.6 m
+- 172 m
+> The echo must come back after at least 0.1 s. Distance = (344 × 0.1) ÷ 2 = 17.2 m.
+
+Q. Sound waves travelling through air are made of:
+* compressions and rarefactions
+- crests and troughs
+- electric and magnetic fields
+- particles that travel from the source to the ear
+> Sound waves in air are longitudinal. The air particles only vibrate about their positions.
+
+Q. Two astronauts standing close to each other on the surface of the Moon cannot hear each other directly because:
+* there is no medium to carry the sound
+- the gravity of the Moon is very weak
+- sound travels too slowly on the Moon
+- the temperature of the Moon is very low
+> Sound needs a material medium. The Moon has almost no atmosphere.
+
+Q. The time period of a vibrating body is 0.02 s. The frequency of the sound it produces is:
+* 50 Hz
+- 20 Hz
+- 200 Hz
+- 0.02 Hz
+> Frequency = 1 ÷ time period = 1 ÷ 0.02 = 50 Hz.
+
+## Light and the human eye
+
+Q. An object is placed 40 cm in front of a concave mirror of focal length 20 cm. The image is formed:
+* 40 cm in front of the mirror, real and of the same size
+- 20 cm in front of the mirror, real and smaller
+- 40 cm behind the mirror, virtual and of the same size
+- at infinity, real and highly enlarged
+> The object is at the centre of curvature (2f = 40 cm). The image is also at the centre of curvature, real, inverted and of the same size.
+
+Q. Which mirror always gives an erect and smaller image of a real object, wherever the object is placed?
+* Convex mirror
+- Concave mirror
+- Plane mirror
+- Both plane and concave mirrors
+> A convex mirror always gives a virtual, erect and diminished image. A plane mirror gives an image of the same size.
+
+Q. A dentist uses a small mirror to see an enlarged image of a tooth. The mirror is:
+* concave, held close to the tooth
+- convex, held close to the tooth
+- plane, held far from the tooth
+- concave, held very far from the tooth
+> When an object is between the pole and the focus of a concave mirror, the image is erect, virtual and enlarged.
+
+Q. A ray of light parallel to the principal axis falls on a convex lens. After refraction it:
+* passes through the principal focus on the other side
+- passes through the optical centre of the lens
+- goes back along the same path
+- becomes parallel to the principal axis on the other side
+> All rays parallel to the principal axis meet at the principal focus on the other side of a convex lens.
+
+Q. Two thin lenses of power +3.5 D and −1.5 D are placed in contact. The focal length of the combination is:
+* +50 cm
+- +20 cm
+- −50 cm
+- +200 cm
+> Power = 3.5 − 1.5 = +2 D. Focal length = 1 ÷ 2 m = 0.5 m = 50 cm.
+
+Q. The refractive index of diamond is 2.42. This means that:
+* light travels 2.42 times faster in vacuum than in diamond
+- light travels 2.42 times faster in diamond than in vacuum
+- diamond is 2.42 times heavier than glass
+- diamond reflects 2.42 times more light than glass
+> Refractive index = speed of light in vacuum ÷ speed of light in the medium = 2.42.
+
+Q. The refractive index of a transparent medium is 1.2. If the speed of light in vacuum is 3 × 10⁸ m/s, its speed in this medium is:
+* 2.5 × 10⁸ m/s
+- 3.6 × 10⁸ m/s
+- 1.8 × 10⁸ m/s
+- 2.4 × 10⁸ m/s
+> Speed = (3 × 10⁸) ÷ 1.2 = 2.5 × 10⁸ m/s.
+
+Q. Stars appear to twinkle in the night sky, mainly because of:
+* refraction of starlight by the changing layers of the atmosphere
+- reflection of sunlight from the surface of the stars
+- changes in the amount of light given out by the stars
+- dispersion of starlight by clouds
+> The refractive index of the air keeps changing, so the path of starlight and its brightness keep changing slightly.
+
+Q. The clear sky appears blue because:
+* fine particles of the air scatter blue light more than red light
+- the air absorbs all the colours of sunlight except the blue colour
+- sea water reflects its blue colour to the sky
+- blue light has the longest wavelength
+> Light of shorter wavelength is scattered more strongly. Blue light has a shorter wavelength than red light.
+
+Q. A student can read a book easily but cannot see the blackboard clearly from the last bench. The defect and its correction are:
+* myopia, corrected with a concave lens
+- myopia, corrected with a convex lens
+- hypermetropia, corrected with a convex lens
+- hypermetropia, corrected with a concave lens
+> In myopia near objects are clear and far objects are blurred. A concave lens brings the image back onto the retina.
+
+Q. In a person suffering from hypermetropia, the image of a nearby object is formed:
+* behind the retina
+- in front of the retina
+- on the blind spot
+- on the iris
+> The eye lens cannot bend the light enough, so rays from a near object would meet behind the retina. A convex lens corrects it.
+
+Q. The least distance of distinct vision for a normal young adult eye is about:
+* 25 cm
+- 2.5 cm
+- 25 m
+- 2.5 m
+> A normal eye can see objects clearly from about 25 cm up to infinity.
+
+Q. When we go from bright light into a dark room, which part of the eye makes the pupil larger?
+* Iris
+- Cornea
+- Retina
+- Optic nerve
+> The iris controls the size of the pupil and so the amount of light that enters the eye.
+
+Q. The ability of the eye lens to change its focal length so that near and far objects are both seen clearly is called:
+* accommodation
+- persistence of vision
+- dispersion
+- magnification
+> The ciliary muscles change the curvature of the eye lens. This is the power of accommodation.
+
+Q. In old age, the crystalline lens of the eye of some people becomes milky and cloudy. This condition is called:
+* cataract
+- presbyopia
+- colour blindness
+- astigmatism
+> Cataract causes partial or complete loss of vision. It can be corrected by surgery.
+
+Q. Which cells of the retina respond to bright light and help us to see colours?
+* Cones
+- Rods
+- Guard cells
+- Red blood cells
+> Cones work in bright light and give colour vision. Rods work in dim light.
+
+Q. A mirror forms an erect image that is three times the size of the object. The mirror and the position of the object are:
+* concave mirror, object between the pole and the focus
+- concave mirror, object beyond the centre of curvature
+- convex mirror, object between the pole and the focus
+- plane mirror, object at any distance
+> Only a concave mirror can give an erect and enlarged image, and only when the object is between its pole and focus.
+
+Q. The power of a lens is −2.5 D. The lens is:
+* concave, with a focal length of 40 cm
+- convex, with a focal length of 40 cm
+- concave, with a focal length of 2.5 m
+- convex, with a focal length of 2.5 m
+> f = 1 ÷ (−2.5) m = −0.4 m = −40 cm. The negative sign shows a concave lens.
+
+Q. To use a convex lens as a magnifying glass, the object should be placed:
+* between the optical centre and the principal focus
+- exactly at twice the focal length from the lens
+- between F and 2F
+- beyond twice the focal length
+> Only in this position does a convex lens give a virtual, erect and enlarged image.
+
+Q. A ray of light falls on a glass slab along the normal to its surface. Inside the glass, the ray:
+* goes straight without bending
+- bends towards the normal
+- bends away from the normal
+- is fully reflected back
+> The angle of incidence is 0°, so the angle of refraction is also 0°.
+
+Q. Optical fibres, used in telecommunication and in medical endoscopes, work on the principle of:
+* total internal reflection
+- dispersion of light
+- scattering of light
+- diffuse reflection of light
+> Light strikes the inner wall of the fibre at an angle greater than the critical angle and is reflected again and again.
+
+Q. When white light passes through a glass prism, which colour bends the most?
+* Violet
+- Red
+- Yellow
+- Green
+> Violet light slows down the most in glass and bends the most. Red light bends the least.
+
+Q. At what position in the sky is a rainbow always seen by an observer?
+* In the direction opposite to the Sun
+- In the same direction as the Sun
+- Exactly above the observer's head
+- Only in the eastern part of the sky
+> The observer sees sunlight that is refracted, dispersed and reflected by water droplets, so the Sun is behind the observer.
+
+Q. A convex mirror used as a rear-view mirror has a radius of curvature of 3 m. Its focal length is:
+* 1.5 m
+- 3 m
+- 6 m
+- 0.75 m
+> Focal length = radius of curvature ÷ 2 = 3 ÷ 2 = 1.5 m.
+
+Q. A candle is kept 15 cm in front of a plane mirror. It is then moved 5 cm towards the mirror. The distance between the candle and its image is now:
+* 20 cm
+- 10 cm
+- 30 cm
+- 25 cm
+> The candle is now 15 − 5 = 10 cm from the mirror. The image is 10 cm behind the mirror, so the distance is 20 cm.
+
+Q. In a solar furnace, the object to be heated is placed:
+* at the focus of a large concave mirror
+- at the focus of a large convex mirror
+- at the pole of a large plane mirror
+- at the centre of curvature of a concave lens
+> A concave mirror collects the parallel rays of the Sun at its focus and produces a high temperature there.
+
+Q. A pencil partly dipped in water in a glass tumbler appears bent at the surface of the water. This is due to:
+* refraction of light
+- reflection of light
+- scattering of light
+- dispersion of light
+> Light from the part under water bends away from the normal when it comes out into the air.
+
+Q. An object is placed 30 cm in front of a convex lens of focal length 20 cm. At what distance from the lens is the image formed?
+* 60 cm on the other side
+- 12 cm on the same side
+- 30 cm on the other side
+- 50 cm on the other side
+> 1/v = 1/f + 1/u = 1/20 − 1/30 = 1/60, so v = +60 cm.
+
+Q. The image formed by a concave lens of a real object is always:
+* virtual, erect and smaller than the object
+- real, inverted and smaller than the object
+- virtual, erect and larger than the object
+- real, erect and of the same size
+> A concave lens spreads the rays out, so it cannot form a real image of a real object.
+
+Q. An old person finds it difficult to read a newspaper held at 25 cm. The doctor says that the ciliary muscles have become weak and the eye lens less flexible. This defect is:
+* presbyopia
+- cataract
+- myopia
+- colour blindness
+> In presbyopia the power of accommodation becomes less with age. Bifocal lenses are often needed.
+
+Q. To get a strong parallel beam of light from a torch, its bulb is placed:
+* at the focus of a concave reflector
+- at the centre of curvature of a concave reflector
+- at the focus of a convex reflector
+- behind a plane reflector
+> Rays that start from the focus of a concave mirror become parallel to the axis after reflection.
+
+Q. The Sun looks reddish at sunrise and sunset because, at these times:
+* most of the blue light is scattered away by the air
+- the Sun gives out only red light
+- the air absorbs all the red light
+- the Sun comes much closer to the Earth at these times
+> Near the horizon sunlight passes through a thicker layer of air. Mostly red light reaches our eyes.
+
+Q. The refractive index of kerosene is 1.44 and that of water is 1.33. Kerosene floats on water. Which statement is correct?
+* Kerosene is optically denser than water, although its mass density is less
+- Water is optically denser than kerosene, because its mass density is more
+- Light travels faster in kerosene than in water
+- Optical density and mass density are always the same
+> A higher refractive index means a higher optical density. It is not the same thing as mass per unit volume.
+
+## Electricity and magnetism
+
+Q. Two resistors of 4 Ω and 12 Ω are joined in parallel. This combination is joined in series with a 5 Ω resistor. The total resistance is:
+* 8 Ω
+- 21 Ω
+- 3 Ω
+- 16 Ω
+> Parallel part = (4 × 12) ÷ (4 + 12) = 3 Ω. Total = 3 + 5 = 8 Ω.
+
+Q. A current of 0.5 A flows through the filament of a bulb for 10 minutes. How much charge passes through it?
+* 300 C
+- 5 C
+- 50 C
+- 20 C
+> Q = I × t = 0.5 × (10 × 60) = 300 C.
+
+Q. How is an ammeter connected in a circuit to measure the current?
+* In series with the circuit
+- In parallel with the circuit
+- Across the terminals of the cell only
+- In parallel with the voltmeter only
+> The whole current must pass through the ammeter, so it is joined in series. A voltmeter is joined in parallel.
+
+Q. A bulb is marked 220 V, 100 W. If it is used on a 110 V supply, the power it uses will be:
+* 25 W
+- 50 W
+- 100 W
+- 200 W
+> The resistance stays the same and P = V²/R. At half the voltage the power becomes one-fourth: 100 ÷ 4 = 25 W.
+
+Q. An electric iron of resistance 44 Ω is connected to a 220 V supply. The current drawn by it is:
+* 5 A
+- 0.2 A
+- 10 A
+- 9.68 A
+> I = V ÷ R = 220 ÷ 44 = 5 A.
+
+Q. A wire of resistance 27 Ω is cut into three equal parts, and the parts are joined in parallel. The equivalent resistance is:
+* 3 Ω
+- 9 Ω
+- 27 Ω
+- 81 Ω
+> Each part has 27 ÷ 3 = 9 Ω. Three such parts in parallel give 9 ÷ 3 = 3 Ω.
+
+Q. The electrical appliances in a house are connected in parallel mainly because, in this arrangement:
+* each appliance gets the full voltage and can be switched separately
+- the same current always flows through each one of the appliances
+- the total resistance of the circuit becomes very large
+- no fuse is needed in the circuit
+> In a parallel circuit, if one appliance stops working the others keep working at the full 220 V.
+
+Q. In a household circuit, the fuse is always connected in the:
+* live wire
+- neutral wire
+- earth wire
+- neutral and earth wires together
+> When the current is too high, the fuse melts and cuts off the live wire, so the appliance is no longer connected to the supply.
+
+Q. The metal body of an electric iron is connected to the earth wire in order to:
+* protect the user from an electric shock
+- increase the current that flows through the heating coil
+- reduce the amount of electricity used by the iron
+- make the iron heat up faster
+> The earth wire gives the leaking current a path of low resistance, so the user does not get a severe shock.
+
+Q. In Fleming's left-hand rule, the forefinger shows the direction of the:
+* magnetic field
+- electric current
+- force on the conductor
+- motion of the conductor
+> Forefinger – field, middle finger – current, thumb – force or motion of the conductor.
+
+Q. Two magnetic field lines never cross each other because, if they did:
+* a compass needle there would have to point in two directions
+- the magnet would lose all its magnetism
+- the magnetic field at that point would at once become exactly zero
+- both poles of the magnet would become north poles
+> At every point the field has only one direction, so two lines cannot meet.
+
+Q. The core of an electromagnet is made of soft iron because soft iron:
+* becomes magnetised and loses its magnetism quickly
+- keeps its magnetism for a very long time
+- does not let magnetic field lines pass through it
+- is a poor conductor of electricity
+> An electromagnet must lose its magnetism when the current is switched off. Steel keeps its magnetism.
+
+Q. The current through a heater coil is doubled, and its resistance and the time stay the same. The heat produced becomes:
+* four times
+- two times
+- half
+- eight times
+> By Joule's law, H = I²Rt. If I becomes 2I, the heat becomes 2² = 4 times.
+
+Q. Nichrome is used for the heating elements of toasters and heaters because it:
+* has high resistivity and does not oxidise easily when red hot
+- has very low resistivity and a low melting point
+- is a pure metal that conducts electricity better than copper does
+- becomes a strong magnet when it is heated
+> Alloys like nichrome have a higher resistivity than pure metals and do not burn easily at high temperatures.
+
+Q. The graph between the potential difference across a metal wire and the current through it, at constant temperature, is:
+* a straight line that passes through the origin
+- a circle around the origin
+- a curve that bends towards the current axis
+- a straight line parallel to the current axis
+> By Ohm's law V is directly proportional to I, so the graph is a straight line through the origin.
+
+Q. Outside a bar magnet, the magnetic field lines go from:
+* the north pole to the south pole
+- the south pole to the north pole
+- the centre of the magnet to both poles
+- the east side to the west side of the magnet
+> Outside the magnet the lines go from north to south. Inside it they go from south to north, so they form closed curves.
+
+Q. The frequency of the alternating current supplied to homes in India is 50 Hz. The direction of this current changes after every:
+* 1/100 second
+- 1/50 second
+- 1/25 second
+- 1 second
+> In one cycle (1/50 s) the direction changes twice, so it changes after every 1/100 s.
+
+Q. A short circuit takes place when:
+* the live wire and the neutral wire touch each other directly
+- the earth wire is connected to the metal body of an appliance
+- too few appliances are connected to one socket
+- the fuse wire is thicker than usual
+> The resistance becomes very small, so the current suddenly becomes very large.
+
+Q. In moving a charge of 5 C between two points, 60 J of work is done. The potential difference between the points is:
+* 12 V
+- 300 V
+- 0.08 V
+- 55 V
+> V = W ÷ Q = 60 ÷ 5 = 12 V.
+
+Q. An electric kettle draws a current of 8 A from a 220 V supply. Its power is:
+* 1.76 kW
+- 17.6 kW
+- 0.275 kW
+- 27.5 W
+> P = V × I = 220 × 8 = 1,760 W = 1.76 kW.
+
+Q. The scientist who noticed that a compass needle is deflected near a wire carrying electric current was:
+* Hans Christian Oersted
+- Michael Faraday
+- Georg Simon Ohm
+- James Watt
+> Oersted's discovery in 1820 showed that electricity and magnetism are related.
+
+Q. The magnetic field inside a long straight solenoid carrying a current is:
+* uniform, with parallel field lines
+- zero at every point
+- strongest at the two ends only
+- circular around the axis of the solenoid
+> The field lines inside a solenoid are parallel straight lines, so the field is the same at all points inside.

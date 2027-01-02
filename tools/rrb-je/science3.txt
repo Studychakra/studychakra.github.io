@@ -1,0 +1,786 @@
+## Cell and tissues
+
+Q. Who first saw cells, in a thin slice of cork, in 1665?
+* Robert Hooke
+- Robert Brown
+- Anton van Leeuwenhoek
+- Rudolf Virchow
+> Hooke saw small box-like compartments in cork and called them cells. Robert Brown discovered the nucleus in 1831.
+
+Q. Proteins are manufactured in a cell by the:
+* ribosomes
+- vacuoles
+- lysosomes
+- centrioles
+> Ribosomes are found free in the cytoplasm and on the rough endoplasmic reticulum.
+
+Q. Which of the following is found in plant cells but not in animal cells?
+* Plastids
+- Mitochondria
+- Ribosomes
+- Golgi apparatus
+> Plastids such as chloroplasts are present only in plant cells (and some protists).
+
+Q. Which of the following is a prokaryotic organism?
+* Bacterium
+- Yeast
+- Amoeba
+- Onion plant
+> A bacterium has no nuclear membrane. Its genetic material lies in a region called the nucleoid.
+
+Q. Dry raisins swell up when they are kept in plain water for some time. This is because water:
+* enters them by osmosis
+- leaves them by osmosis
+- is produced inside them by respiration
+- changes their sugar into starch
+> Water moves from the region of higher water concentration outside into the raisins through the selectively permeable membrane.
+
+Q. The plasma membrane of a cell is called selectively permeable because it:
+* lets some substances pass and stops others
+- lets every substance pass freely in both directions
+- does not let any substance pass
+- lets only solid particles pass
+> The membrane controls the entry and exit of materials. It is made mainly of lipids and proteins.
+
+Q. The cell wall of a plant cell is mainly made of:
+* cellulose
+- chitin
+- protein
+- lipid
+> Cellulose gives strength to plants. The cell wall of fungi is made of chitin.
+
+Q. In the liver cells of vertebrates, which organelle helps in making many poisons and drugs harmless?
+* Smooth endoplasmic reticulum
+- Rough endoplasmic reticulum
+- Nucleolus
+- Centrosome
+> The smooth endoplasmic reticulum also makes fat molecules (lipids).
+
+Q. The large central vacuole of a mature plant cell:
+* keeps the cell firm by holding cell sap
+- controls the division and the growth of the cell
+- makes ATP for the cell
+- contains the DNA of the cell
+> The cell sap gives turgidity and rigidity to the cell. Animal cells have small vacuoles.
+
+Q. The inner membrane of a mitochondrion is deeply folded. What is the advantage of these folds?
+* They give a larger surface area for making ATP
+- They stop oxygen from entering the mitochondrion
+- They store extra water for the cell
+- They help the mitochondrion to divide the nucleus
+> More surface means more space for the chemical reactions that produce ATP.
+
+Q. Grass grows again soon after it has been cut. Which tissue, present at the base of the leaves or internodes, makes this possible?
+* Intercalary meristem
+- Lateral meristem
+- Sclerenchyma
+- Xylem
+> The intercalary meristem is a dividing tissue near the nodes. The apical meristem at the tip is removed by cutting.
+
+Q. The husk of a coconut is made of which tissue?
+* Sclerenchyma
+- Parenchyma
+- Collenchyma
+- Aerenchyma
+> The cells of sclerenchyma are dead, long and narrow, and their walls are thickened with lignin.
+
+Q. The opening and closing of a stoma is controlled by:
+* two guard cells
+- companion cells
+- root hairs
+- cork cells
+> When guard cells take in water they swell and the pore opens. When they lose water the pore closes.
+
+Q. Sieve tubes and companion cells are parts of which plant tissue?
+* Phloem
+- Xylem
+- Epidermis
+- Cork
+> Phloem carries food from the leaves to the other parts of the plant.
+
+Q. Which type of epithelium lines the blood vessels and the air sacs of the lungs, where substances pass through a thin surface?
+* Simple squamous epithelium
+- Cuboidal epithelium
+- Stratified squamous epithelium
+- Glandular epithelium
+> Its cells are very thin and flat, so materials can easily pass through.
+
+Q. The cilia present on the epithelium of the respiratory tract:
+* push the mucus forward to clear the passage
+- absorb oxygen directly from the air we breathe
+- produce red blood cells
+- carry messages to the brain
+> Cilia are hair-like structures. Their movement pushes mucus and dust out of the air passage.
+
+Q. Which of the following is a connective tissue with a liquid matrix?
+* Blood
+- Cartilage
+- Bone
+- Tendon
+> The liquid matrix of blood is called plasma. Red cells, white cells and platelets are suspended in it.
+
+Q. The tissue that stores fat below the skin and acts as an insulator is:
+* adipose tissue
+- areolar tissue
+- nervous tissue
+- cuboidal epithelium
+> The cells of adipose tissue are filled with fat globules, which keep the body warm.
+
+Q. Which muscle cells are cylindrical, branched and have one nucleus, and work throughout life without rest?
+* Cardiac muscle cells
+- Striated muscle cells
+- Smooth muscle cells
+- Voluntary muscle cells
+> Cardiac muscle is found only in the heart and shows regular contraction and relaxation.
+
+Q. The movement of food in the alimentary canal is brought about by:
+* smooth (involuntary) muscles
+- striated (voluntary) muscles
+- cardiac muscles
+- tendons and ligaments
+> We cannot start or stop these movements by our will. Smooth muscles are also found in the iris and the bronchi.
+
+Q. Plastids that store starch, oils and protein granules are called:
+* leucoplasts
+- chloroplasts
+- chromoplasts
+- lysosomes
+> Leucoplasts are colourless. Chloroplasts are green and chromoplasts are of other colours.
+
+Q. Gases and water cannot pass through the cork of an old tree easily because the walls of cork cells contain:
+* suberin
+- cellulose only
+- chlorophyll
+- pectin only
+> Cork cells are dead and closely packed, without spaces between them. Suberin makes them waterproof.
+
+Q. Amoeba takes in food from its surroundings by folding its flexible cell membrane around it. This process is called:
+* endocytosis
+- plasmolysis
+- diffusion
+- exocytosis
+> Endocytosis is possible because the cell membrane is flexible.
+
+Q. Which of the following human cells has no nucleus when it is mature?
+* Red blood cell
+- White blood cell
+- Nerve cell
+- Muscle cell
+> Mature red blood cells of human beings have no nucleus, which leaves more space for haemoglobin.
+
+## Life processes, control and coordination
+
+Q. What happens to the guard cells when the stomatal pore opens?
+* Water flows into them and they swell
+- Water flows out of them and they shrink
+- They divide into four cells
+- They lose their chlorophyll
+> The curved swollen guard cells pull apart and the pore opens for the exchange of gases.
+
+Q. What is the role of hydrochloric acid in the stomach?
+* It makes the medium acidic so that pepsin can act
+- It changes starch into maltose
+- It breaks the large drops of fat into very small globules
+- It absorbs water from the food
+> The acid also kills many germs that enter with the food. Mucus protects the stomach wall from the acid.
+
+Q. The inner lining of the small intestine has a large number of finger-like villi. They:
+* increase the surface area for absorbing digested food
+- produce bile for the digestion of fats
+- grind the food into small pieces
+- stop the undigested food from moving to the large intestine
+> The villi are richly supplied with blood vessels, which carry the absorbed food to every cell.
+
+Q. In our cells, the breakdown of pyruvate using oxygen takes place in the:
+* mitochondria
+- nucleus
+- ribosomes
+- Golgi apparatus
+> Glucose first breaks into pyruvate in the cytoplasm. Pyruvate is then broken down into CO₂ and water in the mitochondria.
+
+Q. Fishes breathe much faster than animals that live on land because:
+* the amount of oxygen dissolved in water is low
+- water is colder than air
+- fishes need no oxygen at all
+- the gills of fishes do not have blood vessels
+> Water contains far less oxygen than air, so more water has to be passed over the gills every minute.
+
+Q. Oxygen-rich blood coming from the lungs enters which chamber of the human heart first?
+* Left atrium
+- Right atrium
+- Left ventricle
+- Right ventricle
+> From the left atrium it goes to the left ventricle, which pumps it to the whole body.
+
+Q. The heart of a frog has how many chambers?
+* Three
+- Two
+- Four
+- One
+> Amphibians have two atria and one ventricle. Fishes have two chambers, and birds and mammals have four.
+
+Q. Blood pressure is measured with an instrument called a:
+* sphygmomanometer
+- stethoscope
+- thermometer
+- hygrometer
+> The normal systolic pressure is about 120 mm of Hg and the normal diastolic pressure about 80 mm of Hg.
+
+Q. Which component of blood helps in clotting when a blood vessel is injured?
+* Platelets
+- Red blood cells
+- White blood cells
+- Haemoglobin
+> Platelets plug the leak by helping the blood to clot at the point of injury.
+
+Q. During the day, water rises to the top of very tall trees mainly because of:
+* the suction created by transpiration
+- the pressure of gravity
+- the pumping action of the phloem
+- the movement of sugar in the roots
+> Loss of water from the leaves pulls up water through the xylem. Root pressure is more important at night.
+
+Q. Urine formed in the kidneys is carried to the urinary bladder by the:
+* ureters
+- urethra
+- renal arteries
+- nephrons
+> Urine is stored in the bladder and is passed out through the urethra.
+
+Q. In which way do many plants get rid of some of their waste products?
+* By storing them in leaves that later fall off
+- By passing them out through a urinary bladder
+- By filtering them in nephrons
+- By breathing them out through lungs
+> Some other wastes are stored as resins and gums in old xylem, or are passed into the soil around the roots.
+
+Q. When we touch a hot object, we pull back the hand at once. This reflex action is controlled by the:
+* spinal cord
+- cerebellum
+- pituitary gland
+- cerebrum only
+> The reflex arc is formed in the spinal cord, so the response is very quick. The message also goes on to the brain.
+
+Q. Blood pressure, salivation and vomiting are controlled by which part of the brain?
+* Medulla in the hind-brain
+- Cerebrum in the fore-brain
+- Olfactory lobe in the fore-brain
+- Pons in the fore-brain
+> The medulla controls many involuntary actions. The cerebellum, also in the hind-brain, controls posture and balance.
+
+Q. Which plant hormone stops growth and causes the wilting of leaves?
+* Abscisic acid
+- Auxin
+- Gibberellin
+- Cytokinin
+> Auxins, gibberellins and cytokinins help growth. Abscisic acid signals the plant to stop growing.
+
+Q. The leaves of the touch-me-not plant (Mimosa) fold up quickly when touched because:
+* their cells lose water and change their shape
+- their muscle cells contract quickly
+- their nerve cells send a message to the root
+- new cells grow quickly on one side of the leaf
+> Plants have no nervous or muscular tissue. The movement does not depend on growth.
+
+Q. In a frightening situation, which hormone makes the heart beat faster and prepares the body for action?
+* Adrenaline
+- Insulin
+- Thyroxin
+- Oestrogen
+> Adrenaline is released by the adrenal glands directly into the blood. More oxygen then reaches the muscles.
+
+Q. The blood sugar level of a patient stays very high. The doctor advises injections of:
+* insulin
+- thyroxin
+- adrenaline
+- growth hormone
+> Insulin from the pancreas controls the blood sugar level. Its lack causes diabetes.
+
+Q. The growth of a pollen tube towards an ovule is an example of:
+* chemotropism
+- phototropism
+- geotropism
+- hydrotropism
+> The movement is a response to a chemical given out by the ovule.
+
+Q. The tiny gap between two neurons, across which a message passes with the help of chemicals, is called a:
+* synapse
+- dendrite
+- cell body
+- reflex arc
+> The electrical impulse releases chemicals at the end of the axon. They cross the gap and start a new impulse.
+
+Q. Salivary amylase, an enzyme present in saliva, breaks down:
+* starch into simple sugar
+- proteins into amino acids
+- fats into fatty acids
+- cellulose into glucose
+> This is why bread tastes slightly sweet when it is chewed for a long time.
+
+Q. Rings of cartilage are present in the throat (windpipe) to:
+* keep the air passage from collapsing
+- filter the dust from the air
+- warm the air before it enters the lungs
+- produce sound while speaking
+> The rings keep the windpipe open even when there is less air in it.
+
+Q. Which blood vessel carries blood with little oxygen from the heart to the lungs?
+* Pulmonary artery
+- Pulmonary vein
+- Aorta
+- Vena cava
+> It is the only artery that carries deoxygenated blood. The pulmonary veins bring back oxygen-rich blood.
+
+Q. The exchange of materials between the blood and the cells of the body takes place through the thin walls of the:
+* capillaries
+- arteries
+- veins
+- ventricles
+> The wall of a capillary is only one cell thick.
+
+Q. Night blindness is caused by the deficiency of:
+* vitamin A
+- vitamin B₁
+- vitamin C
+- vitamin K
+> Lack of vitamin B₁ causes beriberi, and lack of vitamin K delays the clotting of blood.
+
+Q. During photosynthesis, carbon dioxide is:
+* reduced to carbohydrates
+- oxidised to oxygen
+- broken down into carbon and oxygen gas
+- changed into proteins only
+> Light energy splits water into hydrogen and oxygen. The hydrogen then reduces carbon dioxide to carbohydrates.
+
+Q. The maximum exchange of gases in the human lungs takes place in the:
+* alveoli
+- bronchi
+- trachea
+- diaphragm
+> The alveoli are balloon-like sacs with thin walls and a network of blood vessels, and they have a very large surface.
+
+Q. Compared with anaerobic respiration, aerobic respiration of the same amount of glucose releases:
+* much more energy
+- much less energy
+- exactly the same energy
+- no energy
+> In aerobic respiration glucose is broken down completely into carbon dioxide and water.
+
+Q. The elongated part of a neuron that carries the impulse away from the cell body is the:
+* axon
+- dendrite
+- nucleus
+- synapse
+> Dendrites bring messages to the cell body. The axon takes them away to the next cell.
+
+## Reproduction
+
+Q. Amoeba reproduces by splitting into two nearly equal halves. This is called:
+* binary fission
+- multiple fission
+- budding
+- spore formation
+> In Leishmania, binary fission takes place in a fixed direction, because it has a whip-like structure at one end.
+
+Q. The malarial parasite, Plasmodium, divides into many daughter cells at the same time by:
+* multiple fission
+- binary fission
+- fragmentation
+- regeneration
+> Many daughter cells are formed together inside the parent cell.
+
+Q. Spirogyra, a thread-like alga, breaks into small pieces, and each piece grows into a new individual. This is:
+* fragmentation
+- budding
+- pollination
+- spore formation
+> It is possible in many-celled organisms with a simple body.
+
+Q. In Bryophyllum, new plants grow from buds present on the:
+* edges (notches) of the leaves
+- tips of the roots
+- petals of the flowers
+- seeds inside the fruit
+> The buds fall on the soil and develop into new plants. This is vegetative propagation by leaves.
+
+Q. Banana, rose and jasmine plants are usually grown by vegetative propagation because:
+* they have lost the ability to produce seeds
+- their seeds are too heavy to sow
+- they cannot grow in sunlight from seeds
+- their flowers are always eaten by birds and insects
+> Plants raised in this way are also genetically similar to the parent and bear flowers and fruits earlier.
+
+Q. Small changes that occur while DNA is copied during reproduction are useful because they:
+* help the species to survive when conditions change
+- stop the organism from growing old
+- make all the offspring exactly alike
+- increase the number of cells in the body of an organism
+> Some individuals with useful variations survive when the environment changes sharply.
+
+Q. Pollen grains are produced in which part of a flower?
+* Anther
+- Stigma
+- Ovary
+- Sepal
+> The anther is the upper part of the stamen, the male part of the flower.
+
+Q. After fertilisation in a flowering plant, the ovule and the ovary develop into the:
+* seed and fruit
+- fruit and seed
+- petal and sepal
+- pollen grain and seed
+> The ovule forms a tough coat and becomes the seed, while the ovary ripens into the fruit.
+
+Q. Which of the following plants bears unisexual flowers?
+* Papaya
+- Hibiscus
+- Mustard
+- Pea
+> In papaya and watermelon a flower has either stamens or a pistil. Hibiscus and mustard have both in the same flower.
+
+Q. Transfer of pollen from the anther of a flower to the stigma of a flower on another plant of the same species is called:
+* cross-pollination
+- self-pollination
+- fertilisation
+- germination
+> Wind, water and animals carry the pollen in cross-pollination.
+
+Q. In human females, the egg is normally fertilised in the:
+* fallopian tube
+- ovary
+- uterus
+- cervix
+> The zygote then moves to the uterus, where the embryo gets attached to the lining.
+
+Q. The developing human embryo gets glucose and oxygen from the mother's blood through the:
+* placenta
+- ovary
+- fallopian tube
+- cervix
+> The placenta is a disc fixed in the wall of the uterus. Wastes of the embryo also pass out through it.
+
+Q. In which method of birth control is the vas deferens blocked by a small operation?
+* Vasectomy
+- Tubectomy
+- Copper-T
+- Oral pills
+> Vasectomy stops the transfer of sperms. In tubectomy the fallopian tubes are blocked.
+
+Q. Which of these sexually transmitted diseases is caused by a virus?
+* AIDS
+- Gonorrhoea
+- Syphilis
+- Neither AIDS nor gonorrhoea
+> AIDS is caused by the virus HIV. Gonorrhoea and syphilis are caused by bacteria.
+
+Q. The black dots seen at the tips of the threads of bread mould (Rhizopus) are:
+* sporangia, which contain spores
+- seeds, which contain embryos
+- roots, which absorb food
+- eggs laid by insects
+> The spores are covered by thick walls. They grow into new moulds when they fall on a moist surface.
+
+Q. When a seed germinates, the part of the embryo that grows into the root is the:
+* radicle
+- plumule
+- cotyledon
+- seed coat
+> The plumule grows into the shoot, and the cotyledons store food.
+
+Q. A human body cell has 46 chromosomes. How many chromosomes does a normal human egg cell have?
+* 23
+- 46
+- 92
+- 22
+> Gametes are formed by meiosis and have half the number of chromosomes. Fertilisation brings the number back to 46.
+
+Q. A small outgrowth forms on a yeast cell, grows, and then separates to live as a new cell. This method of reproduction is:
+* budding
+- binary fission
+- regeneration
+- pollination
+> Hydra also reproduces by budding.
+
+Q. New plants are grown in an artificial medium from a few cells taken from the growing tip of a plant. This technique is called:
+* tissue culture
+- grafting
+- layering
+- cross-pollination
+> The cells divide to form a mass called callus, which then develops into small plants. Many orchids are grown in this way.
+
+Q. Organisms produced by asexual reproduction from a single parent are:
+* genetically almost identical to the parent
+- always different from the parent
+- a mixture of the characters of two parents
+- unable to reproduce further
+> Only one parent is involved, and its DNA is copied. So only very small variations appear.
+
+Q. Determining the sex of a child before its birth is prohibited by law in India mainly because:
+* it has led to the killing of female foetuses
+- it always harms the health of the father
+- the sex of the child is not decided before birth
+- it cannot be done by any medical method
+> The misuse of this technique has lowered the child sex ratio in some parts of the country.
+
+Q. Which structure is formed first when a sperm fuses with an egg?
+* Zygote
+- Embryo
+- Foetus
+- Placenta
+> The zygote divides again and again to form the embryo, which later becomes the foetus.
+
+Q. Which of the following is an example of vegetative propagation by stem cutting?
+* Growing sugarcane from pieces of its stem
+- Growing wheat from its grains
+- Growing mango from its seed
+- Growing mushrooms from spores
+> Each piece of the sugarcane stem has a node with a bud, which grows into a new plant.
+
+## Classification, heredity and evolution
+
+Q. The system of giving every organism a scientific name of two words was introduced by:
+* Carolus Linnaeus
+- Charles Darwin
+- Ernst Haeckel
+- Gregor Mendel
+> In binomial nomenclature, the first word is the genus and the second is the species.
+
+Q. Which of the following shows the groups of classification in the correct order, from the largest to the smallest?
+* Kingdom, phylum, class, order, family
+- Kingdom, class, phylum, family, order
+- Phylum, kingdom, order, class, family
+- Family, order, class, phylum, kingdom
+> After family come genus and species. Species is the basic unit of classification.
+
+Q. Which group of plants is known as the amphibians of the plant kingdom?
+* Bryophyta
+- Pteridophyta
+- Thallophyta
+- Gymnosperms
+> Mosses and liverworts live on land but need water for reproduction.
+
+Q. Pine and deodar are placed among the gymnosperms because their seeds are:
+* not enclosed in a fruit
+- enclosed in a fleshy fruit
+- produced inside flowers with petals
+- never formed
+> Gymnosperm means "naked seed". Angiosperms have seeds inside fruits.
+
+Q. Mendel crossed pea plants that differed in two characters. The ratio of the four kinds of plants in the F₂ generation was:
+* 9 : 3 : 3 : 1
+- 3 : 1
+- 1 : 2 : 1
+- 1 : 1 : 1 : 1
+> This dihybrid cross showed that the two characters are inherited independently. A cross for one character gives 3 : 1.
+
+Q. A tall pea plant is crossed with a short pea plant, and all the plants of the F₁ generation are tall. This shows that:
+* tallness is the dominant trait
+- shortness is the dominant trait
+- the gene for shortness is destroyed in the F₁ plants
+- height is not controlled by genes
+> The F₁ plants carry both factors (Tt), but only tallness is seen. Shortness appears again in the F₂ generation.
+
+Q. Jointed legs and an open circulatory system are features of which phylum, the largest group of animals?
+* Arthropoda
+- Mollusca
+- Annelida
+- Echinodermata
+> Insects, spiders, prawns and scorpions are arthropods.
+
+Q. Organisms that have no well-defined nucleus, such as bacteria and blue-green algae, are placed in the kingdom:
+* Monera
+- Protista
+- Fungi
+- Plantae
+> Monera are unicellular prokaryotes. Protista are unicellular organisms with a proper nucleus.
+
+Q. Which of the following is a mammal that lays eggs?
+* Platypus
+- Bat
+- Whale
+- Kangaroo
+> Platypus and echidna lay eggs, but they feed their young with milk like other mammals.
+
+Q. Starfish and sea urchins, which have a spiny skin and a water-driven tube system, belong to:
+* Echinodermata
+- Coelenterata
+- Porifera
+- Platyhelminthes
+> They live only in the sea and use tube feet for moving around.
+
+Q. A part of DNA that gives the information for making one protein is called a:
+* gene
+- chromosome
+- nucleus
+- ribosome
+> A chromosome has a long DNA molecule with many genes on it.
+
+Q. Snakes, lizards and crocodiles are cold-blooded, have scales and breathe through lungs. They belong to the class:
+* Reptilia
+- Amphibia
+- Pisces
+- Mammalia
+> Reptiles lay eggs with a tough covering and do not need to lay them in water.
+
+Q. Who explained evolution by the theory of natural selection in the book "On the Origin of Species"?
+* Charles Darwin
+- Jean-Baptiste Lamarck
+- Gregor Mendel
+- Robert Whittaker
+> The book was published in 1859. Individuals with useful variations survive better and leave more offspring.
+
+Q. Maize, wheat and grass have leaves with parallel veins, fibrous roots and one cotyledon in the seed. They are:
+* monocots
+- dicots
+- gymnosperms
+- bryophytes
+> Dicots such as gram and mango have net-like veins, a tap root and two cotyledons.
+
+Q. A lichen is a permanent partnership between:
+* a fungus and an alga
+- a bacterium and a virus
+- a moss and a fern
+- a fungus and an insect
+> The alga prepares food by photosynthesis, and the fungus gives shelter, water and minerals.
+
+Q. The forelimbs of a frog, a bird and a human being have the same basic bone structure but do different work. They are called:
+* homologous organs
+- analogous organs
+- vestigial organs
+- artificial organs
+> Homologous organs point to a common ancestor. The wings of an insect and a bird are analogous organs.
+
+Q. Which feature is found in birds but NOT in any other class of animals?
+* Feathers
+- Lungs
+- Four-chambered heart
+- Ability to lay eggs
+> Mammals also have lungs and a four-chambered heart, and reptiles and fishes also lay eggs. Only birds have feathers.
+
+## Environment, air and water
+
+Q. Which chemicals, once widely used in refrigerators and fire extinguishers, are mainly responsible for the thinning of the ozone layer?
+* Chlorofluorocarbons (CFCs)
+- Hydrogen carbonates of calcium
+- Carbohydrates
+- Nitrates and phosphates
+> In 1987 an agreement was reached under UNEP to freeze the production of CFCs at the level of 1986.
+
+Q. In the food chain grass → grasshopper → frog → snake, which organism is likely to have the highest concentration of a pesticide that does not break down?
+* Snake
+- Grass
+- Grasshopper
+- Frog
+> The pesticide collects more at each step of the food chain. This is biological magnification.
+
+Q. The producers of a food chain have 20,000 J of energy. According to the 10 per cent law, how much energy will reach the third trophic level?
+* 200 J
+- 2,000 J
+- 20 J
+- 6,000 J
+> Second level: 10% of 20,000 = 2,000 J. Third level: 10% of 2,000 = 200 J.
+
+Q. Which of the following groups has only biodegradable things?
+* Cow dung, paper and cotton cloth
+- Plastic bag, paper and glass
+- Aluminium foil, leather and wood
+- Glass, DDT and cotton cloth
+> These are broken down by bacteria and fungi. Plastic, glass, aluminium and DDT are not.
+
+Q. What is the role of bacteria and fungi as decomposers in an ecosystem?
+* They break down dead matter and return nutrients to the soil
+- They prepare food for all the animals by the process of photosynthesis
+- They eat only the living plants of the ecosystem
+- They stop the growth of all green plants
+> Without decomposers, dead plants and animals would pile up and nutrients would not be recycled.
+
+Q. Farmers grow peas, beans and other legumes between two crops because bacteria in the roots of these plants:
+* fix nitrogen of the air and make the soil richer
+- remove all the nitrogen and the water from the soil
+- kill the weeds of the next crop
+- turn the soil strongly acidic
+> Rhizobium bacteria live in the root nodules of legumes.
+
+Q. Which of the following gases does NOT trap heat in the atmosphere as a greenhouse gas?
+* Nitrogen
+- Carbon dioxide
+- Methane
+- Water vapour
+> Nitrogen forms about 78% of the air but is not a greenhouse gas. The other three trap heat given off by the Earth.
+
+Q. The temperature on the Moon changes from about −190 °C to 110 °C, although the Moon is about as far from the Sun as the Earth is. The reason is that the Moon:
+* has no atmosphere to control the temperature
+- gives out a large amount of its own heat by day
+- has large oceans that heat up quickly
+- moves closer to the Sun every day
+> The atmosphere of the Earth works like a blanket. It stops a sudden rise in temperature by day and slows the loss of heat at night.
+
+Q. Acid rain is caused mainly by which gases released when fossil fuels are burnt?
+* Oxides of sulphur and nitrogen
+- Oxygen and ozone
+- Hydrogen and helium
+- Carbon monoxide and water vapour
+> They dissolve in rain water and form sulphuric acid and nitric acid.
+
+Q. In coastal areas, the wind blows from the sea to the land during the day because:
+* the land heats up faster than the sea
+- the sea heats up faster than the land
+- the land and the sea heat up at the same rate
+- the air over the sea is always hotter
+> The warm air over the land rises, and the cooler air from the sea takes its place. This is the sea breeze.
+
+Q. Which of the following is an abiotic component of a pond ecosystem?
+* Dissolved oxygen
+- Water plants
+- Fish
+- Bacteria
+> Abiotic components are non-living: water, air, temperature, light and dissolved substances.
+
+Q. Food chains usually have only three or four steps because:
+* a large part of the energy is lost at each step
+- there are not enough green plants on land and in water
+- animals do not like to eat other animals
+- energy increases at each step
+> Only about 10% of the energy goes to the next level, so very little is left after the fourth level.
+
+Q. In the upper atmosphere, ozone is formed when:
+* atoms of oxygen join with oxygen molecules
+- carbon dioxide reacts with water vapour
+- nitrogen combines with hydrogen under pressure
+- infrared rays split the molecules of water
+> Ultraviolet rays of high energy split some oxygen molecules: O₂ → O + O. Then O + O₂ → O₃.
+
+Q. Which of these is an advantage of storing rain water as ground water?
+* It does not evaporate and does not breed mosquitoes
+- It evaporates quickly and cools the air around the wells
+- It increases the salt content of the sea
+- It turns the soil hard and dry
+> It also recharges wells and gives moisture to plants over a large area.
+
+Q. Which two processes return carbon dioxide to the atmosphere in the carbon cycle?
+* Respiration and combustion
+- Photosynthesis and respiration
+- Photosynthesis and combustion
+- Transpiration and photosynthesis
+> Green plants remove carbon dioxide from the air by photosynthesis.
+
+Q. Lichens disappear from the trees of a city where the air has a high level of:
+* sulphur dioxide
+- oxygen
+- nitrogen
+- argon
+> Lichens are very sensitive to sulphur dioxide, so they are used as indicators of air pollution.
+
+Q. Water vapour in the air condenses to form tiny droplets easily when the air contains:
+* dust and other fine particles
+- more nitrogen than the usual amount
+- no particles at all
+- only warm and dry gases
+> The particles act as a nucleus around which the droplets form. Many droplets together make a cloud.
+
+Q. Fertilisers washed from fields into a lake first cause a rapid growth of algae. After the algae die, the fish also begin to die because:
+* decomposition of the algae uses up the dissolved oxygen
+- the algae turn the water into ice
+- the water becomes too clean for the fish
+- the dead algae increase the amount of oxygen in the water
+> Bacteria that break down the dead algae use the oxygen dissolved in the water, so the fish cannot breathe.
