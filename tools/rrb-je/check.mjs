@@ -1,4 +1,4 @@
-// Reads the RRB JE CBT 1 tests in the way the website reads them: formulas, tables, options and the catalog.
+// Reads the RRB JE CBT 1 and the current affairs tests in the way the website reads them: formulas, tables, options and the catalog.
 // node tools/rrb-je/check.mjs
 import { readFileSync, existsSync } from 'node:fs';
 import { rich, plain, formulaProblems } from '../../assets/js/math.js';
@@ -6,7 +6,7 @@ import { sections } from './sections.mjs';
 
 const root = new URL('../../', import.meta.url), read = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
 const cat = read('content/catalog.json'), bad = [], say = (...a) => bad.push(a.join(' '));
-const mine = cat.tests.filter(t => t.group === 'rrb-je-cbt1'), ids = new Set();
+const mine = cat.tests.filter(t => ['rrb-je-cbt1', 'current-affairs'].includes(t.group)), ids = new Set();
 let n = 0, tables = 0;
 for (const t of cat.tests) { if (ids.has(t.id)) say(t.id, 'is in the catalog twice'); ids.add(t.id); }
 for (const t of mine) {
@@ -19,7 +19,7 @@ for (const t of mine) {
     const at = `${t.id} ${i + 1}:`;
     for (const x of [q.q, q.x, ...q.o]) {
       for (const p of formulaProblems(x)) say(at, p, '|', x.slice(0, 80));
-      if (/undefined|NaN|None|null|\bTrue\b|\bFalse\b|Fraction\(/.test(x.replace(/None of /g, ''))) say(at, 'odd word |', x.slice(0, 120));
+      if (/undefined|\bNaN\b|None|null|\bTrue\b|\bFalse\b|Fraction\(/.test(x.replace(/None of /g, ''))) say(at, 'odd word |', x.slice(0, 120));
       if (/^\s|\s$| [,.;](?!\d)|\.\.(?!\.)|,,/.test(x.replace(/\.\.\./g, '…').replace(/\$[^$]*\$/g, 'm'))) say(at, 'spaces or marks |', JSON.stringify(x.slice(0, 160)));
       if (/\*\*|\[u\]|\|/.test(rich(x).replace(/<[^>]*>/g, ''))) say(at, 'marks are left over |', x.slice(0, 120));
     }
