@@ -67,8 +67,10 @@ Nothing is unfinished here. To change or add questions: edit the text or the wri
 
 Asked: questions as in the real October 2026 papers (many situation questions in science; awareness by the weight of the topics), in the Mechanical folder; a new topic-wise current affairs folder for the last 6 months (sports and Khelo India, defence, appointments, important dates, IIT inventions and others); an analysis of the 2026 papers (topics, repeated types, toughest shift, how to cover it). The owner said yes for going live after extra cross-checking of every question.
 
-- Done: 226 new science questions in `tools/rrb-je/science1.txt` to `science3.txt` (new ones first in each chapter, the older ones after them are partly spare). Tests built, all read again. Not live yet.
-- Done: ten current affairs tests by topic (204 questions, July to December 2026), group `current-affairs`. Text in `tools/current-affairs/*.txt`, then `python3 tools/current-affairs/build.py` and `node tools/rrb-je/check.mjs`. Facts were checked by search in at least two places; facts on which sources differ were left out. Not live yet.
-- Done: 134 new awareness questions, first in each chapter of `awareness1.txt` to `awareness3.txt`; the ones that are also in other tests stand at the end as spare. All tests built, both checks: 0 problems. Not live yet.
-- Done: analysis page `rrb-je-cbt1-2026-analysis.html`, written by `python3 tools/rrb-je/analysis.py` (counts and own words only). Every dot of its tables was compared again with the 600 questions. Not live yet.
-- Next step: browser check of the new tests, then push to `main` and compare the live files.
+- Done: 226 new science questions in `tools/rrb-je/science1.txt` to `science3.txt` (new ones first in each chapter, the older ones after them are partly spare). Tests built, all read again.
+- Done: ten current affairs tests by topic (204 questions, July to December 2026), group `current-affairs`. Text in `tools/current-affairs/*.txt`, then `python3 tools/current-affairs/build.py` and `node tools/rrb-je/check.mjs`. Facts were checked by search in at least two places; facts on which sources differ were left out.
+- Done: 134 new awareness questions, first in each chapter of `awareness1.txt` to `awareness3.txt`; the ones that are also in other tests stand at the end as spare. All tests built, both checks: 0 problems.
+- Done: analysis page `rrb-je-cbt1-2026-analysis.html`, written by `python3 tools/rrb-je/analysis.py` (counts and own words only). Every dot of its tables was compared again with the 600 questions.
+- Checked in the browser (phone 320 and 390 px, light and dark): all 36 tests played question by question, folders, analysis page in five sizes.
+- **Live** on `main` since 2 January 2027.
+- Next step: nothing is unfinished. Offered to the owner: a new set of current affairs every month (the exam asks for events of the last 3 to 11 months). For a new half-year add it to `PERIODS` in `tools/current-affairs/build.py`.

@@ -254,7 +254,7 @@ def flipped_base(r, v):
     a, b, e1, e2, e3, k, c, x = find(r, t)
     x = x.numerator
     L, S = over(a, b), over(b, a)
-    return Q(f'Which value of m satisfies the equation below?\n\n$\\left({L}\\right)^{{{e1}}} \\times \\left({S}\\right)^{{{e2}}} \\times \\left({L}\\right)^{{{e3}}} = \\left({S}\\right)^{{{k}m + {c}}}$', num(x),
+    return Q(f'Which value of m satisfies the equation below?\n\n$\\left({L}\\right)^{{{e1}}} \\times \\left({S}\\right)^{{{e2}}} \\times \\left({L}\\right)^{{{e3}}}$ $= \\left({S}\\right)^{{{k}m + {c}}}$', num(x),
              wrong(r, x, [-x], [1, 2], low=None),
              f'Write every factor with the base {m(S)}. The left side becomes $\\left({S}\\right)^{{-{e1} + {e2} - {e3}}} = \\left({S}\\right)^{{{e2-e1-e3}}}$. So {k}m + {c} = {num(e2-e1-e3)}, and m = {num(x)}.')
 
@@ -367,7 +367,7 @@ def product_chain(r, v):
     f = Fr(a - 1, n)
     fmt = lambda x: fr(x)
     br = lambda k: rf'\left(1 - {over(1, k)}\right)'
-    return Q(f'Find the value of ${br(a)}{br(a+1)}{br(a+2)} \\dots {br(n)}$.', fmt(f),
+    return Q(f'Find the value of ${br(a)}{br(a+1)}{br(a+2)}$ $\\dots {br(n)}$.', fmt(f),
              wrong(r, f, [Fr(1, n), Fr(a, n), Fr(a - 1, n + 1), Fr(a - 1, n - 1)], [Fr(1, n)], fmt=fmt),
              f'The product is ${over(a-1, a)} \\times {over(a, a+1)} \\times {over(a+1, a+2)} \\times \\dots \\times {over(n-1, n)}$. Everything cancels except the first numerator and the last denominator: ${over(a-1, n)}$ = {fmt(f)}.')
 
