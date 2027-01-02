@@ -93,5 +93,5 @@ Asked: questions as in the real October 2026 papers (many situation questions in
 
 # Automatic tests (separate work, branch `claude/project-thread-2xe8b7`)
 
-Asked: keep the useful browser tests and run them on each push. Done: `tools/tests/` (`node tools/tests/run.mjs [name ...]`, needs Playwright) and `.github/workflows/tests.yml`. The owner said yes to the merge on 2 January 2027 (pull request 2). When the website changes on purpose, change its test too.
-Next step: the name on the certificate (`cert` in `assets/js/english-tools.js`) is not saved when it is typed before the letters are loaded. The owner said yes to the fix; going live needs a yes.
+Asked: keep the useful browser tests and run them on each push. Done: `tools/tests/` (`node tools/tests/run.mjs [name ...]`, needs Playwright) and `.github/workflows/tests.yml`. Merged on 2 January 2027 (pull request 2). When the website changes on purpose, change its test too.
+Fixed: a name typed on the certificate page before the letters are loaded is saved now (`cert` in `assets/js/english-tools.js`), with a test in `flow2.cjs`. Next step: the owner's yes for going live, then merge that pull request.

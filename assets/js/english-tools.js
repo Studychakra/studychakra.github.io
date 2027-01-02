@@ -110,6 +110,7 @@ export async function cert(app, n) {
   page({ title: T.cert(n), tone: v.tone, langs: false }); const won = store.state().attempts.filter(a => a.id === `english-level-${n}` && a.score / a.max >= .6).sort((a, b) => b.score - a.score)[0], day = won?.date || store.today();
   $('#st').innerHTML = `<div class="en-cert"><label class="field"><span>${T.name}</span><input id="nm" lang="en" maxlength="40" autocomplete="name" value="${esc(e.name || me()?.name || '')}"></label><canvas id="cv" width="1600" height="1130" role="img"></canvas><div class="row"><button type="button" class="btn" id="dl">${icon('down')}${T.save}</button><button type="button" class="btn line" id="sh">${icon('share')}${T.share}</button></div><p class="hint">${T.certNote}</p></div>`;
   const cv = $('#cv'), x = cv.getContext('2d'), band = new Image(), F = '"Anek Odia", "Anek Devanagari", sans-serif'; band.src = BAND;
+  const keep = ev => { e.name = ev.target.value; save(); }; $('#nm').oninput = keep;      // at once: the letters below may take a while to load
   await Promise.all([band.decode?.().catch(() => { }), ...[['800', 'English'], ['600', 'English'], ['700', v.or]].map(([w, t]) => document.fonts.load(`${w} 60px "Anek Odia"`, t).catch(() => { }))]);
   const text = (s, y, size, weight, colour, max = 1180) => { let z = size; do x.font = `${weight} ${z}px ${F}`; while (x.measureText(s).width > max && (z -= 2) > 20); x.fillStyle = colour; x.fillText(s, 800, y); };
   const draw = () => {
@@ -125,7 +126,7 @@ export async function cert(app, n) {
     x.textAlign = 'left'; x.font = `700 36px ${F}`; x.fillStyle = '#1a1744'; x.fillText(fmtDate(day), 170, 975); x.textAlign = 'right'; x.fillText('Study Chakra', 1430, 975); x.font = `400 26px ${F}`; x.fillStyle = '#4b4975'; x.fillText('studychakra.github.io', 1430, 1014); x.textAlign = 'left'; x.fillText('Date', 170, 1014);
     cv.setAttribute('aria-label', `${name}, level ${n}: ${v.en}, ${fmtDate(day)}`);
   };
-  draw(); $('#nm').oninput = ev => { e.name = ev.target.value; save(); draw(); };
+  draw(); $('#nm').oninput = ev => { keep(ev); draw(); };
   const blob = () => new Promise(ok => cv.toBlob(ok, 'image/png')), file = `english-level-${n}-certificate.png`;
   $('#dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await blob()); a.download = file; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast('Saved to your downloads.'); };
   $('#sh').onclick = async () => { const f = new File([await blob()], file, { type: 'image/png' }), link = new URL('english.html', location.href).href; if (navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f], title: 'English from zero', text: `I completed level ${n} of English from zero: ${link}` }); } catch { /* closed */ } } else share('English from zero', `I completed level ${n} of English from zero on Study Chakra.`, link); };
